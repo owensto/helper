@@ -312,7 +312,36 @@ LEGAL = {
 'The date above identifies the statement version. We will revise it as the features or known limits change. Contact '+CONTACT+' for an accessible alternative or a question about this statement.'))])}
 
 
-def legal_body(slug, title, sections, intro):
+APP_PRIVACY = ('Castward app privacy policy', [
+('scope','What this policy covers',paragraphs(
+'Castward operates the Castward app for iPhone and Android. This policy covers the app. The <a href="/privacy/">site privacy policy</a> covers castward.app.',
+'The app has no account, no ads and no analytics. Your catch log, photos, saved location and settings stay on your phone. Castward does not receive them.')),
+('on-phone','Data that stays on your phone',bullets(
+'Catch log: species, sizes, notes, spot names, map points and photos.',
+'Your saved location and your settings.',
+'Game progress.',
+'Reminders. Your phone sets them. No server sends them.')),
+('leaves-phone','Data that leaves your phone',bullets(
+'Weather: the app sends a map point rounded to about 1 km to Open-Meteo to get a forecast. No name or device identifier goes with it.',
+'Tides: for US coasts the app asks NOAA for the tide table of the nearest station. It sends the station number, not your position.',
+'Town search: the text that you type goes to the Open-Meteo place search.',
+'These services receive your IP address when the app contacts them, as with any internet request. Castward does not receive it.',
+'Links to castward.app, agency sites, YouTube and Amazon open in your browser. Those sites have their own policies. Amazon links carry Castward’s affiliate tag. As an Amazon Associate, Castward earns from qualifying purchases.',
+'A catch or a CSV export leaves the app only when you tap Share and select where it goes.')),
+('permissions','Permissions',bullets(
+'Location: asked when you tap “Use my location” or add a map point to a catch. Used only while the app is open.',
+'Camera and photos: asked when you add a photo to a catch.',
+'Notifications: asked when you turn a reminder on.',
+'Alarms and reminders (Android): opened only when you tap “Allow on-time reminders”. It lets the phone show a reminder at its exact time. Without it, a reminder can be up to one hour late.')+paragraphs(
+'The app works if you refuse each permission. You can type a town in place of location.')),
+('deletion','Deletion',paragraphs(
+'Settings &gt; “Delete all my data” removes the log, photos, location, settings and reminders from the phone. Removal of the app does the same. Castward holds no copy.')),
+('children','Children',paragraphs(
+'The app is a general fishing app. It is not directed to children under 13. It collects no personal data.')),
+('changes','Changes and contact',paragraphs(
+'We will update this page if the app changes. Questions: '+PRIVACY+'.'))])
+
+def legal_body(slug, title, sections, intro, updated='November 10, 2026'):
     toc='<nav class="legal-toc" aria-label="On this page"><span class="eyebrow">ON THIS PAGE</span><ol>'+''.join('<li><a href="#'+anchor+'">'+escape(heading)+'</a></li>' for anchor,heading,_ in sections)+'</ol></nav>'
     article='<article class="prose legal-article">'+''.join('<section id="'+anchor+'" tabindex="-1"><h2>'+escape(heading)+'</h2>'+content+'</section>' for anchor,heading,content in sections)+'</article>'
-    return intro('CASTWARD / TRUST',title,'Last updated: November 10, 2026')+'<div class="wrap legal-layout">'+toc+article+'</div>'
+    return intro('CASTWARD / TRUST',title,'Last updated: '+updated)+'<div class="wrap legal-layout">'+toc+article+'</div>'
