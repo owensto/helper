@@ -581,8 +581,10 @@ def install(pages, root, add, trips):
         if len(title) > 60:
             title = f'{r["name"]} Fishing License'
         title = r.get('title', title)
-        add(page_path(r), title, r.get('description', (r['summary'][:150]).rstrip()), jurisdiction_page(r, per_rec.get(r['id'], [])), 'article')
+        add(page_path(r), title, r.get('description', r['summary']), jurisdiction_page(r, per_rec.get(r['id'], [])), 'article')
         pages[page_path(r)]['modified'] = r.get('contentModified', max(r['checked'], '2026-11-15'))
+        if 'description' not in r and len(r['summary']) > 150:
+            pages[page_path(r)]['modified'] = max(pages[page_path(r)]['modified'], '2026-11-29')
         pages[page_path(r)]['citations'] = [s['url'] for s in r.get('sources', [])]
     groups = {}
     for r in recs:

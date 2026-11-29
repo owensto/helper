@@ -27,7 +27,7 @@ def feeds(dist, pages, root, origin):
         return
     catalog=json.loads((root/'src/guides.json').read_text())
     guides=catalog['articles']
-    selected=['/','/about/','/guides/','/fishing-licenses/','/guides/florida-visitor-fishing-license-planner/','/environments/ice-fishing/','/guides/minnesota-fish-house-rental-checklist/',
+    selected=['/','/about/','/guides/','/fishing-licenses/','/fishing-licenses/non-resident-prices/','/fishing-licenses/free-fishing-days/','/guides/florida-visitor-fishing-license-planner/','/environments/ice-fishing/','/guides/minnesota-fish-house-rental-checklist/',
               '/destinations/florida-keys/','/destinations/bozeman/','/destinations/yakutat/','/environments/','/fishing-lingo/','/tools/weather/','/tools/tides/','/atlas/','/plan/','/search/']
     selected += ['/trip-types/'+slug+'/' for slug in catalog.get('tripTypes', {})]
     selected += ['/guides/'+g['slug']+'/' for g in guides]
