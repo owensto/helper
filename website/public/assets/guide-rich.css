@@ -87,3 +87,13 @@
 .ice-packing [hidden]{display:none}.packing-actions{display:flex;flex-wrap:wrap;gap:1rem}
 @media(max-width:600px){.packing-row{grid-template-columns:1fr;gap:.6rem}.packing-row select{width:100%}}
 @media print{.packing-actions{display:none}.packing-row{break-inside:avoid;grid-template-columns:1fr 12rem}.ice-packing fieldset{break-inside:auto}.ice-packing select{appearance:none;border:0;padding:0}}
+.packing-print-heading{display:none}
+@media print{
+  .packing-print-mode .packing-print-path>:not(.packing-print-path):not(.ice-packing),
+  body.packing-print-mode>:not(.packing-print-path):not(.ice-packing){display:none!important}
+  .packing-print-mode .packing-print-path{display:block!important;width:100%!important;max-width:none!important;margin:0!important;padding:0!important;border:0!important;transform:none!important}
+  .packing-print-mode .packing-print-heading{display:block;font-size:20pt;color:#000}
+  .packing-print-mode .ice-packing{font-size:10pt;color:#000;background:#fff}
+  .packing-print-mode .packing-row{padding:.4rem 0;gap:.5rem}
+  .packing-print-mode .ice-packing fieldset{margin:.6rem 0;padding:.6rem}
+}

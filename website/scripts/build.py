@@ -18,7 +18,7 @@ if CONFIG['siteUrl'] and not re.match(r'^https?://[a-zA-Z0-9.-]+(?::\d+)?$',CONF
 if DIST.exists():shutil.rmtree(DIST)
 shutil.copytree(ROOT/'public',DIST)
 E=html.escape
-ASSET_VERSIONS = {name: hashlib.sha256((ROOT/'public/assets'/name).read_bytes()).hexdigest()[:12] for name in ['app.js','motion.js','motion.css','trust.js','trust.css','trip-types.css','trip-types.js','preview-cards.css','preview-cards.js']}
+ASSET_VERSIONS = {name: hashlib.sha256((ROOT/'public/assets'/name).read_bytes()).hexdigest()[:12] for name in ['app.js','motion.js','motion.css','trust.js','trust.css','trip-types.css','trip-types.js','preview-cards.css','preview-cards.js','guide-rich.css','ice-packing.js']}
 pages={}
 
 def contour(kind='hero'):
@@ -184,7 +184,7 @@ def doc(path,p,preview=False):
     datafile='data.js' if preview or p['kind']=='planner' else 'boot.js'
     guide_css = '<link rel="stylesheet" href="/assets/guides.css"><script src="/assets/guide-references.js" defer></script>' if p.get('guideStyle') else ''
     if p.get('richGuide') or 'class="ice-packing"' in p.get('body', ''):
-        guide_css += '<link rel="stylesheet" href="/assets/guide-rich.css">'
+        guide_css += '<link rel="stylesheet" href="/assets/guide-rich.css?v='+ASSET_VERSIONS['guide-rich.css']+'">'
     canonical_path=p.get('redirectTo',path)
     canonical=f'<link rel="canonical" href="{E(CONFIG["siteUrl"]+canonical_path)}">' if CONFIG['siteUrl'] else ''
     if p.get('redirectTo'):canonical+=f'<meta http-equiv="refresh" content="0;url={E(p["redirectTo"],quote=True)}">'
@@ -262,6 +262,7 @@ from trip_chat import install as install_trip_chat
 install_trip_chat(pages, ROOT, TRIPS, DATA, HABITATS, ARTICLES)
 
 for path,p in pages.items():
+    p['body']=p['body'].replace('/assets/ice-packing.js"', '/assets/ice-packing.js?v='+ASSET_VERSIONS['ice-packing.js']+'"')
     p['body']=p['body'].replace('/assets/trip-types.js\"', '/assets/trip-types.js?v='+ASSET_VERSIONS['trip-types.js']+'\"')
     target=DIST/(path.strip('/')+'/index.html' if path!='/' else 'index.html')
     target.parent.mkdir(parents=True,exist_ok=True);target.write_text(doc(path,p))
