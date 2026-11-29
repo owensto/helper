@@ -3798,62 +3798,170 @@
       "country": "France",
       "region": null,
       "authority": {
-        "name": "French public service; approved angling associations",
+        "name": "Service Public (F2117 / F2118); Fédération Nationale de la Pêche en France (cartedepeche.fr)",
         "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2117"
       },
-      "buyUrl": "https://www.cartedepeche.fr/",
-      "summary": "Freshwater anglers need a carte de pêche valid for their chosen water. The card proves association membership and payment of required contributions, but access still depends on fishing rights and local agreements.",
+      "buyUrl": "https://www.cartedepeche.fr/49-cartes-de-peche.htm",
+      "summary": "You need a freshwater carte de pêche to fish any connected public or private water in France (buy online at cartedepeche.fr; annual Carte Interfédérale costs €114 in 2026 across 91 reciprocal départements, plus 7-day Hebdomadaire and 1-day Journalière holiday cards priced by département). Fishing without a card carries a fine of up to €450 (€38 if you hold a valid card but cannot show it); closed private ponds (eaux closes) need no carte de pêche, and marine angling uses free RecFishing registration from February 12, 2026 for listed species.",
+      "description": "France fishing licence (carte de pêche) 2026 rules and fees: €114 Carte Interfédérale (91 départements), 7-day Hebdomadaire and 1-day cards, rod limits, €450 fine, private ponds, and sea RecFishing.",
       "whoNeedsOne": [
-        "Anglers in freshwater where fish can pass naturally between connected waters."
+        "All anglers (residents and visitors of any age) fishing in French freshwater connected to the natural river network ('eaux libres'), whether public rivers/canals or private-bank rivers where fish can pass freely.",
+        "Every freshwater carte de pêche includes membership in an approved local association (AAPPMA), the statutory association fee, and the national aquatic-environment fee (CPMA).",
+        "You must also hold the water-right holder's permission (covered on public waters and reciprocal AAPPMA stretches by the right card, or by a local private/association permit)."
       ],
       "exemptions": [
-        "The national card requirement does not apply to legally closed waters.",
-        "The card is not compulsory on the annual fishing-promotion day, the first Sunday in June."
+        "Legally closed private waters ('eaux closes' — ponds completely cut off from natural streams so fish cannot enter or leave) do not require a national carte de pêche; the landowner's permission and rules still apply.",
+        "The annual national fishing-promotion day (first Sunday in June) waives the carte de pêche requirement on participating waters.",
+        "Recreational sea angling requires no general paid fishing licence, though EU RecFishing registration and catch reporting apply from February 12, 2026 for specified marine areas and sensitive species."
       ],
-      "options": [],
+      "options": [
+        {
+          "name": "Carte Interfédérale (Personne majeure, 18+, up to 4 rods, 91 reciprocal départements — EHGO/CHI/URNE)",
+          "who": "any",
+          "duration": "Calendar year (Jan 1 – Dec 31)",
+          "price": 114,
+          "currency": "EUR",
+          "water": "freshwater"
+        },
+        {
+          "name": "Carte Personne majeure (single département, 18+, up to 4 rods; price set by département/AAPPMA)",
+          "who": "any",
+          "duration": "Calendar year",
+          "price": null,
+          "currency": "EUR",
+          "water": "freshwater"
+        },
+        {
+          "name": "Carte Hebdomadaire (holiday card, 7 consecutive days, up to 4 rods; price set on cartedepeche.fr)",
+          "who": "any",
+          "duration": "7 consecutive days",
+          "price": null,
+          "currency": "EUR",
+          "water": "freshwater"
+        },
+        {
+          "name": "Carte Journalière (1-day pass, chosen AAPPMA/département only, up to 4 rods; price set by département)",
+          "who": "any",
+          "duration": "1 day",
+          "price": null,
+          "currency": "EUR",
+          "water": "freshwater"
+        },
+        {
+          "name": "Carte Découverte Femme (women 18+, 1 rod only, all legal methods; price set on cartedepeche.fr)",
+          "who": "any",
+          "duration": "Calendar year",
+          "price": null,
+          "currency": "EUR",
+          "water": "freshwater"
+        },
+        {
+          "name": "Carte Personne mineure (youth under 18, up to 4 rods; price set on cartedepeche.fr)",
+          "who": "any",
+          "duration": "Calendar year",
+          "price": null,
+          "currency": "EUR",
+          "water": "freshwater"
+        },
+        {
+          "name": "Carte Découverte -12 ans (children under 12, 1 rod only; price set on cartedepeche.fr)",
+          "who": "any",
+          "duration": "Calendar year",
+          "price": null,
+          "currency": "EUR",
+          "water": "freshwater"
+        }
+      ],
       "extras": [
         {
-          "name": "Water-right holder's permission",
-          "when": "Required for the water; check which association waters and reciprocal agreements your card includes.",
+          "name": "Vignette EHGO (reciprocity stamp)",
+          "when": "Add to a single-département Carte Personne majeure to expand access to reciprocal AAPPMA waters across all 91 EHGO/CHI/URNE départements.",
+          "price": 40,
+          "currency": "EUR"
+        },
+        {
+          "name": "Water-right holder's permission / migratory-fish supplement",
+          "when": "Required on non-reciprocal AAPPMA stretches, private beats, or designated migratory salmon/sea-trout waters; check the département federation rules before fishing.",
           "price": null,
           "currency": "EUR"
         },
         {
-          "name": "Bluefin tuna authorisation",
-          "when": "Required for recreational bluefin tuna fishing under the marine rules.",
-          "price": null,
+          "name": "Marine RecFishing registration & bluefin tuna authorisation",
+          "when": "EU RecFishing app registration (active in France from February 12, 2026) applies to listed marine species and zones; recreational bluefin tuna requires separate prior authorisation.",
+          "price": 0,
           "currency": "EUR"
         }
       ],
-      "saltwater": "Marine fishing follows separate rules. Registration and catch reports depend on the sea area and species, using RecFishing or the required local system.",
-      "guidedTrips": null,
+      "saltwater": "No general paid licence is required for recreational sea angling in France, and you may not sell recreational catch. Under EU Regulation 2023/2842 (effective in France from February 12, 2026 via the RecFishing app, or Catchmachine where specified in the Mediterranean), recreational sea anglers targeting designated sensitive species must register and report catches daily. Standard shore/boat tackle caps apply (up to 12 hooks total across rigged lines, with one lure counting as one hook, unless stricter local rules apply).",
+      "guidedTrips": "Fishing with a guide does not replace your freshwater carte de pêche on connected waters; each angler still needs a valid individual card (such as a Carte Journalière or Hebdomadaire) for that sector.",
       "keyRules": [
-        "Use a freshwater card valid for the actual fishing sector.",
-        "Follow local seasons and tackle rules.",
-        "Do not sell the marine recreational catch."
+        "Fine for fishing without a valid carte de pêche: up to €450 (Service Public F2117). If you hold a valid card but do not have it with you during an inspection, the fine is up to €38.",
+        "Rod limits in 2nd-category freshwater (carp, pike, zander, coarse fish): up to 4 rods per angler on standard adult, youth, weekly and daily cards (1 rod on Découverte Femme and Découverte -12 ans), max 2 hooks or 3 artificial flies per line.",
+        "Rod limits in 1st-category freshwater (trout/salmonid rivers): 1 rod on non-public (private-domain) stretches and up to 2 rods on public-domain rivers or lakes designated by the prefect; check local departmental prefectoral orders (arrêtés préfectoraux) for stricter limits.",
+        "Carry your carte de pêche (printed or digital as accepted by the federation) whenever fishing; 2027 annual cards open on cartedepeche.fr on December 16, 2026.",
+        "Bait and local rules: live bait, night carp zones, minimum sizes and closed seasons vary by département and water category — confirm the local departmental fishing guide before bringing bait or fishing.",
+        "Do not sell any recreational freshwater or marine catch."
       ],
-      "howToBuy": "For fresh water, buy a carte de pêche on cartedepeche.fr (choose an association in the department you fish; day, weekly and annual cards) or from a local association or its dealer. Recreational sea angling needs no general licence.",
+      "howToBuy": "Buy online at cartedepeche.fr (available in English, French and German) by selecting the département and AAPPMA where you plan to fish, or buy in person from a local tackle shop or association dealer. Print or save the card before fishing.",
       "sources": [
         {
-          "title": "Freshwater angling licence and fishing rights",
+          "title": "Service Public (F2117) — Freshwater angling licence, AAPPMA/CPMA, closed waters and €450 / €38 fines (verified Nov 27, 2026)",
           "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2117"
         },
         {
-          "title": "Marine recreational fishing rules 2026",
+          "title": "Service Public (F2118) — Marine recreational fishing rules, hook limits and RecFishing (2026)",
           "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2118"
         },
         {
-          "title": "Marine registration and conservation rules",
+          "title": "Ministère chargé de la Mer — Recreational sea fishing & EU RecFishing effective Feb 12, 2026",
           "url": "https://www.mer.gouv.fr/peche-de-loisir-en-mer"
         },
         {
-          "title": "cartedepeche.fr, official membership site of the approved associations",
-          "url": "https://www.cartedepeche.fr/"
+          "title": "cartedepeche.fr — Official 2026 card types, rod limits and 2027 launch date (Dec 16, 2026)",
+          "url": "https://www.cartedepeche.fr/49-cartes-de-peche.htm"
+        },
+        {
+          "title": "EHGO — Official 2026 Carte Interfédérale (€114) and Vignette EHGO (€40) across 91 départements",
+          "url": "https://ehgo.fr/cartes-de-peche/"
         }
       ],
-      "checked": "2026-11-20",
-      "checkOfficial": "Confirm the card's current price and duration, any salmon supplement, marine registration for your target species, and guide coverage.",
-      "contentModified": "2026-11-20"
+      "checked": "2026-11-29",
+      "checkOfficial": "Check cartedepeche.fr for exact single-département, weekly and daily prices (which vary by département/AAPPMA), local closed seasons, night-carp rules, and any migratory-fish supplement.",
+      "contentModified": "2026-11-29",
+      "faq": [
+        {
+          "q": "Do I need a fishing licence to fish in France?",
+          "a": "Yes, for all freshwater rivers, canals and lakes connected to the natural water network ('eaux libres'), whether you are a French resident or a tourist. Buy a carte de pêche online at cartedepeche.fr before fishing. You do not need a national carte de pêche on legally closed private ponds ('eaux closes') or for general sea angling, though landowner permission and 2026 RecFishing marine rules still apply."
+        },
+        {
+          "q": "How much is a fishing licence in France in 2026?",
+          "a": "The annual Carte Interfédérale costs €114 in 2026 and covers reciprocal AAPPMA waters across 91 départements (or add the €40 Vignette EHGO stamp to a single-département Carte Personne majeure). Holiday anglers can buy a 7-day Carte Hebdomadaire or 1-day Carte Journalière on cartedepeche.fr; exact prices for single-département, weekly, daily, women's discovery and youth cards are set by each département and AAPPMA."
+        },
+        {
+          "q": "How many rods can you fish with in France?",
+          "a": "On 2nd-category waters (carp, pike, zander and coarse fish), adult, youth, weekly and daily cards allow up to 4 rods with at most 2 hooks or 3 artificial flies per line. On 1st-category trout waters, you are limited to 1 rod on private-domain rivers (up to 2 rods on public-domain rivers or lakes named by the prefect). Carte Découverte Femme and Carte Découverte -12 ans are limited to 1 rod everywhere."
+        },
+        {
+          "q": "What is the fine for fishing without a licence in France?",
+          "a": "Under Service Public (F2117), fishing in French freshwater without a valid carte de pêche carries a fine of up to €450. If you have a valid carte de pêche but cannot present it during a bailiff or police check, the fine is up to €38."
+        },
+        {
+          "q": "What do AAPPMA and CPMA mean on a French fishing licence?",
+          "a": "An AAPPMA (Association Agréée de Pêche et de Protection du Milieu Aquatique) is the approved local angling association you join when you buy a carte de pêche. CPMA (Cotisation Pêche et Milieu Aquatique) is the national aquatic-environment fee managed by the Fédération Nationale de la Pêche that is bundled into every freshwater card."
+        },
+        {
+          "q": "Do I need a carte de pêche for private carp lakes in France?",
+          "a": "Not if the lake is legally classified as 'eaux closes' — completely enclosed with no natural stream connection allowing fish to move in or out. On closed commercial carp lakes, you pay only the venue owner's fee and follow venue rules. If the lake connects to a stream or river, it is 'eaux libres' and requires a valid carte de pêche."
+        },
+        {
+          "q": "Do I need a licence for sea fishing in France in 2026?",
+          "a": "No paid sea-fishing licence is required for recreational shore or boat angling in France. However, from February 12, 2026, EU RecFishing registration and daily catch reporting apply when targeting designated sensitive species or fishing in regulated Mediterranean zones (plus prior authorisation for bluefin tuna). Standard marine tackle limits allow up to 12 hooks across rigged lines."
+        },
+        {
+          "q": "Can I take my own fishing bait to France?",
+          "a": "Artificial lures and standard dry baits are generally straightforward to bring for personal use, but live fish bait and species rules are controlled at the département level (for example, non-native or invasive species cannot be used as live bait, and animal-origin products entering the EU from non-EU countries such as the UK face customs restrictions). Always check the departmental fishing regulations and current EU customs rules before travelling with natural or live bait."
+        }
+      ]
     },
     {
       "id": "de-germany",
