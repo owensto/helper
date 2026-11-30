@@ -25,7 +25,7 @@ GROUPS = {
 
 
 def render():
-    out = '<div class="ice-packing"><p>For each item, choose Pack, Operator confirmed, Not needed, or Ask first. Choices stay in this browser and clear on reload. Use Print packing list to save a PDF or paper copy before you pack.</p><label>Trip format<select id="packing-format"><option value="overnight">Multi-day lodge or remote float</option><option value="day">Single-day charter or bank trip</option></select></label>'
+    out = '<div class="ice-packing"><p>For each item, choose Pack, Operator confirmed, Not needed, or Ask first. Choices stay in this browser until you reset them. Use Print packing list to save a PDF or paper copy.</p><label>Trip format<select id="packing-format"><option value="overnight">Multi-day lodge or remote float</option><option value="day">Single-day charter or bank trip</option></select></label>'
     for group, items in GROUPS.items():
         out += '<fieldset' + (' data-overnight' if group == 'Multi-day lodge, float, or fish-box extras' else '') + '><legend>' + escape(group) + '</legend>'
         for name, note in items:

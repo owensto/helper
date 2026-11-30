@@ -9,7 +9,17 @@
     const count = value => choices.filter(x => x.value === value).length;
     root.querySelector('#packing-progress').textContent = `${count('pack')} to pack · ${count('supplied')} confirmed by operator · ${count('skip')} not needed · ${count('ask')} still to decide. This is a packing plan, not a safety or access check.`;
   }
-  root.addEventListener('change', update);
+  // Choices are kept in this browser for this page until the visitor resets them.
+  const KEY = 'castward.packing:' + location.pathname, selects = () => [...root.querySelectorAll('fieldset select')];
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify({format: format.value, items: Object.fromEntries(selects().map(x => [x.getAttribute('aria-label'), x.value]))})); } catch {} };
+  try {
+    const saved = JSON.parse(localStorage.getItem(KEY) || 'null');
+    if (saved && saved.items) {
+      if ([...format.options].some(o => o.value === saved.format)) format.value = saved.format;
+      selects().forEach(x => { const v = saved.items[x.getAttribute('aria-label')]; if ([...x.options].some(o => o.value === v)) x.value = v; });
+    }
+  } catch {}
+  root.addEventListener('change', () => { update(); save(); });
   function finishPrint() {
     document.body.classList.remove('packing-print-mode');
     document.querySelectorAll('.packing-print-path').forEach(x => x.classList.remove('packing-print-path'));
@@ -30,6 +40,7 @@
   });
   root.querySelector('#packing-reset').addEventListener('click', () => {
     root.querySelectorAll('fieldset select').forEach(x => { x.value = 'ask'; });
+    try { localStorage.removeItem(KEY); } catch {}
     update();
   });
   update();

@@ -1,6 +1,7 @@
 """Forecast pages and lightweight trip entry points share the atlas location contract."""
 import hashlib
 import json
+import math
 from html import escape as E
 from urllib.parse import urlencode
 
@@ -65,6 +66,8 @@ def install(pages, root, add, trips, data):
             pages['/tools/tides/']['atlasAssets'] += '<script src="'+asset(root, 'tide-tool-link.js')+'" defer></script>'
         pages['/tools/'+tool+'/']['modified'] = '2026-11-30'
 
+    from tide_stations import STATES, slug, tidy
+    TIDE_ST = [[tidy(s['name']) + ', ' + s['state'], '/tides/' + slug(STATES[s['state']]) + '/' + slug(tidy(s['name'])) + '/', s['lat'], s['lon']] for s in json.loads((root/'src/tide-stations.json').read_text())['stations']]
     locations = json.loads((root/'src/atlas-locations.json').read_text())['locations']
     profiles = [(t['id'], t.get('canonicalPath', '/trips/'+t['id']+'/'), t.get('water') in ('Saltwater', 'Brackish')) for t in trips]
     profiles += [(d['id'], '/destinations/'+d['id']+'/', d['id'] in ('yakutat', 'florida-keys')) for d in data['destinations'] if not d.get('tripProfile')]
@@ -77,7 +80,11 @@ def install(pages, root, add, trips, data):
             continue
         name = loc.get('label', key)
         query = E(urlencode({'lat': lat, 'lon': lon, 'name': name}), quote=True)
-        card = f'''<section class="wrap conditions-card" data-conditions-card data-lat="{lat}" data-lon="{lon}" data-salt="{str(salt).lower()}" data-name="{E(name, quote=True)}"><span class="eyebrow">BEFORE YOU GO</span><h2>Conditions</h2><p>{E(name)} · Forecast location near this trip</p><div data-card-weather><p>Scroll to this card to load today’s forecast.</p></div>{'<div data-card-tides></div>' if salt else ''}<div class="conditions-controls"><a href="/tools/weather/?{query}">Full weather forecast ↗</a><a href="/tools/tides/?{query}">Tides ↗</a></div><p class="conditions-safety">{SAFETY}</p></section>'''
+        near = min(TIDE_ST, key=lambda s: (s[2] - lat) ** 2 + ((s[3] - lon) * math.cos(math.radians(lat))) ** 2) if salt and TIDE_ST else None
+        close = near and math.hypot(near[2] - lat, (near[3] - lon) * math.cos(math.radians(lat))) * 111 <= 40
+        tide_href = near[1] if close else '/tools/tides/?' + query
+        tide_label = E(near[0]) + ' tide chart' if close else 'Tides'
+        card = f'''<section class="wrap conditions-card" data-conditions-card data-lat="{lat}" data-lon="{lon}" data-salt="{str(salt).lower()}" data-name="{E(name, quote=True)}"><span class="eyebrow">BEFORE YOU GO</span><h2>Conditions</h2><p>{E(name)} · Forecast location near this trip</p><div data-card-weather><p>Scroll to this card to load today’s forecast.</p></div>{'<div data-card-tides></div>' if salt else ''}<div class="conditions-controls"><a href="/tools/weather/?{query}">Full weather forecast ↗</a><a href="{tide_href}">{tide_label} ↗</a></div><p class="conditions-safety">{SAFETY}</p></section>'''
         # Place the small card after the page introduction, before the long guide.
         marker = '<div class="guide-layout'
         offset = pages[path]['body'].find(marker)
