@@ -27,7 +27,47 @@
     return '<svg viewBox="-12 -12 24 24" width="' + size + '" height="' + size + '" aria-hidden="true"><circle r="10" fill="#28483c"/><path d="' + lit + '" fill="#f1e7c4"' + (waxing ? '' : ' transform="scale(-1 1)"') + '/><circle r="10" fill="none" stroke="#193e32" stroke-width=".6"/></svg>';
   }
   const name = f => f === null ? '' : f < 0.25 ? 'Waxing crescent' : f < 0.5 ? 'Waxing gibbous' : f < 0.75 ? 'Waning gibbous' : 'Waning crescent';
+  // Sunrise and sunset from the standard solar position formula (date + latitude + longitude). Accuracy: a few minutes.
+  function sun(date, lat, lon) {
+    const r = Math.PI / 180, n = Date.UTC(date.getFullYear(), date.getMonth(), date.getDate(), 12) / 86400000 + 2440587.5 - 2451545, J = n - lon / 360;
+    const M = (357.5291 + 0.98560028 * J) % 360, C = 1.9148 * Math.sin(M * r) + 0.02 * Math.sin(2 * M * r) + 0.0003 * Math.sin(3 * M * r), L = (M + C + 180 + 102.9372) % 360;
+    const T = 2451545 + J + 0.0053 * Math.sin(M * r) - 0.0069 * Math.sin(2 * L * r), dec = Math.asin(Math.sin(L * r) * Math.sin(23.44 * r));
+    const c = (Math.sin(-0.833 * r) - Math.sin(lat * r) * Math.sin(dec)) / (Math.cos(lat * r) * Math.cos(dec));
+    if (c > 1 || c < -1) return null;
+    const w = Math.acos(c) / r / 360, ms = j => new Date((j - 2440587.5) * 86400000);
+    return [ms(T - w), ms(T + w)];
+  }
+  let place = null;
+  try { const p = JSON.parse(localStorage.getItem('castward.calendar-place') || 'null'); if (p && Number.isFinite(p.lat) && Number.isFinite(p.lon) && typeof p.name === 'string') place = p; } catch {}
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+  function sunHTML(date) {
+    if (!place) return '';
+    const s = sun(date, place.lat, place.lon);
+    if (!s) return '<p><strong>' + esc(place.name) + ':</strong> the sun does not rise or does not set on this date.</p>';
+    let fmt; try { fmt = new Intl.DateTimeFormat([], {hour: 'numeric', minute: '2-digit', timeZone: place.tz || undefined}); } catch { fmt = new Intl.DateTimeFormat([], {hour: 'numeric', minute: '2-digit'}); }
+    const mins = Math.round((s[1] - s[0]) / 60000);
+    return '<p><strong>' + esc(place.name) + '</strong></p><div class="cal-sun"><div><small>Sunrise</small><strong>' + fmt.format(s[0]) + '</strong></div><div><small>Sunset</small><strong>' + fmt.format(s[1]) + '</strong></div></div><p class="small">Day length ' + Math.floor(mins / 60) + ' h ' + (mins % 60) + ' min. Calculated for this place, correct to a few minutes' + (place.tz ? ', local time there' : ', your device time') + '.</p>';
+  }
+  let shown = null;
+  const form = root.querySelector('[data-cal-place]'), results = root.querySelector('[data-cal-results]'), pstatus = root.querySelector('[data-cal-place-status]');
+  function setPlace(p) { place = p; try { localStorage.setItem('castward.calendar-place', JSON.stringify(p)); } catch {} results.replaceChildren(); pstatus.textContent = 'Sunrise and sunset show for ' + p.name + '.'; if (shown) show(shown); }
+  if (place) pstatus.textContent = 'Sunrise and sunset show for ' + place.name + '.';
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const q = form.querySelector('input').value.trim();
+    if (q.length < 2) return;
+    pstatus.textContent = 'Searching…';
+    try {
+      const res = await fetch('https://geocoding-api.open-meteo.com/v1/search?' + new URLSearchParams({name: q, count: 5, language: 'en', format: 'json'}));
+      const list = ((await res.json()).results || []).map(p => ({lat: p.latitude, lon: p.longitude, tz: p.timezone, name: [p.name, p.admin1, p.country].filter(Boolean).join(', ')}));
+      if (!list.length) { pstatus.textContent = 'No place found. Try a town name.'; return; }
+      if (list.length === 1) { setPlace(list[0]); return; }
+      pstatus.textContent = 'Choose a place:';
+      results.replaceChildren(...list.map(p => { const b = document.createElement('button'); b.type = 'button'; b.textContent = p.name; b.addEventListener('click', () => setPlace(p)); return b; }));
+    } catch { pstatus.textContent = 'The search could not load. Try again.'; }
+  });
   function show(date) {
+    shown = date;
     picked = key(date);
     grid.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.key === picked)));
     const noon = new Date(date.getFullYear(), date.getMonth(), date.getDate(), 12), f = cycle(noon), exact = byDay.get(picked);
@@ -35,6 +75,7 @@
     panel.innerHTML = moon(f, 96) + '<h3>' + date.toLocaleDateString([], {weekday: 'long', month: 'long', day: 'numeric'}) + '</h3>'
       + (f === null ? '<p>No moon data for this date.</p>' : '<p><strong>' + (exact ? LABEL[exact.phase] + ' at ' + time(exact.at) : name(f)) + '</strong> · about ' + Math.round((1 - Math.cos(2 * Math.PI * f)) / 2 * 100) + '% lit at noon (estimate)</p>')
       + (exact ? '<p>' + (exact.phase === 'new' || exact.phase === 'full' ? 'Spring tides: the tidal range is slightly larger near this date.' : 'Neap tides: the tidal range is moderate near this date.') + '</p>' : next ? '<p>Next: ' + LABEL[next.phase] + ' on ' + next.at.toLocaleDateString([], {weekday: 'long', month: 'long', day: 'numeric'}) + '.</p>' : '')
+      + sunHTML(date)
       + '<a class="btn" href="/tides/">Tide charts</a><a class="btn" href="/tools/weather/">Weather</a>';
   }
   function draw() {
