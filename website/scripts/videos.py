@@ -64,9 +64,11 @@ def install(pages, root, origin, add):
 
 def install_shorts(pages, root):
     # Published Shorts link back to their matching pages; home-targeted Shorts live on /videos/ to keep / short and fast.
+    # Multiple Shorts on any interior page are grouped into one compact collapsible section instead of stacked full sections.
     hub_ids = {v['id'] for v in json.loads((root/'src/shorts-hub.json').read_text())}
     moved_home_shorts = []
     seen_moved = set()
+    by_page = {}
     for short in json.loads((root/'src/shorts.json').read_text()):
         path=urlsplit(short['page_url']).path
         if path not in pages:raise ValueError('Missing Short guide: '+path)
@@ -77,14 +79,22 @@ def install_shorts(pages, root):
             continue
         if short.get('updated'):
             pages[path]['modified'] = max(pages[path].get('modified', ''), short['updated'])
-        video_id=E(short['id'],quote=True)
-        video_open = '<details><summary>Play this fishing story</summary>' if short.get('collapsed') else ''
-        video_close = '</details>' if short.get('collapsed') else ''
-        pages[path]['body']+=f'''<section class="wrap section" data-seo-skip aria-label="Watch"><h2>{E(short['title'])}</h2>{video_open}<p>An animated fishing story from Castward.</p><iframe width="315" height="560" style="max-width:100%;border:0" loading="lazy" src="https://www.youtube-nocookie.com/embed/{video_id}" title="{E(short['title'],quote=True)}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><p><a href="https://www.youtube.com/shorts/{video_id}">Watch this Short on YouTube</a></p>{video_close}</section>'''
+        by_page.setdefault(path, []).append(short)
+    for path, rows in by_page.items():
+        if len(rows) == 1 and not rows[0].get('collapsed'):
+            s = rows[0]
+            vid = E(s['id'], quote=True)
+            pages[path]['body'] += f'''<section class="wrap section page-shorts" data-seo-skip aria-label="Watch"><div class="section-head"><div><span class="eyebrow">CASTWARD SHORT</span><h2>{E(s['title'])}</h2></div><a class="link" href="/videos/">All Shorts ↗</a></div><details class="page-short-item"><summary>Watch this fishing story</summary><div class="page-short-body"><iframe width="315" height="560" style="max-width:100%;border:0" loading="lazy" src="https://www.youtube-nocookie.com/embed/{vid}" title="{E(s['title'],quote=True)}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><p><a class="link" href="https://www.youtube.com/shorts/{vid}" rel="noopener">Watch on YouTube ↗</a></p></div></details></section>'''
+        else:
+            items = []
+            for s in rows:
+                vid = E(s['id'], quote=True)
+                items.append(f'''<details class="page-short-item"><summary>{E(s['title'])}</summary><div class="page-short-body"><iframe width="315" height="560" style="max-width:100%;border:0" loading="lazy" src="https://www.youtube-nocookie.com/embed/{vid}" title="{E(s['title'],quote=True)}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><p><a class="link" href="https://www.youtube.com/shorts/{vid}" rel="noopener">Watch on YouTube ↗</a></p></div></details>''')
+            pages[path]['body'] += f'''<section class="wrap section page-shorts" data-seo-skip aria-label="Watch"><div class="section-head"><div><span class="eyebrow">CASTWARD SHORTS ({len(rows)})</span><h2>Watch related fishing stories</h2></div><a class="link" href="/videos/">All Shorts ↗</a></div><div class="page-shorts-grid">{''.join(items)}</div></section>'''
     if moved_home_shorts and '/videos/' in pages:
         items = []
         for s in moved_home_shorts:
             vid = E(s['id'], quote=True)
             title = E(s['title'])
-            items.append(f'''<details class="short-archive-item"><summary>{title}</summary><div class="short-archive-body"><iframe width="315" height="560" style="max-width:100%;border:0" loading="lazy" src="https://www.youtube-nocookie.com/embed/{vid}" title="{E(s['title'],quote=True)}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><p><a class="link" href="https://www.youtube.com/shorts/{vid}" rel="noopener">Watch on YouTube ↗</a></p></div></details>''')
-        pages['/videos/']['body'] += '<section class="wrap section shorts-archive" id="more-shorts" data-seo-skip aria-label="More Castward Shorts"><div class="section-head"><div><span class="eyebrow">MORE SHORTS</span><h2>More Castward Shorts</h2><p>Quick animated fishing stories from the Castward channel.</p></div><a class="link" href="https://www.youtube.com/@castwardapp" rel="noopener">YouTube channel ↗</a></div><div class="short-archive-list">' + ''.join(items) + '</div></section>'
+            items.append(f'''<details class="page-short-item"><summary>{title}</summary><div class="page-short-body"><iframe width="315" height="560" style="max-width:100%;border:0" loading="lazy" src="https://www.youtube-nocookie.com/embed/{vid}" title="{E(s['title'],quote=True)}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><p><a class="link" href="https://www.youtube.com/shorts/{vid}" rel="noopener">Watch on YouTube ↗</a></p></div></details>''')
+        pages['/videos/']['body'] += '<section class="wrap section shorts-archive" id="more-shorts" data-seo-skip aria-label="More Castward Shorts"><div class="section-head"><div><span class="eyebrow">MORE SHORTS</span><h2>More Castward Shorts</h2><p>Quick animated fishing stories from the Castward channel.</p></div><a class="link" href="https://www.youtube.com/@castwardapp" rel="noopener">YouTube channel ↗</a></div><div class="page-shorts-grid">' + ''.join(items) + '</div></section>'
