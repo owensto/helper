@@ -604,14 +604,15 @@ def install(pages, root, add, trips):
         groups.setdefault(r['country'], []).append(r)
     hub = json.loads((root / 'src/license-hub.json').read_text())
     body = STYLE + f'<div class="wrap lic-page lic2 lic-hub"><header><span class="eyebrow">FISHING LICENSES</span><h1>Fishing license and licence prices by state and country</h1><p class="lic-answer">Buy a fishing licence for the place and water you plan to fish. Your age, residency and trip length determine which option fits. Use the official links below to check exemptions, compare resident prices and find visitor permits. Check extra stamps and access permits before you leave for your trip.</p><p class="small">Updated {nice_date(hub["updated"])} · By <a href="/about/">Castward</a></p></header>'
+    body += '<p class="lic-jump"><a class="btn" href="#lic-find">Find your state or country ↓</a></p>'
     body += '<section><h2>How much is a fishing licence in these 15 places?</h2><div class="guide-table lic-table" role="region" tabindex="0" aria-label="Resident fishing licence prices"><table><thead><tr><th scope="col">Place</th><th scope="col">Resident adult price</th><th scope="col">What it covers</th><th scope="col">Official source and purchase</th></tr></thead><tbody>'
     for row in hub['rows']:
         r = by_id[row['id']]
-        body += f'<tr><th scope="row"><a href="{page_path(r)}">{E(r["name"])}</a></th><td>{E(row["price"])}</td><td>{E(row["scope"])}</td><td>{link(row["source"], "Source")} · {link(r["buyUrl"], "Official purchase")}<br><small>Checked {nice_date(row["checked"])}</small></td></tr>'
+        body += f'<tr><th scope="row"><a href="{page_path(r)}">{E(r["name"])}</a></th><td>{E(row["price"])}</td><td>{E(row["scope"])}</td><td><span class="lic-links">{link(row["source"], "Source")}{link(r["buyUrl"], "Buy")}</span><small>Checked {nice_date(row["checked"])}</small></td></tr>'
     body += '</tbody></table></div><p class="lic-note">Each row names its water type and term. These are not interchangeable licences. Visitor prices, stamps, access permits and purchase fees can differ. Open the place page before you buy.</p></section>'
     body += f'<p><a class="link" href="{COMPARE}">Trip to another state? Compare non-resident prices for all 50 states</a></p>'
     body += f'<p><a class="link" href="{FREEDAYS}">Free fishing days 2027 by state: dates, rules and visitor access</a></p>'
-    body += '<label class="lic-search"><span>Where will you fish?</span><input type="search" placeholder="Try “Alaska”, “Norway” or “Queensland”" data-lic-filter></label><div>'
+    body += '<label class="lic-search" id="lic-find"><span>Where will you fish?</span><input type="search" placeholder="Try “Alaska”, “Norway” or “Queensland”" data-lic-filter></label><div>'
     order = ['United States', 'Canada', 'Mexico'] + sorted(c for c in groups if c not in ('United States', 'Canada', 'Mexico'))
     solo = [c for c in order if len(groups[c]) == 1]
     blocks = [(c, groups[c]) for c in order if len(groups[c]) > 1] + ([('Other countries', [groups[c][0] for c in solo])] if solo else [])

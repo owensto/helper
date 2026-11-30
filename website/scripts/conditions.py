@@ -58,6 +58,11 @@ def install(pages, root, add, trips, data):
 <noscript><p>These tools need JavaScript to fetch current forecasts.</p></noscript>{EXTRA[tool]}</section>'''
         add('/tools/'+tool+'/', *META[tool], body, 'tool')
         pages['/tools/'+tool+'/']['atlasAssets'] = '<script src="'+asset(root, 'conditions.js')+'" defer></script>'
+        if tool == 'tides':
+            from tide_stations import STATES, slug, tidy
+            st = [[tidy(s['name']) + ', ' + s['state'], '/tides/' + slug(STATES[s['state']]) + '/' + slug(tidy(s['name'])) + '/', s['lat'], s['lon']] for s in json.loads((root/'src/tide-stations.json').read_text())['stations']]
+            pages['/tools/tides/']['body'] += '<script type="application/json" data-tool-stations>' + json.dumps(st, separators=(',', ':')).replace('</', '<\\/') + '</script>'
+            pages['/tools/tides/']['atlasAssets'] += '<script src="'+asset(root, 'tide-tool-link.js')+'" defer></script>'
         pages['/tools/'+tool+'/']['modified'] = '2026-11-30'
 
     locations = json.loads((root/'src/atlas-locations.json').read_text())['locations']

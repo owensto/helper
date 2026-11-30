@@ -71,7 +71,18 @@ def source_link(sid, label=None):
 def evidence_block(evidence,technique=None):
     out='<section class="evidence-panel"><span class="eyebrow">WHAT THE RESEARCH ESTABLISHES</span>'
     if not evidence: out+='<p>No local fishery claims have been source-checked for this preparation brief. Its access, methods and target list are research candidates, not confirmed recommendations.</p>'
+    tail=' is documented in the linked fishery source. Check its named water or departure area.'
+    same={}
+    for e in evidence:
+        if e['claim'].endswith(tail):same.setdefault(e['source'],[]).append(e['claim'][:-len(tail)])
+    done=set()
     for n,e in enumerate(evidence,1):
+        names=same.get(e['source'],[])
+        if e['claim'].endswith(tail) and len(names)>1:
+            if e['source'] in done:continue
+            done.add(e['source'])
+            out+=f'<div class="evidence-item"><p>{E(", ".join(names[:-1])+" and "+names[-1])} are documented in the linked fishery source. Check the named water or departure area for each.</p>{source_link(e["source"])}</div>'
+            continue
         out+=f'<div class="evidence-item"><p>{E(e["claim"])}</p>{source_link(e["source"])}</div>'
     if technique:out+=f'<div class="evidence-item"><p>{E(technique["text"])}</p>{source_link(technique["source"])}</div>'
     return out+'</section>'

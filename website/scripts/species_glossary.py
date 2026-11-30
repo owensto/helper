@@ -113,7 +113,7 @@ def install(pages, root, add, trips, data):
     body = heading('Species', 'Find your fish.', 'Common names, local words and the waters that connect them.')
     body += '<p class="wrap">Compare ' + link('/species/common-carp/', 'common carp size and identification') + ', then start with ' + link('/species/coarse-fish/', 'coarse fishing species and methods') + ' or compare ' + link('/species/milkfish/', 'milkfish habitat and identification') + '. Check regional names with ' + link('/species/gray-rockfish/', 'kuromenuke, the gray rockfish') + ' and ' + link('/species/turbot/', 'turbot and Greenland halibut') + '.</p>'
     body += '<section class="wrap field-reference"><div class="field-filter"><label for="species-search">Search fish or local names<input id="species-search" type="search" placeholder="Try rockfish, barra, carp or specks" autocomplete="off"></label></div><p id="species-count" role="status" aria-live="polite">' + str(species_count) + ' species and ' + str(len(species) - species_count) + ' broader fish groups</p><div class="field-species-grid">'
-    for s in species:
+    for s in sorted(species, key=lambda s: (-len(matched[s['id']]), s['name'])):  # fish with trip guides first
         aliases = list(dict.fromkeys(a['name'] for a in s['localNames'] if a.get('language') == 'English'))
         search = ' '.join([s['name'], s['scientificName'] or '', *aliases, *s['regions']])
         body += '<article class="field-fish-card" data-species-card data-search="' + E(search, quote=True) + '"><span class="eyebrow">' + E(s['taxonType']) + '</span><h2>' + link(species_url(s['id']), s['name']) + '</h2>'

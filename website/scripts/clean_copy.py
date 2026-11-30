@@ -62,6 +62,7 @@ REPLACE = [
     ('CONFIRM FIRST', 'CHECK FIRST'),
     ('CONSIDER AFTER CHECKING', 'RECOMMENDED'),
     (' is documented in the linked fishery source.', ' is recorded in the fishery source.'),
+    (' are documented in the linked fishery source.', ' are recorded in the fishery source.'),
     ('alt="AI illustration: ', 'alt="'),
     ('alt="AI illustration of ', 'alt="'),
     ('alt="Illustration: ', 'alt="'),
