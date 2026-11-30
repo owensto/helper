@@ -19,10 +19,14 @@ def slug(text):
 
 def tidy(name):
     """NOAA writes some station names in capitals. Keep abbreviations such as USCG."""
-    if name != name.upper():
-        return name
-    words = [w if w in ('USCG', 'NOAA', 'USS', 'ICWW') else w.capitalize() for w in name.split(' ')]
-    return ' '.join(w.lower() if w in SMALL and i else w for i, w in enumerate(words))
+    keep = ('USCG', 'NOAA', 'USS', 'ICWW')
+    def word(w, i):
+        core = w.strip('(),')
+        if core in keep or core != core.upper() or len(core) < 2:
+            return w
+        fixed = core.capitalize()
+        return w.replace(core, fixed.lower() if fixed in SMALL and i else fixed)
+    return ' '.join(word(w, i) for i, w in enumerate(name.split(' ')))
 
 
 def km(a, b):

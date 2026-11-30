@@ -19,7 +19,7 @@ def install(pages, root):
             '<p class="conditions-safety">Tide and weather data are forecasts. Check official marine forecasts before you go.</p></div>'
             '<script type="application/json" data-home-stations>' + json.dumps(stations, separators=(',', ':')).replace('</', '<\\/') + '</script></section>')
     body = pages['/']['body']
-    for marker in ('<section class="wrap section shorts-strip"', '<section class="outdoor-intro'):
+    for marker in ('<section class="section home-tools"', '<section class="wrap section shorts-strip"', '<section class="outdoor-intro'):
         at = body.find(marker)
         if at >= 0:
             pages['/']['body'] = body[:at] + card + body[at:]

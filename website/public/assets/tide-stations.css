@@ -11,3 +11,5 @@
 @media(prefers-reduced-motion:reduce){.tide-gauge .wave,.tide-line,.tide-area{animation:none;stroke-dashoffset:0;opacity:1}}
 @media(max-width:700px){.tide-gauge{border-radius:16px;width:100%}.tide-controls label{width:100%}.seg button{padding:9px 13px}}
 @media print{.tide-controls,.tide-readout,.tide-filter,.tide-live{display:none!important}}
+
+.tide-hero .tide-next,.tide-hero .tide-lead,.tide-hero .tide-find p{color:#fff9e9}.tide-chip.past{opacity:1;background:#e3e8dc}.tide-chip.past small::after{content:" · past"}.tide-card-now{font-weight:600;color:#1f6b62}

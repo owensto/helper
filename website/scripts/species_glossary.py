@@ -119,7 +119,7 @@ def install(pages, root, add, trips, data):
         body += '<article class="field-fish-card" data-species-card data-search="' + E(search, quote=True) + '"><span class="eyebrow">' + E(s['taxonType']) + '</span><h2>' + link(species_url(s['id']), s['name']) + '</h2>'
         if s['scientificName']:
             body += '<p class="field-scientific"><i>' + E(s['scientificName']) + '</i></p>'
-        body += '<p>' + E(' · '.join(aliases[:3])) + '</p><span class="small">' + str(len(matched[s['id']])) + ' linked destination' + ('s' if len(matched[s['id']]) != 1 else '') + '</span></article>'
+        body += '<p>' + E(' · '.join(aliases[:3])) + '</p>' + ('<span class="small">' + str(len(matched[s['id']])) + ' linked destination' + ('s' if len(matched[s['id']]) != 1 else '') + '</span>' if matched[s['id']] else '') + '</article>'
     body += '</div><p id="species-empty" hidden>No species found. Try a common name or a scientific name.</p><button class="btn outline" id="species-more" type="button" hidden>Show more species</button><p class="field-note">Country records describe occurrence. Trip links use separate destination evidence. ' + link('/glossary/', 'Read the fishing glossary') + '</p></section>' + assets
     add('/species/', 'World fish species and local names | Castward', 'Explore ' + str(species_count) + ' fish species, regional names, sourced fishing destinations and agency rules.', body, 'species')
 
@@ -157,7 +157,7 @@ def install(pages, root, add, trips, data):
             body += '<section><h2>' + E(answer['question']) + '</h2><div class="field-table-scroll" role="region" tabindex="0" aria-label="Species key facts"><table><thead><tr><th scope="col">Key fact</th><th scope="col">Detail</th></tr></thead><tbody>'
             body += ''.join('<tr><th scope="row">' + E(k) + '</th><td>' + E(v) + '</td></tr>' for k, v in answer['facts']) + '</tbody></table></div></section>'
             for section in answer.get('sections', []):
-                body += '<section><h2>' + E(section['question']) + '</h2><p>' + E(section['answer']) + '</p><p>' + link(section['source'], 'Read the source') + '</p></section>'
+                body += '<section><h2>' + E(section['question']) + '</h2><p>' + E(section['answer']) + ' <span class="small">(' + link(section['source'], 'Source') + ')</span></p></section>'
             body += '<section><h2>What should you know about ' + E(s['name'].lower()) + '?</h2>' + ''.join('<details><summary>' + E(q) + '</summary><p>' + E(a) + '</p></details>' for q, a in answer['faq']) + '</section>'
             body += '<details><summary>Sources (' + str(len(answer['sources'])) + ')</summary><ul>' + ''.join('<li>' + link(u, label) + '</li>' for label, u in answer['sources']) + '</ul><p class="small">Checked November 2026</p></details></div>'
             schema = {'@context': 'https://schema.org', '@graph': [

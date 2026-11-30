@@ -31,13 +31,21 @@
     root.querySelector('[data-home-tides]').href = '/tools/tides/?' + query;
     const chart = root.querySelector('[data-home-chart]'), near = nearest(place);
     chart.hidden = !near;
-    if (near) chart.innerHTML = '<a href="' + near.path + '">45-day tide chart: ' + near.name.replace(/[<>&]/g, '') + '</a> · ' + Math.round(near.mi) + ' mi away';
+    if (near) chart.innerHTML = '<a class="btn" href="' + near.path + '">45-day tide chart: ' + near.name.replace(/[<>&]/g, '') + '</a> · ' + Math.round(near.mi) + ' mi away';
     if (remember) save(place);
     const tides = card.querySelector('[data-card-tides]');
     try {
       await conditions();
       await window.CastwardConditions.loadCard(card);
       if (/unavailable/i.test(tides.textContent)) tides.textContent = 'No tide data for this place. Tides apply on the coast.';
+      else {  // turn "Next high: <when> (<height>) · Next low: …" into two cards
+        const line = tides.querySelector('p'), parts = line ? line.textContent.split(' · ').map(s => s.match(/^Next (high|low): (.+) \((.+)\)$/)) : [];
+        if (parts.length === 2 && parts.every(Boolean)) {
+          const box = document.createElement('div'); box.className = 'home-tide-chips';
+          for (const m of parts) { const d = document.createElement('div'); d.className = 'home-tide-chip home-tide-' + m[1]; const s = document.createElement('small'); s.textContent = 'Next ' + m[1] + ' tide'; const b = document.createElement('strong'); b.textContent = m[2]; const h = document.createElement('span'); h.textContent = m[3]; d.append(s, b, h); box.append(d); }
+          line.replaceWith(box);
+        }
+      }
     } catch { card.querySelector('[data-card-weather]').textContent = 'The forecast could not load. Use the full tool links below.'; }
   }
   root.querySelectorAll('[data-home-chips] button').forEach(b => b.addEventListener('click', () => show({lat: Number(b.dataset.lat), lon: Number(b.dataset.lon), name: b.dataset.name})));
