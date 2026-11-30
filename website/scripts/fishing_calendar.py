@@ -48,6 +48,7 @@ def install(pages, root, add):
         ('What is a neap tide?', 'A neap tide is a period of moderate tides. NOAA places it seven days after a spring tide, when the sun and moon are at right angles to each other. The first quarter and last quarter dates in the calendar mark these periods.'),
         ('Do lakes have tides?', 'Large lakes have very small tides. NOAA reports that the Great Lakes spring tide is less than five centimeters and that the lakes are considered non-tidal. Water levels there change primarily because of meteorological effects. Use the weather forecast for a lake trip.'),
         ('Is high tide when the moon is overhead?', 'No. NOAA states that high tides do not coincide with the location of the moon. The shape of the coast and the sea floor changes the time of the tide at each place. Use a tide table for the nearest station.'),
+        ('Does the calendar show sunrise and sunset?', 'Yes. Add your town in the month view. The day panel then shows sunrise, sunset and the day length for that place. The page calculates these times from the date and the position with a standard solar formula. They are correct to a few minutes and do not include hills or buildings on the horizon.'),
         ('What time zone does the calendar use?', 'The tables use Universal Time, as the NASA source does. The month view converts each moon phase to the time zone of your device. A phase close to midnight can fall on a different local date.'),
     ]
     body = '''<div class="tide-page"><section class="tide-hero"><div class="wrap"><span class="eyebrow">CASTWARD / FIELD TOOLS</span><h1>Fishing calendar 2026 and 2027</h1>
@@ -55,7 +56,8 @@ def install(pages, root, add):
 <p class="tide-next" data-cal-next role="status"></p></div></section><section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Calendar sections"><a href="#month-view">Month view</a> · <a href="#moon-2026">2026 dates</a> · <a href="#moon-2027">2027 dates</a> · <a href="#tide-strength">Moon and tide</a> · <a href="#trip-plan">Plan a trip</a> · <a href="#calendar-questions">Questions</a></nav>
 <section id="month-view" class="cal-tool" data-fishing-calendar><h2>Month view in your time zone</h2>
-<p class="small">Select a day to see its moon and the links for that day. Times are in the time zone of your device.</p>
+<p class="small">Select a day to see its moon and the links for that day. Moon times are in the time zone of your device.</p>
+<form class="cal-place" data-cal-place><label for="cal-place-input">Add your place for sunrise and sunset</label><div><input id="cal-place-input" type="search" minlength="2" maxlength="100" placeholder="Town or coast" autocomplete="off"><button class="btn" type="submit">Set place</button></div><div class="cal-place-results" data-cal-results></div><p class="small" data-cal-place-status role="status"></p></form>
 <div class="cal-controls"><button type="button" class="btn" data-cal-prev>← Previous</button><strong data-cal-title></strong><span><button type="button" class="btn btn-ghost" data-cal-today>Today</button> <button type="button" class="btn" data-cal-next-month>Next →</button></span></div>
 <div class="cal-layout"><div class="cal-grid" data-cal-grid></div><aside class="cal-day" data-cal-day aria-live="polite"></aside></div>
 <p class="small"><span class="cal-key cal-spring"></span> Spring tide period starts (new or full moon) · <span class="cal-key cal-neap"></span> Neap tide period (quarter moon) · <span class="cal-key cal-today"></span> Today</p>
