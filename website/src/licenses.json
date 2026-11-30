@@ -13399,12 +13399,15 @@
         "url": "https://www.fishandgame.org.nz/freshwater-fishing-in-new-zealand/fishing-licences-and-regulations/general-fishing-licence-info/"
       },
       "buyUrl": "https://fishandgame.eslltd.co.nz/",
-      "summary": "Everyone who fishes for sports fish needs a licence, including children and visitors. Overseas visitors need a non-resident licence; Fish & Game licences do not cover Taupo.",
+      "summary": "Overseas visitors fishing New Zealand freshwater outside Taupo need a Fish & Game non-resident licence (2026–27 adult NZ$273 whole season or NZ$39 day; junior/child NZ$52 season or NZ$24 day). Backcountry Designated Waters add NZ$40 per calendar day (max 5 days per region, whole-season holders only), Lake Taupo requires a separate DOC licence (NZ$89 week / NZ$169 season), and coastal saltwater fishing needs no licence.",
       "whoNeedsOne": [
-        "All anglers who fish for sports fish such as trout and salmon.",
-        "Overseas visitors must use the non-resident day or season option."
+        "Every angler fishing freshwater sports fish (trout, salmon, perch, tench, rudd) in Fish & Game regions, including children.",
+        "Overseas visitors (non-citizens and non-permanent residents) must hold a Non-Resident Licence (day or whole season).",
+        "Anglers fishing Lake Taupo or the Tongariro River must buy a separate Department of Conservation (DOC) Taupo licence instead."
       ],
-      "exemptions": [],
+      "exemptions": [
+        "No general recreational licence is required for coastal or offshore saltwater fishing in New Zealand (MPI catch limits and marine reserve rules still apply)."
+      ],
       "options": [
         {
           "name": "Non-resident adult day",
@@ -13441,14 +13444,14 @@
       ],
       "extras": [
         {
-          "name": "Designated waters licence",
-          "when": "Non-residents need the full-season licence plus the relevant designated-waters permission.",
-          "price": null,
+          "name": "Designated waters day licence (non-resident)",
+          "when": "Required on listed backcountry fisheries in addition to a Non-Resident Whole-Season Licence; capped at 5 calendar days per Fish & Game region. Day-licence holders cannot fish Designated Waters.",
+          "price": 40,
           "currency": "NZD"
         },
         {
           "name": "Sea-run salmon endorsement",
-          "when": "Where the regional rules require it.",
+          "when": "Required in addition to a standard licence where regional rules apply for sea-run salmon.",
           "price": null,
           "currency": "NZD"
         }
@@ -13456,31 +13459,126 @@
       "saltwater": "No general sea fishing licence is required. Marine reserves, catch limits and local closures still apply.",
       "guidedTrips": "Each angler must carry a valid licence; a guide does not replace the personal requirement.",
       "keyRules": [
-        "Carry your valid licence.",
-        "Check the rules for the Fish & Game region.",
-        "Do not use felt-soled waders."
+        "Carry your valid Fish & Game licence whenever fishing; season runs 1 October to 30 September.",
+        "Fish & Game licences do not cover the Taupo Fishing District (managed separately by DOC, season 1 July to 30 June).",
+        "Felt-soled waders and wading boots are banned in New Zealand freshwater and may be seized at the border by MPI.",
+        "Declare all fishing gear on your New Zealand Traveller Declaration and follow MPI Check, Clean, Dry (including 48 hours dry after touch-dry) between waterways.",
+        "Confirm regional bag limits, river opening dates and Controlled Fishery ballot rules before casting."
       ],
       "howToBuy": "Buy through Fish & Game's online licence service or a licence agent.",
       "sources": [
         {
-          "title": "General licence rules",
+          "title": "Fish & Game NZ — General fishing licence rules",
           "url": "https://www.fishandgame.org.nz/freshwater-fishing-in-new-zealand/fishing-licences-and-regulations/general-fishing-licence-info/"
         },
         {
-          "title": "2026–27 licence options",
+          "title": "Fish & Game NZ — 2026–27 standard licence options",
           "url": "https://www.fishandgame.org.nz/freshwater-fishing-in-new-zealand/fishing-licences-and-regulations/standard-licence-options"
         },
         {
-          "title": "Sea fishing rules",
+          "title": "DOC — Taupo Trout Fishery licences and fees",
+          "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/taupo-trout-fishery/other-pages/licences"
+        },
+        {
+          "title": "MPI — Recreational sea fishing rules",
           "url": "https://www.mpi.govt.nz/fishing-aquaculture/recreational-fishing/fishing-rules"
         },
         {
-          "title": "Government fishing guidance",
+          "title": "New Zealand Government — Fishing overview",
           "url": "https://www.govt.nz/browse/recreation-and-the-environment/hunting-and-fishing/fishing/"
         }
       ],
-      "checked": "2026-11-21",
-      "contentModified": "2026-11-15"
+      "checked": "2026-11-30",
+      "contentModified": "2026-11-30",
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Standard rivers and lakes (outside Taupo)",
+            "permit": "Fish & Game Non-Resident Licence (2026–27, 1 Oct–30 Sep): Adult NZ$39 day or NZ$273 whole season; Junior (12–17) or Child (under 12) NZ$24 day or NZ$52 whole season.",
+            "authority": "Fish & Game NZ",
+            "source": "https://www.fishandgame.org.nz/freshwater-fishing-in-new-zealand/fishing-licences-and-regulations/standard-licence-options",
+            "checked": "2026-11-30"
+          },
+          {
+            "trip": "Designated Waters backcountry fisheries (Southland, Otago, etc.)",
+            "permit": "Requires a Non-Resident Whole-Season Licence (NZ$273) PLUS a Designated Waters Day Licence at NZ$40 per calendar day (max 5 days per Fish & Game region). Day licences are not valid on Designated Waters.",
+            "authority": "Fish & Game NZ",
+            "source": "https://www.fishandgame.org.nz/freshwater-fishing-in-new-zealand/fishing-licences-and-regulations/general-fishing-licence-info/",
+            "checked": "2026-11-30"
+          },
+          {
+            "trip": "Lake Taupo and Tongariro River (Taupo Fishing District)",
+            "permit": "Fish & Game licences do NOT apply. Buy a separate DOC Taupo non-resident licence (1 Jul–30 Jun): NZ$89 for 1 week or NZ$169 for the whole season.",
+            "authority": "Department of Conservation (DOC)",
+            "source": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/taupo-trout-fishery/other-pages/licences",
+            "checked": "2026-11-30"
+          },
+          {
+            "trip": "Saltwater, surfcasting and offshore charters",
+            "permit": "No recreational fishing licence needed. MPI daily bag limits, minimum fish lengths, gear rules and marine reserve boundaries still apply.",
+            "authority": "Ministry for Primary Industries (MPI)",
+            "source": "https://www.mpi.govt.nz/fishing-aquaculture/recreational-fishing/fishing-rules",
+            "checked": "2026-11-30"
+          },
+          {
+            "trip": "Guided freshwater trips and family anglers",
+            "permit": "Every person fishing sports fish—including children under 12—must hold their own licence. Hiring a fishing guide does not replace individual licences.",
+            "authority": "Fish & Game NZ",
+            "source": "https://www.fishandgame.org.nz/freshwater-fishing-in-new-zealand/fishing-licences-and-regulations/general-fishing-licence-info/",
+            "checked": "2026-11-30"
+          },
+          {
+            "trip": "Border entry and moving between rivers (biosecurity)",
+            "permit": "Leave felt-soled waders at home (banned in NZ freshwater and subject to border seizure). Declare all gear on arrival and apply Check, Clean, Dry (48h dry after touch-dry) between catchments.",
+            "authority": "MPI / Fish & Game NZ",
+            "source": "https://www.govt.nz/browse/recreation-and-the-environment/hunting-and-fishing/fishing/",
+            "checked": "2026-11-30"
+          }
+        ],
+        "checklist": [
+          "Map every river and lake on your itinerary and split Fish & Game waters from the DOC Taupo Fishing District.",
+          "Pack rubber-soled wading boots only—leave felt-soled waders at home to avoid MPI border seizure.",
+          "Clean and completely dry all rods, reels, nets, waders and flies before flying, and declare them on your New Zealand Traveller Declaration.",
+          "If fishing any Designated Waters backcountry river, buy the Non-Resident Whole-Season Licence (NZ$273) first—not a day pass—then book Designated Waters days (NZ$40/calendar day, max 5/region).",
+          "Check whether target rivers require a Controlled Fishery ballot booking or a sea-run salmon endorsement.",
+          "Save a digital and printed copy of your Fish & Game (and DOC Taupo, if applicable) licence before driving out of mobile coverage.",
+          "Between every waterway, run Check, Clean, Dry and verify regional daily bag limits and tackle restrictions (fly-only vs spin)."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a New Zealand fishing licence for tourists in 2026–27?",
+          "a": "For the 2026–27 Fish & Game season (1 October 2026 to 30 September 2027), a Non-Resident Adult Whole-Season Licence costs NZ$273 and a 24-hour Adult Day Licence costs NZ$39. Junior (12–17) and Child (under 12) non-resident licences cost NZ$52 for the season or NZ$24 for a day. Prices include GST."
+        },
+        {
+          "q": "Does a Fish & Game licence cover Lake Taupo and the Tongariro River?",
+          "a": "No. The Taupo Fishing District is managed separately by the Department of Conservation (DOC), with a season running 1 July to 30 June. Overseas visitors need a separate DOC Taupo licence (NZ$89 for a week or NZ$169 for the whole season in 2026–27)."
+        },
+        {
+          "q": "Can I fish New Zealand Designated Waters with a one-day tourist licence?",
+          "a": "No. Non-residents must first hold a Non-Resident Whole-Season Licence (NZ$273) and then buy a Designated Waters Day Licence at NZ$40 per calendar day. Non-residents are limited to a maximum of 5 Designated Waters days per Fish & Game region."
+        },
+        {
+          "q": "Do children need a freshwater fishing licence in New Zealand?",
+          "a": "Yes. Everyone fishing for sports fish in Fish & Game waters needs a licence, including children under 12. Visiting children and juniors (up to age 17) pay NZ$24 for a day licence or NZ$52 for a whole-season non-resident licence."
+        },
+        {
+          "q": "Do I need a fishing licence for saltwater fishing in New Zealand?",
+          "a": "No. New Zealand does not require a recreational licence for coastal or offshore saltwater fishing. You must still follow Ministry for Primary Industries (MPI) minimum sizes, daily bag limits and marine reserve no-take rules."
+        },
+        {
+          "q": "Are felt-soled waders allowed in New Zealand?",
+          "a": "No. Felt-soled waders and boots are banned for freshwater sports fishing across New Zealand to stop the spread of Didymo and other aquatic pests. MPI may seize used felt-soled footwear at the border, so pack rubber-soled boots instead and declare all fishing gear on arrival."
+        },
+        {
+          "q": "When does the New Zealand freshwater fishing season run?",
+          "a": "The Fish & Game licence year runs from 1 October to 30 September across all 12 Fish & Game regions, though individual rivers have specific opening and closing dates. The separate DOC Taupo licence year runs from 1 July to 30 June."
+        },
+        {
+          "q": "Does a fishing guide cover my New Zealand licence?",
+          "a": "No. Every client on a guided freshwater trip must hold and carry their own valid Fish & Game (or DOC Taupo) licence before fishing."
+        }
+      ]
     },
     {
       "id": "nz-taupo",
