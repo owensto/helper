@@ -20,6 +20,9 @@
   let log = G.restore(read(LOG_KEY)), career = C.restore(read(CAREER_KEY), places);
   const dailyBonus = C.visit(career, today());
   const save = () => { write(LOG_KEY, log); write(CAREER_KEY, career); };
+  // Trophy book: how many of each species, the longest and the heaviest. Only this browser.
+  const BOOK_KEY = 'castward-book-v1', num = v => typeof v === 'number' && isFinite(v) && v >= 0;
+  let book = {}; { const raw = read(BOOK_KEY) || {}; for (const sp of G.species) { const b = raw[sp.id], c = log.collected[sp.id]; if (b && num(b.n) && num(b.w) && num(b.l) && b.n >= 1) book[sp.id] = { n: Math.floor(b.n), w: b.w, l: b.l }; else if (c) book[sp.id] = { n: 1, w: c.weight, l: c.length }; } }
   let sound = false; try { sound = localStorage.getItem('castward-sound') === 'on'; } catch {}
   const daily = G.daily(today()), WATER_ORDER = ['river', 'lake', 'ice', 'flats', 'offshore', 'reef'];
 
@@ -327,6 +330,7 @@
     if (bestSpecies) log.collected[sp.id] = entry;
     const bestWeight = !log.best || sz.weight > log.best.weight; if (bestWeight) log.best = entry;
     log.total++; log.log.unshift(entry); log.log = log.log.slice(0, 12);
+    const bk = book[sp.id] || (book[sp.id] = { n: 0, w: 0, l: 0 }); bk.n++; bk.w = Math.max(bk.w, sz.weight); bk.l = Math.max(bk.l, sz.length); write(BOOK_KEY, book);
     const challenge = !place && water === daily.water && (log.daily[date] || 0) < 3;
     if (challenge) log.daily[date] = (log.daily[date] || 0) + 1;
     const clean = F.clean, quick = !!F.quick, before = C.level(career); lightCasts++;
@@ -574,11 +578,43 @@
     img.alt = sp.name; img.src = FISH_ART + sp.id + '-' + size + '.webp';
   }
   function hideCard() { $('cc-card').hidden = true; }
+  // A picture of the catch to share: the scene, the fish, the size. It says that this is a game catch.
+  function shareCanvas() {
+    const k = lastCatch; if (!k) return null;
+    const c = document.createElement('canvas'), w = c.width = 1080, h = c.height = 1350, g = c.getContext('2d'), body = getComputedStyle(document.body).fontFamily, disp = '"Barlow Condensed",sans-serif';
+    const sc = Math.max(w / bg.width, h / bg.height); g.fillStyle = '#1b332d'; g.fillRect(0, 0, w, h); g.drawImage(bg, (w - bg.width * sc) / 2, (h - bg.height * sc) / 2, bg.width * sc, bg.height * sc);
+    const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, 'rgba(8,22,18,.62)'); gr.addColorStop(.3, 'rgba(8,22,18,.2)'); gr.addColorStop(.62, 'rgba(8,22,18,.72)'); gr.addColorStop(1, 'rgba(8,22,18,.94)'); g.fillStyle = gr; g.fillRect(0, 0, w, h);
+    const fit = (text, font, size, max) => { do { g.font = font.replace('%', size); size -= 4; } while (g.measureText(text).width > max && size > 24); };
+    g.textAlign = 'center'; g.fillStyle = '#f7f2e2'; g.font = '700 46px ' + disp; g.fillText('CAST & CATCH', w / 2, 104);
+    g.fillStyle = '#fff'; g.beginPath(); if (g.roundRect) g.roundRect(80, 160, 920, 600, 40); else g.rect(80, 160, 920, 600); g.fill();
+    const pic = $('cc-card-img');
+    if (!pic.hidden && pic.complete && pic.naturalWidth) { const r = Math.min(840 / pic.naturalWidth, 540 / pic.naturalHeight), pw = pic.naturalWidth * r, ph = pic.naturalHeight * r; g.drawImage(pic, 540 - pw / 2, 460 - ph / 2, pw, ph); }
+    else { g.save(); g.translate(540, 460); drawFish(g, k.sp, 700); g.restore(); }
+    const tags = [k.isNew ? 'New species' : '', k.sp.rarity.charAt(0).toUpperCase() + k.sp.rarity.slice(1), k.reward.trophy ? 'Trophy size' : '', k.light ? 'Caught at ' + k.light.toLowerCase() : ''].filter(Boolean).join('  ·  ');
+    g.fillStyle = '#f3cf7a'; g.font = '700 34px ' + body; g.fillText(tags.toUpperCase(), w / 2, 850);
+    g.fillStyle = '#fff'; fit(k.sp.name.toUpperCase(), '700 %px ' + disp, 150, 980); g.fillText(k.sp.name.toUpperCase(), w / 2, 990);
+    g.fillStyle = '#f7f2e2'; g.font = '700 62px ' + body; g.fillText(imperial(k.sz), w / 2, 1082);
+    g.globalAlpha = .8; g.font = '500 34px ' + body; g.fillText(k.sz.length + ' cm · ' + k.sz.weight.toFixed(2) + ' kg · ' + k.entry.water, w / 2, 1138); g.globalAlpha = 1;
+    g.fillStyle = 'rgba(255,255,255,.22)'; g.fillRect(140, 1186, 800, 2);
+    g.fillStyle = '#f7f2e2'; g.font = '600 36px ' + body; g.fillText('A game catch. Play free: castward.app/play', w / 2, 1252);
+    return c;
+  }
+  function shareCatch() {
+    const k = lastCatch, c = shareCanvas(), btn = $('cc-share'); if (!c) return;
+    const say = text => { btn.textContent = text; setTimeout(() => { btn.textContent = 'Share this catch'; }, 2600); };
+    c.toBlob(async blob => {
+      if (!blob) return say('The picture could not be made.');
+      const name = 'cast-and-catch-' + k.sp.id + '.png', url = location.origin + '/play/', text = 'I landed a ' + imperial(k.sz).replace(' · ', ', ') + ' ' + k.sp.name.toLowerCase() + ' in Cast & Catch, a free fishing game.';
+      try { const file = new File([blob], name, { type: 'image/png' }); if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], title: 'Cast & Catch', text, url }); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+      try { await navigator.clipboard.writeText(text + ' ' + url); say('Picture saved. Link copied.'); } catch { say('Picture saved.'); }
+    }, 'image/png');
+  }
   function again() { hideCard(); lift = null; toReady(); hud(); canvas.focus({ preventScroll: true }); }
 
   function renderLog() {
     const n = Object.keys(log.collected).length;
-    const html = WATER_ORDER.map(w => '<h3>' + esc(G.waters[w].name) + '</h3><ul class="cc-log-grid">' + G.species.filter(s => s.water === w).map(s => { const c = log.collected[s.id]; return '<li class="' + (c ? 'got ' : '') + s.rarity + '">' + (c ? '<img src="' + FISH_ART + s.id + '-320.webp" alt="" loading="lazy" width="320" height="213" onerror="this.replaceWith(Object.assign(document.createElement(\'canvas\'),{className:\'cc-art-fallback\'}))"><b>' + esc(s.name) + '</b><span>' + imperial(c) + '</span>' : '<i aria-hidden="true">?</i><b>' + (s.rarity === 'legendary' ? 'Legendary fish' : s.rarity === 'rare' ? 'Rare fish' : 'Common fish') + '</b><span>Not caught yet</span>') + '</li>'; }).join('') + '</ul>').join('');
+    const html = WATER_ORDER.map(w => { const list = G.species.filter(s => s.water === w); return '<h3>' + esc(G.waters[w].name) + ' · ' + list.filter(s => log.collected[s.id]).length + ' of ' + list.length + '</h3><ul class="cc-log-grid">' + list.map(s => { const c = log.collected[s.id], b = book[s.id], tier = s.rarity === 'legendary' ? 'Legendary fish' : s.rarity === 'rare' ? 'Rare fish' : 'Common fish'; return '<li class="' + (c ? 'got ' : '') + s.rarity + '"><img' + (c ? '' : ' class="cc-shade"') + ' src="' + FISH_ART + s.id + '-320.webp" alt="" loading="lazy" width="320" height="213" onerror="this.replaceWith(Object.assign(document.createElement(\'canvas\'),{className:\'cc-art-fallback\'}))">' + (c ? '<b>' + esc(s.name) + '</b><span>Best: ' + imperial({ length: b ? b.l : c.length, weight: b ? b.w : c.weight }) + '</span><em>' + tier.replace(' fish', '') + ' · caught ' + (b ? b.n : 1) + (b && b.n > 1 ? ' times' : ' time') + '</em>' : '<b>' + tier + '</b><span>Not caught yet' + (LOWLIGHT.includes(s.id) ? '. Bites more in low light.' : '') + '</span>') + '</li>'; }).join('') + '</ul>'; }).join('');
     for (const host of document.querySelectorAll('[data-fish-log]')) host.innerHTML = html;
     document.querySelectorAll('[data-log-count]').forEach(el => { el.textContent = n + ' of ' + G.species.length; });
     const best = $('cc-best'); if (best) best.textContent = log.best ? log.best.species + ', ' + imperial(log.best) : 'No fish yet';
@@ -611,6 +647,7 @@
   $('cc-sound').onclick = () => { sound = !sound; write('castward-sound', sound ? 'on' : 'off'); hud(); if (sound) tone(660, .12, 'triangle', .1); };
   $('cc-full').onclick = () => { const on = !root.classList.contains('cc-fullview'); root.classList.toggle('cc-fullview', on); document.documentElement.classList.toggle('cc-lock', on); $('cc-full').setAttribute('aria-pressed', String(on)); $('cc-full').textContent = on ? 'Exit full view' : 'Full view'; requestAnimationFrame(resize); };
   $('cc-again').onclick = again;
+  if ($('cc-share')) $('cc-share').onclick = shareCatch;
   $('cc-card-log').onclick = () => openSheet('cc-log-sheet');
   if ($('cc-daily-go')) $('cc-daily-go').onclick = () => { setWater(daily.water, null); renderDaily(); $('cc-stage').scrollIntoView({ block: 'start', behavior: still() ? 'auto' : 'smooth' }); };
 
@@ -653,6 +690,6 @@
   resize(); setWater(startWater, startPlace || null); renderLog(); renderDaily();
   if (dailyBonus && log.total) setTimeout(() => toast('Welcome back. Day ' + career.streak + ': coins added.'), 900);
   // Test hooks: read the state, or move the clock by hand (browser tests run with a throttled frame clock).
-  window.CastwardPlay = { advance(sec, quiet) { for (let left = sec; left > 1e-6; left -= 1 / 60) step(Math.min(1 / 60, left)); if (!quiet) draw(); }, bench(n = 120) { const t0 = performance.now(); for (let i = 0; i < n; i++) { t += 1 / 60; draw(); } return (performance.now() - t0) / n; }, light(n) { light = n % LIGHTS.length; lightCasts = 0; bake(); hud(); }, state: () => ({ light: LIGHTS[light].name, rarity: hooked ? hooked.sp.rarity : '', size: hooked ? hooked.spec.size : 0, reason: lost ? lost.reason : '', phase, water, tension: F ? F.tension : 0, mode: F ? F.mode : '', kind: F ? F.kind : '', jump: F ? F.jump : 0, dist: F ? F.dist : 0, fish: fish.map(f => { const p = proj(f.u, f.d); return { x: Math.round(p.x), y: Math.round(p.y), state: f.state, id: f.sp.id }; }), total: log.total, coins: career.coins }) };
+  window.CastwardPlay = { advance(sec, quiet) { for (let left = sec; left > 1e-6; left -= 1 / 60) step(Math.min(1 / 60, left)); if (!quiet) draw(); }, bench(n = 120) { const t0 = performance.now(); for (let i = 0; i < n; i++) { t += 1 / 60; draw(); } return (performance.now() - t0) / n; }, shareCanvas, light(n) { light = n % LIGHTS.length; lightCasts = 0; bake(); hud(); }, state: () => ({ light: LIGHTS[light].name, rarity: hooked ? hooked.sp.rarity : '', size: hooked ? hooked.spec.size : 0, reason: lost ? lost.reason : '', phase, water, tension: F ? F.tension : 0, mode: F ? F.mode : '', kind: F ? F.kind : '', jump: F ? F.jump : 0, dist: F ? F.dist : 0, fish: fish.map(f => { const p = proj(f.u, f.d); return { x: Math.round(p.x), y: Math.round(p.y), state: f.state, id: f.sp.id }; }), total: log.total, coins: career.coins }) };
   wake();
 })();
