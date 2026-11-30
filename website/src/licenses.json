@@ -13862,13 +13862,16 @@
       "region": null,
       "authority": {
         "name": "Bureau of Fisheries and Aquatic Resources / local government units",
-        "url": "https://issuances-library.senate.gov.ph/legislative%2Bissuances/Republic%20Act%20No.%2010654"
+        "url": "https://bfar4a.da.gov.ph/ra-8550/"
       },
       "buyUrl": null,
-      "summary": "The Fisheries Code allows an exception for leisure fishing without commercial or livelihood purposes. It says this activity may be allowed, so confirm local permission instead of treating it as a national visitor exemption.",
-      "whoNeedsOne": [],
+      "summary": "The Philippines sells no national recreational fishing licence. The Fisheries Code (RA 10654, Section 86) requires a licence or permit from BFAR or the local government to catch fish, but says fishing for leisure that is not for commercial, occupation or livelihood purposes \"may be allowed\". Waters up to 15 km from the coast are municipal waters, so the city or municipal government decides the local rule.",
+      "whoNeedsOne": [
+        "Anyone who catches fish for sale, as an occupation or for a livelihood needs a licence or permit from BFAR or the local government (RA 10654, Section 86).",
+        "Commercial fishing in municipal waters is only for people in the registry of municipal fisherfolk (Section 86(b))."
+      ],
       "exemptions": [
-        "Non-commercial leisure fishing may be allowed under section 86; confirm the local application of this exception."
+        "Fishing for daily food or for leisure that is not for commercial, occupation or livelihood purposes \"may be allowed\" (Section 86). This is a permission, not a guaranteed exemption: a local ordinance can still apply."
       ],
       "options": [],
       "extras": [
@@ -13881,22 +13884,126 @@
       ],
       "saltwater": null,
       "guidedTrips": null,
-      "keyRules": [],
-      "howToBuy": "No national angler licence is sold. Municipal waters are under the city or municipal government, so ask the City/Municipal Agriculture Office (fisheries section) at your location; BFAR regional offices cover other waters.",
+      "keyRules": [
+        "Municipal waters reach 15 km from the coastline and include rivers, lakes and tidal waters of the town (RA 8550, Section 4(58)).",
+        "The city or municipal government manages fishing in its municipal waters and can make ordinances (RA 8550, Section 16).",
+        "Section 91 of RA 10654 makes it unlawful for any foreign person to fish in Philippine waters. Foreign visitors should get written confirmation from the operator and the local government before fishing.",
+        "Species on CITES Appendix I, or threatened species named by the Department, must not be caught or kept (Section 102). Fines start at ₱500,000.",
+        "All fishing is unlawful in Tubbataha Reefs Natural Park, and entry needs permission from the park board (RA 10067, Sections 19 and 26)."
+      ],
+      "howToBuy": "No national angler licence is sold online or in shops. For municipal waters, ask the City or Municipal Agriculture Office (fisheries section) of the town that controls the water. BFAR regional offices issue permits and vessel registrations for fishing operations; the BFAR CALABARZON services page lists no permit for an individual recreational angler.",
       "sources": [
         {
-          "title": "Republic Act 10654, amended section 86",
-          "url": "https://issuances-library.senate.gov.ph/legislative%2Bissuances/Republic%20Act%20No.%2010654"
+          "title": "RA 10654 (Fisheries Code amendments): Sections 86, 91 and 102",
+          "url": "https://lawphil.net/statutes/repacts/ra2015/ra_10654_2015.html"
         },
         {
-          "title": "BFAR Fisheries Code and local government powers",
-          "url": "https://bfar4a.da.gov.ph/ra-8550/"
+          "title": "RA 8550 (Philippine Fisheries Code): Section 4(58) municipal waters and Section 16",
+          "url": "https://lawphil.net/statutes/repacts/ra1998/ra_8550_1998.html"
+        },
+        {
+          "title": "RA 10067 (Tubbataha Reefs Natural Park Act): Sections 19, 26 and 27",
+          "url": "https://lawphil.net/statutes/repacts/ra2010/ra_10067_2010.html"
+        },
+        {
+          "title": "BFAR Region IV-A (CALABARZON) services: permits and vessel registration",
+          "url": "https://bfar4a.da.gov.ph/services/"
+        },
+        {
+          "title": "Senate of the Philippines: Republic Act No. 10654",
+          "url": "https://issuances-library.senate.gov.ph/legislative%2Bissuances/Republic%20Act%20No.%2010654"
         }
       ],
-      "checked": "2026-11-20",
-      "checkOfficial": "Confirm foreign-visitor eligibility, local permits, protected-area access, fees and charter client coverage.",
-      "contentModified": "2026-11-20",
-      "licenceNeeded": "local"
+      "checked": "2026-11-30",
+      "checkOfficial": "Confirm the local ordinance, foreign-visitor eligibility, protected-area or marine-sanctuary rules, and whether your charter operator holds the permits for the trip.",
+      "contentModified": "2026-11-30",
+      "title": "Philippines Fishing License: Do Visitors Need One?",
+      "h1": "Philippines fishing licence: rules for anglers and visitors",
+      "description": "No national fishing licence is sold in the Philippines. What RA 10654 says about leisure fishing, foreign visitors, 15 km municipal waters and Tubbataha.",
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Rod and line in a river, lake or within 15 km of the coast",
+            "permit": "No national angler licence. These are municipal waters: the city or municipal government manages them and can require a permit by ordinance.",
+            "authority": "RA 8550, Sections 4(58) and 16",
+            "source": "https://lawphil.net/statutes/repacts/ra1998/ra_8550_1998.html",
+            "checked": "2026-11-30"
+          },
+          {
+            "trip": "Fishing for fun or food, nothing sold",
+            "permit": "Section 86 says leisure fishing that is not for commercial, occupation or livelihood purposes \"may be allowed\". Treat it as allowed only where the local government agrees.",
+            "authority": "RA 10654, Section 86",
+            "source": "https://lawphil.net/statutes/repacts/ra2015/ra_10654_2015.html",
+            "checked": "2026-11-30"
+          },
+          {
+            "trip": "Foreign visitor on a local charter",
+            "permit": "Section 91: \"It shall be unlawful for any foreign person, corporation or entity to fish or operate any fishing vessel in Philippine waters.\" The law names no tourist angler permit. Get written confirmation from the operator and the local government first.",
+            "authority": "RA 10654, Section 91",
+            "source": "https://lawphil.net/statutes/repacts/ra2015/ra_10654_2015.html",
+            "checked": "2026-11-30"
+          },
+          {
+            "trip": "Selling the catch or fishing for a living",
+            "permit": "A licence or permit from BFAR or the local government is required. In municipal waters, commercial fishing is limited to registered municipal fisherfolk.",
+            "authority": "RA 10654, Section 86",
+            "source": "https://lawphil.net/statutes/repacts/ra2015/ra_10654_2015.html",
+            "checked": "2026-11-30"
+          },
+          {
+            "trip": "Tubbataha Reefs Natural Park (Sulu Sea)",
+            "permit": "No fishing at all. Catching, taking or possessing any resource is unlawful, and entry needs prior permission from the park board (TPAMB).",
+            "authority": "RA 10067, Sections 19 and 26",
+            "source": "https://lawphil.net/statutes/repacts/ra2010/ra_10067_2010.html",
+            "checked": "2026-11-30"
+          },
+          {
+            "trip": "Threatened or CITES Appendix I species",
+            "permit": "Do not catch, keep or transport them. Administrative fine: five times the value or ₱500,000 to ₱5,000,000, whichever is higher; 12 to 20 years in prison on conviction.",
+            "authority": "RA 10654, Section 102",
+            "source": "https://lawphil.net/statutes/repacts/ra2015/ra_10654_2015.html",
+            "checked": "2026-11-30"
+          }
+        ],
+        "checklist": [
+          "Write down the town or city that controls your water and whether it is within 15 km of the coast.",
+          "Ask the City or Municipal Agriculture Office if a local ordinance needs a permit for rod and line, spearfishing or boat fishing.",
+          "If you are a foreign visitor, ask your charter operator for written confirmation that the trip is lawful under Section 91 and local rules.",
+          "Check if the water is in a protected area, marine sanctuary or Tubbataha; get the park permission before you go.",
+          "Learn the threatened and CITES Appendix I species of the area and plan to release them at once.",
+          "Keep the catch for your own use; selling it removes the leisure permission of Section 86."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do I need a fishing licence in the Philippines?",
+          "a": "No national recreational licence is sold. Section 86 of RA 10654 requires a licence or permit from BFAR or the local government to catch fish, but says fishing for leisure that is not for commercial, occupation or livelihood purposes may be allowed. Ask the local government of the water you plan to fish."
+        },
+        {
+          "q": "Can a foreign tourist fish in the Philippines?",
+          "a": "Section 91 of RA 10654 says it is unlawful for any foreign person to fish or operate a fishing vessel in Philippine waters, and its fines are written for vessel poaching (from US$600,000). The law names no tourist angler permit and does not say how this applies to a visitor with a rod on a local charter. Get written confirmation from the operator and the local government before you fish."
+        },
+        {
+          "q": "Who controls fishing near the coast?",
+          "a": "The city or municipal government. Municipal waters reach 15 km from the coastline and include the rivers, lakes and tidal waters of the town (RA 8550, Section 4(58)). Section 16 gives the city or municipal government jurisdiction over these waters and the power to make fishing ordinances."
+        },
+        {
+          "q": "What is the fine for fishing without a permit?",
+          "a": "For commercial fishing in municipal waters by a person not in the fisherfolk registry, Section 86(b) sets a fine of twice the value of the catch or ₱5,000, whichever is higher, plus confiscation of catch and gear. The larger fines of Section 86(a) apply to commercial fishing vessels."
+        },
+        {
+          "q": "Can I fish in Tubbataha Reefs Natural Park?",
+          "a": "No. RA 10067, Section 26 makes it unlawful for any person to catch, fish, take or possess any resource in the park. Section 19 requires prior permission from the park board (TPAMB) to enter, and Section 27 sets separate penalties for poaching by foreigners."
+        },
+        {
+          "q": "Which fish must I release?",
+          "a": "Species on CITES Appendix I, and species the IUCN lists as threatened and the Department names as such (RA 10654, Section 102). The administrative fine is five times the value of the fish or ₱500,000 to ₱5,000,000, whichever is higher."
+        },
+        {
+          "q": "Where do I ask about local fishing rules?",
+          "a": "At the City or Municipal Agriculture Office (fisheries section) of the town that controls the water. For waters outside municipal waters, ask the BFAR regional office."
+        }
+      ]
     },
     {
       "id": "qa",
