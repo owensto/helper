@@ -1,0 +1,29 @@
+"""Home page location card: weather now and the next tides for a chosen place."""
+import hashlib
+import json
+from html import escape as E
+
+
+def install(pages, root):
+    from tide_stations import STATES, slug, tidy
+    stations = [[tidy(s['name']) + ', ' + s['state'], '/tides/' + slug(STATES[s['state']]) + '/' + slug(tidy(s['name'])) + '/', s['lat'], s['lon']] for s in json.loads((root/'src/tide-stations.json').read_text())['stations']]
+    stations = [s for s in stations if s[1] in pages]
+    v = lambda name: '/assets/' + name + '?v=' + hashlib.sha256((root/'public/assets'/name).read_bytes()).hexdigest()[:12]
+    card = ('<section class="wrap home-conditions" data-home-conditions aria-label="Weather and tides for your place"><div class="home-conditions-head"><div><span class="eyebrow">YOUR WATER TODAY</span><h2>Weather and tides where you fish</h2>'
+            '<p>Choose a place to see the weather now and the next high and low tide.</p></div>'
+            '<form class="home-conditions-form" data-home-form><label for="home-place">Town or coast</label><div><input id="home-place" type="search" minlength="2" maxlength="100" placeholder="Key West, Seattle, Galveston…" autocomplete="off" required><button class="btn" type="submit">Show</button><button class="btn btn-ghost" type="button" data-home-locate>Use my location</button></div>'
+            '<div class="home-conditions-chips" data-home-chips><button type="button" data-lat="24.5557" data-lon="-81.8079" data-name="Key West, Florida">Key West</button><button type="button" data-lat="59.6014" data-lon="-151.4106" data-name="Homer, Alaska">Homer</button><button type="button" data-lat="29.31" data-lon="-94.7933" data-name="Galveston, Texas">Galveston</button><button type="button" data-lat="45.68" data-lon="-111.04" data-name="Bozeman, Montana">Bozeman</button></div>'
+            '<div class="home-conditions-results" data-home-results></div><p class="home-conditions-status" data-home-status role="status"></p></form></div>'
+            '<div class="conditions-card home-conditions-card" data-home-card hidden><h3 data-home-name></h3><div class="home-conditions-grid"><div><span class="eyebrow">WEATHER NOW</span><div data-card-weather></div></div><div><span class="eyebrow">NEXT TIDES</span><div data-card-tides></div><p class="home-conditions-chart" data-home-chart hidden></p></div></div>'
+            '<div class="conditions-controls"><a data-home-weather href="/tools/weather/">7-day weather forecast ↗</a><a data-home-tides href="/tools/tides/">Tide times ↗</a><a href="/tools/fishing-calendar/">Fishing calendar ↗</a><a href="/near-me/">Fish near me ↗</a></div>'
+            '<p class="conditions-safety">Tide and weather data are forecasts. Check official marine forecasts before you go.</p></div>'
+            '<script type="application/json" data-home-stations>' + json.dumps(stations, separators=(',', ':')).replace('</', '<\\/') + '</script></section>')
+    body = pages['/']['body']
+    for marker in ('<section class="wrap section shorts-strip"', '<section class="outdoor-intro'):
+        at = body.find(marker)
+        if at >= 0:
+            pages['/']['body'] = body[:at] + card + body[at:]
+            break
+    else:
+        raise AssertionError('home page: no place for the conditions card')
+    pages['/']['atlasAssets'] = pages['/'].get('atlasAssets', '') + '<link rel="stylesheet" href="' + v('home-conditions.css') + '"><script src="' + v('home-conditions.js') + '" defer></script>'

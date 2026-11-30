@@ -241,6 +241,8 @@ from licenses import install as install_licenses
 print('licences', install_licenses(pages, ROOT, add, TRIPS))
 from tide_stations import install as install_tide_stations
 print('tide stations', install_tide_stations(pages, ROOT, add, TRIPS))
+from home_conditions import install as install_home_conditions
+install_home_conditions(pages, ROOT)
 from near_me import install as install_near_me
 print('near-me places', install_near_me(pages, ROOT, add, DATA, TRIPS, CONFIG['amazonTag']))
 install_clean_copy(pages, ROOT, CONFIG)
