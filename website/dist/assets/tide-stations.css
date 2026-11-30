@@ -13,3 +13,10 @@
 @media print{.tide-controls,.tide-readout,.tide-filter,.tide-live{display:none!important}}
 
 .tide-hero .tide-next,.tide-hero .tide-lead,.tide-hero .tide-find p{color:#fff9e9}.tide-chip.past{opacity:1;background:#e3e8dc}.tide-chip.past small::after{content:" · past"}.tide-card-now{font-weight:600;color:#1f6b62}
+
+.tide-nav{top:72px;z-index:40}@media(max-width:800px){.tide-nav{top:auto}}
+.tide-days td.pills{display:table-cell}.tide-days .pill{margin:3px 6px 3px 0}
+.tide-find .btn{background:#fffef9;color:#173a2f;border-color:#fffef9}
+.tide-days tr.more{display:none}.tide-days.all tr.more{display:table-row}.tide-days.all tr.more[hidden]{display:none}.tide-more{margin:14px 0 0}
+.tide-figure-live svg{touch-action:pan-x pan-y}
+@media(max-width:700px){.tide-figure-live svg{min-width:0}.tide-days tr.more{display:none}.tide-days.all tr.more{display:block}.tide-days td.pills{display:block}}
