@@ -21,5 +21,28 @@ test('the next goal follows the current catch and unfinished place objectives',(
  C.travel(s,places[0]);assert.match(C.nextGoal(s,places[0]).text,/Rainbow trout/);
  C.land(s,places[0],catchEntry,true,'2026-11-11');assert.equal(C.nextGoal(s,places[0]).action,'map');
 });
+test('quests: fixed opening order, progress, a lost fish resets a row quest, rewards come once',()=>{
+ const q=C.questRestore(null,{total:0},()=>0);assert.equal(q.id,'first');
+ const land=(o={})=>({type:'land',id:'rainbow-trout',rarity:'common',...o});
+ assert.equal(C.questEvent(q,land(),{},()=>0).id,'first');assert.equal(q.id,'row2');
+ assert.equal(C.questEvent(q,land()),null);assert.equal(q.n,1);C.questEvent(q,{type:'lose'});assert.equal(q.n,0);
+ C.questEvent(q,land());assert.equal(C.questEvent(q,land()).coins,60);assert.equal(q.id,'kinds2');
+ C.questEvent(q,land());assert.equal(C.questEvent(q,land()),null,'the same species does not count twice');assert.equal(q.n,1);
+ assert.equal(C.questEvent(q,land({id:'brown-trout'}),{},()=>0).id,'kinds2');assert.equal(q.done,3);assert.equal(q.n,0);
+ assert.ok(!['first','row2','kinds2'].includes(q.id));
+ for(let i=0;i<200;i++){const before=q.id;const done=C.questEvent(q,land({quick:true,clean:true,smooth:true,trophy:true,low:true,isNew:true,rarity:'rare',id:G.species[i%34].id}),{complete:true});if(done){assert.equal(done.id,before);assert.notEqual(q.id,before,'no quest twice in a row');assert.notEqual(q.id,'new1','no new-species quest when the Fish Log is complete');}}
+});
+test('quests: a saved quest loads with its progress; bad data and returning players get a valid quest',()=>{
+ const q=C.questRestore({id:'row3',n:2,done:7,last:'five',best:4},{total:9});assert.deepEqual([q.id,q.n,q.done,q.best],['row3',2,7,4]);
+ assert.equal(C.questRestore({id:'nope',n:'x',done:-4,ids:'bad'},{total:3},()=>0).id,'row2','a player with fish skips the first-fish quest');
+ const k=C.questRestore({id:'kinds3',n:9,ids:['rainbow-trout','rainbow-trout','no-fish','brown-trout','walleye'],done:5},{});assert.deepEqual(k.ids,['rainbow-trout','brown-trout']);assert.equal(k.n,2);
+ assert.equal(C.questRestore({id:'five',n:99,done:5},{}).n,4);
+});
+test('catch bonus: rarity, size and skill pay more; the streak adds 10% per fish up to 100%',()=>{
+ assert.deepEqual(C.bonus({rarity:'common'},1,70),{parts:[],xp:0,coins:0});
+ const b=C.bonus({rarity:'legendary',trophy:true,quick:true,smooth:true,clean:true},3,70);
+ assert.equal(b.xp,130);assert.deepEqual(b.parts.map(p=>p[1]),[140,60,10,15,10,Math.round((70+235)*.2)]);assert.equal(b.coins,235+61);
+ assert.equal(C.streakPct(1),0);assert.equal(C.streakPct(2),10);assert.equal(C.streakPct(6),50);assert.equal(C.streakPct(11),100);assert.equal(C.streakPct(40),100);assert.equal(C.streakPct(-2),0);
+});
 test('the built game page carries the 25 real places with their trip paths and target species',()=>{const fs=require('node:fs'),path=require('node:path'),html=fs.readFileSync(path.join(__dirname,'../dist/play/index.html'),'utf8');const data=JSON.parse(html.match(/<script id="career-data" type="application\/json">([^<]+)<\/script>/)[1]);const world=JSON.parse(fs.readFileSync(path.join(__dirname,'../src/world.json'),'utf8'));assert.equal(data.places.length,25);assert.equal(new Set(data.places.map(p=>p.water)).size,6);for(const p of data.places){const source=world.trips.find(t=>t.id===p.id);assert.equal(p.canonicalPath,source.canonicalPath);assert.deepEqual(p.speciesIds,source.speciesIds);assert.ok(C.targets(p).length>0,p.id);assert.ok(G.waters[p.water],p.id);}});
-test('the game page is light: three own scripts, no outside code, and art for every water and species',()=>{const fs=require('node:fs'),path=require('node:path'),root=path.join(__dirname,'..'),html=fs.readFileSync(path.join(root,'dist/play/index.html'),'utf8');assert.ok(html.length<60000,'page HTML stays small');assert.doesNotMatch(html,/cdn\.jsdelivr|three\.module/);for(const name of ['game-engine.js','game-career.js','game-play.js'])assert.match(html,new RegExp('/assets/'+name.replace('.','\\.')+'\\?v='));const plates=JSON.parse(html.match(/data-plates='([^']+)'/)[1].replace(/&quot;/g,'"'));for(const w of Object.keys(G.waters)){assert.ok(plates[w].hz>.3&&plates[w].hz<.5,w);for(const file of [plates[w].thumb,...Object.values(plates[w].sizes)])assert.ok(fs.existsSync(path.join(root,'public',file)),file);}for(const s of G.species)for(const size of [320,640])assert.ok(fs.existsSync(path.join(root,'public/media/game/fish',s.id+'-'+size+'.webp')),s.id);assert.ok(fs.statSync(path.join(root,'public/assets/game-play.js')).size<76000);});
+test('the game page is light: three own scripts, no outside code, and art for every water and species',()=>{const fs=require('node:fs'),path=require('node:path'),root=path.join(__dirname,'..'),html=fs.readFileSync(path.join(root,'dist/play/index.html'),'utf8');assert.ok(html.length<60000,'page HTML stays small');assert.doesNotMatch(html,/cdn\.jsdelivr|three\.module/);for(const name of ['game-engine.js','game-career.js','game-play.js'])assert.match(html,new RegExp('/assets/'+name.replace('.','\\.')+'\\?v='));const plates=JSON.parse(html.match(/data-plates='([^']+)'/)[1].replace(/&quot;/g,'"'));for(const w of Object.keys(G.waters)){assert.ok(plates[w].hz>.3&&plates[w].hz<.5,w);for(const file of [plates[w].thumb,...Object.values(plates[w].sizes)])assert.ok(fs.existsSync(path.join(root,'public',file)),file);}for(const s of G.species)for(const size of [320,640])assert.ok(fs.existsSync(path.join(root,'public/media/game/fish',s.id+'-'+size+'.webp')),s.id);assert.ok(fs.statSync(path.join(root,'public/assets/game-play.js')).size<86000);});
