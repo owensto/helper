@@ -23,6 +23,9 @@
   // Trophy book: how many of each species, the longest and the heaviest. Only this browser.
   const BOOK_KEY = 'castward-book-v1', num = v => typeof v === 'number' && isFinite(v) && v >= 0;
   let book = {}; { const raw = read(BOOK_KEY) || {}; for (const sp of G.species) { const b = raw[sp.id], c = log.collected[sp.id]; if (b && num(b.n) && num(b.w) && num(b.l) && b.n >= 1) book[sp.id] = { n: Math.floor(b.n), w: b.w, l: b.l }; else if (c) book[sp.id] = { n: 1, w: c.weight, l: c.length }; } }
+  // Quests: one short goal at a time, with a coin reward. Own key; the older keys keep their formats.
+  const QUEST_KEY = 'castward-quests-v1', questCtx = () => ({ total: log.total, complete: Object.keys(log.collected).length >= G.species.length });
+  let quest = C.questRestore(read(QUEST_KEY), questCtx());
   let sound = false; try { sound = localStorage.getItem('castward-sound') === 'on'; } catch {}
   const daily = G.daily(today()), WATER_ORDER = ['river', 'lake', 'ice', 'flats', 'offshore', 'reef'];
 
@@ -175,7 +178,7 @@
   let water = 'river', place = null, pool = [], gear = C.effects(career);
   let phase = 'ready', fish = [], lure = null, cast = null, wait = null, F = null, hooked = null, lost = null;
   let t = 0, rings = [], drops = [], hold = false, aim = null, keyAim = false, paused = false, visible = true, streak = 0, lastCatch = null, tapStart = null, rodKick = 0;
-  let shake = 0, boil = null, lift = null, aid = false, floaters = [], redTick = 0;
+  let shake = 0, boil = null, lift = null, aid = false, floaters = [], redTick = 0, flash = 0, goldIn = 2;
   // Light on the water. 0 is the scene as photographed. Dusk, night and dawn are low light.
   // Walleye, burbot and brown trout feed more in low light, so they bite more then.
   const LIGHTS = [{ name: '', casts: 4 }, { name: 'Dusk', casts: 3, mul: '#e9a583', a: .5 }, { name: 'Night', casts: 3, mul: '#27365f', a: .8 }, { name: 'Dawn', casts: 2, mul: '#b9c3dc', a: .5 }];
@@ -237,9 +240,11 @@
     if (light) list = list.flatMap(s => LOWLIGHT.includes(s.id) ? [s, s, s] : [s]);
     return list[Math.floor(Math.random() * list.length)];
   }
-  function spawn(edge) {
-    const sp = pickSpecies(), spec = G.specimen(sp, Math.random, 0), dir = Math.random() < .5 ? -1 : 1;
-    return { sp, spec, u: edge ? -dir * 1.25 : rand(-.75, .75), d: rand(.3, .78), dir, speed: rand(.045, .1), wig: rand(0, TAU), state: 'cruise', alpha: 0, big: .75 + Math.min(1.5, spec.length / 95) };
+  function spawn(edge, gold) {
+    const sp = pickSpecies(), dir = Math.random() < .5 ? -1 : 1; let spec = G.specimen(sp, Math.random, 0);
+    // A gold shadow is a trophy fish: its length is in the top part of the size range of its species.
+    if (gold) { const u = rand(.74, .97), length = Math.round(sp.min + (sp.max - sp.min) * u); spec = { length, size: u, weight: Math.max(.01, Math.round(G.weightAt(sp, length) * rand(.94, 1.06) * 100) / 100) }; }
+    return { sp, spec, gold: !!gold, life: 16, u: gold ? -dir * .92 : edge ? -dir * 1.25 : rand(-.75, .75), d: gold ? rand(.4, .66) : rand(.3, .78), dir, speed: gold ? .085 : rand(.045, .1), wig: rand(0, TAU), state: 'cruise', alpha: 0, big: .75 + Math.min(1.5, spec.length / 95) };
   }
   const fishCount = () => 4 + ((gear.cast || 1) >= 1.2 ? 1 : 0) + ((gear.cast || 1) >= 1.45 ? 1 : 0);
   function stock() { fish = []; for (let i = 0; i < fishCount(); i++) fish.push(spawn(false)); if (!log.total) { fish[0].u = .08; fish[0].d = .5; fish[0].speed = .03; } }
@@ -259,9 +264,11 @@
       light = (light + 1) % LIGHTS.length; lightCasts = 0; bake(); stock(); hud();
       const n = lowNames(), who = n.length ? n.join(' and ').replace(/^./, c => c.toUpperCase()) + (n.length > 1 ? ' bite' : ' bites') + ' more in low light.' : '';
       toast(light ? LIGHTS[light].name + '. ' + (who || 'The light is low.') : 'Full daylight.');
-    }
-    hint();
+    } else if (log.total && !fish.some(f => f.gold) && --goldIn <= 0) addGold();
+    hint(); hud();
   }
+  function addGold() { goldIn = 4 + Math.floor(Math.random() * 3); const f = spawn(true, true); fish.push(f); toast('A trophy fish. Cast on the gold shadow.'); buzz(30); tone(880, .18, 'triangle', .08, 440); return f; }
+  function burst(x, y, col, n) { if (still()) return; for (let i = 0; i < n && drops.length < 200; i++) { const a = rand(0, TAU), v = rand(90, 300); drops.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 140, life: rand(.5, 1), r: rand(1.6, 3.6), c: i % 3 ? col : '#fff' }); } }
   function castTo(x, y) {
     if (phase !== 'ready') return;
     if (C.firstCast(career)) save();
@@ -291,7 +298,7 @@
     for (const f of fish) { if (f.state !== 'cruise') continue; const dd = Math.hypot(f.u - lure.u, (f.d - lure.d) * 2.2); if (dd < bd) { bd = dd; best = f; } }
     if (!best) { best = spawn(true); fish.push(best); bd = 1; }
     const boost = gear.attraction || 1, first = !log.total;
-    wait = { fish: best, t: 0, delay: (bd < .3 ? rand(.3, .8) : bd < .62 ? rand(1, 1.9) : rand(2.1, 3.6)) / boost, near: bd, seq: null, step: 0, stepT: 0, dip: 0, quality: bd < .3 ? 1 : bd < .62 ? .5 : .15 };
+    wait = { fish: best, t: 0, delay: (bd < .3 ? rand(.25, .6) : bd < .62 ? rand(.6, 1.1) : rand(1.1, 1.8)) / boost, near: bd, seq: null, step: 0, stepT: 0, dip: 0, quality: bd < .3 ? 1 : bd < .62 ? .5 : .15 };
     if (first) wait.delay = Math.min(wait.delay, 1);
     toast(bd < .3 ? 'Right on the fish' : bd < .62 ? 'Close. It saw the splash.' : 'A long way from a fish');
     hint();
@@ -306,19 +313,21 @@
   function hook() {
     hooked = wait.fish; hooked.state = 'hooked';
     const sp = hooked.sp, prof = G.fightProfile(sp, hooked.spec.size), kind = kindOf(sp, prof);
-    const runs = sp.rarity === 'legendary' ? 4 + (hooked.spec.size > .5 ? 1 : 0) : sp.rarity === 'rare' ? 2 + (hooked.spec.size > .6 ? 1 : 0) : 1 + (hooked.spec.size > .7 ? 1 : 0);
+    const runs = hooked.gold ? (sp.rarity === 'legendary' ? 5 : sp.rarity === 'rare' ? 3 : 2) : sp.rarity === 'legendary' ? 4 + (hooked.spec.size > .5 ? 1 : 0) : sp.rarity === 'rare' ? 2 + (hooked.spec.size > .6 ? 1 : 0) : 1 + (hooked.spec.size > .7 ? 1 : 0);
     const hard = sp.rarity === 'legendary' ? 1.6 : sp.rarity === 'rare' ? 1.25 : 1;
-    F = { hard, prof, kind, dist: 7 + lure.d * 24, tension: .38, stamina: 1, mode: 'pull', modeT: log.total ? rand(1.4, 2.4) : 3, runs: log.total ? runs : 1, time: 0, zone: 0, red: 0, slack: 0, u: lure.u, dir: Math.random() < .5 ? -1 : 1, jump: 0, clean: true, click: 0 };
+    F = { hard, prof, kind, dist: 7 + lure.d * 24, tension: .38, stamina: 1, mode: 'pull', modeT: log.total ? rand(1.4, 2.4) : 3, runs: log.total ? runs : 1, time: 0, zone: 0, red: 0, slack: 0, u: lure.u, dir: Math.random() < .5 ? -1 : 1, jump: 0, clean: true, click: 0, flow: 0, smooth: false, gold: hooked.gold };
     const quick = !!wait.seq && wait.stepT < .45;
     if (quick) { F.stamina = .85; F.quick = true; }
-    floaters.push({ text: quick ? 'Fast strike!' : 'Fish on!', u: lure.u, d: lure.d, age: 0, col: quick ? '#ffd678' : '#fff' });
-    phase = 'fight'; hold = false; streak++; if (!still()) shake = 1; loadFish(sp.id);
+    floaters.push({ text: hooked.gold ? 'Trophy fish on!' : quick ? 'Fast strike!' : 'Fish on!', u: lure.u, d: lure.d, age: 0, col: quick || hooked.gold ? '#ffd678' : '#fff' });
+    phase = 'fight'; hold = false; if (!still()) { shake = 1; flash = 1; } loadFish(sp.id);
     buzz(60); tone(330, .1, 'square', .08, 200); splashAt(lure.u, lure.d, still() ? 6 : 14, 1.2);
     if (!told[kind]) { told[kind] = true; const msg = { jump: 'Jumper: let go when it jumps', run: 'Long run: let go until it stops', deep: 'Heavy fish: let go before the bar turns red' }[kind]; if (msg) toast(msg); }
     hint();
   }
   function endCast(reason) {
-    lost = { t: 0, reason }; phase = 'lost'; hold = false; streak = 0; lightCasts++;
+    lost = { t: 0, reason }; phase = 'lost'; hold = false; lightCasts++;
+    if (streak > 1) floaters.push({ text: 'Streak lost', u: 0, d: .5, age: 0, col: '#ff9d85' });
+    streak = 0; C.questEvent(quest, { type: 'lose' }); write(QUEST_KEY, quest); hud();
     if (hooked) { hooked.state = 'flee'; hooked = null; }
     if (wait && wait.fish && wait.fish.state !== 'cruise') wait.fish.state = 'flee';
     F = null; wait = null; hint();
@@ -333,13 +342,20 @@
     const bk = book[sp.id] || (book[sp.id] = { n: 0, w: 0, l: 0 }); bk.n++; bk.w = Math.max(bk.w, sz.weight); bk.l = Math.max(bk.l, sz.length); write(BOOK_KEY, book);
     const challenge = !place && water === daily.water && (log.daily[date] || 0) < 3;
     if (challenge) log.daily[date] = (log.daily[date] || 0) + 1;
-    const clean = F.clean, quick = !!F.quick, before = C.level(career); lightCasts++;
+    const clean = F.clean, quick = !!F.quick, smooth = !!F.smooth, gold = !!hooked.gold, before = C.level(career); lightCasts++; streak++;
     const reward = C.land(career, place, entry, clean, date, challenge);
-    lastCatch = { sp, sz, entry, isNew, bestSpecies, bestWeight, reward, clean, quick, light: LIGHTS[light].name, levelUp: C.level(career) > before, dailyDone: challenge && log.daily[date] === 3 };
+    // Rare, big and well-played fish pay more. A streak adds 10% per fish. A finished quest pays its own coins.
+    const ev = { type: 'land', id: sp.id, rarity: sp.rarity, trophy: !!reward.trophy, quick, clean, smooth, low: !!light, isNew };
+    const extra = C.bonus(ev, streak, reward.coins); career.coins += extra.coins; career.xp += extra.xp;
+    quest.best = Math.max(quest.best, streak);
+    const questDone = C.questEvent(quest, ev, questCtx()); if (questDone) { career.coins += questDone.coins; career.xp += 40; } write(QUEST_KEY, quest);
+    const lv = C.level(career), opened = lv > before ? places.filter(p => p.level > before && p.level <= lv) : [];
+    lastCatch = { sp, sz, entry, isNew, bestSpecies, bestWeight, reward, extra, questDone, opened, gold, smooth, clean, quick, light: LIGHTS[light].name, levelUp: lv > before, dailyDone: challenge && log.daily[date] === 3 };
+    { const q = proj(hooked.u, .16); burst(q.x, q.y - H * .1, sp.rarity === 'legendary' || gold ? '#f3cf6e' : sp.rarity === 'rare' ? '#9fd6e0' : '#eaf2e6', sp.rarity === 'common' && !gold ? 14 : 36); }
     lift = { sp, u: hooked.u, dir: hooked.dir || 1, big: hooked.big, t: 0, card: false };
     loadFish(sp.id); splashAt(hooked.u, .12, still() ? 4 : 14, 1.5);
     fish = fish.filter(f => f !== hooked); fish.push(spawn(true)); hooked = null; F = null; wait = null; lure = null; hold = false;
-    phase = 'landed'; save(); buzz([40, 60, 120]);
+    phase = 'landed'; save(); buzz(sp.rarity === 'common' && !gold ? [40, 60, 120] : [40, 50, 80, 50, 200]);
     [523, 659, 784, 1046].forEach((f, i) => setTimeout(() => tone(f, .28, 'triangle', .1), i * 90));
     hud(); renderLog(); renderDaily(); hint();
   }
@@ -350,8 +366,9 @@
     t += dt; rodKick = Math.max(0, rodKick - dt * 2.2);
     for (const f of fish) {
       f.alpha = Math.min(1, f.alpha + dt * .7); f.wig += dt * (f.state === 'cruise' ? 5 : 11);
+      if (f.gold && f.state === 'cruise' && phase === 'ready' && (f.life -= dt) <= 0) { f.state = 'flee'; toast('The trophy fish left.'); hint(); }
       if (f.state === 'cruise') { f.u += f.dir * f.speed * dt; f.d = clamp(f.d + Math.sin(t * .35 + f.wig * .02) * .012 * dt, .24, .82); if (Math.abs(f.u) > 1.3) f.dir = f.u > 0 ? -1 : 1; }
-      else if (f.state === 'approach' && lure) { const dx = lure.u - f.u, dd = lure.d - f.d, m = Math.hypot(dx, dd * 2.2); f.dir = dx >= 0 ? 1 : -1; if (m > .035) { const v = .42 * dt / m; f.u += dx * v; f.d += dd * v; } }
+      else if (f.state === 'approach' && lure) { const dx = lure.u - f.u, dd = lure.d - f.d, m = Math.hypot(dx, dd * 2.2); f.dir = dx >= 0 ? 1 : -1; if (m > .035) { const v = .62 * dt / m; f.u += dx * v; f.d += dd * v; } }
       else if (f.state === 'flee') { f.u += f.dir * .9 * dt; f.alpha = Math.max(0, f.alpha - dt * 1.6); }
     }
     if (fish.some(f => f.state === 'flee' && (f.alpha <= 0 || Math.abs(f.u) > 1.4))) { fish = fish.filter(f => !(f.state === 'flee' && (f.alpha <= 0 || Math.abs(f.u) > 1.4))); while (fish.length < fishCount()) fish.push(spawn(true)); }
@@ -374,8 +391,8 @@
       }
     }
     else if (phase === 'fight') fight(dt);
-    else if (phase === 'lost') { lost.t += dt; if (lost.t > 3.2) toReady(); }
-    shake = Math.max(0, shake - dt / .28);
+    else if (phase === 'lost') { lost.t += dt; if (lost.t > 2.3) toReady(); }
+    shake = Math.max(0, shake - dt / .28); flash = Math.max(0, flash - dt / .22);
     if (boil) { boil.t += dt; if (boil.t > .7) boil = null; }
     if (lift) { lift.t += dt; if (!lift.card && lift.t > (still() ? .08 : .82)) { lift.card = true; if (phase === 'landed') showCard(); } if (lift.t > 1.35) lift = null; }
     for (const r of rings) r.age += dt; rings = rings.filter(r => r.age < 1.5);
@@ -391,7 +408,7 @@
       else if (f.runs > 0 && !tired) {
         f.mode = 'run'; f.runs--; f.dir = -f.dir; f.modeT = rand(1.3, 2) * runScale / (gear.control || 1);
         if (f.kind === 'jump') f.jump = 1;
-        buzz([30, 40, 30]); tone(140, .25, 'sawtooth', .07, 120); splashAt(f.u, fishD(), still() ? 4 : 12, 1.2); hint();
+        buzz([30, 40, 30]); tone(140, .25, 'sawtooth', .07, 120); splashAt(f.u, fishD(), still() ? 4 : 12, 1.2); if (!still()) shake = .55; hint();
       } else { f.mode = 'pull'; f.modeT = 2.5; }
     }
     const jumping = f.jump > .12;
@@ -403,7 +420,12 @@
     if ((f.mode === 'run' || jumping) && !hold) f.tension = Math.max(f.tension, .22);
     f.tension = clamp(f.tension, 0, 1);
     const zone = f.tension > .3 && f.tension < .8, slow = .72 + .28 * f.prof.duration;
-    const reelK = f.kind === 'deep' && zone ? 1.18 : 1;
+    // Smooth reel: line comes in faster while the player reels in the green band. The red band ends it.
+    const flowWas = f.flow;
+    if (f.tension >= .8) f.flow = 0; else if (zone && reel) f.flow = Math.min(1, f.flow + dt / 2.2);
+    if (flowWas < 1 && f.flow >= 1) { const first = !f.smooth; f.smooth = true; if (first) hint(); floaters.push({ text: 'Smooth reel!', u: f.u, d: fishD(), age: 0, col: '#ffd678' }); buzz(25); tone(990, .12, 'triangle', .08, 500); }
+    else if (flowWas >= .45 && !f.flow) floaters.push({ text: 'Too tight', u: f.u, d: fishD(), age: 0, col: '#ff9d85' });
+    const reelK = (f.kind === 'deep' && zone ? 1.18 : 1) * (zone ? 1 + .7 * f.flow : 1);
     if (jumping) { /* In the air the fish takes no line. */ }
     else if (reel) f.dist -= dt * (f.mode === 'run' ? -.5 : zone ? 3.3 * reelK : f.tension >= .8 ? 1.3 : 1.9) * (gear.reel || 1) * (tired ? 1.3 : 1) / slow;
     else f.dist += dt * (f.mode === 'run' ? 2.4 / runScale : .3);
@@ -419,7 +441,7 @@
     f.u += (target - f.u) * Math.min(1, dt * (f.mode === 'run' ? (f.kind === 'deep' ? .7 : 1.6) : .9));
     hooked.u = f.u; hooked.d = fishD(); hooked.dir = f.mode === 'run' && f.kind !== 'deep' ? f.dir : -Math.sign(f.u || 1);
     if (f.jump > 0) { const was = f.jump; f.jump -= dt / .95; if (was > .05 && f.jump <= .05) { f.dist += 1.5; splashAt(f.u, fishD(), still() ? 3 : 16, 1.5); hiss(.28, .18, 800); } }
-    if (reel && f.mode !== 'run') { f.click -= dt; if (f.click <= 0) { f.click = zone ? .07 : .12; tone(1700, .012, 'square', .02); } }
+    if (reel && f.mode !== 'run') { f.click -= dt; if (f.click <= 0) { f.click = zone ? .07 - .03 * f.flow : .12; tone(1700 + 500 * f.flow, .012, 'square', .02); } }
     if (!still() && Math.random() < dt * (f.mode === 'run' ? 8 : 2.2)) splashAt(f.u + rand(-.03, .03), fishD(), 2, .65);
     if (f.red > (f.hard > 1.5 ? .4 : f.hard > 1 ? .5 : .6)) { tone(900, .08, 'sawtooth', .12, -700); buzz(160); endCast('snap'); }
     else if (f.slack > 3.6) endCast('slack');
@@ -461,6 +483,13 @@
       if (f === hooked && F && F.jump > 0) continue;
       const p = proj(f.u, f.d), len = base * f.big * p.s, isHooked = f === hooked;
       drawShadow(ctx, p.x, p.y, len, f.dir, f.wig, f.alpha * (isHooked ? .82 : f.state === 'approach' ? .74 : .6) * (light === 2 ? .5 : P.light ? .55 : 1), light === 2 ? '#c9d6ea' : P.shadow);
+      if (f.gold && f.state !== 'flee') {
+        drawShadow(ctx, p.x, p.y, len, f.dir, f.wig, f.alpha * .7, '#f3cf6e');
+        ctx.fillStyle = '#fff3c4';
+        for (let i = 0; i < 5; i++) { const a = still() ? .5 : (t * .8 + i * .2) % 1, k = 1 - Math.abs(a - .5) * 2, r = k * (2 + i % 2) + .4, sx = p.x + Math.cos(i * 2.4 + 1) * len * .45, sy = p.y - 5 - Math.sin(i * 1.7) * len * .08 - a * 12; ctx.globalAlpha = f.alpha * k; ctx.fillRect(sx - r * 2, sy - .7, r * 4, 1.4); ctx.fillRect(sx - .7, sy - r * 2, 1.4, r * 4); }
+        ctx.globalAlpha = 1;
+        if (phase === 'ready' && f.state === 'cruise') { const a = still() ? .4 : (t * 1.1) % 1, rad = (22 + a * 26) * p.s + len * .32; ctx.strokeStyle = 'rgba(243,207,110,' + (1 - a).toFixed(2) + ')'; ctx.lineWidth = 2; ctx.beginPath(); ctx.ellipse(p.x, p.y, rad, rad * .42, 0, 0, TAU); ctx.stroke(); }
+      }
       if (gear.sonar && f.state === 'cruise' && phase === 'ready') { ctx.fillStyle = f.sp.rarity === 'legendary' ? '#f3cf6e' : f.sp.rarity === 'rare' ? '#9fd6e0' : 'rgba(255,255,255,.55)'; ctx.beginPath(); ctx.arc(p.x, p.y - len * .22 - 6, 2.5, 0, TAU); ctx.fill(); }
     }
     if (phase === 'ready' && !log.total && fish[0]) { const p = proj(fish[0].u, fish[0].d), a = (t * 1.1) % 1; ctx.strokeStyle = 'rgba(255,240,196,' + (1 - a) + ')'; ctx.lineWidth = 2; ctx.beginPath(); ctx.ellipse(p.x, p.y, (26 + a * 34) * p.s + 10, ((26 + a * 34) * p.s + 10) * .42, 0, 0, TAU); ctx.stroke(); }
@@ -477,7 +506,7 @@
     const cx = lerp(bx, tip.x, .62) - tension * W * .02, cy = lerp(by, tip.y, .78) - H * .05 * (1 - tension);
     if (end) {
       const sag = F ? (1 - tension) * 26 : phase === 'cast' ? 4 : 30;
-      ctx.strokeStyle = F ? (tension > .8 ? '#ff8a6b' : tension > .3 ? 'rgba(255,250,225,.9)' : 'rgba(255,250,225,.6)') : 'rgba(255,250,225,.72)'; ctx.lineWidth = F && tension > .8 ? 1.6 : 1;
+      ctx.strokeStyle = F ? (tension > .8 ? '#ff8a6b' : F.flow >= 1 ? '#ffd678' : tension > .3 ? 'rgba(255,250,225,.9)' : 'rgba(255,250,225,.6)') : 'rgba(255,250,225,.72)'; ctx.lineWidth = F && (tension > .8 || F.flow >= 1) ? 1.6 : 1;
       ctx.beginPath(); ctx.moveTo(tx, ty); ctx.quadraticCurveTo((tx + end.x) / 2 + (F && tension > .8 && !still() ? Math.sin(t * 95) * 2.2 : 0), (ty + end.y) / 2 + sag, end.x, end.y + (floatP ? -3 * floatP.s : 0)); ctx.stroke();
     }
     if (floatP) {
@@ -505,12 +534,13 @@
     // The rod: a tapered blank with a cork grip, drawn in short segments.
     ctx.lineCap = 'round'; let px = bx, py = by;
     for (let i = 1; i <= 16; i++) { const k = i / 16, a = 1 - k, x = a * a * bx + 2 * a * k * cx + k * k * tx, y = a * a * by + 2 * a * k * cy + k * k * ty; ctx.strokeStyle = k < .16 ? '#a8845a' : '#161c1a'; ctx.lineWidth = lerp(W < 700 ? 12 : 17, 1.6, Math.pow(k, .6)); ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(x, y); ctx.stroke(); if (k > .2 && i % 4 === 0) { ctx.strokeStyle = '#8f9a94'; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(x, y + 2, 2.4 * (1 - k) + 1, 0, TAU); ctx.stroke(); } px = x; py = y; }
-    ctx.fillStyle = 'rgba(240,244,236,.82)'; for (const p of drops) { ctx.globalAlpha = Math.min(1, p.life * 2.4); ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, TAU); ctx.fill(); } ctx.globalAlpha = 1;
+    for (const p of drops) { ctx.fillStyle = p.c || 'rgba(240,244,236,.82)'; ctx.globalAlpha = Math.min(1, p.life * 2.4); ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, TAU); ctx.fill(); } ctx.globalAlpha = 1;
     if (floaters.length) { ctx.textAlign = 'center'; for (const q of floaters) { const p = proj(q.u, q.d), a = q.age / 1.1; ctx.globalAlpha = a < .15 ? a / .15 : 1 - Math.pow(a, 3); ctx.font = '800 ' + Math.round(W < 700 ? 30 : 38) + 'px "Barlow Condensed",sans-serif'; const x = clamp(p.x, 80, W - 80), y = Math.max(120, p.y - 34 - a * 46); ctx.lineWidth = 4; ctx.strokeStyle = 'rgba(10,24,20,.7)'; ctx.strokeText(q.text.toUpperCase(), x, y); ctx.fillStyle = q.col; ctx.fillText(q.text.toUpperCase(), x, y); } ctx.globalAlpha = 1; }
     if (F && F.tension > .8) { const a = (F.tension - .8) * 3 * (still() ? .7 : .75 + .25 * Math.sin(t * 16)), g = ctx.createRadialGradient(W / 2, H / 2, Math.max(W, H) * .34, W / 2, H / 2, Math.max(W, H) * .7); g.addColorStop(0, 'rgba(200,40,20,0)'); g.addColorStop(1, 'rgba(200,40,20,' + a.toFixed(3) + ')'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); }
+    if (flash > 0) { ctx.fillStyle = 'rgba(255,255,255,' + (flash * .3).toFixed(3) + ')'; ctx.fillRect(0, 0, W, H); }
     if (F) {
-      const bar = $('cc-tension-fill'); bar.style.width = Math.round(F.tension * 100) + '%'; bar.dataset.zone = F.tension >= .8 ? 'red' : F.tension > .3 ? 'good' : 'slack';
-      $('cc-dist').textContent = Math.max(0, Math.round(F.dist - 4)) + ' m to go'; $('cc-fight').dataset.run = F.mode === 'run' ? '1' : '';
+      const bar = $('cc-tension-fill'); bar.style.width = Math.round(F.tension * 100) + '%'; bar.dataset.zone = F.tension >= .8 ? 'red' : F.flow >= 1 ? 'flow' : F.tension > .3 ? 'good' : 'slack';
+      $('cc-dist').textContent = Math.max(0, Math.round(F.dist - 4)) + ' m to go' + (F.flow > .2 ? ' · reel x' + (1 + .7 * F.flow).toFixed(1) : ''); $('cc-fight').dataset.run = F.mode === 'run' ? '1' : ''; $('cc-fight').dataset.flow = F.flow >= 1 ? '1' : '';
     }
   }
 
@@ -519,7 +549,7 @@
   function toast(text) { const el = $('cc-toast'); el.textContent = text; el.hidden = false; el.classList.remove('show'); void el.offsetWidth; el.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => { el.hidden = true; }, 2200); }
   function hint() {
     const el = $('cc-hint'); let text = '', sub = '';
-    if (phase === 'ready') { text = 'Tap the water to cast'; sub = log.total ? 'Aim for a shadow. A big shadow is a big fish.' : 'Aim for the fish shadow in the ring.'; }
+    if (phase === 'ready') { text = 'Tap the water to cast'; sub = !log.total ? 'Aim for the fish shadow in the ring.' : fish.some(f => f.gold && f.state === 'cruise') ? 'The gold shadow is a trophy fish. It leaves soon.' : 'Aim for a shadow. A big shadow is a big fish.'; }
     else if (phase === 'cast') text = '';
     else if (phase === 'wait') { text = 'Watch the float'; sub = 'Tap when it goes under. Not before.'; }
     else if (phase === 'strike') { text = 'Tap now!'; }
@@ -529,7 +559,7 @@
       else if (F.mode === 'run' && F.kind === 'deep') { text = 'It digs down'; sub = 'Let go before the bar turns red.'; }
       else if (F.mode === 'run') { text = 'It runs. Let go!'; sub = 'Hold again when the bar drops.'; }
       else if (F.kind === 'deep') { text = 'Hold to reel'; sub = 'Heavy fish. Let go before the bar turns red.'; }
-      else { text = 'Hold to reel'; sub = 'Keep the bar in the green band. Let go before the red.'; }
+      else { text = 'Hold to reel'; sub = F.smooth ? 'Smooth reel. Stay in the green band.' : 'Stay in the green band to reel faster. Let go before the red.'; }
     }
     else if (phase === 'lost') { text = { miss: 'Too late. It let go.', snap: 'The line broke.', slack: 'The hook came loose.' }[lost.reason]; sub = { miss: 'Tap the moment the float goes under.', snap: 'Let go when the bar turns red.', slack: 'Hold to keep the line tight.' }[lost.reason]; }
     el.innerHTML = text ? '<b>' + esc(text) + '</b>' + (sub ? '<span>' + esc(sub) + '</span>' : '') : '';
@@ -553,21 +583,32 @@
     $('cc-level').textContent = 'LV ' + C.level(career); $('cc-coins').textContent = career.coins.toLocaleString();
     $('cc-log-count').textContent = Object.keys(log.collected).length + '/' + G.species.length;
     $('cc-goal').textContent = goalText();
+    const lvl = C.level(career), def = C.questOf(quest), put = (id, fn) => { const el = $(id); if (el) fn(el); };
+    put('cc-xp', el => { el.style.width = (lvl >= 30 ? 100 : Math.round(career.xp % 180 / 1.8)) + '%'; });
+    put('cc-streak', el => { el.hidden = streak < 1; el.innerHTML = '<b>Streak ' + streak + '</b><span>next fish +' + C.streakPct(streak + 1) + '%</span>'; el.dataset.hot = streak > 2 ? '1' : ''; });
+    put('cc-quest', el => { const key = def.id + ':' + quest.done; if (el.dataset.key && el.dataset.key !== key) { el.classList.remove('new'); void el.offsetWidth; el.classList.add('new'); } el.dataset.key = key; $('cc-quest-pay').textContent = '+' + def.coins + ' coins'; $('cc-quest-text').textContent = def.text; $('cc-quest-bar').style.width = Math.round(quest.n / def.need * 100) + '%'; $('cc-quest-n').textContent = quest.n + ' of ' + def.need; });
     $('cc-sound').setAttribute('aria-pressed', String(sound)); $('cc-sound').textContent = sound ? 'Sound on' : 'Sound off';
   }
   const imperial = sz => (sz.length / 2.54 >= 24 ? (sz.length / 2.54).toFixed(0) : (sz.length / 2.54).toFixed(1)) + ' in · ' + (sz.weight * 2.20462 >= 10 ? (sz.weight * 2.20462).toFixed(0) : (sz.weight * 2.20462).toFixed(1)) + ' lb';
   function artTo(el, sp, pad = .86) { const r = Math.min(window.devicePixelRatio || 1, 2), w = el.clientWidth || 300, h = el.clientHeight || 120; el.width = w * r; el.height = h * r; const c = el.getContext('2d'); c.setTransform(r, 0, 0, r, 0, 0); c.clearRect(0, 0, w, h); const [D] = SHAPES[sp.shape] || SHAPES.trout, long = sp.shape === 'billfish' || sp.shape === 'sail' ? 128 : 104, len = Math.min(w * pad / (long / 100), h * .8 / ((D * 2 + (sp.shape === 'sail' ? 40 : 22)) / 100)); c.translate(w / 2 - (long - 100) / 200 * len, h / 2 + (sp.shape === 'sail' ? len * .12 : len * .02)); drawFish(c, sp, len); }
+  let payTimer = 0, cardAt = 0;
   function showCard() {
     const k = lastCatch, sp = k.sp, card = $('cc-card');
-    $('cc-card-rarity').textContent = (k.isNew ? 'New species · ' : '') + sp.rarity.charAt(0).toUpperCase() + sp.rarity.slice(1); $('cc-card-rarity').dataset.rarity = sp.rarity;
+    $('cc-card-rarity').textContent = (k.isNew ? 'New species · ' : '') + (k.gold ? 'Trophy fish · ' : '') + sp.rarity.charAt(0).toUpperCase() + sp.rarity.slice(1); $('cc-card-rarity').dataset.rarity = sp.rarity;
+    $('cc-card-img').parentNode.dataset.glow = k.gold || sp.rarity === 'legendary' ? 'gold' : sp.rarity === 'rare' ? 'rare' : '';
     $('cc-card-name').textContent = sp.name;
     $('cc-card-size').innerHTML = '<b>' + imperial(k.sz) + '</b> <span>' + k.sz.length + ' cm · ' + k.sz.weight.toFixed(2) + ' kg</span>';
-    const tags = []; if (k.bestWeight && log.total > 1) tags.push('Your heaviest fish'); else if (k.bestSpecies && !k.isNew) tags.push('Your longest ' + sp.name.toLowerCase()); if (k.reward.trophy) tags.push('Trophy size'); if (k.clean) tags.push('Clean fight'); if (k.quick) tags.push('Fast strike'); if (k.light) tags.push('Caught at ' + k.light.toLowerCase()); if (k.dailyDone) tags.push('Daily bonus'); if (k.levelUp) tags.push('Level ' + C.level(career)); if (streak > 1) tags.push(streak + ' in a row');
-    $('cc-card-tags').innerHTML = tags.map(x => '<li>' + esc(x) + '</li>').join('');
+    const tags = []; if (k.bestWeight && log.total > 1) tags.push('Your heaviest fish'); else if (k.bestSpecies && !k.isNew) tags.push('Your longest ' + sp.name.toLowerCase()); if (k.light) tags.push('Caught at ' + k.light.toLowerCase()); if (k.dailyDone) tags.push('Daily bonus');
+    $('cc-card-tags').innerHTML = tags.map(x => '<li>' + esc(x) + '</li>').join('') + k.extra.parts.map(([label, n], i) => '<li class="pay" style="animation-delay:' + (.25 + i * .09).toFixed(2) + 's">' + esc(label) + ' <b>+' + n + '</b></li>').join('');
+    const more = []; if (k.questDone) more.push('<b>Quest done</b> ' + esc(k.questDone.text.split('. ')[0]) + ' · +' + k.questDone.coins + ' coins'); if (k.levelUp) more.push('<b>Level ' + C.level(career) + '</b>' + (k.opened.length ? ' New place' + (k.opened.length > 1 ? 's' : '') + ': ' + esc(k.opened.slice(0, 3).map(p => p.name).join(', ')) : ''));
+    const box = $('cc-card-extra'); if (box) { box.innerHTML = more.join('<br>'); box.hidden = !more.length; }
     const pct = v => (clamp((v - sp.min) / (sp.max - sp.min), 0, 1) * 100).toFixed(1), best = log.collected[sp.id], range = $('cc-card-range');
     if (range) range.innerHTML = '<i><b style="left:' + pct(k.sz.length) + '%"></b>' + (best && best.length > k.sz.length ? '<u style="left:' + pct(best.length) + '%"></u>' : '') + '</i><span>' + sp.min + ' cm</span><span>' + (best && best.length > k.sz.length ? 'Your best: ' + best.length + ' cm' : k.isNew ? 'Size range in this game' : 'Your new best') + '</span><span>' + sp.max + ' cm</span>';
     $('cc-card-fact').textContent = sp.fact || '';
-    $('cc-card-reward').textContent = '+' + k.reward.xp + ' XP · +' + k.reward.coins + ' coins';
+    const coins = k.reward.coins + k.extra.coins, xp = k.reward.xp + k.extra.xp, pay = $('cc-card-reward'), show = n => { pay.textContent = '+' + n + ' coins · +' + xp + ' XP'; };
+    clearInterval(payTimer); show(still() ? coins : k.reward.coins);
+    if (!still() && coins > k.reward.coins) { let i = 0; payTimer = setInterval(() => { i++; show(Math.round(lerp(k.reward.coins, coins, Math.min(1, i / 14)))); if (i >= 14) clearInterval(payTimer); }, 45); }
+    cardAt = performance.now();
     const link = $('cc-card-real'); link.href = place ? place.canonicalPath : '/environments/' + G.waters[water].route + '/'; link.textContent = place ? 'Plan ' + place.name + ' for real ↗' : ({ river: 'Fish rivers and streams', lake: 'Fish lakes and reservoirs', ice: 'Go ice fishing', flats: 'Fish saltwater flats', offshore: 'Fish offshore', reef: 'Fish a reef' }[water]) + ' for real ↗';
     card.hidden = false; showArt($('cc-card-img'), $('cc-card-art'), sp, 640); card.classList.remove('in'); void card.offsetWidth; card.classList.add('in');
     setTimeout(() => $('cc-again').focus({ preventScroll: true }), 50);
@@ -647,6 +688,7 @@
   $('cc-sound').onclick = () => { sound = !sound; write('castward-sound', sound ? 'on' : 'off'); hud(); if (sound) tone(660, .12, 'triangle', .1); };
   $('cc-full').onclick = () => { const on = !root.classList.contains('cc-fullview'); root.classList.toggle('cc-fullview', on); document.documentElement.classList.toggle('cc-lock', on); $('cc-full').setAttribute('aria-pressed', String(on)); $('cc-full').textContent = on ? 'Exit full view' : 'Full view'; requestAnimationFrame(resize); };
   $('cc-again').onclick = again;
+  $('cc-card').addEventListener('click', e => { if (e.target === e.currentTarget && performance.now() - cardAt > 600) again(); });
   if ($('cc-share')) $('cc-share').onclick = shareCatch;
   $('cc-card-log').onclick = () => openSheet('cc-log-sheet');
   if ($('cc-daily-go')) $('cc-daily-go').onclick = () => { setWater(daily.water, null); renderDaily(); $('cc-stage').scrollIntoView({ block: 'start', behavior: still() ? 'auto' : 'smooth' }); };
@@ -657,12 +699,12 @@
     if (paused) return;
     if (phase === 'wait') tapWait(); else if (phase === 'strike') hook(); else if (phase === 'fight') hold = true;
   }
-  canvas.addEventListener('pointerdown', e => { if (e.button > 0) return; if (phase === 'lost' && lost.t > .7 && !paused) toReady(); const p = point(e); tapStart = phase === 'ready' ? { ...p, id: e.pointerId, time: performance.now() } : null; if (phase === 'fight') { try { canvas.setPointerCapture(e.pointerId); } catch {} } press(p); });
+  canvas.addEventListener('pointerdown', e => { if (e.button > 0) return; if (phase === 'lost' && lost.t > .45 && !paused) toReady(); const p = point(e); tapStart = phase === 'ready' ? { ...p, id: e.pointerId, time: performance.now() } : null; if (phase === 'fight') { try { canvas.setPointerCapture(e.pointerId); } catch {} } press(p); });
   canvas.addEventListener('pointerup', e => { hold = false; if (tapStart && tapStart.id === e.pointerId && phase === 'ready' && !paused) { const p = point(e); if (Math.hypot(p.x - tapStart.x, p.y - tapStart.y) < 14) castTo(p.x, p.y); } tapStart = null; });
   canvas.addEventListener('pointercancel', () => { hold = false; tapStart = null; });
   canvas.addEventListener('contextmenu', e => e.preventDefault());
   canvas.addEventListener('keydown', e => {
-    if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (e.repeat) return; if (phase === 'lost' && lost.t > .7) toReady(); if (phase === 'ready') { if (!aim) aim = { u: fish[0] ? fish[0].u : 0, d: fish[0] ? fish[0].d : .5 }; const p = proj(aim.u, aim.d); castTo(p.x, p.y); } else if (phase === 'landed') again(); else press(); }
+    if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (e.repeat) return; if (phase === 'lost' && lost.t > .45) toReady(); if (phase === 'ready') { if (!aim) aim = { u: fish[0] ? fish[0].u : 0, d: fish[0] ? fish[0].d : .5 }; const p = proj(aim.u, aim.d); castTo(p.x, p.y); } else if (phase === 'landed') again(); else press(); }
     else if (e.key.startsWith('Arrow') && phase === 'ready') { e.preventDefault(); aim = aim || { u: 0, d: .5 }; keyAim = true; if (e.key === 'ArrowLeft') aim.u -= .08; if (e.key === 'ArrowRight') aim.u += .08; if (e.key === 'ArrowUp') aim.d += .05; if (e.key === 'ArrowDown') aim.d -= .05; aim.u = clamp(aim.u, -1, 1); aim.d = clamp(aim.d, .16, .88); }
   });
   canvas.addEventListener('keyup', e => { if (e.key === ' ' || e.key === 'Enter') hold = false; });
@@ -690,6 +732,6 @@
   resize(); setWater(startWater, startPlace || null); renderLog(); renderDaily();
   if (dailyBonus && log.total) setTimeout(() => toast('Welcome back. Day ' + career.streak + ': coins added.'), 900);
   // Test hooks: read the state, or move the clock by hand (browser tests run with a throttled frame clock).
-  window.CastwardPlay = { advance(sec, quiet) { for (let left = sec; left > 1e-6; left -= 1 / 60) step(Math.min(1 / 60, left)); if (!quiet) draw(); }, bench(n = 120) { const t0 = performance.now(); for (let i = 0; i < n; i++) { t += 1 / 60; draw(); } return (performance.now() - t0) / n; }, shareCanvas, light(n) { light = n % LIGHTS.length; lightCasts = 0; bake(); hud(); }, state: () => ({ light: LIGHTS[light].name, rarity: hooked ? hooked.sp.rarity : '', size: hooked ? hooked.spec.size : 0, reason: lost ? lost.reason : '', phase, water, tension: F ? F.tension : 0, mode: F ? F.mode : '', kind: F ? F.kind : '', jump: F ? F.jump : 0, dist: F ? F.dist : 0, fish: fish.map(f => { const p = proj(f.u, f.d); return { x: Math.round(p.x), y: Math.round(p.y), state: f.state, id: f.sp.id }; }), total: log.total, coins: career.coins }) };
+  window.CastwardPlay = { advance(sec, quiet) { for (let left = sec; left > 1e-6; left -= 1 / 60) step(Math.min(1 / 60, left)); if (!quiet) draw(); }, bench(n = 120) { const t0 = performance.now(); for (let i = 0; i < n; i++) { t += 1 / 60; draw(); } return (performance.now() - t0) / n; }, shareCanvas, light(n) { light = n % LIGHTS.length; lightCasts = 0; bake(); hud(); }, gold() { const f = addGold(); f.u = .1; f.d = .5; f.alpha = 1; hint(); return f.sp.id; }, quest(id) { quest.id = id; quest.n = 0; quest.ids = []; hud(); }, state: () => ({ streak, quest: { id: quest.id, n: quest.n, done: quest.done }, flow: F ? F.flow : 0, gold: fish.filter(f => f.gold).length, lostT: lost ? lost.t : 0, level: C.level(career), xp: career.xp, light: LIGHTS[light].name, rarity: hooked ? hooked.sp.rarity : '', size: hooked ? hooked.spec.size : 0, reason: lost ? lost.reason : '', phase, water, tension: F ? F.tension : 0, mode: F ? F.mode : '', kind: F ? F.kind : '', jump: F ? F.jump : 0, dist: F ? F.dist : 0, fish: fish.map(f => { const p = proj(f.u, f.d); return { x: Math.round(p.x), y: Math.round(p.y), state: f.state, id: f.sp.id }; }), total: log.total, coins: career.coins }) };
   wake();
 })();

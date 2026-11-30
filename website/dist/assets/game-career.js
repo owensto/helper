@@ -57,6 +57,58 @@
   return {text:'Choose a new water. Level '+level(s)+' is yours.',action:'map'};
  }
  function weekly(date,places){const week=Math.floor((Date.parse(date)-345600000)/604800000);return places[G.seed('week-'+week)%places.length];}
- const api={gear,level,firstCast,nextGoal,restore,targets,effects,buy,travel,visit,land,weekly};
+ // Quests: one short goal at a time. The first three come in a fixed order, then the order is random.
+ const quests=[
+  {id:'first',text:'Land your first fish',need:1,coins:40},
+  {id:'row2',text:'Land 2 fish in a row',need:2,coins:60,row:true},
+  {id:'kinds2',text:'Catch 2 different species',need:2,coins:70,kinds:true},
+  {id:'row3',text:'Land 3 fish in a row',need:3,coins:90,row:true},
+  {id:'kinds3',text:'Catch 3 different species',need:3,coins:90,kinds:true},
+  {id:'fast2',text:'Land 2 fish with a fast strike',need:2,coins:80,on:e=>e.quick},
+  {id:'clean2',text:'Land 2 fish with the bar out of the red',need:2,coins:80,on:e=>e.clean},
+  {id:'smooth1',text:'Land a fish with a smooth reel',need:1,coins:80,on:e=>e.smooth},
+  {id:'rare1',text:'Land a rare or legendary fish',need:1,coins:110,on:e=>e.rarity==='rare'||e.rarity==='legendary'},
+  {id:'trophy1',text:'Land a trophy fish. Cast on a gold shadow.',need:1,coins:120,on:e=>e.trophy},
+  {id:'low1',text:'Land a fish at dusk, night or dawn',need:1,coins:70,on:e=>e.low},
+  {id:'new1',text:'Catch a species new to your Fish Log',need:1,coins:110,on:e=>e.isNew},
+  {id:'five',text:'Land 5 fish',need:5,coins:90}
+ ];
+ const questOf=q=>quests.find(x=>x.id===q.id)||quests[0];
+ function questPick(q,ctx={},rng=Math.random){
+  const intro=['first','row2','kinds2'];let id=q.done<intro.length?intro[q.done]:null;
+  if(id==='first'&&ctx.total>0){q.done=1;id=intro[1];}
+  if(!id){const pool=quests.filter(x=>!intro.includes(x.id)&&x.id!==q.last&&!(x.id==='new1'&&ctx.complete));id=pool[Math.floor(rng()*pool.length)%pool.length].id;}
+  q.id=id;q.n=0;q.ids=[];return q;
+ }
+ function questRestore(raw,ctx={},rng=Math.random){
+  const d=raw&&typeof raw==='object'?raw:{},q={v:1,id:'',n:0,ids:[],done:natural(d.done,100000),last:typeof d.last==='string'?d.last:'',best:natural(d.best,100000)};
+  const def=quests.find(x=>x.id===d.id);
+  if(!def||(def.id==='new1'&&ctx.complete))return questPick(q,ctx,rng);
+  q.id=def.id;q.n=Math.min(def.need-1,natural(d.n));q.ids=Array.isArray(d.ids)?[...new Set(d.ids.filter(id=>G.species.some(s=>s.id===id)))].slice(0,def.need-1):[];if(def.kinds)q.n=q.ids.length;return q;
+ }
+ // e: {type:'land',id,rarity,trophy,quick,clean,smooth,low,isNew} or {type:'lose'}. Returns the finished quest, or null.
+ function questEvent(q,e,ctx={},rng=Math.random){
+  const def=questOf(q);
+  if(e.type==='lose'){if(def.row)q.n=0;return null;}
+  if(def.kinds){if(!q.ids.includes(e.id))q.ids.push(e.id);q.n=q.ids.length;}
+  else if(!def.on||def.on(e))q.n++;
+  if(q.n<def.need)return null;
+  q.done++;q.last=def.id;questPick(q,ctx,rng);return def;
+ }
+ // Extra coins and XP for one landed fish. The streak adds 10% for each fish in a row, up to 100%. base = the coins that land() paid. streak = fish landed in a row, this one included.
+ function bonus(e,streak=1,base=0){
+  const parts=[];let xp=0;
+  if(e.rarity==='rare'){parts.push(['Rare fish',40]);xp+=30;}
+  if(e.rarity==='legendary'){parts.push(['Legendary fish',140]);xp+=100;}
+  if(e.trophy){parts.push(['Trophy size',60]);xp+=30;}
+  if(e.quick)parts.push(['Fast strike',10]);
+  if(e.smooth)parts.push(['Smooth reel',15]);
+  if(e.clean)parts.push(['Clean fight',10]);
+  const pct=streakPct(streak),sum=parts.reduce((n,p)=>n+p[1],0);
+  if(pct)parts.push([streak+' in a row',Math.round((base+sum)*pct/100)]);
+  return {parts,xp,coins:parts.reduce((n,p)=>n+p[1],0)};
+ }
+ const streakPct=n=>Math.min(10,Math.max(0,natural(n)-1))*10;
+ const api={gear,level,firstCast,nextGoal,restore,targets,effects,buy,travel,visit,land,weekly,quests,questOf,questPick,questRestore,questEvent,bonus,streakPct};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else scope.CastwardCareer=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
