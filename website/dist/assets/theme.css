@@ -1195,7 +1195,7 @@ body[data-page=home] .short-tile b {
   border-color: var(--forest);
   color: #fffef9;
 }
-.article-aside .plan-cta h3 { color: #fffef9; }
+.article-aside .plan-cta :is(h2,h3) { color: #fffef9; }
 .article-aside .plan-cta .eyebrow { color: var(--sand); }
 .article-aside .plan-cta p { color: #dce6de; }
 .article-aside .plan-cta .btn {
