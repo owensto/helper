@@ -69,7 +69,7 @@ def compile_into(trips, root):
             record = local[trip['id']]
             assert record['place'] == trip['place'], trip['id']
             assert record['sourceUrls'] and all(valid_source(u) for u in record['sourceUrls']), trip['id']
-            assert set(record['sourceUrls']) <= {u for t in trip['speciesEvidence'] for u in t['sourceUrls']}, trip['id']
+            assert set(record['sourceUrls']) <= ({u for t in trip['speciesEvidence'] for u in t['sourceUrls']} | set(trip.get('speciesResearchUrls', []))), trip['id']
             trip['localDescription'] = record
             if record.get('season'):
                 trip['season'] = record['season']
@@ -98,7 +98,15 @@ def install(pages, trips, origin, dist):
         if local:
             module = '<section class="wrap prose-block" id="local-water-description"><h2>What should you know before this trip?</h2>'
             module += '<p class="small">Updated ' + escape(local['reviewed']) + '</p>'
-            module += ''.join('<p>' + escape(p) + '</p>' for p in local['paragraphs'])
+            if local.get('answerFirst'):
+                page['body'], replaced = re.subn(r'(<h1[^>]*>.*?</h1>)\s*<p[^>]*>.*?</p>', lambda m: m[1] + '<p>' + escape(local['paragraphs'][0]) + '</p>', page['body'], count=1, flags=re.S)
+                assert replaced == 1, trip['id']
+                module += '<div class="field-table-scroll"><table><thead><tr><th>Trip choice</th><th>What to check</th><th>Source / checked</th></tr></thead><tbody>'
+                for (label, detail), source_index in zip(local['facts'], local['factSources'], strict=True):
+                    url = local['sourceUrls'][source_index]
+                    module += '<tr><th scope="row">' + escape(label) + '</th><td>' + escape(detail) + '</td><td><a href="' + escape(url, quote=True) + '">Source</a> · ' + escape(local['reviewed']) + '</td></tr>'
+                module += '</tbody></table></div><link rel="stylesheet" href="/assets/field-reference.css">'
+            module += ''.join('<p>' + escape(p) + '</p>' for p in local['paragraphs'][1 if local.get('answerFirst') else 0:])
             module += '<script type="application/ld+json">' + json.dumps({
                 '@context': 'https://schema.org', '@type': 'Article',
                 'headline': trip['title'], 'mainEntityOfPage': origin + path,
@@ -106,7 +114,7 @@ def install(pages, trips, origin, dist):
                 'author': {'@type': 'Organization', 'name': 'Castward', 'url': origin + '/about/'},
                 'citation': local['sourceUrls'],
             }).replace('</', '<\\/') + '</script>'
-            if local.get('facts'):
+            if local.get('facts') and not local.get('answerFirst'):
                 module += '<h3>What should you check before the trip?</h3><dl>' + ''.join('<dt>' + escape(k) + '</dt><dd>' + escape(v) + '</dd>' for k, v in local['facts']) + '</dl>'
             if local.get('faq'):
                 module += ''.join('<details><summary>' + escape(q) + '</summary><p>' + escape(a) + '</p></details>' for q, a in local['faq'])

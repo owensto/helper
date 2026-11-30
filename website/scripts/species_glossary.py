@@ -214,6 +214,9 @@ def install(pages, root, add, trips, data):
         aliases = []
         seen = set()
         for a in s['localNames']:
+            # A generic salmon alias is not a trout identification.
+            if 'trout' in s['id'] and a['name'] == 'Salmon' and a['region'] == 'Australia':
+                continue
             key = (a['name'], a['region'], a.get('language', 'English'))
             if key in seen:
                 continue
@@ -232,13 +235,16 @@ def install(pages, root, add, trips, data):
             body += '<p>Fishing seasons differ by water and region. Check the local fisheries agency for your chosen place and dates.</p>'
         else:
             body += '<p>These are fishing patterns from the linked sources. Check the agency for current legal seasons and closures.</p>'
-        body += '</section><section id="regulations"><h2>Regulations and identification</h2><ul class="field-trip-links">'
+        body += '</section><section id="regulations"><h2>Which rules apply to your water?</h2><p>Check the <a href="/fishing-licenses/">licence and local fishing rules</a> for your destination before you fish.</p><ul class="field-trip-links">'
         for r in s['regulationNotes']:
+            # Marine rules cannot establish regulations for freshwater-only fish.
+            if s.get('waterTypes') == ['Freshwater'] and r['region'] == 'United States marine waters':
+                continue
             body += '<li>' + link(r['url'], r['region'] + ' — ' + r['agency']) + '<p class="small">' + E(r['note']) + '</p></li>'
         body += '</ul></section><section><h2>Source records</h2>'
         if s['regions']:
             body += '<details><summary>Countries where this fish is recorded</summary><p>' + E(' · '.join(s['regions'])) + '</p><p class="small">A country record does not establish local abundance, fishing access or a legal target.</p></details>'
-        body += source_links(s['sourceUrls']) + '</section></article><aside class="field-aside"><span class="eyebrow">KNOW THE WORDS</span><h2>Local fishing language.</h2><p>Check what anglers call this fish in the place you plan to visit.</p>' + link('/glossary/?q=' + s['id'], 'Search the glossary', 'btn outline') + '<p>' + link('/species/', 'All fish species') + '</p></aside></div>' + assets
+        body += source_links(s['sourceUrls']) + '</section></article><aside class="field-aside"><span class="eyebrow">KNOW THE WORDS</span><h2>What do local anglers call this fish?</h2><p>Compare the local name with the scientific name before you choose your target.</p>' + link('/glossary/?q=' + s['id'], 'Search the glossary', 'btn outline') + '<p>' + link('/species/', 'All fish species') + '</p></aside></div>' + assets
         add(species_url(s['id']), s['name'] + ' fishing, local names and destinations | Castward', 'Find ' + s['name'].lower() + ' names, source-linked destinations, seasonal evidence and official fisheries links.', body, 'species-detail')
         if answer:
             pages[species_url(s['id'])].update(title=answer['title'], desc=answer['description'], modified=answer['updated'])

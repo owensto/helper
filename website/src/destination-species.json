@@ -4560,13 +4560,65 @@
       "country": "United States",
       "state": "California",
       "region": "North America",
-      "status": "unverified",
-      "targets": [],
+      "status": "reviewed-source",
+      "targets": [
+        {
+          "speciesId": "largemouth-bass",
+          "commonName": "Largemouth bass",
+          "sourceUrls": [
+            "https://www.fs.usda.gov/media/134500",
+            "https://www.recreation.gov/camping/gateways/43"
+          ],
+          "scopeNotes": [
+            "The linked water-specific source documents this species; no catch or abundance is promised."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "rainbow-trout",
+          "commonName": "Rainbow trout",
+          "sourceUrls": [
+            "https://www.fs.usda.gov/media/134500",
+            "https://www.recreation.gov/camping/gateways/43"
+          ],
+          "scopeNotes": [
+            "The linked water-specific source documents this species; no catch or abundance is promised."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "spotted-bass",
+          "commonName": "Spotted bass",
+          "sourceUrls": [
+            "https://www.fs.usda.gov/media/134500",
+            "https://www.recreation.gov/camping/gateways/43"
+          ],
+          "scopeNotes": [
+            "The linked water-specific source documents this species; no catch or abundance is promised."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        }
+      ],
       "seasons": [],
       "seasonStatus": "unverified",
       "methods": [],
       "methodStatus": "unverified",
-      "sourceUrls": [],
+      "sourceUrls": [
+        "https://www.fs.usda.gov/media/134500",
+        "https://www.recreation.gov/camping/gateways/43"
+      ],
       "researchSourceUrls": [
         "https://filelib.wildlife.ca.gov/Public/OSPR/WebMapping/GRP/UpperSacRiverGRP/Upper_Sacto_River_Comprehensive_Feb_2020_Secured.pdf",
         "https://filelib.wildlife.ca.gov/public/OSPR/WebMapping/GRP/UpperSacRiverGRP/SAC-150.pdf",
@@ -4592,10 +4644,12 @@
         "https://filelib.wildlife.ca.gov/Public/OSPR/WebMapping/GRP/UpperSacRiverGRP/SAC-190.pdf",
         "https://wildlife.ca.gov/Fishing/Hatcheries/Darrah-Springs/Species-Raised",
         "https://wildlife.ca.gov/Conservation/SSC/Fishes",
-        "https://wildlife.ca.gov/Fishing/Inland/Sacramento-Perch"
+        "https://wildlife.ca.gov/Fishing/Inland/Sacramento-Perch",
+        "https://www.fs.usda.gov/media/134500",
+        "https://www.recreation.gov/camping/gateways/43"
       ],
       "unverifiedCandidates": "Spotted bass",
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-11-30"
     },
     {
       "id": "na-us-ca-009",
@@ -5029,16 +5083,50 @@
       "country": "United States",
       "state": "Nevada",
       "region": "North America",
-      "status": "source-linked",
+      "status": "reviewed-source",
       "targets": [
         {
           "speciesId": "striped-bass",
           "commonName": "Striped bass",
           "sourceUrls": [
-            "https://www.ndow.org/blog/fishing-report-09-01-2026/"
+            "https://www.ndow.org/blog/fishing-report-09-01-2026/",
+            "https://www.ndow.org/waters/lake-mead/",
+            "https://www.nps.gov/lake/planyourvisit/fishing.htm"
           ],
           "scopeNotes": [
-            "The source documents striped bass in the Lake Mead / Nevada base fishery. Check the source for the exact reach or departure area."
+            "The linked water-specific source documents this species; no catch or abundance is promised."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "channel-catfish",
+          "commonName": "Channel catfish",
+          "sourceUrls": [
+            "https://www.ndow.org/waters/lake-mead/",
+            "https://www.nps.gov/lake/planyourvisit/fishing.htm"
+          ],
+          "scopeNotes": [
+            "The linked water-specific source documents this species; no catch or abundance is promised."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "largemouth-bass",
+          "commonName": "Largemouth bass",
+          "sourceUrls": [
+            "https://www.ndow.org/waters/lake-mead/",
+            "https://www.nps.gov/lake/planyourvisit/fishing.htm"
+          ],
+          "scopeNotes": [
+            "The linked water-specific source documents this species; no catch or abundance is promised."
           ],
           "status": "reviewed-source",
           "seasons": [],
@@ -5052,7 +5140,9 @@
       "methods": [],
       "methodStatus": "unverified",
       "sourceUrls": [
-        "https://www.ndow.org/blog/fishing-report-09-01-2026/"
+        "https://www.ndow.org/blog/fishing-report-09-01-2026/",
+        "https://www.ndow.org/waters/lake-mead/",
+        "https://www.nps.gov/lake/planyourvisit/fishing.htm"
       ],
       "researchSourceUrls": [
         "https://www.ndow.org/waters/lake-mead/",
@@ -5070,10 +5160,11 @@
         "https://www.ndow.org/waters/lake-mohave/",
         "https://www.ndow.org/species/razorback-sucker/",
         "https://www.ndow.org/species/bonytail-chub/",
-        "https://www.ndow.org/get-outside/fishing-stocking-reports/database/"
+        "https://www.ndow.org/get-outside/fishing-stocking-reports/database/",
+        "https://www.nps.gov/lake/planyourvisit/fishing.htm"
       ],
       "unverifiedCandidates": null,
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-11-30"
     },
     {
       "id": "na-us-nv-003",
@@ -8414,7 +8505,7 @@
       "country": "United States",
       "state": "Utah",
       "region": "North America",
-      "status": "source-linked",
+      "status": "reviewed-source",
       "targets": [
         {
           "speciesId": "cutthroat-trout",
@@ -8430,6 +8521,38 @@
           "seasonStatus": "unverified",
           "methods": [],
           "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "rainbow-trout",
+          "commonName": "Rainbow trout",
+          "sourceUrls": [
+            "https://wildlife.utah.gov/fishing/records",
+            "https://fishwest.com/pages/fishing-report-weber-river"
+          ],
+          "scopeNotes": [
+            "The linked water-specific source documents this species; no catch or abundance is promised."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "mountain-whitefish",
+          "commonName": "Mountain whitefish",
+          "sourceUrls": [
+            "https://wildlife.utah.gov/fishing/records",
+            "https://fishwest.com/pages/fishing-report-weber-river"
+          ],
+          "scopeNotes": [
+            "The linked water-specific source documents this species; no catch or abundance is promised."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
         }
       ],
       "seasons": [],
@@ -8437,7 +8560,9 @@
       "methods": [],
       "methodStatus": "unverified",
       "sourceUrls": [
-        "https://wildlife.utah.gov/blog/2024/09/03/the-not-so-simple-definition-of-species"
+        "https://wildlife.utah.gov/blog/2024/09/03/the-not-so-simple-definition-of-species",
+        "https://wildlife.utah.gov/fishing/records",
+        "https://fishwest.com/pages/fishing-report-weber-river"
       ],
       "researchSourceUrls": [
         "https://wildlife.utah.gov/guidebooks/fishing_guidebook.pdf",
@@ -8455,10 +8580,11 @@
         "https://wildlife.utah.gov/?catid=2&id=44&option=com_content&view=article",
         "https://wildlife.utah.gov/rules/r657-13?highlight=WyJ3ZWJlciIsInJpdmVycyIsInJpdmVyIiwicml2ZXIncyJd",
         "https://wildlife.utah.gov/fishing/records",
-        "https://wildlife.utah.gov/waterbirdsurvey/SurveyAreaPages/22OgdenBay.htm"
+        "https://wildlife.utah.gov/waterbirdsurvey/SurveyAreaPages/22OgdenBay.htm",
+        "https://fishwest.com/pages/fishing-report-weber-river"
       ],
       "unverifiedCandidates": null,
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-11-30"
     },
     {
       "id": "na-us-ut-004",
