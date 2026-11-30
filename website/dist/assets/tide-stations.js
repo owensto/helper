@@ -26,6 +26,48 @@
       }, () => { status.textContent = 'Location is off. Search by name.'; }, {timeout: 8000});
     });
   }
+  const state = document.querySelector('[data-tide-state]');
+  if (state) {
+    const list = state.querySelector('[data-state-cards]'), cards = [...list.children], map = state.querySelector('.state-map');
+    const p2 = s => Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10), +s.slice(11, 13), +s.slice(14, 16));
+    const clk = ms => { const d = new Date(ms), h = d.getUTCHours(); return (h % 12 || 12) + ':' + pad(d.getUTCMinutes()) + (h < 12 ? ' AM' : ' PM'); };
+    const forced = new URLSearchParams(location.search).get('now');
+    const soonBox = state.querySelector('[data-state-soon]');
+    function live() {
+      const now = new Date(), y = now.getUTCFullYear();
+      const soon = [];
+      const nth = (month, n) => { const d = new Date(Date.UTC(y, month, 1)); return 1 + ((7 - d.getUTCDay()) % 7) + 7 * (n - 1); };
+      cards.forEach(card => {
+        const std = Number(card.dataset.tz) || 0, dst = card.dataset.dst === '1' && now.getTime() >= Date.UTC(y, 2, nth(2, 2), 2 - std) && now.getTime() < Date.UTC(y, 10, nth(10, 1), 1 - std) ? 1 : 0;
+        const t = forced && /^\d{4}-\d\d-\d\d \d\d:\d\d$/.test(forced) ? p2(forced) : now.getTime() + (std + dst) * 3600000;
+        const ev = JSON.parse(card.dataset.ev).map(e => ({ms: p2(e[0]), v: e[1], high: e[2] === 'H'})), i = ev.findIndex(e => e.ms > t), el = card.querySelector('[data-live]');
+        if (i <= 0) return;
+        const a = ev[i - 1], b = ev[i], f = (t - a.ms) / (b.ms - a.ms), v = a.v + (b.v - a.v) * (1 - Math.cos(Math.PI * f)) / 2, mins = Math.round((b.ms - t) / 60000);
+        el.classList.toggle('falling', !b.high);
+        soon.push({mins, high: b.high, at: clk(b.ms), v: b.v, name: card.querySelector('.state-name').textContent, href: card.querySelector('a').getAttribute('href'), n: card.dataset.n});
+        el.innerHTML = '<b>' + (b.high ? '▲ Rising' : '▼ Falling') + '</b> · about ' + v.toFixed(1) + ' ft now · ' + (b.high ? 'high' : 'low') + ' at ' + clk(b.ms) + ' (' + (mins < 60 ? mins + ' min' : Math.floor(mins / 60) + ' h ' + pad(mins % 60) + ' min') + ')';
+      });
+      if (soonBox && soon.length > 1) {
+        soonBox.hidden = false;
+        const up = soon.filter(s => s.high).length;
+        soonBox.querySelector('ol').innerHTML = soon.sort((a, b) => a.mins - b.mins).slice(0, 5).map(s => '<li><span class="state-num">' + s.n + '</span><a href="' + s.href + '">' + s.name.replace(/[<>&]/g, '') + '</a><span class="pill pill-' + (s.high ? 'H' : 'L') + '"><b>' + (s.high ? 'High' : 'Low') + '</b> ' + s.at + ' <i>' + s.v.toFixed(1) + ' ft</i></span><em>in ' + (s.mins < 60 ? s.mins + ' min' : Math.floor(s.mins / 60) + ' h ' + pad(s.mins % 60) + ' min') + '</em></li>').join('');
+        soonBox.querySelector('h3').dataset.summary = up + ' rising · ' + (soon.length - up) + ' falling now';
+      }
+    }
+    live(); setInterval(live, 60000);
+    const filter = state.querySelector('[data-state-filter]');
+    if (filter) filter.addEventListener('input', () => { const q = filter.value.trim().toLowerCase(); cards.forEach(c => { c.hidden = !!q && !c.dataset.name.includes(q); }); });
+    state.querySelectorAll('[data-sort]').forEach(b => b.addEventListener('click', () => {
+      state.querySelectorAll('[data-sort]').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+      const key = b.dataset.sort, sorted = [...cards].sort((x, y) => key === 'name' ? x.dataset.name.localeCompare(y.dataset.name) : key === 'range' ? y.dataset.range - x.dataset.range : x.dataset.n - y.dataset.n);
+      sorted.forEach(c => list.append(c));
+    }));
+    if (map) {
+      const dot = n => map.querySelector('[data-map-n="' + n + '"]'), card = n => cards.find(c => c.dataset.n === n);
+      cards.forEach(c => { c.addEventListener('pointerenter', () => dot(c.dataset.n)?.classList.add('on')); c.addEventListener('pointerleave', () => dot(c.dataset.n)?.classList.remove('on')); });
+      map.querySelectorAll('[data-map-n]').forEach(a => { a.addEventListener('pointerenter', () => card(a.dataset.mapN)?.classList.add('on')); a.addEventListener('pointerleave', () => card(a.dataset.mapN)?.classList.remove('on')); });
+    }
+  }
   const page = document.querySelector('[data-tide-page]');
   if (!page) return;
   const parse = s => Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10), +s.slice(11, 13), +s.slice(14, 16));
