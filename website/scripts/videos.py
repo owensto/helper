@@ -42,15 +42,16 @@ def shorts_hub(rows, pages, origin):
     return '<section class="wrap section shorts-facts" aria-label="The facts behind each Short">'+''.join(cards)+'</section><script type="application/ld+json">'+json.dumps(schema).replace('</','<\\/')+'</script>'
 
 def shorts_strip(rows):
-    """Home strip for visitors from the YouTube channel: four covers that open the facts on /videos/."""
-    cards=''.join(f'''<a class="short-tile" href="/videos/#s-{E(v['id'],quote=True)}"><img src="/media/shorts/{E(v['id'],quote=True)}.jpg" alt="" width="360" height="640" loading="lazy" decoding="async"><b>{E(v['title'])}</b></a>''' for v in rows[:4])
-    return '<section class="wrap section shorts-strip" data-seo-skip aria-label="As seen on YouTube"><div class="section-head"><div><span class="eyebrow">AS SEEN ON YOUTUBE</span><h2>Saw a Castward Short? Get the facts.</h2></div><a href="/videos/">All Shorts ↗</a></div><div class="short-tiles">'+cards+'</div></section>'
+    """Home strip for visitors from the YouTube channel: four compact covers that open the facts on /videos/."""
+    cards=''.join(f'''<a class="short-tile" href="/videos/#s-{E(v['id'],quote=True)}"><span class="short-thumb"><img src="/media/shorts/{E(v['id'],quote=True)}.jpg" alt="" width="360" height="640" loading="lazy" decoding="async"><span class="short-dur">{v['seconds']}s</span></span><b>{E(v['title'])}</b></a>''' for v in rows[:4])
+    return '<section class="wrap section shorts-strip" data-seo-skip aria-label="As seen on YouTube"><div class="section-head"><div><span class="eyebrow">AS SEEN ON YOUTUBE</span><h2>Saw a Castward Short? Get the facts.</h2></div><a class="link" href="/videos/">All Shorts &amp; films ↗</a></div><div class="short-tiles">'+cards+'</div></section>'
 
 def install(pages, root, origin, add):
     videos=json.loads((root/'src/videos.json').read_text())
     hub=json.loads((root/'src/shorts-hub.json').read_text())
     add('/videos/','Fishing Videos: The Facts Behind Each Short | Castward','The most watched Castward fishing Shorts with the facts and sources behind each one: goliath grouper, bone gorges, rope lures, pike, catfish and more.', '<div class="wrap page-intro"><span class="eyebrow">AS SEEN ON YOUTUBE</span><h1>The facts behind each Short.</h1><p>You saw the short version. Here is what each one is built on, with the sources, and a page to go deeper.</p><p class="short-jump"><a class="btn" href="https://www.youtube.com/@castwardapp" rel="noopener">Castward on YouTube ↗</a><a class="link" href="/near-me/">Find a place to fish near you ↗</a></p></div>'+shorts_hub(hub, pages, origin)+section(videos, origin))
-    pages['/']['body']+=shorts_strip(hub)+section(videos, origin)
+    # Keep only the compact 4-Short strip on the home page; all 13 films live on /videos/.
+    pages['/']['body']+=shorts_strip(hub)
     by_path={}
     for v in videos:by_path.setdefault(urlsplit(v['page_url']).path,[]).append(v)
     for path,rows in by_path.items():
@@ -62,13 +63,28 @@ def install(pages, root, origin, add):
         pages[path]['body']=body
 
 def install_shorts(pages, root):
-    # Published Shorts link back to these exact species pages.
+    # Published Shorts link back to their matching pages; home-targeted Shorts live on /videos/ to keep / short and fast.
+    hub_ids = {v['id'] for v in json.loads((root/'src/shorts-hub.json').read_text())}
+    moved_home_shorts = []
+    seen_moved = set()
     for short in json.loads((root/'src/shorts.json').read_text()):
         path=urlsplit(short['page_url']).path
         if path not in pages:raise ValueError('Missing Short guide: '+path)
+        if path == '/':
+            if short['id'] not in hub_ids and short['id'] not in seen_moved:
+                seen_moved.add(short['id'])
+                moved_home_shorts.append(short)
+            continue
         if short.get('updated'):
             pages[path]['modified'] = max(pages[path].get('modified', ''), short['updated'])
         video_id=E(short['id'],quote=True)
         video_open = '<details><summary>Play this fishing story</summary>' if short.get('collapsed') else ''
         video_close = '</details>' if short.get('collapsed') else ''
         pages[path]['body']+=f'''<section class="wrap section" data-seo-skip aria-label="Watch"><h2>{E(short['title'])}</h2>{video_open}<p>An animated fishing story from Castward.</p><iframe width="315" height="560" style="max-width:100%;border:0" loading="lazy" src="https://www.youtube-nocookie.com/embed/{video_id}" title="{E(short['title'],quote=True)}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><p><a href="https://www.youtube.com/shorts/{video_id}">Watch this Short on YouTube</a></p>{video_close}</section>'''
+    if moved_home_shorts and '/videos/' in pages:
+        items = []
+        for s in moved_home_shorts:
+            vid = E(s['id'], quote=True)
+            title = E(s['title'])
+            items.append(f'''<details class="short-archive-item"><summary>{title}</summary><div class="short-archive-body"><iframe width="315" height="560" style="max-width:100%;border:0" loading="lazy" src="https://www.youtube-nocookie.com/embed/{vid}" title="{E(s['title'],quote=True)}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><p><a class="link" href="https://www.youtube.com/shorts/{vid}" rel="noopener">Watch on YouTube ↗</a></p></div></details>''')
+        pages['/videos/']['body'] += '<section class="wrap section shorts-archive" id="more-shorts" data-seo-skip aria-label="More Castward Shorts"><div class="section-head"><div><span class="eyebrow">MORE SHORTS</span><h2>More Castward Shorts</h2><p>Quick animated fishing stories from the Castward channel.</p></div><a class="link" href="https://www.youtube.com/@castwardapp" rel="noopener">YouTube channel ↗</a></div><div class="short-archive-list">' + ''.join(items) + '</div></section>'

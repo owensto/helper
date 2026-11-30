@@ -55,3 +55,81 @@ body{background:var(--paper)}h1,h2,h3,h4{font-weight:700;letter-spacing:-.015em}
 .lic-group{break-inside:avoid;margin-bottom:1.5rem}.lic-group h2{font-size:1.05rem;margin:0 0 .4rem}
 .lic-group ul{list-style:none;padding:0;margin:0}.lic-group li{margin:.2rem 0}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px}.quiet-button.solid{background:#fff;color:var(--forest);border-color:#fff;font-weight:600}
+
+/* Concise homepage layout */
+.home-hero{height:auto;min-height:520px;max-height:660px;padding:72px 0 56px;display:flex;align-items:flex-end}
+.home-hero .hero-shade{background:linear-gradient(100deg,rgba(11,28,24,.78) 0%,rgba(11,28,24,.46) 58%,rgba(11,28,24,.18) 100%)}
+.home-hero .outdoor-hero-copy{height:auto;padding-bottom:0;gap:0}
+.hero-eyebrow{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#e5d9be;margin-bottom:14px}
+.home-hero h1{font-size:clamp(46px,6.4vw,86px);line-height:.96;max-width:14ch;margin:0}
+.home-hero p{font-size:clamp(16px,1.5vw,19px);line-height:1.55;max-width:48ch;margin:18px 0 26px;color:#edf2ea}
+.hero-quick-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:24px;padding-top:18px;border-top:1px solid rgba(255,255,255,.22)}
+.hero-quick-links a{font-size:13px;font-weight:500;color:#eef3ec;padding:8px 0;min-height:40px;display:inline-flex;align-items:center}
+.hero-quick-links a:hover{color:#f3d29c;text-decoration:underline;text-underline-offset:4px}
+
+.home-tools{padding:56px 0;border-bottom:1px solid var(--line)}
+.home-tools .section-head,.home-waters .section-head,.shorts-strip .section-head{margin-bottom:24px}
+.home-tools h2,.home-waters h2,.home-discover h2,.shorts-strip h2{font-size:clamp(28px,3.2vw,42px);line-height:1.08}
+.home-tool-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.home-tool-card{display:flex;flex-direction:column;gap:8px;padding:20px;background:var(--white);border:1px solid var(--line);border-radius:10px;color:var(--ink);transition:border-color .18s,transform .18s,box-shadow .18s}
+.home-tool-card:hover{border-color:var(--forest);transform:translateY(-2px);box-shadow:0 8px 20px rgba(20,46,38,.08);color:var(--ink)}
+.home-tool-card h3{font-size:20px;line-height:1.15;margin:0}
+.home-tool-card p{font-size:13.5px;line-height:1.5;color:var(--muted);margin:0}
+.home-tool-card .card-arrow{margin-top:auto;padding-top:8px;font-size:12px;font-weight:700;color:var(--forest)}
+
+.home-waters{padding:56px 0;border-bottom:1px solid var(--line)}
+.section-links{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center}
+.home-habitat-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-bottom:28px}
+.home-habitat-tile{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line);border-radius:10px;overflow:hidden;color:var(--ink);transition:border-color .18s,transform .18s}
+.home-habitat-tile:hover{border-color:var(--forest);transform:translateY(-2px);color:var(--ink)}
+.home-habitat-img{aspect-ratio:16/10;overflow:hidden;background:var(--sage)}
+.home-habitat-img picture,.home-habitat-img img{display:block;width:100%;height:100%;object-fit:cover}
+.home-habitat-body{padding:14px 16px}
+.home-habitat-body h3{font-size:18px;line-height:1.2;margin:0 0 4px}
+.home-habitat-body p{font-size:13px;line-height:1.45;color:var(--muted);margin:0}
+.home-featured-grid{gap:24px}
+
+.home-discover{padding:56px 0;border-bottom:1px solid var(--line)}
+.home-discover-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.home-discover-col>p{font-size:15px;color:var(--muted);margin:10px 0 18px}
+.home-species-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.species-chip{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--white);font-size:13.5px;font-weight:500;color:var(--ink)}
+.species-chip:hover{background:var(--forest);border-color:var(--forest);color:#fff}
+.home-guide-list{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:10px}
+.home-guide-list a{display:flex;flex-direction:column;gap:4px;padding:14px 16px;background:var(--white);border:1px solid var(--line);border-radius:10px;color:var(--ink)}
+.home-guide-list a:hover{border-color:var(--forest);color:var(--ink)}
+.home-guide-list b{font-size:15px;line-height:1.35;font-weight:600}
+.home-inline-links{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center}
+
+body[data-page=home] .shorts-strip{padding:48px 0 56px}
+body[data-page=home] .short-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+body[data-page=home] .short-tile{display:flex;flex-direction:column;gap:8px}
+.short-thumb{position:relative;display:block;aspect-ratio:4/5;border-radius:10px;overflow:hidden;background:var(--forest)}
+.short-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.short-dur{position:absolute;right:8px;bottom:8px;background:rgba(10,24,19,.84);color:#fff;font-size:11px;font-weight:600;padding:3px 8px;border-radius:999px}
+body[data-page=home] .short-tile b{margin-top:0;font-size:13.5px;line-height:1.35}
+
+.short-archive-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.short-archive-item{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+.short-archive-item summary{cursor:pointer;font-weight:600;min-height:40px;display:flex;align-items:center}
+.short-archive-body{margin-top:14px}
+
+@media(max-width:1100px){
+  .home-tool-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .home-habitat-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  .home-hero{min-height:440px;max-height:none;padding:44px 0 36px}
+  .home-hero h1{font-size:clamp(38px,10vw,54px)}
+  .home-hero p{font-size:15px;margin:14px 0 20px}
+  .home-tools,.home-waters,.home-discover{padding:36px 0}
+  .home-tool-grid{grid-template-columns:1fr;gap:10px}
+  .home-tool-card{padding:16px}
+  .home-habitat-strip{grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px}
+  .home-habitat-body{padding:12px}
+  .home-habitat-body p{display:none}
+  .home-discover-grid{grid-template-columns:1fr;gap:28px}
+  body[data-page=home] .shorts-strip{padding:36px 0 44px}
+  body[data-page=home] .short-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .short-archive-list{grid-template-columns:1fr}
+}

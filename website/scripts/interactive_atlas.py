@@ -58,9 +58,6 @@ def install(pages, root, origin, add, data, trips, styles):
         if not full:
             body += '<div class="atlas-counts"><a href="/trips/"><b>'+str(len(records))+'</b><span>planner destinations</span></a><a href="/countries/"><b>'+str(len({t['country'] for t in trips}))+'</b><span>country & jurisdiction collections</span></a></div>'
         return body+'</section>'
-    start=pages['/']['body'].index('<section class="atlas-journey wrap">')
-    end=pages['/']['body'].index('<section class="region-band wrap">',start)
-    pages['/']['body']=pages['/']['body'][:start]+markup()+pages['/']['body'][end:]
     from atlas_view import markup as map_markup
     add('/atlas/','Interactive fishing atlas | Castward','Explore fishing trips on an interactive world map. Filter by water, environment, species and month, then find your next trip.',map_markup(records, styles, '/assets/atlas-gl-data-'+compact_version+'.json'),'atlas')
     # Keep useful planning answers visible and match FAQ data to that copy.
@@ -77,9 +74,8 @@ def install(pages, root, origin, add, data, trips, styles):
     pages['/trips/']['body'] = pages['/trips/']['body'].replace('<section class="section library-section">', prep + faq + '<section class="section library-section">', 1)
     pages['/trips/']['desc'] = 'Find fishing trips by place, species, and water type. Check local licenses, access, supplied gear, and the questions to ask before you book.'
     pages['/trips/']['modified'] = '2026-11-14'
-    for route in ['/','/atlas/']:
-        pages[route]['atlasAssets']='<link rel="stylesheet" href="'+versioned('atlas.css')+'"><script src="'+versioned('atlas-loader.js')+'" defer></script>'
-        pages[route]['modified']='2026-11-14' if route == '/atlas/' else '2026-11-10'
+    pages['/atlas/']['modified']='2026-11-14'
+    pages['/']['modified']='2026-11-30'
     pages['/atlas/']['atlasAssets'] = '<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.css"><link rel="stylesheet" href="'+versioned('atlas-gl.css')+'"><script src="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js" defer></script><script src="'+versioned('atlas-gl.js')+'" defer></script>'
     for route,p in pages.items():
         if route.startswith('/trip-types/') or route in ['/local-classics/','/atlas/']:
