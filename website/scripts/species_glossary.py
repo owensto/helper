@@ -89,6 +89,17 @@ def install(pages, root, add, trips, data):
     species = [s for s in species if s['id'] not in MERGED_SPECIES]  # merged pages are not rendered
     assets = '<link rel="stylesheet" href="/assets/field-reference.css"><script src="/assets/field-reference.js?v=20261123" defer></script>'
 
+    pictures = json.loads((root / 'src' / 'species-images.json').read_text())['images']
+
+    def figure(s):
+        # One identification picture of the exact species. Fixed size attributes: no layout shift.
+        # No caption: scripts/clean_copy.py removes every figcaption. The alt text names the species.
+        pic = pictures.get(s['id'])
+        if not pic:
+            return ''
+        srcset = ', '.join(url + ' ' + str(w) + 'w' for url, w in pic['srcset'])
+        return ('<figure class="wrap species-figure"><img src="' + E(pic['src']) + '" srcset="' + E(srcset) + '" sizes="(max-width:760px) calc(100vw - 32px), 720px" width="' + str(pic['width']) + '" height="' + str(pic['height']) + '" alt="' + E(pic['alt']) + '" fetchpriority="high" decoding="async"></figure>')
+
     def heading(label, title, deck):
         return '<div class="wrap breadcrumb">' + link('/', 'Home') + ' / ' + E(label) + '</div><header class="wrap type-heading"><span class="eyebrow">FIELD REFERENCE</span><h1>' + E(title) + '</h1><p class="type-deck">' + E(deck) + '</p></header>'
 
@@ -252,7 +263,7 @@ def install(pages, root, add, trips, data):
         if s['regions']:
             body += '<details><summary>Countries where this fish is recorded</summary><p>' + E(' · '.join(s['regions'])) + '</p><p class="small">A country record does not establish local abundance, fishing access or a legal target.</p></details>'
         body += source_links(s['sourceUrls']) + '</section></article><aside class="field-aside"><span class="eyebrow">KNOW THE WORDS</span><h2>What do local anglers call this fish?</h2><p>Compare the local name with the scientific name before you choose your target.</p>' + link('/glossary/?q=' + s['id'], 'Search the glossary', 'btn outline') + '<p>' + link('/species/', 'All fish species') + '</p></aside></div>' + assets
-        add(species_url(s['id']), s['name'] + ' fishing, local names and destinations | Castward', 'Find ' + s['name'].lower() + ' names, source-linked destinations, seasonal evidence and official fisheries links.', body, 'species-detail')
+        add(species_url(s['id']), s['name'] + ' fishing, local names and destinations | Castward', 'Find ' + s['name'].lower() + ' names, source-linked destinations, seasonal evidence and official fisheries links.', body.replace('</header>', '</header>' + figure(s), 1), 'species-detail')
         if answer:
             pages[species_url(s['id'])].update(title=answer['title'], desc=answer['description'], modified=answer['updated'])
         if s['id'] == 'cachama':
