@@ -2,14 +2,14 @@
   const pad = n => String(n).padStart(2, '0');
   const hub = document.querySelector('[data-tide-hub]');
   if (hub) {
-    const items = [...hub.querySelectorAll('[data-hub-group] li')], groups = [...hub.querySelectorAll('[data-hub-group]')];
+    const popular = hub.querySelector('[data-hub-popular]'), items = [...hub.querySelectorAll('[data-hub-group] li')], groups = [...hub.querySelectorAll('[data-hub-group]')];
     const status = hub.querySelector('[data-hub-status]'), empty = hub.querySelector('[data-hub-empty]');
     hub.querySelector('[data-hub-search]').addEventListener('input', e => {
       const q = e.target.value.trim().toLowerCase();
       let shown = 0;
       items.forEach(li => { const ok = !q || li.dataset.name.includes(q); li.hidden = !ok; if (ok) shown++; });
       groups.forEach(g => { g.hidden = !g.querySelector('li:not([hidden])'); });
-      empty.hidden = shown > 0;
+      empty.hidden = shown > 0; if (popular) popular.hidden = !!q;
       status.textContent = q ? shown + (shown === 1 ? ' station' : ' stations') : '';
     });
     hub.querySelector('[data-hub-near]').addEventListener('click', () => {
@@ -60,7 +60,7 @@
 
   // Chart
   const live = page.querySelector('[data-chart-live]'), readout = page.querySelector('[data-chart-readout]'), controls = page.querySelector('[data-chart-controls]');
-  const W = 1000, H = 300, L = 46, R = 990, T = 34, B = 268;
+  const narrow = innerWidth < 700, W = narrow ? 460 : 1000, H = 300, L = narrow ? 34 : 46, R = W - 10, T = 34, B = 268, FS = narrow ? 14 : 11;
   function draw() {
     const end = start + win * DAY, vis = events.filter(e => e.ms >= start - DAY && e.ms <= end + DAY);
     const vlo = Math.min(...vis.map(e => e.v), 0), vhi = Math.max(...vis.map(e => e.v)), padv = (vhi - vlo) * 0.2 || 0.5;
@@ -68,16 +68,16 @@
     let bands = '', pts = [];
     for (let d = 0; d < win; d++) {
       const x0 = X(start + d * DAY), x1 = X(start + (d + 1) * DAY);
-      bands += (d % 2 ? '' : '<rect x="' + x0 + '" y="24" width="' + (x1 - x0) + '" height="' + (B - 24) + '" fill="#eef2e6"/>') + '<text x="' + (x0 + x1) / 2 + '" y="16" font-size="12" font-weight="600" fill="#244536" text-anchor="middle">' + dayLabel(start + d * DAY) + '</text>';
-      if (win <= 3) for (let h = 6; h < 24; h += 6) { const x = X(start + d * DAY + h * 3600000); bands += '<line x1="' + x + '" y1="24" x2="' + x + '" y2="' + B + '" stroke="#dfe5d7"/><text x="' + x + '" y="' + (B + 16) + '" font-size="10.5" fill="#5e7063" text-anchor="middle">' + (h === 12 ? 'Noon' : (h % 12) + (h < 12 ? ' AM' : ' PM')) + '</text>'; }
+      bands += (d % 2 ? '' : '<rect x="' + x0 + '" y="24" width="' + (x1 - x0) + '" height="' + (B - 24) + '" fill="#eef2e6"/>') + '<text x="' + (x0 + x1) / 2 + '" y="16" font-size="' + FS + '" font-weight="600" fill="#244536" text-anchor="middle">' + dayLabel(start + d * DAY) + '</text>';
+      if (win <= 3) for (let h = 6; h < 24; h += 6) { const x = X(start + d * DAY + h * 3600000); bands += '<line x1="' + x + '" y1="24" x2="' + x + '" y2="' + B + '" stroke="#dfe5d7"/><text x="' + x + '" y="' + (B + 16) + '" font-size="' + (FS - 1) + '" fill="#5e7063" text-anchor="middle">' + (h === 12 ? 'Noon' : (h % 12) + (h < 12 ? ' AM' : ' PM')) + '</text>'; }
     }
     const step = (end - start) / 240;
     for (let ms = start; ms <= end; ms += step) { const l = level(ms); if (l) pts.push(X(ms).toFixed(1) + ',' + Y(l.v).toFixed(1)); }
-    const dots = vis.filter(e => e.ms >= start && e.ms <= end).map(e => '<circle cx="' + X(e.ms) + '" cy="' + Y(e.v) + '" r="4" fill="' + (e.high ? '#1f6b62' : '#b0832f') + '" stroke="#fcfcf6" stroke-width="1.5"/><text x="' + X(e.ms) + '" y="' + (e.high ? Y(e.v) - 9 : Y(e.v) + 17) + '" font-size="11" fill="#244536" text-anchor="middle">' + (win === 1 ? clock(e.ms) + ' · ' : '') + fmt(e.v).replace(/ (ft|m)$/, win === 1 ? ' $1' : '') + '</text>').join('');
+    const dots = vis.filter(e => e.ms >= start && e.ms <= end).map(e => '<circle cx="' + X(e.ms) + '" cy="' + Y(e.v) + '" r="4" fill="' + (e.high ? '#1f6b62' : '#b0832f') + '" stroke="#fcfcf6" stroke-width="1.5"/><text x="' + X(e.ms) + '" y="' + (e.high ? Y(e.v) - 9 : Y(e.v) + 17) + '" font-size="' + FS + '" fill="#244536" text-anchor="middle">' + (win === 1 ? clock(e.ms) + ' · ' : '') + fmt(e.v).replace(/ (ft|m)$/, win === 1 ? ' $1' : '') + '</text>').join('');
     const zero = vlo < 0 ? '<line x1="' + L + '" y1="' + Y(0) + '" x2="' + R + '" y2="' + Y(0) + '" stroke="#9aa5b5" stroke-dasharray="4 4"/>' : '';
-    const n = now(), nowLine = n >= start && n <= end ? '<line x1="' + X(n) + '" y1="24" x2="' + X(n) + '" y2="' + B + '" stroke="#aa3c2e" stroke-width="2"/><text x="' + (X(n) + 5) + '" y="' + (B - 6) + '" font-size="10.5" fill="#aa3c2e">Now</text>' : '';
+    const n = now(), nowLine = n >= start && n <= end ? '<line x1="' + X(n) + '" y1="24" x2="' + X(n) + '" y2="' + B + '" stroke="#aa3c2e" stroke-width="2"/><text x="' + (X(n) + 5) + '" y="' + (B - 6) + '" font-size="' + (FS - 1) + '" fill="#aa3c2e">Now</text>' : '';
     live.innerHTML = '<figure class="tide-figure tide-figure-live"><svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Tide chart from ' + dayLabel(start) + ' for ' + win + (win === 1 ? ' day' : ' days') + '"><defs><linearGradient id="tide-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26776d" stop-opacity=".4"/><stop offset="1" stop-color="#26776d" stop-opacity=".04"/></linearGradient></defs>' + bands
-      + '<text x="40" y="' + (Y(vhi) + 4) + '" font-size="11" fill="#5e7063" text-anchor="end">' + fmt(vhi).replace(/ (ft|m)$/, '') + '</text><text x="40" y="' + (Y(vlo) + 4) + '" font-size="11" fill="#5e7063" text-anchor="end">' + fmt(vlo).replace(/ (ft|m)$/, '') + '</text>' + zero
+      + '<text x="' + (L - 6) + '" y="' + (Y(vhi) + 4) + '" font-size="' + FS + '" fill="#5e7063" text-anchor="end">' + fmt(vhi).replace(/ (ft|m)$/, '') + '</text><text x="' + (L - 6) + '" y="' + (Y(vlo) + 4) + '" font-size="' + FS + '" fill="#5e7063" text-anchor="end">' + fmt(vlo).replace(/ (ft|m)$/, '') + '</text>' + zero
       + (pts.length ? '<polygon class="tide-area" fill="url(#tide-fill)" points="' + pts[0].split(',')[0] + ',' + B + ' ' + pts.join(' ') + ' ' + pts[pts.length - 1].split(',')[0] + ',' + B + '"/><polyline class="tide-line" fill="none" stroke="#1f6b62" stroke-width="2.5" stroke-linejoin="round" points="' + pts.join(' ') + '"/>' : '') + dots + nowLine
       + '<g data-cross hidden><line y1="24" y2="' + B + '" stroke="#193e32" stroke-width="1"/><circle r="6" fill="#fcfcf6" stroke="#193e32" stroke-width="2"/></g><rect data-hit x="' + L + '" y="24" width="' + (R - L) + '" height="' + (B - 24) + '" fill="transparent"/></svg>'
       + '<figcaption><span class="dot dot-H"></span> High tide <span class="dot dot-L"></span> Low tide <span class="dot dot-now"></span> Now · Heights in ' + (metric ? 'meters' : 'feet') + ' above MLLW. The curve between the NOAA highs and lows is an estimate.</figcaption></figure>';

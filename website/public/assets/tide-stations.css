@@ -20,3 +20,7 @@
 .tide-days tr.more{display:none}.tide-days.all tr.more{display:table-row}.tide-days.all tr.more[hidden]{display:none}.tide-more{margin:14px 0 0}
 .tide-figure-live svg{touch-action:pan-x pan-y}
 @media(max-width:700px){.tide-figure-live svg{min-width:0}.tide-days tr.more{display:none}.tide-days.all tr.more{display:block}.tide-days td.pills{display:block}}
+
+.tide-spark{width:120px;height:30px;display:block;margin-bottom:4px}.tide-list li{position:relative}
+
+@media(max-width:700px){.tide-filter{display:flex;max-width:100%;overflow-x:auto;white-space:nowrap}.tide-filter button{flex:none}.tide-figure-live{padding:12px 6px 10px}}

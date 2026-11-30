@@ -198,6 +198,28 @@ def install(pages, root, add, trips):
         for t, d in near_trips:
             path = t.get('canonicalPath', '/trips/' + t['id'] + '/')
             pages[path]['body'] += '<section class="wrap tide-link"><p>Tide chart for this trip: <a href="' + s['path'] + '">' + E(name) + ', ' + s['state'] + ' tide times</a> (NOAA station, about ' + str(max(1, round(d * 0.621))) + ' mi away).</p></section>'
+    def spark(s):
+        day = s['rows'][0][0][:10]
+        pts = [(datetime.strptime(t_, '%Y-%m-%d %H:%M'), v_) for t_, v_, _ in s['rows'] if t_[:10] <= (datetime.strptime(day, '%Y-%m-%d') + timedelta(days=1)).strftime('%Y-%m-%d')]
+        t0 = pts[0][0]
+        span = (pts[-1][0] - t0).total_seconds() or 1
+        lo, hi = min(v for _, v in pts), max(v for _, v in pts)
+        out = []
+        for (a_, va), (b_, vb) in zip(pts, pts[1:]):
+            for i in range(9):
+                f = i / 8
+                tt = a_ + (b_ - a_) * f
+                vv = va + (vb - va) * (1 - math.cos(math.pi * f)) / 2
+                out.append('%.1f,%.1f' % (2 + 116 * (tt - t0).total_seconds() / span, 26 - 22 * (vv - lo) / ((hi - lo) or 1)))
+        return '<svg class="tide-spark" viewBox="0 0 120 30" aria-hidden="true"><polyline fill="none" stroke="#1f6b62" stroke-width="1.8" points="' + ' '.join(out) + '"/></svg>'
+
+    def hub_card(s, state_name):
+        items = s['rows'][:2]
+        return ('<li data-lat="%s" data-lon="%s" data-name="%s">' % (s['lat'], s['lon'], E((s['name'] + ' ' + state_name).lower(), quote=True)) + spark(s) + '<a href="' + s['path'] + '">' + E(s['name']) + '</a><small>' + day_label(items[0][0][:10]) + ': '
+                + ' · '.join(('High ' if k == 'H' else 'Low ') + clock(t_) + ' (%.1f ft)' % v_ for t_, v_, k in items) + '</small></li>')
+
+    popular = [next((s for s in stations if s['name'].lower().startswith(n)), None) for n in ('key west', 'homer', 'galveston', 'san diego', 'charleston', 'boston', 'seward', 'juneau')]
+    popular = [s for s in popular if s][:6]
     groups = {}
     for s in stations:
         groups.setdefault(s['stateName'], []).append(s)
@@ -205,8 +227,9 @@ def install(pages, root, add, trips):
            '<p class="tide-lead">Castward has a tide chart for ' + str(len(stations)) + ' NOAA tide stations in ' + str(len(groups)) + ' US states, each next to a fishing trip in the atlas. Each page gives the high and low tide times for the next ' + str(DAYS) + ' days, the station facts and the trips near it.</p>'
            '<div class="tide-find"><label for="tide-search">Find a tide station</label><div><input id="tide-search" type="search" placeholder="Key West, Homer, Galveston…" autocomplete="off" data-hub-search><button type="button" class="btn" data-hub-near>Nearest to me</button></div><p data-hub-status role="status"></p></div></div></section>'
            '<div class="wrap tide-body"><section data-hub-nearest hidden><h2>Nearest tide stations</h2><ul class="tide-list" data-hub-nearest-list></ul></section>'
+           '<section data-hub-popular><h2>Popular tide stations</h2><ul class="tide-list">' + ''.join(hub_card(s, s['stateName']).replace('<li data-lat', '<li data-popular data-lat', 1) for s in popular) + '</ul></section>'
            '<nav class="tide-states" aria-label="States">' + ''.join('<a href="#' + slug(g) + '">' + E(g) + ' <small>' + str(len(groups[g])) + '</small></a>' for g in sorted(groups)) + '</nav>'
-           + ''.join('<section data-hub-group><h2 id="' + slug(g) + '">' + E(g) + ' tide charts</h2><ul class="tide-list">' + ''.join('<li data-lat="%s" data-lon="%s" data-name="%s"><a href="' % (s['lat'], s['lon'], E((s['name'] + ' ' + g).lower(), quote=True)) + s['path'] + '">' + E(s['name']) + '</a><small>' + day_label(s['rows'][0][0][:10]) + ': ' + ' · '.join(('High ' if k == 'H' else 'Low ') + clock(t_) for t_, v_, k in s['rows'][:2]) + '</small></li>' for s in sorted(groups[g], key=lambda s: s['name'])) + '</ul></section>' for g in sorted(groups))
+           + ''.join('<section data-hub-group><h2 id="' + slug(g) + '">' + E(g) + ' tide charts</h2><ul class="tide-list">' + ''.join(hub_card(s, g) for s in sorted(groups[g], key=lambda s: s['name'])) + '</ul></section>' for g in sorted(groups))
            + '<p data-hub-empty hidden>No station matches. Use the <a href="/tools/tides/">tide times tool</a> for any other coast.</p>'
            '<p class="small tide-source">For any other coast, use the <a href="/tools/tides/">tide times tool</a>. Source: ' + E(data['sourceName']) + '. See also the <a href="/tools/fishing-calendar/">fishing calendar</a> for new moon and full moon dates.</p></div></div>')
     add('/tides/', 'Tide charts for fishing: tide times by station', 'Tide charts for ' + str(len(stations)) + ' NOAA stations next to Castward fishing trips: high and low tide times for the next ' + str(DAYS) + ' days, by state.', hub, 'tool')
