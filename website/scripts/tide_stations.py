@@ -255,12 +255,55 @@ def install(pages, root, add, trips):
             big, small = max(ranged, key=lambda s: s['datums']['MN']), min(ranged, key=lambda s: s['datums']['MN'])
             faq.append(('Where is the tide range largest in ' + g + '?', 'Among these stations, NOAA gives the largest mean range of tide at ' + big['name'] + ' (%.2f feet)' % big['datums']['MN'] + ' and the smallest at ' + small['name'] + ' (%.2f feet).' % small['datums']['MN']))
         faq.append(('Where do the ' + g + ' tide times come from?', 'Each table uses NOAA CO-OPS tide predictions for the named station. Heights are in feet above MLLW and times are local time at the station. Predictions are not for navigation.'))
-        body = ('<div class="tide-page"><section class="tide-hero"><div class="wrap"><span class="eyebrow"><a href="/tides/">TIDE CHARTS</a> / ' + E(g.upper()) + '</span><h1>' + E(g) + ' tide charts</h1>'
-                '<p class="tide-lead">Tide times for ' + str(len(group)) + ' NOAA tide ' + many + ' in ' + E(g) + '. The table gives the tides on ' + day_label(first_day) + ' and the mean tide range for each station. Open a station for its 45-day tide chart.</p></div></section>'
-                '<div class="wrap tide-body"><section><h2>' + E(g) + ' tide times by station</h2><ul class="tide-list">' + ''.join(hub_card(s, g) for s in group) + '</ul></section>'
-                '<section><h2>Compare ' + E(g) + ' tide stations</h2><div class="field-table-scroll"><table class="tide-table tide-facts"><thead><tr><th>Station</th><th>Tides on ' + day_label(first_day) + '</th><th>Mean range</th><th>NOAA id</th></tr></thead><tbody>' + rows + '</tbody></table></div><p class="small">Source: ' + E(data['sourceName']) + ', retrieved ' + data['fetched'] + '. Heights above MLLW, local time.</p></section>'
-                + ('<section><h2>Fishing trips near these stations</h2><ul class="tide-links">' + ''.join('<li><a href="' + tr.get('canonicalPath', '/trips/' + tr['id'] + '/') + '">' + E(tr['title']) + '</a></li>' for tr in trips_near[:8]) + '</ul></section>' if trips_near else '')
-                + '<section><h2>Before you fish in ' + E(g) + '</h2><p>Check the ' + ('<a href="' + lic + '">' + E(g) + ' fishing licence</a>' if lic in pages else '<a href="/fishing-licenses/">fishing licence</a>') + ', the <a href="/tools/weather/">fishing weather forecast</a> and the <a href="/tools/fishing-calendar/">fishing calendar</a> for new moon and full moon dates. For a coast with no station here, use the <a href="/tools/tides/">tide times tool</a>.</p><p><a class="btn" href="/tides/">All tide charts</a></p></section>'
+        order = {s['id']: n for n, s in enumerate(sorted(group, key=lambda s: (-s['lat'], s['lon'])), 1)}  # numbered north to south
+        max_mn = max([s['datums']['MN'] for s in ranged] or [1])
+        next_moon = next(((('New moon' if p_['phase'] == 'new' else 'Full moon'), day_label(p_['utc'][:10])) for p_ in moon if p_['phase'] in ('new', 'full') and today <= p_['utc'][:10] <= last), None)
+
+        def spark_fill(s):
+            svg = spark(s)
+            pts = svg.split('points="')[1].split('"')[0]
+            return ('<svg class="state-spark" viewBox="0 0 120 30" preserveAspectRatio="none" aria-hidden="true"><polygon fill="#26776d" opacity=".16" points="2,30 ' + pts + ' 118,30"/><polyline fill="none" stroke="#1f6b62" stroke-width="1.6" vector-effect="non-scaling-stroke" points="' + pts + '"/></svg>')
+
+        def state_card(s):
+            day = s['rows'][0][0][:10]
+            todays = [r for r in s['rows'] if r[0][:10] == day]
+            ev = [r for r in s['rows'] if r[0][:10] <= (datetime.strptime(day, '%Y-%m-%d') + timedelta(days=3)).strftime('%Y-%m-%d')]
+            mn = s['datums'].get('MN')
+            return ('<li class="state-card" data-n="' + str(order[s['id']]) + '" data-lat="%s" data-range="%s" data-name="%s" data-tz="%s" data-dst="%s" data-ev="%s">' % (s['lat'], mn or 0, E(s['name'].lower(), quote=True), s.get('tz') or 0, '0' if s['state'] == 'HI' else '1', E(json.dumps(ev, separators=(',', ':')), quote=True))
+                    + '<a class="state-card-link" href="' + s['path'] + '"><span class="state-num">' + str(order[s['id']]) + '</span><span class="state-name">' + E(s['name']) + '</span></a>'
+                    + '<p class="state-live" data-live>' + day_label(day) + '</p>' + spark_fill(s)
+                    + '<div class="pills">' + ''.join('<span class="pill pill-' + k + '"><b>' + ('High' if k == 'H' else 'Low') + '</b> ' + clock(t_) + ' <i>%.1f ft</i></span>' % v_ for t_, v_, k in todays) + '</div>'
+                    + '<p class="state-foot">' + ('<span class="range"><span class="bar"><i style="width:%d%%"></i></span><em>%.2f ft mean range</em></span>' % (round(100 * mn / max_mn), mn) if mn else '<span></span>') + '<a href="' + s['path'] + '">45-day chart →</a></p></li>')
+
+        def state_map():
+            lats, lons = [s['lat'] for s in group], [s['lon'] for s in group]
+            mid = math.cos(math.radians((min(lats) + max(lats)) / 2))
+            w, h = max((max(lons) - min(lons)) * mid, 0.3), max(max(lats) - min(lats), 0.3)
+            scale = min(420 / w, 300 / h)
+            ox, oy = (500 - w * scale) / 2, (360 - h * scale) / 2
+            dots = ''
+            for s in sorted(group, key=lambda s: order[s['id']]):
+                x, y = ox + (s['lon'] - min(lons)) * mid * scale, oy + (max(lats) - s['lat']) * scale
+                dots += '<a href="' + s['path'] + '" data-map-n="' + str(order[s['id']]) + '"><title>' + E(s['name']) + '</title><circle cx="%.1f" cy="%.1f" r="12"/><text x="%.1f" y="%.1f">' % (x, y, x, y + 4) + str(order[s['id']]) + '</text></a>'
+            grid = ''.join('<line x1="0" y1="%d" x2="500" y2="%d"/>' % (y_, y_) for y_ in range(60, 360, 60)) + ''.join('<line x1="%d" y1="0" x2="%d" y2="360"/>' % (x_, x_) for x_ in range(100, 500, 100))
+            return ('<figure class="state-map"><svg viewBox="0 0 500 360" role="img" aria-label="Positions of the ' + E(g, quote=True) + ' tide stations, north at the top"><g class="state-map-grid">' + grid + '</g><text class="state-map-n" x="484" y="22">N ↑</text>' + dots + '</svg><figcaption>Station positions by latitude and longitude, north at the top. The numbers match the cards. This is a position sketch, not a chart.</figcaption></figure>')
+
+        tiles = '<div><small>Stations</small><strong>' + str(len(group)) + '</strong><span>NOAA predictions</span></div>'
+        if len(ranged) > 1:
+            tiles += '<div><small>Largest mean range</small><strong>%.2f ft</strong><span>' % big['datums']['MN'] + E(big['name'].split(',')[0]) + '</span></div><div><small>Smallest mean range</small><strong>%.2f ft</strong><span>' % small['datums']['MN'] + E(small['name'].split(',')[0]) + '</span></div>'
+        if next_moon:
+            tiles += '<div><small>Next ' + next_moon[0].lower() + '</small><strong>' + next_moon[1] + '</strong><span>larger tides</span></div>'
+        cmp_rows = ''.join('<tr><th scope="row"><span class="state-num">' + str(order[s['id']]) + '</span> <a href="' + s['path'] + '">' + E(s['name']) + '</a><small>NOAA ' + s['id'] + '</small></th><td class="pills">' + ''.join('<span class="pill pill-' + k + '"><b>' + ('High' if k == 'H' else 'Low') + '</b> ' + clock(t_) + ' <i>%.1f ft</i></span>' % v_ for t_, v_, k in [r for r in s['rows'] if r[0][:10] == s['rows'][0][0][:10]]) + '</td><td class="range">' + ('<span class="bar"><i style="width:%d%%"></i></span><em>%.2f ft</em>' % (round(100 * s['datums']['MN'] / max_mn), s['datums']['MN']) if s['datums'].get('MN') else '<em>no value</em>') + '</td></tr>' for s in sorted(group, key=lambda s: -(s['datums'].get('MN') or 0)))
+        body = ('<div class="tide-page" data-tide-state><section class="tide-hero"><div class="wrap"><span class="eyebrow"><a href="/tides/">TIDE CHARTS</a> / ' + E(g.upper()) + '</span><h1>' + E(g) + ' tide charts</h1>'
+                '<p class="tide-lead">Tide times for ' + str(len(group)) + ' NOAA tide ' + many + ' in ' + E(g) + '. Each card gives the tides on ' + day_label(first_day) + ' and the mean tide range. Open a station for its 45-day tide chart.</p>'
+                '<div class="tide-stats">' + tiles + '</div></div></section>'
+                '<div class="wrap tide-body"><section class="state-top"><div><h2>' + E(g) + ' tide times by station</h2>'
+                + ('<div class="state-tools"><input type="search" placeholder="Filter stations" aria-label="Filter stations" data-state-filter><div class="seg" role="group" aria-label="Sort stations"><button type="button" data-sort="north" aria-pressed="true">North to south</button><button type="button" data-sort="name">A to Z</button><button type="button" data-sort="range">Largest range</button></div></div>' if len(group) > 3 else '')
+                + '<p class="small" data-state-note>Times are local time at each station. Heights are in feet above MLLW.</p><div class="state-soon" data-state-soon hidden><h3>Next tides in ' + E(g) + '</h3><ol></ol></div></div>' + (state_map() if len(group) > 1 else '') + '</section>'
+                '<ul class="state-cards" data-state-cards>' + ''.join(state_card(s) for s in sorted(group, key=lambda s: order[s['id']])) + '</ul>'
+                '<section><h2>Compare ' + E(g) + ' tide stations</h2><p class="small">Stations are in order of mean tide range. The bar shows each range against the largest in ' + E(g) + '.</p><div class="field-table-scroll"><table class="tide-table tide-days state-compare"><thead><tr><th>Station</th><th>Tides on ' + day_label(first_day) + '</th><th>Mean range</th></tr></thead><tbody>' + cmp_rows + '</tbody></table></div><p class="small">Source: ' + E(data['sourceName']) + ', retrieved ' + data['fetched'] + '. Mean range is the NOAA difference between mean high water and mean low water.</p></section>'
+                + ('<section><h2>Fishing trips near these stations</h2><ul class="tide-links state-trips">' + ''.join('<li><a href="' + tr.get('canonicalPath', '/trips/' + tr['id'] + '/') + '">' + E(tr['title']) + '</a></li>' for tr in trips_near[:8]) + '</ul></section>' if trips_near else '')
+                + '<section><h2>Before you fish in ' + E(g) + '</h2><div class="state-next">' + ('<a href="' + lic + '"><strong>' + E(g) + ' fishing licence</strong><span>Who needs one, prices and the official link</span></a>' if lic in pages else '<a href="/fishing-licenses/"><strong>Fishing licence</strong><span>Prices and official links</span></a>') + '<a href="/tools/weather/"><strong>Fishing weather forecast</strong><span>Wind, rain and pressure for 7 days</span></a><a href="/tools/fishing-calendar/"><strong>Fishing calendar</strong><span>New moon and full moon dates</span></a><a href="/tools/tides/"><strong>Tide times for any coast</strong><span>For a place with no station here</span></a></div><p><a class="btn" href="/tides/">All tide charts</a></p></section>'
                 '<section><h2>' + E(g) + ' tide questions</h2>' + ''.join('<details><summary>' + E(q) + '</summary><p>' + E(a_) + '</p></details>' for q, a_ in faq) + '</section></div>'
                 '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a_}} for q, a_ in faq]}).replace('</', '<\\/') + '</script></div>')
         add(path, g + ' tide charts: tide times by station', 'Tide charts for ' + g + ': tide times today and the mean tide range for ' + str(len(group)) + ' NOAA ' + many + ', each with a 45-day tide table.', body, 'tool')
