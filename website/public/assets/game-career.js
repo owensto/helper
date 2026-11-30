@@ -77,25 +77,28 @@
  function questPick(q,ctx={},rng=Math.random){
   const intro=['first','row2','kinds2'];let id=q.done<intro.length?intro[q.done]:null;
   if(id==='first'&&ctx.total>0){q.done=1;id=intro[1];}
-  if(!id){const pool=quests.filter(x=>!intro.includes(x.id)&&x.id!==q.last&&!(x.id==='new1'&&ctx.complete));id=pool[Math.floor(rng()*pool.length)%pool.length].id;}
+  if(!id){const pool=quests.filter(x=>!intro.includes(x.id)&&x.id!==q.last&&x.id!==ctx.skip&&!(x.id==='new1'&&ctx.complete)&&!(x.req&&!ctx[x.req]));id=pool[Math.floor(rng()*pool.length)%pool.length].id;}
   q.id=id;q.n=0;q.ids=[];return q;
  }
  function questRestore(raw,ctx={},rng=Math.random){
   const d=raw&&typeof raw==='object'?raw:{},q={v:1,id:'',n:0,ids:[],done:natural(d.done,100000),last:typeof d.last==='string'?d.last:'',best:natural(d.best,100000)};
   const def=quests.find(x=>x.id===d.id);
-  if(!def||(def.id==='new1'&&ctx.complete))return questPick(q,ctx,rng);
-  q.id=def.id;q.n=Math.min(def.need-1,natural(d.n));q.ids=Array.isArray(d.ids)?[...new Set(d.ids.filter(id=>G.species.some(s=>s.id===id)))].slice(0,def.need-1):[];if(def.kinds)q.n=q.ids.length;return q;
+  if(!def||(def.id==='new1'&&ctx.complete)||(def.req&&!ctx[def.req]))return questPick(q,ctx,rng);
+  q.id=def.id;q.n=Math.min(def.need-1,natural(d.n));q.ids=Array.isArray(d.ids)?[...new Set(d.ids.filter(id=>def.depths?/^depth-[012]$/.test(id):G.species.some(s=>s.id===id)))].slice(0,def.need-1):[];if(def.kinds||def.depths)q.n=q.ids.length;return q;
  }
+ // Change the quest. Free one time for each quest, then 30 coins.
+ function questSwap(s,q,more,ctx={},rng=Math.random){const key=q.id+':'+q.done,free=more.swap!==key;if(!free){if(s.coins<30)return false;s.coins-=30;}more.swap='';const old=q.id;questPick(q,{...ctx,skip:old},rng);more.swap=q.id+':'+q.done;return true;}
  // e: {type:'land',id,rarity,trophy,quick,clean,smooth,low,isNew} or {type:'lose'}. Returns the finished quest, or null.
  function questEvent(q,e,ctx={},rng=Math.random){
   const def=questOf(q);
   if(e.type==='lose'){if(def.row)q.n=0;return null;}
   if(def.kinds){if(!q.ids.includes(e.id))q.ids.push(e.id);q.n=q.ids.length;}
+  else if(def.depths){const k='depth-'+e.depth;if([0,1,2].includes(e.depth)&&!q.ids.includes(k))q.ids.push(k);q.n=q.ids.length;}
   else if(!def.on||def.on(e))q.n++;
   if(q.n<def.need)return null;
   q.done++;q.last=def.id;questPick(q,ctx,rng);return def;
  }
- // Extra coins and XP for one landed fish. The streak adds 10% for each fish in a row, up to 100%. base = the coins that land() paid. streak = fish landed in a row, this one included.
+ // Extra coins and XP for one landed fish. The streak adds 10% for each fish in a row, up to 50%. base = the coins that land() paid. streak = fish landed in a row, this one included.
  function bonus(e,streak=1,base=0){
   const parts=[];let xp=0;
   if(e.rarity==='rare'){parts.push(['Rare fish',40]);xp+=30;}
@@ -104,11 +107,97 @@
   if(e.quick)parts.push(['Fast strike',10]);
   if(e.smooth)parts.push(['Smooth reel',15]);
   if(e.clean)parts.push(['Clean fight',10]);
+  if(e.net)parts.push(['Net at the first try',10]);
   const pct=streakPct(streak),sum=parts.reduce((n,p)=>n+p[1],0);
   if(pct)parts.push([streak+' in a row',Math.round((base+sum)*pct/100)]);
   return {parts,xp,coins:parts.reduce((n,p)=>n+p[1],0)};
  }
- const streakPct=n=>Math.min(10,Math.max(0,natural(n)-1))*10;
- const api={gear,level,firstCast,nextGoal,restore,targets,effects,buy,travel,visit,land,weekly,quests,questOf,questPick,questRestore,questEvent,bonus,streakPct};
+ const streakPct=n=>Math.min(5,Math.max(0,natural(n)-1))*10;
+ // ---- Depth, supplies, workshop, stars, ranks, daily set (own save key in the browser) ----
+ // Game rule, not a statement about the species: the hook depth where each fish bites most in this game.
+ const depths=['Shallow','Mid','Deep'];
+ const depthOf={'rainbow-trout':1,'brown-trout':2,'brook-trout':0,'arctic-grayling':0,'atlantic-salmon':1,'peacock-bass':1,'tigerfish':2,'taimen':2,
+  'largemouth-bass':0,'yellow-perch':1,'smallmouth-bass':2,'northern-pike':1,'muskellunge':2,
+  'walleye':1,'burbot':2,'lake-trout':2,'arctic-char':0,'lake-sturgeon':2,
+  'bonefish':0,'red-drum':1,'common-snook':0,'permit':2,'atlantic-tarpon':0,'giant-trevally':2,'barramundi':1,
+  'mahi-mahi':0,'yellowfin-tuna':1,'wahoo':1,'sailfish':0,'blue-marlin':2,'black-marlin':1,
+  'snapper':1,'grouper':2,'barracuda':0};
+ const depthWeight=(id,depth)=>[4,1,.25][Math.abs((depthOf[id]??1)-depth)];
+ const lureDepth={fly:0,spinner:1,jig:2};
+ const upgrades=[
+  {id:'line',name:'Line',text:'The line takes 25% more strain for each level.',costs:[300,700,1500,3000]},
+  {id:'reel',name:'Reel',text:'6% more line for each turn, for each level.',costs:[300,700,1500,3000]},
+  {id:'hook',name:'Hooks',text:'More time to set the hook. A head shake loosens it slower.',costs:[300,700,1500,3000]}
+ ];
+ const supplies=[
+  {id:'scent',name:'Bait scent',cost:90,add:5,max:15,text:'For 5 casts fish come sooner and more rare fish bite.'},
+  {id:'leader',name:'Shock leader',cost:140,add:1,max:3,text:'Saves the line one time when it would break.'}
+ ];
+ const setups=[
+  {id:'light',name:'Light line',text:'Fish come sooner and more rare fish bite. The line wears 40% faster.',level:8},
+  {id:'mid',name:'Balanced line',text:'No change.',level:1},
+  {id:'heavy',name:'Heavy line',text:'The line wears 35% slower. Fish come slower and fewer rare fish bite.',level:8}
+ ];
+ const unlocks={depth:3,session:4,workshop:5,setup:8};
+ const waterIds=()=>Object.keys(G.waters);
+ function moreRestore(raw){
+  const d=raw&&typeof raw==='object'?raw:{},up={},stars={};
+  for(const u of upgrades)up[u.id]=natural(d.up?.[u.id],u.costs.length);
+  for(const w of waterIds())stars[w]=natural(d.stars?.[w],3);
+  const dd=d.daily&&typeof d.daily==='object'?d.daily:{};
+  return {v:1,depth:[0,1,2].includes(d.depth)?d.depth:1,setup:setups.some(x=>x.id===d.setup)?d.setup:'mid',up,scent:natural(d.scent,15),leader:natural(d.leader,3),stars,starsSeeded:d.starsSeeded===true,
+   best:typeof d.best==='number'&&Number.isFinite(d.best)&&d.best>0?Math.min(d.best,100000):0,sessions:natural(d.sessions),swap:typeof d.swap==='string'?d.swap.slice(0,40):'',rank:typeof d.rank==='string'?d.rank.slice(0,40):'',
+   daily:{date:validDay(dd.date)?dd.date:'',n:[0,1].map(i=>natural(dd.n?.[i],9)),ids:[0,1].map(i=>Array.isArray(dd.ids?.[i])?dd.ids[i].filter(x=>typeof x==='string').slice(0,9):[]),paid:[0,1].map(i=>dd.paid?.[i]===true),bonus:dd.bonus===true}};
+ }
+ function upgrade(s,more,id){const u=upgrades.find(x=>x.id===id);if(!u)return false;const lv=more.up[id],cost=u.costs[lv];if(cost===undefined||s.coins<cost)return false;s.coins-=cost;more.up[id]=lv+1;return true;}
+ function supply(s,more,id){const x=supplies.find(x=>x.id===id);if(!x||s.coins<x.cost||more[id]+x.add>x.max)return false;s.coins-=x.cost;more[id]+=x.add;return true;}
+ // What the workshop, the line setup and the scent change in play.
+ function tune(more){
+  const light=more.setup==='light',heavy=more.setup==='heavy';
+  return {wear:(1+.25*more.up.line)*(light?1/1.4:heavy?1/.65:1),reel:1+.06*more.up.reel,strike:1+.1*more.up.hook,shake:.75+.12*more.up.hook,attract:(light?1.25:heavy?.8:1)*(more.scent>0?1.8:1),tier:(light?.04:heavy?-.04:0)+(more.scent>0?.08:0)};
+ }
+ const trophyAt=s=>Math.round(s.min+(s.max-s.min)*.7);
+ // Stars for one water: 1 = half of its species, 2 = all species, 3 = a trophy-size catch of each species.
+ const starPay=[0,100,300,800];
+ function waterStars(water,collected,book){
+  const list=G.species.filter(s=>s.water===water),got=list.filter(s=>collected[s.id]).length,big=list.filter(s=>Math.max(book?.[s.id]?.l||0,collected[s.id]?.length||0)>=trophyAt(s)).length;
+  return {all:list.length,got,big,stars:big===list.length?3:got===list.length?2:got>=Math.ceil(list.length/2)?1:0};
+ }
+ function starsClaim(s,more,water,collected,book){const st=waterStars(water,collected,book);let coins=0;for(let i=more.stars[water]+1;i<=st.stars;i++)coins+=starPay[i];if(st.stars>more.stars[water])more.stars[water]=st.stars;s.coins+=coins;return {...st,coins};}
+ // Rank points: 1 for each species in the Fish Log and 3 for each star. 88 in total.
+ const ranks=[[0,'Bank Angler'],[4,'Weekend Angler'],[10,'Steady Hand'],[20,'Water Reader'],[34,'Guide'],[52,'Master Angler'],[76,'Legend']];
+ const rankPoints=(collected,book)=>Object.keys(collected).length+3*waterIds().reduce((n,w)=>n+waterStars(w,collected,book).stars,0);
+ function rank(pts){let i=0;while(i+1<ranks.length&&ranks[i+1][0]<=pts)i++;return {name:ranks[i][1],points:pts,next:ranks[i+1]?{points:ranks[i+1][0],name:ranks[i+1][1]}:null};}
+ // XP comes slower at a higher level. The level of a saved game does not change.
+ const xpScale=lv=>1/(1+.2*(Math.max(1,lv)-1));
+ // Two more quests for each day, next to the daily water. The date sets them. All three done pays a bonus.
+ const dailyPool=[
+  {id:'d-kinds',text:'Land 3 different species',need:3,kinds:true},
+  {id:'d-rare',text:'Land a rare or legendary fish',need:1,on:e=>e.rarity!=='common'},
+  {id:'d-smooth',text:'Land 2 fish with a smooth reel',need:2,on:e=>e.smooth},
+  {id:'d-row',text:'Land 3 fish in a row',need:3,row:true},
+  {id:'d-fast',text:'Land 3 fish with a fast strike',need:3,on:e=>e.quick},
+  {id:'d-trophy',text:'Land a trophy fish',need:1,on:e=>e.trophy},
+  {id:'d-shallow',text:'Land 2 fish with a shallow hook',need:2,depth:true,on:e=>e.depth===0},
+  {id:'d-deep',text:'Land 2 fish with a deep hook',need:2,depth:true,on:e=>e.depth===2}
+ ];
+ const dailyCoins=60,dailyBonus=200;
+ function dailySet(date,ctx={}){const pool=dailyPool.filter(x=>!x.depth||ctx.depth),n=G.seed('set-'+date),a=n%pool.length;let b=(n>>>8)%(pool.length-1);if(b>=a)b++;return [pool[a],pool[b]];}
+ // Returns the coins paid now. waterDone = the three fish on the daily water are landed.
+ function dailyEvent(s,more,date,e,waterDone,ctx={}){
+  const d=more.daily;if(d.date!==date){d.date=date;d.n=[0,0];d.ids=[[],[]];d.paid=[false,false];d.bonus=false;}
+  const set=dailySet(date,ctx);let coins=0;const done=[];
+  set.forEach((q,i)=>{if(d.paid[i])return;
+   if(e.type==='lose'){if(q.row)d.n[i]=0;return;}
+   if(q.kinds){if(!d.ids[i].includes(e.id))d.ids[i].push(e.id);d.n[i]=d.ids[i].length;}else if(q.row||q.on(e))d.n[i]++;
+   if(d.n[i]>=q.need){d.n[i]=q.need;d.paid[i]=true;coins+=dailyCoins;done.push(q);}});
+  let bonus=false;if(!d.bonus&&waterDone&&d.paid[0]&&d.paid[1]){d.bonus=bonus=true;coins+=dailyBonus;}
+  s.coins+=coins;return {coins,done,bonus,set};
+ }
+ // A timed session: coins for each fish, and more for a new best weight.
+ function sessionEnd(s,more,weight,n){const best=n>0&&weight>more.best,coins=n*15+(best?150:0);if(best)more.best=Math.round(weight*100)/100;more.sessions++;s.coins+=coins;return {coins,best};}
+ quests.push({id:'depths3',text:'Land a fish at each hook depth',need:3,coins:100,depths:true,req:'depth'},{id:'net1',text:'Net a trophy fish at the first try',need:1,coins:120,on:e=>e.net});
+ const api={gear,level,firstCast,nextGoal,restore,targets,effects,buy,travel,visit,land,weekly,quests,questOf,questPick,questRestore,questEvent,bonus,streakPct,
+  depths,depthOf,depthWeight,lureDepth,upgrades,supplies,setups,unlocks,moreRestore,upgrade,supply,tune,trophyAt,starPay,waterStars,starsClaim,ranks,rank,rankPoints,xpScale,dailyPool,dailySet,dailyEvent,dailyCoins,dailyBonus,sessionEnd,questSwap};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else scope.CastwardCareer=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

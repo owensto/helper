@@ -38,11 +38,44 @@ test('quests: a saved quest loads with its progress; bad data and returning play
  const k=C.questRestore({id:'kinds3',n:9,ids:['rainbow-trout','rainbow-trout','no-fish','brown-trout','walleye'],done:5},{});assert.deepEqual(k.ids,['rainbow-trout','brown-trout']);assert.equal(k.n,2);
  assert.equal(C.questRestore({id:'five',n:99,done:5},{}).n,4);
 });
-test('catch bonus: rarity, size and skill pay more; the streak adds 10% per fish up to 100%',()=>{
+test('catch bonus: rarity, size and skill pay more; the streak adds 10% per fish up to 50%',()=>{
  assert.deepEqual(C.bonus({rarity:'common'},1,70),{parts:[],xp:0,coins:0});
  const b=C.bonus({rarity:'legendary',trophy:true,quick:true,smooth:true,clean:true},3,70);
  assert.equal(b.xp,130);assert.deepEqual(b.parts.map(p=>p[1]),[140,60,10,15,10,Math.round((70+235)*.2)]);assert.equal(b.coins,235+61);
- assert.equal(C.streakPct(1),0);assert.equal(C.streakPct(2),10);assert.equal(C.streakPct(6),50);assert.equal(C.streakPct(11),100);assert.equal(C.streakPct(40),100);assert.equal(C.streakPct(-2),0);
+ assert.equal(C.streakPct(1),0);assert.equal(C.streakPct(2),10);assert.equal(C.streakPct(6),50);assert.equal(C.streakPct(11),50);assert.equal(C.streakPct(40),50);assert.equal(C.streakPct(-2),0);
+});
+test('hook depth: every species has a depth, every water has fish at two or more depths, the weight favours the fit',()=>{
+ for(const s of G.species)assert.ok([0,1,2].includes(C.depthOf[s.id]),s.id);
+ for(const w of Object.keys(G.waters))assert.ok(new Set(G.species.filter(s=>s.water===w).map(s=>C.depthOf[s.id])).size>=2,w);
+ assert.deepEqual([0,1,2].map(d=>C.depthWeight('lake-trout',d)),[.25,1,4]);
+});
+test('more: a new or broken save gives safe values; workshop, supplies and setup follow their costs and limits',()=>{
+ const m=C.moreRestore({depth:7,setup:'x',up:{line:99,reel:-1},scent:400,leader:'a',stars:{river:9},best:-3,daily:{date:'bad',n:['x']}});
+ assert.deepEqual([m.depth,m.setup,m.up.line,m.up.reel,m.up.hook,m.scent,m.leader,m.stars.river,m.best,m.daily.date],[1,'mid',4,0,0,15,0,3,0,'']);
+ const s=C.restore(null,places),n=C.moreRestore(null);s.coins=500;
+ assert.ok(C.upgrade(s,n,'line'));assert.equal(s.coins,200);assert.equal(C.upgrade(s,n,'line'),false,'level 2 costs 700');assert.equal(n.up.line,1);
+ assert.ok(C.supply(s,n,'scent'));assert.equal(n.scent,5);assert.equal(s.coins,110);assert.equal(C.supply(s,n,'leader'),false,'not enough coins');s.coins=140;assert.ok(C.supply(s,n,'leader'));assert.equal(n.leader,1);
+ assert.ok(C.tune(n).attract>1);n.scent=0;n.setup='light';const t=C.tune(n);assert.ok(t.wear<1.25&&t.tier>0);n.setup='heavy';assert.ok(C.tune(n).wear>1.25&&C.tune(n).tier<0);
+ assert.deepEqual(C.moreRestore(JSON.parse(JSON.stringify(n))),n,'a saved value loads unchanged');
+});
+test('stars: half, all, all at trophy size; each star pays once',()=>{
+ const ice=G.species.filter(s=>s.water==='ice'),col={},book={},s=C.restore(null,places),m=C.moreRestore(null),c0=s.coins;
+ assert.equal(C.starsClaim(s,m,'ice',col,book).stars,0);
+ ice.slice(0,3).forEach(f=>{col[f.id]={length:f.min};});assert.equal(C.starsClaim(s,m,'ice',col,book).coins,100);assert.equal(C.starsClaim(s,m,'ice',col,book).coins,0);
+ ice.forEach(f=>{col[f.id]={length:f.min};});assert.equal(C.starsClaim(s,m,'ice',col,book).coins,300);
+ ice.forEach(f=>{book[f.id]={l:C.trophyAt(f)};});const r=C.starsClaim(s,m,'ice',col,book);assert.deepEqual([r.stars,r.coins],[3,800]);assert.equal(s.coins-c0,1200);
+});
+test('ranks, daily set, quest change and session pay',()=>{
+ assert.equal(C.rank(0).name,'Bank Angler');assert.equal(C.rank(5).name,'Weekend Angler');assert.equal(C.rank(88).next,null);assert.equal(C.rankPoints({},{}),0);{const col={},book={};for(const f of G.species){col[f.id]={length:f.max};}assert.equal(C.rankPoints(col,book),88);}assert.equal(C.xpScale(1),1);assert.ok(C.xpScale(10)<.5);
+ for(let d=1;d<29;d++){const date='2026-12-'+String(d).padStart(2,'0'),a=C.dailySet(date,{}),b=C.dailySet(date,{depth:true});assert.notEqual(a[0].id,a[1].id);assert.ok(a.every(q=>!q.depth));assert.deepEqual(b,C.dailySet(date,{depth:true}));}
+ const s=C.restore(null,places),m=C.moreRestore(null),c0=s.coins,date='2026-12-01',set=C.dailySet(date,{depth:true});let paid=0;
+ for(let i=0;i<12;i++){const r=C.dailyEvent(s,m,date,{type:'land',id:G.species[i].id,rarity:'rare',smooth:true,quick:true,trophy:true,depth:i%3},i>5,{depth:true});paid+=r.coins;}
+ assert.equal(paid,2*C.dailyCoins+C.dailyBonus);assert.equal(s.coins-c0,paid);assert.ok(m.daily.bonus);
+ assert.equal(C.dailyEvent(s,m,'2026-12-02',{type:'lose'},false,{}).coins,0);assert.deepEqual(m.daily.paid,[false,false],'a new day starts clean');
+ const q=C.questRestore({id:'five',n:3,done:6},{total:9});s.coins=20;assert.ok(C.questSwap(s,q,m,{}));assert.notEqual(q.id,'five');assert.equal(s.coins,20,'the first change is free');assert.equal(C.questSwap(s,q,m,{}),false,'the second change costs 30 coins');s.coins=50;assert.ok(C.questSwap(s,q,m,{}));assert.equal(s.coins,20);
+ const d=C.questRestore({id:'depths3',n:0,done:6},{depth:true});C.questEvent(d,{type:'land',id:'walleye',depth:1});C.questEvent(d,{type:'land',id:'walleye',depth:1});assert.equal(d.n,1);C.questEvent(d,{type:'land',id:'walleye',depth:0});assert.equal(C.questEvent(d,{type:'land',id:'walleye',depth:2},{depth:true}).id,'depths3');
+ assert.notEqual(C.questRestore({id:'depths3',n:1,done:6},{}).id,'depths3','no depth quest before the depth opens');
+ const e=C.sessionEnd(s,m,6.2,4);assert.deepEqual([e.coins,e.best,m.best],[210,true,6.2]);assert.equal(C.sessionEnd(s,m,5,3).coins,45);assert.equal(C.sessionEnd(s,m,0,0).coins,0);
 });
 test('the built game page carries the 25 real places with their trip paths and target species',()=>{const fs=require('node:fs'),path=require('node:path'),html=fs.readFileSync(path.join(__dirname,'../dist/play/index.html'),'utf8');const data=JSON.parse(html.match(/<script id="career-data" type="application\/json">([^<]+)<\/script>/)[1]);const world=JSON.parse(fs.readFileSync(path.join(__dirname,'../src/world.json'),'utf8'));assert.equal(data.places.length,25);assert.equal(new Set(data.places.map(p=>p.water)).size,6);for(const p of data.places){const source=world.trips.find(t=>t.id===p.id);assert.equal(p.canonicalPath,source.canonicalPath);assert.deepEqual(p.speciesIds,source.speciesIds);assert.ok(C.targets(p).length>0,p.id);assert.ok(G.waters[p.water],p.id);}});
-test('the game page is light: three own scripts, no outside code, and art for every water and species',()=>{const fs=require('node:fs'),path=require('node:path'),root=path.join(__dirname,'..'),html=fs.readFileSync(path.join(root,'dist/play/index.html'),'utf8');assert.ok(html.length<60000,'page HTML stays small');assert.doesNotMatch(html,/cdn\.jsdelivr|three\.module/);for(const name of ['game-engine.js','game-career.js','game-play.js'])assert.match(html,new RegExp('/assets/'+name.replace('.','\\.')+'\\?v='));const plates=JSON.parse(html.match(/data-plates='([^']+)'/)[1].replace(/&quot;/g,'"'));for(const w of Object.keys(G.waters)){assert.ok(plates[w].hz>.3&&plates[w].hz<.5,w);for(const file of [plates[w].thumb,...Object.values(plates[w].sizes)])assert.ok(fs.existsSync(path.join(root,'public',file)),file);}for(const s of G.species)for(const size of [320,640])assert.ok(fs.existsSync(path.join(root,'public/media/game/fish',s.id+'-'+size+'.webp')),s.id);assert.ok(fs.statSync(path.join(root,'public/assets/game-play.js')).size<86000);});
+test('the game page is light: three own scripts, no outside code, and art for every water and species',()=>{const fs=require('node:fs'),path=require('node:path'),root=path.join(__dirname,'..'),html=fs.readFileSync(path.join(root,'dist/play/index.html'),'utf8');assert.ok(html.length<60000,'page HTML stays small');assert.doesNotMatch(html,/cdn\.jsdelivr|three\.module/);for(const name of ['game-engine.js','game-career.js','game-play.js'])assert.match(html,new RegExp('/assets/'+name.replace('.','\\.')+'\\?v='));const plates=JSON.parse(html.match(/data-plates='([^']+)'/)[1].replace(/&quot;/g,'"'));for(const w of Object.keys(G.waters)){assert.ok(plates[w].hz>.3&&plates[w].hz<.5,w);for(const file of [plates[w].thumb,...Object.values(plates[w].sizes)])assert.ok(fs.existsSync(path.join(root,'public',file)),file);}for(const s of G.species)for(const size of [320,640])assert.ok(fs.existsSync(path.join(root,'public/media/game/fish',s.id+'-'+size+'.webp')),s.id);assert.ok(fs.statSync(path.join(root,'public/assets/game-play.js')).size<104000);});

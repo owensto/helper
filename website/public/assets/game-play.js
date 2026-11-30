@@ -24,7 +24,12 @@
   const BOOK_KEY = 'castward-book-v1', num = v => typeof v === 'number' && isFinite(v) && v >= 0;
   let book = {}; { const raw = read(BOOK_KEY) || {}; for (const sp of G.species) { const b = raw[sp.id], c = log.collected[sp.id]; if (b && num(b.n) && num(b.w) && num(b.l) && b.n >= 1) book[sp.id] = { n: Math.floor(b.n), w: b.w, l: b.l }; else if (c) book[sp.id] = { n: 1, w: c.weight, l: c.length }; } }
   // Quests: one short goal at a time, with a coin reward. Own key; the older keys keep their formats.
-  const QUEST_KEY = 'castward-quests-v1', questCtx = () => ({ total: log.total, complete: Object.keys(log.collected).length >= G.species.length });
+  // Depth, supplies, workshop, stars, daily set and session best. Own key.
+  const META_KEY = 'castward-more-v1';
+  let meta = C.moreRestore(read(META_KEY)), tune = C.tune(meta), session = null, sessionResult = '';
+  const saveMeta = () => { write(META_KEY, meta); tune = C.tune(meta); };
+  const depthOpen = () => log.total >= C.unlocks.depth;
+  const QUEST_KEY = 'castward-quests-v1', questCtx = () => ({ total: log.total, depth: depthOpen(), complete: Object.keys(log.collected).length >= G.species.length });
   let quest = C.questRestore(read(QUEST_KEY), questCtx());
   let sound = false; try { sound = localStorage.getItem('castward-sound') === 'on'; } catch {}
   const daily = G.daily(today()), WATER_ORDER = ['river', 'lake', 'ice', 'flats', 'offshore', 'reef'];
@@ -231,14 +236,30 @@
     if (prof.jump) return 'jump';
     if (prof.run >= 4.2 || sp.shape === 'tuna' || sp.id === 'wahoo' || sp.id === 'barracuda') return 'run';
     if (prof.force >= 1.3 || sp.shape === 'sturgeon' || sp.shape === 'pike' || sp.id === 'grouper' || sp.id === 'giant-trevally') return 'deep';
+    if (sp.shape === 'bass' || sp.shape === 'perch') return 'shake';
     return 'pull';
   }
   function pickSpecies() {
-    const bonus = ((gear.attraction || 1) - 1) * .12, r = Math.random();
+    // The lure that fits the hook depth, the scent and a light line bring more rare fish. The hook depth sets which species come.
+    const fit = depthOpen() && C.lureDepth[career.equipped.lure] === meta.depth;
+    const bonus = ((gear.attraction || 1) - 1) * .12 + tune.tier + (fit ? .06 : 0), r = Math.random();
     const tier = !log.total ? 'common' : r > .955 - bonus ? 'legendary' : r > .68 - bonus ? 'rare' : 'common';
     let list = pool.filter(s => s.rarity === tier); if (!list.length) list = pool;
-    if (light) list = list.flatMap(s => LOWLIGHT.includes(s.id) ? [s, s, s] : [s]);
-    return list[Math.floor(Math.random() * list.length)];
+    const wts = list.map(s => (depthOpen() ? C.depthWeight(s.id, meta.depth) : 1) * (light && LOWLIGHT.includes(s.id) ? 3 : 1));
+    let roll = Math.random() * wts.reduce((a, b) => a + b, 0), i = 0;
+    while (i < list.length - 1 && (roll -= wts[i]) > 0) i++;
+    return list[i];
+  }
+  function setDepth(d) {
+    if (phase !== 'ready' || !depthOpen() || d === meta.depth) return;
+    meta.depth = d; saveMeta(); tone(520 - d * 110, .07, 'triangle', .06);
+    fish = fish.map(f => f.state === 'cruise' && !f.gold ? Object.assign(spawn(false), { u: f.u, d: f.d, dir: f.dir, alpha: Math.min(f.alpha, .35) }) : f);
+    renderRig();
+  }
+  function nextLure() {
+    const own = ['spinner', 'fly', 'jig'].filter(id => career.owned.includes(id)), order = [null, ...own], cur = order.indexOf(career.equipped.lure || null), next = order[(cur + 1) % order.length];
+    if (next) career.equipped.lure = next; else delete career.equipped.lure;
+    save(); hud(); tone(600, .06, 'triangle', .06);
   }
   function spawn(edge, gold) {
     const sp = pickSpecies(), dir = Math.random() < .5 ? -1 : 1; let spec = G.specimen(sp, Math.random, 0);
@@ -297,7 +318,7 @@
     let best = null, bd = 9;
     for (const f of fish) { if (f.state !== 'cruise') continue; const dd = Math.hypot(f.u - lure.u, (f.d - lure.d) * 2.2); if (dd < bd) { bd = dd; best = f; } }
     if (!best) { best = spawn(true); fish.push(best); bd = 1; }
-    const boost = gear.attraction || 1, first = !log.total;
+    const boost = (gear.attraction || 1) * tune.attract, first = !log.total;
     wait = { fish: best, t: 0, delay: (bd < .3 ? rand(.25, .6) : bd < .62 ? rand(.6, 1.1) : rand(1.1, 1.8)) / boost, near: bd, seq: null, step: 0, stepT: 0, dip: 0, quality: bd < .3 ? 1 : bd < .62 ? .5 : .15 };
     if (first) wait.delay = Math.min(wait.delay, 1);
     toast(bd < .3 ? 'Right on the fish' : bd < .62 ? 'Close. It saw the splash.' : 'A long way from a fish');
@@ -315,26 +336,27 @@
     const sp = hooked.sp, prof = G.fightProfile(sp, hooked.spec.size), kind = kindOf(sp, prof);
     const runs = hooked.gold ? (sp.rarity === 'legendary' ? 5 : sp.rarity === 'rare' ? 3 : 2) : sp.rarity === 'legendary' ? 4 + (hooked.spec.size > .5 ? 1 : 0) : sp.rarity === 'rare' ? 2 + (hooked.spec.size > .6 ? 1 : 0) : 1 + (hooked.spec.size > .7 ? 1 : 0);
     const hard = sp.rarity === 'legendary' ? 1.6 : sp.rarity === 'rare' ? 1.25 : 1;
-    F = { hard, prof, kind, dist: 7 + lure.d * 24, tension: .38, stamina: 1, mode: 'pull', modeT: log.total ? rand(1.4, 2.4) : 3, runs: log.total ? runs : 1, time: 0, zone: 0, red: 0, slack: 0, u: lure.u, dir: Math.random() < .5 ? -1 : 1, jump: 0, clean: true, click: 0, flow: 0, smooth: false, gold: hooked.gold };
+    F = { hard, prof, kind, dist: 7 + lure.d * 24, tension: .38, stamina: 1, mode: 'pull', modeT: log.total ? rand(1.4, 2.4) : 3, runs: log.total ? runs : 1, time: 0, zone: 0, red: 0, slack: 0, u: lure.u, dir: Math.random() < .5 ? -1 : 1, jump: 0, clean: true, click: 0, flow: 0, smooth: false, gold: hooked.gold, wear: 0, loose: 0, net: null, missed: false, ease: log.total < 5 ? 1.6 : 1 };
     const quick = !!wait.seq && wait.stepT < .45;
     if (quick) { F.stamina = .85; F.quick = true; }
     floaters.push({ text: hooked.gold ? 'Trophy fish on!' : quick ? 'Fast strike!' : 'Fish on!', u: lure.u, d: lure.d, age: 0, col: quick || hooked.gold ? '#ffd678' : '#fff' });
     phase = 'fight'; hold = false; if (!still()) { shake = 1; flash = 1; } loadFish(sp.id);
     buzz(60); tone(330, .1, 'square', .08, 200); splashAt(lure.u, lure.d, still() ? 6 : 14, 1.2);
-    if (!told[kind]) { told[kind] = true; const msg = { jump: 'Jumper: let go when it jumps', run: 'Long run: let go until it stops', deep: 'Heavy fish: let go before the bar turns red' }[kind]; if (msg) toast(msg); }
+    if (!told[kind]) { told[kind] = true; const msg = { jump: 'Jumper: let go when it jumps', run: 'Long run: let go until it stops', deep: 'Heavy fish: let go before the bar turns red', shake: 'Head shaker: keep reeling when it shakes' }[kind]; if (msg) toast(msg); }
     hint();
   }
+  function castDone() { if (meta.scent > 0) meta.scent--; saveMeta(); }
   function endCast(reason) {
     lost = { t: 0, reason }; phase = 'lost'; hold = false; lightCasts++;
     if (streak > 1) floaters.push({ text: 'Streak lost', u: 0, d: .5, age: 0, col: '#ff9d85' });
-    streak = 0; C.questEvent(quest, { type: 'lose' }); write(QUEST_KEY, quest); hud();
+    streak = 0; C.questEvent(quest, { type: 'lose' }); write(QUEST_KEY, quest); C.dailyEvent(career, meta, today(), { type: 'lose' }, false, questCtx()); castDone(); hud();
     if (hooked) { hooked.state = 'flee'; hooked = null; }
     if (wait && wait.fish && wait.fish.state !== 'cruise') wait.fish.state = 'flee';
     F = null; wait = null; hint();
   }
   function land() {
     const sp = hooked.sp, sz = hooked.spec, date = today();
-    const entry = { id: sp.id, species: sp.name, water: G.waters[water].name, length: sz.length, weight: sz.weight, date };
+    const entry = { id: sp.id, species: sp.name, water: G.waters[water].name, length: sz.length, weight: sz.weight, date }, rankWas = C.rank(C.rankPoints(log.collected, book)).name;
     const isNew = !log.collected[sp.id], bestSpecies = !log.collected[sp.id] || sz.length > log.collected[sp.id].length;
     if (bestSpecies) log.collected[sp.id] = entry;
     const bestWeight = !log.best || sz.weight > log.best.weight; if (bestWeight) log.best = entry;
@@ -342,15 +364,23 @@
     const bk = book[sp.id] || (book[sp.id] = { n: 0, w: 0, l: 0 }); bk.n++; bk.w = Math.max(bk.w, sz.weight); bk.l = Math.max(bk.l, sz.length); write(BOOK_KEY, book);
     const challenge = !place && water === daily.water && (log.daily[date] || 0) < 3;
     if (challenge) log.daily[date] = (log.daily[date] || 0) + 1;
-    const clean = F.clean, quick = !!F.quick, smooth = !!F.smooth, gold = !!hooked.gold, before = C.level(career); lightCasts++; streak++;
+    const clean = F.clean, quick = !!F.quick, smooth = !!F.smooth, gold = !!hooked.gold, before = C.level(career), xp0 = career.xp; lightCasts++; streak++;
     const reward = C.land(career, place, entry, clean, date, challenge);
     // Rare, big and well-played fish pay more. A streak adds 10% per fish. A finished quest pays its own coins.
-    const ev = { type: 'land', id: sp.id, rarity: sp.rarity, trophy: !!reward.trophy, quick, clean, smooth, low: !!light, isNew };
+    const ev = { type: 'land', id: sp.id, rarity: sp.rarity, trophy: !!reward.trophy, quick, clean, smooth, low: !!light, isNew, depth: depthOpen() ? meta.depth : 1, net: !!F.net && !F.missed };
     const extra = C.bonus(ev, streak, reward.coins); career.coins += extra.coins; career.xp += extra.xp;
     quest.best = Math.max(quest.best, streak);
     const questDone = C.questEvent(quest, ev, questCtx()); if (questDone) { career.coins += questDone.coins; career.xp += 40; } write(QUEST_KEY, quest);
+    const dz = C.dailyEvent(career, meta, date, ev, (log.daily[date] || 0) >= 3, questCtx()), stars = C.starsClaim(career, meta, sp.water, log.collected, book);
+    if (session) { session.w += sz.weight; session.n++; }
+    const xp = Math.max(10, Math.round((career.xp - xp0) * C.xpScale(before))); career.xp = xp0 + xp;
     const lv = C.level(career), opened = lv > before ? places.filter(p => p.level > before && p.level <= lv) : [];
-    lastCatch = { sp, sz, entry, isNew, bestSpecies, bestWeight, reward, extra, questDone, opened, gold, smooth, clean, quick, light: LIGHTS[light].name, levelUp: lv > before, dailyDone: challenge && log.daily[date] === 3 };
+    const news = []; if (log.total === C.unlocks.depth) news.push('<b>New</b> Choose the hook depth before each cast');
+    for (const [key, text] of [['session', 'A 3-minute session. Tap the quest.'], ['workshop', 'The workshop in Tackle'], ['setup', 'Line setups in Tackle']]) if (before < C.unlocks[key] && lv >= C.unlocks[key]) news.push('<b>New</b> ' + text);
+    const rankNow = C.rank(C.rankPoints(log.collected, book)).name, newRank = rankNow !== rankWas ? rankNow : '';
+    if (bestSpecies && !isNew) floaters.push({ text: 'New record!', u: hooked.u, d: .3, age: 0, col: '#ffd678' });
+    castDone();
+    lastCatch = { xp, sp, sz, entry, isNew, bestSpecies, bestWeight, reward, extra, questDone, opened, dz, stars, news, newRank, gold, smooth, clean, quick, light: LIGHTS[light].name, levelUp: lv > before, dailyDone: challenge && log.daily[date] === 3 };
     { const q = proj(hooked.u, .16); burst(q.x, q.y - H * .1, sp.rarity === 'legendary' || gold ? '#f3cf6e' : sp.rarity === 'rare' ? '#9fd6e0' : '#eaf2e6', sp.rarity === 'common' && !gold ? 14 : 36); }
     lift = { sp, u: hooked.u, dir: hooked.dir || 1, big: hooked.big, t: 0, card: false };
     loadFish(sp.id); splashAt(hooked.u, .12, still() ? 4 : 14, 1.5);
@@ -364,6 +394,7 @@
   function rodTip() { return { x: W * (W < 700 ? .6 : .58), y: H * .615 }; }
   function step(dt) {
     t += dt; rodKick = Math.max(0, rodKick - dt * 2.2);
+    if (session && phase !== 'landed') { const was = Math.ceil(session.left); session.left -= dt; if (session.left <= 0 && (phase === 'ready' || phase === 'lost')) return endSession(); if (Math.ceil(session.left) !== was) sessionHud(); }
     for (const f of fish) {
       f.alpha = Math.min(1, f.alpha + dt * .7); f.wig += dt * (f.state === 'cruise' ? 5 : 11);
       if (f.gold && f.state === 'cruise' && phase === 'ready' && (f.life -= dt) <= 0) { f.state = 'flee'; toast('The trophy fish left.'); hint(); }
@@ -380,7 +411,7 @@
       if (f.state === 'approach' && Math.hypot(f.u - lure.u, (f.d - lure.d) * 2.2) < .05 && !wait.seq) {
         const n = wait.aid ? 0 : !log.total ? 1 : Math.floor(Math.random() * 3), seq = [['pause', wait.aid ? .35 : rand(.35, .7)]];
         for (let i = 0; i < n; i++) seq.push(['nib', .32], ['pause', rand(.45, 1)]);
-        seq.push(['strike', (wait.aid || !log.total ? 2.8 : f.sp.rarity === 'legendary' ? 1 : 1.25) * (gear.stealth || 1)]); wait.seq = seq; wait.step = 0; wait.stepT = 0;
+        seq.push(['strike', (wait.aid || !log.total ? 2.8 : f.sp.rarity === 'legendary' ? 1 : 1.25) * (gear.stealth || 1) * tune.strike]); wait.seq = seq; wait.step = 0; wait.stepT = 0;
       }
       if (wait.seq) {
         const cur = wait.seq[wait.step]; wait.stepT += dt;
@@ -400,24 +431,28 @@
     for (const p of drops) { p.life -= dt; p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 420 * dt; } drops = drops.filter(p => p.life > 0);
   }
   function fight(dt) {
-    const f = F, tired = f.stamina <= 0, air = f.jump > .12, reel = hold && !air;
+    const f = F;
+    if (f.net) { f.net.t += dt; hooked.u = f.u += (0 - f.u) * Math.min(1, dt * 2); hooked.d += (.36 - hooked.d) * Math.min(1, dt * 6); if (!still() && Math.random() < dt * 5) splashAt(f.u + rand(-.04, .04), hooked.d, 2, .7); if (f.net.t > 3.3) netMiss(); return; }
+    const tired = f.stamina <= 0, air = f.jump > .12, reel = hold && !air;
     const runScale = f.kind === 'run' ? Math.min(1.28, f.prof.run / 2.8) : 1;
     f.time += dt; f.modeT -= dt;
     if (f.modeT <= 0) {
-      if (f.mode === 'run') { f.mode = 'pull'; f.modeT = rand(2.2, 3.4); hint(); }
+      if (f.mode !== 'pull') { f.mode = 'pull'; f.modeT = rand(2.2, 3.4); hint(); }
       else if (f.runs > 0 && !tired) {
-        f.mode = 'run'; f.runs--; f.dir = -f.dir; f.modeT = rand(1.3, 2) * runScale / (gear.control || 1);
-        if (f.kind === 'jump') f.jump = 1;
-        buzz([30, 40, 30]); tone(140, .25, 'sawtooth', .07, 120); splashAt(f.u, fishD(), still() ? 4 : 12, 1.2); if (!still()) shake = .55; hint();
+        f.runs--; f.dir = -f.dir;
+        // A head shaker does not run. It shakes, and a loose line lets the hook go.
+        if (f.kind === 'shake') { f.mode = 'shake'; f.modeT = rand(1.4, 2); buzz([20, 30, 20, 30, 20]); tone(220, .3, 'square', .06, 60); }
+        else { f.mode = 'run'; f.modeT = rand(1.3, 2) * runScale / (gear.control || 1); if (f.kind === 'jump') f.jump = 1; buzz([30, 40, 30]); tone(140, .25, 'sawtooth', .07, 120); }
+        splashAt(f.u, fishD(), still() ? 4 : 12, 1.2); if (!still()) shake = .55; hint();
       } else { f.mode = 'pull'; f.modeT = 2.5; }
     }
-    const jumping = f.jump > .12;
-    let rise = f.mode === 'run' ? 1.05 * f.prof.force * f.hard : tired ? .06 : .23 * f.prof.force;
+    const jumping = f.jump > .12, run = f.mode === 'run', shaking = f.mode === 'shake';
+    let rise = run ? 1.05 * f.prof.force * f.hard : shaking ? .1 : tired ? .06 : .23 * f.prof.force;
     if (f.kind === 'deep') rise *= 1.32;
     if (jumping && hold) f.tension += dt * 1.5 * f.hard;
     else if (reel) f.tension += dt * rise / (gear.strength || 1);
-    else f.tension -= dt * (f.mode === 'run' ? .85 : .55);
-    if ((f.mode === 'run' || jumping) && !hold) f.tension = Math.max(f.tension, .22);
+    else f.tension -= dt * (run ? .85 : shaking ? 1.1 : .55);
+    if ((run || jumping) && !hold) f.tension = Math.max(f.tension, .22);
     f.tension = clamp(f.tension, 0, 1);
     const zone = f.tension > .3 && f.tension < .8, slow = .72 + .28 * f.prof.duration;
     // Smooth reel: line comes in faster while the player reels in the green band. The red band ends it.
@@ -427,26 +462,37 @@
     else if (flowWas >= .45 && !f.flow) floaters.push({ text: 'Too tight', u: f.u, d: fishD(), age: 0, col: '#ff9d85' });
     const reelK = (f.kind === 'deep' && zone ? 1.18 : 1) * (zone ? 1 + .7 * f.flow : 1);
     if (jumping) { /* In the air the fish takes no line. */ }
-    else if (reel) f.dist -= dt * (f.mode === 'run' ? -.5 : zone ? 3.3 * reelK : f.tension >= .8 ? 1.3 : 1.9) * (gear.reel || 1) * (tired ? 1.3 : 1) / slow;
-    else f.dist += dt * (f.mode === 'run' ? 2.4 / runScale : .3);
-    f.stamina -= dt * (f.mode === 'run' ? .2 : reel ? .1 : .025) / f.prof.duration;
-    if (tired && f.mode !== 'run' && !f.tiredSaid) { f.tiredSaid = true; toast('It is tired. Bring it in.'); }
+    else if (reel) f.dist -= dt * (run ? -.5 : shaking ? 1.1 : zone ? 3.3 * reelK : f.tension >= .8 ? 1.3 : 1.9) * (gear.reel || 1) * tune.reel * (tired ? 1.3 : 1) / slow;
+    else f.dist += dt * (run ? 2.4 / runScale : .3);
+    f.stamina -= dt * (run ? .2 : shaking ? .16 : reel ? .1 : .025) / f.prof.duration;
+    if (tired && f.mode === 'pull' && !f.tiredSaid) { f.tiredSaid = true; toast('It is tired. Bring it in.'); }
     if (zone && reel) f.zone += dt;
     f.red = f.tension >= .97 ? f.red + dt : Math.max(0, f.red - dt * 2); if (f.tension > .9) f.clean = false;
+    // Line wear: time in the red band adds up through the fight. A worn line breaks.
+    if (f.tension >= .8) f.wear += dt / (WEAR_TIME * tune.wear * (gear.strength || 1) * f.ease);
+    f.loose = shaking && !hold ? f.loose + dt : Math.max(0, f.loose - dt * .5);
     if (f.tension > .82 && hold) { redTick -= dt; if (redTick <= 0) { redTick = .22; buzz(18); tone(420 + f.tension * 500, .03, 'square', .03); } }
-    f.slack = f.tension <= .02 && f.mode !== 'run' && !jumping ? f.slack + dt : 0;
+    f.slack = f.tension <= .02 && f.mode === 'pull' && !jumping ? f.slack + dt : 0;
     f.dist = clamp(f.dist, 0, 46);
     const span = f.kind === 'deep' ? .28 : .8;
-    const target = f.mode === 'run' ? f.dir * span : f.dir * .3 * Math.sin(f.time * 1.3);
-    f.u += (target - f.u) * Math.min(1, dt * (f.mode === 'run' ? (f.kind === 'deep' ? .7 : 1.6) : .9));
-    hooked.u = f.u; hooked.d = fishD(); hooked.dir = f.mode === 'run' && f.kind !== 'deep' ? f.dir : -Math.sign(f.u || 1);
+    const target = run ? f.dir * span : f.dir * .3 * Math.sin(f.time * 1.3) + (shaking ? Math.sin(f.time * 26) * .09 : 0);
+    f.u += (target - f.u) * Math.min(1, dt * (run ? (f.kind === 'deep' ? .7 : 1.6) : shaking ? 9 : .9));
+    hooked.u = f.u; hooked.d = fishD(); hooked.dir = shaking ? (Math.sin(f.time * 26) > 0 ? 1 : -1) : run && f.kind !== 'deep' ? f.dir : -Math.sign(f.u || 1);
     if (f.jump > 0) { const was = f.jump; f.jump -= dt / .95; if (was > .05 && f.jump <= .05) { f.dist += 1.5; splashAt(f.u, fishD(), still() ? 3 : 16, 1.5); hiss(.28, .18, 800); } }
-    if (reel && f.mode !== 'run') { f.click -= dt; if (f.click <= 0) { f.click = zone ? .07 - .03 * f.flow : .12; tone(1700 + 500 * f.flow, .012, 'square', .02); } }
-    if (!still() && Math.random() < dt * (f.mode === 'run' ? 8 : 2.2)) splashAt(f.u + rand(-.03, .03), fishD(), 2, .65);
-    if (f.red > (f.hard > 1.5 ? .4 : f.hard > 1 ? .5 : .6)) { tone(900, .08, 'sawtooth', .12, -700); buzz(160); endCast('snap'); }
+    if (reel && !run) { f.click -= dt; if (f.click <= 0) { f.click = zone ? .07 - .03 * f.flow : .12; tone(1700 + 500 * f.flow, .012, 'square', .02); } }
+    if (!still() && Math.random() < dt * (run || shaking ? 8 : 2.2)) splashAt(f.u + rand(-.03, .03), fishD(), 2, .65);
+    if (f.red > (f.hard > 1.5 ? .4 : f.hard > 1 ? .5 : .6) * f.ease || f.wear >= 1) {
+      if (meta.leader > 0) { meta.leader--; saveMeta(); f.red = 0; f.wear = Math.min(f.wear, .5); f.tension = .45; hold = false; toast('The shock leader saved the line.'); buzz(60); }
+      else { tone(900, .08, 'sawtooth', .12, -700); buzz(160); endCast(f.wear >= 1 ? 'wear' : 'snap'); }
+    }
+    else if (f.loose > tune.shake) endCast('shook');
     else if (f.slack > 3.6) endCast('slack');
-    else if (f.dist <= 4) land();
+    else if (f.dist <= 4) { if (f.gold || hooked.sp.rarity === 'legendary') { f.net = { t: 0 }; f.dist = 4; f.mode = 'pull'; hold = false; buzz(40); tone(700, .1, 'triangle', .08, 200); hint(); } else land(); }
   }
+  // The net: a trophy or legendary fish at the rod. Tap when the ring is on the gold band. A miss sends the fish out again.
+  const WEAR_TIME = 1.9, netGood = () => { const k = (F.net.t % 1.1) / 1.1; return k > .58 && k < .92; };
+  function netTap() { if (F.net.t < .2) return; if (netGood()) land(); else netMiss(); }
+  function netMiss() { F.missed = true; F.net = null; F.dist = 11; F.mode = 'run'; F.modeT = 1.1; F.tension = .3; hold = false; floaters.push({ text: 'Missed the net', u: F.u, d: .2, age: 0, col: '#ff9d85' }); buzz([30, 30, 60]); splashAt(F.u, .1, still() ? 4 : 14, 1.3); hint(); }
   const fishD = () => clamp((F.dist - 4) / 34 + (F.kind === 'deep' ? .16 : 0), F.kind === 'deep' ? .24 : .03, .88);
 
   /* ---------- Drawing ---------- */
@@ -537,10 +583,16 @@
     for (const p of drops) { ctx.fillStyle = p.c || 'rgba(240,244,236,.82)'; ctx.globalAlpha = Math.min(1, p.life * 2.4); ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, TAU); ctx.fill(); } ctx.globalAlpha = 1;
     if (floaters.length) { ctx.textAlign = 'center'; for (const q of floaters) { const p = proj(q.u, q.d), a = q.age / 1.1; ctx.globalAlpha = a < .15 ? a / .15 : 1 - Math.pow(a, 3); ctx.font = '800 ' + Math.round(W < 700 ? 30 : 38) + 'px "Barlow Condensed",sans-serif'; const x = clamp(p.x, 80, W - 80), y = Math.max(120, p.y - 34 - a * 46); ctx.lineWidth = 4; ctx.strokeStyle = 'rgba(10,24,20,.7)'; ctx.strokeText(q.text.toUpperCase(), x, y); ctx.fillStyle = q.col; ctx.fillText(q.text.toUpperCase(), x, y); } ctx.globalAlpha = 1; }
     if (F && F.tension > .8) { const a = (F.tension - .8) * 3 * (still() ? .7 : .75 + .25 * Math.sin(t * 16)), g = ctx.createRadialGradient(W / 2, H / 2, Math.max(W, H) * .34, W / 2, H / 2, Math.max(W, H) * .7); g.addColorStop(0, 'rgba(200,40,20,0)'); g.addColorStop(1, 'rgba(200,40,20,' + a.toFixed(3) + ')'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); }
+    if (F && F.net && hooked) {
+      const q = proj(hooked.u, hooked.d), k = (F.net.t % 1.1) / 1.1, good = netGood(), base2 = W < 700 ? 34 : 44, r = base2 * lerp(2.6, .75, k), cy = q.y - 6;
+      ctx.lineWidth = 7; ctx.strokeStyle = 'rgba(243,207,110,.5)'; ctx.beginPath(); ctx.ellipse(q.x, cy, base2 * 1.24, base2 * 1.24 * .5, 0, 0, TAU); ctx.stroke();
+      ctx.lineWidth = good ? 5 : 3; ctx.strokeStyle = good ? '#ffd678' : '#fff'; ctx.beginPath(); ctx.ellipse(q.x, cy, r, r * .5, 0, 0, TAU); ctx.stroke();
+    }
     if (flash > 0) { ctx.fillStyle = 'rgba(255,255,255,' + (flash * .3).toFixed(3) + ')'; ctx.fillRect(0, 0, W, H); }
     if (F) {
       const bar = $('cc-tension-fill'); bar.style.width = Math.round(F.tension * 100) + '%'; bar.dataset.zone = F.tension >= .8 ? 'red' : F.flow >= 1 ? 'flow' : F.tension > .3 ? 'good' : 'slack';
-      $('cc-dist').textContent = Math.max(0, Math.round(F.dist - 4)) + ' m to go' + (F.flow > .2 ? ' · reel x' + (1 + .7 * F.flow).toFixed(1) : ''); $('cc-fight').dataset.run = F.mode === 'run' ? '1' : ''; $('cc-fight').dataset.flow = F.flow >= 1 ? '1' : '';
+      $('cc-dist').textContent = Math.max(0, Math.round(F.dist - 4)) + ' m to go' + (F.flow > .2 ? ' · reel x' + (1 + .7 * F.flow).toFixed(1) : '') + (session ? ' · ' + clock(session.left) : ''); $('cc-fight').dataset.run = F.mode !== 'pull' ? '1' : '';
+      const wf = $('cc-wear-fill'); if (wf) { wf.style.width = Math.round((1 - Math.min(1, F.wear)) * 100) + '%'; wf.parentNode.parentNode.dataset.low = F.wear > .6 ? '1' : ''; } $('cc-fight').dataset.flow = F.flow >= 1 ? '1' : '';
     }
   }
 
@@ -554,14 +606,16 @@
     else if (phase === 'wait') { text = 'Watch the float'; sub = 'Tap when it goes under. Not before.'; }
     else if (phase === 'strike') { text = 'Tap now!'; }
     else if (phase === 'fight') {
-      if (F.jump > .12) { text = 'It jumps. Let go!'; sub = 'Hold again when it lands.'; }
+      if (F.net) { text = 'Tap to net it!'; sub = 'Tap when the ring is on the gold band.'; }
+      else if (F.mode === 'shake') { text = 'Shake! Keep reeling'; sub = 'A loose line lets the hook go.'; }
+      else if (F.jump > .12) { text = 'It jumps. Let go!'; sub = 'Hold again when it lands.'; }
       else if (F.mode === 'run' && F.kind === 'run') { text = 'Long run. Let go!'; sub = 'Hold again when the bar drops.'; }
       else if (F.mode === 'run' && F.kind === 'deep') { text = 'It digs down'; sub = 'Let go before the bar turns red.'; }
       else if (F.mode === 'run') { text = 'It runs. Let go!'; sub = 'Hold again when the bar drops.'; }
       else if (F.kind === 'deep') { text = 'Hold to reel'; sub = 'Heavy fish. Let go before the bar turns red.'; }
       else { text = 'Hold to reel'; sub = F.smooth ? 'Smooth reel. Stay in the green band.' : 'Stay in the green band to reel faster. Let go before the red.'; }
     }
-    else if (phase === 'lost') { text = { miss: 'Too late. It let go.', snap: 'The line broke.', slack: 'The hook came loose.' }[lost.reason]; sub = { miss: 'Tap the moment the float goes under.', snap: 'Let go when the bar turns red.', slack: 'Hold to keep the line tight.' }[lost.reason]; }
+    else if (phase === 'lost') { text = { miss: 'Too late. It let go.', snap: 'The line broke.', slack: 'The hook came loose.', wear: 'The line wore through.', shook: 'It shook the hook.' }[lost.reason]; sub = { miss: 'Tap the moment the float goes under.', snap: 'Let go when the bar turns red.', slack: 'Hold to keep the line tight.', wear: 'Time in the red wears the line. Watch the line mark.', shook: 'Keep reeling when it shakes its head.' }[lost.reason]; }
     el.innerHTML = text ? '<b>' + esc(text) + '</b>' + (sub ? '<span>' + esc(sub) + '</span>' : '') : '';
     el.dataset.phase = phase; el.hidden = !text || phase === 'landed';
     $('cc-fight').hidden = phase !== 'fight';
@@ -582,11 +636,11 @@
     $('cc-water-name').textContent = (place ? place.name : G.waters[water].name) + (light ? ' · ' + LIGHTS[light].name : '');
     $('cc-level').textContent = 'LV ' + C.level(career); $('cc-coins').textContent = career.coins.toLocaleString();
     $('cc-log-count').textContent = Object.keys(log.collected).length + '/' + G.species.length;
-    $('cc-goal').textContent = goalText();
+    $('cc-goal').textContent = goalText(); renderRig(); sessionHud();
     const lvl = C.level(career), def = C.questOf(quest), put = (id, fn) => { const el = $(id); if (el) fn(el); };
     put('cc-xp', el => { el.style.width = (lvl >= 30 ? 100 : Math.round(career.xp % 180 / 1.8)) + '%'; });
     put('cc-streak', el => { el.hidden = streak < 1; el.innerHTML = '<b>Streak ' + streak + '</b><span>next fish +' + C.streakPct(streak + 1) + '%</span>'; el.dataset.hot = streak > 2 ? '1' : ''; });
-    put('cc-quest', el => { const key = def.id + ':' + quest.done; if (el.dataset.key && el.dataset.key !== key) { el.classList.remove('new'); void el.offsetWidth; el.classList.add('new'); } el.dataset.key = key; $('cc-quest-pay').textContent = '+' + def.coins + ' coins'; $('cc-quest-text').textContent = def.text; $('cc-quest-bar').style.width = Math.round(quest.n / def.need * 100) + '%'; $('cc-quest-n').textContent = quest.n + ' of ' + def.need; });
+    put('cc-quest', el => { const key = def.id + ':' + quest.done; if (el.dataset.key && el.dataset.key !== key) { el.classList.remove('new'); void el.offsetWidth; el.classList.add('new'); } el.dataset.key = key; $('cc-quest-pay').textContent = '+' + def.coins + ' coins' + (el.tagName === 'BUTTON' ? ' · goals ›' : ''); $('cc-quest-text').textContent = def.text; $('cc-quest-bar').style.width = Math.round(quest.n / def.need * 100) + '%'; $('cc-quest-n').textContent = quest.n + ' of ' + def.need; });
     $('cc-sound').setAttribute('aria-pressed', String(sound)); $('cc-sound').textContent = sound ? 'Sound on' : 'Sound off';
   }
   const imperial = sz => (sz.length / 2.54 >= 24 ? (sz.length / 2.54).toFixed(0) : (sz.length / 2.54).toFixed(1)) + ' in · ' + (sz.weight * 2.20462 >= 10 ? (sz.weight * 2.20462).toFixed(0) : (sz.weight * 2.20462).toFixed(1)) + ' lb';
@@ -594,18 +648,21 @@
   let payTimer = 0, cardAt = 0;
   function showCard() {
     const k = lastCatch, sp = k.sp, card = $('cc-card');
-    $('cc-card-rarity').textContent = (k.isNew ? 'New species · ' : '') + (k.gold ? 'Trophy fish · ' : '') + sp.rarity.charAt(0).toUpperCase() + sp.rarity.slice(1); $('cc-card-rarity').dataset.rarity = sp.rarity;
+    $('cc-card-rarity').textContent = (k.isNew ? 'New species · ' : k.bestSpecies ? 'New record · ' : '') + (k.gold ? 'Trophy fish · ' : '') + sp.rarity.charAt(0).toUpperCase() + sp.rarity.slice(1); $('cc-card-rarity').dataset.rarity = sp.rarity;
     $('cc-card-img').parentNode.dataset.glow = k.gold || sp.rarity === 'legendary' ? 'gold' : sp.rarity === 'rare' ? 'rare' : '';
     $('cc-card-name').textContent = sp.name;
     $('cc-card-size').innerHTML = '<b>' + imperial(k.sz) + '</b> <span>' + k.sz.length + ' cm · ' + k.sz.weight.toFixed(2) + ' kg</span>';
     const tags = []; if (k.bestWeight && log.total > 1) tags.push('Your heaviest fish'); else if (k.bestSpecies && !k.isNew) tags.push('Your longest ' + sp.name.toLowerCase()); if (k.light) tags.push('Caught at ' + k.light.toLowerCase()); if (k.dailyDone) tags.push('Daily bonus');
     $('cc-card-tags').innerHTML = tags.map(x => '<li>' + esc(x) + '</li>').join('') + k.extra.parts.map(([label, n], i) => '<li class="pay" style="animation-delay:' + (.25 + i * .09).toFixed(2) + 's">' + esc(label) + ' <b>+' + n + '</b></li>').join('');
     const more = []; if (k.questDone) more.push('<b>Quest done</b> ' + esc(k.questDone.text.split('. ')[0]) + ' · +' + k.questDone.coins + ' coins'); if (k.levelUp) more.push('<b>Level ' + C.level(career) + '</b>' + (k.opened.length ? ' New place' + (k.opened.length > 1 ? 's' : '') + ': ' + esc(k.opened.slice(0, 3).map(p => p.name).join(', ')) : ''));
-    const box = $('cc-card-extra'); if (box) { box.innerHTML = more.join('<br>'); box.hidden = !more.length; }
+    for (const q of k.dz.done) more.push('<b>Today</b> ' + esc(q.text) + ' · +' + C.dailyCoins + ' coins'); if (k.dz.bonus) more.push('<b>Today</b> All three quests done · +' + C.dailyBonus + ' coins');
+    if (k.stars.coins) more.push('<b>' + esc(G.waters[sp.water].name) + '</b> ' + k.stars.stars + (k.stars.stars > 1 ? ' stars' : ' star') + ' · +' + k.stars.coins + ' coins');
+    if (k.newRank) more.push('<b>New rank</b> ' + esc(k.newRank)); more.push(...k.news);
+    const box = $('cc-card-extra'); if (box) { box.innerHTML = more.slice(0, 4).join('<br>'); box.hidden = !more.length; }
     const pct = v => (clamp((v - sp.min) / (sp.max - sp.min), 0, 1) * 100).toFixed(1), best = log.collected[sp.id], range = $('cc-card-range');
     if (range) range.innerHTML = '<i><b style="left:' + pct(k.sz.length) + '%"></b>' + (best && best.length > k.sz.length ? '<u style="left:' + pct(best.length) + '%"></u>' : '') + '</i><span>' + sp.min + ' cm</span><span>' + (best && best.length > k.sz.length ? 'Your best: ' + best.length + ' cm' : k.isNew ? 'Size range in this game' : 'Your new best') + '</span><span>' + sp.max + ' cm</span>';
     $('cc-card-fact').textContent = sp.fact || '';
-    const coins = k.reward.coins + k.extra.coins, xp = k.reward.xp + k.extra.xp, pay = $('cc-card-reward'), show = n => { pay.textContent = '+' + n + ' coins · +' + xp + ' XP'; };
+    const coins = k.reward.coins + k.extra.coins, xp = k.xp, pay = $('cc-card-reward'), show = n => { pay.textContent = '+' + n + ' coins · +' + xp + ' XP'; };
     clearInterval(payTimer); show(still() ? coins : k.reward.coins);
     if (!still() && coins > k.reward.coins) { let i = 0; payTimer = setInterval(() => { i++; show(Math.round(lerp(k.reward.coins, coins, Math.min(1, i / 14)))); if (i >= 14) clearInterval(payTimer); }, 45); }
     cardAt = performance.now();
@@ -655,28 +712,79 @@
 
   function renderLog() {
     const n = Object.keys(log.collected).length;
-    const html = WATER_ORDER.map(w => { const list = G.species.filter(s => s.water === w); return '<h3>' + esc(G.waters[w].name) + ' · ' + list.filter(s => log.collected[s.id]).length + ' of ' + list.length + '</h3><ul class="cc-log-grid">' + list.map(s => { const c = log.collected[s.id], b = book[s.id], tier = s.rarity === 'legendary' ? 'Legendary fish' : s.rarity === 'rare' ? 'Rare fish' : 'Common fish'; return '<li class="' + (c ? 'got ' : '') + s.rarity + '"><img' + (c ? '' : ' class="cc-shade"') + ' src="' + FISH_ART + s.id + '-320.webp" alt="" loading="lazy" width="320" height="213" onerror="this.replaceWith(Object.assign(document.createElement(\'canvas\'),{className:\'cc-art-fallback\'}))">' + (c ? '<b>' + esc(s.name) + '</b><span>Best: ' + imperial({ length: b ? b.l : c.length, weight: b ? b.w : c.weight }) + '</span><em>' + tier.replace(' fish', '') + ' · caught ' + (b ? b.n : 1) + (b && b.n > 1 ? ' times' : ' time') + '</em>' : '<b>' + tier + '</b><span>Not caught yet' + (LOWLIGHT.includes(s.id) ? '. Bites more in low light.' : '') + '</span>') + '</li>'; }).join('') + '</ul>'; }).join('');
+    const html = WATER_ORDER.map(w => { const list = G.species.filter(s => s.water === w); return '<h3>' + esc(G.waters[w].name) + ' · ' + list.filter(s => log.collected[s.id]).length + ' of ' + list.length + ' · ' + starText(C.waterStars(w, log.collected, book).stars) + '</h3><ul class="cc-log-grid">' + list.map(s => { const c = log.collected[s.id], b = book[s.id], tier = s.rarity === 'legendary' ? 'Legendary fish' : s.rarity === 'rare' ? 'Rare fish' : 'Common fish'; return '<li class="' + (c ? 'got ' : '') + s.rarity + '"><img' + (c ? '' : ' class="cc-shade"') + ' src="' + FISH_ART + s.id + '-320.webp" alt="" loading="lazy" width="320" height="213" onerror="this.replaceWith(Object.assign(document.createElement(\'canvas\'),{className:\'cc-art-fallback\'}))">' + (c ? '<b>' + esc(s.name) + '</b><span>Best: ' + imperial({ length: b ? b.l : c.length, weight: b ? b.w : c.weight }) + '</span><em>' + tier.replace(' fish', '') + ' · caught ' + (b ? b.n : 1) + (b && b.n > 1 ? ' times' : ' time') + '</em>' : '<b>' + tier + '</b><span>Not caught yet' + (depthOpen() ? '. Try a ' + C.depths[C.depthOf[s.id]].toLowerCase() + ' hook.' : '') + (LOWLIGHT.includes(s.id) ? ' Bites more in low light.' : '') + '</span>') + '</li>'; }).join('') + '</ul>'; }).join('');
     for (const host of document.querySelectorAll('[data-fish-log]')) host.innerHTML = html;
     document.querySelectorAll('[data-log-count]').forEach(el => { el.textContent = n + ' of ' + G.species.length; });
     const best = $('cc-best'); if (best) best.textContent = log.best ? log.best.species + ', ' + imperial(log.best) : 'No fish yet';
   }
+  const starText = n => '★'.repeat(n) + '☆'.repeat(3 - n), lb = kg => (kg * 2.20462 >= 10 ? (kg * 2.20462).toFixed(0) : (kg * 2.20462).toFixed(1)) + ' lb';
+  const clock = sec => { const n = Math.max(0, Math.ceil(sec)); return Math.floor(n / 60) + ':' + String(n % 60).padStart(2, '0'); };
+  // Today: the daily water and two more quests. All three pay a bonus.
+  function dailyRows() {
+    const date = today(), n = Math.min(3, log.daily[date] || 0), d = meta.daily.date === date ? meta.daily : { n: [0, 0], paid: [false, false], bonus: false }, set = C.dailySet(date, questCtx());
+    return { rows: [{ text: 'Land 3 fish on the ' + G.waters[daily.water].name.toLowerCase() + ' water', n, need: 3, coins: 180 }, ...set.map((q, i) => ({ text: q.text, n: d.paid[i] ? q.need : Math.min(q.need, d.n[i]), need: q.need, coins: C.dailyCoins }))], bonus: d.bonus };
+  }
   function renderDaily() {
-    const n = log.daily[today()] || 0, el = $('cc-daily'); if (!el) return;
-    $('cc-daily-text').textContent = n >= 3 ? 'Done for today. The bonus is in your coins.' : 'Land 3 fish on the ' + G.waters[daily.water].name.toLowerCase() + ' water today. The third fish pays a bonus of 180 coins.';
-    $('cc-daily-count').textContent = n + ' of 3'; $('cc-daily-go').hidden = n >= 3 || (water === daily.water && !place);
+    const el = $('cc-daily'); if (!el) return;
+    const { rows } = dailyRows(), done = rows.filter(r => r.n >= r.need).length;
+    $('cc-daily-text').innerHTML = rows.map((r, i) => (i + 1) + '. ' + esc(r.text) + ': ' + r.n + ' of ' + r.need + ' (' + r.coins + ' coins)').join('<br>') + '<br>All three pay ' + C.dailyBonus + ' coins more.';
+    $('cc-daily-count').textContent = done + ' of 3'; $('cc-daily-go').hidden = rows[0].n >= 3 || (water === daily.water && !place);
+  }
+  // The rig bar: hook depth and lure, before the cast. It opens after the third fish.
+  function renderRig() {
+    const el = $('cc-rig'); if (!el) return;
+    const open = depthOpen(); el.hidden = !open; root.dataset.rig = open ? '1' : ''; if (!open) return;
+    el.querySelectorAll('[data-depth]').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.depth === meta.depth)));
+    const here = pool.filter(s => C.depthOf[s.id] === meta.depth), known = here.filter(s => log.collected[s.id]).map(s => s.name.toLowerCase()), rest = here.length - known.length;
+    $('cc-rig-hint').textContent = (here.length ? C.depths[meta.depth] + ' hook: ' + [...known, rest ? rest + ' not caught yet' : ''].filter(Boolean).join(', ') : C.depths[meta.depth] + ' hook: no fish here bites most at this depth') + (meta.scent > 0 ? ' · scent: ' + meta.scent + (meta.scent > 1 ? ' casts' : ' cast') : '');
+    const lure = $('cc-lure'), own = ['spinner', 'fly', 'jig'].filter(id => career.owned.includes(id)), cur = career.equipped.lure, g = C.gear.find(x => x.id === cur);
+    lure.hidden = !own.length; lure.dataset.fit = g && C.lureDepth[cur] === meta.depth ? '1' : '';
+    lure.innerHTML = g ? '<b>' + esc(g.name) + '</b><span>' + (C.lureDepth[cur] === meta.depth ? 'more rare fish here' : 'best: ' + C.depths[C.lureDepth[cur]].toLowerCase()) + '</span>' : '<b>No lure</b><span>tap to change</span>';
+  }
+  function sessionHud() {
+    const el = $('cc-session'); root.dataset.session = session ? '1' : ''; if (!el) return;
+    el.hidden = !session; if (session) el.innerHTML = '<b>' + clock(session.left) + '</b><span>' + lb(session.w) + ' · ' + session.n + ' fish</span>';
+  }
+  function startSession() {
+    if (C.level(career) < C.unlocks.session || session) return;
+    session = { left: 180, w: 0, n: 0 }; sessionResult = ''; if (phase === 'landed') again(); hud(); toast('3 minutes. The most weight wins.');
+  }
+  function endSession() {
+    const s = session, r = C.sessionEnd(career, meta, s.w, s.n); session = null; saveMeta(); save();
+    sessionResult = '<p class="cc-result"><b>Session over: ' + s.n + ' fish, ' + lb(s.w) + '</b><br>' + (r.best ? 'A new best. ' : meta.best ? 'Your best: ' + lb(meta.best) + '. ' : '') + '+' + r.coins + ' coins</p>';
+    if (phase === 'lost') toReady(); hud(); buzz([60, 60, 160]); openSheet('cc-goals-sheet', renderGoals); sessionResult = '';
+  }
+  function renderGoals() {
+    const host = $('cc-goals-body'); if (!host) return;
+    const lv = C.level(career), rk = C.rank(C.rankPoints(log.collected, book)), def = C.questOf(quest), free = meta.swap !== quest.id + ':' + quest.done, { rows, bonus } = dailyRows();
+    host.innerHTML = '<h3>Rank</h3><p><b>' + esc(rk.name) + '</b> · ' + rk.points + ' rank points · level ' + lv + (rk.next ? '. Next rank: ' + esc(rk.next.name) + ' at ' + rk.next.points + ' points.' : '.') + ' Each species in the Fish Log gives 1 point. Each star gives 3.</p>'
+      + '<h3>Quest · +' + def.coins + ' coins</h3><div class="cc-row"><p>' + esc(def.text) + ' · ' + quest.n + ' of ' + def.need + '</p><button type="button" data-act="swap"' + (!free && career.coins < 30 ? ' disabled' : '') + '>' + (free ? 'Change quest' : 'Change · 30 coins') + '</button></div>'
+      + '<h3>Today</h3><ul class="cc-checks">' + rows.map(r => '<li class="' + (r.n >= r.need ? 'done' : '') + '"><span>' + esc(r.text) + '</span><em>' + r.n + ' of ' + r.need + ' · +' + r.coins + '</em></li>').join('') + '</ul><p class="cc-small">' + (bonus ? 'All three done today. The bonus is in your coins.' : 'All three done: ' + C.dailyBonus + ' coins more.') + '</p>'
+      + '<h3>3-minute session</h3>' + sessionResult + (lv >= C.unlocks.session ? '<div class="cc-row"><p>Land the most weight in 3 minutes. 15 coins for each fish, 150 coins for a new best.' + (meta.best ? ' Your best: ' + lb(meta.best) + '.' : '') + '</p><button type="button" data-act="session"' + (session ? ' disabled' : '') + '>' + (session ? 'Running' : 'Start') + '</button></div>' : '<p class="cc-small">Opens at level ' + C.unlocks.session + '.</p>')
+      + '<h3>Stars</h3><ul class="cc-checks">' + WATER_ORDER.map(w => { const st = C.waterStars(w, log.collected, book); return '<li><span>' + esc(G.waters[w].name) + ' <i>' + starText(st.stars) + '</i></span><em>' + st.got + ' of ' + st.all + ' species · ' + st.big + ' trophy size</em></li>'; }).join('') + '</ul><p class="cc-small">1 star: half of the species of a water (100 coins). 2 stars: all species (300 coins). 3 stars: a trophy-size catch of each species (800 coins).</p>';
+  }
+  // Supplies, workshop and line setup: more to buy after the nine tackle items.
+  function renderShop() {
+    const host = $('cc-shop-more'); if (!host) return;
+    const lv = C.level(career), row = (name, text, btn) => '<li><div><b>' + esc(name) + '</b><span>' + esc(text) + '</span></div>' + btn + '</li>';
+    let html = '';
+    if (log.total) html += '<h3>Supplies</h3><ul class="cc-tackle">' + C.supplies.map(x => row(x.name + (meta[x.id] ? ' · ' + meta[x.id] + (x.id === 'scent' ? ' casts left' : ' ready') : ''), x.text, '<button type="button" data-sup="' + x.id + '"' + (career.coins < x.cost || meta[x.id] + x.add > x.max ? ' disabled' : '') + '>' + x.cost + ' coins</button>')).join('') + '</ul>';
+    html += '<h3>Workshop</h3>' + (lv >= C.unlocks.workshop ? '<ul class="cc-tackle">' + C.upgrades.map(u => { const n = meta.up[u.id], cost = u.costs[n]; return row(u.name + ' · level ' + n + ' of ' + u.costs.length, u.text, '<button type="button" data-up="' + u.id + '"' + (cost === undefined || career.coins < cost ? ' disabled' : '') + '>' + (cost === undefined ? 'Full' : cost + ' coins') + '</button>'); }).join('') + '</ul>' : '<p class="cc-small">Opens at level ' + C.unlocks.workshop + '. Three parts, four levels each.</p>');
+    html += '<h3>Line setup</h3>' + (lv >= C.unlocks.setup ? '<ul class="cc-tackle">' + C.setups.map(x => row(x.name, x.text, '<button type="button" data-setup="' + x.id + '"' + (meta.setup === x.id ? ' disabled' : '') + '>' + (meta.setup === x.id ? 'In use' : 'Use') + '</button>')).join('') + '</ul>' : '<p class="cc-small">Opens at level ' + C.unlocks.setup + '. A light, a balanced or a heavy line. No cost.</p>');
+    host.innerHTML = html;
   }
   function renderWaters() {
     const lv = C.level(career);
-    $('cc-waters-list').innerHTML = WATER_ORDER.map(w => '<button type="button" data-w="' + w + '" aria-pressed="' + (!place && w === water) + '" style="background-image:url(' + PLATES[w].thumb + ')"><b>' + esc(G.waters[w].name) + '</b><span>' + G.species.filter(s => s.water === w).length + ' species' + (w === daily.water ? ' · daily bonus' : '') + '</span></button>').join('');
+    $('cc-waters-list').innerHTML = WATER_ORDER.map(w => '<button type="button" data-w="' + w + '" aria-pressed="' + (!place && w === water) + '" style="background-image:url(' + PLATES[w].thumb + ')"><b>' + esc(G.waters[w].name) + '</b><span>' + G.species.filter(s => s.water === w).length + ' species · ' + starText(C.waterStars(w, log.collected, book).stars) + (w === daily.water ? ' · daily bonus' : '') + '</span></button>').join('');
     $('cc-places-list').innerHTML = places.map(p => { const locked = p.level > lv, o = career.objectives[p.id] || [], done = o.filter(Boolean).length; return '<li class="' + (locked ? 'locked' : '') + (place && place.id === p.id ? ' on' : '') + '"><div><b>' + esc(p.name) + '</b><span>' + esc(p.country) + ' · ' + esc(C.targets(p).map(s => s.name).slice(0, 3).join(', ')) + (done ? ' · ' + done + '/3 goals' : '') + '</span></div>' + (locked ? '<em>Level ' + p.level + '</em>' : '<button type="button" data-p="' + esc(p.id) + '">Fish here</button>') + '<a href="' + esc(p.canonicalPath) + '">Real trip ↗</a></li>'; }).join('');
   }
   function renderTackle() {
-    $('cc-tackle-coins').textContent = career.coins.toLocaleString() + ' coins';
+    $('cc-tackle-coins').textContent = career.coins.toLocaleString() + ' coins'; renderShop();
     $('cc-tackle-list').innerHTML = C.gear.map(g => { const own = career.owned.includes(g.id), on = career.equipped[g.slot] === g.id; return '<li><div><b>' + esc(g.name) + '</b><span>' + esc(TACKLE[g.id] || g.effect) + '</span><a href="/guides/' + g.guide + '/">See the real gear ↗</a></div><button type="button" data-g="' + g.id + '" ' + (on || (!own && career.coins < g.cost) ? 'disabled' : '') + '>' + (on ? 'In use' : own ? 'Use' : g.cost + ' coins') + '</button></li>'; }).join('');
   }
   // What each item does in this game. The names and prices come from the shared career rules.
   const TACKLE = { spinner: 'Fish come to the float sooner. A few more rare fish.', fly: 'The strongest pull on fish. More rare fish.', jig: 'Fish come to the float a little sooner.', rod: 'Shorter runs. One more fish in reach.', line: 'A stronger line. The bar climbs slower.', reel: 'Brings line in 18% faster.', waders: 'More time to tap when the float goes under.', kayak: 'Sonar: a dot shows how rare each shadow is. More time to hook.', boat: 'Sonar, and one more fish in reach.' };
-  function openSheet(id, render) { if (phase === 'fight' || phase === 'strike') return; render && render(); markPause(true); const d = $(id); if (d.showModal) d.showModal(); else d.setAttribute('open', ''); if (id === 'cc-log-sheet') renderLog(); }
+  function openSheet(id, render) { const d = $(id); if (!d || phase === 'fight' || phase === 'strike') return; render && render(); markPause(true); if (d.showModal) d.showModal(); else d.setAttribute('open', ''); if (id === 'cc-log-sheet') renderLog(); }
   document.querySelectorAll('.cc-sheet').forEach(d => { d.addEventListener('close', () => { markPause(false); last = 0; }); d.addEventListener('click', e => { if (e.target === d || e.target.closest('[data-close]')) d.close(); }); });
 
   $('cc-water-btn').onclick = () => openSheet('cc-waters-sheet', renderWaters);
@@ -684,6 +792,18 @@
   $('cc-log-btn').onclick = () => openSheet('cc-log-sheet');
   $('cc-waters-list').onclick = e => { const b = e.target.closest('[data-w]'); if (!b) return; setWater(b.dataset.w, null); $('cc-waters-sheet').close(); renderDaily(); };
   $('cc-places-list').onclick = e => { const b = e.target.closest('[data-p]'); if (!b) return; const p = places.find(x => x.id === b.dataset.p); if (!p || p.level > C.level(career)) return; if (!career.permits.includes(p.licence)) career.permits.push(p.licence); setWater(p.water, p); $('cc-waters-sheet').close(); renderDaily(); };
+  if ($('cc-quest') && $('cc-quest').tagName === 'BUTTON') $('cc-quest').onclick = () => openSheet('cc-goals-sheet', renderGoals);
+  if ($('cc-rig')) $('cc-rig').onclick = e => { const b = e.target.closest('[data-depth]'); if (b) setDepth(+b.dataset.depth); else if (e.target.closest('#cc-lure') && phase === 'ready') nextLure(); };
+  if ($('cc-goals-body')) $('cc-goals-body').onclick = e => {
+    const b = e.target.closest('[data-act]'); if (!b) return;
+    if (b.dataset.act === 'swap') { if (C.questSwap(career, quest, meta, questCtx())) { write(QUEST_KEY, quest); saveMeta(); save(); hud(); renderGoals(); } }
+    else if (b.dataset.act === 'session') { $('cc-goals-sheet').close(); startSession(); }
+  };
+  if ($('cc-shop-more')) $('cc-shop-more').onclick = e => {
+    const b = e.target.closest('button'); if (!b) return;
+    const ok = b.dataset.sup ? C.supply(career, meta, b.dataset.sup) : b.dataset.up ? C.upgrade(career, meta, b.dataset.up) : b.dataset.setup ? (meta.setup = b.dataset.setup, true) : false;
+    if (ok) { saveMeta(); save(); hud(); renderTackle(); tone(880, .08, 'triangle', .08); }
+  };
   $('cc-tackle-list').onclick = e => { const b = e.target.closest('[data-g]'); if (!b) return; if (C.buy(career, b.dataset.g)) { save(); hud(); renderTackle(); while (fish.length < fishCount()) fish.push(spawn(true)); tone(880, .08, 'triangle', .08); } };
   $('cc-sound').onclick = () => { sound = !sound; write('castward-sound', sound ? 'on' : 'off'); hud(); if (sound) tone(660, .12, 'triangle', .1); };
   $('cc-full').onclick = () => { const on = !root.classList.contains('cc-fullview'); root.classList.toggle('cc-fullview', on); document.documentElement.classList.toggle('cc-lock', on); $('cc-full').setAttribute('aria-pressed', String(on)); $('cc-full').textContent = on ? 'Exit full view' : 'Full view'; requestAnimationFrame(resize); };
@@ -697,7 +817,7 @@
   const point = e => { const b = canvas.getBoundingClientRect(); return { x: e.clientX - b.left, y: e.clientY - b.top }; };
   function press(p) {
     if (paused) return;
-    if (phase === 'wait') tapWait(); else if (phase === 'strike') hook(); else if (phase === 'fight') hold = true;
+    if (phase === 'wait') tapWait(); else if (phase === 'strike') hook(); else if (phase === 'fight') { if (F.net) netTap(); else hold = true; }
   }
   canvas.addEventListener('pointerdown', e => { if (e.button > 0) return; if (phase === 'lost' && lost.t > .45 && !paused) toReady(); const p = point(e); tapStart = phase === 'ready' ? { ...p, id: e.pointerId, time: performance.now() } : null; if (phase === 'fight') { try { canvas.setPointerCapture(e.pointerId); } catch {} } press(p); });
   canvas.addEventListener('pointerup', e => { hold = false; if (tapStart && tapStart.id === e.pointerId && phase === 'ready' && !paused) { const p = point(e); if (Math.hypot(p.x - tapStart.x, p.y - tapStart.y) < 14) castTo(p.x, p.y); } tapStart = null; });
@@ -705,6 +825,7 @@
   canvas.addEventListener('contextmenu', e => e.preventDefault());
   canvas.addEventListener('keydown', e => {
     if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (e.repeat) return; if (phase === 'lost' && lost.t > .45) toReady(); if (phase === 'ready') { if (!aim) aim = { u: fish[0] ? fish[0].u : 0, d: fish[0] ? fish[0].d : .5 }; const p = proj(aim.u, aim.d); castTo(p.x, p.y); } else if (phase === 'landed') again(); else press(); }
+    else if ('123'.includes(e.key) && e.key) setDepth(+e.key - 1);
     else if (e.key.startsWith('Arrow') && phase === 'ready') { e.preventDefault(); aim = aim || { u: 0, d: .5 }; keyAim = true; if (e.key === 'ArrowLeft') aim.u -= .08; if (e.key === 'ArrowRight') aim.u += .08; if (e.key === 'ArrowUp') aim.d += .05; if (e.key === 'ArrowDown') aim.d -= .05; aim.u = clamp(aim.u, -1, 1); aim.d = clamp(aim.d, .16, .88); }
   });
   canvas.addEventListener('keyup', e => { if (e.key === ' ' || e.key === 'Enter') hold = false; });
@@ -730,8 +851,9 @@
   let startWater = startPlace ? startPlace.water : (() => { try { return localStorage.getItem('castward-water'); } catch { return null; } })();
   if (!G.waters[startWater]) startWater = 'river';
   resize(); setWater(startWater, startPlace || null); renderLog(); renderDaily();
+  if (!meta.starsSeeded) { let got = 0; for (const w of WATER_ORDER) got += C.starsClaim(career, meta, w, log.collected, book).coins; meta.starsSeeded = true; saveMeta(); if (got) { save(); hud(); setTimeout(() => toast('Stars for your Fish Log: +' + got + ' coins'), 3200); } }
   if (dailyBonus && log.total) setTimeout(() => toast('Welcome back. Day ' + career.streak + ': coins added.'), 900);
   // Test hooks: read the state, or move the clock by hand (browser tests run with a throttled frame clock).
-  window.CastwardPlay = { advance(sec, quiet) { for (let left = sec; left > 1e-6; left -= 1 / 60) step(Math.min(1 / 60, left)); if (!quiet) draw(); }, bench(n = 120) { const t0 = performance.now(); for (let i = 0; i < n; i++) { t += 1 / 60; draw(); } return (performance.now() - t0) / n; }, shareCanvas, light(n) { light = n % LIGHTS.length; lightCasts = 0; bake(); hud(); }, gold() { const f = addGold(); f.u = .1; f.d = .5; f.alpha = 1; hint(); return f.sp.id; }, quest(id) { quest.id = id; quest.n = 0; quest.ids = []; hud(); }, state: () => ({ streak, quest: { id: quest.id, n: quest.n, done: quest.done }, flow: F ? F.flow : 0, gold: fish.filter(f => f.gold).length, lostT: lost ? lost.t : 0, level: C.level(career), xp: career.xp, light: LIGHTS[light].name, rarity: hooked ? hooked.sp.rarity : '', size: hooked ? hooked.spec.size : 0, reason: lost ? lost.reason : '', phase, water, tension: F ? F.tension : 0, mode: F ? F.mode : '', kind: F ? F.kind : '', jump: F ? F.jump : 0, dist: F ? F.dist : 0, fish: fish.map(f => { const p = proj(f.u, f.d); return { x: Math.round(p.x), y: Math.round(p.y), state: f.state, id: f.sp.id }; }), total: log.total, coins: career.coins }) };
+  window.CastwardPlay = { advance(sec, quiet) { for (let left = sec; left > 1e-6; left -= 1 / 60) step(Math.min(1 / 60, left)); if (!quiet) draw(); }, bench(n = 120) { const t0 = performance.now(); for (let i = 0; i < n; i++) { t += 1 / 60; draw(); } return (performance.now() - t0) / n; }, shareCanvas, light(n) { light = n % LIGHTS.length; lightCasts = 0; bake(); hud(); }, meta: () => JSON.parse(JSON.stringify(meta)), depth: setDepth, session: startSession, grant(n) { career.coins += n; career.xp += 0; save(); hud(); }, buy(kind, id) { const ok = kind === 'gear' ? C.buy(career, id) : kind === 'up' ? C.upgrade(career, meta, id) : kind === 'sup' ? C.supply(career, meta, id) : (meta.setup = id, true); saveMeta(); save(); hud(); return ok; }, gold() { const f = addGold(); f.u = .1; f.d = .5; f.alpha = 1; hint(); return f.sp.id; }, quest(id) { quest.id = id; quest.n = 0; quest.ids = []; hud(); }, state: () => ({ net: F && F.net ? { t: F.net.t, good: netGood() } : null, wear: F ? F.wear : 0, loose: F ? F.loose : 0, hard: F ? F.hard : 0, hookGold: !!(hooked && hooked.gold), session: session ? { ...session } : null, depthOpen: depthOpen(), owned: career.owned.slice(), strikeT: wait && wait.seq ? wait.stepT : 0, streak, quest: { id: quest.id, n: quest.n, done: quest.done }, flow: F ? F.flow : 0, gold: fish.filter(f => f.gold).length, lostT: lost ? lost.t : 0, level: C.level(career), xp: career.xp, light: LIGHTS[light].name, rarity: hooked ? hooked.sp.rarity : '', size: hooked ? hooked.spec.size : 0, reason: lost ? lost.reason : '', phase, water, tension: F ? F.tension : 0, mode: F ? F.mode : '', kind: F ? F.kind : '', jump: F ? F.jump : 0, dist: F ? F.dist : 0, fish: fish.map(f => { const p = proj(f.u, f.d); return { x: Math.round(p.x), y: Math.round(p.y), state: f.state, id: f.sp.id }; }), total: log.total, coins: career.coins }) };
   wake();
 })();
