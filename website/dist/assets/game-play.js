@@ -172,7 +172,13 @@
   let water = 'river', place = null, pool = [], gear = C.effects(career);
   let phase = 'ready', fish = [], lure = null, cast = null, wait = null, F = null, hooked = null, lost = null;
   let t = 0, rings = [], drops = [], hold = false, aim = null, keyAim = false, paused = false, visible = true, streak = 0, lastCatch = null, tapStart = null, rodKick = 0;
-  let shake = 0, boil = null, lift = null, aid = false;
+  let shake = 0, boil = null, lift = null, aid = false, floaters = [], redTick = 0;
+  // Light on the water. 0 is the scene as photographed. Dusk, night and dawn are low light.
+  // Walleye, burbot and brown trout feed more in low light, so they bite more then.
+  const LIGHTS = [{ name: '', casts: 4 }, { name: 'Dusk', casts: 3, mul: '#e9a583', a: .5 }, { name: 'Night', casts: 3, mul: '#27365f', a: .8 }, { name: 'Dawn', casts: 2, mul: '#b9c3dc', a: .5 }];
+  const LOWLIGHT = ['walleye', 'burbot', 'brown-trout'];
+  let light = (h => h >= 5 && h < 8 ? 3 : h >= 8 && h < 18 ? 0 : h >= 18 && h < 21 ? 1 : 2)(new Date().getHours()), lightCasts = 0;
+  const lowNames = () => pool.filter(s => LOWLIGHT.includes(s.id)).map(s => s.name.toLowerCase());
   const told = {};
   const markPause = v => { paused = v; root.dataset.paused = v ? 'true' : 'false'; };
   markPause(false);
@@ -192,6 +198,12 @@
       hzY = H * .37; const w = G.waters[water];
       let g = c.createLinearGradient(0, 0, 0, hzY); g.addColorStop(0, w.sky[0]); g.addColorStop(1, w.sky[1]); c.fillStyle = g; c.fillRect(0, 0, W, hzY);
       g = c.createLinearGradient(0, hzY, 0, H); g.addColorStop(0, w.water[0]); g.addColorStop(1, w.water[1]); c.fillStyle = g; c.fillRect(0, hzY, W, H - hzY);
+    }
+    const L = LIGHTS[light];
+    if (L.mul) {
+      c.globalAlpha = L.a; c.globalCompositeOperation = 'multiply'; c.fillStyle = L.mul; c.fillRect(0, 0, W, H); c.globalCompositeOperation = 'source-over';
+      const m = c.createLinearGradient(0, hzY - H * .12, 0, hzY + H * .1); m.addColorStop(0, 'rgba(255,255,255,0)'); m.addColorStop(.5, light === 2 ? 'rgba(150,175,230,.5)' : light === 3 ? 'rgba(255,240,225,.75)' : 'rgba(255,170,110,.6)'); m.addColorStop(1, 'rgba(255,255,255,0)');
+      c.globalAlpha = .55; c.fillStyle = m; c.fillRect(0, hzY - H * .12, W, H * .22); c.globalAlpha = 1;
     }
     // Soft edges so the labels stay readable. Baked once.
     let g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgba(8,20,18,.42)'); g.addColorStop(.16, 'rgba(8,20,18,0)'); g.addColorStop(.72, 'rgba(8,20,18,0)'); g.addColorStop(1, 'rgba(8,20,18,.5)'); c.fillStyle = g; c.fillRect(0, 0, W, H);
@@ -218,8 +230,9 @@
   function pickSpecies() {
     const bonus = ((gear.attraction || 1) - 1) * .12, r = Math.random();
     const tier = !log.total ? 'common' : r > .955 - bonus ? 'legendary' : r > .68 - bonus ? 'rare' : 'common';
-    const list = pool.filter(s => s.rarity === tier);
-    return (list.length ? list : pool)[Math.floor(Math.random() * (list.length ? list.length : pool.length))];
+    let list = pool.filter(s => s.rarity === tier); if (!list.length) list = pool;
+    if (light) list = list.flatMap(s => LOWLIGHT.includes(s.id) ? [s, s, s] : [s]);
+    return list[Math.floor(Math.random() * list.length)];
   }
   function spawn(edge) {
     const sp = pickSpecies(), spec = G.specimen(sp, Math.random, 0), dir = Math.random() < .5 ? -1 : 1;
@@ -233,13 +246,23 @@
     if (!pool.length) pool = G.species.filter(s => s.water === w);
     career.place = place ? place.id : null; write('castward-water', w);
     phase = 'ready'; lure = null; F = null; hooked = null; hold = false; stock(); loadPlate(); bake(); hud(); hint(); save();
+    const mine = pool; setTimeout(() => { if (mine === pool) mine.forEach(s => loadFish(s.id)); }, 900);
   }
 
   /* ---------- Player actions ---------- */
+  function toReady() {
+    phase = 'ready'; lure = null; lost = null;
+    if (lightCasts >= LIGHTS[light].casts) {
+      light = (light + 1) % LIGHTS.length; lightCasts = 0; bake(); stock(); hud();
+      const n = lowNames(), who = n.length ? n.join(' and ').replace(/^./, c => c.toUpperCase()) + (n.length > 1 ? ' bite' : ' bites') + ' more in low light.' : '';
+      toast(light ? LIGHTS[light].name + '. ' + (who || 'The light is low.') : 'Full daylight.');
+    }
+    hint();
+  }
   function castTo(x, y) {
     if (phase !== 'ready') return;
-    aid = C.firstCast(career);
-    if (aid) save();
+    if (C.firstCast(career)) save();
+    aid = !log.total;
     const p = unproj(x, Math.max(y, hzY + (H - hzY) * .08));
     cast = { from: rodTip(), to: p, t: 0 }; lure = { ...p }; phase = 'cast'; rodKick = 1; keyAim = false; hideCard();
     hiss(.28, .1, 2600); hint();
@@ -283,13 +306,16 @@
     const runs = sp.rarity === 'legendary' ? 4 + (hooked.spec.size > .5 ? 1 : 0) : sp.rarity === 'rare' ? 2 + (hooked.spec.size > .6 ? 1 : 0) : 1 + (hooked.spec.size > .7 ? 1 : 0);
     const hard = sp.rarity === 'legendary' ? 1.6 : sp.rarity === 'rare' ? 1.25 : 1;
     F = { hard, prof, kind, dist: 7 + lure.d * 24, tension: .38, stamina: 1, mode: 'pull', modeT: log.total ? rand(1.4, 2.4) : 3, runs: log.total ? runs : 1, time: 0, zone: 0, red: 0, slack: 0, u: lure.u, dir: Math.random() < .5 ? -1 : 1, jump: 0, clean: true, click: 0 };
+    const quick = !!wait.seq && wait.stepT < .45;
+    if (quick) { F.stamina = .85; F.quick = true; }
+    floaters.push({ text: quick ? 'Fast strike!' : 'Fish on!', u: lure.u, d: lure.d, age: 0, col: quick ? '#ffd678' : '#fff' });
     phase = 'fight'; hold = false; streak++; if (!still()) shake = 1; loadFish(sp.id);
     buzz(60); tone(330, .1, 'square', .08, 200); splashAt(lure.u, lure.d, still() ? 6 : 14, 1.2);
     if (!told[kind]) { told[kind] = true; const msg = { jump: 'Jumper: let go when it jumps', run: 'Long run: let go until it stops', deep: 'Heavy fish: let go before the bar turns red' }[kind]; if (msg) toast(msg); }
     hint();
   }
   function endCast(reason) {
-    lost = { t: 0, reason }; phase = 'lost'; hold = false; streak = 0;
+    lost = { t: 0, reason }; phase = 'lost'; hold = false; streak = 0; lightCasts++;
     if (hooked) { hooked.state = 'flee'; hooked = null; }
     if (wait && wait.fish && wait.fish.state !== 'cruise') wait.fish.state = 'flee';
     F = null; wait = null; hint();
@@ -303,9 +329,9 @@
     log.total++; log.log.unshift(entry); log.log = log.log.slice(0, 12);
     const challenge = !place && water === daily.water && (log.daily[date] || 0) < 3;
     if (challenge) log.daily[date] = (log.daily[date] || 0) + 1;
-    const clean = F.clean, before = C.level(career);
+    const clean = F.clean, quick = !!F.quick, before = C.level(career); lightCasts++;
     const reward = C.land(career, place, entry, clean, date, challenge);
-    lastCatch = { sp, sz, entry, isNew, bestSpecies, bestWeight, reward, clean, levelUp: C.level(career) > before, dailyDone: challenge && log.daily[date] === 3 };
+    lastCatch = { sp, sz, entry, isNew, bestSpecies, bestWeight, reward, clean, quick, light: LIGHTS[light].name, levelUp: C.level(career) > before, dailyDone: challenge && log.daily[date] === 3 };
     lift = { sp, u: hooked.u, dir: hooked.dir || 1, big: hooked.big, t: 0, card: false };
     loadFish(sp.id); splashAt(hooked.u, .12, still() ? 4 : 14, 1.5);
     fish = fish.filter(f => f !== hooked); fish.push(spawn(true)); hooked = null; F = null; wait = null; lure = null; hold = false;
@@ -344,11 +370,12 @@
       }
     }
     else if (phase === 'fight') fight(dt);
-    else if (phase === 'lost') { lost.t += dt; if (lost.t > 3.2) { phase = 'ready'; lure = null; lost = null; hint(); } }
+    else if (phase === 'lost') { lost.t += dt; if (lost.t > 3.2) toReady(); }
     shake = Math.max(0, shake - dt / .28);
     if (boil) { boil.t += dt; if (boil.t > .7) boil = null; }
-    if (lift) { lift.t += dt; if (!lift.card && lift.t > (still() ? .08 : .82)) { lift.card = true; showCard(); } if (lift.t > 1.35) lift = null; }
+    if (lift) { lift.t += dt; if (!lift.card && lift.t > (still() ? .08 : .82)) { lift.card = true; if (phase === 'landed') showCard(); } if (lift.t > 1.35) lift = null; }
     for (const r of rings) r.age += dt; rings = rings.filter(r => r.age < 1.5);
+    if (floaters.length) { for (const q of floaters) q.age += dt; floaters = floaters.filter(q => q.age < 1.1); }
     for (const p of drops) { p.life -= dt; p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 420 * dt; } drops = drops.filter(p => p.life > 0);
   }
   function fight(dt) {
@@ -380,6 +407,7 @@
     if (tired && f.mode !== 'run' && !f.tiredSaid) { f.tiredSaid = true; toast('It is tired. Bring it in.'); }
     if (zone && reel) f.zone += dt;
     f.red = f.tension >= .97 ? f.red + dt : Math.max(0, f.red - dt * 2); if (f.tension > .9) f.clean = false;
+    if (f.tension > .82 && hold) { redTick -= dt; if (redTick <= 0) { redTick = .22; buzz(18); tone(420 + f.tension * 500, .03, 'square', .03); } }
     f.slack = f.tension <= .02 && f.mode !== 'run' && !jumping ? f.slack + dt : 0;
     f.dist = clamp(f.dist, 0, 46);
     const span = f.kind === 'deep' ? .28 : .8;
@@ -428,7 +456,7 @@
     for (const f of fish) {
       if (f === hooked && F && F.jump > 0) continue;
       const p = proj(f.u, f.d), len = base * f.big * p.s, isHooked = f === hooked;
-      drawShadow(ctx, p.x, p.y, len, f.dir, f.wig, f.alpha * (isHooked ? .82 : f.state === 'approach' ? .74 : .6) * (P.light ? .55 : 1), P.shadow);
+      drawShadow(ctx, p.x, p.y, len, f.dir, f.wig, f.alpha * (isHooked ? .82 : f.state === 'approach' ? .74 : .6) * (light === 2 ? .5 : P.light ? .55 : 1), light === 2 ? '#c9d6ea' : P.shadow);
       if (gear.sonar && f.state === 'cruise' && phase === 'ready') { ctx.fillStyle = f.sp.rarity === 'legendary' ? '#f3cf6e' : f.sp.rarity === 'rare' ? '#9fd6e0' : 'rgba(255,255,255,.55)'; ctx.beginPath(); ctx.arc(p.x, p.y - len * .22 - 6, 2.5, 0, TAU); ctx.fill(); }
     }
     if (phase === 'ready' && !log.total && fish[0]) { const p = proj(fish[0].u, fish[0].d), a = (t * 1.1) % 1; ctx.strokeStyle = 'rgba(255,240,196,' + (1 - a) + ')'; ctx.lineWidth = 2; ctx.beginPath(); ctx.ellipse(p.x, p.y, (26 + a * 34) * p.s + 10, ((26 + a * 34) * p.s + 10) * .42, 0, 0, TAU); ctx.stroke(); }
@@ -446,10 +474,10 @@
     if (end) {
       const sag = F ? (1 - tension) * 26 : phase === 'cast' ? 4 : 30;
       ctx.strokeStyle = F ? (tension > .8 ? '#ff8a6b' : tension > .3 ? 'rgba(255,250,225,.9)' : 'rgba(255,250,225,.6)') : 'rgba(255,250,225,.72)'; ctx.lineWidth = F && tension > .8 ? 1.6 : 1;
-      ctx.beginPath(); ctx.moveTo(tx, ty); ctx.quadraticCurveTo((tx + end.x) / 2, (ty + end.y) / 2 + sag, end.x, end.y + (floatP ? -3 * floatP.s : 0)); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(tx, ty); ctx.quadraticCurveTo((tx + end.x) / 2 + (F && tension > .8 && !still() ? Math.sin(t * 95) * 2.2 : 0), (ty + end.y) / 2 + sag, end.x, end.y + (floatP ? -3 * floatP.s : 0)); ctx.stroke();
     }
     if (floatP) {
-      const r = 6.5 * floatP.s + 2.5, yy = floatP.y + floatP.dip * r * 1.7;
+      const r = 6.5 * floatP.s + (W < 700 ? 4.2 : 2.5), yy = floatP.y + floatP.dip * r * 1.7;
       ctx.save(); ctx.beginPath(); ctx.rect(floatP.x - r * 2, floatP.y - r * 6, r * 4, r * 6 + (phase === 'cast' ? r * 3 : 1)); ctx.clip();
       ctx.fillStyle = '#f4efe1'; ctx.beginPath(); ctx.ellipse(floatP.x, yy - r * .5, r * .78, r, 0, 0, TAU); ctx.fill();
       ctx.fillStyle = '#d6452f'; ctx.beginPath(); ctx.ellipse(floatP.x, yy - r * .5, r * .78, r, 0, Math.PI, TAU); ctx.fill();
@@ -460,20 +488,22 @@
     }
     if (phase === 'fight' && hooked) {
       const q = proj(hooked.u, hooked.d), len = base * hooked.big * q.s;
-      if (F.jump > 0) { const k = 1 - F.jump, hgt = Math.sin(k * Math.PI) * (H * .1 + len * .5); ctx.save(); ctx.translate(q.x + (hooked.dir || 1) * k * len * .45, q.y - hgt); paintFish(ctx, hooked.sp, len * 1.2, hooked.dir || 1, lerp(-.8, .65, k)); ctx.restore(); }
-      else { ctx.strokeStyle = 'rgba(255,255,255,.5)'; ctx.lineWidth = 1.2; for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.ellipse(q.x - hooked.dir * i * len * .22, q.y, len * (.3 + i * .14), len * (.07 + i * .03), 0, 0, TAU); ctx.globalAlpha = .5 - i * .14; ctx.stroke(); } ctx.globalAlpha = 1; }
+      if (F.jump > 0) { const k = 1 - F.jump, hgt = Math.sin(k * Math.PI) * (H * .1 + len * .5); const jl = Math.min(len * 1.2, W * .5), m = Math.min(W / 2, jl * .95 + 10); ctx.save(); ctx.translate(clamp(q.x + (hooked.dir || 1) * k * len * .45, m, W - m), Math.max(q.y - hgt, jl * .5 + 50)); paintFish(ctx, hooked.sp, jl, hooked.dir || 1, lerp(-.8, .65, k)); ctx.restore(); }
+      else { ctx.strokeStyle = 'rgba(255,255,255,.5)'; ctx.lineWidth = 1.2; for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.ellipse(q.x - hooked.dir * i * len * .22, q.y, len * (.3 + i * .14), len * (.07 + i * .03), 0, 0, TAU); ctx.globalAlpha = .5 - i * .14; ctx.stroke(); } ctx.globalAlpha = 1; if (F.mode === 'run' && !still()) { ctx.strokeStyle = 'rgba(255,255,255,.55)'; ctx.lineWidth = 1.6; const hx = q.x + hooked.dir * len * .45; for (const sgn of [-1, 1]) { ctx.beginPath(); ctx.moveTo(hx, q.y); ctx.quadraticCurveTo(hx - hooked.dir * len * .5, q.y + sgn * len * .1, hx - hooked.dir * len * (1 + .12 * Math.sin(t * 9)), q.y + sgn * len * .22); ctx.stroke(); } } }
     }
     if (lift && lift.t < 1.25) {
-      const k = Math.min(1, lift.t / .9), q = proj(lift.u, .16), len = base * lift.big * Math.max(.72, q.s);
-      const hgt = still() ? len * .12 : Math.sin(k * Math.PI * .5) * H * .16;
-      ctx.save(); ctx.translate(q.x, Math.min(q.y, hzY + 10) - hgt);
-      paintFish(ctx, lift.sp, len * 1.28, lift.dir, still() ? -.12 : lerp(-.5, .35, k));
+      const k = Math.min(1, lift.t / .9), q = proj(lift.u, .16), len = Math.min(base * lift.big * Math.max(.72, q.s) * 1.28, W * .56), m = Math.min(W / 2, len * .95 + 10);
+      const hgt = still() ? len * .12 : Math.sin(k * Math.PI * .5) * H * .24;
+      ctx.save(); ctx.translate(clamp(q.x, m, W - m), q.y - H * .08 - hgt);
+      paintFish(ctx, lift.sp, len, lift.dir, still() ? -.12 : lerp(-.5, .2, k));
       ctx.restore();
     }
     // The rod: a tapered blank with a cork grip, drawn in short segments.
     ctx.lineCap = 'round'; let px = bx, py = by;
     for (let i = 1; i <= 16; i++) { const k = i / 16, a = 1 - k, x = a * a * bx + 2 * a * k * cx + k * k * tx, y = a * a * by + 2 * a * k * cy + k * k * ty; ctx.strokeStyle = k < .16 ? '#a8845a' : '#161c1a'; ctx.lineWidth = lerp(W < 700 ? 12 : 17, 1.6, Math.pow(k, .6)); ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(x, y); ctx.stroke(); if (k > .2 && i % 4 === 0) { ctx.strokeStyle = '#8f9a94'; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(x, y + 2, 2.4 * (1 - k) + 1, 0, TAU); ctx.stroke(); } px = x; py = y; }
     ctx.fillStyle = 'rgba(240,244,236,.82)'; for (const p of drops) { ctx.globalAlpha = Math.min(1, p.life * 2.4); ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, TAU); ctx.fill(); } ctx.globalAlpha = 1;
+    if (floaters.length) { ctx.textAlign = 'center'; for (const q of floaters) { const p = proj(q.u, q.d), a = q.age / 1.1; ctx.globalAlpha = a < .15 ? a / .15 : 1 - Math.pow(a, 3); ctx.font = '800 ' + Math.round(W < 700 ? 30 : 38) + 'px "Barlow Condensed",sans-serif'; const x = clamp(p.x, 80, W - 80), y = Math.max(120, p.y - 34 - a * 46); ctx.lineWidth = 4; ctx.strokeStyle = 'rgba(10,24,20,.7)'; ctx.strokeText(q.text.toUpperCase(), x, y); ctx.fillStyle = q.col; ctx.fillText(q.text.toUpperCase(), x, y); } ctx.globalAlpha = 1; }
+    if (F && F.tension > .8) { const a = (F.tension - .8) * 3 * (still() ? .7 : .75 + .25 * Math.sin(t * 16)), g = ctx.createRadialGradient(W / 2, H / 2, Math.max(W, H) * .34, W / 2, H / 2, Math.max(W, H) * .7); g.addColorStop(0, 'rgba(200,40,20,0)'); g.addColorStop(1, 'rgba(200,40,20,' + a.toFixed(3) + ')'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); }
     if (F) {
       const bar = $('cc-tension-fill'); bar.style.width = Math.round(F.tension * 100) + '%'; bar.dataset.zone = F.tension >= .8 ? 'red' : F.tension > .3 ? 'good' : 'slack';
       $('cc-dist').textContent = Math.max(0, Math.round(F.dist - 4)) + ' m to go'; $('cc-fight').dataset.run = F.mode === 'run' ? '1' : '';
@@ -509,11 +539,13 @@
     if (!log.total) return 'Goal: land your first fish';
     if (place) { const o = career.objectives[place.id] || [], ts = C.targets(place); if (!o[0]) return 'Goal: catch a ' + ts[0].name.toLowerCase(); if (!o[2]) return 'Goal: land a fish and keep the bar out of the red'; if (!o[1]) return 'Goal: land a trophy fish here'; return place.name + ' is complete. Choose a new place.'; }
     if (water === daily.water && (log.daily[date] || 0) < 3) return 'Today: ' + (log.daily[date] || 0) + ' of 3 fish for the daily bonus';
-    return 'Fish Log: ' + n + ' of ' + G.species.length + ' species';
+    const here = G.species.filter(s => s.water === water), got = here.filter(s => log.collected[s.id]).length;
+    if (got < here.length) return G.waters[water].name + ': ' + got + ' of ' + here.length + ' species caught';
+    return n < G.species.length ? 'All ' + here.length + ' ' + G.waters[water].name.toLowerCase() + ' species caught. Try a new water.' : 'Fish Log complete: ' + n + ' of ' + n + ' species';
   }
   function hud() {
     gear = C.effects(career);
-    $('cc-water-name').textContent = place ? place.name : G.waters[water].name;
+    $('cc-water-name').textContent = (place ? place.name : G.waters[water].name) + (light ? ' · ' + LIGHTS[light].name : '');
     $('cc-level').textContent = 'LV ' + C.level(career); $('cc-coins').textContent = career.coins.toLocaleString();
     $('cc-log-count').textContent = Object.keys(log.collected).length + '/' + G.species.length;
     $('cc-goal').textContent = goalText();
@@ -526,8 +558,10 @@
     $('cc-card-rarity').textContent = (k.isNew ? 'New species · ' : '') + sp.rarity.charAt(0).toUpperCase() + sp.rarity.slice(1); $('cc-card-rarity').dataset.rarity = sp.rarity;
     $('cc-card-name').textContent = sp.name;
     $('cc-card-size').innerHTML = '<b>' + imperial(k.sz) + '</b> <span>' + k.sz.length + ' cm · ' + k.sz.weight.toFixed(2) + ' kg</span>';
-    const tags = []; if (k.bestWeight && log.total > 1) tags.push('Your heaviest fish'); else if (k.bestSpecies && !k.isNew) tags.push('Your longest ' + sp.name.toLowerCase()); if (k.reward.trophy) tags.push('Trophy size'); if (k.clean) tags.push('Clean fight'); if (k.dailyDone) tags.push('Daily bonus'); if (k.levelUp) tags.push('Level ' + C.level(career)); if (streak > 1) tags.push(streak + ' in a row');
+    const tags = []; if (k.bestWeight && log.total > 1) tags.push('Your heaviest fish'); else if (k.bestSpecies && !k.isNew) tags.push('Your longest ' + sp.name.toLowerCase()); if (k.reward.trophy) tags.push('Trophy size'); if (k.clean) tags.push('Clean fight'); if (k.quick) tags.push('Fast strike'); if (k.light) tags.push('Caught at ' + k.light.toLowerCase()); if (k.dailyDone) tags.push('Daily bonus'); if (k.levelUp) tags.push('Level ' + C.level(career)); if (streak > 1) tags.push(streak + ' in a row');
     $('cc-card-tags').innerHTML = tags.map(x => '<li>' + esc(x) + '</li>').join('');
+    const pct = v => (clamp((v - sp.min) / (sp.max - sp.min), 0, 1) * 100).toFixed(1), best = log.collected[sp.id], range = $('cc-card-range');
+    if (range) range.innerHTML = '<i><b style="left:' + pct(k.sz.length) + '%"></b>' + (best && best.length > k.sz.length ? '<u style="left:' + pct(best.length) + '%"></u>' : '') + '</i><span>' + sp.min + ' cm</span><span>' + (best && best.length > k.sz.length ? 'Your best: ' + best.length + ' cm' : k.isNew ? 'Size range in this game' : 'Your new best') + '</span><span>' + sp.max + ' cm</span>';
     $('cc-card-fact').textContent = sp.fact || '';
     $('cc-card-reward').textContent = '+' + k.reward.xp + ' XP · +' + k.reward.coins + ' coins';
     const link = $('cc-card-real'); link.href = place ? place.canonicalPath : '/environments/' + G.waters[water].route + '/'; link.textContent = place ? 'Plan ' + place.name + ' for real ↗' : ({ river: 'Fish rivers and streams', lake: 'Fish lakes and reservoirs', ice: 'Go ice fishing', flats: 'Fish saltwater flats', offshore: 'Fish offshore', reef: 'Fish a reef' }[water]) + ' for real ↗';
@@ -540,7 +574,7 @@
     img.alt = sp.name; img.src = FISH_ART + sp.id + '-' + size + '.webp';
   }
   function hideCard() { $('cc-card').hidden = true; }
-  function again() { hideCard(); phase = 'ready'; hint(); hud(); canvas.focus({ preventScroll: true }); }
+  function again() { hideCard(); lift = null; toReady(); hud(); canvas.focus({ preventScroll: true }); }
 
   function renderLog() {
     const n = Object.keys(log.collected).length;
@@ -586,12 +620,12 @@
     if (paused) return;
     if (phase === 'wait') tapWait(); else if (phase === 'strike') hook(); else if (phase === 'fight') hold = true;
   }
-  canvas.addEventListener('pointerdown', e => { if (e.button > 0) return; const p = point(e); tapStart = phase === 'ready' ? { ...p, id: e.pointerId, time: performance.now() } : null; if (phase === 'fight') { try { canvas.setPointerCapture(e.pointerId); } catch {} } press(p); });
+  canvas.addEventListener('pointerdown', e => { if (e.button > 0) return; if (phase === 'lost' && lost.t > .7 && !paused) toReady(); const p = point(e); tapStart = phase === 'ready' ? { ...p, id: e.pointerId, time: performance.now() } : null; if (phase === 'fight') { try { canvas.setPointerCapture(e.pointerId); } catch {} } press(p); });
   canvas.addEventListener('pointerup', e => { hold = false; if (tapStart && tapStart.id === e.pointerId && phase === 'ready' && !paused) { const p = point(e); if (Math.hypot(p.x - tapStart.x, p.y - tapStart.y) < 14) castTo(p.x, p.y); } tapStart = null; });
   canvas.addEventListener('pointercancel', () => { hold = false; tapStart = null; });
   canvas.addEventListener('contextmenu', e => e.preventDefault());
   canvas.addEventListener('keydown', e => {
-    if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (e.repeat) return; if (phase === 'ready') { if (!aim) aim = { u: fish[0] ? fish[0].u : 0, d: fish[0] ? fish[0].d : .5 }; const p = proj(aim.u, aim.d); castTo(p.x, p.y); } else if (phase === 'landed') again(); else press(); }
+    if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (e.repeat) return; if (phase === 'lost' && lost.t > .7) toReady(); if (phase === 'ready') { if (!aim) aim = { u: fish[0] ? fish[0].u : 0, d: fish[0] ? fish[0].d : .5 }; const p = proj(aim.u, aim.d); castTo(p.x, p.y); } else if (phase === 'landed') again(); else press(); }
     else if (e.key.startsWith('Arrow') && phase === 'ready') { e.preventDefault(); aim = aim || { u: 0, d: .5 }; keyAim = true; if (e.key === 'ArrowLeft') aim.u -= .08; if (e.key === 'ArrowRight') aim.u += .08; if (e.key === 'ArrowUp') aim.d += .05; if (e.key === 'ArrowDown') aim.d -= .05; aim.u = clamp(aim.u, -1, 1); aim.d = clamp(aim.d, .16, .88); }
   });
   canvas.addEventListener('keyup', e => { if (e.key === ' ' || e.key === 'Enter') hold = false; });
@@ -619,6 +653,6 @@
   resize(); setWater(startWater, startPlace || null); renderLog(); renderDaily();
   if (dailyBonus && log.total) setTimeout(() => toast('Welcome back. Day ' + career.streak + ': coins added.'), 900);
   // Test hooks: read the state, or move the clock by hand (browser tests run with a throttled frame clock).
-  window.CastwardPlay = { advance(sec, quiet) { for (let left = sec; left > 1e-6; left -= 1 / 60) step(Math.min(1 / 60, left)); if (!quiet) draw(); }, bench(n = 120) { const t0 = performance.now(); for (let i = 0; i < n; i++) { t += 1 / 60; draw(); } return (performance.now() - t0) / n; }, state: () => ({ rarity: hooked ? hooked.sp.rarity : '', size: hooked ? hooked.spec.size : 0, reason: lost ? lost.reason : '', phase, water, tension: F ? F.tension : 0, mode: F ? F.mode : '', kind: F ? F.kind : '', jump: F ? F.jump : 0, dist: F ? F.dist : 0, fish: fish.map(f => { const p = proj(f.u, f.d); return { x: Math.round(p.x), y: Math.round(p.y), state: f.state, id: f.sp.id }; }), total: log.total, coins: career.coins }) };
+  window.CastwardPlay = { advance(sec, quiet) { for (let left = sec; left > 1e-6; left -= 1 / 60) step(Math.min(1 / 60, left)); if (!quiet) draw(); }, bench(n = 120) { const t0 = performance.now(); for (let i = 0; i < n; i++) { t += 1 / 60; draw(); } return (performance.now() - t0) / n; }, light(n) { light = n % LIGHTS.length; lightCasts = 0; bake(); hud(); }, state: () => ({ light: LIGHTS[light].name, rarity: hooked ? hooked.sp.rarity : '', size: hooked ? hooked.spec.size : 0, reason: lost ? lost.reason : '', phase, water, tension: F ? F.tension : 0, mode: F ? F.mode : '', kind: F ? F.kind : '', jump: F ? F.jump : 0, dist: F ? F.dist : 0, fish: fish.map(f => { const p = proj(f.u, f.d); return { x: Math.round(p.x), y: Math.round(p.y), state: f.state, id: f.sp.id }; }), total: log.total, coins: career.coins }) };
   wake();
 })();
