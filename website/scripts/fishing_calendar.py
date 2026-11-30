@@ -50,16 +50,17 @@ def install(pages, root, add):
         ('Is high tide when the moon is overhead?', 'No. NOAA states that high tides do not coincide with the location of the moon. The shape of the coast and the sea floor changes the time of the tide at each place. Use a tide table for the nearest station.'),
         ('What time zone does the calendar use?', 'The tables use Universal Time, as the NASA source does. The month view converts each moon phase to the time zone of your device. A phase close to midnight can fall on a different local date.'),
     ]
-    body = '''<section class="wrap cal-page"><span class="eyebrow">CASTWARD / FIELD TOOLS</span><h1>Fishing calendar 2026 and 2027</h1>
-<p class="cal-lead">This fishing calendar gives the date and time of each new moon, first quarter, full moon and last quarter in 2026 and 2027, from the ''' + src + ''' table. It marks the spring tides that come with new and full moons and the neap tides that come with quarter moons. It does not rate days as good or bad. Your season, your licence, the tide table and the weather decide the day.</p>
+    body = '''<div class="tide-page"><section class="tide-hero"><div class="wrap"><span class="eyebrow">CASTWARD / FIELD TOOLS</span><h1>Fishing calendar 2026 and 2027</h1>
+<p class="tide-lead">This fishing calendar gives the date and time of each new moon, first quarter, full moon and last quarter in 2026 and 2027, from the ''' + src + ''' table. It marks the spring tides that come with new and full moons and the neap tides that come with quarter moons. It does not rate days as good or bad. Your season, your licence, the tide table and the weather decide the day.</p>
+<p class="tide-next" data-cal-next role="status"></p></div></section><section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Calendar sections"><a href="#month-view">Month view</a> · <a href="#moon-2026">2026 dates</a> · <a href="#moon-2027">2027 dates</a> · <a href="#tide-strength">Moon and tide</a> · <a href="#trip-plan">Plan a trip</a> · <a href="#calendar-questions">Questions</a></nav>
 <section id="month-view" class="cal-tool" data-fishing-calendar><h2>Month view in your time zone</h2>
-<p data-cal-next role="status">The month view shows each phase in the time zone of your device.</p>
-<div class="cal-controls"><button type="button" class="btn" data-cal-prev>← Previous</button><strong data-cal-title></strong><button type="button" class="btn" data-cal-next-month>Next →</button></div>
-<div class="cal-grid" data-cal-grid></div>
+<p class="small">Select a day to see its moon and the links for that day. Times are in the time zone of your device.</p>
+<div class="cal-controls"><button type="button" class="btn" data-cal-prev>← Previous</button><strong data-cal-title></strong><span><button type="button" class="btn btn-ghost" data-cal-today>Today</button> <button type="button" class="btn" data-cal-next-month>Next →</button></span></div>
+<div class="cal-layout"><div class="cal-grid" data-cal-grid></div><aside class="cal-day" data-cal-day aria-live="polite"></aside></div>
 <p class="small"><span class="cal-key cal-spring"></span> Spring tide period starts (new or full moon) · <span class="cal-key cal-neap"></span> Neap tide period (quarter moon) · <span class="cal-key cal-today"></span> Today</p>
 <noscript><p>The month view needs JavaScript. The tables below show every date.</p></noscript></section>
-<h2>Moon phase dates for anglers</h2><p>Each table row is one month. A month can hold two of the same phase.</p>''' + tables + '''
+<h2>Moon phase dates for anglers</h2><p>Each table row is one month. A month can hold two of the same phase. <button type="button" class="cal-zone" data-cal-zone hidden>Show Universal Time</button></p>''' + tables + '''
 <section id="tide-strength"><h2>What does the moon change for fishing?</h2>
 <p>The moon changes the tide, and the tide moves the water that fish feed in. NOAA explains that the earth, sun and moon are nearly in line at new moon and full moon. The pull of the sun adds to the pull of the moon, and <a href="''' + NOAA_SPRING + '''">average tidal ranges are slightly larger</a>. High tides are a little higher. Low tides are a little lower.</p>
 <div class="field-table-scroll"><table class="cal-table"><thead><tr><th>Moon phase</th><th>Tide</th><th>What it means for a coast trip</th><th>Source</th></tr></thead><tbody>
@@ -81,7 +82,7 @@ def install(pages, root, add):
 <script type="application/json" data-cal-data>''' + json.dumps([[r['phase'], r['utc']] for r in phases], separators=(',', ':')) + '''</script>
 <script type="application/ld+json">''' + json.dumps({'@context': 'https://schema.org', '@graph': [
         {'@type': 'Article', 'headline': 'Fishing calendar 2026 and 2027: moon phases and tide strength', 'mainEntityOfPage': 'https://castward.app' + PATH, 'dateModified': REVIEWED, 'author': {'@type': 'Organization', 'name': 'Castward', 'url': 'https://castward.app/about/'}, 'citation': [data['source'], NOAA_SPRING, NOAA_MOON, NOAA_LAKES]},
-        {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}]}).replace('</', '<\\/') + '''</script></section>'''
+        {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}]}).replace('</', '<\\/') + '''</script></section></div>'''
     add(PATH, 'Fishing calendar 2026-2027: moon phases and tides', 'Fishing calendar for 2026 and 2027: every new and full moon date from NASA, the spring and neap tides they bring, and how to plan a trip day.', body, 'tool')
-    pages[PATH]['atlasAssets'] = '<link rel="stylesheet" href="/assets/field-reference.css"><link rel="stylesheet" href="' + asset(root, 'fishing-calendar.css') + '"><script src="' + asset(root, 'fishing-calendar.js') + '" defer></script>'
+    pages[PATH]['atlasAssets'] = '<link rel="stylesheet" href="/assets/field-reference.css"><link rel="stylesheet" href="' + asset(root, 'tide-stations.css') + '"><link rel="stylesheet" href="' + asset(root, 'fishing-calendar.css') + '"><script src="' + asset(root, 'fishing-calendar.js') + '" defer></script>'
     pages[PATH]['modified'] = REVIEWED

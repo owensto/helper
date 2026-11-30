@@ -1644,3 +1644,10 @@ body[data-page=home] .short-tile b {
     animation: none !important;
   }
 }
+
+/* review pass 2 */
+.site-footer{padding-bottom:92px}
+.article-layout:not(:has(.guide-section)){grid-template-columns:minmax(0,1fr) 320px;gap:48px;justify-content:stretch}
+@media(max-width:900px){.article-layout:not(:has(.guide-section)){grid-template-columns:1fr}}
+.lic-table tbody th{text-align:left}
+.field-reference details{border-bottom:1px solid #d7dece;padding:14px 0}.field-reference details>summary{cursor:pointer;font-weight:600;min-height:28px}

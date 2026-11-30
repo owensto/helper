@@ -74,7 +74,7 @@ def install(pages, root, add, data, trips, amazon_tag):
 
     body = f'''<section class="nm" data-near-me data-catalog="/assets/near-me-data-{version}.json" data-tag="{E(amazon_tag, quote=True)}">
 <div class="nm-head wrap"><span class="eyebrow">FISH NEAR ME</span><h1>Where and when to fish near you.</h1>
-<p>Four taps. Then you get a real place, the best day this week and what to bring. Free, no account.</p></div>
+<p>Four taps. Then you get a real place, the calmest, driest day this week and what to bring. Free, no account.</p></div>
 <div class="nm-card wrap" data-nm-card aria-live="polite">
 <div class="nm-step" data-step="where"><p class="nm-q">Where do you start from?</p>
 <button type="button" class="nm-big" data-locate>Use my location</button>

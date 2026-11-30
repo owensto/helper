@@ -63,7 +63,7 @@ def prep_record(p):
  'contentTier':'preparation-brief','evidenceDepth':'Production brief; local fishery claims not yet verified',
  'catalogOrigin':'north-america-production-import','sourceIds':[],'evidence':[],'related':[],
  'review':{'checked':None,'imported':'2026-09-13','status':'research-pending','fieldTested':False,'independentExpertReviewed':False},
- 'season':'Dates have not been verified for this opportunity. Before choosing travel dates, resolve: '+p['season_research']+'.',
+ 'season':'Dates have not been verified for this opportunity. Before choosing travel dates, check: '+p['season_research']+'.',
  'seasonWindows':[],
  'sections':[
  {'title':'Start with the decision that changes this trip','text':p['local_decision_to_research']+' Treat this as the question to settle with a local source, not as an already confirmed itinerary. Record the agreed water or departure point in your saved plan before choosing equipment.'},

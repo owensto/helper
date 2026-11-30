@@ -47,7 +47,7 @@
   if (!events.length) return;
   const firstDay = parse(rows[0].dataset.day + ' 00:00'), lastDay = parse(rows[rows.length - 1].dataset.day + ' 00:00');
   const lo = Math.min(...events.map(e => e.v)), hi = Math.max(...events.map(e => e.v));
-  let metric = false, win = 7, start = firstDay, selected = null;
+  let metric = false, win = innerWidth < 700 ? 1 : 7, start = firstDay, selected = null;
   const fmt = (v, digits = 1) => metric ? (v * 0.3048).toFixed(2) + ' m' : v.toFixed(digits) + ' ft';
   function level(ms) {  // cosine curve between the two NOAA turning points around ms
     const i = events.findIndex(e => e.ms > ms);
@@ -118,9 +118,15 @@
   filter.hidden = false;
   const big = [...rows].sort((a, b) => b.dataset.range - a.dataset.range).slice(0, 7);
   let mode = 'all';
+  const table = page.querySelector('.tide-days'), more = document.createElement('p');
+  more.className = 'tide-more'; more.innerHTML = '<button type="button" class="btn">Show all ' + rows.length + ' days</button>';
+  table.closest('.field-table-scroll').after(more);
+  more.querySelector('button').addEventListener('click', () => { table.classList.add('all'); more.hidden = true; });
   function applyFilter() {
     const today = stamp(now()).slice(0, 10);
-    rows.forEach(r => { r.hidden = r.dataset.day < today || (mode === 'weekend' && !r.classList.contains('weekend')) || (mode === 'moon' && !r.dataset.moon) || (mode === 'big' && !big.includes(r)); });
+    let shown = 0;
+    rows.forEach(r => { r.hidden = r.dataset.day < today || (mode === 'weekend' && !r.classList.contains('weekend')) || (mode === 'moon' && !r.dataset.moon) || (mode === 'big' && !big.includes(r)); r.classList.toggle('more', !r.hidden && mode === 'all' && ++shown > 14); });
+    more.hidden = mode !== 'all' || table.classList.contains('all');
     filter.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filter === mode)));
   }
   filter.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { mode = b.dataset.filter; applyFilter(); }));
