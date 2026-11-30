@@ -1,6 +1,16 @@
 """Build retrieval records from final public pages and install the lazy chat entry point."""
+import hashlib
 import json
 from conditions import asset
+
+# The one-tap planner groups the site's water types into five choices. Each has a real gear list page.
+WATER_GROUPS = {
+    'river': ['Rivers & streams', 'Spring-fed streams', 'Glacier-influenced rivers', 'Tropical floodplains', 'Big rivers', 'Backcountry & small streams', 'Tailwaters (below dams)'],
+    'lake': ['Lakes & reservoirs', 'Alpine lakes', 'Ponds & small lakes', 'Great Lakes'],
+    'inshore': ['Saltwater flats', 'Estuaries & mangroves', 'Surf & beaches', 'Bayous & coastal marsh', 'Piers, jetties & bridges', 'Rocky shores & kelp'],
+    'offshore': ['Offshore', 'Reef & bottom'],
+    'ice': ['Ice fishing'],
+}
 
 
 def install(pages, root, trips, data, habitats, articles):
@@ -26,10 +36,26 @@ def install(pages, root, trips, data, habitats, articles):
                       'species': record.get('fish', record.get('species', [])), 'summary': page['desc'][:600], 'season': record.get('season', '')[:600]})
         if 'id="shopping-list"' in page['body']:
             index[-1]['shoppingUrl'] = path+'#shopping-list'
+    # Compact trip list for the one-tap planner in the pop-up: only real trip pages, complete pages first.
+    group_of = {name: group for group, names in WATER_GROUPS.items() for name in names}
+    plan = []
+    for row in index:
+        path = row['url']
+        if not (path.startswith('/trips/') or path.startswith('/north-america/')) or not row['country']:
+            continue
+        groups = sorted({group_of[h] for h in row['habitats'] if h in group_of})
+        if not groups:
+            continue
+        done = 1 if pages[path].get('indexAssessment', {}).get('eligible') else 0
+        plan.append([row['title'].replace(' | Castward', ''), path, row['place'], row['country'], groups, row['species'][:4], done])
+    plan.sort(key=lambda r: (-r[6], r[0]))
+    plan_payload = json.dumps(plan, ensure_ascii=False, separators=(',', ':'))
+    (root/'dist/assets/plan-trips.json').write_text(plan_payload)
+    plan_src = '/assets/plan-trips.json?v='+hashlib.sha256(plan_payload.encode()).hexdigest()[:12]
     payload = json.dumps(index, ensure_ascii=False, separators=(',', ':')) + '\n'
     (root/'dist/assets/chat-index.json').write_text(payload)
     (root/'api/_chat-index.json').write_text(payload)
-    entry = '<link rel="stylesheet" href="'+asset(root, 'conditions.css')+'"><link rel="stylesheet" href="'+asset(root, 'chat.css')+'"><script src="'+asset(root, 'tools-boot.js')+'" data-conditions-src="'+asset(root, 'conditions.js')+'" data-chat-src="'+asset(root, 'chat.js')+'" defer></script>'
+    entry = '<link rel="stylesheet" href="'+asset(root, 'conditions.css')+'"><link rel="stylesheet" href="'+asset(root, 'chat.css')+'"><script src="'+asset(root, 'tools-boot.js')+'" data-conditions-src="'+asset(root, 'conditions.js')+'" data-chat-src="'+asset(root, 'chat.js')+'" data-plan-src="'+plan_src+'" defer></script>'
     button = '<button class="chat-launch" type="button" data-chat-launch aria-haspopup="dialog" aria-controls="castward-chat">Plan with Castward</button><span class="chat-load-status" role="status"></span>'
     for page in pages.values():
         page['atlasAssets'] = page.get('atlasAssets', '') + entry
