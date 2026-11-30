@@ -247,6 +247,8 @@ def jurisdiction_page(r, trips):
     kind = r.get('licenceNeeded')
     if kind == 'no':
         ticket = '<div><small>General fishing licence</small><strong>Not needed</strong><span>Local permits and rules can still apply.</span></div>'
+    elif kind == 'mixed':
+        ticket = '<div><small>Marine or freshwater</small><strong>Choose below</strong><span>Different authorities issue these permits.</span></div>'
     elif low:
         ticket = f'<div><small>Visitor licence from</small><strong>{E(price_text(low))}</strong><span>{E(low.get("duration") or low["name"])}</span></div>'
     elif kind == 'local':
@@ -256,6 +258,17 @@ def jurisdiction_page(r, trips):
     else:
         ticket = f'<div><small>Official source</small><span>{E(r.get("authority", {}).get("name") or name)}</span></div>'
     body += f'<aside class="lic-ticket">{ticket}{buy_button(r)}<em>Checked against official sources on {checked}.</em></aside></header>'
+    if r.get('tripPlanning'):
+        plan = r['tripPlanning']
+        body += '<style>.lic-plan table{width:100%;border-collapse:collapse}.lic-plan th,.lic-plan td{text-align:left;vertical-align:top;padding:12px;border-bottom:1px solid var(--line)}.lic-plan thead{background:var(--white)}.lic-checklist{list-style:none;padding:0}.lic-checklist label{display:flex;align-items:flex-start;gap:12px;margin:16px 0}.lic-checklist input{width:18px;height:18px;flex:0 0 18px;margin:4px 0 0}.lic-checklist input:checked+span{text-decoration:line-through}@media(max-width:640px){.lic-plan thead{display:none}.lic-plan table,.lic-plan tbody,.lic-plan tr,.lic-plan th,.lic-plan td{display:block}.lic-plan tr{padding:12px 0;border-bottom:1px solid var(--line)}.lic-plan th,.lic-plan td{padding:4px 0;border:0}}</style>'
+        body += f'<p class="small">Updated {nice_date(r["contentModified"])} · By <a href="/about/">Castward</a></p>'
+        body += '<section class="lic-step lic-plan"><h2>Which permit fits your trip?</h2><div class="guide-table lic-table" role="region" tabindex="0" aria-label="Choose a fishing permit"><table><thead><tr><th scope="col">Your trip</th><th scope="col">Permit and limit</th><th scope="col">Official source</th></tr></thead><tbody>'
+        for row in plan['rows']:
+            body += f'<tr><th scope="row">{E(row["trip"])}</th><td>{E(row["permit"])}</td><td>{link(row["source"], row["authority"])}<br><small>Checked {nice_date(row["checked"])}</small></td></tr>'
+        body += '</tbody></table></div></section><section class="lic-step"><h2>What should you check before you leave?</h2><ul class="lic-checklist">'
+        for item in plan['checklist']:
+            body += f'<li><label><input type="checkbox"><span>{E(item)}</span></label></li>'
+        body += '</ul><p>This checklist uses the permit sources in the table. Tick each item as you prepare your trip.</p></section>'
     n = 1
     need, exempt = [i for i in r.get('whoNeedsOne') or [] if i], [i for i in r.get('exemptions') or [] if i]
     if need or exempt:

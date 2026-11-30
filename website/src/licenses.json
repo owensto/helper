@@ -3613,7 +3613,7 @@
           "url": "https://um.dk/media/ubzi0l3b/gfd-rev-december-2025.pdf"
         }
       ],
-      "checked": "2026-11-18",
+      "checked": "2026-11-29",
       "checkOfficial": "Confirm pension-age eligibility, any private-lake exemption, local access fees and guide coverage.",
       "contentModified": "2026-11-15"
     },
@@ -3788,7 +3788,7 @@
           "url": "https://www.suomi.fi/services/fisheries-management-fee-metsahallitus/5d874575-c6ab-4a35-a041-d5e4bb65530e"
         }
       ],
-      "checked": "2026-11-18",
+      "checked": "2026-11-29",
       "checkOfficial": "Confirm special-water access, required catch reports and guide arrangements. Check Åland rules separately.",
       "contentModified": "2026-11-15"
     },
@@ -4120,7 +4120,7 @@
           "url": "https://nyito.mohosz.hu/index.php/horgaszvizeink/69-jegyrendszer/824-evinditasi-informaciok-2026"
         }
       ],
-      "checked": "2026-11-19",
+      "checked": "2026-11-29",
       "checkOfficial": "Confirm the water's tourist-permit price, catch-log duties and the documents included in a guided trip.",
       "contentModified": "2026-11-15"
     },
@@ -14122,7 +14122,7 @@
         "url": "https://www.dffe.gov.za/mediareleases/onlineapplication_recreationalfishingpermits"
       },
       "buyUrl": "https://www.fishing.dffe.gov.za",
-      "summary": "Marine recreational fishing requires a permit. Freshwater licences follow provincial rules, and a provincial licence may not cover a national park.",
+      "summary": "For sea fishing in South Africa, buy a recreational permit through DFFE eFishing; freshwater rules depend on the province. In Western Cape public freshwater, anglers over six need a CapeNature licence: R45, with 2–5 working days to process. That licence does not cover the sea or national parks.",
       "whoNeedsOne": [
         "Recreational marine anglers.",
         "Freshwater anglers where provincial rules require a licence; Western Cape public waters require one above age six."
@@ -14164,26 +14164,132 @@
           "currency": "ZAR"
         }
       ],
-      "saltwater": "The DFFE marine permit differs from provincial freshwater licences.",
+      "saltwater": "Choose the activity you will actually do. The DFFE portal lists Angling, Spear Fishing and Use of Cast or Throw Nets separately. Its monthly list includes mollusks, mud crab and marine aquarium categories; rock-lobster categories appear in the annual list. A permit category does not establish an open season or an open area. Check current DFFE species and area rules before fishing.",
       "guidedTrips": null,
       "keyRules": [
-        "Choose the permit category for your fishing activity.",
-        "Do not use a CapeNature freshwater licence as permission for a national park."
+        "Choose Recreational Permit for a personal marine outing. The Local Vessel License service is a separate vessel service.",
+        "Check the current marine fee in the official application before payment. The public home page does not state a price.",
+        "A CapeNature freshwater licence does not cover marine fish, marine waters or South African National Park locations, including Table Mountain National Park.",
+        "For Western Cape private farm dams, CapeNature states that an angling licence is not required. Get the landowner’s permission.",
+        "Check species limits, closed seasons and area restrictions with the authority for the water. A permit is not permission to fish everywhere."
       ],
-      "howToBuy": "Buy marine permits through DFFE's eFishing portal. Apply to the relevant provincial authority for freshwater licences.",
+      "howToBuy": "For a marine trip, open DFFE eFishing and choose Recreational Permit. Register or sign in, choose the activity and monthly or annual term, pay, then download the permit. For Western Cape freshwater, send CapeNature its completed application and supporting documents, including proof of payment. CapeNature lists 2–5 working days for processing; apply before the trip.",
       "sources": [
         {
-          "title": "DFFE online permit service",
-          "url": "https://www.dffe.gov.za/mediareleases/onlineapplication_recreationalfishingpermits"
+          "title": "DFFE eFishing: monthly and annual activity lists",
+          "url": "https://www.fishing.dffe.gov.za/ords/r/epermit/mlep/home"
         },
         {
-          "title": "CapeNature freshwater permits",
+          "title": "CapeNature: freshwater fee, age, processing time and exclusions",
           "url": "https://www.capenature.co.za/recreational-fishing-permit-dams-and-rivers"
+        },
+        {
+          "title": "SAnews: official online permit process and Post Office option",
+          "url": "https://www.sanews.gov.za/south-africa/recreational-fishing-permit-application-goes-online"
+        },
+        {
+          "title": "South African Government: separate fishing vessel licence",
+          "url": "https://www.gov.za/services/services-organisations/permits-licences-and-rights/fishing-permits/apply-local-fishing"
+        },
+        {
+          "title": "City of Cape Town: marine permits and rules",
+          "url": "https://www.capetown.gov.za/explore-and-enjoy/nature-and-outdoors/our-beaches-and-coast/ocean-fishing/"
+        },
+        {
+          "title": "DFFE recreational permit user guide: application details and downloaded permit",
+          "url": "https://www.dffe.gov.za/sites/default/files/docs/licensesandpermits/fishingpermit_e.guideline.pdf"
         }
       ],
-      "checked": "2026-11-26",
-      "checkOfficial": "Confirm current marine fees, species endorsements, charter client requirements and the province-specific freshwater rules.",
-      "contentModified": "2026-11-15"
+      "checked": "2026-11-29",
+      "checkOfficial": "Before a charter, ask which personal permit and activity category each angler needs. For freshwater outside the Western Cape, use that province’s authority and the chosen water’s rules. Do not use the Western Cape price or age rule as a national freshwater rule.",
+      "contentModified": "2026-11-29",
+      "description": "Choose a South Africa fishing licence for sea or freshwater. Use DFFE eFishing for marine permits; check the Western Cape R45 licence and 2–5 working days.",
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Sea angling",
+            "permit": "DFFE recreational permit with the Angling activity. Monthly and annual options. Price: not stated on the public home page.",
+            "authority": "DFFE eFishing",
+            "source": "https://www.fishing.dffe.gov.za/ords/r/epermit/mlep/home",
+            "checked": "2026-11-29"
+          },
+          {
+            "trip": "Spearfishing or cast-netting at sea",
+            "permit": "Choose the separate Spear Fishing or Use of Cast or Throw Nets activity. Do not assume an Angling selection covers it.",
+            "authority": "DFFE eFishing",
+            "source": "https://www.fishing.dffe.gov.za/ords/r/epermit/mlep/home",
+            "checked": "2026-11-29"
+          },
+          {
+            "trip": "Western Cape public freshwater",
+            "permit": "CapeNature angling licence for anglers over six: R45. Processing: 2–5 working days. No marine or national park coverage.",
+            "authority": "CapeNature",
+            "source": "https://www.capenature.co.za/recreational-fishing-permit-dams-and-rivers",
+            "checked": "2026-11-29"
+          },
+          {
+            "trip": "Western Cape private farm dam",
+            "permit": "CapeNature says no angling licence is needed for a privately owned farm dam. Landowner permission still matters.",
+            "authority": "CapeNature",
+            "source": "https://www.capenature.co.za/recreational-fishing-permit-dams-and-rivers",
+            "checked": "2026-11-29"
+          },
+          {
+            "trip": "National park or another province",
+            "permit": "Do not carry the Western Cape rule across this boundary. Confirm permission with the park or province before choosing the water.",
+            "authority": "CapeNature",
+            "source": "https://www.capenature.co.za/recreational-fishing-permit-dams-and-rivers",
+            "checked": "2026-11-29"
+          }
+        ],
+        "checklist": [
+          "Write down the water, province, trip dates and fishing method.",
+          "Choose the marine permit or the relevant provincial freshwater licence.",
+          "For a DFFE permit, check the activity and validity period before payment.",
+          "Download the issued marine permit and carry a copy while fishing, as the DFFE user guide requires.",
+          "For CapeNature, send the application and proof of payment early enough for 2–5 working days.",
+          "Check landowner access, national park permission and current species or area restrictions."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Can I buy a South Africa fishing permit online?",
+          "a": "Yes. DFFE eFishing offers monthly and annual recreational marine permits. The official process lets you register, choose a permit type and validity period, pay and download the permit. Start with Recreational Permit on the official portal."
+        },
+        {
+          "q": "Can a visitor apply with a passport number?",
+          "a": "Yes. The DFFE user guide accepts an ID number or passport number in the application. It also asks for contact details, the permit period, a start date and the activities. Download the issued permit and keep a copy with you while fishing."
+        },
+        {
+          "q": "How much is a fishing licence in South Africa?",
+          "a": "There is no single price for every water and activity. CapeNature lists R45 for its Western Cape freshwater angling licence. The DFFE public home page lists monthly and annual marine activities but does not state their prices. Check the fee for your selected marine activity in the official application."
+        },
+        {
+          "q": "How early should I apply for a Western Cape freshwater licence?",
+          "a": "CapeNature lists 2–5 working days to obtain a licence. Send the completed application and supporting documents, including proof of payment, before your trip. Its page does not promise same-day issue."
+        },
+        {
+          "q": "Does my child need a Western Cape freshwater licence?",
+          "a": "CapeNature requires anglers over six years old to hold an angling licence for public freshwater, including rivers and state-owned dams. This is a Western Cape freshwater rule. Do not apply this age boundary to marine fishing or another province."
+        },
+        {
+          "q": "Does a freshwater licence cover Table Mountain National Park?",
+          "a": "No. CapeNature explicitly excludes South African National Park locations, including Table Mountain National Park. Contact the park about the exact water and activity before you travel."
+        },
+        {
+          "q": "Is a fishing vessel licence the same as my angling permit?",
+          "a": "No. The government vessel service concerns the vessel, its South African registration and a SAMSA safety certificate. For a personal marine fishing trip, start with the Recreational Permit section of DFFE eFishing. Ask the skipper about the vessel requirements separately."
+        },
+        {
+          "q": "Can I buy a permit without internet access?",
+          "a": "The government’s permit-platform announcement retains the Post Office route for people without internet access. Check that the branch can issue the permit before you travel there. The announcement also explains the online route, where you can download the permit after payment."
+        },
+        {
+          "q": "Does an angling permit cover every marine activity?",
+          "a": "No. DFFE lists angling, spearfishing, cast-netting and other activities separately. Select the activity you need. Check the current species, season and area rules as well: the application category alone does not show whether your planned catch is lawful."
+        }
+      ],
+      "licenceNeeded": "mixed"
     },
     {
       "id": "kr",
