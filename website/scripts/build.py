@@ -226,6 +226,8 @@ from fishing_game import install as install_fishing_game
 install_fishing_game(pages, add)
 from conditions import install as install_conditions
 install_conditions(pages, ROOT, add, TRIPS, DATA)
+from fishing_calendar import install as install_fishing_calendar
+install_fishing_calendar(pages, ROOT, add)
 from index_policy import install as install_index_policy, write_sitemaps
 install_index_policy(pages, TRIPS, CONFIG['siteUrl'], DIST)
 from preview_cards import install as install_preview_cards
