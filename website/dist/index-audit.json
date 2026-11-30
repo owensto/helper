@@ -794,15 +794,16 @@
   {
     "id": "na-us-ca-008",
     "place": "Lake Shasta",
-    "eligible": false,
-    "verifiedSpeciesIds": [],
-    "descriptionWords": 0,
+    "eligible": true,
+    "verifiedSpeciesIds": [
+      "largemouth-bass",
+      "rainbow-trout",
+      "spotted-bass"
+    ],
+    "descriptionWords": 217,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/california/lake-shasta-lake-and-reservoir-bass/",
-    "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
-      "Water-specific description has 0 words; at least 120 required"
-    ]
+    "reasons": []
   },
   {
     "id": "na-us-ca-009",
@@ -930,17 +931,16 @@
   {
     "id": "na-us-nv-002",
     "place": "Lake Mead / Nevada base",
-    "eligible": false,
+    "eligible": true,
     "verifiedSpeciesIds": [
+      "channel-catfish",
+      "largemouth-bass",
       "striped-bass"
     ],
-    "descriptionWords": 0,
+    "descriptionWords": 224,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/nevada/lake-mead-nevada-base-lake-and-reservoir-bass/",
-    "reasons": [
-      "Only 1 verified individual target species with source links; at least 2 required",
-      "Water-specific description has 0 words; at least 120 required"
-    ]
+    "reasons": []
   },
   {
     "id": "na-us-nv-003",
@@ -1630,17 +1630,16 @@
   {
     "id": "na-us-ut-003",
     "place": "Weber River",
-    "eligible": false,
+    "eligible": true,
     "verifiedSpeciesIds": [
-      "cutthroat-trout"
+      "cutthroat-trout",
+      "mountain-whitefish",
+      "rainbow-trout"
     ],
-    "descriptionWords": 0,
+    "descriptionWords": 227,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/utah/weber-river-river-trout-and-grayling/",
-    "reasons": [
-      "Only 1 verified individual target species with source links; at least 2 required",
-      "Water-specific description has 0 words; at least 120 required"
-    ]
+    "reasons": []
   },
   {
     "id": "na-us-ut-004",

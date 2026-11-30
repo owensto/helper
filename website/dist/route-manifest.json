@@ -3116,7 +3116,7 @@
   "/north-america/united-states/california/lake-shasta-lake-and-reservoir-bass/": {
     "kind": "article",
     "title": "Lake Shasta Bass Fishing in California | Castward",
-    "noindex": true,
+    "noindex": false,
     "redirectTo": null
   },
   "/north-america/united-states/california/clear-lake-lake-and-reservoir-bass/": {
@@ -3176,7 +3176,7 @@
   "/north-america/united-states/nevada/lake-mead-nevada-base-lake-and-reservoir-bass/": {
     "kind": "article",
     "title": "Lake Mead Bass Fishing from the Nevada Side | Castward",
-    "noindex": true,
+    "noindex": false,
     "redirectTo": null
   },
   "/north-america/united-states/nevada/wildhorse-reservoir-coldwater-lake-fishing/": {
@@ -3482,7 +3482,7 @@
   "/north-america/united-states/utah/weber-river-river-trout-and-grayling/": {
     "kind": "article",
     "title": "Weber River: A Utah Trout Fishing Day | Castward",
-    "noindex": true,
+    "noindex": false,
     "redirectTo": null
   },
   "/north-america/united-states/utah/strawberry-reservoir-coldwater-lake-fishing/": {
@@ -5990,7 +5990,7 @@
   "/north-america/united-states/nevada/": {
     "kind": "collection",
     "title": "Nevada fishing trips and preparation | Castward",
-    "noindex": true,
+    "noindex": false,
     "redirectTo": null
   },
   "/north-america/united-states/new-hampshire/": {
@@ -11051,12 +11051,6 @@
     "noindex": false,
     "redirectTo": null
   },
-  "/species/brook-trout-group/": {
-    "kind": "species-detail",
-    "title": "Brook trout group: fishing and local names | Castward",
-    "noindex": false,
-    "redirectTo": null
-  },
   "/species/broomtail-grouper/": {
     "kind": "species-detail",
     "title": "Broomtail grouper fishing, local names and destinations",
@@ -11789,12 +11783,6 @@
     "noindex": false,
     "redirectTo": null
   },
-  "/species/giant-trevally-group/": {
-    "kind": "species-detail",
-    "title": "Giant trevally fishing, local names and destinations",
-    "noindex": false,
-    "redirectTo": null
-  },
   "/species/gila-trout/": {
     "kind": "species-detail",
     "title": "Gila trout fishing, local names and destinations | Castward",
@@ -11924,12 +11912,6 @@
   "/species/grayling/": {
     "kind": "species-detail",
     "title": "Grayling fishing, local names and destinations | Castward",
-    "noindex": false,
-    "redirectTo": null
-  },
-  "/species/grayling-group/": {
-    "kind": "species-detail",
-    "title": "Grayling group: fishing and local names | Castward",
     "noindex": false,
     "redirectTo": null
   },
@@ -12371,12 +12353,6 @@
     "noindex": false,
     "redirectTo": null
   },
-  "/species/lake-trout-group/": {
-    "kind": "species-detail",
-    "title": "Lake trout fishing, local names and destinations | Castward",
-    "noindex": false,
-    "redirectTo": null
-  },
   "/species/lake-whitefish/": {
     "kind": "species-detail",
     "title": "Lake whitefish fishing, local names and destinations",
@@ -12608,12 +12584,6 @@
   "/species/mahi-mahi/": {
     "kind": "species-detail",
     "title": "Mahi-mahi (dorado): identification and Florida trip rules",
-    "noindex": false,
-    "redirectTo": null
-  },
-  "/species/mahi-mahi-group/": {
-    "kind": "species-detail",
-    "title": "Mahi-mahi fishing, local names and destinations | Castward",
     "noindex": false,
     "redirectTo": null
   },
@@ -14237,12 +14207,6 @@
     "noindex": false,
     "redirectTo": null
   },
-  "/species/swordfish-group/": {
-    "kind": "species-detail",
-    "title": "Swordfish group: fishing and local names | Castward",
-    "noindex": false,
-    "redirectTo": null
-  },
   "/species/swordspine-snook/": {
     "kind": "species-detail",
     "title": "Swordspine snook fishing, local names and destinations",
@@ -14270,12 +14234,6 @@
   "/species/tarakihi/": {
     "kind": "species-detail",
     "title": "Tarakihi (Nemadactylus macropterus): names and ID",
-    "noindex": false,
-    "redirectTo": null
-  },
-  "/species/tarpon-group/": {
-    "kind": "species-detail",
-    "title": "Tarpon group: fishing and local names | Castward",
     "noindex": false,
     "redirectTo": null
   },
@@ -14828,12 +14786,6 @@
   "/species/zander/": {
     "kind": "species-detail",
     "title": "Zander fishing, local names and destinations | Castward",
-    "noindex": false,
-    "redirectTo": null
-  },
-  "/species/zander-group/": {
-    "kind": "species-detail",
-    "title": "Zander group: fishing and local names | Castward",
     "noindex": false,
     "redirectTo": null
   },
@@ -16174,5 +16126,53 @@
     "title": "Search | Castward",
     "noindex": true,
     "redirectTo": null
+  },
+  "/species/lake-trout-group/": {
+    "kind": "redirect",
+    "title": "Continue to Castward",
+    "noindex": true,
+    "redirectTo": "/species/lake-trout/"
+  },
+  "/species/brook-trout-group/": {
+    "kind": "redirect",
+    "title": "Continue to Castward",
+    "noindex": true,
+    "redirectTo": "/species/brook-trout/"
+  },
+  "/species/mahi-mahi-group/": {
+    "kind": "redirect",
+    "title": "Continue to Castward",
+    "noindex": true,
+    "redirectTo": "/species/mahi-mahi/"
+  },
+  "/species/swordfish-group/": {
+    "kind": "redirect",
+    "title": "Continue to Castward",
+    "noindex": true,
+    "redirectTo": "/species/swordfish/"
+  },
+  "/species/giant-trevally-group/": {
+    "kind": "redirect",
+    "title": "Continue to Castward",
+    "noindex": true,
+    "redirectTo": "/species/giant-trevally/"
+  },
+  "/species/zander-group/": {
+    "kind": "redirect",
+    "title": "Continue to Castward",
+    "noindex": true,
+    "redirectTo": "/species/zander/"
+  },
+  "/species/grayling-group/": {
+    "kind": "redirect",
+    "title": "Continue to Castward",
+    "noindex": true,
+    "redirectTo": "/species/grayling/"
+  },
+  "/species/tarpon-group/": {
+    "kind": "redirect",
+    "title": "Continue to Castward",
+    "noindex": true,
+    "redirectTo": "/species/tarpon/"
   }
 }

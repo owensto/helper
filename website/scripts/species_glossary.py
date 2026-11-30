@@ -63,8 +63,14 @@ def link(url, label, cls=''):
     return '<a' + (' class="' + cls + '"' if cls else '') + ' href="' + E(url, quote=True) + '">' + E(label) + '</a>'
 
 
+# A broad-name page that has exactly one matching species page is a duplicate of that page.
+# Only names with one unambiguous species are merged; mixed names (sea trout, pompano, permit,
+# bonefish, blue marlin, pacu) keep their broad-name page.
+MERGED_SPECIES = {g + '-group': g for g in ('lake-trout', 'brook-trout', 'mahi-mahi', 'swordfish', 'giant-trevally', 'zander', 'grayling', 'tarpon')}
+
+
 def species_url(sid):
-    return '/species/' + sid + '/'
+    return '/species/' + MERGED_SPECIES.get(sid, sid) + '/'
 
 
 def source_links(urls, compact=False):
@@ -79,7 +85,8 @@ def install(pages, root, add, trips, data):
     paths = {d['id']: d.get('guideUrl', '/destinations/' + d['id'] + '/') for d in data['destinations']}
     paths.update({t['id']: t.get('canonicalPath', '/trips/' + t['id'] + '/') for t in trips})
     names = {d['id']: d['place'] for d in destinations}
-    matched = {s['id']: [d for d in destinations if any(t['speciesId'] == s['id'] for t in d['targets'])] for s in species}
+    matched = {s['id']: [d for d in destinations if any(MERGED_SPECIES.get(t['speciesId'], t['speciesId']) == s['id'] for t in d['targets'])] for s in species}
+    species = [s for s in species if s['id'] not in MERGED_SPECIES]  # merged pages are not rendered
     assets = '<link rel="stylesheet" href="/assets/field-reference.css"><script src="/assets/field-reference.js?v=20261123" defer></script>'
 
     def heading(label, title, deck):

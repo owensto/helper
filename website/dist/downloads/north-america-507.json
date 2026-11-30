@@ -14144,14 +14144,34 @@
         "Guided boat"
       ],
       "climate": "mixed",
-      "fish": [],
+      "fish": [
+        "Largemouth bass",
+        "Rainbow trout",
+        "Spotted bass"
+      ],
       "candidateTargets": "Spotted bass",
       "summary": "Make bass the focus of a day on Lake Shasta. Explore the reservoir and work the water as its level and the season change.",
       "contentTier": "preparation-brief",
       "evidenceDepth": "Production brief; local fishery claims not yet verified",
       "catalogOrigin": "north-america-production-import",
-      "sourceIds": [],
-      "evidence": [],
+      "sourceIds": [
+        "species-c71a0b1012db",
+        "species-6a0970b7663d"
+      ],
+      "evidence": [
+        {
+          "source": "species-c71a0b1012db",
+          "claim": "Largemouth bass is documented in the linked fishery source. Check its named water or departure area."
+        },
+        {
+          "source": "species-c71a0b1012db",
+          "claim": "Rainbow trout is documented in the linked fishery source. Check its named water or departure area."
+        },
+        {
+          "source": "species-c71a0b1012db",
+          "claim": "Spotted bass is documented in the linked fishery source. Check its named water or departure area."
+        }
+      ],
       "related": [
         "g-united-states-lower-sacramento-river",
         "na-us-ca-002",
@@ -14164,7 +14184,7 @@
         "fieldTested": false,
         "independentExpertReviewed": false
       },
-      "season": "Dates have not been verified for this opportunity. Before choosing travel dates, resolve: Water level, vegetation, temperature and seasonal habitat.",
+      "season": "Early spring: consider bank trout fishing. Summer: Recreation.gov describes trout trolling at 30–70 feet. The Forest Service describes bass fishing throughout the year. Check current access and California rules for your date.",
       "seasonWindows": [],
       "sections": [
         {
@@ -14248,18 +14268,71 @@
         "angle": "Lake Shasta: the preparation decision to settle before buying gear — Research water-level-dependent launches and seasonal structure before naming a technique.",
         "searchIntentHypothesis": "Lake Shasta California fishing Spotted bass"
       },
-      "indexEligible": false,
+      "indexEligible": true,
       "tripTypeIds": [],
       "tripTypeNames": [],
       "tripStyleIds": [
         "lake-reservoir",
         "bank-wading"
       ],
-      "speciesIds": [],
-      "speciesEvidence": [],
+      "speciesIds": [
+        "largemouth-bass",
+        "rainbow-trout",
+        "spotted-bass"
+      ],
+      "speciesEvidence": [
+        {
+          "speciesId": "largemouth-bass",
+          "commonName": "Largemouth bass",
+          "sourceUrls": [
+            "https://www.fs.usda.gov/media/134500",
+            "https://www.recreation.gov/camping/gateways/43"
+          ],
+          "scopeNotes": [
+            "The linked water-specific source documents this species; no catch or abundance is promised."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "rainbow-trout",
+          "commonName": "Rainbow trout",
+          "sourceUrls": [
+            "https://www.fs.usda.gov/media/134500",
+            "https://www.recreation.gov/camping/gateways/43"
+          ],
+          "scopeNotes": [
+            "The linked water-specific source documents this species; no catch or abundance is promised."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "spotted-bass",
+          "commonName": "Spotted bass",
+          "sourceUrls": [
+            "https://www.fs.usda.gov/media/134500",
+            "https://www.recreation.gov/camping/gateways/43"
+          ],
+          "scopeNotes": [
+            "The linked water-specific source documents this species; no catch or abundance is promised."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        }
+      ],
       "speciesReview": {
-        "status": "unverified",
-        "reviewed": "2026-11-10",
+        "status": "reviewed-source",
+        "reviewed": "2026-11-30",
         "seasonStatus": "unverified",
         "methodStatus": "unverified"
       },
@@ -14288,18 +14361,88 @@
         "https://filelib.wildlife.ca.gov/Public/OSPR/WebMapping/GRP/UpperSacRiverGRP/SAC-190.pdf",
         "https://wildlife.ca.gov/Fishing/Hatcheries/Darrah-Springs/Species-Raised",
         "https://wildlife.ca.gov/Conservation/SSC/Fishes",
-        "https://wildlife.ca.gov/Fishing/Inland/Sacramento-Perch"
+        "https://wildlife.ca.gov/Fishing/Inland/Sacramento-Perch",
+        "https://www.fs.usda.gov/media/134500",
+        "https://www.recreation.gov/camping/gateways/43"
       ],
+      "localDescription": {
+        "place": "Lake Shasta",
+        "reviewed": "2026-11-30",
+        "answerFirst": true,
+        "paragraphs": [
+          "Lake Shasta offers shore and boat fishing for bass and trout. For a shore trip, start with the Forest Service’s Jones Valley, Silverthorn, Packers Bay or Bailey Cove access guidance. Early spring suits bank trout fishing; summer trout move deeper. Check the ramp and water level before you leave.",
+          "The useful choice is shore access versus a boat, not simply which fish appears on a lake list. The Forest Service identifies shoreline trails at Packers Bay and Bailey Cove, plus the Clikapudi trail near Jones Valley. These give you places to investigate without assuming that a marina dock is a fishing platform. Its guide prohibits fishing from boat ramps and courtesy docks.",
+          "Recreation.gov lists largemouth, smallmouth and spotted bass as well as rainbow and brown trout. Its summer trout guidance puts trolling depths at 30–70 feet; that is a seasonal starting range, not today’s fish depth. Rocky shoreline is the separate bass option. Choose one approach before you pack the rods.",
+          "Public ramp operation depends on the lake level, and some commercial ramps close in winter. Confirm your chosen access with its operator. Keep a second shore location in your plan if the first route is closed. Read the California licence panel below before the trip; this lake guide does not replace current fishing rules."
+        ],
+        "sourceUrls": [
+          "https://www.fs.usda.gov/media/134500",
+          "https://www.recreation.gov/camping/gateways/43"
+        ],
+        "season": "Early spring: consider bank trout fishing. Summer: Recreation.gov describes trout trolling at 30–70 feet. The Forest Service describes bass fishing throughout the year. Check current access and California rules for your date.",
+        "facts": [
+          [
+            "Shore trip",
+            "Jones Valley or Silverthorn access; Packers Bay and Bailey Cove shoreline trails."
+          ],
+          [
+            "Early spring",
+            "Bank trout option."
+          ],
+          [
+            "Summer trout",
+            "Published trolling range: 30–70 ft; not a live depth report."
+          ],
+          [
+            "Bass approach",
+            "Investigate rocky shoreline rather than offshore trout depths."
+          ],
+          [
+            "Before travel",
+            "Confirm lake level and ramp operation; no fishing from ramps or courtesy docks."
+          ]
+        ],
+        "factSources": [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "faq": [
+          [
+            "Can I fish Shasta Lake without a boat?",
+            "Yes. The Forest Service lists shore access and trails at several named areas, including Jones Valley, Packers Bay and Bailey Cove."
+          ],
+          [
+            "Which fish are documented here?",
+            "The two official sources list bass and trout. This page verifies largemouth bass, spotted bass and rainbow trout; it does not promise a catch."
+          ],
+          [
+            "Can I fish from a boat ramp?",
+            "The Forest Service guide says fishing from boat ramps and courtesy docks is not allowed. Use a lawful shoreline location instead."
+          ],
+          [
+            "Is summer trout fishing the same as spring?",
+            "No. Recreation.gov describes an early-spring bank opportunity and deeper summer trout fishing, with a published 30–70 ft trolling range."
+          ],
+          [
+            "Will every ramp be open in winter?",
+            "No. The Forest Service says public ramps depend on water level and some commercial ramps close in winter. Confirm your exact ramp before travel."
+          ]
+        ]
+      },
       "indexAssessment": {
-        "eligible": false,
-        "verifiedSpeciesIds": [],
-        "descriptionWords": 0,
+        "eligible": true,
+        "verifiedSpeciesIds": [
+          "largemouth-bass",
+          "rainbow-trout",
+          "spotted-bass"
+        ],
+        "descriptionWords": 217,
         "seasonSection": true,
         "canonicalPath": "/north-america/united-states/california/lake-shasta-lake-and-reservoir-bass/",
-        "reasons": [
-          "Only 0 verified individual target species with source links; at least 2 required",
-          "Water-specific description has 0 words; at least 120 required"
-        ]
+        "reasons": []
       },
       "articleWordCount": 202
     },
@@ -16060,7 +16203,9 @@
       ],
       "climate": "mixed",
       "fish": [
-        "Striped bass"
+        "Striped bass",
+        "Channel catfish",
+        "Largemouth bass"
       ],
       "candidateTargets": "Striped bass",
       "summary": "Start from Nevada for a bass fishing day on Lake Mead. Choose a launch and take your time exploring the reservoir by boat.",
@@ -16068,12 +16213,22 @@
       "evidenceDepth": "Production brief; local fishery claims not yet verified",
       "catalogOrigin": "north-america-production-import",
       "sourceIds": [
-        "species-49a34b3c6f98"
+        "species-49a34b3c6f98",
+        "species-f6e5dcae5556",
+        "species-892abeb0db90"
       ],
       "evidence": [
         {
           "source": "species-49a34b3c6f98",
           "claim": "Striped bass is documented in the linked fishery source. Check its named water or departure area."
+        },
+        {
+          "source": "species-f6e5dcae5556",
+          "claim": "Channel catfish is documented in the linked fishery source. Check its named water or departure area."
+        },
+        {
+          "source": "species-f6e5dcae5556",
+          "claim": "Largemouth bass is documented in the linked fishery source. Check its named water or departure area."
         }
       ],
       "related": [
@@ -16088,7 +16243,7 @@
         "fieldTested": false,
         "independentExpertReviewed": false
       },
-      "season": "Dates have not been verified for this opportunity. Before choosing travel dates, resolve: Water level, vegetation, temperature and seasonal habitat.",
+      "season": "Striped bass occur in the year-round fishery; NDOW lists May–December as more productive. It lists May–September for largemouth bass and April–September for channel catfish. These are fishing patterns, not permission to ignore current closures or limits.",
       "seasonWindows": [],
       "sections": [
         {
@@ -16172,7 +16327,7 @@
         "angle": "Lake Mead / Nevada base: the preparation decision to settle before buying gear — Create a shared interstate fishery with a Nevada launch plan and water-level-dependent access research.",
         "searchIntentHypothesis": "Lake Mead / Nevada base Nevada fishing Striped bass"
       },
-      "indexEligible": false,
+      "indexEligible": true,
       "tripTypeIds": [],
       "tripTypeNames": [],
       "tripStyleIds": [
@@ -16180,17 +16335,53 @@
         "bank-wading"
       ],
       "speciesIds": [
-        "striped-bass"
+        "striped-bass",
+        "channel-catfish",
+        "largemouth-bass"
       ],
       "speciesEvidence": [
         {
           "speciesId": "striped-bass",
           "commonName": "Striped bass",
           "sourceUrls": [
-            "https://www.ndow.org/blog/fishing-report-09-01-2026/"
+            "https://www.ndow.org/blog/fishing-report-09-01-2026/",
+            "https://www.ndow.org/waters/lake-mead/",
+            "https://www.nps.gov/lake/planyourvisit/fishing.htm"
           ],
           "scopeNotes": [
-            "The source documents striped bass in the Lake Mead / Nevada base fishery. Check the source for the exact reach or departure area."
+            "The linked water-specific source documents this species; no catch or abundance is promised."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "channel-catfish",
+          "commonName": "Channel catfish",
+          "sourceUrls": [
+            "https://www.ndow.org/waters/lake-mead/",
+            "https://www.nps.gov/lake/planyourvisit/fishing.htm"
+          ],
+          "scopeNotes": [
+            "The linked water-specific source documents this species; no catch or abundance is promised."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "largemouth-bass",
+          "commonName": "Largemouth bass",
+          "sourceUrls": [
+            "https://www.ndow.org/waters/lake-mead/",
+            "https://www.nps.gov/lake/planyourvisit/fishing.htm"
+          ],
+          "scopeNotes": [
+            "The linked water-specific source documents this species; no catch or abundance is promised."
           ],
           "status": "reviewed-source",
           "seasons": [],
@@ -16200,8 +16391,8 @@
         }
       ],
       "speciesReview": {
-        "status": "source-linked",
-        "reviewed": "2026-11-10",
+        "status": "reviewed-source",
+        "reviewed": "2026-11-30",
         "seasonStatus": "unverified",
         "methodStatus": "unverified"
       },
@@ -16221,20 +16412,87 @@
         "https://www.ndow.org/waters/lake-mohave/",
         "https://www.ndow.org/species/razorback-sucker/",
         "https://www.ndow.org/species/bonytail-chub/",
-        "https://www.ndow.org/get-outside/fishing-stocking-reports/database/"
+        "https://www.ndow.org/get-outside/fishing-stocking-reports/database/",
+        "https://www.nps.gov/lake/planyourvisit/fishing.htm"
       ],
+      "localDescription": {
+        "place": "Lake Mead / Nevada base",
+        "reviewed": "2026-11-30",
+        "answerFirst": true,
+        "paragraphs": [
+          "Lake Mead supports striped bass, largemouth bass and channel catfish. Nevada’s wildlife department lists May–December as the more productive striped-bass period and April–September for catfish. Choose the target before the launch: a striper search and a bottom-fishing catfish session need different plans. Check the wind forecast and current access first.",
+          "For stripers, the National Park Service names Overton Arm and Las Vegas Bay among its locations. Keep the geography straight: its wider recreation-area guide also covers Willow Beach and Lake Mohave. Those are not interchangeable with a Lake Mead launch. Confirm the actual water and meeting point before you arrange transport or ask a guide about tackle.",
+          "NDOW describes largemouth bass fishing from May through September, with early mornings and evenings the better periods. It identifies channel catfish as a bottom-fishing option. These agency patterns help choose a trip; they are not a catch report for today. Ask which species the planned method targets instead of packing every lure you own.",
+          "The desert conditions matter as much as the fish. NDOW warns that summer temperatures can reach 115°F and that wind can make the lake rough. Carry water and check the forecast before you launch. The National Park Service requires a valid Nevada or Arizona fishing licence for Lake Mead; check the licence panel and exact state rules before keeping fish."
+        ],
+        "sourceUrls": [
+          "https://www.ndow.org/waters/lake-mead/",
+          "https://www.nps.gov/lake/planyourvisit/fishing.htm"
+        ],
+        "season": "Striped bass occur in the year-round fishery; NDOW lists May–December as more productive. It lists May–September for largemouth bass and April–September for channel catfish. These are fishing patterns, not permission to ignore current closures or limits.",
+        "facts": [
+          [
+            "Striped bass",
+            "May–December agency productivity window; select a Lake Mead launch."
+          ],
+          [
+            "Largemouth bass",
+            "May–September; early morning or evening."
+          ],
+          [
+            "Channel catfish",
+            "April–September; bottom-fishing approach."
+          ],
+          [
+            "Location check",
+            "Overton Arm and Las Vegas Bay are listed striper areas; do not confuse Lake Mead with Willow Beach."
+          ],
+          [
+            "Heat and wind",
+            "Summer heat can reach 115°F; carry water and check wind before launching."
+          ]
+        ],
+        "factSources": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "faq": [
+          [
+            "Can I target striped bass all year?",
+            "NDOW describes year-round striped bass fishing and a more productive May–December period. Check current local rules and access."
+          ],
+          [
+            "Is Willow Beach on Lake Mead?",
+            "Do not use it as a Lake Mead launch. The park’s fishing guide covers both Lake Mead and Lake Mohave, with separate locations."
+          ],
+          [
+            "What licence should I check?",
+            "The National Park Service says a valid Nevada or Arizona fishing licence is required for Lake Mead. Use the linked licence panel and current state rules."
+          ],
+          [
+            "What is the alternative to a striper trip?",
+            "NDOW documents largemouth bass and channel catfish. Choose the species and method before arranging the boat or packing tackle."
+          ],
+          [
+            "What can cancel a boat plan?",
+            "Strong wind can make the lake rough. Check the forecast and current launch access; a seasonal fish pattern does not establish safe boating conditions."
+          ]
+        ]
+      },
       "indexAssessment": {
-        "eligible": false,
+        "eligible": true,
         "verifiedSpeciesIds": [
+          "channel-catfish",
+          "largemouth-bass",
           "striped-bass"
         ],
-        "descriptionWords": 0,
+        "descriptionWords": 224,
         "seasonSection": true,
         "canonicalPath": "/north-america/united-states/nevada/lake-mead-nevada-base-lake-and-reservoir-bass/",
-        "reasons": [
-          "Only 1 verified individual target species with source links; at least 2 required",
-          "Water-specific description has 0 words; at least 120 required"
-        ]
+        "reasons": []
       },
       "articleWordCount": 209
     },
@@ -27655,7 +27913,9 @@
       ],
       "climate": "mixed",
       "fish": [
-        "Cutthroat trout"
+        "Cutthroat trout",
+        "Rainbow trout",
+        "Mountain whitefish"
       ],
       "candidateTargets": "Trout candidates",
       "summary": "Try for trout on an accessible stretch of the Weber River. Take a break beside this Utah water and give each cast a little time.",
@@ -27663,12 +27923,22 @@
       "evidenceDepth": "Production brief; local fishery claims not yet verified",
       "catalogOrigin": "north-america-production-import",
       "sourceIds": [
-        "species-03e6a0711d42"
+        "species-03e6a0711d42",
+        "species-a59abedecf29",
+        "species-bcae4aa1d3f4"
       ],
       "evidence": [
         {
           "source": "species-03e6a0711d42",
           "claim": "Cutthroat trout is documented in the linked fishery source. Check its named water or departure area."
+        },
+        {
+          "source": "species-a59abedecf29",
+          "claim": "Rainbow trout is documented in the linked fishery source. Check its named water or departure area."
+        },
+        {
+          "source": "species-a59abedecf29",
+          "claim": "Mountain whitefish is documented in the linked fishery source. Check its named water or departure area."
         }
       ],
       "related": [
@@ -27683,7 +27953,7 @@
         "fieldTested": false,
         "independentExpertReviewed": false
       },
-      "season": "Dates have not been verified for this opportunity. Before choosing travel dates, resolve: Flow releases, runoff, temperature and local presentation windows.",
+      "season": "Check the named reach and current flow rather than using one river-wide season claim. Autumn reports can flag low water and spawning beds. Confirm legal dates and tackle rules in the Utah guidebook before each visit.",
       "seasonWindows": [],
       "sections": [
         {
@@ -27767,7 +28037,7 @@
         "angle": "Weber River: the preparation decision to settle before buying gear — Select an accessible reach and investigate flow changes and private-access boundaries.",
         "searchIntentHypothesis": "Weber River Utah fishing Trout"
       },
-      "indexEligible": false,
+      "indexEligible": true,
       "tripTypeIds": [],
       "tripTypeNames": [],
       "tripStyleIds": [
@@ -27776,7 +28046,9 @@
         "river-fishing"
       ],
       "speciesIds": [
-        "cutthroat-trout"
+        "cutthroat-trout",
+        "rainbow-trout",
+        "mountain-whitefish"
       ],
       "speciesEvidence": [
         {
@@ -27793,11 +28065,43 @@
           "seasonStatus": "unverified",
           "methods": [],
           "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "rainbow-trout",
+          "commonName": "Rainbow trout",
+          "sourceUrls": [
+            "https://wildlife.utah.gov/fishing/records",
+            "https://fishwest.com/pages/fishing-report-weber-river"
+          ],
+          "scopeNotes": [
+            "The linked water-specific source documents this species; no catch or abundance is promised."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "mountain-whitefish",
+          "commonName": "Mountain whitefish",
+          "sourceUrls": [
+            "https://wildlife.utah.gov/fishing/records",
+            "https://fishwest.com/pages/fishing-report-weber-river"
+          ],
+          "scopeNotes": [
+            "The linked water-specific source documents this species; no catch or abundance is promised."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
         }
       ],
       "speciesReview": {
-        "status": "source-linked",
-        "reviewed": "2026-11-10",
+        "status": "reviewed-source",
+        "reviewed": "2026-11-30",
         "seasonStatus": "unverified",
         "methodStatus": "unverified"
       },
@@ -27817,20 +28121,88 @@
         "https://wildlife.utah.gov/?catid=2&id=44&option=com_content&view=article",
         "https://wildlife.utah.gov/rules/r657-13?highlight=WyJ3ZWJlciIsInJpdmVycyIsInJpdmVyIiwicml2ZXIncyJd",
         "https://wildlife.utah.gov/fishing/records",
-        "https://wildlife.utah.gov/waterbirdsurvey/SurveyAreaPages/22OgdenBay.htm"
+        "https://wildlife.utah.gov/waterbirdsurvey/SurveyAreaPages/22OgdenBay.htm",
+        "https://fishwest.com/pages/fishing-report-weber-river"
       ],
-      "indexAssessment": {
-        "eligible": false,
-        "verifiedSpeciesIds": [
-          "cutthroat-trout"
+      "localDescription": {
+        "place": "Weber River",
+        "reviewed": "2026-11-30",
+        "answerFirst": true,
+        "paragraphs": [
+          "The Weber River has documented rainbow trout and mountain whitefish, but access depends on the reach. Utah DWR describes a roughly 40-mile public river corridor from Holiday Park to Echo Reservoir. Stay within its stated riverbed boundary and enter lawfully; that rule does not grant access across posted private land.",
+          "Use the reach as the first planning decision. DWR defines the upper corridor from the Main Fork and Middle Fork confluence at Holiday Park downstream to Echo Reservoir. The permanent vegetation line marks the ordinary high-water boundary. Public access points and landowner permission remain important: the river corridor is not permission to cross a field or use a private driveway.",
+          "DWR’s catch-and-release records document rainbow trout and mountain whitefish in the Weber. Records establish occurrence, not the size of fish you should expect. Fishwest also describes these species and separates its upper and middle river reports. Check the report date and flow for the section you will fish instead of applying one number to the whole river.",
+          "For a seasonal plan, check flow and reach conditions before choosing a fly or a wading route. Fishwest’s autumn advice highlights low-water pressure and brown-trout spawning beds. Avoid those beds and choose another reach when conditions are poor. Carry the current Utah rules, confirm the licence requirement, and save your lawful entry and exit points before you lose mobile service."
         ],
-        "descriptionWords": 0,
+        "sourceUrls": [
+          "https://wildlife.utah.gov/fishing/records",
+          "https://fishwest.com/pages/fishing-report-weber-river",
+          "https://wildlife.utah.gov/weberriver"
+        ],
+        "season": "Check the named reach and current flow rather than using one river-wide season claim. Autumn reports can flag low water and spawning beds. Confirm legal dates and tackle rules in the Utah guidebook before each visit.",
+        "facts": [
+          [
+            "Upper corridor",
+            "Holiday Park confluence to Echo Reservoir, approximately 40 miles."
+          ],
+          [
+            "Boundary",
+            "Riverbed within the ordinary high-water mark, identified by the permanent vegetation line."
+          ],
+          [
+            "Entry and exit",
+            "Use public access or obtain permission across posted private land."
+          ],
+          [
+            "Species proof",
+            "DWR records name rainbow trout and mountain whitefish from the Weber; records are not expected catch sizes."
+          ],
+          [
+            "Reach decision",
+            "Check the report date and section-specific flow; avoid spawning beds and stressed low-water reaches."
+          ]
+        ],
+        "factSources": [
+          2,
+          2,
+          2,
+          0,
+          1
+        ],
+        "faq": [
+          [
+            "Can I walk through private land to reach the Weber?",
+            "The upper-river access ruling does not allow trespass across properly posted private land. Use public access points or obtain landowner permission."
+          ],
+          [
+            "Does the upper corridor cover the whole river?",
+            "No. DWR identifies the Holiday Park confluence to Echo Reservoir segment. Check different reaches separately."
+          ],
+          [
+            "Which two fish have official Weber records?",
+            "Utah DWR lists rainbow trout and mountain whitefish catches from the Weber River. Those exceptional records do not predict your catch."
+          ],
+          [
+            "Should I use one flow report for every reach?",
+            "No. Match the gauge or local report to your intended section. Fishwest separates upper and middle Weber conditions."
+          ],
+          [
+            "What should I check in autumn?",
+            "Check low-water conditions and avoid trout spawning beds. A seasonal report is not a replacement for current Utah fishing regulations."
+          ]
+        ]
+      },
+      "indexAssessment": {
+        "eligible": true,
+        "verifiedSpeciesIds": [
+          "cutthroat-trout",
+          "mountain-whitefish",
+          "rainbow-trout"
+        ],
+        "descriptionWords": 227,
         "seasonSection": true,
         "canonicalPath": "/north-america/united-states/utah/weber-river-river-trout-and-grayling/",
-        "reasons": [
-          "Only 1 verified individual target species with source links; at least 2 required",
-          "Water-specific description has 0 words; at least 120 required"
-        ]
+        "reasons": []
       },
       "articleWordCount": 214
     },

@@ -2159,6 +2159,14 @@
       "label": "Fishery source for California Delta",
       "url": "https://wildlife.ca.gov/News/Archive/ArticlePage/12/cid/106?category=fisheries"
     },
+    "world-species-c71a0b1012db": {
+      "label": "Fishery source for Lake Shasta",
+      "url": "https://www.fs.usda.gov/media/134500"
+    },
+    "world-species-6a0970b7663d": {
+      "label": "Fishery source for Lake Shasta",
+      "url": "https://www.recreation.gov/camping/gateways/43"
+    },
     "world-species-5761920f51ad": {
       "label": "Fishery source for Clear Lake",
       "url": "https://wildlife.ca.gov/Science-Institute/Featured-Scientist/ArticlePage/9"
@@ -2182,6 +2190,14 @@
     "world-species-49a34b3c6f98": {
       "label": "Fishery source for Lake Mead / Nevada base",
       "url": "https://www.ndow.org/blog/fishing-report-09-01-2026/"
+    },
+    "world-species-f6e5dcae5556": {
+      "label": "Fishery source for Lake Mead / Nevada base",
+      "url": "https://www.ndow.org/waters/lake-mead/"
+    },
+    "world-species-892abeb0db90": {
+      "label": "Fishery source for Lake Mead / Nevada base",
+      "url": "https://www.nps.gov/lake/planyourvisit/fishing.htm"
     },
     "world-species-ae5cc5aee254": {
       "label": "Fishery source for Wildhorse Reservoir",
@@ -2366,6 +2382,14 @@
     "world-species-03e6a0711d42": {
       "label": "Fishery source for Weber River",
       "url": "https://wildlife.utah.gov/blog/2024/09/03/the-not-so-simple-definition-of-species"
+    },
+    "world-species-a59abedecf29": {
+      "label": "Fishery source for Weber River",
+      "url": "https://wildlife.utah.gov/fishing/records"
+    },
+    "world-species-bcae4aa1d3f4": {
+      "label": "Fishery source for Weber River",
+      "url": "https://fishwest.com/pages/fishing-report-weber-river"
     },
     "world-species-bdb6c009fcfb": {
       "label": "Fishery source for Strawberry Reservoir",
@@ -11220,7 +11244,11 @@
       "id": "na-us-ca-008",
       "name": "Lake Shasta Bass Fishing in California",
       "region": "United States",
-      "species": [],
+      "species": [
+        "Largemouth bass",
+        "Rainbow trout",
+        "Spotted bass"
+      ],
       "styles": [
         "bank",
         "guidedboat"
@@ -11230,7 +11258,7 @@
       "tripProfile": "na-us-ca-008",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/california/lake-shasta-lake-and-reservoir-bass/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, resolve: Water level, vegetation, temperature and seasonal habitat.",
+      "seasonNote": "Early spring: consider bank trout fishing. Summer: Recreation.gov describes trout trolling at 30–70 feet. The Forest Service describes bass fishing throughout the year. Check current access and California rules for your date.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -11238,9 +11266,9 @@
         "bank-wading"
       ],
       "operator": {
-        "name": "Open research and trip questions",
-        "type": "Research pending",
-        "url": "/production/north-america/",
+        "name": "Fishery source for Lake Shasta",
+        "type": "Research source",
+        "url": "https://www.fs.usda.gov/media/134500",
         "note": "A research resource, not a booked trip or Atlas operator partnership. Confirm all inclusions and availability independently."
       },
       "coordinates": [
@@ -11249,11 +11277,64 @@
       ],
       "locationPrecision": "region",
       "locationSource": "https://www.openstreetmap.org/relation/11162256",
-      "speciesIds": [],
-      "speciesEvidence": [],
+      "speciesIds": [
+        "largemouth-bass",
+        "rainbow-trout",
+        "spotted-bass"
+      ],
+      "speciesEvidence": [
+        {
+          "speciesId": "largemouth-bass",
+          "commonName": "Largemouth bass",
+          "sourceUrls": [
+            "https://www.fs.usda.gov/media/134500",
+            "https://www.recreation.gov/camping/gateways/43"
+          ],
+          "scopeNotes": [
+            "The linked water-specific source documents this species; no catch or abundance is promised."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "rainbow-trout",
+          "commonName": "Rainbow trout",
+          "sourceUrls": [
+            "https://www.fs.usda.gov/media/134500",
+            "https://www.recreation.gov/camping/gateways/43"
+          ],
+          "scopeNotes": [
+            "The linked water-specific source documents this species; no catch or abundance is promised."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "spotted-bass",
+          "commonName": "Spotted bass",
+          "sourceUrls": [
+            "https://www.fs.usda.gov/media/134500",
+            "https://www.recreation.gov/camping/gateways/43"
+          ],
+          "scopeNotes": [
+            "The linked water-specific source documents this species; no catch or abundance is promised."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        }
+      ],
       "speciesReview": {
-        "status": "unverified",
-        "reviewed": "2026-11-10",
+        "status": "reviewed-source",
+        "reviewed": "2026-11-30",
         "seasonStatus": "unverified",
         "methodStatus": "unverified"
       },
@@ -11282,7 +11363,9 @@
         "https://filelib.wildlife.ca.gov/Public/OSPR/WebMapping/GRP/UpperSacRiverGRP/SAC-190.pdf",
         "https://wildlife.ca.gov/Fishing/Hatcheries/Darrah-Springs/Species-Raised",
         "https://wildlife.ca.gov/Conservation/SSC/Fishes",
-        "https://wildlife.ca.gov/Fishing/Inland/Sacramento-Perch"
+        "https://wildlife.ca.gov/Fishing/Inland/Sacramento-Perch",
+        "https://www.fs.usda.gov/media/134500",
+        "https://www.recreation.gov/camping/gateways/43"
       ]
     },
     {
@@ -11961,7 +12044,9 @@
       "name": "Lake Mead Bass Fishing from the Nevada Side",
       "region": "United States",
       "species": [
-        "Striped bass"
+        "Striped bass",
+        "Channel catfish",
+        "Largemouth bass"
       ],
       "styles": [
         "bank",
@@ -11972,7 +12057,7 @@
       "tripProfile": "na-us-nv-002",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/nevada/lake-mead-nevada-base-lake-and-reservoir-bass/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, resolve: Water level, vegetation, temperature and seasonal habitat.",
+      "seasonNote": "Striped bass occur in the year-round fishery; NDOW lists May–December as more productive. It lists May–September for largemouth bass and April–September for channel catfish. These are fishing patterns, not permission to ignore current closures or limits.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -11992,17 +12077,53 @@
       "locationPrecision": "place-area",
       "locationSource": "https://www.openstreetmap.org/relation/1275469",
       "speciesIds": [
-        "striped-bass"
+        "striped-bass",
+        "channel-catfish",
+        "largemouth-bass"
       ],
       "speciesEvidence": [
         {
           "speciesId": "striped-bass",
           "commonName": "Striped bass",
           "sourceUrls": [
-            "https://www.ndow.org/blog/fishing-report-09-01-2026/"
+            "https://www.ndow.org/blog/fishing-report-09-01-2026/",
+            "https://www.ndow.org/waters/lake-mead/",
+            "https://www.nps.gov/lake/planyourvisit/fishing.htm"
           ],
           "scopeNotes": [
-            "The source documents striped bass in the Lake Mead / Nevada base fishery. Check the source for the exact reach or departure area."
+            "The linked water-specific source documents this species; no catch or abundance is promised."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "channel-catfish",
+          "commonName": "Channel catfish",
+          "sourceUrls": [
+            "https://www.ndow.org/waters/lake-mead/",
+            "https://www.nps.gov/lake/planyourvisit/fishing.htm"
+          ],
+          "scopeNotes": [
+            "The linked water-specific source documents this species; no catch or abundance is promised."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "largemouth-bass",
+          "commonName": "Largemouth bass",
+          "sourceUrls": [
+            "https://www.ndow.org/waters/lake-mead/",
+            "https://www.nps.gov/lake/planyourvisit/fishing.htm"
+          ],
+          "scopeNotes": [
+            "The linked water-specific source documents this species; no catch or abundance is promised."
           ],
           "status": "reviewed-source",
           "seasons": [],
@@ -12012,8 +12133,8 @@
         }
       ],
       "speciesReview": {
-        "status": "source-linked",
-        "reviewed": "2026-11-10",
+        "status": "reviewed-source",
+        "reviewed": "2026-11-30",
         "seasonStatus": "unverified",
         "methodStatus": "unverified"
       },
@@ -12033,7 +12154,8 @@
         "https://www.ndow.org/waters/lake-mohave/",
         "https://www.ndow.org/species/razorback-sucker/",
         "https://www.ndow.org/species/bonytail-chub/",
-        "https://www.ndow.org/get-outside/fishing-stocking-reports/database/"
+        "https://www.ndow.org/get-outside/fishing-stocking-reports/database/",
+        "https://www.nps.gov/lake/planyourvisit/fishing.htm"
       ]
     },
     {
@@ -16876,7 +16998,9 @@
       "name": "Weber River",
       "region": "United States",
       "species": [
-        "Cutthroat trout"
+        "Cutthroat trout",
+        "Rainbow trout",
+        "Mountain whitefish"
       ],
       "styles": [
         "bank",
@@ -16887,7 +17011,7 @@
       "tripProfile": "na-us-ut-003",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/utah/weber-river-river-trout-and-grayling/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, resolve: Flow releases, runoff, temperature and local presentation windows.",
+      "seasonNote": "Check the named reach and current flow rather than using one river-wide season claim. Autumn reports can flag low water and spawning beds. Confirm legal dates and tackle rules in the Utah guidebook before each visit.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -16908,7 +17032,9 @@
       "locationPrecision": "place-area",
       "locationSource": "https://www.openstreetmap.org/relation/11122688",
       "speciesIds": [
-        "cutthroat-trout"
+        "cutthroat-trout",
+        "rainbow-trout",
+        "mountain-whitefish"
       ],
       "speciesEvidence": [
         {
@@ -16925,11 +17051,43 @@
           "seasonStatus": "unverified",
           "methods": [],
           "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "rainbow-trout",
+          "commonName": "Rainbow trout",
+          "sourceUrls": [
+            "https://wildlife.utah.gov/fishing/records",
+            "https://fishwest.com/pages/fishing-report-weber-river"
+          ],
+          "scopeNotes": [
+            "The linked water-specific source documents this species; no catch or abundance is promised."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "mountain-whitefish",
+          "commonName": "Mountain whitefish",
+          "sourceUrls": [
+            "https://wildlife.utah.gov/fishing/records",
+            "https://fishwest.com/pages/fishing-report-weber-river"
+          ],
+          "scopeNotes": [
+            "The linked water-specific source documents this species; no catch or abundance is promised."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
         }
       ],
       "speciesReview": {
-        "status": "source-linked",
-        "reviewed": "2026-11-10",
+        "status": "reviewed-source",
+        "reviewed": "2026-11-30",
         "seasonStatus": "unverified",
         "methodStatus": "unverified"
       },
@@ -16949,7 +17107,8 @@
         "https://wildlife.utah.gov/?catid=2&id=44&option=com_content&view=article",
         "https://wildlife.utah.gov/rules/r657-13?highlight=WyJ3ZWJlciIsInJpdmVycyIsInJpdmVyIiwicml2ZXIncyJd",
         "https://wildlife.utah.gov/fishing/records",
-        "https://wildlife.utah.gov/waterbirdsurvey/SurveyAreaPages/22OgdenBay.htm"
+        "https://wildlife.utah.gov/waterbirdsurvey/SurveyAreaPages/22OgdenBay.htm",
+        "https://fishwest.com/pages/fishing-report-weber-river"
       ]
     },
     {
@@ -137552,7 +137711,11 @@
         "subregion": "Pacific & Desert Southwest",
         "canonicalPath": "/north-america/united-states/california/lake-shasta-lake-and-reservoir-bass/",
         "contentTier": "preparation-brief",
-        "fish": [],
+        "fish": [
+          "Largemouth bass",
+          "Rainbow trout",
+          "Spotted bass"
+        ],
         "candidateTargets": "Spotted bass",
         "tripTypeIds": [],
         "tripTypeNames": [],
@@ -137764,7 +137927,9 @@
         "canonicalPath": "/north-america/united-states/nevada/lake-mead-nevada-base-lake-and-reservoir-bass/",
         "contentTier": "preparation-brief",
         "fish": [
-          "Striped bass"
+          "Striped bass",
+          "Channel catfish",
+          "Largemouth bass"
         ],
         "candidateTargets": "Striped bass",
         "tripTypeIds": [],
@@ -138911,7 +139076,9 @@
         "canonicalPath": "/north-america/united-states/utah/weber-river-river-trout-and-grayling/",
         "contentTier": "preparation-brief",
         "fish": [
-          "Cutthroat trout"
+          "Cutthroat trout",
+          "Rainbow trout",
+          "Mountain whitefish"
         ],
         "candidateTargets": "Trout candidates",
         "tripTypeIds": [],

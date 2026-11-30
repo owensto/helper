@@ -261,6 +261,19 @@ install_site_search(pages, ROOT, add)
 from trip_chat import install as install_trip_chat
 install_trip_chat(pages, ROOT, TRIPS, DATA, HABITATS, ARTICLES)
 
+# Duplicate broad-name species pages move to the one matching species page (one URL for one search).
+from species_glossary import MERGED_SPECIES
+_merged = {'/species/'+g+'/': '/species/'+s+'/' for g, s in MERGED_SPECIES.items()}
+for old, new in _merged.items():
+    assert new in pages and not pages[new].get('redirectTo'), new
+    pages[old] = dict(pages[new], title='Continue to Castward', desc='This page has moved to its species guide.', body=bread('Continue')+intro('MOVED','Continue to the current guide.','The species guide holds the names, waters and rules for this fish.')+'<section class="section"><div class="wrap"><a class="btn" href="'+E(new,quote=True)+'">Open current page ↗</a></div></section>', kind='redirect', noindex=True, redirectTo=new)
+for path, p in pages.items():
+    if p.get('redirectTo'): continue
+    for old, new in _merged.items(): p['body'] = p['body'].replace('href="'+old+'"', 'href="'+new+'"')
+_rules = dict(line.split()[:2] for line in (DIST/'_redirects').read_text().splitlines() if line.strip())
+_rules.update(_merged)
+(DIST/'_redirects').write_text(''.join(f'{old} {new} 301\n' for old, new in sorted(_rules.items())))
+
 for path,p in pages.items():
     p['body']=p['body'].replace('/assets/ice-packing.js"', '/assets/ice-packing.js?v='+ASSET_VERSIONS['ice-packing.js']+'"')
     p['body']=p['body'].replace('/assets/trip-types.js\"', '/assets/trip-types.js?v='+ASSET_VERSIONS['trip-types.js']+'\"')
