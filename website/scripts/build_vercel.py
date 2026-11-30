@@ -37,12 +37,32 @@ def redirect_rules(path):
         result.append({"source": source, "destination": destination, "permanent": True})
     return result
 
+def version_assets(dist):
+    """Give every local CSS and JS link a content hash, so a release never pairs new HTML with cached old files."""
+    import hashlib
+    digests = {}
+    def digest(path):
+        if path not in digests:
+            file = dist / path.lstrip("/")
+            digests[path] = hashlib.sha256(file.read_bytes()).hexdigest()[:12] if file.is_file() else ""
+        return digests[path]
+    pattern = re.compile(r'((?:href|src)=")(/assets/[^"?#]+\.(?:css|js))(?:\?v=[^"#]*)?(")')
+    def stamp(match):
+        value = digest(match.group(2))
+        return match.group(1) + match.group(2) + ("?v=" + value if value else "") + match.group(3)
+    for page in dist.rglob("*.html"):
+        text = page.read_text()
+        result = pattern.sub(stamp, text)
+        if result != text:
+            page.write_text(result)
+
 def main():
     env = os.environ.copy()
     origin = production_origin(env)
     env.update(SITE_URL=origin, ATLAS_HOSTING="vercel", ATLAS_FORMS_ENABLED="false")
     subprocess.run([sys.executable, "scripts/compile_release.py"], cwd=ROOT, env=env, check=True)
     subprocess.run([sys.executable, "scripts/build.py"], cwd=ROOT, env=env, check=True)
+    version_assets(ROOT / "dist")
     rules = redirect_rules(ROOT / "dist/_redirects")
     config_path = ROOT / "vercel.json"
     config = json.loads(config_path.read_text())
