@@ -191971,12 +191971,6 @@
       "methodStatus": "unverified",
       "regulationNotes": [
         {
-          "region": "Northern Territory",
-          "agency": "Northern Territory Government",
-          "url": "https://nt.gov.au/marine/recreational-fishing",
-          "note": "Check the rules for the exact water, date, licence and fish identification. This link does not establish an open season."
-        },
-        {
           "region": "New South Wales",
           "agency": "NSW fisheries",
           "url": "https://www.dpi.nsw.gov.au/fishing/recreational/fishing-rules-and-regs",
@@ -191995,13 +191989,148 @@
           "note": "Check the rules for the exact water, date, licence and fish identification. This link does not establish an open season."
         },
         {
-          "region": "United States marine waters",
-          "agency": "NOAA Fisheries",
-          "url": "https://www.fisheries.noaa.gov/topic/resources-fishing",
-          "note": "Check the rules for the exact water, date, licence and fish identification. This link does not establish an open season."
+          "region": "England and Wales",
+          "agency": "Environment Agency / GOV.UK",
+          "url": "https://www.gov.uk/fishing-licences",
+          "note": "Check the appropriate rod licence, local byelaws and fishery-owner permission for the named water."
         }
       ],
-      "referenceRole": "game fish"
+      "referenceRole": "game fish",
+      "searchAnswer": {
+        "title": "Sea trout vs brown trout and spotted seatrout",
+        "description": "Sea trout are sea-run brown trout, Salmo trutta. US spotted seatrout are a different fish. Compare names, habitat and licence checks before your trip.",
+        "answer": "Sea trout are brown trout (Salmo trutta) that feed at sea and return to freshwater to spawn. On the US Gulf and Atlantic coasts, “sea trout” often means spotted seatrout (Cynoscion nebulosus), a drum-family fish; check the scientific name before you choose a trip or apply fishing rules.",
+        "updated": "2026-12-01",
+        "question": "Which sea trout does your trip target?",
+        "facts": [
+          [
+            "Sea-run brown trout",
+            "Salmo trutta. River-born trout that feed at sea and return to rivers; the European sea-trout meaning."
+          ],
+          [
+            "Resident brown trout",
+            "Also Salmo trutta. The freshwater form of the same species, not a separate US saltwater fish."
+          ],
+          [
+            "US spotted seatrout",
+            "Cynoscion nebulosus. A drum-family fish also called speckled trout, found in coastal bays and estuaries."
+          ],
+          [
+            "Size comparison limit",
+            "Wild Trout Trust describes sea-trout smolts at 5–7 in (about 13–18 cm). These are young migrants, not adult catch sizes."
+          ],
+          [
+            "Spotted seatrout size",
+            "TPWD lists average male length 19 in (48 cm), female length 25 in (63 cm). These are species figures, not legal size limits."
+          ],
+          [
+            "England or Wales trip",
+            "Check the rod licence and obtain permission from the land or fishery owner. Other UK areas have different rules."
+          ],
+          [
+            "US coastal trip",
+            "Find the state rule for spotted seatrout and the exact fishing area. Do not use a European sea-trout licence page."
+          ]
+        ],
+        "factSources": [
+          "https://www.fisheriesireland.ie/fish-species/sea-trout-salmo-trutta-trutta",
+          "https://www.wildtrout.org/content/sea-trout",
+          "https://tpwd.texas.gov/huntwild/wild/species/strout/",
+          "https://www.wildtrout.org/content/sea-trout",
+          "https://tpwd.texas.gov/huntwild/wild/species/strout/",
+          "https://www.gov.uk/fishing-licences",
+          "https://asmfc.org/species/spotted-seatrout/"
+        ],
+        "sections": [
+          {
+            "question": "What is the difference between sea trout and regular trout?",
+            "answer": "Sea trout and resident brown trout are forms of the same species. Inland Fisheries Ireland describes young fish that share river habitat and can interbreed. Some later migrate to sea, turn silver and return to their natal river. A juvenile’s colour alone cannot establish which life it will follow.",
+            "source": "https://www.fisheriesireland.ie/fish-species/sea-trout-salmo-trutta-trutta"
+          },
+          {
+            "question": "Are sea trout the same as salmon?",
+            "answer": "No. Sea trout are Salmo trutta; Atlantic salmon are Salmo salar. They can share rivers and a sea-feeding life, but similar shape and silver colour do not make them the same fish. Confirm identification before using a salmon catch rule for a trout.",
+            "source": "https://www.fisheriesireland.ie/fish-species/sea-trout-salmo-trutta-trutta"
+          },
+          {
+            "question": "What is another name for sea trout?",
+            "answer": "Wild Trout Trust lists sewin in Wales and white trout in Ireland. Small returning fish have names such as finnock, peal, herling and whitling. Keep the place beside the name in your notes: “speckled trout” on a Texas coast trip points to a different species.",
+            "source": "https://www.wildtrout.org/content/sea-trout"
+          },
+          {
+            "question": "Where do spotted seatrout live?",
+            "answer": "Texas Parks and Wildlife describes shallow bays and estuaries with oyster beds or seagrass. Fish use deeper bay water and the Gulf as temperatures fall. This is a coastal habitat choice, unlike a sea-run brown trout trip on a spawning river. The local forecast and state rules still decide access.",
+            "source": "https://tpwd.texas.gov/huntwild/wild/species/strout/"
+          },
+          {
+            "question": "When do sea trout return to rivers?",
+            "answer": "The Wild Trout Trust describes many returns during June–October, though fish can enter rivers earlier. This is a biological pattern, not an open season. Pick the named river first, then check its dates and permissions. Do not turn a migration range into a promise of fish for your holiday.",
+            "source": "https://www.wildtrout.org/content/sea-trout"
+          },
+          {
+            "question": "Are sea trout good to eat?",
+            "answer": "First resolve the name. TPWD’s spotted-seatrout leaflet describes that US fish as a valued food fish. That does not establish permission to keep a sea-run brown trout. Check the species, local harvest rule and consumption advice before planning a meal around your catch.",
+            "source": "https://tpwd.texas.gov/publications/pwdpubs/media/pwd_br_v3400_044_seatrout.pdf"
+          },
+          {
+            "question": "What should I check before booking a sea-trout trip?",
+            "answer": "Write down the scientific name, water, access point and travel dates. For England and Wales, a rod licence does not replace the landowner’s or fishery owner’s permission. Ask which permission covers your chosen beat and confirm the current local byelaws before you pay for travel.",
+            "source": "https://www.gov.uk/fishing-licences"
+          }
+        ],
+        "faq": [
+          [
+            "Does “anadromous” mean a saltwater-only fish?",
+            "No. It describes migration from freshwater to sea and back to freshwater to reproduce."
+          ],
+          [
+            "Can I identify a young sea trout by its silver colour?",
+            "Do not rely on colour alone. Young sea trout and resident brown trout can be indistinguishable before migration."
+          ],
+          [
+            "Is spotted seatrout a true trout?",
+            "No. Cynoscion nebulosus belongs to the drum family, Sciaenidae."
+          ],
+          [
+            "Can a rod licence replace permission for a river beat?",
+            "No. GOV.UK requires permission from the land or fishery owner as well as the appropriate rod licence."
+          ],
+          [
+            "Are the table’s lengths legal minimum sizes?",
+            "No. Biological size figures and statutory size limits are different. Check the current rule for your destination."
+          ],
+          [
+            "Does a sea-trout season apply across the UK?",
+            "No. GOV.UK distinguishes England and Wales from the rules in the rest of Scotland and Northern Ireland."
+          ]
+        ],
+        "sources": [
+          [
+            "Inland Fisheries Ireland: sea trout lifecycle",
+            "https://www.fisheriesireland.ie/fish-species/sea-trout-salmo-trutta-trutta"
+          ],
+          [
+            "Wild Trout Trust: sea trout, local names and migration",
+            "https://www.wildtrout.org/content/sea-trout"
+          ],
+          [
+            "Texas Parks and Wildlife: spotted seatrout identification",
+            "https://tpwd.texas.gov/huntwild/wild/species/strout/"
+          ],
+          [
+            "GOV.UK: licences and owner permission",
+            "https://www.gov.uk/fishing-licences"
+          ],
+          [
+            "ASMFC: spotted seatrout management",
+            "https://asmfc.org/species/spotted-seatrout/"
+          ],
+          [
+            "TPWD: spotted seatrout leaflet",
+            "https://tpwd.texas.gov/publications/pwdpubs/media/pwd_br_v3400_044_seatrout.pdf"
+          ]
+        ]
+      }
     },
     {
       "id": "sea-trout-group",

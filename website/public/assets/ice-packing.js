@@ -7,7 +7,7 @@
     overnight.hidden = format.value === 'day';
     const choices = [...root.querySelectorAll('fieldset:not([hidden]) select')];
     const count = value => choices.filter(x => x.value === value).length;
-    root.querySelector('#packing-progress').textContent = `${count('pack')} to pack · ${count('supplied')} confirmed by operator · ${count('skip')} not needed · ${count('ask')} still to decide. This is a packing plan, not a safety or access check.`;
+    root.querySelector('#packing-progress').textContent = `${count('pack')} to pack · ${count('supplied')} confirmed by operator · ${count('skip')} not needed · ${count('ask')} still to decide. Check access and safety with your operator.`;
   }
   // Choices are kept in this browser for this page until the visitor resets them.
   const KEY = 'castward.packing:' + location.pathname, selects = () => [...root.querySelectorAll('fieldset select')];
@@ -39,7 +39,7 @@
     try { window.print(); } catch (error) { finishPrint(); throw error; }
   });
   root.querySelector('#packing-reset').addEventListener('click', () => {
-    root.querySelectorAll('fieldset select').forEach(x => { x.value = 'ask'; });
+    root.querySelectorAll('fieldset select').forEach(x => { x.value = x.dataset.default || 'ask'; });
     try { localStorage.removeItem(KEY); } catch {}
     update();
   });

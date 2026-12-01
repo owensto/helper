@@ -143,8 +143,14 @@ def install(pages, root, add, trips, data):
         if s['id'] == 'giant-trevally-group':
             body += '<p class="wrap">For GT or ulua aukea, see ' + link('/species/giant-trevally/', 'giant trevally names, size and trip planning') + '.</p>'
         answer = s.get('searchAnswer')
+        if not answer and s['id'] in ('sea-trout-group', 'spotted-seatrout', 'silver-seatrout'):
+            body += '<p class="wrap">Compare ' + link('/species/sea-trout/', 'sea-run brown trout and US seatrout') + ' before you use a local fishing name.</p>'
         if answer:
             body = heading('Species / ' + s['name'], answer['title'], answer['answer'])
+            if s['id'] in ('sea-trout-group', 'spotted-seatrout', 'silver-seatrout'):
+                body += '<p class="wrap">Compare ' + link('/species/sea-trout/', 'sea-run brown trout and US seatrout') + ' before you use a local fishing name.</p>'
+            if s['id'] == 'sea-trout':
+                body += '<p class="wrap">For a US coastal trip, compare ' + link('/species/spotted-seatrout/', 'spotted seatrout') + ' and ' + link('/species/silver-seatrout/', 'silver seatrout') + '. For a river trip, check ' + link('/fishing-licenses/gb-england-and-wales/', 'England and Wales licences') + '.</p>'
             if s['id'] == 'giant-trevally':
                 body += '<p class="wrap">Check ' + link('/fishing-licenses/us-hawaii/', 'Hawaii fishing licences') + ', compare ' + link('/species/giant-trevally-group/', 'trevally name records') + ', then explore ' + link('/environments/reef-bottom/', 'reef and bottom trips') + '.</p>'
             if s['id'] == 'barramundi':
@@ -159,11 +165,16 @@ def install(pages, root, add, trips, data):
                 body += '<p class="wrap">Compare ' + ', '.join(link(species_url(sid), sb[sid]['name']) for sid in ('blue-marlin', 'black-marlin', 'striped-marlin', 'atlantic-white-marlin')) + ' before you choose a trip.</p>'
             body += '<div class="wrap field-reference"><p class="small">Updated ' + E(answer['updated']) + ' · ' + link('/about/', 'Castward') + '</p>'
             body += '<section><h2>' + E(answer['question']) + '</h2><div class="field-table-scroll" role="region" tabindex="0" aria-label="Species key facts"><table><thead><tr><th scope="col">Key fact</th><th scope="col">Detail</th></tr></thead><tbody>'
-            body += ''.join('<tr><th scope="row">' + E(k) + '</th><td>' + E(v) + '</td></tr>' for k, v in answer['facts']) + '</tbody></table></div></section>'
+            for i, (k, v) in enumerate(answer['facts']):
+                cite = ''
+                if answer.get('factSources'):
+                    cite = ' <span class="small">' + link(answer['factSources'][i], 'Source') + ' · checked ' + E(answer['updated']) + '</span>'
+                body += '<tr><th scope="row">' + E(k) + '</th><td>' + E(v) + cite + '</td></tr>'
+            body += '</tbody></table></div></section>'
             for section in answer.get('sections', []):
                 body += '<section><h2>' + E(section['question']) + '</h2><p>' + E(section['answer']) + ' <span class="small">(' + link(section['source'], 'Source') + ')</span></p></section>'
             body += '<section><h2>What should you know about ' + E(s['name'].lower()) + '?</h2>' + ''.join('<details><summary>' + E(q) + '</summary><p>' + E(a) + '</p></details>' for q, a in answer['faq']) + '</section>'
-            body += '<details><summary>Sources (' + str(len(answer['sources'])) + ')</summary><ul>' + ''.join('<li>' + link(u, label) + '</li>' for label, u in answer['sources']) + '</ul><p class="small">Checked November 2026</p></details></div>'
+            body += '<details><summary>Sources (' + str(len(answer['sources'])) + ')</summary><ul>' + ''.join('<li>' + link(u, label) + '</li>' for label, u in answer['sources']) + '</ul><p class="small">Checked ' + E(answer['updated']) + '</p></details></div>'
             schema = {'@context': 'https://schema.org', '@graph': [
                 {'@type': 'Article', 'headline': answer['title'], 'url': 'https://castward.app' + species_url(s['id']), 'mainEntityOfPage': 'https://castward.app' + species_url(s['id']), 'dateModified': answer['updated'], 'author': {'@type': 'Organization', 'name': 'Castward', 'url': 'https://castward.app/about/'}, 'citation': [u for _, u in answer['sources']]},
                 {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in answer['faq']]}
@@ -259,6 +270,8 @@ def install(pages, root, add, trips, data):
             body += '<p>These are fishing patterns from the linked sources. Check the agency for current legal seasons and closures.</p>'
         body += '</section><section id="regulations"><h2>Which rules apply to your water?</h2><p>Check the <a href="/fishing-licenses/">licence and local fishing rules</a> for your destination before you fish.</p><ul class="field-trip-links">'
         for r in s['regulationNotes']:
+            if s['id'] == 'copper-shark' and r['region'] in ('Northern Territory', 'New Zealand'):
+                continue
             # Marine rules cannot establish regulations for freshwater-only fish.
             if s.get('waterTypes') == ['Freshwater'] and r['region'] == 'United States marine waters':
                 continue

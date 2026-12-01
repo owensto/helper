@@ -2499,6 +2499,10 @@
       "label": "Fishery source for Lower Mountain Fork River",
       "url": "https://www.wildlifedepartment.com/hunting/wma/southeast/broken-bow-wma"
     },
+    "world-species-1976d42d2253": {
+      "label": "Fishery source for Grand Lake O' the Cherokees",
+      "url": "https://www.wildlifedepartment.com/sites/default/files/2024-07/SURVEY%20REPORT%20Grand%20Lake%202022_2023.pdf"
+    },
     "world-species-d4ab6b999e80": {
       "label": "Fishery source for Grand Lake O' the Cherokees",
       "url": "https://www.wildlifedepartment.com/outdoor-news/lt-gov-launches-oklahoma-fishing-trail"
@@ -2815,9 +2819,9 @@
       "label": "Fishery source for Moosehead Lake",
       "url": "https://www.maine.gov/moca/sites/maine.gov.moca/files/2026-03/MPAP_Greenville_2025.pdf"
     },
-    "world-species-8b5a711cdd90": {
+    "world-species-b044b8625cd7": {
       "label": "Fishery source for Moosehead Lake",
-      "url": "https://www.maine.gov/ifw/news-events/report.html"
+      "url": "https://www11.maine.gov/ifw/fishing-boating/fishing/maine-fishing-guide/regions/moosehead-region.html"
     },
     "world-species-ab677f443148": {
       "label": "Fishery source for Kennebec River / upper reach",
@@ -2838,6 +2842,10 @@
     "world-species-1e030bffa4ce": {
       "label": "Fishery source for Belgrade Lakes",
       "url": "https://www11.maine.gov/ifw/docs/lake-survey-maps/somerset/east_pond.pdf"
+    },
+    "world-species-8b5a711cdd90": {
+      "label": "Fishery source for Moosehead Lake / guided winter outing",
+      "url": "https://www.maine.gov/ifw/news-events/report.html"
     },
     "world-species-515211de2d1e": {
       "label": "Fishery source for Lake Winnipesaukee",
@@ -19284,7 +19292,9 @@
       "species": [
         "Largemouth bass",
         "Crappie",
-        "Catfish"
+        "Catfish",
+        "Spotted bass",
+        "White crappie"
       ],
       "styles": [
         "bank",
@@ -19295,7 +19305,7 @@
       "tripProfile": "na-us-ok-003",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/oklahoma/grand-lake-o-the-cherokees-lake-and-reservoir-bass/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Water level, vegetation, temperature and seasonal habitat.",
+      "seasonNote": "Use ODWC’s dated Grand Lake report to check water temperature and conditions for your travel week. The 2022–23 survey confirms the fishery, not a best month or a current catch forecast. Check the separate Pensacola Dam restrictions if you plan a tailwater trip.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -19305,7 +19315,7 @@
       "operator": {
         "name": "Fishery source for Grand Lake O' the Cherokees",
         "type": "Research source",
-        "url": "https://www.wildlifedepartment.com/outdoor-news/lt-gov-launches-oklahoma-fishing-trail",
+        "url": "https://www.wildlifedepartment.com/sites/default/files/2024-07/SURVEY%20REPORT%20Grand%20Lake%202022_2023.pdf",
         "note": "A research resource, not a booked trip or Atlas operator partnership. Confirm all inclusions and availability independently."
       },
       "coordinates": [
@@ -19317,17 +19327,19 @@
       "speciesIds": [
         "largemouth-bass",
         "crappie",
-        "catfish"
+        "catfish",
+        "spotted-bass",
+        "white-crappie"
       ],
       "speciesEvidence": [
         {
           "speciesId": "largemouth-bass",
           "commonName": "Largemouth bass",
           "sourceUrls": [
-            "https://www.wildlifedepartment.com/outdoor-news/lt-gov-launches-oklahoma-fishing-trail"
+            "https://www.wildlifedepartment.com/sites/default/files/2024-07/SURVEY%20REPORT%20Grand%20Lake%202022_2023.pdf"
           ],
           "scopeNotes": [
-            "The source documents largemouth bass in the Grand Lake O' the Cherokees fishery. Check the source for the exact reach or departure area."
+            "The official source names largemouth bass in Grand Lake O' the Cherokees."
           ],
           "status": "reviewed-source",
           "seasons": [],
@@ -19364,11 +19376,41 @@
           "seasonStatus": "unverified",
           "methods": [],
           "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "spotted-bass",
+          "commonName": "Spotted bass",
+          "sourceUrls": [
+            "https://www.wildlifedepartment.com/sites/default/files/2024-07/SURVEY%20REPORT%20Grand%20Lake%202022_2023.pdf"
+          ],
+          "scopeNotes": [
+            "The official source names spotted bass in Grand Lake O' the Cherokees."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "white-crappie",
+          "commonName": "White crappie",
+          "sourceUrls": [
+            "https://www.wildlifedepartment.com/sites/default/files/2024-07/SURVEY%20REPORT%20Grand%20Lake%202022_2023.pdf"
+          ],
+          "scopeNotes": [
+            "The official source names white crappie in Grand Lake O' the Cherokees."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
         }
       ],
       "speciesReview": {
         "status": "source-linked",
-        "reviewed": "2026-11-10",
+        "reviewed": "2026-12-01",
         "seasonStatus": "unverified",
         "methodStatus": "unverified"
       },
@@ -19389,7 +19431,8 @@
         "https://www.wildlifedepartment.com/wildlife/field-guide/fish/neosho-madtom",
         "https://wildlifedepartment.com/outdoorok/ooj/chill-out-winter-wildlife",
         "https://www.wildlifedepartment.com/outdoorok/ooj/tips-making-your-winter-eagle-watching-trips-successful",
-        "https://www.wildlifedepartment.com/magazine/freshwatermussels/files/basic-html/page132.html"
+        "https://www.wildlifedepartment.com/magazine/freshwatermussels/files/basic-html/page132.html",
+        "https://www.wildlifedepartment.com/fishing/wheretofish/northeast/grand-lake"
       ]
     },
     {
@@ -26114,7 +26157,8 @@
       "region": "United States",
       "species": [
         "Salmon",
-        "Lake trout"
+        "Lake trout",
+        "Brook trout"
       ],
       "styles": [
         "bank",
@@ -26125,7 +26169,7 @@
       "tripProfile": "na-us-me-001",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/maine/moosehead-lake-coldwater-lake-fishing/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Water temperature, turnover, depth, access and target-specific timing.",
+      "seasonNote": "Plan the open-water and winter trips separately. Maine’s 2026 lawbook gives different Moosehead rules for each, with extra winter salmon restrictions. Check the current lawbook before booking a later season; neither the legal date nor this guide establishes safe ice.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -26146,7 +26190,8 @@
       "locationSource": "https://www.openstreetmap.org/relation/1625203",
       "speciesIds": [
         "salmon",
-        "lake-trout"
+        "lake-trout",
+        "brook-trout"
       ],
       "speciesEvidence": [
         {
@@ -26168,10 +26213,25 @@
           "speciesId": "lake-trout",
           "commonName": "Lake trout",
           "sourceUrls": [
-            "https://www.maine.gov/ifw/news-events/report.html"
+            "https://www11.maine.gov/ifw/fishing-boating/fishing/maine-fishing-guide/regions/moosehead-region.html"
           ],
           "scopeNotes": [
-            "The source documents lake trout in the Moosehead Lake fishery. Check the source for the exact reach or departure area."
+            "The official source names lake trout in Moosehead Lake."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "brook-trout",
+          "commonName": "Brook trout",
+          "sourceUrls": [
+            "https://www11.maine.gov/ifw/fishing-boating/fishing/maine-fishing-guide/regions/moosehead-region.html"
+          ],
+          "scopeNotes": [
+            "The official source names brook trout in Moosehead Lake."
           ],
           "status": "reviewed-source",
           "seasons": [],
@@ -26182,7 +26242,7 @@
       ],
       "speciesReview": {
         "status": "source-linked",
-        "reviewed": "2026-11-10",
+        "reviewed": "2026-12-01",
         "seasonStatus": "unverified",
         "methodStatus": "unverified"
       },
@@ -26204,7 +26264,8 @@
         "https://www.maine.gov/ifw/news-events/report.html",
         "https://www.maine.gov/ifw/blogs/mdifw-blog/maine-river-trips",
         "https://www.maine.gov/dacf/parks/water_activities/boating/public_boat_launches/boat_sites.shtml",
-        "https://www.maine.gov/ifw/fish-wildlife/fisheries/species-information/cusk.html"
+        "https://www.maine.gov/ifw/fish-wildlife/fisheries/species-information/cusk.html",
+        "https://www1.maine.gov/ifw/docs/25-MDIFW-23-FISHING-LAWBOOK-2026.pdf"
       ]
     },
     {
@@ -26423,7 +26484,8 @@
       "region": "United States",
       "species": [
         "Salmon",
-        "Brook trout"
+        "Brook trout",
+        "Atlantic salmon"
       ],
       "styles": [
         "bank",
@@ -26434,7 +26496,7 @@
       "tripProfile": "na-us-me-004",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/maine/rangeley-lake-coldwater-lake-fishing/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Water temperature, turnover, depth, access and target-specific timing.",
+      "seasonNote": "Plan for open water, not ice fishing: the 2026 Rangeley Lake entry carries the CI closure code. Check the North Zone general dates and Rangeley’s special codes together. The old survey map does not replace the current lawbook.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -26455,7 +26517,8 @@
       "locationSource": "https://www.openstreetmap.org/relation/3882364",
       "speciesIds": [
         "salmon",
-        "brook-trout"
+        "brook-trout",
+        "atlantic-salmon"
       ],
       "speciesEvidence": [
         {
@@ -26480,7 +26543,22 @@
             "https://www.maine.gov/ifw/docs/lake-survey-maps/franklin/rangeley_lake.pdf"
           ],
           "scopeNotes": [
-            "The source documents brook trout in the Rangeley Lake fishery. Check the source for the exact reach or departure area."
+            "The official source names brook trout in Rangeley Lake."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "atlantic-salmon",
+          "commonName": "Landlocked Atlantic salmon",
+          "sourceUrls": [
+            "https://www.maine.gov/ifw/docs/lake-survey-maps/franklin/rangeley_lake.pdf"
+          ],
+          "scopeNotes": [
+            "The official source names landlocked atlantic salmon in Rangeley Lake."
           ],
           "status": "reviewed-source",
           "seasons": [],
@@ -26491,7 +26569,7 @@
       ],
       "speciesReview": {
         "status": "source-linked",
-        "reviewed": "2026-11-10",
+        "reviewed": "2026-12-01",
         "seasonStatus": "unverified",
         "methodStatus": "unverified"
       },
@@ -26513,7 +26591,8 @@
         "https://www.maine.gov/ifw/blogs/mdifw-blog/maine-river-trips",
         "https://www.maine.gov/ifw/fishing-boating/fishing/special-opportunity-waters.html",
         "https://www.maine.gov/ifw/fishing-boating/fishing/fishing-report.html",
-        "https://www1.maine.gov/ifw/fishing-boating/fishing/lake-survey-maps/index.html"
+        "https://www1.maine.gov/ifw/fishing-boating/fishing/lake-survey-maps/index.html",
+        "https://www1.maine.gov/ifw/docs/25-MDIFW-23-FISHING-LAWBOOK-2026.pdf"
       ]
     },
     {
@@ -139561,7 +139640,9 @@
         "fish": [
           "Largemouth bass",
           "Crappie",
-          "Catfish"
+          "Catfish",
+          "Spotted bass",
+          "White crappie"
         ],
         "candidateTargets": "Largemouth bass",
         "tripTypeIds": [],
@@ -140917,7 +140998,8 @@
         "contentTier": "preparation-brief",
         "fish": [
           "Salmon",
-          "Lake trout"
+          "Lake trout",
+          "Brook trout"
         ],
         "candidateTargets": "Brook trout / landlocked salmon candidates",
         "tripTypeIds": [],
@@ -140983,7 +141065,8 @@
         "contentTier": "preparation-brief",
         "fish": [
           "Salmon",
-          "Brook trout"
+          "Brook trout",
+          "Atlantic salmon"
         ],
         "candidateTargets": "Landlocked salmon / brook trout candidates",
         "tripTypeIds": [],
