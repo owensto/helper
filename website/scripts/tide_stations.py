@@ -6,7 +6,7 @@ import re
 from datetime import date, datetime, timedelta
 from html import escape as E
 
-STATES = {'AK': 'Alaska', 'AL': 'Alabama', 'CA': 'California', 'DE': 'Delaware', 'FL': 'Florida', 'GA': 'Georgia', 'HI': 'Hawaii', 'LA': 'Louisiana', 'MA': 'Massachusetts', 'MD': 'Maryland', 'ME': 'Maine', 'MS': 'Mississippi', 'NC': 'North Carolina', 'NH': 'New Hampshire', 'NJ': 'New Jersey', 'NY': 'New York', 'OR': 'Oregon', 'RI': 'Rhode Island', 'SC': 'South Carolina', 'TX': 'Texas', 'WA': 'Washington'}
+STATES = {'AK': 'Alaska', 'AL': 'Alabama', 'CA': 'California', 'CT': 'Connecticut', 'DE': 'Delaware', 'FL': 'Florida', 'GA': 'Georgia', 'HI': 'Hawaii', 'LA': 'Louisiana', 'MA': 'Massachusetts', 'MD': 'Maryland', 'ME': 'Maine', 'MS': 'Mississippi', 'NC': 'North Carolina', 'NH': 'New Hampshire', 'NJ': 'New Jersey', 'NY': 'New York', 'OR': 'Oregon', 'PA': 'Pennsylvania', 'RI': 'Rhode Island', 'SC': 'South Carolina', 'TX': 'Texas', 'VA': 'Virginia', 'WA': 'Washington'}
 DATUM_URL = 'https://tidesandcurrents.noaa.gov/datum_options.html'
 SPRING_URL = 'https://oceanservice.noaa.gov/facts/springtide.html'
 DAYS = 45
@@ -224,7 +224,7 @@ def install(pages, root, add, trips):
     for s in stations:
         groups.setdefault(s['stateName'], []).append(s)
     hub = ('<div class="tide-page" data-tide-hub><section class="tide-hero"><div class="wrap"><span class="eyebrow">CASTWARD / TIDE CHARTS</span><h1>Tide charts for fishing places</h1>'
-           '<p class="tide-lead">Castward has a tide chart for ' + str(len(stations)) + ' NOAA tide stations in ' + str(len(groups)) + ' US states, each next to a fishing trip in the atlas. Each page gives the high and low tide times for the next ' + str(DAYS) + ' days, the station facts and the trips near it.</p>'
+           '<p class="tide-lead">Castward has a tide chart for ' + str(len(stations)) + ' NOAA tide stations in ' + str(len(groups)) + ' US states: the primary NOAA ports and the stations next to the fishing trips in the atlas. Each page gives the high and low tide times for the next ' + str(DAYS) + ' days, the station facts and the trips near it.</p>'
            '<div class="tide-find"><label for="tide-search">Find a tide station</label><div><input id="tide-search" type="search" placeholder="Key West, Homer, Galveston…" autocomplete="off" data-hub-search><button type="button" class="btn" data-hub-near>Nearest to me</button></div><p data-hub-status role="status"></p></div></div></section>'
            '<div class="wrap tide-body"><section data-hub-nearest hidden><h2>Nearest tide stations</h2><ul class="tide-list" data-hub-nearest-list></ul></section>'
            '<section data-hub-popular><h2>Popular tide stations</h2><ul class="tide-list">' + ''.join(hub_card(s, s['stateName']).replace('<li data-lat', '<li data-popular data-lat', 1) for s in popular) + '</ul></section>'
@@ -232,7 +232,7 @@ def install(pages, root, add, trips):
            + ''.join('<section data-hub-group><h2 id="' + slug(g) + '"><a href="/tides/' + slug(g) + '/">' + E(g) + ' tide charts</a></h2><ul class="tide-list">' + ''.join(hub_card(s, g) for s in sorted(groups[g], key=lambda s: s['name'])) + '</ul></section>' for g in sorted(groups))
            + '<p data-hub-empty hidden>No station matches. Use the <a href="/tools/tides/">tide times tool</a> for any other coast.</p>'
            '<p class="small tide-source">For any other coast, use the <a href="/tools/tides/">tide times tool</a>. Source: ' + E(data['sourceName']) + '. See also the <a href="/tools/fishing-calendar/">fishing calendar</a> for new moon and full moon dates.</p></div></div>')
-    add('/tides/', 'Tide charts for fishing: tide times by station', 'Tide charts for ' + str(len(stations)) + ' NOAA stations next to Castward fishing trips: high and low tide times for the next ' + str(DAYS) + ' days, by state.', hub, 'tool')
+    add('/tides/', 'Tide charts for fishing: tide times by station', 'Tide charts for ' + str(len(stations)) + ' NOAA tide stations in the United States: high and low tide times for the next ' + str(DAYS) + ' days, by state.', hub, 'tool')
     pages['/tides/']['atlasAssets'] = assets
     pages['/tides/']['modified'] = today
     for g, group in groups.items():
