@@ -87,7 +87,7 @@ def install(pages, root, add, trips, data):
     names = {d['id']: d['place'] for d in destinations}
     matched = {s['id']: [d for d in destinations if any(MERGED_SPECIES.get(t['speciesId'], t['speciesId']) == s['id'] for t in d['targets'])] for s in species}
     species = [s for s in species if s['id'] not in MERGED_SPECIES]  # merged pages are not rendered
-    assets = '<link rel="stylesheet" href="/assets/field-reference.css"><script src="/assets/field-reference.js?v=20261123" defer></script>'
+    assets = '<link rel="stylesheet" href="/assets/field-reference.css"><script src="/assets/field-reference.js?v=20261130" defer></script>'
 
     pictures = json.loads((root / 'src' / 'species-images.json').read_text())['images']
 
@@ -110,17 +110,21 @@ def install(pages, root, add, trips, data):
         return ('<ul>' if compact else '<ul class="field-trip-links">') + ''.join('<li>' + link(paths[i], names[i]) + '</li>' for i in selected) + '</ul>' if selected else ''
 
     species_count = sum(s['taxonType'] == 'species' for s in species)
+    region_labels = sorted({region for s in species for region in s['regions']})
+    region_ids = {label: str(i) for i, label in enumerate(region_labels)}
     body = heading('Species', 'Find your fish.', 'Common names, local words and the waters that connect them.')
     body += '<p class="wrap">Compare ' + link('/species/common-carp/', 'common carp size and identification') + ', then start with ' + link('/species/coarse-fish/', 'coarse fishing species and methods') + ' or compare ' + link('/species/milkfish/', 'milkfish habitat and identification') + '. Check regional names with ' + link('/species/gray-rockfish/', 'kuromenuke, the gray rockfish') + ' and ' + link('/species/turbot/', 'turbot and Greenland halibut') + '.</p>'
     body += '<section class="wrap field-reference"><div class="field-filter"><label for="species-search">Search fish or local names<input id="species-search" type="search" placeholder="Try rockfish, barra, carp or specks" autocomplete="off"></label></div><p id="species-count" role="status" aria-live="polite">' + str(species_count) + ' species and ' + str(len(species) - species_count) + ' broader fish groups</p><div class="field-species-grid">'
     for s in sorted(species, key=lambda s: (-len(matched[s['id']]), s['name'])):  # fish with trip guides first
         aliases = list(dict.fromkeys(a['name'] for a in s['localNames'] if a.get('language') == 'English'))
-        search = ' '.join([s['name'], s['scientificName'] or '', *aliases, *s['regions']])
-        body += '<article class="field-fish-card" data-species-card data-search="' + E(search, quote=True) + '"><span class="eyebrow">' + E(s['taxonType']) + '</span><h2>' + link(species_url(s['id']), s['name']) + '</h2>'
+        search = ' '.join([s['name'], s['scientificName'] or '', *aliases])
+        regions = ','.join(region_ids[label] for label in s['regions'])
+        body += '<article class="field-fish-card" data-species-card data-search="' + E(search, quote=True) + '" data-region-ids="' + regions + '"><span class="eyebrow">' + E(s['taxonType']) + '</span><h2>' + link(species_url(s['id']), s['name']) + '</h2>'
         if s['scientificName']:
             body += '<p class="field-scientific"><i>' + E(s['scientificName']) + '</i></p>'
         body += '<p>' + E(' · '.join(aliases[:3])) + '</p>' + ('<span class="small">' + str(len(matched[s['id']])) + ' linked destination' + ('s' if len(matched[s['id']]) != 1 else '') + '</span>' if matched[s['id']] else '') + '</article>'
     body += '</div><p id="species-empty" hidden>No species found. Try a common name or a scientific name.</p><button class="btn outline" id="species-more" type="button" hidden>Show more species</button><p class="field-note">Country records describe occurrence. Trip links use separate destination evidence. ' + link('/glossary/', 'Read the fishing glossary') + '</p></section>' + assets
+    body += '<script type="application/json" id="species-regions">' + json.dumps(region_labels, separators=(',', ':')).replace('</', '<\\/') + '</script>'
     add('/species/', 'World fish species and local names | Castward', 'Explore ' + str(species_count) + ' fish species, regional names, sourced fishing destinations and agency rules.', body, 'species')
 
     for s in species:

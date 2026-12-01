@@ -83,12 +83,45 @@
   function nearestStation(list, place) {
     return list.map(s => ({...s, distance:distance(place, {lat:Number(s.lat), lon:Number(s.lng)})})).sort((a, b) => a.distance - b.distance)[0];
   }
-  async function predictions(station, date, units, interval) {
+  async function predictions(station, date, units, interval, days = 3) {
     const result = await json(NOAA, {product:'predictions', application:'Castward', station:station.id,
-      begin_date:date.replaceAll('-', ''), range:72, datum:'MLLW', time_zone:'lst_ldt', units:units === 'us' ? 'english' : 'metric', interval, format:'json'});
+      begin_date:date.replaceAll('-', ''), range:days * 24, datum:'MLLW', time_zone:'lst_ldt', units:units === 'us' ? 'english' : 'metric', interval, format:'json'});
     if (!result.predictions?.length) throw Error('No tide predictions are available at this station.');
-    const end = new Date(Date.parse(date+'T00:00:00Z') + 3 * 86400000).toISOString().slice(0, 10);
-    return result.predictions.filter(p => p.t.slice(0, 10) < end && p.v !== null && p.v !== '' && Number.isFinite(Number(p.v))).map(p => ({t:p.t, v:Number(p.v), type:p.type}));
+    const end = new Date(Date.parse(date+'T00:00:00Z') + days * 86400000).toISOString().slice(0, 10);
+    return result.predictions.filter(p => p.t.slice(0, 10) >= date && p.t.slice(0, 10) < end && p.v !== null && p.v !== '' && Number.isFinite(Number(p.v))).map(p => ({t:p.t, v:Number(p.v), type:p.type}));
+  }
+  async function tideMonth(data) {
+    if (data.model) throw Error('The 30-day table needs a NOAA prediction station.');
+    return predictions(data.station, localDate(Date.now(), data.zone), data.unit === 'ft' ? 'us' : 'metric', 'hilo', 30);
+  }
+  function bindTideMonth(output, data) {
+    if (data.model) return;
+    const panel = document.createElement('section');
+    panel.className = 'tide-month';
+    panel.innerHTML = '<h3>Plan the next 30 days</h3><p>Load the station’s high and low tides for the next 30 days. Heights use MLLW; times use station local time. The charts above cover three days.</p><button type="button" class="btn outline" aria-expanded="false">Show 30-day tide table</button><p role="status" aria-live="polite"></p><div hidden></div>';
+    output.append(panel);
+    const button = panel.querySelector('button'), status = panel.querySelector('[role="status"]'), table = panel.lastElementChild;
+    let loaded = false;
+    button.onclick = async () => {
+      if (loaded) {
+        table.hidden = !table.hidden;
+      } else {
+        button.disabled = true;
+        status.textContent = 'Load NOAA tide predictions…';
+        try {
+          const events = await tideMonth(data);
+          table.innerHTML = eventsHTML(events, data.unit) + '<p><a href="https://tidesandcurrents.noaa.gov/noaatidepredictions.html?id='+encodeURIComponent(data.station.id)+'">Check this station at NOAA</a></p>';
+          table.querySelector('caption').textContent = '30-day high and low tides · ' + data.station.name + ' · station local time · MLLW';
+          table.hidden = false;
+          loaded = true;
+          status.textContent = events.length + ' predicted high and low tides. Source: NOAA CO-OPS.';
+        } catch (_) {
+          status.textContent = 'The 30-day table is unavailable. The three-day results remain above. Try again.';
+        } finally { button.disabled = false; }
+      }
+      button.setAttribute('aria-expanded', String(!table.hidden));
+      button.textContent = table.hidden ? 'Show 30-day tide table' : 'Hide 30-day tide table';
+    };
   }
   function extremes(points) {
     return points.filter((p, i) => i && i < points.length - 1 && ((p.v > points[i - 1].v && p.v >= points[i + 1].v) || (p.v < points[i - 1].v && p.v <= points[i + 1].v)))
@@ -260,6 +293,7 @@
           const data = await tides(next, unit);
           if (run !== revision) return;
           output.innerHTML = '<h2>'+esc(next.name)+'</h2>'+tidesHTML(data);
+          bindTideMonth(output, data);
           status.textContent = 'Updated '+timeLabel(Date.now()/1000,data.zone)+' · Local time · Refreshes every 15 minutes';output.removeAttribute('aria-busy');tool.dataset.updated=Date.now();
         }
       } catch (error) {
@@ -293,7 +327,7 @@
     if (coords(params.get('lat'), params.get('lon'))) show({lat:Number(params.get('lat')), lon:Number(params.get('lon')), name:(params.get('name') || 'Selected location').slice(0, 160)});
     else show(read(savedKey)[0] || read(recentKey)[0] || {lat:24.55,lon:-81.8,name:'Key West, Florida'});
   }
-  const api = {coords, distance, nearestStation, trend, extremes, curveHTML, esc, forecast, tides, loadCard, stations, localDate, wallNow, outlook, moon, score:outlook, hourlyHTML};
+  const api = {coords, distance, nearestStation, trend, extremes, curveHTML, esc, forecast, tides, tideMonth, loadCard, stations, localDate, wallNow, outlook, moon, score:outlook, hourlyHTML};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   root.CastwardConditions = api;
   if (typeof document !== 'undefined') document.querySelectorAll('[data-conditions-tool]').forEach(initTool);

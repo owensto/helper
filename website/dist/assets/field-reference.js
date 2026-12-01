@@ -27,7 +27,8 @@
   }
   const search = document.getElementById('species-search');
   if (search) {
-    const cards = [...document.querySelectorAll('[data-species-card]')].map(el => ({el, text: normalize(el.dataset.search)}));
+    const regions = JSON.parse(document.getElementById('species-regions')?.textContent || '[]');
+    const cards = [...document.querySelectorAll('[data-species-card]')].map(el => ({el, text: normalize(el.dataset.search + ' ' + (el.dataset.regionIds || '').split(',').map(id => regions[id] || '').join(' '))}));
     const more = document.getElementById('species-more');
     let limit = 60;
     const apply = () => {
@@ -39,7 +40,7 @@
         if (match) count++;
       });
       more.hidden = count <= limit;
-      document.getElementById('species-count').textContent = count + ' matching fish';
+      document.getElementById('species-count').textContent = 'Showing ' + Math.min(count, limit) + ' of ' + count + ' matching fish';
       document.getElementById('species-empty').hidden = count !== 0;
     };
     search.value = params.get('q') || '';
