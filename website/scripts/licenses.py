@@ -28,7 +28,7 @@ def page_path(r):
     return f'{HUB}{r["id"]}/'
 
 
-from licence_neighbours import nearby
+from licence_neighbours import nearby, region_label
 
 
 def match(trip, by_country):
@@ -326,7 +326,9 @@ def jurisdiction_page(r, trips, near=()):
             lo = cheapest(n)
             note = f'Visitor licence from {price_text(lo)}' if lo and price_text(lo) else 'Licence rules and where to buy'
             cards += f'<a href="{page_path(n)}"><b>{E(n["name"])} fishing licence</b><br><small>{E(note)}</small></a>'
-        body += f'<section class="lic-step lic-near" id="nearby-licences"><h2>Nearby fishing licences</h2><p>A licence covers only its own area. If your trip crosses a border, check the next one before you fish there.</p><div class="lic-trips">{cards}</div></section>'
+        region = region_label(r['id'])
+        head = f'Fishing licences in {E(region)}' if region else 'Nearby fishing licences'
+        body += f'<section class="lic-step lic-near" id="nearby-licences"><h2>{head}</h2><p>A licence covers only its own area. If your trip crosses a border, check the next one before you fish there.</p><div class="lic-trips">{cards}</div></section>'
     body += '</div>'
     schema = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
         {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}

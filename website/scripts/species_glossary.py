@@ -91,6 +91,16 @@ def install(pages, root, add, trips, data):
 
     pictures = json.loads((root / 'src' / 'species-images.json').read_text())['images']
 
+    # Every species page links its genus and the next pages in scientific-name order,
+    # so no page depends on the hub alone for an internal link.
+    genus = lambda x: (x.get('scientificName') or '').split(' ')[0]
+    ordered = sorted(species, key=lambda x: ((x.get('scientificName') or 'zz ' + x['name']).lower(), x['id']))
+    genus_of = {}
+    for x in ordered:
+        if genus(x):
+            genus_of.setdefault(genus(x), []).append(x)
+    ring_next = {x['id']: [ordered[(i + d) % len(ordered)] for d in (1, 2, 3, -1)] for i, x in enumerate(ordered)}
+
     def figure(s):
         # One identification picture of the exact species. Fixed size attributes: no layout shift.
         # No caption: scripts/clean_copy.py removes every figcaption. The alt text names the species.
@@ -280,6 +290,17 @@ def install(pages, root, add, trips, data):
         if s['regions']:
             body += '<details><summary>Countries where this fish is recorded</summary><p>' + E(' · '.join(s['regions'])) + '</p><p class="small">A country record does not establish local abundance, fishing access or a legal target.</p></details>'
         body += source_links(s['sourceUrls']) + '</section></article><aside class="field-aside"><span class="eyebrow">KNOW THE WORDS</span><h2>What do local anglers call this fish?</h2><p>Compare the local name with the scientific name before you choose your target.</p>' + link('/glossary/?q=' + s['id'], 'Search the glossary', 'btn outline') + '<p>' + link('/species/', 'All fish species') + '</p></aside></div>' + assets
+        ring = ring_next[s['id']]
+        same = [x for x in genus_of.get(genus(s), []) if x['id'] != s['id']][:6]
+        more = [x for x in ring if x not in same]
+        compare = '<section id="compare-fish"><h2>More fish to compare</h2>'
+        if same:
+            compare += '<p>Other ' + E(genus(s)) + ' species in the guide:</p><ul class="field-trip-links">' + ''.join('<li>' + link(species_url(x['id']), x['name']) + '</li>' for x in same) + '</ul>'
+        if more:
+            compare += '<p>' + ('Next in the species guide:' if same else 'Next in the species guide, by scientific name:') + '</p><ul class="field-trip-links">' + ''.join('<li>' + link(species_url(x['id']), x['name'] + (' (' + x['scientificName'] + ')' if x.get('scientificName') else '')) + '</li>' for x in more) + '</ul>'
+        compare += '</section>'
+        assert '<section><h2>Source records</h2>' in body
+        body = body.replace('<section><h2>Source records</h2>', compare + '<section><h2>Source records</h2>', 1)
         add(species_url(s['id']), s['name'] + ' fishing, local names and destinations | Castward', 'Find ' + s['name'].lower() + ' names, source-linked destinations, seasonal evidence and official fisheries links.', body.replace('</header>', '</header>' + figure(s), 1), 'species-detail')
         if answer:
             pages[species_url(s['id'])].update(title=answer['title'], desc=answer['description'], modified=answer['updated'])

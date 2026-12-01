@@ -129,5 +129,36 @@ def _pick():
 PICK = _pick()
 
 
+# Country pages have no border list. Each one links the next two and the last two countries of its
+# region, in rough geographic order, so every country page has links from four others.
+REGIONS = {
+    'the Caribbean': 'bs-national cu-national jm-national do-national lc-national bb-national gd-national',
+    'Mexico and Central America': 'mx-national bz-national gt-national hn-national ni-national cr-national pa-national',
+    'South America': 'co-national ec-national pe-national bo-national cl-national ar-national uy-national br-national sr-national gy-national',
+    'northern Europe': 'is-iceland ie-ireland no-norway se-sweden fi-finland dk-denmark ee-estonia lv-latvia lt-lithuania',
+    'western and central Europe': 'nl-netherlands be-belgium lu-luxembourg fr-france de-germany ch-switzerland at-austria cz-czechia pl-poland sk-slovakia hu-hungary',
+    'southern Europe': 'pt-portugal es-spain ad-andorra mc-monaco it-italy mt-malta si-slovenia hr-croatia ba-bosnia-and-herzegovina me-montenegro rs-serbia ro-romania bg-bulgaria gr-greece cy-cyprus tr-turkey',
+    'North Africa and the Middle East': 'ma tn eg jo sa qa ae om',
+    'West and Central Africa': 'sn gm gw cm ga ao',
+    'East and southern Africa': 'ke ug tz zm zw mz bw na za ls mg mu sc',
+    'South Asia': 'in np bt lk mv',
+    'East and Southeast Asia': 'mn kr jp ph vn th my sg id',
+    'the Pacific islands': 'pg sb vu fj ws to nu ck ki mh fm pw',
+}
+REGION_OF = {}
+for _label, _ids in REGIONS.items():
+    _ids = _ids.split()
+    for _i, _rid in enumerate(_ids):
+        REGION_OF[_rid] = _label
+        PICK[_rid] = [_ids[(_i + d) % len(_ids)] for d in (1, 2, -1, -2)]
+PICK['us-hawaii'] = ['us-federal', 'us-california', 'us-alaska']
+PICK['us-federal'] = ['us-hawaii', 'us-florida', 'us-alaska', 'us-california']
+PICK['ca-national-parks'] = ['ca-alberta', 'ca-british-columbia']
+
+
 def nearby(rid, by_id):
     return [by_id[x] for x in PICK.get(rid, []) if x in by_id]
+
+
+def region_label(rid):
+    return REGION_OF.get(rid)
