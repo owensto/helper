@@ -13188,66 +13188,277 @@
         "url": "https://adnap.gov.mz/download/regulamento-da-pesca-recreativa-de-desportiva"
       },
       "buyUrl": null,
-      "summary": "Each recreational angler needs a personal licence, including foreign visitors. The licence covers its issuing province; annual licences are limited to nationals and foreign residents.",
+      "summary": "Every recreational angler in Mozambique needs a personal fishing licence—including foreign visitors fishing from shore or a boat—valid only in the issuing province and expiring December 31 at the latest (Decree 82/2021, Articles 10 and 15). Under Annex XII, foreign surface-fishing licences cost 1,600 MZN per day, 3,300 MZN per week, or 4,900 MZN per month in marine waters (1,100 / 2,000 / 3,800 MZN inland); annual licences are restricted to Mozambican nationals and resident foreigners (Article 11(3)).",
       "whoNeedsOne": [
-        "Recreational anglers in marine and inland waters, with or without a boat."
+        "Every recreational or sport angler—national, resident, or foreign visitor—in marine or inland waters, fishing from shore or from a boat (Decree 82/2021, Articles 10 and 13).",
+        "Every participant in an organised sport-fishing competition must hold a valid licence (Article 33(5)).",
+        "Anglers under 16 years old may be licensed and fish only when accompanied and supervised by a parent, guardian, or legal representative (Article 12(3))."
       ],
-      "exemptions": [],
+      "exemptions": [
+        "Decree 82/2021 grants no general tourist, shoreline, or age exemption: licensing is individual for all recreational anglers, and minors under 16 must fish with a parent, guardian, or legal representative (Articles 10(1) and 12(3))."
+      ],
       "options": [
         {
-          "name": "Daily recreational licence",
-          "who": "any",
+          "name": "Foreign visitor marine daily (surface / line)",
+          "who": "non-resident",
           "duration": "1 day",
-          "price": null,
+          "price": 1600,
           "currency": "MZN",
-          "water": "both"
+          "water": "saltwater"
         },
         {
-          "name": "Weekly recreational licence",
-          "who": "any",
+          "name": "Foreign visitor marine weekly (surface / line)",
+          "who": "non-resident",
           "duration": "1 week",
-          "price": null,
+          "price": 3300,
           "currency": "MZN",
-          "water": "both"
+          "water": "saltwater"
         },
         {
-          "name": "Monthly recreational licence",
-          "who": "any",
+          "name": "Foreign visitor marine monthly (surface / line)",
+          "who": "non-resident",
           "duration": "1 month",
-          "price": null,
+          "price": 4900,
           "currency": "MZN",
-          "water": "both"
+          "water": "saltwater"
+        },
+        {
+          "name": "Foreign visitor marine daily (spearfishing)",
+          "who": "non-resident",
+          "duration": "1 day",
+          "price": 1600,
+          "currency": "MZN",
+          "water": "saltwater"
+        },
+        {
+          "name": "Foreign visitor marine weekly (spearfishing)",
+          "who": "non-resident",
+          "duration": "1 week",
+          "price": 4100,
+          "currency": "MZN",
+          "water": "saltwater"
+        },
+        {
+          "name": "Foreign visitor marine monthly (spearfishing)",
+          "who": "non-resident",
+          "duration": "1 month",
+          "price": 6200,
+          "currency": "MZN",
+          "water": "saltwater"
+        },
+        {
+          "name": "Foreign visitor inland daily (surface / spearfishing)",
+          "who": "non-resident",
+          "duration": "1 day",
+          "price": 1100,
+          "currency": "MZN",
+          "water": "freshwater"
+        },
+        {
+          "name": "Foreign visitor inland weekly (surface / line)",
+          "who": "non-resident",
+          "duration": "1 week",
+          "price": 2000,
+          "currency": "MZN",
+          "water": "freshwater"
+        },
+        {
+          "name": "Foreign visitor inland monthly (surface / line)",
+          "who": "non-resident",
+          "duration": "1 month",
+          "price": 3800,
+          "currency": "MZN",
+          "water": "freshwater"
+        },
+        {
+          "name": "National / resident marine daily (surface)",
+          "who": "resident",
+          "duration": "1 day",
+          "price": 400,
+          "currency": "MZN",
+          "water": "saltwater"
+        },
+        {
+          "name": "National / resident marine weekly (surface)",
+          "who": "resident",
+          "duration": "1 week",
+          "price": 800,
+          "currency": "MZN",
+          "water": "saltwater"
+        },
+        {
+          "name": "National / resident marine monthly (surface)",
+          "who": "resident",
+          "duration": "1 month",
+          "price": 1200,
+          "currency": "MZN",
+          "water": "saltwater"
+        },
+        {
+          "name": "National / resident marine annual (surface)",
+          "who": "resident",
+          "duration": "Up to Dec 31",
+          "price": 1600,
+          "currency": "MZN",
+          "water": "saltwater"
+        },
+        {
+          "name": "National / resident inland annual (surface)",
+          "who": "resident",
+          "duration": "Up to Dec 31",
+          "price": 1400,
+          "currency": "MZN",
+          "water": "freshwater"
         }
       ],
       "extras": [
         {
+          "name": "Marine trophy catch tag (Senha de captura)",
+          "when": "Required to retain or transport a marine trophy fish (national or foreign angler; Annex XII, Table 2).",
+          "price": 1000,
+          "currency": "MZN"
+        },
+        {
+          "name": "Inland trophy catch tag (Senha de captura)",
+          "when": "Required for an inland/freshwater trophy fish (Annex XII, Table 4).",
+          "price": 700,
+          "currency": "MZN"
+        },
+        {
+          "name": "Duplicate licence re-issue (2.ª via — marine)",
+          "when": "Replacing a lost marine licence with ID (250 MZN national/resident; 350 MZN foreign; Annex XII, Table 1).",
+          "price": 350,
+          "currency": "MZN"
+        },
+        {
           "name": "Conservation-area access fee",
-          "when": "When fishing within a conservation area under its management plan.",
+          "when": "Paid on top of an outside provincial licence when fishing inside a marine reserve or national park under its management plan (Article 17(2)).",
           "price": null,
           "currency": "MZN"
         }
       ],
-      "saltwater": null,
-      "guidedTrips": "Licensing is individual; arrange each client's licence as well as any boat and area permissions.",
+      "saltwater": "Marine waters (Águas Marítimas) carry higher statutory fees than inland waters under Decree 82/2021 Annex XII: foreign surface-fishing permits are 1,600 MZN daily, 3,300 MZN weekly, and 4,900 MZN monthly; spearfishing is 1,600 MZN daily, 4,100 MZN weekly, and 6,200 MZN monthly.",
+      "guidedTrips": "Charters and lodges do not cover guests under a blanket boat licence: Article 10(1) makes licensing individual for every angler. Confirm whether your lodge arranges your provincial licence (delegated entities may issue under Article 13(2)) and any separate boat or conservation-area access fees.",
       "keyRules": [
-        "Carry identification that matches your personal licence.",
-        "Follow the province and dates on the licence.",
-        "An angler under 16 must have a parent, guardian or legal representative present."
+        "Daily bag limit: maximum 5 fish brought ashore per recreational angler per day (Article 29(1)), subject to lower species limits and minimum sizes in Annex V.",
+        "Fin-clip marking: before leaving the beach or disembarking from a boat, mark every kept fish with an oblique cut on the tail fin per Annex VI (Article 30(6)).",
+        "Catch declaration: record daily catches on the catch log (ficha de captura) issued with your licence and submit it to the nearest provincial fisheries office or delegated collector (Articles 10(3) and 32).",
+        "No sale or export: selling recreational catch directly or indirectly is banned (Article 30(1)); foreign sport-fishing operators cannot export catch except a tagged trophy carried by the angler who caught it (Article 30(4)–(5)).",
+        "Prohibited gear: electric reels, explosives, poisons, and chemical-propellant spearguns are banned; shore anglers may use bait but not chum/groundbait (Articles 21 and 24).",
+        "Spearfishing limits: daytime only (Article 28(2)), snorkel only (no scuba or artificial breathing gear, Article 21(1)(a)), no bait or chumming (Article 21(2)), mandatory surface safety buoy/flag (Article 25(3)), and never carry a loaded speargun out of the water (Article 23(2)).",
+        "100-metre exclusion zones: no recreational fishing within 100 m of port/dock accesses, shipyards, aquaculture sites, sewage outfalls, estuaries, corals, nurseries, or mangroves, or inside port limits (Article 27(1)).",
+        "Protected species: species in Annex VIII are strictly prohibited and must be returned alive immediately, as must any catch above Annex VII limits (Article 31)."
       ],
-      "howToBuy": "Apply to the provincial fisheries office (or an entity it delegated) of the province where you fish. Give the Annex IV form and your passport, then pay the licence fee.",
+      "howToBuy": "Apply at the provincial fisheries administration office (Administração Nacional da Pesca / provincial directorate) or an entity delegated to issue licences in the province where you will fish (Articles 12 and 13). Submit the Annex IV application form with your passport or ID (and your previous licence if renewing), pay the Annex XII fee in meticais, and collect both your personal licence and the daily catch-declaration sheet (ficha de captura). Article 13(4) also authorises electronic issuance where the Ministry activates an approved platform.",
       "sources": [
         {
-          "title": "Recreational and sport fishing regulations, Decree 82/2021",
+          "title": "Decree No. 82/2021 — Regulamento da Pesca Recreativa e Desportiva (Boletim da República I Série n.º 199, 15 Oct 2021, Articles 10–36 & Annex XII)",
           "url": "https://sibmoz.gov.mz/content/uploads/2022/02/Decreto-82_2021-Regulamento-da-Pesca-Recreativa-e-Desportiva.pdf"
         },
         {
-          "title": "ADNAP regulations",
+          "title": "ADNAP (Administração Nacional da Pesca, IP) — Recreational and sport fishing regulations",
           "url": "https://adnap.gov.mz/download/regulamento-da-pesca-recreativa-de-desportiva"
         }
       ],
-      "checked": "2026-11-20",
-      "checkOfficial": "Confirm current provincial fees and the available application channel.",
-      "contentModified": "2026-11-20"
+      "checked": "2026-12-01",
+      "checkOfficial": "Article 36(2) allows the Fisheries and Finance Ministers to update Annex XII fees by joint ministerial diploma; confirm current metical fees, provincial office hours, and any conservation-area access charges before fishing.",
+      "contentModified": "2026-12-01",
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Foreign visitor — marine rod & line (shore or charter)",
+            "permit": "1,600 MZN/day, 3,300 MZN/week, or 4,900 MZN/month per angler, valid only in the issuing province (annual licence is restricted to nationals and resident foreigners).",
+            "authority": "Decree 82/2021, Articles 10, 11(3) & Annex XII Table 1",
+            "source": "https://sibmoz.gov.mz/content/uploads/2022/02/Decreto-82_2021-Regulamento-da-Pesca-Recreativa-e-Desportiva.pdf",
+            "checked": "2026-12-01"
+          },
+          {
+            "trip": "Foreign visitor — marine spearfishing (free-diving)",
+            "permit": "1,600 MZN/day, 4,100 MZN/week, or 6,200 MZN/month. Daytime only, snorkel only (no scuba), no bait/chum, mandatory surface safety buoy/flag, unloaded out of water.",
+            "authority": "Decree 82/2021, Articles 21, 23, 25, 28 & Annex XII Table 1",
+            "source": "https://sibmoz.gov.mz/content/uploads/2022/02/Decreto-82_2021-Regulamento-da-Pesca-Recreativa-e-Desportiva.pdf",
+            "checked": "2026-12-01"
+          },
+          {
+            "trip": "Foreign visitor — inland / freshwater rivers & lakes",
+            "permit": "Surface fishing: 1,100 MZN/day, 2,000 MZN/week, or 3,800 MZN/month. Spearfishing: 1,100 MZN/day, 3,000 MZN/week, or 4,100 MZN/month.",
+            "authority": "Decree 82/2021, Annex XII Table 3",
+            "source": "https://sibmoz.gov.mz/content/uploads/2022/02/Decreto-82_2021-Regulamento-da-Pesca-Recreativa-e-Desportiva.pdf",
+            "checked": "2026-12-01"
+          },
+          {
+            "trip": "Mozambican national or foreign resident",
+            "permit": "Marine surface: 400 MZN/day, 800/week, 1,200/month, 1,600/year (spearfishing 500/1,000/1,500/2,000). Inland surface: 300/500/1,000/1,400 MZN. All licences expire by Dec 31.",
+            "authority": "Decree 82/2021, Articles 11(3), 15 & Annex XII Tables 1 & 3",
+            "source": "https://sibmoz.gov.mz/content/uploads/2022/02/Decreto-82_2021-Regulamento-da-Pesca-Recreativa-e-Desportiva.pdf",
+            "checked": "2026-12-01"
+          },
+          {
+            "trip": "Trophy fish retention or export (billfish / specimen)",
+            "permit": "Trophy tag (Senha de captura): 1,000 MZN in marine waters, 700 MZN inland (same rate for nationals and foreigners). Foreign operators cannot export non-trophy catch.",
+            "authority": "Decree 82/2021, Article 30(4)–(5) & Annex XII Tables 2 & 4",
+            "source": "https://sibmoz.gov.mz/content/uploads/2022/02/Decreto-82_2021-Regulamento-da-Pesca-Recreativa-e-Desportiva.pdf",
+            "checked": "2026-12-01"
+          },
+          {
+            "trip": "Fishing inside a conservation area or marine reserve (e.g. Maputo, Bazaruto)",
+            "permit": "Governed by both Decree 82/2021 and the park management plan. Holders of an outside provincial licence must still pay the park access fee and follow stricter park catch caps.",
+            "authority": "Decree 82/2021, Articles 17 & 29(5)",
+            "source": "https://sibmoz.gov.mz/content/uploads/2022/02/Decreto-82_2021-Regulamento-da-Pesca-Recreativa-e-Desportiva.pdf",
+            "checked": "2026-12-01"
+          },
+          {
+            "trip": "Daily bag limit, fin-clip & restricted zones",
+            "permit": "Max 5 fish/angler/day brought ashore; oblique cut on tail fin before leaving shore/dock; daily catch log required; no electric reels; stay 100 m clear of ports, estuaries, corals, and mangroves.",
+            "authority": "Decree 82/2021, Articles 21, 27, 29, 30(6) & 32",
+            "source": "https://sibmoz.gov.mz/content/uploads/2022/02/Decreto-82_2021-Regulamento-da-Pesca-Recreativa-e-Desportiva.pdf",
+            "checked": "2026-12-01"
+          }
+        ],
+        "checklist": [
+          "Confirm the exact province (e.g. Maputo, Inhambane, Sofala, Cabo Delgado) where you will fish — a provincial licence does not cross provincial borders (Article 10(2)).",
+          "Bring your passport or ID and complete the Annex IV application form for each individual angler, including charter guests (Articles 10(1) and 12).",
+          "Budget meticais for Annex XII fees (marine surface: 1,600 MZN/day, 3,300/week, 4,900/month for foreign visitors) plus any conservation-area access fee if entering a park.",
+          "If fishing with a minor under 16, ensure a parent, guardian, or legal representative is physically present (Article 12(3)).",
+          "Leave electric reels at home; if spearfishing, pack a surface safety buoy/flag and dive on breath-hold only during daylight hours (Articles 21, 25, 28).",
+          "Keep your daily catch to 5 fish or fewer (obeying Annex V size/species caps and Annex VIII bans), clip the tail fin obliquely before leaving shore or landing, and fill out your ficha de captura (Articles 29–32).",
+          "Verify with the provincial fisheries office or lodge whether any Ministerial Diploma has updated the 2021 Annex XII fee schedule before travel (Article 36(2))."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much does a Mozambique fishing licence cost for foreign tourists?",
+          "a": "Under Decree 82/2021 Annex XII, a foreign marine surface-fishing licence costs 1,600 MZN per day, 3,300 MZN per week, or 4,900 MZN per month (spearfishing: 1,600 MZN/day, 4,100/week, 6,200/month). Inland freshwater licences for foreign visitors cost 1,100 MZN/day, 2,000/week, or 3,800/month for surface fishing. Because Article 36(2) allows ministerial fee updates, verify the current metical rate locally when applying."
+        },
+        {
+          "q": "Does one Mozambique fishing licence cover the whole country?",
+          "a": "No. Article 10(2) of Decree 82/2021 states that a recreational fishing licence is valid only in the jurisdiction of the province that issued it. If your trip crosses into another province, you need a licence issued for that province."
+        },
+        {
+          "q": "Can a foreign visitor buy an annual fishing licence in Mozambique?",
+          "a": "Only if you are a foreign resident. Article 11(3) reserves annual recreational licences for Mozambican nationals and foreign residents. Short-term foreign visitors choose daily, weekly, or monthly licences, and all licences expire no later than December 31 of the year issued (Article 15)."
+        },
+        {
+          "q": "Do charter boat guests each need their own fishing licence?",
+          "a": "Yes. Article 10(1) requires individual licensing for every recreational angler, with or without a boat (Article 13(1)). Many lodges and delegated offices can process the Annex IV form for guests, but each angler must hold their own licence and matching ID."
+        },
+        {
+          "q": "What is the daily bag limit in Mozambique?",
+          "a": "Article 29(1) sets a maximum of 5 fish brought ashore per recreational angler per day, subject to stricter species limits and minimum sizes in Annex V and conservation-area management plans (Article 29(5)). Before leaving the fishing site or landing, every kept fish must have an oblique cut on its tail fin (Article 30(6))."
+        },
+        {
+          "q": "Is spearfishing with scuba gear allowed in Mozambique?",
+          "a": "No. Article 21(1)(a) bans spearfishing with artificial breathing equipment other than a surface snorkel. Spearfishing is also limited to daylight hours (Article 28(2)), prohibits bait or chumming (Article 21(2)), requires a surface safety buoy or flag (Article 25(3)), and bans carrying a loaded speargun out of the water (Article 23(2))."
+        },
+        {
+          "q": "What are the fishing licence rules for children in Mozambique?",
+          "a": "Under Article 12(3) of Decree 82/2021, an angler under 16 years old must be accompanied and supervised by a parent, guardian, or legal representative both for licensing and while fishing."
+        },
+        {
+          "q": "Do I need an extra permit to fish in Bazaruto or Maputo National Park?",
+          "a": "Yes. Under Article 17, fishing inside a conservation area follows both Decree 82/2021 and the park's own management plan. Even if you hold a valid provincial fishing licence issued outside the park, you must pay the conservation-area access fee and follow park-specific catch limits and closed zones."
+        }
+      ]
     },
     {
       "id": "na",
