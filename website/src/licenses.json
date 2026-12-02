@@ -6475,17 +6475,27 @@
         "url": "https://wildlife.ca.gov/Licensing/Fishing"
       },
       "buyUrl": "https://www.licenses.wildlife.ca.gov/internetsales",
-      "summary": "Anglers aged 16 or older generally need a sport fishing licence in fresh or ocean water. Children and public-pier anglers can still need species report cards.",
+      "summary": "A California fishing license costs $64.54 for residents or $174.14 for non-residents in 2026, valid for 365 days. A one-day license costs $21.09; a two-day license costs $32.40, and anglers aged 16 or older generally need one.",
       "whoNeedsOne": [
-        "Anglers aged 16 or older, unless exempt."
+        "Anglers aged 16 or older in inland or ocean waters, unless an exemption applies. This includes catch-and-release fishing.",
+        "California residence normally requires six continuous months immediately before the application. CDFW also lists active-duty US military personnel and Job Corps members as residents."
       ],
       "exemptions": [
-        "Children under 16.",
-        "Fishing from a qualifying public pier in ocean or bay waters; species report cards can still apply."
+        "Children under 16 do not need the sport fishing license. Required species report cards still apply.",
+        "Anglers on qualifying public piers in ocean or bay waters do not need the sport fishing license. A beach, private dock or any random jetty does not qualify.",
+        "Anyone can fish without a sport fishing license on the official free fishing days. All other fishing rules still apply."
       ],
       "options": [
         {
-          "name": "One-day sport fishing",
+          "name": "Resident sport fishing — 2026",
+          "who": "resident",
+          "duration": "365 days",
+          "price": 64.54,
+          "currency": "USD",
+          "water": "both"
+        },
+        {
+          "name": "One-day sport fishing — 2026",
           "who": "any",
           "duration": "1 specified day",
           "price": 21.09,
@@ -6495,7 +6505,7 @@
           "tripDays": 1
         },
         {
-          "name": "Two-day sport fishing",
+          "name": "Two-day sport fishing — 2026",
           "who": "any",
           "duration": "2 consecutive days",
           "price": 32.4,
@@ -6504,7 +6514,7 @@
           "tripDays": 2
         },
         {
-          "name": "Non-resident 10-day",
+          "name": "Non-resident 10-day — 2026",
           "who": "non-resident",
           "duration": "10 consecutive days",
           "price": 64.54,
@@ -6513,7 +6523,7 @@
           "tripDays": 10
         },
         {
-          "name": "Non-resident sport fishing",
+          "name": "Non-resident sport fishing — 2026",
           "who": "non-resident",
           "duration": "365 days",
           "price": 174.14,
@@ -6525,49 +6535,89 @@
       ],
       "extras": [
         {
-          "name": "Ocean Enhancement Validation",
-          "when": "Ocean fishing south of Point Arguello; not required with one-day or two-day licences.",
+          "name": "Ocean Enhancement Validation — 2026",
+          "when": "Required in ocean waters south of Point Arguello, Santa Barbara County. One-day and two-day licenses are exempt.",
           "price": 7.3,
           "currency": "USD"
         },
         {
-          "name": "Species report cards",
-          "when": "Required for specified species and areas, including steelhead and sturgeon.",
-          "price": null,
+          "name": "Second Rod Validation — 2026",
+          "when": "For two rods or lines in eligible inland waters. It does not override artificial-lure or barbless-hook restrictions. It is not required for ocean fishing.",
+          "price": 20.26,
           "currency": "USD"
         },
         {
-          "name": "Second Rod Validation",
-          "when": "Eligible inland fishing with two rods; not waters restricted to artificial lures or barbless hooks.",
-          "price": 20.26,
+          "name": "Recreational Crab Trap Validation — 2026",
+          "when": "For crab traps, not hoop nets or crab loop traps. From January 1, 2026, the validation is not required for crab traps used from a Commercial Passenger Fishing Vessel.",
+          "price": 2.98,
+          "currency": "USD"
+        },
+        {
+          "name": "Steelhead Fishing Report Card — 2026",
+          "when": "For steelhead in anadromous waters; this card expires December 31, 2026. See the separate 2027 short-season rule below.",
+          "price": 10.29,
+          "currency": "USD"
+        },
+        {
+          "name": "Sturgeon Fishing Report Card — 2026",
+          "when": "Required for sturgeon. CDFW lists catch-and-release only; the card does not authorize harvest.",
+          "price": 8.13,
+          "currency": "USD"
+        },
+        {
+          "name": "North Coast Salmon Report Card — 2026",
+          "when": "For salmon in the Smith River System or Klamath-Trinity River System. Check the open season separately.",
+          "price": 9.21,
+          "currency": "USD"
+        },
+        {
+          "name": "Spiny Lobster Report Card — 2026",
+          "when": "Required for all people taking spiny lobster. It covers the lobster season, not 365 days. Report by April 30 after that season.",
+          "price": 12.7,
           "currency": "USD"
         }
       ],
-      "saltwater": "The same licence covers ocean fishing. Southern ocean waters can require an extra validation.",
-      "guidedTrips": null,
+      "saltwater": "California uses one sport fishing license for inland and ocean waters. Ocean Enhancement Validation applies south of Point Arguello, except with one-day or two-day licenses. The public-pier exemption is narrow: use CDFW’s pier list and map. Nearby beach or rock-wall fishing can require a license even when the pier does not.",
+      "guidedTrips": "Do not assume your charter booking includes your personal sport fishing license or species report cards. Check them before departure. CDFW exempts crab-trap use from a Commercial Passenger Fishing Vessel from the Recreational Crab Trap Validation requirement from January 1, 2026; that exemption is not a general fishing-license exemption.",
       "keyRules": [
-        "Report-card duties can apply even without a licence.",
-        "A second-rod validation applies to eligible inland two-rod fishing."
+        "The fee table shows CDFW’s published retail amounts in US dollars. Most include the license-agent handling fee of 5% and the nonrefundable application fee of 3%. Do not add those percentages again.",
+        "A 365-day sport license does not make a report card valid for 365 days. Each report card has its own season and deadline.",
+        "Species cards apply to children under 16, public-pier anglers and free-day anglers when required for their target species.",
+        "CDFW lists the abalone fishery as closed. A license or an old report card does not permit abalone harvest.",
+        "The license covers the angler, not permission to enter private land. Check access and the current regulations for the exact water before the trip."
       ],
-      "howToBuy": "Use CDFW online licence sales or a licence agent. Eligible licences can appear in the CDFW License App.",
+      "howToBuy": "Buy through CDFW Online License Sales and Services, an authorized license agent, or a CDFW License Sales Office. Telephone sales are available at (800) 565-1458. Select the dates and required validations before checkout. Use the official CDFW License App for supported license display; keep required report cards with you.",
       "sources": [
         {
-          "title": "Sport fishing licences and report cards",
-          "url": "https://wildlife.ca.gov/Licensing/Fishing"
+          "title": "CDFW sport fishing fees: 2026 and 2027, eligibility and report cards",
+          "url": "https://wildlife.ca.gov/Licensing/Fishing",
+          "checked": "2026-12-02"
+        },
+        {
+          "title": "CDFW online sales and other purchase routes",
+          "url": "https://wildlife.ca.gov/Licensing/Online-Sales",
+          "checked": "2026-12-02"
+        },
+        {
+          "title": "CDFW free fishing days",
+          "url": "https://wildlife.ca.gov/Licensing/Fishing/Free-Fishing-Days",
+          "checked": "2026-12-02"
+        },
+        {
+          "title": "CDFW public piers, jetties and beach fishing",
+          "url": "https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing",
+          "checked": "2026-12-02"
         },
         {
           "title": "CDFW License App",
-          "url": "https://wildlife.ca.gov/LicenseApp"
-        },
-        {
-          "title": "Official license-free dates and conditions",
-          "url": "https://wildlife.ca.gov/Licensing/Fishing/Free-Fishing-Days"
+          "url": "https://wildlife.ca.gov/LicenseApp",
+          "checked": "2026-12-02"
         }
       ],
-      "checked": "2026-11-27",
-      "checkOfficial": "Confirm current report-card prices, species closures, and charter requirements.",
-      "freeFishingDays": "CDFW lists July 3 and September 4, 2027 as free fishing days. Species report cards and other fishing rules still apply.",
-      "contentModified": "2026-11-15",
+      "checked": "2026-12-02",
+      "checkOfficial": "Check the year beside the fee, your exact water and target species before purchase. The table separates current 2026 charges from the announced 2027 schedule. Confirm report-card seasons, closures and reduced-fee eligibility with CDFW.",
+      "freeFishingDays": "The next dates published by CDFW are Saturday, July 3, 2027 and Saturday, September 4, 2027. Residents and visitors can fish without a sport fishing license on these days. Report cards and all other fishing regulations still apply.",
+      "contentModified": "2026-12-02",
       "freeDays": {
         "has": "yes",
         "rule": "Two days each year when anyone can fish without a sport fishing licence.",
@@ -6576,8 +6626,192 @@
         "nonResidents": "yes",
         "notes": "Report cards still required for steelhead, sturgeon and some salmon. Bag and size limits, gear rules, hours and closures apply.",
         "source": "https://wildlife.ca.gov/Licensing/Fishing/Free-Fishing-Days",
-        "checked": "2026-11-22"
-      }
+        "checked": "2026-12-02"
+      },
+      "title": "California Fishing License: 2026 Costs & 2027 Fees",
+      "h1": "California fishing license costs",
+      "description": "California fishing license costs for residents and visitors: 2026 and 2027 fees, one-day options, senior discounts, report cards and free fishing days.",
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Resident license: 365 days",
+            "permit": "2026: $64.54. 2027: $66.96. For eligible California residents aged 16 or older. The license lasts 365 days from purchase, rather than ending on December 31.",
+            "source": "https://wildlife.ca.gov/Licensing/Fishing",
+            "authority": "CDFW",
+            "checked": "2026-12-02"
+          },
+          {
+            "trip": "Non-resident license: 365 days",
+            "permit": "2026: $174.14. 2027: $180.36. For visitors aged 16 or older. Freshwater and ocean fishing use the same sport fishing license; add the validations and cards your trip needs.",
+            "source": "https://wildlife.ca.gov/Licensing/Fishing",
+            "authority": "CDFW",
+            "checked": "2026-12-02"
+          },
+          {
+            "trip": "One day: resident or visitor",
+            "permit": "2026: $21.09. 2027: $21.86. Covers one specified day. No Ocean Enhancement Validation is required with this license.",
+            "source": "https://wildlife.ca.gov/Licensing/Fishing",
+            "authority": "CDFW",
+            "checked": "2026-12-02"
+          },
+          {
+            "trip": "Two consecutive days: resident or visitor",
+            "permit": "2026: $32.40. 2027: $33.48. No Ocean Enhancement Validation is required. Do not use this for two fishing dates separated by a day off.",
+            "source": "https://wildlife.ca.gov/Licensing/Fishing",
+            "authority": "CDFW",
+            "checked": "2026-12-02"
+          },
+          {
+            "trip": "Ten consecutive days: non-residents only",
+            "permit": "2026: $64.54. 2027: $66.96. This is a visitor option, not a ten-day resident license. Ocean Enhancement Validation can apply south of Point Arguello.",
+            "source": "https://wildlife.ca.gov/Licensing/Fishing",
+            "authority": "CDFW",
+            "checked": "2026-12-02"
+          },
+          {
+            "trip": "Low-income California senior",
+            "permit": "2026: $10.04. 2027: $10.30. You must be a California resident aged 65 or older who receives SSI or CAPI benefits. Annual benefit verification is required. Apply through a CDFW License Sales Office. Age alone does not qualify you.",
+            "source": "https://wildlife.ca.gov/Licensing/Fishing",
+            "authority": "CDFW",
+            "checked": "2026-12-02"
+          },
+          {
+            "trip": "Disabled veteran or recovering service member",
+            "permit": "2026: $10.04 at CDFW offices or $10.54 from agents. 2027: $10.30 or $10.80 respectively. CDFW must verify eligibility first. Disabled veterans need an honorable discharge and a service-connected disability rating of at least 50%. Recovering service members need the specified medical or commanding-officer verification.",
+            "source": "https://wildlife.ca.gov/Licensing/Fishing",
+            "authority": "CDFW",
+            "checked": "2026-12-02"
+          },
+          {
+            "trip": "Ocean Enhancement Validation",
+            "permit": "$7.30 in 2026; $7.56 in 2027. For ocean waters south of Point Arguello. One-day and two-day sport licenses are exempt.",
+            "source": "https://wildlife.ca.gov/Licensing/Fishing",
+            "authority": "CDFW",
+            "checked": "2026-12-02"
+          },
+          {
+            "trip": "Second Rod Validation",
+            "permit": "$20.26 in 2026; $21.09 in 2027. For eligible inland two-rod fishing, not waters restricted to artificial lures or barbless hooks. No second-rod validation is required in ocean waters.",
+            "source": "https://wildlife.ca.gov/Licensing/Fishing",
+            "authority": "CDFW",
+            "checked": "2026-12-02"
+          },
+          {
+            "trip": "Recreational Crab Trap Validation",
+            "permit": "$2.98 in 2026 and 2027. For crab traps. Hoop nets and crab loop traps do not need it. The commercial passenger vessel exemption took effect January 1, 2026.",
+            "source": "https://wildlife.ca.gov/Licensing/Fishing",
+            "authority": "CDFW",
+            "checked": "2026-12-02"
+          },
+          {
+            "trip": "Sturgeon Fishing Report Card",
+            "permit": "$8.13 in 2026; $8.38 in 2027. Required for sturgeon fishing. Catch-and-release only; check the current sturgeon rules before travel.",
+            "source": "https://wildlife.ca.gov/Licensing/Fishing",
+            "authority": "CDFW",
+            "checked": "2026-12-02"
+          },
+          {
+            "trip": "North Coast Salmon Report Card",
+            "permit": "$9.21 in 2026; $9.46 in 2027. For salmon in the Smith River System and Klamath-Trinity River System. A card does not open a closed season.",
+            "source": "https://wildlife.ca.gov/Licensing/Fishing",
+            "authority": "CDFW",
+            "checked": "2026-12-02"
+          },
+          {
+            "trip": "Steelhead: 2026 card and 2027 short season",
+            "permit": "$10.29 for the 2026 card, valid through December 31, 2026. $10.29 for January 1–April 30, 2027. The 2027 short-season card covers steelhead or rainbow trout in anadromous waters. Its holders can redeem the August 1, 2027–April 30, 2028 card for $0 from July 1, 2027.",
+            "source": "https://wildlife.ca.gov/Licensing/Fishing",
+            "authority": "CDFW",
+            "checked": "2026-12-02"
+          },
+          {
+            "trip": "Spiny Lobster Report Card",
+            "permit": "$12.70 in 2026; $13.22 in 2027. Valid for the lobster season. Failure to report by April 30 brings a $21.60 non-return fee when you buy the following season’s card.",
+            "source": "https://wildlife.ca.gov/Licensing/Fishing",
+            "authority": "CDFW",
+            "checked": "2026-12-02"
+          },
+          {
+            "trip": "Worked cost: two ocean days in San Diego",
+            "permit": "2026 base license: $32.40 for two consecutive days, for either residents or visitors. Two separate one-day licenses cost $42.18. The two-day option saves $9.78. Neither option needs Ocean Enhancement Validation. Species cards, access costs and boat costs are separate.",
+            "source": "https://wildlife.ca.gov/Licensing/Fishing",
+            "authority": "CDFW",
+            "checked": "2026-12-02"
+          },
+          {
+            "trip": "Worked cost: ten visitor days south of Point Arguello",
+            "permit": "2026 ten-day license $64.54 + Ocean Enhancement Validation $7.30 = $71.84. Add any required species cards separately. This example assumes ocean fishing outside the public-pier exemption.",
+            "source": "https://wildlife.ca.gov/Licensing/Fishing",
+            "authority": "CDFW",
+            "checked": "2026-12-02"
+          },
+          {
+            "trip": "Worked cost: four separate freshwater days for a resident",
+            "permit": "2026 four one-day licenses cost $84.36. A resident 365-day license costs $64.54, a saving of $19.82. This compares base licenses only. A second rod or a report-card species can add a fee.",
+            "source": "https://wildlife.ca.gov/Licensing/Fishing",
+            "authority": "CDFW",
+            "checked": "2026-12-02"
+          },
+          {
+            "trip": "Next free fishing days",
+            "permit": "July 3 and September 4, 2027. Anyone can fish without a sport fishing license on these days. Bag limits, size limits, gear rules, hours, closures and required species report cards still apply.",
+            "source": "https://wildlife.ca.gov/Licensing/Fishing/Free-Fishing-Days",
+            "authority": "CDFW",
+            "checked": "2026-12-02"
+          }
+        ],
+        "checklist": [
+          "Choose the exact fishing dates before you buy a short-term license.",
+          "Check whether you qualify as a California resident or need a non-resident option.",
+          "Check the water, target species and open season on CDFW before you choose report cards.",
+          "Add Ocean Enhancement Validation for ocean fishing south of Point Arguello unless your license is the one-day or two-day option.",
+          "Check second-rod and crab-trap requirements for your gear and water.",
+          "Carry the valid license and every required report card. Do not assume a phone image replaces a report card.",
+          "Set a reminder for each report-card deadline, even if you catch nothing."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a California fishing license in 2026?",
+          "a": "The standard 365-day license costs $64.54 for a resident and $174.14 for a non-resident. Those are CDFW’s 2026 retail fees. Report cards and validations can cost extra. The published 2027 fees are $66.96 and $180.36 respectively."
+        },
+        {
+          "q": "Which California fishing license should a non-resident buy?",
+          "a": "Match the license to your fishing dates. The 2026 options are $21.09 for one day, $32.40 for two consecutive days, $64.54 for ten consecutive days, or $174.14 for 365 days. Check required cards and ocean validation separately."
+        },
+        {
+          "q": "Do seniors get a free or discounted California fishing license?",
+          "a": "Age alone does not give you a free license. California residents aged 65 or older who receive SSI or CAPI can apply for the reduced-fee license: $10.04 in 2026 or $10.30 in 2027. CDFW requires annual proof of benefits. Required cards and validations still cost their regular fees."
+        },
+        {
+          "q": "Can I buy a one-day California fishing license online?",
+          "a": "Yes. CDFW sells the one-day license online for residents and non-residents. It costs $21.09 in 2026 or $21.86 in 2027 and covers one specified day. It does not require Ocean Enhancement Validation, but species report cards can still apply."
+        },
+        {
+          "q": "At what age do you need a fishing license in California?",
+          "a": "The general requirement starts at age 16. A child under 16 does not need the sport fishing license but still needs a required species report card. Keep the child’s report-card requirements separate from the adult’s license purchase."
+        },
+        {
+          "q": "Do I need a license for catch-and-release fishing?",
+          "a": "Generally yes, from age 16 unless an exemption applies. The license requirement covers an attempt to take fish, not only fish you keep. Sturgeon fishing also requires the appropriate report card even though CDFW lists it as catch-and-release only."
+        },
+        {
+          "q": "Who qualifies for a free California fishing license?",
+          "a": "CDFW lists qualifying blind people, people with developmental disabilities, qualifying severely mobility-impaired California residents, and low-income Native American California residents. Each category has documentation rules. These are applications for a license, not automatic exemptions. Follow the CDFW application for your category."
+        },
+        {
+          "q": "Does a California license expire on December 31?",
+          "a": "A standard 365-day license lasts 365 days from purchase. Report cards follow their own validity periods. The 2026 steelhead card ends December 31, 2026; the next short-season card runs January 1–April 30, 2027."
+        },
+        {
+          "q": "When can I fish without a license in California?",
+          "a": "Children under 16, anglers on qualifying public ocean or bay piers, and anglers on official free fishing days have sport-license exemptions. CDFW lists July 3 and September 4 for 2027. Required report cards, seasons, gear rules and catch limits still apply."
+        },
+        {
+          "q": "Does California sell lifetime fishing licenses?",
+          "a": "Yes, for California residents. CDFW sets the price by age and sells an additional fishing privilege package separately. Use its current lifetime fee schedule and contact a CDFW License Sales Office for the first purchase; a lifetime package does not remove current fishing rules."
+        }
+      ]
     },
     {
       "id": "us-colorado",
