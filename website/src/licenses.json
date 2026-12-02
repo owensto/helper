@@ -14858,14 +14858,18 @@
         "url": "https://fisheriesdept.gov.lk/regulations/"
       },
       "buyUrl": null,
-      "summary": "Recreational anglers need a licence, including tourists. The tourist fee is charged per day; a boat's registration is a separate requirement.",
+      "summary": "Every recreational angler in Sri Lanka—including foreign tourists fishing from shore, charter boat, or snorkeling—needs a recreational fishing licence issued by the Department of Fisheries and Aquatic Resources (DFAR) under the Recreational Fishing Management Regulations 2023 (Gazette Extraordinary No. 2319/19, Regulations 2–3 and 20). Under Schedule B, tourist visa holders pay 500 LKR per fishing day, foreign residence visa holders pay 5,000 LKR per year, Sri Lankan nationals pay 1,000 LKR per year, and any boat used for recreational fishing requires separate Form C vessel registration plus four mandatory safety and insurance documents before a licence is issued (Regulations 12–14).",
       "whoNeedsOne": [
-        "Anyone who takes part in recreational fishing."
+        "Every individual engaging in recreational fishing—sport fishing, angling, game fishing, or leisure fishing using snorkeling techniques—in marine, brackish, or inland waters (Regulations 2, 3, and 20).",
+        "Both local nationals and foreign visitors (tourist visa holders, residence visa holders, and foreign recreational fishing companies) (Schedule B).",
+        "Every owner operating a boat or yacht for recreational fishing must separately register the vessel in Form C before applying for a recreational fishing licence (Regulations 12–13)."
       ],
-      "exemptions": [],
+      "exemptions": [
+        "Gazette Extraordinary No. 2319/19 grants no general tourist, shoreline, youth, or catch-and-release exemption: Regulation 3 prohibits any person from engaging in recreational fishing except under a licence issued under these regulations."
+      ],
       "options": [
         {
-          "name": "Tourist visa holder recreational licence fee",
+          "name": "Foreign tourist visa holder (individual)",
           "who": "non-resident",
           "duration": "Per fishing day",
           "price": 500,
@@ -14873,49 +14877,179 @@
           "water": "both"
         },
         {
-          "name": "Foreign residence visa holder licence",
+          "name": "Foreign residence visa holder (individual)",
           "who": "resident",
           "duration": "1 year",
           "price": 5000,
+          "currency": "LKR",
+          "water": "both"
+        },
+        {
+          "name": "Foreign company recreational licence",
+          "who": "non-resident",
+          "duration": "1 year (per person)",
+          "price": 6000,
+          "currency": "LKR",
+          "water": "both"
+        },
+        {
+          "name": "Sri Lankan national (individual)",
+          "who": "resident",
+          "duration": "1 year",
+          "price": 1000,
+          "currency": "LKR",
+          "water": "both"
+        },
+        {
+          "name": "Sri Lankan national company",
+          "who": "resident",
+          "duration": "1 year (per person)",
+          "price": 1000,
           "currency": "LKR",
           "water": "both"
         }
       ],
       "extras": [
         {
-          "name": "Recreational vessel registration",
-          "when": "For a boat used for recreational fishing.",
-          "price": null,
+          "name": "Recreational boat registration — NTRB / MTRB (traditional non-motorised or motorised boat)",
+          "when": "Annual Form C vessel registration required before obtaining a licence (Schedule C, Nationals rate).",
+          "price": 500,
+          "currency": "LKR"
+        },
+        {
+          "name": "Recreational boat registration — IDAY (inboard single-day boat)",
+          "when": "Annual Form C vessel registration (Schedule C, Nationals rate).",
+          "price": 1500,
+          "currency": "LKR"
+        },
+        {
+          "name": "Recreational boat registration — OFRP (outboard FRP boat)",
+          "when": "Annual Form C vessel registration (Schedule C, Nationals rate).",
+          "price": 2000,
+          "currency": "LKR"
+        },
+        {
+          "name": "Recreational boat registration — IMUL / Yacht (inboard multi-day boat or yacht)",
+          "when": "Annual Form C vessel registration (Schedule C, Nationals rate).",
+          "price": 5000,
           "currency": "LKR"
         }
       ],
-      "saltwater": null,
-      "guidedTrips": "The rules require fishing authority and vessel registration. Confirm that the operator arranges the required permission for each client.",
+      "saltwater": "Covered by the same DFAR recreational fishing licence as inland waters. Schedule A allows handline, rod and reel (popping, jigging, fly fishing, trolling, casting, and live/dead baiting with circle hooks only), and diving/snorkeling; Marine Protected Areas declared by DFAR or the Department of Wildlife Conservation remain closed (Regulation 8(6)).",
+      "guidedTrips": "Every charter vessel must hold a current Form D Certificate of Registration on board (valid 1 year, renewed 1 month before expiry) backed by four mandatory documents under Regulation 14: a DFAR skipper licence with Schedule D training (Ocean University of Sri Lanka, CINEC, or DFAR-approved course), a seaworthiness certificate, essential lifesaving gear for crew and passengers, and comprehensive crew/passenger insurance from an IRCSL-approved insurer. Charter owners must also submit quarterly Schedule E catch-and-release and landed-catch logs to DFAR (Regulations 18–19). Confirm your operator handles each guest's Form A personal licence before departure.",
       "keyRules": [
-        "Show your licence to an authorised officer on request.",
-        "Release protected fish alive.",
-        "Do not sell or export recreational catch.",
-        "Do not use stainless-steel hooks.",
-        "Respect closed seasons and protected areas."
+        "No stainless-steel hooks anywhere in recreational fishing (Regulation 8(3)); live or dead baiting is permitted ONLY with circle hooks (Schedule A, item 2(d)).",
+        "Keep a de-hooker and line cutter on board whenever required to release fish alive (Regulation 8(8)).",
+        "Live-release handling is mandatory by law: use wet hands or a wet rag, avoid lifting fish out of the water to unhook, release live fish as soon as possible, and release all endangered, threatened, and protected (ETP) species alive (Regulations 6–7).",
+        "Never buy, sell, export, or transship any recreational catch (Regulation 8(1)–(2)).",
+        "Only Schedule A operations are lawful: handline, rod and reel (popping, jigging, fly fishing, circle-hook live/dead baiting, trolling, casting), and diving/snorkeling (Regulation 8(5) & Schedule A).",
+        "Do not fish during DFAR closed seasons or inside spawning/breeding zones or Marine Protected Areas declared by DFAR or the Department of Wildlife Conservation (Regulation 8(6)), and never catch species protected under the Fisheries Act No. 2 of 1996 or the Fauna and Flora Protection Ordinance (Cap. 469) (Regulation 8(4)).",
+        "Do not leave fishing gear unattended except for designated passive techniques, and never dump waste, fuel, oil, or chemicals into marine, brackish, freshwater, or shore ecosystems (Regulation 8(7), (9)).",
+        "Carry and produce your Form B licence (and vessel Form D certificate, if boating) on request to any Authorized Officer—including DFAR officers, Police/Army/Air Force officers (Sergeant or above), and Navy officers (Petty Officer or above) (Regulations 5 and 20)."
       ],
-      "howToBuy": "Fill in Form A with your passport number and the boat's registration number. Give it with the fee to the District Fisheries Office, which sends it to the Director General of Fisheries and Aquatic Resources.",
+      "howToBuy": "Complete Form A (Schedule E) with your full name, address, NIC or passport number, nationality, contact details, vessel registration number (if fishing from a boat), and intended fishing techniques. Submit Form A with the Schedule B fee to the District Fisheries Office (or via your licensed charter operator) for forwarding to the Director General of Fisheries and Aquatic Resources, who issues the licence on Form B. Renewals must be filed one month prior to expiry (Regulations 9–11).",
       "sources": [
         {
-          "title": "Department regulations list",
-          "url": "https://fisheriesdept.gov.lk/regulations/"
-        },
-        {
-          "title": "Recreational Fishing Management Regulations 2023, official gazette",
-          "url": "https://www.documents.gov.lk/view/extra-gazettes/2023/2/2319-19_E.pdf"
-        },
-        {
-          "title": "Official gazette copy hosted by FAO",
+          "title": "Recreational Fishing Management Regulations 2023 — Gazette Extraordinary No. 2319/19 (13 Feb 2023, FAOLEX full PDF)",
           "url": "https://faolex.fao.org/docs/pdf/SRL231518.pdf"
+        },
+        {
+          "title": "Department of Fisheries and Aquatic Resources (DFAR) — Regulations Portal",
+          "url": "https://fisheriesdept.gov.lk/regulations/"
         }
       ],
-      "checked": "2026-11-20",
-      "checkOfficial": "Confirm the issued tourist licence dates: the regulations state annual validity but charge tourist visa holders per day.",
-      "contentModified": "2026-11-20"
+      "checked": "2026-12-02",
+      "checkOfficial": "Confirm exact issued dates on Form B for tourist visitors: Regulation 10 states a one-year licence validity while Schedule B charges tourist visa holders 500 LKR per fishing day; also verify any local municipal or wildlife-park entry rule if fishing inland reservoirs or Nuwara Eliya waters.",
+      "contentModified": "2026-12-02",
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Foreign tourist — shore or charter rod & line / handline",
+            "permit": "500 LKR per fishing day (Form A application -> Form B licence; passport number and fishing methods required).",
+            "authority": "Gazette 2319/19, Regs 3, 9–10 & Schedule B(02)(a)",
+            "source": "https://faolex.fao.org/docs/pdf/SRL231518.pdf",
+            "checked": "2026-12-02"
+          },
+          {
+            "trip": "Foreign resident (residence visa) or foreign company",
+            "permit": "5,000 LKR/year for an individual residence visa holder; 6,000 LKR/year per person for a foreign company (renew 1 month prior).",
+            "authority": "Gazette 2319/19, Regs 10–11 & Schedule B(02)(b)–(c)",
+            "source": "https://faolex.fao.org/docs/pdf/SRL231518.pdf",
+            "checked": "2026-12-02"
+          },
+          {
+            "trip": "Sri Lankan national (individual or local company)",
+            "permit": "1,000 LKR/year per individual or per person under a national company licence (Form A -> Form B).",
+            "authority": "Gazette 2319/19, Regs 9–10 & Schedule B(01)",
+            "source": "https://faolex.fao.org/docs/pdf/SRL231518.pdf",
+            "checked": "2026-12-02"
+          },
+          {
+            "trip": "Charter boat / recreational vessel (operator check)",
+            "permit": "Form D Certificate of Registration on board (500–5,000 LKR/yr under Schedule C) + DFAR skipper licence (Ocean Univ./CINEC), seaworthiness cert, lifesaving gear, and IRCSL-approved passenger insurance.",
+            "authority": "Gazette 2319/19, Regs 12–16, Schedule C & Schedule D",
+            "source": "https://faolex.fao.org/docs/pdf/SRL231518.pdf",
+            "checked": "2026-12-02"
+          },
+          {
+            "trip": "Live baiting, dead baiting, popping, jigging, fly, trolling, or snorkeling",
+            "permit": "All listed in Schedule A as prescribed operations—but live/dead baiting requires circle hooks ONLY, stainless-steel hooks are banned, and a de-hooker + line cutter must be on board.",
+            "authority": "Gazette 2319/19, Regs 8(3), 8(5), 8(8), 20 & Schedule A",
+            "source": "https://faolex.fao.org/docs/pdf/SRL231518.pdf",
+            "checked": "2026-12-02"
+          },
+          {
+            "trip": "Catch handling, ETP species & protected zones",
+            "permit": "Unhook in water with wet hands/rag; release ETP species alive; no sale, export, or transshipment; no fishing in DFAR/DWC Marine Protected Areas, spawning zones, or closed seasons; quarterly vessel catch logs required.",
+            "authority": "Gazette 2319/19, Regs 6–8, 18–19 & Schedule E",
+            "source": "https://faolex.fao.org/docs/pdf/SRL231518.pdf",
+            "checked": "2026-12-02"
+          }
+        ],
+        "checklist": [
+          "Pack your passport and submit Form A (with intended methods and boat registration number, if boating) to the District Fisheries Office or confirm your licensed charter submits it before your trip (Regulation 9).",
+          "Budget 500 LKR per fishing day as a tourist visa holder (5,000 LKR/year for foreign residence visa holders; 1,000 LKR/year for nationals) under Schedule B.",
+          "Before boarding a charter boat, verify the operator carries Form D vessel registration, a DFAR skipper licence, a seaworthiness certificate, lifejackets/safety gear, and IRCSL-approved passenger insurance (Regulations 12 and 14).",
+          "Strip all stainless-steel hooks from your tackle box and rig circle hooks for any live-bait or dead-bait setups (Regulation 8(3) and Schedule A).",
+          "Confirm a de-hooker and line cutter are on board, and unhook released fish in the water using wet hands or a wet rag (Regulations 7 and 8(8)).",
+          "Check DFAR closed seasons and Department of Wildlife Conservation (DWC) Marine Protected Area boundaries—fishing inside protected/spawning zones or keeping Cap. 469 protected species is illegal (Regulation 8(4), (6)).",
+          "Keep your Form B licence accessible at all times for inspection by DFAR officers, Police/Army/Air Force (Sergeant+), or Navy (Petty Officer+), and never sell or export recreational catch (Regulations 5, 8(1), and 20)."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much does a Sri Lanka fishing licence cost for foreign tourists?",
+          "a": "Under Schedule B of the Recreational Fishing Management Regulations 2023 (Gazette Extraordinary No. 2319/19), individual foreign tourist visa holders pay 500 LKR per fishing day. Foreigners on a residence visa pay 5,000 LKR per year, foreign companies pay 6,000 LKR per person per year, and Sri Lankan nationals pay 1,000 LKR per year."
+        },
+        {
+          "q": "Do tourists fishing from the beach or shore in Sri Lanka need a licence?",
+          "a": "Yes. Regulations 2 and 3 apply to any person engaging in recreational fishing—including shore-based angling and leisure snorkeling techniques defined in Regulation 20—with no shoreline or tourist exemption."
+        },
+        {
+          "q": "Are stainless-steel hooks or J-hooks allowed when bait fishing in Sri Lanka?",
+          "a": "No stainless-steel hooks are allowed for any recreational fishing (Regulation 8(3)). In addition, Schedule A item 2(d) restricts live-baiting and dead-baiting strictly to circle hooks, and Regulation 8(8) requires a de-hooker and line cutter on board when live release is needed."
+        },
+        {
+          "q": "What documents must a Sri Lanka fishing charter boat have?",
+          "a": "Under Regulations 12–14, every recreational fishing vessel must hold a valid annual Form D Certificate of Registration on board (fees 500–5,000 LKR under Schedule C), plus a DFAR skipper licence with Schedule D training (Ocean University of Sri Lanka, CINEC, or approved institute), a seaworthiness certificate, essential lifesaving gear, and comprehensive crew and passenger insurance approved by the Insurance Regulatory Commission of Sri Lanka (IRCSL)."
+        },
+        {
+          "q": "Which fishing methods are legal for recreational anglers in Sri Lanka?",
+          "a": "Regulation 8(5) restricts anglers to methods listed in Schedule A: handline fishing, rod-and-reel operations (popping, jigging, fly fishing, live/dead baiting with circle hooks only, trolling, and casting), and diving/snorkeling. Any unlisted fishing method is prohibited."
+        },
+        {
+          "q": "Can I keep, sell, or export fish caught on a recreational trip in Sri Lanka?",
+          "a": "You may not purchase, sell, export, or transship any recreational catch (Regulation 8(1)–(2)). All endangered, threatened, and protected (ETP) fish species must be released alive (Regulation 6), and species listed as prohibited under the Fisheries Act No. 2 of 1996 or the Fauna and Flora Protection Ordinance (Cap. 469) may not be caught (Regulation 8(4))."
+        },
+        {
+          "q": "Where is recreational fishing banned in Sri Lanka?",
+          "a": "Regulation 8(6) bans recreational fishing during DFAR-declared closed seasons and inside fish spawning or breeding areas or Marine Protected Areas declared by DFAR or the Department of Wildlife Conservation (DWC). Always check local park or municipal rules before fishing inland reservoirs or highland streams such as Nuwara Eliya."
+        },
+        {
+          "q": "Who can inspect my fishing licence in Sri Lanka?",
+          "a": "Under Regulations 5 and 20, you must produce your Form B licence (and vessel Form D certificate if boating) on request to any Authorized Officer—defined as any officer authorized by the DFAR Director General under Section 46(1) of the Act, any Police, Army, or Air Force officer of Sergeant rank or above, or any Navy officer of Petty Officer rank or above."
+        }
+      ]
     },
     {
       "id": "tz",
