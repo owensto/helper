@@ -2089,10 +2089,10 @@
       "region": null,
       "authority": {
         "name": "Ministry of Fisheries and Aquaculture",
-        "url": "https://www.gov.br/pt-br/servicos/solicitar-licenca-de-pescador-amador-ou-esportivoo?id=23799&origem=servico"
+        "url": "https://www.gov.br/pt-br/servicos/solicitar-licenca-de-pescador-amador-ou-esportivoo"
       },
-      "buyUrl": "https://www.gov.br/pt-br/servicos/solicitar-licenca-de-pescador-amador-ou-esportivoo?id=23799&origem=servico",
-      "summary": "Recreational anglers generally need a federal licence, including foreign visitors. Some states also require a local licence, and protected waters can have extra restrictions.",
+      "buyUrl": "https://www.gov.br/pt-br/servicos/solicitar-licenca-de-pescador-amador-ou-esportivoo",
+      "summary": "A Brazil fishing license costs R$20 a year from shore or R$60 from a boat, with shore fishing included. A Brazilian citizen can apply for a tourist without a CPF using passport details. Submit the completed form after payment, then check state permits and closures for your exact water.",
       "whoNeedsOne": [
         "Brazilian and foreign recreational anglers who do not qualify for an exemption."
       ],
@@ -2131,7 +2131,7 @@
         "Do not sell a recreational catch.",
         "Complete and submit the application; payment alone does not complete it."
       ],
-      "howToBuy": "Apply through gov.br. The 2026 ministry guide allows a Brazilian citizen to apply for a foreign visitor without a CPF, using passport details.",
+      "howToBuy": "Use the official gov.br service. With a valid CPF, apply through your own account. Without a CPF, ask a Brazilian citizen to use the foreign-visitor option and enter your passport number, address and personal details. Choose shore or boat fishing, pay, then select Enviar solicitação to submit the completed form.",
       "sources": [
         {
           "title": "Federal licence service and fees",
@@ -2140,11 +2140,119 @@
         {
           "title": "2026 ministry guide, including visitors without a CPF",
           "url": "https://www.gov.br/mpa/pt-br/assuntos/pesca-amadora-e-esportiva/Cartilhadapescaamadoraeesportiva_online.pdf"
+        },
+        {
+          "title": "MPA: tourist passport application, fees and final submission",
+          "url": "https://www.gov.br/mpa/pt-br/assuntos/cadastro-registro-e-monitoramento/pescadora-e-pescador-amador-ou-esportivo/solicitar-registro-de-pescador-amador-1"
+        },
+        {
+          "title": "Minas Gerais IEF: separate state licence and required documents",
+          "url": "https://www.mg.gov.br/servico/obter-licencas-para-pesca-amadora"
         }
       ],
-      "checked": "2026-11-28",
-      "checkOfficial": "Confirm the state licence, closed seasons and current visitor application route. No guide-client exemption was confirmed. Check with the authority before relying on a free-fishing day or an additional local stamp.",
-      "contentModified": "2026-11-15"
+      "checked": "2026-12-01",
+      "checkOfficial": "Check the issued licence and local rules before fishing. The ministry page gives up to 24 hours for Pix or card issue, while the central service page gives up to three days. Neither payment nor a booking confirmation replaces an issued licence. Confirm any state permit, closed season and protected-water permission.",
+      "contentModified": "2026-12-01",
+      "title": "Brazil Fishing License: Tourist Fees & No-CPF Steps",
+      "h1": "Brazil fishing license: tourist fees and no-CPF steps",
+      "description": "Brazil fishing licences cost R$20 from shore or R$60 from a boat per year. See the passport route without a CPF, payment steps and state permit checks.",
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Shore fishing without a boat",
+            "permit": "R$20 for one year: choose desembarcada. State and protected-water restrictions still apply.",
+            "source": "https://www.gov.br/pt-br/servicos/solicitar-licenca-de-pescador-amador-ou-esportivoo",
+            "authority": "gov.br federal service",
+            "checked": "2026-12-01"
+          },
+          {
+            "trip": "Boat fishing, with shore sessions too",
+            "permit": "R$60 for one year: embarcada also covers desembarcada. Do not buy both federal categories for the same trip.",
+            "source": "https://www.gov.br/mpa/pt-br/assuntos/cadastro-registro-e-monitoramento/pescadora-e-pescador-amador-ou-esportivo/solicitar-registro-de-pescador-amador-1",
+            "authority": "Ministry of Fisheries and Aquaculture",
+            "checked": "2026-12-01"
+          },
+          {
+            "trip": "Tourist without a CPF",
+            "permit": "A Brazilian citizen can apply for you with passport and address details through the foreigner-without-CPF option.",
+            "source": "https://www.gov.br/mpa/pt-br/assuntos/cadastro-registro-e-monitoramento/pescadora-e-pescador-amador-ou-esportivo/solicitar-registro-de-pescador-amador-1",
+            "authority": "Ministry of Fisheries and Aquaculture",
+            "checked": "2026-12-01"
+          },
+          {
+            "trip": "Pix or card payment",
+            "permit": "Submit the form after payment. Official pages differ: the ministry says up to 24 hours; the central service says up to three days.",
+            "source": "https://www.gov.br/pt-br/servicos/solicitar-licenca-de-pescador-amador-ou-esportivoo",
+            "authority": "gov.br federal service; compare MPA source below",
+            "checked": "2026-12-01"
+          },
+          {
+            "trip": "Boleto payment",
+            "permit": "Attach proof of payment. The federal service gives up to seven days after the receipt is submitted for final issue.",
+            "source": "https://www.gov.br/pt-br/servicos/solicitar-licenca-de-pescador-amador-ou-esportivoo",
+            "authority": "gov.br federal service",
+            "checked": "2026-12-01"
+          },
+          {
+            "trip": "A trip before the final licence arrives",
+            "permit": "The federal service states that applicants receive a provisional licence valid for 30 days. Download the document; do not use a payment receipt alone.",
+            "source": "https://www.gov.br/pt-br/servicos/solicitar-licenca-de-pescador-amador-ou-esportivoo",
+            "authority": "gov.br federal service",
+            "checked": "2026-12-01"
+          },
+          {
+            "trip": "Fishing in Minas Gerais",
+            "permit": "Check the separate IEF state licence. Carry it with payment proof and photo ID. Its application asks for a CPF; confirm the visitor route with IEF.",
+            "source": "https://www.mg.gov.br/servico/obter-licencas-para-pesca-amadora",
+            "authority": "Minas Gerais IEF",
+            "checked": "2026-12-01"
+          }
+        ],
+        "checklist": [
+          "Write down your fishing dates, state, water and whether you will use a boat.",
+          "Choose R$20 shore coverage or R$60 boat coverage, which includes shore fishing.",
+          "If you have no CPF, arrange a Brazilian citizen to submit the passport application.",
+          "Check your name, passport number and address before the application is sent.",
+          "Pay through the official service, then complete Enviar solicitação.",
+          "For a boleto payment, attach the payment receipt when the service requests it.",
+          "Download the issued licence and check its category and dates before the trip.",
+          "Confirm the state permit, closed season, species rules and access for the exact water."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Can a tourist get a Brazil fishing license without a CPF?",
+          "a": "Yes. The Ministry of Fisheries and Aquaculture allows a Brazilian citizen to apply for a foreign visitor. The application uses the visitor’s passport number, address and personal details. Use the foreigner-without-CPF option in the official service. This federal route does not establish the process for a separate state permit."
+        },
+        {
+          "q": "Does the boat licence include shore fishing?",
+          "a": "Yes. The ministry states that the R$60 embarcada category includes shore fishing. The R$20 desembarcada category is for fishing without a boat. Both are federal categories; local restrictions still apply. A mixed boat-and-bank holiday therefore needs the boat category rather than two federal purchases."
+        },
+        {
+          "q": "Is paying the fee enough to finish the application?",
+          "a": "No. Return to the form and select Enviar solicitação. The ministry warns that payment alone does not complete the request. Check the application status after submission. For a boleto payment, provide the receipt through the service when it was not attached during the initial application."
+        },
+        {
+          "q": "How long does the final licence take?",
+          "a": "Allow time before the trip. The ministry page states up to 24 hours after submission for Pix or card payments. The central service page states up to three days for those methods. It gives up to seven days after a boleto receipt is submitted. Check the actual issued document rather than assuming approval."
+        },
+        {
+          "q": "Can I fish while I wait for the final licence?",
+          "a": "The central federal service states that applicants receive a provisional licence valid for 30 days. Check that you have that issued document and that its dates cover the trip. Payment alone is not the provisional licence. State permits, species restrictions and closures still need their own checks."
+        },
+        {
+          "q": "Does a federal licence replace a Minas Gerais licence?",
+          "a": "Do not assume that it does. The federal service warns that some states require an additional licence. Minas Gerais IEF has its own application and requires the state licence, payment proof and photo ID. Its form asks for a CPF, so visitors without one should confirm the state process with IEF before travel."
+        },
+        {
+          "q": "Can a fishing lodge obtain the licence for me?",
+          "a": "A Brazilian citizen can use the federal application on behalf of a foreigner without a CPF. Ask the lodge who will submit it and request the issued document before fishing. This is an application route, not an exemption for guided clients. Do not assume that every operator includes permits in its booking price."
+        },
+        {
+          "q": "Does a fishing licence let me fish during a closed season?",
+          "a": "No. The federal licence remains subject to federal, state and municipal restrictions. Check the water and dates with the responsible local authority. Minas Gerais, for example, publishes separate piracema restrictions. Do not apply one state’s dates or permitted methods to the Amazon, another state or a protected area."
+        }
+      ]
     },
     {
       "id": "cl-national",
@@ -2383,7 +2491,7 @@
           "url": "https://faolex.fao.org/docs/pdf/cub211923.pdf"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-01",
       "checkOfficial": "Confirm current visitor eligibility, fees, shore exemptions and whether the operator's authorization covers each guest. Published temporary-resident fees are not assumed to apply to tourists. Check with the authority before relying on a free-fishing day or an additional local stamp.",
       "contentModified": "2026-11-20"
     },

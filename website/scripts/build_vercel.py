@@ -57,11 +57,13 @@ def version_assets(dist):
             page.write_text(result)
 
 def main():
+    from bundle_styles import bundle_styles
     env = os.environ.copy()
     origin = production_origin(env)
     env.update(SITE_URL=origin, ATLAS_HOSTING="vercel", ATLAS_FORMS_ENABLED="false")
     subprocess.run([sys.executable, "scripts/compile_release.py"], cwd=ROOT, env=env, check=True)
     subprocess.run([sys.executable, "scripts/build.py"], cwd=ROOT, env=env, check=True)
+    bundle_styles(ROOT / "dist")
     version_assets(ROOT / "dist")
     rules = redirect_rules(ROOT / "dist/_redirects")
     config_path = ROOT / "vercel.json"
