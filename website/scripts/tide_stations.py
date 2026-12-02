@@ -106,6 +106,8 @@ def install(pages, root, add, trips):
     for s in stations:
         name, state, rows = s['name'], s['stateName'], s['rows']
         short = name.split(',')[0]
+        if sum(t['state'] == s['state'] and t['name'].split(',')[0] == short for t in stations) > 1:
+            short = name
         days = {}
         for t, v, k in rows:
             days.setdefault(t[:10], []).append((t, v, k))

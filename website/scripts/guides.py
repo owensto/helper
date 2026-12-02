@@ -184,12 +184,19 @@ def rich_image(image, eager=False, sizes='(max-width: 700px) calc(100vw - 32px),
 
 
 def rich_table(table, title):
+    def cell(value):
+        if isinstance(value, dict):
+            url = value['url']
+            if not url.startswith('https://'):
+                raise ValueError('Table source links must use HTTPS')
+            return link(url, value['text'])
+        return E(str(value))
     out = '<p class="gr-table-hint">Swipe the table to compare all columns.</p><div class="gr-table-wrap" role="region" tabindex="0" aria-label="' + E(title, quote=True) + '"><table>'
     if table.get('caption'):
         out += '<caption><span>' + E(table['caption']) + '</span></caption>'
     out += '<thead><tr>' + ''.join('<th scope="col">' + E(h) + '</th>' for h in table['heads']) + '</tr></thead><tbody>'
     for row in table['rows']:
-        out += '<tr><th scope="row">' + E(str(row[0])) + '</th>' + ''.join('<td>' + E(str(c)) + '</td>' for c in row[1:]) + '</tr>'
+        out += '<tr><th scope="row">' + E(str(row[0])) + '</th>' + ''.join('<td>' + cell(c) + '</td>' for c in row[1:]) + '</tr>'
     return out + '</tbody></table></div>'
 
 

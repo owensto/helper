@@ -1808,7 +1808,7 @@
       "shortTitle": "Ice safety",
       "title": "Minnesota DNR — Ice safety",
       "url": "https://www.dnr.state.mn.us/safety/ice/index.html",
-      "checked": "2026-11-13",
+      "checked": "2026-12-02",
       "status": "source-checked",
       "scopeNote": "Ice is never completely safe; thickness and appearance alone do not establish strength.",
       "group": "Government/agency"
@@ -1818,7 +1818,7 @@
       "shortTitle": "Fish house questions and packing",
       "title": "Minnesota Recreational Rentals — Fish house questions and packing",
       "url": "https://www.icefishmn.com/fish-house-faqs",
-      "checked": "2026-11-15",
+      "checked": "2026-12-02",
       "status": "source-checked",
       "scopeNote": "Operator-specific meeting arrangements, equipment requests, packing and cancellation terms.",
       "group": "Independent"
@@ -1828,7 +1828,7 @@
       "shortTitle": "Ice fishing trips and rentals",
       "title": "Minnesota Guide Service — Ice fishing trips and rentals",
       "url": "https://www.minnesotaguideservice.com/services/ice-fishing",
-      "checked": "2026-11-15",
+      "checked": "2026-12-02",
       "status": "source-checked",
       "scopeNote": "Day and sleeper formats; rental equipment add-ons differ from fully guided inclusions. No price recommendation.",
       "group": "Independent"
@@ -1838,7 +1838,7 @@
       "shortTitle": "Ice fishing and sleeper houses",
       "title": "Lakeroad Lodge — Ice fishing and sleeper houses",
       "url": "https://lakeroadlodge.com/ice-fishing-lake-of-the-woods/",
-      "checked": "2026-11-14",
+      "checked": "2026-12-02",
       "status": "source-checked",
       "scopeNote": "Guests bring bedding and tackle for sleeper houses; generator rental is separate.",
       "group": "Independent"
@@ -1848,7 +1848,7 @@
       "shortTitle": "Ice Castle rentals",
       "title": "FishTraxx — Ice Castle rentals",
       "url": "https://www.fishtraxx.com/ice-castle-fish-house-rentals.html",
-      "checked": "2026-11-14",
+      "checked": "2026-12-02",
       "status": "source-checked",
       "scopeNote": "Operator lists generator and fuel included, rods on request, electronics as rentals.",
       "group": "Independent"
@@ -1910,7 +1910,7 @@
       "shortTitle": "Learn to ice fish",
       "group": "Government/agency",
       "type": "official-agency",
-      "checked": "2026-11-15",
+      "checked": "2026-12-02",
       "status": "text-inspected",
       "scopeNote": "Read expanded guidance in Orca. Layer choices, waterproof boots, rental equipment, offline regulations, and ice/CO cautions."
     },
@@ -9936,22 +9936,21 @@
     },
     {
       "slug": "minnesota-fish-house-rental-checklist",
-      "title": "Minnesota fish house rental: compare two trips",
-      "description": "Compare Minnesota guided ice trips and fish house rentals: instruction, tackle, transport, sleeper supplies, and a printable two-quote worksheet.",
+      "title": "Minnesota fish house rental vs guided ice fishing",
+      "description": "Compare guided ice fishing and Minnesota fish house rentals with dated operator rates, equipment costs, a worked budget and a printable quote worksheet.",
       "category": "MINNESOTA / FIRST ICE TRIP",
       "destination": "na-us-mn-001",
       "rich": true,
       "published": "2026-11-13",
-      "updated": "2026-11-15",
+      "updated": "2026-12-02",
       "new": true,
       "hero": {
         "name": "minnesota-rental-planner",
         "alt": "Two short ice rods beside fishing holes in a wooden rental house, with boots, a bag, and a checklist."
       },
-      "quickAnswer": "Choose the amount of help you need before you compare the price. Ask who teaches the fishing setup, who takes you to the house, and how you return early. Then separate supplied gear from your own packing list. Get the changed-conditions policy in writing before you pay.",
+      "quickAnswer": "Choose guided ice fishing if your group needs tackle setup and instruction; choose a fish house rental if you can fish independently. Minnesota Guide Service lists a four-hour rental at $200 for up to three anglers, with tackle extra, and guided trips from $550. Confirm the exact duration, transport and supplies.",
       "quickSources": [
-        "daily-mn-service",
-        "daily-mn-rental"
+        "daily-mn-service"
       ],
       "facts": [
         {
@@ -9968,6 +9967,118 @@
         }
       ],
       "sections": [
+        {
+          "id": "operator-comparison",
+          "title": "What do Minnesota fish house rentals and guided trips cost?",
+          "paragraphs": [
+            "These are published US-dollar rates checked December 2, 2026, not quotes for your dates. The packages differ in duration and inclusions. Ask each operator for availability, transport, tax and cancellation terms before comparing the final price. A guide check-in does not mean a guide stays with your group."
+          ],
+          "sources": [
+            "daily-mn-service",
+            "daily-mn-lodge",
+            "daily-mn-traxx"
+          ],
+          "table": {
+            "heads": [
+              "Operator and format",
+              "Published rate",
+              "Included / extra",
+              "Source and check date"
+            ],
+            "rows": [
+              [
+                "Minnesota Guide Service: day house",
+                "$200 / 4 hours, 1–3 anglers",
+                "Heat and drilled holes. Rods/reels/tackle: $20 per angler/day; electronics: $25 per angler/day.",
+                {
+                  "text": "Operator · checked December 2, 2026",
+                  "url": "https://www.minnesotaguideservice.com/services/ice-fishing"
+                }
+              ],
+              [
+                "Minnesota Guide Service: guided",
+                "From $550, up to 3 anglers",
+                "Heated house, rods, reels, bait and instruction. The page lists 4-, 6- and 8-hour trips; confirm which rate applies.",
+                {
+                  "text": "Operator · checked December 2, 2026",
+                  "url": "https://www.minnesotaguideservice.com/services/ice-fishing"
+                }
+              ],
+              [
+                "Lakeroad Lodge: sleeper",
+                "$135 per person/night; 2-night minimum",
+                "Bait, road pass, heat and cooking equipment. Bring bedding and tackle. Generator with gas: $60/day.",
+                {
+                  "text": "Operator · checked December 2, 2026",
+                  "url": "https://lakeroadlodge.com/ice-fishing-lake-of-the-woods/"
+                }
+              ],
+              [
+                "FishTraxx: sleeper",
+                "$495/night Friday–Saturday; 4–6-person house",
+                "Bait, propane and generator fuel included; rods if needed. Flasher or camera: $35/day each. Bring bedding and cookware. Tax included.",
+                {
+                  "text": "Operator · checked December 2, 2026",
+                  "url": "https://www.fishtraxx.com/ice-castle-fish-house-rentals.html"
+                }
+              ]
+            ]
+          },
+          "callouts": [
+            {
+              "kind": "tip",
+              "title": "Check the price unit",
+              "text": "A per-person nightly price and a whole-house price are different. Multiply by the guest count and the required nights before adding extras."
+            }
+          ]
+        },
+        {
+          "id": "worked-budget",
+          "title": "How much can equipment add to a rental?",
+          "paragraphs": [
+            "For three anglers at Minnesota Guide Service, the listed four-hour house costs $200. Three tackle rentals add $60, and three electronics rentals add $75. The listed subtotal is $335, or $111.67 per person after rounding. Tax, transport and other charges are not resolved by this calculation; confirm them in your quote.",
+            "For two Lakeroad Lodge guests over the two-night minimum, the sleeper rate gives $540. Two days of the listed generator rental add $120: $660 total, or $330 each. Confirm the number of generator rental days. This overnight example is not a like-for-like alternative to the four-hour day house."
+          ],
+          "sources": [
+            "daily-mn-service",
+            "daily-mn-lodge"
+          ],
+          "table": {
+            "heads": [
+              "Calculation",
+              "Three-person day house",
+              "Two-person sleeper"
+            ],
+            "rows": [
+              [
+                "Base rate",
+                "$200",
+                "$135 × 2 guests × 2 nights = $540"
+              ],
+              [
+                "Equipment in this example",
+                "$20 × 3 + $25 × 3 = $135",
+                "$60 × 2 generator days = $120"
+              ],
+              [
+                "Listed subtotal",
+                "$335",
+                "$660"
+              ],
+              [
+                "Per person",
+                "$111.67",
+                "$330"
+              ]
+            ]
+          },
+          "checklist": [
+            "Match the guest count and trip duration on both quotes.",
+            "Mark every extra as included, priced or unanswered.",
+            "Ask whether transport and tax are in the total.",
+            "Save the cancellation terms with the written quote."
+          ]
+        },
         {
           "id": "formats",
           "title": "Do you need a day house, sleeper, or guided trip?",
@@ -10200,6 +10311,16 @@
           ]
         },
         {
+          "id": "moving-house",
+          "title": "Will a guide move the house if the fish do not bite?",
+          "paragraphs": [
+            "Ask who decides to move, whether the move is included, and whether your group must leave while it happens. FishTraxx says it moves houses and checks on guests, but does not promise a move on demand. A rental gives you the agreed service, not a guaranteed catch or a guaranteed second location."
+          ],
+          "sources": [
+            "daily-mn-traxx"
+          ]
+        },
+        {
           "id": "call",
           "title": "How do you turn the answers into a trip plan?",
           "howTo": true,
@@ -10251,6 +10372,10 @@
         {
           "q": "Does a fish house rental include a fishing guide?",
           "a": "Do not assume it does. Ask whether the booking includes teaching time, periodic check-ins, or only transport and a house. Get the service and equipment list in writing."
+        },
+        {
+          "q": "Is the cheapest listed rental the cheapest trip?",
+          "a": "Not necessarily. Compare the same hours, guest count and included gear. In the worked day-house example, tackle and electronics add $135 to the $200 rental before unresolved charges."
         }
       ],
       "relatedGuides": [
