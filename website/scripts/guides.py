@@ -321,6 +321,10 @@ def install(pages, root, origin, add, trips, trip_card, intro, bread):
     from photography import trip_metadata
     from preview_images import PREVIEWS, image_url
     content = catalog(root)
+    for guide in content['articles']:
+        if guide['slug'].startswith('how-to-tie-'):
+            fly = guide['slug'].removeprefix('how-to-tie-').replace('-', ' ')
+            guide['description'] = 'Learn how to tie ' + fly + ' in eight steps. Gather the materials, follow the tying sequence, and check the finished fly.'
     install_trip_type_guides(pages, root, origin)
     for water_id, guide in content.get('waters', {}).items():
         path = '/environments/' + water_id + '/'

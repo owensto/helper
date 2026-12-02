@@ -27,14 +27,22 @@ def feeds(dist, pages, root, origin):
         return
     catalog=json.loads((root/'src/guides.json').read_text())
     guides=catalog['articles']
-    selected=['/','/about/','/guides/','/fishing-licenses/','/fishing-licenses/non-resident-prices/','/fishing-licenses/free-fishing-days/','/guides/florida-visitor-fishing-license-planner/','/environments/ice-fishing/','/guides/minnesota-fish-house-rental-checklist/',
-              '/destinations/florida-keys/','/destinations/bozeman/','/destinations/yakutat/','/environments/','/fishing-lingo/','/tools/weather/','/tools/tides/','/atlas/','/plan/','/search/']
-    selected += ['/trip-types/'+slug+'/' for slug in catalog.get('tripTypes', {})]
-    selected += ['/guides/'+g['slug']+'/' for g in guides]
-    selected += ['/fishing-licenses/'+s+'/' for s in ['us-florida','us-alaska','us-california','us-minnesota','us-montana']]
-    selected=list(dict.fromkeys(p for p in selected if p in pages and not pages[p].get('noindex') and not pages[p].get('redirectTo')))[:50]
-    lines=['# Castward','','> Fishing trip guides, water guides, gear comparisons, and planning tools.','','Castward publishes destination and preparation information. Confirm current rules with the cited fisheries authority.','', '## Useful pages','']
-    lines += [f'- [{pages[p]["title"].removesuffix(" | Castward")}]({origin+p}): {pages[p]["desc"]}' for p in selected]
+    topics = {
+        'Fishing licences': ['/fishing-licenses/', '/fishing-licenses/non-resident-prices/', '/fishing-licenses/free-fishing-days/'] + ['/fishing-licenses/us-' + state + '/' for state in ('california', 'florida', 'texas', 'alaska', 'washington', 'michigan', 'minnesota', 'colorado', 'new-york', 'north-carolina')],
+        'Tides, weather and dates': ['/tools/fishing-calendar/', '/tides/', '/tools/tides/', '/tools/weather/', '/seasons/', '/near-me/'],
+        'Packing and trip preparation': ['/guides/alaska-fishing-packing-list/', '/guides/florida-keys-fishing-packing-list/', '/guides/minnesota-ice-fishing-packing-list/', '/guides/minnesota-fish-house-rental-checklist/', '/guides/first-offshore-fishing-charter-checklist/'],
+        'Fish and local names': ['/species/', '/fishing-lingo/'] + ['/species/' + fish + '/' for fish in ('lake-trout', 'brook-trout', 'swordfish', 'sea-trout', 'lake-sturgeon', 'gummy-shark', 'black-drum', 'shoal-bass')],
+        'Waters and trip guides': ['/', '/about/', '/guides/', '/environments/', '/trips/', '/atlas/'] + ['/trip-types/' + slug + '/' for slug in catalog.get('tripTypes', {})],
+    }
+    lines=['# Castward','','> Fishing trip guides, water guides, gear comparisons, and planning tools.','','Castward publishes destination and preparation information. Confirm current rules with the cited fisheries authority.']
+    seen=set()
+    for topic, paths in topics.items():
+        lines += ['', '## ' + topic, '']
+        for path in paths:
+            if path in seen or path not in pages or pages[path].get('noindex') or pages[path].get('redirectTo'):
+                continue
+            seen.add(path)
+            lines.append(f'- [{pages[path]["title"].removesuffix(" | Castward")}]({origin+path}): {pages[path]["desc"]}')
     (dist/'llms.txt').write_text('\n'.join(lines)+'\n')
     full=lines+['','## Guide answers','']
     for g in guides:
@@ -72,3 +80,32 @@ def compact_titles(pages, dist):
             changes.append({'url':path,'old':old,'new':title})
     (dist.parent/'test-results').mkdir(parents=True, exist_ok=True)
     (dist.parent/'test-results/title-changes.json').write_text(json.dumps(changes,indent=2)+'\n')
+
+
+def related_collections(pages):
+    """Link existing sibling collections; never change trip eligibility or dates."""
+    from collections import defaultdict
+    import re
+    groups = defaultdict(list)
+    for path, page in pages.items():
+        if page.get('noindex') or page.get('redirectTo'):
+            continue
+        if page['kind'] in ('collection', 'continent') or path.startswith('/environments/') and path != '/environments/':
+            groups[path.rstrip('/').rsplit('/', 1)[0]].append(path)
+    for family, paths in groups.items():
+        paths.sort()
+        if len(paths) < 2:
+            parent = family.rsplit('/', 1)[0] + '/'
+            if parent in pages and not pages[parent].get('noindex'):
+                for target in paths:
+                    pages[parent]['body'] += '<section class="wrap prose-block" data-related-collections><h2>Explore this region</h2><p><a href="' + escape(target, quote=True) + '">' + escape(pages[target]['title'].removesuffix(' | Castward')) + '</a></p></section>'
+            continue
+        for i, path in enumerate(paths):
+            targets = list(dict.fromkeys(paths[(i + step) % len(paths)] for step in (1, 2, -1)))
+            targets = [p for p in targets if p != path]
+            label = 'Compare other waters' if family == '/environments' else 'Compare regions' if family.endswith('/regions') else 'Explore more places'
+            links = []
+            for target in targets:
+                title = re.sub(r'\s*[|—]\s*Castward$', '', pages[target]['title'])
+                links.append('<li><a href="' + escape(target, quote=True) + '">' + escape(title) + '</a></li>')
+            pages[path]['body'] += '<section class="wrap prose-block" data-related-collections><h2>' + label + '</h2><ul>' + ''.join(links) + '</ul></section>'

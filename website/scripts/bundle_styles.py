@@ -24,7 +24,7 @@ def bundle_styles(dist):
                         return match.group(0)
                     return 'url(' + match.group(1) + urljoin(path, value) + match.group(1) + ')'
                 chunks.append('/* ' + path + ' */\n' + css_urls.sub(absolute, css))
-            text = '\n'.join(chunks)
+            text = compact_css('\n'.join(chunks))
             name = 'styles-' + hashlib.sha256(text.encode()).hexdigest()[:16] + '.css'
             (dist / 'assets' / name).write_text(text)
             cache[key] = '<link rel="stylesheet" href="/assets/' + name + '">'
@@ -65,3 +65,15 @@ def bundle_styles(dist):
             head = head[:start] + replacement + head[end:]
         if edits:
             page.write_text(head + sep + body)
+
+
+def compact_css(text):
+    """Remove comments and redundant whitespace, retaining strings and escapes."""
+    # Keep whitespace separators: removing them could change selectors or calc().
+    token = re.compile(r'''"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|/\*.*?\*/|\\.|\s+''', re.S)
+    def replace(match):
+        value = match.group(0)
+        if value.startswith(('"', "'", '\\')):
+            return value
+        return ' '
+    return token.sub(replace, text).strip()

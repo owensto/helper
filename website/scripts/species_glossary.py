@@ -90,6 +90,7 @@ def install(pages, root, add, trips, data):
     assets = '<link rel="stylesheet" href="/assets/field-reference.css"><script src="/assets/field-reference.js?v=20261130" defer></script>'
 
     pictures = json.loads((root / 'src' / 'species-images.json').read_text())['images']
+    names_reviewed = json.loads((root / 'src' / 'species-catalog.json').read_text())['reviewed']
 
     # Every species page links its genus and the next pages in scientific-name order,
     # so no page depends on the hub alone for an internal link.
@@ -175,6 +176,10 @@ def install(pages, root, add, trips, data):
                 body += '<p class="wrap">Compare ' + ', '.join(link(species_url(sid), sb[sid]['name']) for sid in ('blue-marlin', 'black-marlin', 'striped-marlin', 'atlantic-white-marlin')) + ' before you choose a trip.</p>'
             body += '<div class="wrap field-reference"><p class="small">Updated ' + E(answer['updated']) + ' · ' + link('/about/', 'Castward') + '</p>'
             body += '<section><h2>' + E(answer['question']) + '</h2><div class="field-table-scroll" role="region" tabindex="0" aria-label="Species key facts"><table><thead><tr><th scope="col">Key fact</th><th scope="col">Detail</th></tr></thead><tbody>'
+            if not answer.get('factSources'):
+                caption = '<caption>Sources: ' + ' · '.join(link(url, label) for label, url in answer['sources']) + ' · checked ' + E(answer['updated']) + '</caption>'
+                marker = '<table><thead><tr><th scope="col">Key fact</th>'
+                body = body.replace(marker, '<table>' + caption + '<thead><tr><th scope="col">Key fact</th>', 1)
             for i, (k, v) in enumerate(answer['facts']):
                 cite = ''
                 if answer.get('factSources'):
@@ -265,7 +270,7 @@ def install(pages, root, add, trips, data):
                 continue
             seen.add(key); aliases.append(a)
         if aliases:
-            body += '<p>Check the scientific name: one local name can mean different fish.</p><div class="field-table-scroll"><table><thead><tr><th>Name</th><th>Region</th><th>Source</th></tr></thead><tbody>'
+            body += '<p>Check the scientific name: one local name can mean different fish.</p><div class="field-table-scroll"><table><caption>Local-name sources · catalogue reviewed ' + E(names_reviewed) + '</caption><thead><tr><th>Name</th><th>Region</th><th>Source</th></tr></thead><tbody>'
             for a in aliases:
                 body += '<tr><td>' + E(a['name']) + '</td><td>' + E(a['region']) + (' · ' + E(a['language']) if a.get('language') not in (None, 'English') else '') + '</td><td>' + link(a['sourceUrls'][0], 'Reference') + '</td></tr>'
             body += '</tbody></table></div>'
@@ -301,7 +306,7 @@ def install(pages, root, add, trips, data):
         compare += '</section>'
         assert '<section><h2>Source records</h2>' in body
         body = body.replace('<section><h2>Source records</h2>', compare + '<section><h2>Source records</h2>', 1)
-        add(species_url(s['id']), s['name'] + ' fishing, local names and destinations | Castward', 'Find ' + s['name'].lower() + ' names, source-linked destinations, seasonal evidence and official fisheries links.', body.replace('</header>', '</header>' + figure(s), 1), 'species-detail')
+        add(species_url(s['id']), s['name'] + ' fishing, local names and destinations | Castward', ('Compare the fish called ' + s['name'].lower() + '. Check scientific names, local names and linked waters before choosing your target.' if s['taxonType'] != 'species' else 'Find ' + s['name'].lower() + ' names, source-linked destinations, seasonal evidence and official fisheries links.'), body.replace('</header>', '</header>' + figure(s), 1), 'species-detail')
         if answer:
             pages[species_url(s['id'])].update(title=answer['title'], desc=answer['description'], modified=answer['updated'])
         if s['id'] == 'cachama':

@@ -174,7 +174,7 @@ add_species_data(DATA, ROOT)
 # Public articles load a small navigation dataset; full gear data is loaded only by the planner.
 BOOT={'styleLabels':DATA['styleLabels'],'destinations':[{k:d.get(k,'mixed' if k=='climate' else '') for k in ['id','name','styles','defaultStyle','climate']} for d in DATA['destinations']],'gear':[g for g in DATA['gear'] if g.get('scope') not in ('trip','tripType')]}
 BOOT['tripTypes']=[{k:t[k] for k in ['slug','name','profileIds','plannerStyle']} for t in DATA['tripTypes']]
-(DIST/'assets/boot.js').write_text('window.ATLAS_DATA='+json.dumps(BOOT,ensure_ascii=False).replace('</','<\\/')+';\nwindow.ATLAS_CONFIG='+json.dumps(CONFIG,ensure_ascii=False)+';\n')
+(DIST/'assets/boot.js').write_text('window.ATLAS_DATA='+json.dumps(BOOT,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+';\nwindow.ATLAS_CONFIG='+json.dumps(CONFIG,ensure_ascii=False)+';\n')
 
 form_index='''<div hidden><form name="trip-interest" method="POST" data-netlify="true" netlify-honeypot="company-fax" action="/thanks/"><input name="company-fax"><input name="email" type="email"><input name="destination"><input name="attribution"><input name="form-name" value="trip-interest"></form></div>'''
 
@@ -279,6 +279,9 @@ for path, p in pages.items():
 _rules = dict(line.split()[:2] for line in (DIST/'_redirects').read_text().splitlines() if line.strip())
 _rules.update(_merged)
 (DIST/'_redirects').write_text(''.join(f'{old} {new} 301\n' for old, new in sorted(_rules.items())))
+
+from search_discovery import related_collections
+related_collections(pages)
 
 for path,p in pages.items():
     p['body']=p['body'].replace('/assets/ice-packing.js"', '/assets/ice-packing.js?v='+ASSET_VERSIONS['ice-packing.js']+'"')
