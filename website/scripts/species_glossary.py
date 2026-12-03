@@ -128,7 +128,7 @@ def install(pages, root, add, trips, data):
     body += '<section class="wrap field-reference"><div class="field-filter"><label for="species-search">Search fish or local names<input id="species-search" type="search" placeholder="Try rockfish, barra, carp or specks" autocomplete="off"></label></div><p id="species-count" role="status" aria-live="polite">' + str(species_count) + ' species and ' + str(len(species) - species_count) + ' broader fish groups</p><div class="field-species-grid">'
     for s in sorted(species, key=lambda s: (-len(matched[s['id']]), s['name'])):  # fish with trip guides first
         aliases = list(dict.fromkeys(a['name'] for a in s['localNames'] if a.get('language') == 'English'))
-        search = ' '.join([s['name'], s['scientificName'] or '', *aliases])
+        search = ' '.join(aliases)
         regions = ','.join(region_ids[label] for label in s['regions'])
         body += '<article class="field-fish-card" data-species-card data-search="' + E(search, quote=True) + '" data-region-ids="' + regions + '"><span class="eyebrow">' + E(s['taxonType']) + '</span><h2>' + link(species_url(s['id']), s['name']) + '</h2>'
         if s['scientificName']:
@@ -174,7 +174,13 @@ def install(pages, root, add, trips, data):
                 body += '<p class="wrap">Compare ' + link('/species/green-sturgeon/', 'green sturgeon') + ', then check the ' + link('/trip-types/fraser-white-sturgeon/', 'Fraser River catch-and-release trip') + ' and ' + link('/fishing-licenses/ca-british-columbia/', 'British Columbia licence') + '.</p>'
             if s['id'] == 'marlin':
                 body += '<p class="wrap">Compare ' + ', '.join(link(species_url(sid), sb[sid]['name']) for sid in ('blue-marlin', 'black-marlin', 'striped-marlin', 'atlantic-white-marlin')) + ' before you choose a trip.</p>'
-            body += '<div class="wrap field-reference"><p class="small">Updated ' + E(answer['updated']) + ' · ' + link('/about/', 'Castward') + '</p>'
+            body += '<div class="wrap field-reference' + (' salmon-reference' if s['id'] == 'atlantic-salmon' else '') + '"><p class="small">Updated ' + E(answer['updated']) + ' · ' + link('/about/', 'Castward') + '</p>'
+            if s['id'] == 'atlantic-salmon':
+                body += '<style>.salmon-trip-checklist{list-style:none;padding:0}.salmon-trip-checklist label{display:flex;gap:10px;align-items:baseline}.salmon-trip-checklist input{width:auto;flex:none}.salmon-trip-checklist li{margin:12px 0}@media(max-width:600px){.salmon-reference th{width:36%;overflow-wrap:normal;word-break:normal}}</style>'
+                body += '<section><h2>What should you confirm before you book?</h2><p>This checklist is a trip-planning aid. The Newfoundland rules in the table below do not apply to every Atlantic salmon destination.</p><ul class="salmon-trip-checklist">'
+                for item in ('Write down the river, section and travel dates.', 'Confirm the current opening and any reduced fishing hours.', 'Check your visitor licence and guide requirement.', 'Ask which rod, line, legal flies and wading equipment the guide supplies.', 'Separate the licence, guide, accommodation and travel costs in your quote.', 'Agree on a release plan and an alternative if the river closes.'):
+                    body += '<li><label><input type="checkbox"> ' + E(item) + '</label></li>'
+                body += '</ul><p>Next: ' + link('/fishing-licenses/ca-newfoundland-and-labrador/', 'Newfoundland and Labrador licences') + ' · ' + link('/guides/fishing-layering-system-guide/', 'clothing layers') + ' · ' + link('/species/sea-trout/', 'sea trout identification') + '.</p></section>'
             body += '<section><h2>' + E(answer['question']) + '</h2><div class="field-table-scroll" role="region" tabindex="0" aria-label="Species key facts"><table><thead><tr><th scope="col">Key fact</th><th scope="col">Detail</th></tr></thead><tbody>'
             if not answer.get('factSources'):
                 caption = '<caption>Sources: ' + ' · '.join(link(url, label) for label, url in answer['sources']) + ' · checked ' + E(answer['updated']) + '</caption>'
