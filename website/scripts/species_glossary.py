@@ -124,7 +124,7 @@ def install(pages, root, add, trips, data):
     region_labels = sorted({region for s in species for region in s['regions']})
     region_ids = {label: str(i) for i, label in enumerate(region_labels)}
     body = heading('Species', 'Find your fish.', 'Common names, local words and the waters that connect them.')
-    body += '<p class="wrap">Compare ' + link('/species/common-carp/', 'common carp size and identification') + ', then start with ' + link('/species/coarse-fish/', 'coarse fishing species and methods') + ' or compare ' + link('/species/milkfish/', 'milkfish habitat and identification') + '. Check regional names with ' + link('/species/gray-rockfish/', 'kuromenuke, the gray rockfish') + ' and ' + link('/species/turbot/', 'turbot and Greenland halibut') + '.</p>'
+    body += '<p class="wrap">Compare ' + link('/species/common-carp/', 'common carp size and identification') + ', then start with ' + link('/species/coarse-fish/', 'coarse fishing species and methods') + ' or compare ' + link('/species/milkfish/', 'milkfish habitat and identification') + '. Check regional names with ' + link('/species/gray-rockfish/', 'kuromenuke, the gray rockfish') + ' and ' + link('/species/turbot/', 'turbot and Greenland halibut') + '. For a Great Lakes fish, see ' + link('/species/lake-sturgeon/', 'how big and how old lake sturgeon get') + '.</p>'
     body += '<section class="wrap field-reference"><div class="field-filter"><label for="species-search">Search fish or local names<input id="species-search" type="search" placeholder="Try rockfish, barra, carp or specks" autocomplete="off"></label></div><p id="species-count" role="status" aria-live="polite">' + str(species_count) + ' species and ' + str(len(species) - species_count) + ' broader fish groups</p><div class="field-species-grid">'
     for s in sorted(species, key=lambda s: (-len(matched[s['id']]), s['name'])):  # fish with trip guides first
         aliases = list(dict.fromkeys(a['name'] for a in s['localNames'] if a.get('language') == 'English'))
@@ -171,7 +171,7 @@ def install(pages, root, add, trips, data):
             if s['id'] == 'rainbow-bass':
                 body += '<p class="wrap">Compare ' + link('/species/peacock-bass/', 'peacock bass') + ', check the ' + link('/fishing-licenses/cr-national/', 'Costa Rica fishing card') + ', then choose a ' + link('/environments/lakes-reservoirs/', 'lake trip') + '.</p>'
             if s['id'] == 'white-sturgeon':
-                body += '<p class="wrap">Compare ' + link('/species/green-sturgeon/', 'green sturgeon') + ', then check the ' + link('/trip-types/fraser-white-sturgeon/', 'Fraser River catch-and-release trip') + ' and ' + link('/fishing-licenses/ca-british-columbia/', 'British Columbia licence') + '.</p>'
+                body += '<p class="wrap">Compare ' + link('/species/green-sturgeon/', 'green sturgeon') + ' and the ' + link('/species/lake-sturgeon/', 'lake sturgeon length-at-age table') + ', then check the ' + link('/trip-types/fraser-white-sturgeon/', 'Fraser River catch-and-release trip') + ' and ' + link('/fishing-licenses/ca-british-columbia/', 'British Columbia licence') + '.</p>'
             if s['id'] == 'marlin':
                 body += '<p class="wrap">Compare ' + ', '.join(link(species_url(sid), sb[sid]['name']) for sid in ('blue-marlin', 'black-marlin', 'striped-marlin', 'atlantic-white-marlin')) + ' before you choose a trip.</p>'
             body += '<div class="wrap field-reference' + (' salmon-reference' if s['id'] == 'atlantic-salmon' else '') + '"><p class="small">Updated ' + E(answer['updated']) + ' · ' + link('/about/', 'Castward') + '</p>'
@@ -192,6 +192,8 @@ def install(pages, root, add, trips, data):
                     cite = ' <span class="small">' + link(answer['factSources'][i], 'Source') + ' · checked ' + E(answer['updated']) + '</span>'
                 body += '<tr><th scope="row">' + E(k) + '</th><td>' + E(v) + cite + '</td></tr>'
             body += '</tbody></table></div></section>'
+            for tb in answer.get('tables', []):
+                body += '<section><h2>' + E(tb['question']) + '</h2>' + ('<p>' + E(tb['intro']) + '</p>' if tb.get('intro') else '') + '<div class="field-table-scroll" role="region" tabindex="0" aria-label="' + E(tb['question'], quote=True) + '"><table><caption>Source: ' + link(tb['source'][1], tb['source'][0]) + ' · checked ' + E(answer['updated']) + '</caption><thead><tr>' + ''.join('<th scope="col">' + E(c) + '</th>' for c in tb['columns']) + '</tr></thead><tbody>' + ''.join('<tr><th scope="row">' + E(r[0]) + '</th>' + ''.join('<td>' + E(c) + '</td>' for c in r[1:]) + '</tr>' for r in tb['rows']) + '</tbody></table></div>' + ('<p>' + E(tb['note']) + '</p>' if tb.get('note') else '') + '</section>'
             for section in answer.get('sections', []):
                 body += '<section><h2>' + E(section['question']) + '</h2><p>' + E(section['answer']) + ' <span class="small">(' + link(section['source'], 'Source') + ')</span></p></section>'
             body += '<section><h2>What should you know about ' + E(s['name'].lower()) + '?</h2>' + ''.join('<details><summary>' + E(q) + '</summary><p>' + E(a) + '</p></details>' for q, a in answer['faq']) + '</section>'
@@ -231,7 +233,7 @@ def install(pages, root, add, trips, data):
         if s['id'] in ('rainbow-trout', 'cutthroat-trout', 'mountain-whitefish'):
             body += '<p class="wrap">For an Idaho trip, check the ' + link('/fishing-licenses/us-idaho/', 'Idaho visitor fishing licence and annual access fee') + ' before you buy.</p>'
         if s['id'] == 'green-sturgeon':
-            body += '<p class="wrap">Compare ' + link('/species/white-sturgeon/', 'white sturgeon identification and trip rules') + ' before you apply a local sturgeon rule.</p>'
+            body += '<p class="wrap">Compare ' + link('/species/white-sturgeon/', 'white sturgeon identification and trip rules') + ' and ' + link('/species/lake-sturgeon/', 'lake sturgeon size, age and spawning facts') + ' before you apply a local sturgeon rule.</p>'
         if s['id'] in ('northern-pike', 'lake-trout'):
             body += '<p class="wrap">For a Michigan trip, compare the ' + link('/fishing-licenses/us-michigan/', 'daily and annual visitor fishing licences') + ' before you choose your travel dates.</p>'
         if s['id'] in ('rock-bass', 'white-bass'):

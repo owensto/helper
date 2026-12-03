@@ -131786,8 +131786,8 @@
       "referenceRole": "game fish",
       "searchAnswer": {
         "title": "Lake sturgeon (Acipenser fulvescens): size, age, range",
-        "description": "Lake sturgeon is Acipenser fulvescens, one of the largest freshwater fish in North America. See its size, age, range, food and how to identify it, with sources.",
-        "answer": "The lake sturgeon is Acipenser fulvescens, one of the largest freshwater fish in North America. The U.S. Fish and Wildlife Service says adults are usually 4 to 6 feet long and 30 to 80 pounds, and live 50 to 100 years. It has a shark-like tail and bony plates, and it lives on the bottom of large lakes and rivers.",
+        "description": "Lake sturgeon (Acipenser fulvescens): typical size 4 to 6 feet and 30 to 80 lb, length at each age, spawning triggers, Ontario status and the 2027 Winnebago season.",
+        "answer": "The lake sturgeon is Acipenser fulvescens, one of the largest freshwater fish in North America. The U.S. Fish and Wildlife Service says adults are usually 4 to 6 feet long and 30 to 80 pounds, and live 50 to 100 years. Wisconsin DNR growth figures put an average fish at 40 inches at age 10 and 56 inches at age 25. It has a shark-like tail and bony plates, and it lives on the bottom of large lakes and rivers.",
         "question": "What is a lake sturgeon?",
         "facts": [
           [
@@ -131855,6 +131855,22 @@
           [
             "Is the lake sturgeon an endangered species?",
             "The U.S. Fish and Wildlife Service species record shows a finding of April 23, 2024 that a federal listing was not warranted. States and provinces set their own protection. Check the agency for your water."
+          ],
+          [
+            "How old is a 40-inch lake sturgeon?",
+            "About 10 years, on the Wisconsin DNR average length-at-age table. A 51-inch fish averages 20 years. Growth depends on water temperature and food, so one fish can be older or younger than the table suggests."
+          ],
+          [
+            "When is sturgeon spearing season in Wisconsin?",
+            "The Winnebago System season starts on the second Saturday in February and lasts 16 days, or ends sooner when a harvest cap is reached. Wisconsin DNR lists the 2027 season as Feb. 13 to Feb. 28, 7 a.m. to 1 p.m. each day."
+          ],
+          [
+            "How much is a Wisconsin sturgeon spearing licence?",
+            "Wisconsin DNR lists $20 for residents and $65 for non-residents, for Lake Winnebago and for the Upriver Lakes. The Lake Winnebago licence must be bought before Oct. 31. The Upriver Lakes need a permit application before Aug. 1."
+          ],
+          [
+            "What water temperature do lake sturgeon spawn at?",
+            "Wisconsin DNR says spawning starts at 53 °F when spring flow is high and the water warms slowly. In a low-flow spring with fast warming it does not start until 58 to 59 °F."
           ]
         ],
         "sources": [
@@ -131865,9 +131881,233 @@
           [
             "FishBase: Acipenser fulvescens",
             "https://www.fishbase.se/summary/2591"
+          ],
+          [
+            "Wisconsin DNR: lake sturgeon biology, growth and spawning",
+            "https://dnr.wisconsin.gov/topic/Fishing/sturgeon/LakeSturgeon.html"
+          ],
+          [
+            "Wisconsin DNR: Winnebago System sturgeon spearing",
+            "https://dnr.wisconsin.gov/topic/Fishing/sturgeon/SturgeonLakeWinnebago.html"
+          ],
+          [
+            "Government of Ontario: lake sturgeon species at risk",
+            "https://www.ontario.ca/page/lake-sturgeon-species-risk"
+          ],
+          [
+            "Government of Ontario: lake sturgeon identification",
+            "https://www.ontario.ca/page/lake-sturgeon"
           ]
         ],
-        "updated": "2026-11-21"
+        "updated": "2026-12-03",
+        "tables": [
+          {
+            "question": "How long is a lake sturgeon at each age?",
+            "intro": "Wisconsin DNR gives these average lengths. The centimetre column is our conversion (1 inch = 2.54 cm). Growth changes with water temperature and food, so use the table as a rough age guide, not as an age test for one fish.",
+            "columns": [
+              "Age",
+              "Average length (inches)",
+              "Average length (cm)"
+            ],
+            "rows": [
+              [
+                "1 year",
+                "11.0",
+                "28"
+              ],
+              [
+                "3 years",
+                "23.0",
+                "58"
+              ],
+              [
+                "5 years",
+                "33.0",
+                "84"
+              ],
+              [
+                "10 years",
+                "40.0",
+                "102"
+              ],
+              [
+                "15 years",
+                "47.0",
+                "119"
+              ],
+              [
+                "20 years",
+                "51.0",
+                "130"
+              ],
+              [
+                "25 years",
+                "56.0",
+                "142"
+              ]
+            ],
+            "source": [
+              "Wisconsin DNR: lake sturgeon",
+              "https://dnr.wisconsin.gov/topic/Fishing/sturgeon/LakeSturgeon.html"
+            ],
+            "note": "Young fish add length faster than weight. Wisconsin DNR says this reverses as the fish gets older."
+          },
+          {
+            "question": "When do lake sturgeon spawn?",
+            "columns": [
+              "Spawning fact",
+              "Wisconsin DNR figure"
+            ],
+            "rows": [
+              [
+                "Start in a high-flow spring with slow warming",
+                "When the water reaches 53 °F"
+              ],
+              [
+                "Start in a low-flow spring with fast warming",
+                "Not until the water reaches 58 to 59 °F"
+              ],
+              [
+                "Where",
+                "Shallow, rocky areas along river banks"
+              ],
+              [
+                "Female first spawning",
+                "24 to 26 years old, about 55 inches long"
+              ],
+              [
+                "Female spawning interval",
+                "Once every four, five or six years"
+              ],
+              [
+                "Male maturity",
+                "About 15 years old, about 45 inches long; most males spawn every other year"
+              ],
+              [
+                "Eggs in one season",
+                "50,000 to 700,000, each about one-eighth inch across"
+              ],
+              [
+                "Hatch time",
+                "Five to eight days, depending on water temperature"
+              ],
+              [
+                "Fry",
+                "One inch long in 12 to 14 days"
+              ]
+            ],
+            "source": [
+              "Wisconsin DNR: lake sturgeon",
+              "https://dnr.wisconsin.gov/topic/Fishing/sturgeon/LakeSturgeon.html"
+            ],
+            "note": "Late maturity and long gaps between spawning years are the reason agencies set very small harvest limits or none."
+          },
+          {
+            "question": "When is the 2027 Lake Winnebago sturgeon spearing season?",
+            "intro": "The Winnebago System in Wisconsin is one of only two places where a lake sturgeon can be taken with a spear; Black Lake in Michigan is the other. These are the Wisconsin DNR rules for the 2027 season.",
+            "columns": [
+              "Item",
+              "Lake Winnebago",
+              "Upriver Lakes (Butte des Morts, Winneconne, Poygan)"
+            ],
+            "rows": [
+              [
+                "2027 season",
+                "Opens Feb. 13 at 7 a.m.; closes Feb. 28 or earlier if a harvest cap is reached",
+                "Same dates; closes earlier if its own cap is reached"
+              ],
+              [
+                "Daily hours",
+                "7 a.m. to 1 p.m.",
+                "7 a.m. to 1 p.m."
+              ],
+              [
+                "Licence price",
+                "$20 resident, $65 non-resident",
+                "$20 resident, $65 non-resident"
+              ],
+              [
+                "Number of licences",
+                "Not restricted; one per spearer per season",
+                "500 a season, issued by a preference-point draw"
+              ],
+              [
+                "Deadline",
+                "Buy before Oct. 31",
+                "Apply for a permit or buy a preference point before Aug. 1"
+              ],
+              [
+                "Minimum age",
+                "12 years",
+                "12 years"
+              ],
+              [
+                "Spearer success rate (Wisconsin DNR)",
+                "9%",
+                "62%"
+              ],
+              [
+                "2026 harvest and cap: juvenile females",
+                "164 of 280",
+                "38 of 70"
+              ],
+              [
+                "2026 harvest and cap: adult females",
+                "594 of 659",
+                "76 of 73"
+              ],
+              [
+                "2026 harvest and cap: males",
+                "503 of 981",
+                "164 of 245"
+              ]
+            ],
+            "source": [
+              "Wisconsin DNR: Winnebago System sturgeon spearing",
+              "https://dnr.wisconsin.gov/topic/Fishing/sturgeon/SturgeonLakeWinnebago.html"
+            ],
+            "note": "A spearer must fish from a shelter placed on the ice, validate the carcass tag at once and register the fish at a DNR station. The 2026 figures are the Wisconsin DNR totals updated Feb. 23, 2026."
+          },
+          {
+            "question": "Is the lake sturgeon endangered in Ontario?",
+            "intro": "Ontario lists three separate populations, each with its own status. The status of the water you plan to fish decides what is allowed.",
+            "columns": [
+              "Ontario population",
+              "Status on the Species at Risk in Ontario List"
+            ],
+            "rows": [
+              [
+                "Great Lakes - Upper St. Lawrence",
+                "Endangered (reassessed November 2017)"
+              ],
+              [
+                "Saskatchewan - Nelson River",
+                "Threatened"
+              ],
+              [
+                "Southern Hudson Bay - James Bay",
+                "Special concern"
+              ]
+            ],
+            "source": [
+              "Government of Ontario: lake sturgeon (species at risk)",
+              "https://www.ontario.ca/page/lake-sturgeon-species-risk"
+            ],
+            "note": "Ontario calls the lake sturgeon Canada’s largest freshwater fish: up to 180 kilograms and over two metres long. Its fish identification page gives a usual length of 90 to 145 cm in water usually less than 30 feet deep."
+          }
+        ],
+        "sections": [
+          {
+            "question": "What is the oldest lake sturgeon on record?",
+            "answer": "Wisconsin DNR reports a 152-year-old lake sturgeon from Lake of the Woods, Ontario. It weighed 215 pounds and was 81 inches long. This agrees with the 152-year maximum age in FishBase. A fish of that age is a record, not a size to expect.",
+            "source": "https://dnr.wisconsin.gov/topic/Fishing/sturgeon/LakeSturgeon.html"
+          },
+          {
+            "question": "What should you check before you fish for lake sturgeon?",
+            "answer": "Check four things for the exact water and date: if a season is open, if it is catch and release only, if you need a sturgeon tag or a separate licence, and the size limit. Rules change between states, provinces and single waters. In Ontario the status of the local population also applies. Read the fisheries agency summary; do not rely on a rule from another water.",
+            "source": "https://www.fws.gov/species/lake-sturgeon-acipenser-fulvescens"
+          }
+        ]
       }
     },
     {
