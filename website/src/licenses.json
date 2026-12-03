@@ -7115,24 +7115,81 @@
       "name": "Florida",
       "country": "United States",
       "region": "Florida",
+      "title": "Florida Fishing License: 2026 Costs, Rules & Permits",
+      "h1": "Florida fishing license costs",
+      "description": "Florida fishing license costs for residents and visitors: $17 resident, $17-$47 non-resident freshwater or saltwater, shoreline rules, senior 65+ and free days.",
       "authority": {
         "name": "Florida Fish and Wildlife Conservation Commission",
-        "url": "https://myfwc.com/license/recreational/visitors/"
+        "url": "https://myfwc.com/license/recreational/freshwater-fishing/"
       },
       "buyUrl": "https://gooutdoorsflorida.com/",
-      "summary": "Visitors aged 16 or older need freshwater or saltwater coverage for the species they target. The free shoreline licence is only for Florida residents.",
+      "summary": "A Florida fishing license costs $17.00 a year for residents (freshwater or saltwater; $32.50 combined) and $17.00 for 3 days, $30.00 for 7 days, or $47.00 a year for non-residents per water type. Anglers aged 16 or older need one unless exempt; Florida residents 65+ fish free, while non-resident seniors must buy a license.",
       "whoNeedsOne": [
-        "Non-residents aged 16 or older, including anglers who release their catch."
+        "Residents aged 16 to 64 and non-residents aged 16 or older who take or attempt to take freshwater or saltwater fish in Florida, including catch-and-release fishing.",
+        "Non-residents must buy separate licenses if fishing both freshwater and saltwater: Florida's $32.50 Freshwater/Saltwater Combination is limited to Florida residents.",
+        "Anglers landing saltwater fish, crabs, clams, lobsters or marine plants in Florida need a Florida saltwater license even when the catch came from federal waters."
       ],
       "exemptions": [
-        "Children under 16.",
-        "Saltwater anglers on properly licensed charter vessels or licensed piers."
+        "Children under 16 years old (both residents and non-residents) do not need freshwater or saltwater fishing licenses.",
+        "Florida residents aged 65 or older with proof of age and Florida residency (or the free Resident 65+ Hunt/Fish Certificate) are exempt. Non-residents aged 65 or older are not exempt.",
+        "Florida residents fishing saltwater strictly from land or a structure affixed to shore can hold the $0 Resident Annual Saltwater Shoreline License (not valid from a boat, kayak, or shoreline reached by vessel, and not valid for non-residents).",
+        "Saltwater anglers aboard a properly licensed for-hire charter vessel, a vessel with a valid recreational saltwater vessel license, or a licensed saltwater pier are exempt from the saltwater license and snook/lobster permits (tarpon tags are never exempt).",
+        "Freshwater anglers fishing a man-made private fish pond of 20 acres or less with no surface connection to public waters, or fishing the St. Mary's River or Lake Seminole (excluding Florida tributary creeks) with a valid Georgia fishing license, are exempt.",
+        "Anyone — resident or visitor — can fish without a license on FWC's official License-Free Fishing Days. Snook and spiny lobster permits are also waived on license-free saltwater days."
       ],
       "options": [
         {
+          "name": "Resident freshwater annual",
+          "who": "resident",
+          "duration": "1 year",
+          "price": 17,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident saltwater annual",
+          "who": "resident",
+          "duration": "1 year",
+          "price": 17,
+          "currency": "USD",
+          "water": "saltwater"
+        },
+        {
+          "name": "Resident saltwater shoreline-only",
+          "who": "resident",
+          "duration": "1 year",
+          "price": 0,
+          "currency": "USD",
+          "water": "saltwater"
+        },
+        {
+          "name": "Resident freshwater + saltwater combo",
+          "who": "resident",
+          "duration": "1 year",
+          "price": 32.5,
+          "currency": "USD",
+          "water": "both"
+        },
+        {
+          "name": "Resident freshwater or saltwater 5-year",
+          "who": "resident",
+          "duration": "5 years",
+          "price": 79,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident Gold Sportsman's (incl. snook & lobster)",
+          "who": "resident",
+          "duration": "1 year",
+          "price": 100,
+          "currency": "USD",
+          "water": "both"
+        },
+        {
           "name": "Non-resident freshwater 3-day",
           "who": "non-resident",
-          "duration": "3 days",
+          "duration": "3 consecutive days",
           "price": 17,
           "currency": "USD",
           "water": "freshwater",
@@ -7142,7 +7199,7 @@
         {
           "name": "Non-resident freshwater 7-day",
           "who": "non-resident",
-          "duration": "7 days",
+          "duration": "7 consecutive days",
           "price": 30,
           "currency": "USD",
           "water": "freshwater",
@@ -7161,7 +7218,7 @@
         {
           "name": "Non-resident saltwater 3-day",
           "who": "non-resident",
-          "duration": "3 days",
+          "duration": "3 consecutive days",
           "price": 17,
           "currency": "USD",
           "water": "saltwater"
@@ -7169,7 +7226,7 @@
         {
           "name": "Non-resident saltwater 7-day",
           "who": "non-resident",
-          "duration": "7 days",
+          "duration": "7 consecutive days",
           "price": 30,
           "currency": "USD",
           "water": "saltwater"
@@ -7186,88 +7243,232 @@
       "extras": [
         {
           "name": "Snook permit",
-          "when": "Required when taking or attempting to take snook unless a permit exemption applies. Check current FWC rules before targeting snook.",
+          "when": "Required in addition to a saltwater license (including shoreline fishing) when taking or attempting to take snook, unless exempt. Five-year resident option is $50.00. All sales are final even during closed seasons.",
           "price": 10,
           "currency": "USD"
         },
         {
           "name": "Spiny lobster permit",
-          "when": "Required for lobster take or attempted take unless exempt.",
+          "when": "Required in addition to a saltwater license when taking or attempting to take spiny lobster, unless exempt. Five-year resident option is $25.00.",
           "price": 5,
           "currency": "USD"
         },
         {
+          "name": "Tarpon tag",
+          "when": "Required in addition to a saltwater license only if landing/harvesting a tarpon (catch-and-release in the water does not require a tag). No exemptions apply — even charter and pier anglers need a tag to land one. Sold at Florida county tax collector offices only.",
+          "price": 51.5,
+          "currency": "USD"
+        },
+        {
           "name": "State Reef Fish Angler designation",
-          "when": "Required from age 16 for specified reef fish from a private vessel, including many licence-exempt anglers.",
+          "when": "Required annually from age 16 for anglers targeting specified reef fish (such as red snapper, gag/red grouper, amberjack, mutton snapper) from a private vessel. No exemptions — applies even to license-exempt seniors and lifetime holders.",
           "price": 0,
           "currency": "USD"
         },
         {
           "name": "Shore-based Shark Fishing permit",
-          "when": "Required from age 16 for shore-based shark fishing; complete the course and renew annually.",
+          "when": "Required annually from age 16 in addition to a saltwater license when taking or attempting to take sharks from shore, jetties, bridges or piers. Complete FWC's free online educational course before obtaining the permit.",
           "price": 0,
           "currency": "USD"
         }
       ],
-      "saltwater": "Separate freshwater and saltwater licences follow the target species, including in mixed waters.",
-      "guidedTrips": "Confirm the vessel’s current saltwater charter license with the operator. The exemption does not extend to separate shore outings or freshwater guide trips.",
+      "saltwater": "Florida separates freshwater and saltwater licenses by the species you target, not just the water body. In brackish rivers and estuaries where bass and snook overlap, carry the license that matches the species you target — or both if you target both. The $0 Resident Saltwater Shoreline License covers Florida residents fishing strictly from shore or a structure attached to shore; it never covers non-residents, boats, kayaks, or beaches reached by vessel.",
+      "guidedTrips": "Saltwater for-hire charters and party boats with a valid FWC charter license cover their customers' saltwater fishing license and snook/lobster permits while aboard. Freshwater fishing guides do not carry a blanket customer exemption: you must hold your own Florida freshwater license on a guided bass or crappie trip. Always confirm the charter's license before boarding, and buy your own license for any separate DIY shore or dock fishing.",
       "keyRules": [
-        "An out-of-state licence is not valid in Florida.",
-        "Saltwater landings in Florida require coverage even when the fish came from federal waters."
+        "Out-of-state fishing licenses are not valid in Florida (except a valid Georgia license on the St. Mary's River or Lake Seminole proper, excluding Florida tributary creeks).",
+        "FWC's published prices include the statutory issuance fee; online and phone vendors may add a separate processing surcharge, and all license and permit sales are final and nonrefundable.",
+        "Non-residents registered on the federal National Saltwater Angler Registry still need a Florida saltwater fishing license unless another FWC exemption applies.",
+        "State Reef Fish Angler ($0) and Tarpon Tag ($51.50) rules carry no general age-65+ or charter exemptions when their triggers apply.",
+        "Resident lifetime freshwater or saltwater licenses cost $126.50 (age 4 and under), $226.50 (ages 5-12), or $301.50 (ages 13+), including a hard plastic card."
       ],
-      "howToBuy": "Use FWC’s official purchase channels. If the short-term visitor option is absent online, contact a listed license agent or tax collector before travel.",
+      "howToBuy": "Buy online at GoOutdoorsFlorida.com, in the Fish|Hunt FL app, by phone, or in person at Florida county tax collector offices and licensed retail agents. A credit card-style hard card can be added for an extra fee and holds up to seven licenses or permits. Keep proof of Florida residency (or active military ID for the $20 Military Gold Sportsman's License) ready when claiming resident pricing or exemptions.",
       "sources": [
         {
-          "title": "Visitor licence rules",
-          "url": "https://myfwc.com/license/recreational/visitors/"
+          "title": "FWC freshwater recreational licenses and fees",
+          "url": "https://myfwc.com/license/recreational/freshwater-fishing/",
+          "checked": "2026-12-03"
         },
         {
-          "title": "Saltwater licences and permits",
-          "url": "https://myfwc.com/license/recreational/saltwater-fishing/"
+          "title": "FWC saltwater recreational licenses and permits",
+          "url": "https://myfwc.com/license/recreational/saltwater-fishing/",
+          "checked": "2026-12-03"
         },
         {
-          "title": "Shoreline rules",
-          "url": "https://myfwc.com/license/recreational/saltwater-fishing/shoreline-faqs/"
+          "title": "FWC do I need a license? (exemptions and age 65+ rules)",
+          "url": "https://myfwc.com/license/recreational/do-i-need-one/",
+          "checked": "2026-12-03"
         },
         {
-          "title": "Licence questions",
-          "url": "https://myfwc.com/license/recreational/faqs/"
+          "title": "FWC visitors' license rules and exemptions",
+          "url": "https://myfwc.com/license/recreational/visitors/",
+          "checked": "2026-12-03"
         },
         {
-          "title": "Freshwater licences",
-          "url": "https://myfwc.com/license/recreational/freshwater-fishing/"
+          "title": "FWC lifetime fishing license fees",
+          "url": "https://myfwc.com/license/recreational/lifetime-licenses/",
+          "checked": "2026-12-03"
         },
         {
-          "title": "State Reef Fish Survey",
-          "url": "https://myfwc.com/fishing/saltwater/recreational/state-reef-fish-survey/"
+          "title": "FWC license-free fishing days",
+          "url": "https://myfwc.com/license/recreational/do-i-need-one/free-fishing/",
+          "checked": "2026-12-03"
         },
         {
-          "title": "Shark fishing requirements",
-          "url": "https://myfwc.com/fishing/saltwater/recreational/sharks/"
+          "title": "FWC shoreline saltwater license FAQs",
+          "url": "https://myfwc.com/license/recreational/saltwater-fishing/shoreline-faqs/",
+          "checked": "2026-12-03"
         },
         {
-          "title": "Official license-free dates and conditions",
-          "url": "https://myfwc.com/license/recreational/do-i-need-one/free-fishing/"
-        },
-        {
-          "title": "Official purchase channels",
-          "url": "https://myfwc.com/license/recreational/how-to-order/"
+          "title": "FWC State Reef Fish Survey designation",
+          "url": "https://myfwc.com/fishing/saltwater/recreational/state-reef-fish-survey/",
+          "checked": "2026-12-03"
         }
       ],
-      "checked": "2026-11-27",
-      "checkOfficial": "Check species seasons, shark-gear conditions, and trap registrations for your trip.",
-      "freeFishingDays": "Freshwater: first consecutive Saturday and Sunday in April, and second consecutive Saturday and Sunday in June. Saltwater: first consecutive Saturday and Sunday in June, first Saturday in September, and Saturday after Thanksgiving. Other fishing rules still apply.",
-      "contentModified": "2026-11-15",
+      "checked": "2026-12-03",
+      "contentModified": "2026-12-03",
+      "checkOfficial": "Check FWC before checkout for current processing surcharges, snook/lobster seasonal closures, and county-specific reef or pier rules. All FWC license and permit sales are final.",
+      "freeFishingDays": "License-free freshwater days fall on the first consecutive Saturday-Sunday in April (April 4-5, 2026; April 3-4, 2027) and second consecutive Saturday-Sunday in June (June 13-14, 2026; June 12-13, 2027). License-free saltwater days fall on the first consecutive Saturday-Sunday in June (June 6-7, 2026; June 5-6, 2027), the first Saturday in September (September 5, 2026; September 4, 2027), and the Saturday after Thanksgiving (November 28, 2026; November 27, 2027). Both residents and visitors qualify; seasons, bag limits and size limits remain in force.",
       "freeDays": {
         "has": "yes",
-        "rule": "Freshwater: first Saturday and Sunday in April, second Saturday and Sunday in June. Saltwater: first Saturday and Sunday in June, first Saturday in September, Saturday after Thanksgiving.",
-        "dates2027": "",
-        "dates2026": "Freshwater: April 4-5, 2026 and June 13-14, 2026",
+        "rule": "Freshwater: first consecutive Saturday-Sunday in April and second consecutive Saturday-Sunday in June. Saltwater: first consecutive Saturday-Sunday in June, first Saturday in September, and Saturday after Thanksgiving.",
+        "dates2026": "Freshwater: April 4-5 & June 13-14, 2026. Saltwater: June 6-7, September 5 & November 28, 2026.",
+        "dates2027": "Freshwater: April 3-4 & June 12-13, 2027. Saltwater: June 5-6, September 4 & November 27, 2027.",
         "nonResidents": "yes",
-        "notes": "Seasons, bag and size limits apply. Snook and lobster permits waived.",
+        "notes": "Seasons, bag and size limits apply. Snook and spiny lobster permits are also waived on license-free saltwater days.",
         "source": "https://myfwc.com/license/recreational/do-i-need-one/free-fishing/",
-        "checked": "2026-11-22"
-      }
+        "checked": "2026-12-03"
+      },
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Resident annual freshwater OR saltwater",
+            "permit": "$17.00 each (5-year resident option: $79.00 each). Required for Florida residents aged 16-64. Valid for 1 year from start date.",
+            "source": "https://myfwc.com/license/recreational/freshwater-fishing/",
+            "authority": "FWC",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Resident freshwater + saltwater combo",
+            "permit": "$32.50/year (saves $1.50 vs buying both separately). Adding hunting raises the 3-way combo to $48.00/year. Florida residents only.",
+            "source": "https://myfwc.com/license/recreational/freshwater-fishing/",
+            "authority": "FWC",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Resident saltwater shoreline-only",
+            "permit": "$0.00/year for Florida residents fishing saltwater strictly from shore or a structure attached to shore. Not valid from a boat, kayak, or boat-accessed beach; not valid for visitors.",
+            "source": "https://myfwc.com/license/recreational/saltwater-fishing/",
+            "authority": "FWC",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Non-resident 3-day (weekend trip)",
+            "permit": "$17.00 for freshwater OR $17.00 for saltwater (3 consecutive days). Fishing both waters on a 3-day trip costs $34.00 total because visitors cannot buy the resident combo.",
+            "source": "https://myfwc.com/license/recreational/saltwater-fishing/",
+            "authority": "FWC",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Non-resident 7-day (one-week vacation)",
+            "permit": "$30.00 for freshwater OR $30.00 for saltwater (7 consecutive days). Beats buying two 3-day licenses ($34.00) by $4.00 if fishing more than 3 days in one week.",
+            "source": "https://myfwc.com/license/recreational/saltwater-fishing/",
+            "authority": "FWC",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Non-resident annual (break-even math)",
+            "permit": "$47.00/year per water type. Beats two 7-day licenses ($60.00) by $13.00 and beats three 3-day trips ($51.00) by $4.00. Snowbirds making 2+ weekly trips per year save with annual.",
+            "source": "https://myfwc.com/license/recreational/freshwater-fishing/",
+            "authority": "FWC",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Seniors aged 65+ (resident vs visitor)",
+            "permit": "Florida residents 65+ are license-exempt with proof of Florida residency and age (or free 65+ Certificate). Non-residents 65+ get no age discount and pay standard visitor rates ($17/$30/$47).",
+            "source": "https://myfwc.com/license/recreational/do-i-need-one/",
+            "authority": "FWC",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Saltwater charter boat or licensed pier",
+            "permit": "$0 personal saltwater license required while aboard an FWC-licensed charter vessel or fishing a licensed saltwater pier (snook and lobster permits also covered; tarpon tags still required to land tarpon).",
+            "source": "https://myfwc.com/license/recreational/visitors/",
+            "authority": "FWC",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Guided freshwater bass/crappie trip",
+            "permit": "Standard freshwater license required ($17 resident; $17 3-day / $30 7-day / $47 annual non-resident). Florida's charter exemption applies to saltwater vessels only, not freshwater guides.",
+            "source": "https://myfwc.com/license/recreational/visitors/",
+            "authority": "FWC",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Snook, spiny lobster, reef fish & shore shark add-ons",
+            "permit": "Snook $10/yr ($50 5-yr res), Spiny Lobster $5/yr ($25 5-yr res), State Reef Fish Angler $0/yr (mandatory 16+ private boat, no exemptions), Shore-based Shark $0/yr (mandatory course + annual permit).",
+            "source": "https://myfwc.com/license/recreational/saltwater-fishing/",
+            "authority": "FWC",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Resident lifetime & military packages",
+            "permit": "Lifetime freshwater OR saltwater (residents only): $126.50 (age 0-4), $226.50 (5-12), $301.50 (13+). Annual Resident Military Gold Sportsman's (incl. fresh, salt, snook, lobster, hunting): $20.00.",
+            "source": "https://myfwc.com/license/recreational/lifetime-licenses/",
+            "authority": "FWC",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "2026 & 2027 license-free fishing days",
+            "permit": "Freshwater: Apr 4-5 & Jun 13-14, 2026 (Apr 3-4 & Jun 12-13, 2027). Saltwater: Jun 6-7, Sep 5 & Nov 28, 2026 (Jun 5-6, Sep 4 & Nov 27, 2027). Residents and visitors included; snook/lobster permits waived.",
+            "source": "https://myfwc.com/license/recreational/do-i-need-one/free-fishing/",
+            "authority": "FWC",
+            "checked": "2026-12-03"
+          }
+        ],
+        "checklist": [
+          "Decide whether you target freshwater species, saltwater species, or both — visitors need a separate license for each.",
+          "Compare trip length before checkout: for one water type, non-resident annual ($47) beats two 7-day trips ($60) or three 3-day trips ($51).",
+          "If fishing saltwater from a private boat for snapper, grouper, amberjack or other reef fish, add the free State Reef Fish Angler designation even if you are 65+ or a lifetime holder.",
+          "If targeting snook ($10) or spiny lobster ($5), check FWC regional open seasons before buying because all sales are final.",
+          "If shark fishing from any beach, bridge, jetty or pier, finish FWC's free Shore-based Shark Fishing course and add the $0 annual permit.",
+          "On guided trips, verify an FWC charter license for saltwater boats — and buy your own freshwater license before any guided bass or crappie trip.",
+          "Bring proof of Florida residency (driver's license or state ID) if using the age 65+ exemption or the $0 Resident Shoreline Saltwater License."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Florida fishing license in 2026?",
+          "a": "A Florida resident annual license costs $17.00 for freshwater, $17.00 for saltwater, or $32.50 for the Freshwater/Saltwater Combination. A non-resident license costs $17.00 for 3 days, $30.00 for 7 days, or $47.00 for 1 year per water type. Online or phone orders may add a vendor convenience fee."
+        },
+        {
+          "q": "Do I need a fishing license to fish from the beach or shore in Florida?",
+          "a": "Non-residents aged 16 or older need a Florida saltwater fishing license to fish from the beach, bridge, or shore ($17 for 3 days, $30 for 7 days, or $47 annual) unless fishing a licensed saltwater pier. Florida residents aged 16 to 64 can get the free ($0) Resident Saltwater Shoreline License, valid only from shore or a structure attached to shore."
+        },
+        {
+          "q": "At what age do you need a fishing license in Florida — and are seniors free?",
+          "a": "Anglers aged 16 or older need a Florida fishing license; children under 16 are exempt. Florida residents aged 65 or older fish license-free with proof of Florida residency and age. Non-residents aged 65 or older are not exempt and must buy a standard non-resident license."
+        },
+        {
+          "q": "Does Florida sell a non-resident freshwater and saltwater combo fishing license?",
+          "a": "No. FWC's $32.50 Freshwater/Saltwater Combination license is limited to Florida residents. Visitors who plan to fish both freshwater lakes and saltwater coasts must buy separate non-resident freshwater and saltwater licenses."
+        },
+        {
+          "q": "Do I need a Florida fishing license on a charter boat or guided trip?",
+          "a": "You do not need a personal saltwater license aboard a for-hire saltwater charter or party boat that holds a valid FWC charter license (that also covers snook and lobster permits, though not tarpon tags). Freshwater guides are different: you must hold your own Florida freshwater fishing license on a guided freshwater trip."
+        },
+        {
+          "q": "What extra permits do I need for snook, lobster, reef fish, or sharks in Florida?",
+          "a": "In addition to a saltwater license, FWC requires a $10.00 annual Snook permit, a $5.00 annual Spiny Lobster permit, and a $51.50 Tarpon Tag (only if landing/harvesting a tarpon; tax collector offices only). Two mandatory $0 annual permits also apply from age 16: the State Reef Fish Angler designation (private vessels, no exemptions) and the Shore-based Shark Fishing permit (requires FWC's free online course)."
+        },
+        {
+          "q": "How much is a Florida lifetime fishing license?",
+          "a": "For Florida residents only, a Lifetime Freshwater Fishing License or Lifetime Saltwater Fishing License costs $126.50 for age 4 or younger, $226.50 for ages 5 to 12, and $301.50 for ages 13 and older. Each includes a credit card-style plastic license and can be purchased at GoOutdoorsFlorida.com or county tax collector offices."
+        },
+        {
+          "q": "When are Florida's license-free fishing days in 2026 and 2027?",
+          "a": "FWC sets license-free freshwater days on the first Saturday-Sunday in April (April 4-5, 2026; April 3-4, 2027) and second Saturday-Sunday in June (June 13-14, 2026; June 12-13, 2027). Saltwater license-free days are the first Saturday-Sunday in June (June 6-7, 2026; June 5-6, 2027), the first Saturday in September (September 5, 2026; September 4, 2027), and the Saturday after Thanksgiving (November 28, 2026; November 27, 2027). Both residents and visitors qualify, and snook and lobster permits are waived."
+        }
+      ]
     },
     {
       "id": "us-georgia",
