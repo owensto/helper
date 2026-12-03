@@ -294,6 +294,10 @@ def jurisdiction_page(r, trips, near=()):
     how = f'<p>{E(r["howToBuy"])}</p>' if r.get('howToBuy') else f'<p>Use the official {E(name)} site.</p>'
     if r['id'] == 'us-florida':
         how = how[:-4] + ' <a class="link" href="/guides/florida-visitor-fishing-license-planner/">Check a visitor outing with the Florida license planner</a>.</p>'
+    if r['id'] == 'ca-ontario':
+        how = how[:-4] + ' <a class="link" href="/trip-types/ontario-fly-in-fishing/">Compare Ontario fly-in lodges and outposts, then check your baggage list</a></p>'
+    if r['id'] == 'ca-british-columbia':
+        how = how[:-4] + ' <a class="link" href="/trip-types/fraser-white-sturgeon/">Plan a Fraser River catch-and-release sturgeon trip</a></p>'
     body += step(n, 'What do you need instead?' if kind == 'no' else 'Where can you buy the licence?' if r.get('buyUrl') else 'Where can you get the licence?', f'<div class="lic-buy"><div>{how}</div>{buy_button(r)}</div>')
     n += 1
     rules = [i for i in r.get('keyRules') or [] if i]

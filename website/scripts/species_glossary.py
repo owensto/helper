@@ -158,6 +158,8 @@ def install(pages, root, add, trips, data):
             body += '<p class="wrap">Compare ' + link('/species/sea-trout/', 'sea-run brown trout and US seatrout') + ' before you use a local fishing name.</p>'
         if answer:
             body = heading('Species / ' + s['name'], answer['title'], answer['answer'])
+            if s['id'] in ('walleye', 'northern-pike'):
+                body += '<p class="wrap">For a remote lake trip, compare ' + link('/trip-types/ontario-fly-in-fishing/', 'Ontario fly-in lodges and outposts') + ' and use the baggage checklist before you pack.</p>'
             if s['id'] in ('sea-trout-group', 'spotted-seatrout', 'silver-seatrout'):
                 body += '<p class="wrap">Compare ' + link('/species/sea-trout/', 'sea-run brown trout and US seatrout') + ' before you use a local fishing name.</p>'
             if s['id'] == 'sea-trout':
