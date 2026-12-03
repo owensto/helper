@@ -307,7 +307,7 @@ def jurisdiction_page(r, trips, near=()):
     faq = [(f'Do I need a fishing licence in {name}?', r['summary'])]
     vis = [o for o in r.get('options', []) if o.get('who') in ('non-resident', 'any') and money(o)]
     if vis:
-        faq.append((f'How much is a visitor fishing licence in {name}?', '; '.join(f'{o["name"]}: {money(o)}' for o in vis[:4]) + f' (checked {MONTH}).'))
+        faq.append((f'How much is a visitor fishing licence in {name}?', '; '.join(f'{o["name"]}: {money(o)}' for o in vis[:4]) + f' (checked {checked}).'))
     if r.get('howToBuy'):
         faq.append((f'Where do I buy a fishing licence in {name}?', r['howToBuy']))
     if r.get('faq'):

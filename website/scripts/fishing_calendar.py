@@ -56,7 +56,9 @@ def install(pages, root, add):
 <p class="tide-next" data-cal-next role="status"></p></div></section><section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Calendar sections"><a href="#month-view">Month view</a> · <a href="#moon-2026">2026 dates</a> · <a href="#moon-2027">2027 dates</a> · <a href="#tide-strength">Moon and tide</a> · <a href="#trip-plan">Plan a trip</a> · <a href="#calendar-questions">Questions</a></nav>
 <section id="month-view" class="cal-tool" data-fishing-calendar><h2>Month view in your time zone</h2>
-<p class="small">Select a day to see its moon and the links for that day. Moon times are in the time zone of your device.</p>
+<p class="small">Select a day for its moon phase and trip tools. Moon times use your device’s time zone.</p>
+<button type="button" class="btn btn-ghost" data-cal-print>Print this month</button>
+<p class="cal-print-note">Castward · NASA moon phase dates · <span data-cal-print-zone></span> · Moon phases do not predict catches.</p>
 <form class="cal-place" data-cal-place><label for="cal-place-input">Add your place for sunrise and sunset</label><div><input id="cal-place-input" type="search" minlength="2" maxlength="100" placeholder="Town or coast" autocomplete="off"><button class="btn" type="submit">Set place</button></div><div class="cal-place-results" data-cal-results></div><p class="small" data-cal-place-status role="status"></p></form>
 <div class="cal-controls"><button type="button" class="btn" data-cal-prev>← Previous</button><strong data-cal-title></strong><span><button type="button" class="btn btn-ghost" data-cal-today>Today</button> <button type="button" class="btn" data-cal-next-month>Next →</button></span></div>
 <div class="cal-layout"><div class="cal-grid" data-cal-grid></div><aside class="cal-day" data-cal-day aria-live="polite"></aside></div>

@@ -2720,7 +2720,7 @@
           "url": "https://agriculture.gov.gy/fisheries/"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-03",
       "checkOfficial": "Confirm individual visitor permits, Indigenous-community access, protected areas, charter coverage, fees and exemptions. The department page is not evidence that tourists can fish without a licence.",
       "contentModified": "2026-11-20"
     },
@@ -10723,14 +10723,18 @@
         "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/fishing-licenses-stamps-tags-packages/fishing-licenses-and-packages"
       },
       "buyUrl": "https://www.txfgsales.com/",
-      "summary": "Visitors aged 17 or older generally need a fishing licence and the correct water endorsement. Foreign residents must buy in person under the August 2026 identification rules.",
+      "summary": "Texas fishing licenses cost $11 for a resident day or $16 for a visitor day; annual packages cost $30–$40 for residents and $58–$68 for visitors. Most anglers aged 17 or older need one. Choose freshwater, saltwater or all-water coverage; standard annual packages end August 31.",
       "whoNeedsOne": [
-        "Non-residents aged 17 or older who fish in public waters, unless exempt."
+        "Most residents and visitors aged 17 or older who fish in public Texas waters need a licence with the correct water coverage.",
+        "Catch-and-release fishing still counts as fishing. A plan to release every fish does not create a licence exemption.",
+        "A senior visitor does not qualify for the Texas resident senior price. The Oklahoma and Louisiana exceptions below have their own conditions."
       ],
       "exemptions": [
-        "Children under 17.",
+        "Residents and visitors under 17.",
+        "Texas residents born before January 1, 1931.",
         "Oklahoma residents aged 65 or older.",
-        "Louisiana residents aged 65 or older with a valid Louisiana recreational fishing licence."
+        "Louisiana residents aged 65 or older who hold a valid Louisiana recreational fishing licence.",
+        "Certain supervised anglers with an intellectual disability qualify under TPWD documentation rules. Read the licence FAQ before relying on this exception."
       ],
       "options": [
         {
@@ -10769,37 +10773,99 @@
           "currency": "USD",
           "water": "both",
           "tripDays": 365
+        },
+        {
+          "name": "Resident freshwater package",
+          "who": "resident",
+          "duration": "Licence year ending August 31",
+          "price": 30,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident saltwater package",
+          "who": "resident",
+          "duration": "Licence year ending August 31",
+          "price": 35,
+          "currency": "USD",
+          "water": "saltwater"
+        },
+        {
+          "name": "Resident all-water package",
+          "who": "resident",
+          "duration": "Licence year ending August 31",
+          "price": 40,
+          "currency": "USD",
+          "water": "both"
+        },
+        {
+          "name": "Resident one-day all-water",
+          "who": "resident",
+          "duration": "Selected day",
+          "price": 11,
+          "currency": "USD",
+          "water": "both"
         }
       ],
       "extras": [
         {
-          "name": "Freshwater or saltwater endorsement",
-          "when": "Included in the matching package; a one-day all-water licence needs no separate endorsement.",
-          "price": null,
+          "name": "Freshwater endorsement",
+          "when": "Included in freshwater and all-water packages. Add it when your existing package covers only saltwater.",
+          "price": 5,
+          "currency": "USD"
+        },
+        {
+          "name": "Saltwater endorsement",
+          "when": "Included in saltwater and all-water packages. Add it when your existing package covers only freshwater.",
+          "price": 10,
+          "currency": "USD"
+        },
+        {
+          "name": "Exempt angler red drum or spotted seatrout tag",
+          "when": "Each tag costs $3 for an exempt angler who wants to retain a fish above the applicable maximum length. Read the current fish-specific tagging rules.",
+          "price": 3,
           "currency": "USD"
         }
       ],
-      "saltwater": "Choose a saltwater or all-water package. The freshwater package alone does not provide saltwater coverage.",
-      "guidedTrips": null,
+      "saltwater": "The saltwater endorsement costs $10 when bought separately and comes with the matching saltwater or all-water package. TPWD includes red drum and spotted seatrout tags with the endorsement. A tag permits only the specific harvest described in the current rules; it does not remove the daily bag limit or create permission in a closed area.",
+      "guidedTrips": "Do not treat the guide’s licence as your own fishing licence. Before you book, ask which waters you will fish, which recreational package you need, and whether you must obtain tags before arrival. This page does not sell charters or confirm availability.",
       "keyRules": [
-        "Annual visitor packages end August 31.",
-        "Since August 3, 2026, each buyer aged 17 or older must meet the individual ID-validation rules.",
-        "Foreign residents cannot buy online."
+        "Standard annual packages end August 31. Do not assume that an annual purchase gives twelve months. The resident year-from-purchase and Lake Texoma licences have different terms.",
+        "TPWD generally defines a resident as someone who lived continuously in Texas for more than six months immediately before purchase. Active-duty military, dependants and documented Kickapoo members have specific provisions.",
+        "A guide’s business licence is separate from an angler’s recreational licence. Confirm your own eligibility and coverage before departure.",
+        "For activities with tags, carry the physical licence and tags unless your purchased digital licence specifically allows electronic tagging. Digital licences are sold online.",
+        "The first Saturday in June is Free Fishing Day. The 2026 date was June 6. Normal fish limits and other fishing rules still apply."
       ],
-      "howToBuy": "Buy online after ID validation or in person at a licence retailer. Foreign residents must use an in-person seller.",
+      "howToBuy": "Use Texas License Connection online or a TPWD licence retailer. Online transactions add $5. Since August 3, 2026, each buyer aged 17 or older must meet the individual identification rules. An unexpired US REAL ID satisfies the ID requirement; temporary or limited-term ID needs additional documents. Foreign residents cannot buy online. Check the official purchase requirements before you travel to a seller.",
       "sources": [
         {
-          "title": "Fishing licences and packages",
+          "title": "TPWD fishing licence fees and eligibility",
           "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/fishing-licenses-stamps-tags-packages/fishing-licenses-and-packages"
         },
         {
-          "title": "Purchase identification requirements",
+          "title": "TPWD purchase ID, expiry and transaction fees",
           "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/purchase-requirements"
+        },
+        {
+          "title": "TPWD endorsements and fish tags",
+          "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/fishing-licenses-stamps-tags-packages/fishing-endorsements-and-tags"
+        },
+        {
+          "title": "TPWD licence questions and age exemptions",
+          "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/faqs"
+        },
+        {
+          "title": "TPWD lifetime licences",
+          "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/lifetime-licenses"
+        },
+        {
+          "title": "TPWD Free Fishing Day",
+          "url": "https://tpwd.texas.gov/calendar/guadalupe-river/free-fishing-day"
         }
       ],
-      "checked": "2026-11-26",
-      "checkOfficial": "Confirm whether a guided trip covers the client's licence.",
-      "contentModified": "2026-11-15",
+      "checked": "2026-12-03",
+      "checkOfficial": "Check the public-water rules, the purchase identification requirements and your exact licence expiry. For Lake Texoma, use the lake-specific licence conditions. For another state boundary, do not extend the Texoma exception to a different water.",
+      "contentModified": "2026-12-03",
       "freeDays": {
         "has": "yes",
         "rule": "The first Saturday in June of each year",
@@ -10809,7 +10875,192 @@
         "notes": "No licence or endorsement needed in public waters. Length and bag limits still apply. State park entry fees still apply.",
         "source": "https://tpwd.texas.gov/calendar/guadalupe-river/free-fishing-day",
         "checked": "2026-11-22"
-      }
+      },
+      "title": "Texas fishing license cost: resident and visitor fees",
+      "h1": "Texas fishing license costs and trip checklist",
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Resident, one day",
+            "permit": "$11 all-water licence for each selected day. No separate freshwater or saltwater endorsement is required.",
+            "source": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/fishing-licenses-stamps-tags-packages/fishing-licenses-and-packages",
+            "authority": "Texas Parks and Wildlife",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Visitor, one day",
+            "permit": "$16 all-water licence for each selected day. Select each fishing date at purchase.",
+            "source": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/fishing-licenses-stamps-tags-packages/fishing-licenses-and-packages",
+            "authority": "Texas Parks and Wildlife",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Resident, freshwater",
+            "permit": "$30 freshwater package. The freshwater endorsement is included; standard expiry is August 31.",
+            "source": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/fishing-licenses-stamps-tags-packages/fishing-licenses-and-packages",
+            "authority": "Texas Parks and Wildlife",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Visitor, freshwater",
+            "permit": "$58 freshwater package. It covers freshwater through August 31, not a full year from purchase.",
+            "source": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/fishing-licenses-stamps-tags-packages/fishing-licenses-and-packages",
+            "authority": "Texas Parks and Wildlife",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Resident, saltwater",
+            "permit": "$35 saltwater package. The saltwater endorsement is included; standard expiry is August 31.",
+            "source": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/fishing-licenses-stamps-tags-packages/fishing-licenses-and-packages",
+            "authority": "Texas Parks and Wildlife",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Visitor, saltwater",
+            "permit": "$63 saltwater package. Freshwater needs its own endorsement or an all-water package.",
+            "source": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/fishing-licenses-stamps-tags-packages/fishing-licenses-and-packages",
+            "authority": "Texas Parks and Wildlife",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Resident, both water types",
+            "permit": "$40 all-water package through August 31. The $47 year-from-purchase package runs through the purchase month in the next licence year.",
+            "source": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/fishing-licenses-stamps-tags-packages/fishing-licenses-and-packages",
+            "authority": "Texas Parks and Wildlife",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Visitor, both water types",
+            "permit": "$68 all-water package through August 31. The $47 year-from-purchase option is resident-only.",
+            "source": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/fishing-licenses-stamps-tags-packages/fishing-licenses-and-packages",
+            "authority": "Texas Parks and Wildlife",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Texas resident aged 65 or older",
+            "permit": "$12 freshwater, $17 saltwater or $22 all-water. Residents born before January 1, 1931 are exempt.",
+            "source": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/fishing-licenses-stamps-tags-packages/fishing-licenses-and-packages",
+            "authority": "Texas Parks and Wildlife",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Resident who is legally blind",
+            "permit": "$7 special resident all-water licence. No endorsements are required. TPWD does not call this a one-day licence.",
+            "source": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/fishing-licenses-stamps-tags-packages/fishing-licenses-and-packages",
+            "authority": "Texas Parks and Wildlife",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Lake Texoma only",
+            "permit": "$12 Lake Texoma licence covers both the Texas and Oklahoma parts of the lake through December 31. It does not cover other waters.",
+            "source": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/fishing-licenses-stamps-tags-packages/fishing-licenses-and-packages",
+            "authority": "Texas Parks and Wildlife",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Resident freshwater trip: two versus three days",
+            "permit": "Two $11 day licences total $22. Three total $33, so the $30 freshwater package saves $3 if all dates fall before its expiry.",
+            "source": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/fishing-licenses-stamps-tags-packages/fishing-licenses-and-packages",
+            "authority": "Texas Parks and Wildlife",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Visitor freshwater trip: three versus four days",
+            "permit": "Three $16 days total $48. Four total $64, so the $58 freshwater package saves $6 for four days before its expiry.",
+            "source": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/fishing-licenses-stamps-tags-packages/fishing-licenses-and-packages",
+            "authority": "Texas Parks and Wildlife",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Visitor saltwater trip: four days",
+            "permit": "Four $16 days total $64. The $63 saltwater package saves $1 before expiry. A three-day trip costs $48 with day licences.",
+            "source": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/fishing-licenses-stamps-tags-packages/fishing-licenses-and-packages",
+            "authority": "Texas Parks and Wildlife",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Visitor who needs both water types",
+            "permit": "Four day licences cost $64, below the $68 all-water package. Five cost $80, so the package saves $12 before expiry.",
+            "source": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/fishing-licenses-stamps-tags-packages/fishing-licenses-and-packages",
+            "authority": "Texas Parks and Wildlife",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Lifetime fishing, Texas resident",
+            "permit": "$1,000 by application. The lifetime hunting-and-fishing combination costs $1,800. Obtain the current year tags when needed.",
+            "source": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/lifetime-licenses",
+            "authority": "Texas Parks and Wildlife",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Add a second water type",
+            "permit": "$5 freshwater endorsement or $10 saltwater endorsement. Do not pay twice for an endorsement already included in your package.",
+            "source": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/fishing-licenses-stamps-tags-packages/fishing-endorsements-and-tags",
+            "authority": "Texas Parks and Wildlife",
+            "checked": "2026-12-03"
+          },
+          {
+            "trip": "Online purchase budget",
+            "permit": "Add the $5 online transaction fee. The day-versus-package examples above compare licence prices only; separate purchases can change the final cost.",
+            "source": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/purchase-requirements",
+            "authority": "Texas Parks and Wildlife",
+            "checked": "2026-12-03"
+          }
+        ],
+        "checklist": [
+          "Write down every fishing date. Check whether your trip crosses August 31 before comparing annual and day prices.",
+          "Choose freshwater, saltwater or both. For a border water, confirm which bank and part of the lake you will fish.",
+          "Check each angler’s age and residency. Do not apply the resident senior price to a visitor.",
+          "Bring the required identification. Foreign residents must buy in person; each adult buyer must complete the current validation process.",
+          "Add the online transaction fee to your budget. Compare the final total, especially if you would buy day licences separately.",
+          "Confirm the tag for any oversize red drum or spotted seatrout you plan to keep. An age exemption does not remove every tag rule.",
+          "Save the licence and the correct tag format before departure. A screenshot does not replace a physical tag unless your digital licence permits electronic tagging.",
+          "Check the current rules for your exact water and fish. A licence does not override a closure, length limit or bag limit."
+        ]
+      },
+      "freeFishingDays": "Texas Free Fishing Day falls on the first Saturday in June. It was June 6 in 2026. Public-water fishing needs no fishing licence or endorsement that day, but normal length and bag limits still apply. Check the TPWD event page for your planned year; park admission and other access charges are separate.",
+      "faq": [
+        {
+          "q": "How much is a Texas fishing license for a resident?",
+          "a": "A resident pays $30 for freshwater, $35 for saltwater or $40 for all-water coverage through August 31. One selected day costs $11. The $47 resident year-from-purchase package runs through the end of the purchase month in the next licence year. These are licence prices before any online transaction fee."
+        },
+        {
+          "q": "How much is a non-resident Texas fishing license?",
+          "a": "A visitor pays $16 per selected day, $58 for the freshwater package, $63 for saltwater or $68 for all-water coverage. Standard packages expire August 31. A four-day freshwater trip costs $64 in day licences or $58 with the package, provided all dates fall within that licence year."
+        },
+        {
+          "q": "Does a 65-year-old need a Texas fishing license?",
+          "a": "Most do. Texas residents aged 65 or older can buy the $12 freshwater, $17 saltwater or $22 all-water senior package. Residents born before January 1, 1931 are exempt. Oklahoma residents aged 65 or older are exempt; Louisiana residents of that age must also hold a valid Louisiana recreational fishing licence."
+        },
+        {
+          "q": "Do children need a Texas fishing license?",
+          "a": "Residents and visitors under 17 do not need a fishing licence. A child who wants to retain an oversize red drum or spotted seatrout still needs the applicable exempt-angler tag. Each of those tags costs $3. Check the current species rules before deciding to keep the fish."
+        },
+        {
+          "q": "Can I buy a one-day Texas fishing license?",
+          "a": "Yes. The all-water day licence costs $11 for a resident or $16 for a visitor. It covers the selected day, and you can purchase consecutive days together. No separate endorsement is required. Ask for the relevant red drum or spotted seatrout tag if your planned harvest needs one."
+        },
+        {
+          "q": "Can I get a Texas fishing license online?",
+          "a": "Yes, if you qualify for online purchase and complete ID validation. TPWD charges a $5 online transaction fee. Foreign residents must buy in person. Not every licence bought online is fully digital: choose the correct format and follow the physical or electronic tagging requirements for your purchase."
+        },
+        {
+          "q": "When does a Texas fishing license expire?",
+          "a": "Most annual packages expire August 31. The resident year-from-purchase all-water package ends on the last day of the purchase month in the next licence year. A Lake Texoma licence ends December 31 following issue. A one-day licence covers only the date or dates you select."
+        },
+        {
+          "q": "Can I fish without a license in Texas today?",
+          "a": "Only if a specific exemption applies. Youth under 17 and the listed resident or reciprocal exemptions are examples. The statewide Free Fishing Day is the first Saturday in June, not every weekend. Do not assume that catch-and-release fishing, a charter booking or a senior age alone makes your trip exempt."
+        },
+        {
+          "q": "Is a Texas lifetime fishing license worth it?",
+          "a": "The resident fishing-only lifetime package costs $1,000. At today’s $40 annual all-water price, that equals 25 annual package prices before transaction fees or later price changes. This arithmetic is not a forecast: age-based senior prices, fishing frequency and eligibility can change your comparison. Apply through TPWD and obtain current tags when required."
+        },
+        {
+          "q": "Can I use one license on both sides of Lake Texoma?",
+          "a": "The $12 Lake Texoma licence covers the Texas and Oklahoma parts of Lake Texoma without additional fishing licences for that lake. It expires December 31 and covers no other water. Texas residents aged 65 or older do not need this lake licence for the Oklahoma part. Confirm your age and residency exception before purchase."
+        }
+      ]
     },
     {
       "id": "us-utah",

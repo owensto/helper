@@ -2,6 +2,8 @@
   const root = document.querySelector('[data-fishing-calendar]');
   const raw = document.querySelector('[data-cal-data]');
   if (!root || !raw) return;
+  root.querySelector('[data-cal-print-zone]').textContent = Intl.DateTimeFormat().resolvedOptions().timeZone;
+  root.querySelector('[data-cal-print]').addEventListener('click', () => window.print());
   const LABEL = {'new':'New moon','first-quarter':'First quarter','full':'Full moon','last-quarter':'Last quarter'}, ORDER = ['new', 'first-quarter', 'full', 'last-quarter'];
   const phases = JSON.parse(raw.textContent).map(([phase, utc]) => ({phase, at: new Date(utc.replace('Z', ':00Z'))}));
   const grid = root.querySelector('[data-cal-grid]'), title = root.querySelector('[data-cal-title]'), panel = root.querySelector('[data-cal-day]');
