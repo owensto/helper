@@ -619,9 +619,10 @@ def install(pages, root, add, trips):
     for r in recs:
         groups.setdefault(r['country'], []).append(r)
     hub = json.loads((root / 'src/license-hub.json').read_text())
-    body = STYLE + f'<div class="wrap lic-page lic2 lic-hub"><header><span class="eyebrow">FISHING LICENSES</span><h1>Fishing license and licence prices by state and country</h1><p class="lic-answer">Buy a fishing licence for the place and water you plan to fish. Your age, residency and trip length determine which option fits. Use the official links below to check exemptions, compare resident prices and find visitor permits. Check extra stamps and access permits before you leave for your trip.</p><p class="small">Updated {nice_date(hub["updated"])} · By <a href="/about/">Castward</a></p></header>'
+    body = STYLE + f'<div class="wrap lic-page lic2 lic-hub"><header><span class="eyebrow">FISHING LICENSES</span><h1>Fishing license and licence prices by state and country</h1><p class="lic-answer">Most places require a fishing licence once you are past the local youth age. Buy it online from the official state, provincial or national agency. In the US states below, a resident annual licence costs from USD 17 (Florida, Louisiana) to USD 64.54 (California, fresh and salt water). Buy a fishing licence for the place and water you plan to fish. Your age, residency and trip length determine which option fits. Use the official links below to check exemptions, compare resident prices and find visitor permits. Check extra stamps and access permits before you leave for your trip.</p><p class="small">Updated {nice_date(hub["updated"])} · By <a href="/about/">Castward</a></p></header>'
     body += '<p class="lic-jump"><a class="btn" href="#lic-find">Find your state or country ↓</a></p>'
-    body += '<section><h2>How much is a fishing licence in these 15 places?</h2><div class="guide-table lic-table" role="region" tabindex="0" aria-label="Resident fishing licence prices"><table><thead><tr><th scope="col">Place</th><th scope="col">Resident adult price</th><th scope="col">What it covers</th><th scope="col">Official source and purchase</th></tr></thead><tbody>'
+    body += f'<section><h2>How much is a fishing licence in these {len(hub["rows"])} places?</h2>'
+    body += '<div class="guide-table lic-table" role="region" tabindex="0" aria-label="Resident fishing licence prices"><table><thead><tr><th scope="col">Place</th><th scope="col">Resident adult price</th><th scope="col">What it covers</th><th scope="col">Official source and purchase</th></tr></thead><tbody>'
     for row in hub['rows']:
         r = by_id[row['id']]
         body += f'<tr><th scope="row"><a href="{page_path(r)}">{E(r["name"])}</a></th><td>{E(row["price"])}</td><td>{E(row["scope"])}</td><td><span class="lic-links">{link(row["source"], "Source")}{link(r["buyUrl"], "Buy")}</span><small>Checked {nice_date(row["checked"])}</small></td></tr>'
@@ -657,7 +658,7 @@ def install(pages, root, add, trips):
                                    for i, r in enumerate([r for _, rs in blocks for r in sorted(rs, key=lambda r: r['name'])], 1)]}
     body += '<script type="application/ld+json">' + json.dumps(listing, ensure_ascii=False).replace('</', '<\\/') + '</script>'
     add(HUB, 'Fishing License & Licence Prices by State and Country',
-        'Find fishing license prices, age rules and official purchase links by state and country. Compare 15 resident options and plan your visitor permit.', body, 'article')
+        f'Find fishing license prices, age rules and official purchase links by state and country. Compare {len(hub["rows"])} resident options and plan your visitor permit.', body, 'article')
     cmp_body, cmp_sources, cmp_date = compare_page(recs)
     add(COMPARE, 'Non-Resident Fishing License Cost by State: Trip Prices',
         'What a fishing licence costs for a trip to another state: 3-day, 7-day and full-year non-resident prices for all 50 states, from each state agency.', cmp_body, 'article')
