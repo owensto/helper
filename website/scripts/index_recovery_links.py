@@ -19,7 +19,7 @@ CRAWL_LINKS = [
     ('/', '/trip-types/', 'trip-type guides',
      'Compare our {link} when you know the style of fishing you want before choosing a water.'),
     ('/', '/north-america/united-states/', 'United States fishing waters directory',
-     'Start with the {link} to scan kept US lakes, rivers, and coastal fisheries state by state.'),
+     'Start with the {link} to scan US lakes, rivers, and coastal fisheries state by state.'),
     ('/', '/tools/tides/', 'live tide planner',
      'Check coastal water movement in the {link} before setting launch times on saltwater flats or inlets.'),
     ('/', '/tools/weather/', 'fishing weather tool',
@@ -31,7 +31,7 @@ CRAWL_LINKS = [
     ('/', '/for-guides/', 'information for fishing guides and outfitters',
      'Charter captains and local outfitters can review {link} to see how Castward lists public waters.'),
     ('/', '/research/', 'Castward fishery source register',
-     'Every species note and regulation link traces back to the {link}.'),
+     'The sources behind our species notes and regulation links are listed in the {link}.'),
     ('/', '/guides/fishing-waders-buying-guide/', 'fishing waders buying guide',
      'Cold-water river and surf anglers can compare breathable and neoprene builds in the {link}.'),
     ('/', '/fishing-licenses/free-fishing-days/', 'US free fishing days calendar',
@@ -101,15 +101,11 @@ CRAWL_LINKS = [
 
     ('/fishing-licenses/au-western-australia/', '/species/indo-pacific-sailfish/', 'Indo-Pacific sailfish guide',
      'Bluewater anglers heading north from Exmouth or Broome often pair reef days with the {link}.'),
-    ('/fishing-licenses/au-western-australia/', '/species/roosterfish/', 'roosterfish guide',
-     'Anglers comparing surf-zone sight casting across warm Pacific beaches can read the {link}.'),
     ('/fishing-licenses/au-western-australia/', '/environments/surf-beaches/', 'surf and beach fishing guide',
      'Reading gutters, rips, and shore breaks along open beaches is detailed in the {link}.'),
 
     ('/fishing-licenses/gb-england-and-wales/', '/species/atlantic-salmon/', 'Atlantic salmon guide',
      'Migratory river anglers planning salmon rod licences can also review the {link}.'),
-    ('/fishing-licenses/gb-england-and-wales/', '/species/goldfish/', 'goldfish identification guide',
-     'Stillwater coarse anglers encountering ornamental carp relatives can check the {link}.'),
     ('/fishing-licenses/gb-england-and-wales/', '/trip-types/bank-wading/', 'bank and wading trip guide',
      'Foot-access river and stillwater planning is covered in the {link}.'),
     ('/fishing-licenses/gb-england-and-wales/', '/guides/fishing-waders-buying-guide/', 'fishing waders buying guide',
@@ -215,7 +211,7 @@ CRAWL_LINKS = [
 
     # --- /fishing-licenses/ hub -> in-text editorial links for ALL 30 zero-impression US states + federal ---
     ('/fishing-licenses/', '/fishing-licenses/us-california/', 'California fishing licence guide',
-     'Freshwater and Pacific coast anglers can check 2026 CDFW fees and ocean enhancements in the {link}.'),
+     'Freshwater and Pacific coast anglers can check CDFW licence fees and ocean add-ons in the {link}.'),
     ('/fishing-licenses/', '/fishing-licenses/us-florida/', 'Florida fishing licence guide',
      'Resident and visitor freshwater, saltwater, and reef-fish permits are broken down in the {link}.'),
     ('/fishing-licenses/', '/fishing-licenses/us-texas/', 'Texas fishing licence guide',
@@ -269,7 +265,7 @@ CRAWL_LINKS = [
     ('/fishing-licenses/', '/fishing-licenses/us-hawaii/', 'Hawaii fishing licence guide',
      'Freshwater game fishing permits and shoreline marine rules are in the {link}.'),
     ('/fishing-licenses/', '/fishing-licenses/us-rhode-island/', 'Rhode Island fishing licence guide',
-     'Saltwater registry and freshwater trout stamp rules appear in the {link}.'),
+     'Saltwater licence and freshwater trout stamp rules appear in the {link}.'),
     ('/fishing-licenses/', '/fishing-licenses/us-vermont/', 'Vermont fishing licence guide',
      'Lake Champlain and Green Mountain stream permits are covered in the {link}.'),
     ('/fishing-licenses/', '/fishing-licenses/us-federal/', 'US federal offshore permit guide',
@@ -329,7 +325,7 @@ CRAWL_LINKS = [
     ('/north-america/canada/', '/north-america/canada/manitoba/clear-lake-riding-mountain-area-coldwater-lake-fishing/', 'Clear Lake Manitoba coldwater guide',
      'Riding Mountain coldwater lake planning and target species are covered in the {link}.'),
     ('/trips/', '/north-america/united-states/', 'United States fishing trips',
-     'Filter kept US lakes, rivers, and coastal waters directly through {link}.'),
+     'Browse US lakes, rivers, and coastal waters state by state through {link}.'),
     ('/tides/', '/tools/tides/', 'interactive tide chart tool',
      'Look up live local high and low tides for any coastal water in the {link}.'),
 ]
@@ -376,15 +372,15 @@ def install(pages, holds=(), origin=''):
     in_text_links_added = 0
     modified_pages = set()
 
-    # 1. Hub child completeness (only kept indexable, non-redirect children)
+    # 1. Hub child completeness (only indexable, non-redirect children)
     hub_specs = [
         ('/trip-types/', 'All destination and species trip guides',
          lambda p: p.startswith('/trip-types/') and p != '/trip-types/'),
-        ('/north-america/united-states/', 'Indexed US fishing trip guides',
+        ('/north-america/united-states/', 'US fishing trip guides by water',
          lambda p: p.startswith('/north-america/united-states/') and p.count('/') >= 5),
-        ('/north-america/canada/', 'Indexed Canada fishing trip guides',
+        ('/north-america/canada/', 'Canada fishing trip guides by water',
          lambda p: p.startswith('/north-america/canada/') and p.count('/') >= 5),
-        ('/continents/', 'Indexed regional fishing guides',
+        ('/continents/', 'Regional fishing guides',
          lambda p: p.startswith('/continents/') and p != '/continents/'),
         ('/north-america/', 'United States and Canada trip hubs',
          lambda p: p in ('/north-america/united-states/', '/north-america/canada/')),
