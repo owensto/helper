@@ -121,6 +121,8 @@ def recovery_links(pages):
          ['/species/', '/species/gummy-shark/', '/species/blacktip-shark/']),
         ('/species/shoal-bass/', 'For a river bass trip, use the {link} to check the fish name and range.', 'shoal bass guide',
          ['/species/', '/species/largemouth-bass/', '/species/spotted-bass/']),
+        ('/species/gummy-shark/', 'For a shark trip in southern Australia, check the {link} first.', 'gummy shark size and bag limits',
+         ['/fishing-licenses/au-victoria/', '/fishing-licenses/au-south-australia/', '/species/copper-shark/']),
     ]
     for target, sentence, label, sources in targets:
         assert not pages[target].get('noindex'), target

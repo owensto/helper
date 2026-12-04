@@ -2240,6 +2240,26 @@
       "publisher": "Alaska Airlines",
       "shortTitle": "Traveling with Sports Equipment",
       "group": "Independent"
+    },
+    "d04-odfw-preseason": {
+      "url": "https://www.dfw.state.or.us/fish/OSCRP/CRM/docs/2026/2026%20Columbia%20River%20summer-fall%20regulations.pdf",
+      "publisher": "ODFW",
+      "title": "ODFW preseason 2026 mainstem Columbia River summer/fall salmon and steelhead regulations",
+      "shortTitle": "ODFW 2026 preseason Columbia River regulations",
+      "group": "Government/agency",
+      "checked": "2026-12-04",
+      "status": "text-inspected",
+      "scopeNote": "June 2, 2026 preseason plan: Buoy 10 to west Puget Island date periods, coho minimum size, jack and steelhead rules. Subject to in-season change."
+    },
+    "d04-odfw-release": {
+      "url": "https://myodfw.com/news/columbia-river-2026-summerfall-salmon-and-steelhead-seasons-announced",
+      "publisher": "ODFW",
+      "title": "Columbia River 2026 summer/fall salmon and steelhead seasons announced",
+      "shortTitle": "ODFW 2026 season announcement",
+      "group": "Government/agency",
+      "checked": "2026-12-04",
+      "status": "text-inspected",
+      "scopeNote": "June 2, 2026: fall Chinook forecast 636,500 adults; coho forecast 358,700 adults; mark-selective Chinook rules in part of the Buoy 10 fishery."
     }
   },
   "trips": {
@@ -11612,7 +11632,7 @@
       "hero": {
         "route": "/trip-types/buoy-10-salmon/"
       },
-      "updated": "2026-11-17",
+      "updated": "2026-12-04",
       "published": "2026-11-10",
       "quickAnswer": "Buoy 10 salmon fishing starts with the rule for your date. For November 1–December 31, 2026, ODFW allows two adult hatchery coho or hatchery steelhead combined from Buoy 10 to Bonneville Dam; release all Chinook. Check the latest notice, barbless hooks, launch and weather plan before you book.",
       "facts": [
@@ -11687,6 +11707,63 @@
               [
                 "Before departure",
                 "Read the latest agency notice; all other permanent rules still apply."
+              ]
+            ]
+          }
+        },
+        {
+          "id": "plan-2026",
+          "title": "What was the 2026 Buoy 10 season plan by date?",
+          "paragraphs": [
+            "ODFW published the preseason plan on June 2, 2026. It covers the area from the Buoy 10 line upstream to west Puget Island. The fall season runs August 1–December 31. ODFW forecast 636,500 adult fall Chinook and 358,700 adult Columbia River coho for 2026.",
+            "The plan is subject to in-season change. One change is known: WDFW’s August 21 update kept Chinook retention hatchery-only through September 2. Use the table to see how a Buoy 10 season is built, then read the current notice for your date."
+          ],
+          "sources": [
+            "d04-odfw-preseason",
+            "d04-odfw-release",
+            "d17-wdfw-season"
+          ],
+          "table": {
+            "heads": [
+              "2026 dates",
+              "What you could keep (preseason plan)",
+              "Daily adult limit"
+            ],
+            "rows": [
+              [
+                "August 1–9",
+                "Chinook and hatchery coho",
+                "Two salmon; only one Chinook"
+              ],
+              [
+                "August 10–24",
+                "Hatchery Chinook and hatchery coho",
+                "Two salmon; only one Chinook"
+              ],
+              [
+                "August 25–September 2",
+                "Chinook and hatchery coho in the plan; changed in season to hatchery Chinook only",
+                "Two salmon; only one Chinook"
+              ],
+              [
+                "September 3–October 31",
+                "Hatchery coho; release all Chinook",
+                "Two hatchery coho"
+              ],
+              [
+                "November 1–December 31",
+                "Hatchery coho and hatchery steelhead; release all Chinook",
+                "Two hatchery salmon/steelhead"
+              ],
+              [
+                "August 1–September 30, Buoy 10 to the Tongue Point/Rocky Point line",
+                "Adult coho minimum size 16 inches; no jack salmon retention",
+                "—"
+              ],
+              [
+                "All fall season",
+                "Release wild coho. Release all steelhead August 1–October 31",
+                "—"
               ]
             ]
           }
