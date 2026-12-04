@@ -280,9 +280,6 @@ _rules = dict(line.split()[:2] for line in (DIST/'_redirects').read_text().split
 _rules.update(_merged)
 (DIST/'_redirects').write_text(''.join(f'{old} {new} 301\n' for old, new in sorted(_rules.items())))
 
-from search_discovery import related_collections
-related_collections(pages)
-
 # Search holds (scripts/search_holds.json): thin pages with no Google impressions stay live but leave the index and sitemaps.
 _holds = json.loads((ROOT/'scripts/search_holds.json').read_text())['paths']
 for _path in _holds:
@@ -290,10 +287,15 @@ for _path in _holds:
     pages[_path]['noindex'] = True
 print('search holds', len(_holds))
 
+from search_discovery import related_collections
+related_collections(pages)
+
 from licence_discovery import install as install_licence_discovery
 install_licence_discovery(pages, ROOT, TRIPS)
 from search_discovery import recovery_links
 recovery_links(pages)
+from index_recovery_links import install as install_index_recovery_links
+print('index recovery links (hub_children, in_text, pages)', install_index_recovery_links(pages, _holds, CONFIG['siteUrl']))
 
 for path,p in pages.items():
     p['body']=p['body'].replace('/assets/ice-packing.js"', '/assets/ice-packing.js?v='+ASSET_VERSIONS['ice-packing.js']+'"')

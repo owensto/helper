@@ -1,0 +1,448 @@
+"""Index recovery crawl paths: complete hub child lists and in-text links to kept zero-impression pages.
+
+Every added editorial paragraph contains strictly one link (max 1 new link per paragraph).
+Hub child sections list every kept (indexable, non-redirect) child URL that was missing from its hub.
+"""
+from collections import defaultdict
+from html import escape
+import re
+
+RECOVERY_DATE = '2026-12-04'
+
+# (source_path, target_path, anchor_label, sentence_template_with_{link})
+# Every target is a kept zero-impression page; every source is home, a hub, or a top-impression page
+# (respecting the Dec 4 crawl holds on shoal-bass, gummy-shark, buoy-10-salmon, lake-trout, rainbow-trout).
+CRAWL_LINKS = [
+    # --- Core hubs, tools, and top-level pages ---
+    ('/', '/species/', 'complete species guide index',
+     'Browse the {link} for habitat notes, local names, and matching waters before picking tackle.'),
+    ('/', '/trip-types/', 'trip-type guides',
+     'Compare our {link} when you know the style of fishing you want before choosing a water.'),
+    ('/', '/north-america/united-states/', 'United States fishing waters directory',
+     'Start with the {link} to scan kept US lakes, rivers, and coastal fisheries state by state.'),
+    ('/', '/tools/tides/', 'live tide planner',
+     'Check coastal water movement in the {link} before setting launch times on saltwater flats or inlets.'),
+    ('/', '/tools/weather/', 'fishing weather tool',
+     'Review wind, pressure, and rain windows in the {link} as your trip date gets closer.'),
+    ('/', '/seasons/', 'fishing seasons guide',
+     'Match target species to month-by-month weather windows using the {link}.'),
+    ('/', '/local-classics/', 'local classic fisheries',
+     'Explore well-known regional waters in our {link} roundup.'),
+    ('/', '/for-guides/', 'information for fishing guides and outfitters',
+     'Charter captains and local outfitters can review {link} to see how Castward lists public waters.'),
+    ('/', '/research/', 'Castward fishery source register',
+     'Every species note and regulation link traces back to the {link}.'),
+    ('/', '/guides/fishing-waders-buying-guide/', 'fishing waders buying guide',
+     'Cold-water river and surf anglers can compare breathable and neoprene builds in the {link}.'),
+    ('/', '/fishing-licenses/free-fishing-days/', 'US free fishing days calendar',
+     'Check state dates where no permit is needed in our {link}.'),
+    ('/', '/fishing-licenses/non-resident-prices/', 'non-resident fishing licence price guide',
+     'Compare out-of-state short-term and annual permit fees in the {link}.'),
+    ('/privacy/', '/privacy/app/', 'Castward mobile app privacy policy',
+     'Details for mobile app users live on the separate {link}.'),
+
+    # --- Top-10 impression pages -> relevant kept zero-impression species, licences, waters, guides ---
+    ('/species/turbot/', '/species/southern-flounder/', 'southern flounder guide',
+     'Anglers comparing flatfish across the Atlantic can check the {link} for estuarine ambush habits.'),
+    ('/species/turbot/', '/species/atlantic-salmon/', 'Atlantic salmon guide',
+     'Cold-water European and North Atlantic anglers also pair coastal trips with the {link}.'),
+    ('/species/turbot/', '/environments/surf-beaches/', 'surf and beach fishing guide',
+     'Shoreline anglers targeting flatfish from sandy beaches can review our {link}.'),
+
+    ('/trip-types/fraser-white-sturgeon/', '/species/chinook-salmon/', 'Chinook salmon guide',
+     'Pacific Northwest river anglers often pair sturgeon seasons with runs covered in the {link}.'),
+    ('/trip-types/fraser-white-sturgeon/', '/species/pink-salmon/', 'pink salmon guide',
+     'In odd-numbered years, lower river tributaries also fill with runs described in the {link}.'),
+    ('/trip-types/fraser-white-sturgeon/', '/environments/rivers-streams/', 'rivers and streams guide',
+     'Reading seams, eddies, and drop-offs across big current is covered in the {link}.'),
+    ('/trip-types/fraser-white-sturgeon/', '/environments/spring-fed/', 'spring-fed stream guide',
+     'For technical clear-water trout sessions between big-river days, see the {link}.'),
+
+    ('/fishing-licenses/ca-british-columbia/', '/fishing-licenses/us-alaska/', 'Alaska fishing licence rules',
+     'Northbound Pacific anglers crossing the border should also verify {link}.'),
+    ('/fishing-licenses/ca-british-columbia/', '/fishing-licenses/us-washington/', 'Washington fishing licence rules',
+     'Southbound trips across Puget Sound or the Columbia require checking {link}.'),
+    ('/fishing-licenses/ca-british-columbia/', '/fishing-licenses/us-oregon/', 'Oregon fishing licence rules',
+     'Coastal salmon and steelhead anglers continuing south should review {link}.'),
+    ('/fishing-licenses/ca-british-columbia/', '/species/arctic-char/', 'Arctic char guide',
+     'Cold northern watersheds across western and northern Canada also hold populations detailed in the {link}.'),
+    ('/fishing-licenses/ca-british-columbia/', '/species/arctic-grayling/', 'Arctic grayling guide',
+     'Northern interior rivers in British Columbia and Yukon feature dry-fly fishing covered in the {link}.'),
+    ('/fishing-licenses/ca-british-columbia/', '/species/burbot/', 'burbot guide',
+     'Winter and deep-lake anglers in northern BC lakes also target freshwater cod described in the {link}.'),
+
+    ('/species/mahi-mahi/', '/species/blue-marlin/', 'blue marlin guide',
+     'Offshore weedlines and temperature breaks that hold mahi-mahi also draw billfish covered in the {link}.'),
+    ('/species/mahi-mahi/', '/species/wahoo/', 'wahoo guide',
+     'High-speed trolling along the same offshore ledges often produces strikes covered in the {link}.'),
+    ('/species/mahi-mahi/', '/species/atlantic-sailfish/', 'Atlantic sailfish guide',
+     'Florida and Gulf Stream crews drifting live bait along color changes also encounter fish from the {link}.'),
+    ('/species/mahi-mahi/', '/species/bigeye-tuna/', 'bigeye tuna guide',
+     'Canyon edges and deep offshore seamounts hold pelagic schools described in the {link}.'),
+    ('/species/mahi-mahi/', '/species/cobia/', 'cobia guide',
+     'Floating structure and coastal buoys along warm currents also shelter fish covered in the {link}.'),
+    ('/species/mahi-mahi/', '/species/great-barracuda/', 'great barracuda guide',
+     'Reef edges and bluewater wrecks near mahi grounds commonly hold predators detailed in the {link}.'),
+    ('/species/mahi-mahi/', '/fishing-licenses/us-california/', 'California fishing licence rules',
+     'Southern California offshore anglers running for dorado should confirm {link}.'),
+    ('/species/mahi-mahi/', '/fishing-licenses/us-florida/', 'Florida fishing licence rules',
+     'Atlantic and Keys dolphin trips launching from Florida marinas require checking {link}.'),
+    ('/species/mahi-mahi/', '/fishing-licenses/us-texas/', 'Texas fishing licence rules',
+     'Gulf trips running out to Texas weedlines and rigs require reviewing {link}.'),
+    ('/species/mahi-mahi/', '/fishing-licenses/us-hawaii/', 'Hawaii fishing licence rules',
+     'Pacific island anglers targeting mahi-mahi near FADs can check {link}.'),
+    ('/species/mahi-mahi/', '/fishing-licenses/us-north-carolina/', 'North Carolina fishing licence rules',
+     'Outer Banks Gulf Stream crews launching from Oregon Inlet or Hatteras should verify {link}.'),
+
+    ('/species/gray-rockfish/', '/species/albacore/', 'albacore tuna guide',
+     'Offshore Pacific anglers running past nearshore reefs in late summer also consult the {link}.'),
+    ('/species/gray-rockfish/', '/environments/rocky-shores-kelp/', 'rocky shores and kelp guide',
+     'Nearshore rockfish habitat, kelp beds, and snag-resistant rigging are covered in the {link}.'),
+
+    ('/fishing-licenses/au-western-australia/', '/species/indo-pacific-sailfish/', 'Indo-Pacific sailfish guide',
+     'Bluewater anglers heading north from Exmouth or Broome often pair reef days with the {link}.'),
+    ('/fishing-licenses/au-western-australia/', '/species/roosterfish/', 'roosterfish guide',
+     'Anglers comparing surf-zone sight casting across warm Pacific beaches can read the {link}.'),
+    ('/fishing-licenses/au-western-australia/', '/environments/surf-beaches/', 'surf and beach fishing guide',
+     'Reading gutters, rips, and shore breaks along open beaches is detailed in the {link}.'),
+
+    ('/fishing-licenses/gb-england-and-wales/', '/species/atlantic-salmon/', 'Atlantic salmon guide',
+     'Migratory river anglers planning salmon rod licences can also review the {link}.'),
+    ('/fishing-licenses/gb-england-and-wales/', '/species/goldfish/', 'goldfish identification guide',
+     'Stillwater coarse anglers encountering ornamental carp relatives can check the {link}.'),
+    ('/fishing-licenses/gb-england-and-wales/', '/trip-types/bank-wading/', 'bank and wading trip guide',
+     'Foot-access river and stillwater planning is covered in the {link}.'),
+    ('/fishing-licenses/gb-england-and-wales/', '/guides/fishing-waders-buying-guide/', 'fishing waders buying guide',
+     'Choosing breathable waders and safe soles for slick river stones is explained in the {link}.'),
+    ('/fishing-licenses/gb-england-and-wales/', '/guides/fly-tying-for-beginners/', 'fly tying for beginners guide',
+     'Anglers matching river hatches on trout streams can start with the {link}.'),
+
+    ('/fishing-licenses/ca-ontario/', '/species/walleye/', 'walleye guide',
+     'Most northern Ontario shield lakes center on twilight structure fishing detailed in the {link}.'),
+    ('/fishing-licenses/ca-ontario/', '/species/smallmouth-bass/', 'smallmouth bass guide',
+     'Rocky points and boulder flats across Ontario warm-water lakes are covered in the {link}.'),
+    ('/fishing-licenses/ca-ontario/', '/species/muskellunge/', 'muskellunge guide',
+     'Figure-eight boatside tactics and heavy tackle for shield-lake apex fish live in the {link}.'),
+    ('/fishing-licenses/ca-ontario/', '/species/brook-trout/', 'brook trout guide',
+     'Cold tributary streams and remote northern lakes hold native char described in the {link}.'),
+    ('/fishing-licenses/ca-ontario/', '/species/black-crappie/', 'black crappie guide',
+     'Spring brush and weed-edge panfish action across southern Ontario bays is covered in the {link}.'),
+    ('/fishing-licenses/ca-ontario/', '/environments/great-lakes/', 'Great Lakes fishing guide',
+     'Big-water wind awareness and nearshore structure across shared basins are detailed in the {link}.'),
+    ('/fishing-licenses/ca-ontario/', '/environments/lakes-reservoirs/', 'lakes and reservoirs guide',
+     'Thermocline, weedline, and basin-structure tactics for inland lakes live in the {link}.'),
+    ('/fishing-licenses/ca-ontario/', '/fishing-licenses/us-michigan/', 'Michigan fishing licence rules',
+     'Anglers fishing the US side of Huron, Superior, or Erie should review {link}.'),
+    ('/fishing-licenses/ca-ontario/', '/fishing-licenses/us-minnesota/', 'Minnesota fishing licence rules',
+     'Border-water anglers crossing near Rainy Lake or Lake of the Woods should check {link}.'),
+    ('/fishing-licenses/ca-ontario/', '/fishing-licenses/us-wisconsin/', 'Wisconsin fishing licence rules',
+     'Anglers continuing south along Lake Michigan or Superior should check {link}.'),
+    ('/fishing-licenses/ca-ontario/', '/fishing-licenses/us-pennsylvania/', 'Pennsylvania fishing licence rules',
+     'Lake Erie shoreline and tributary anglers on the US side should confirm {link}.'),
+    ('/fishing-licenses/ca-ontario/', '/north-america/canada/manitoba/clear-lake-riding-mountain-area-coldwater-lake-fishing/', 'Clear Lake Manitoba coldwater fishing guide',
+     'Anglers heading west into Manitoba shield and parkland waters can compare the {link}.'),
+
+    ('/north-america/united-states/maine/kennebec-river-upper-reach-river-trout-and-grayling/',
+     '/north-america/united-states/maine/moosehead-lake-coldwater-lake-fishing/', 'Moosehead Lake fishing guide',
+     'Anglers continuing upstream into Maine coldwater lakes can review the {link}.'),
+    ('/north-america/united-states/maine/kennebec-river-upper-reach-river-trout-and-grayling/',
+     '/north-america/united-states/maine/rangeley-lake-coldwater-lake-fishing/', 'Rangeley Lake fishing guide',
+     'Western Maine trout and landlocked salmon planners can also check the {link}.'),
+
+    # --- /species/ hub -> in-text editorial links for ALL remaining zero-impression kept species ---
+    ('/species/', '/species/albacore/', 'albacore',
+     'Offshore temperate-water anglers chasing longfin tuna can read the {link} guide.'),
+    ('/species/', '/species/arctic-char/', 'Arctic char',
+     'Cold northern rivers and lakes support migratory and landlocked {link}.'),
+    ('/species/', '/species/arctic-grayling/', 'Arctic grayling',
+     'Clear sub-Arctic streams offer dry-fly sight fishing for {link}.'),
+    ('/species/', '/species/atlantic-sailfish/', 'Atlantic sailfish',
+     'Warm Gulf Stream edges and winter cold fronts concentrate {link}.'),
+    ('/species/', '/species/atlantic-salmon/', 'Atlantic salmon',
+     'North Atlantic river anglers plan runs and catch-and-release seasons with our {link} profile.'),
+    ('/species/', '/species/atlantic-spanish-mackerel/', 'Atlantic Spanish mackerel',
+     'Nearshore beaches, piers, and bait balls along the East Coast draw fast schools of {link}.'),
+    ('/species/', '/species/bigeye-tuna/', 'bigeye tuna',
+     'Deep canyon drop-offs and twilight trolling windows produce {link}.'),
+    ('/species/', '/species/black-crappie/', 'black crappie',
+     'Clear weed beds and submerged timber in spring hold schooling {link}.'),
+    ('/species/', '/species/blue-marlin/', 'blue marlin',
+     'Deep offshore drop-offs and seamounts anchor bluewater trips for {link}.'),
+    ('/species/', '/species/brook-trout/', 'brook trout',
+     'Headwater mountain streams and cold northern ponds remain the stronghold for native {link}.'),
+    ('/species/', '/species/burbot/', 'burbot',
+     'Winter ice anglers and deep coldwater fishers target nocturnal {link}.'),
+    ('/species/', '/species/chinook-salmon/', 'Chinook salmon',
+     'Major Pacific estuaries and tributary rivers host seasonal runs of {link}.'),
+    ('/species/', '/species/cobia/', 'cobia',
+     'Coastal buoys, reefs, and spring sight-casting flats attract migrating {link}.'),
+    ('/species/', '/species/crevalle-jack/', 'crevalle jack',
+     'Inshore channels, inlets, and beach troughs test heavy drag against roaming {link}.'),
+    ('/species/', '/species/florida-pompano/', 'Florida pompano',
+     'Sandy surf troughs and passes along the Southeast and Gulf coasts hold {link}.'),
+    ('/species/', '/species/gag/', 'gag grouper',
+     'Nearshore ledges, live-bottom reefs, and Gulf rock piles shelter {link}.'),
+    ('/species/', '/species/goldfish/', 'goldfish',
+     'Urban ponds and slow-moving backwaters sometimes produce feral {link}.'),
+    ('/species/', '/species/great-barracuda/', 'great barracuda',
+     'Tropical flats, wrecks, and reef drop-offs host ambush-hunting {link}.'),
+    ('/species/', '/species/indo-pacific-sailfish/', 'Indo-Pacific sailfish',
+     'Warm Indian and Pacific Ocean bluewater currents hold pelagic {link}.'),
+    ('/species/', '/species/muskellunge/', 'muskellunge',
+     'Northern weed edges, rocky reefs, and fall turnover windows produce trophy {link}.'),
+    ('/species/', '/species/northern-red-snapper/', 'northern red snapper',
+     'Offshore Gulf and South Atlantic reefs and wrecks anchor federal-season trips for {link}.'),
+    ('/species/', '/species/permit/', 'permit',
+     'Shallow coral flats and sandy ocean edges reward patient crab presentations for {link}.'),
+    ('/species/', '/species/pink-salmon/', 'pink salmon',
+     'Pacific coastal beaches and tidal rivers see heavy odd-year returns of {link}.'),
+    ('/species/', '/species/red-grouper/', 'red grouper',
+     'Hard-bottom Gulf reefs and limestone ledges hold bottom-foraging {link}.'),
+    ('/species/', '/species/roosterfish/', 'roosterfish',
+     'Eastern Pacific surf lines and rocky headlands offer sight casting for {link}.'),
+    ('/species/', '/species/smallmouth-bass/', 'smallmouth bass',
+     'Clear rocky rivers and cool northern lakes deliver acrobatic fights from {link}.'),
+    ('/species/', '/species/southern-flounder/', 'southern flounder',
+     'Tidal marsh drains and autumn inlet migrations concentrate ambush-feeding {link}.'),
+    ('/species/', '/species/striped-bass/', 'striped bass',
+     'Coastal surf, estuaries, and inland tailraces all hold seasonal {link}.'),
+    ('/species/', '/species/wahoo/', 'wahoo',
+     'High-speed trolling along steep offshore contours targets razor-toothed {link}.'),
+    ('/species/', '/species/walleye/', 'walleye',
+     'Low-light gravel bars, windblown points, and current seams hold schooling {link}.'),
+    ('/species/', '/species/yellowtail-snapper/', 'yellowtail snapper',
+     'Reef-edge chum slicks in the Florida Keys and Caribbean draw steady bites from {link}.'),
+
+    # --- /fishing-licenses/ hub -> in-text editorial links for ALL 30 zero-impression US states + federal ---
+    ('/fishing-licenses/', '/fishing-licenses/us-california/', 'California fishing licence guide',
+     'Freshwater and Pacific coast anglers can check 2026 CDFW fees and ocean enhancements in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-florida/', 'Florida fishing licence guide',
+     'Resident and visitor freshwater, saltwater, and reef-fish permits are broken down in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-texas/', 'Texas fishing licence guide',
+     'TPWD freshwater, saltwater, and all-water package options are listed in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-alaska/', 'Alaska fishing licence guide',
+     'Non-resident day permits and king salmon stamps are covered in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-washington/', 'Washington fishing licence guide',
+     'Puget Sound, Columbia River, and freshwater combo permits are summarized in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-michigan/', 'Michigan fishing licence guide',
+     'Great Lakes and inland all-species permits are outlined in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-minnesota/', 'Minnesota fishing licence guide',
+     'Walleye, trout-stamp, and ice-season licence rules appear in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-colorado/', 'Colorado fishing licence guide',
+     'Tailwater and alpine lake permits plus habitat stamp rules are in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-north-carolina/', 'North Carolina fishing licence guide',
+     'Inland freshwater and Coastal Recreational Fishing Licence options are in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-oregon/', 'Oregon fishing licence guide',
+     'ODFW angling licences, harvest tags, and Columbia Basin endorsements are in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-pennsylvania/', 'Pennsylvania fishing licence guide',
+     'Trout permits and Lake Erie combo requirements are listed in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-georgia/', 'Georgia fishing licence guide',
+     'Freshwater, trout, and saltwater information permits are covered in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-illinois/', 'Illinois fishing licence guide',
+     'Inland lake and Lake Michigan salmon stamp rules appear in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-new-jersey/', 'New Jersey fishing licence guide',
+     'Freshwater permits, trout stamps, and saltwater registry rules are in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-arizona/', 'Arizona fishing licence guide',
+     'Desert reservoir and Rim-country trout permits are listed in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-tennessee/', 'Tennessee fishing licence guide',
+     'Tailwater trout and TVA reservoir permits are detailed in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-indiana/', 'Indiana fishing licence guide',
+     'Inland lakes and Lake Michigan trout-salmon stamp details are in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-missouri/', 'Missouri fishing licence guide',
+     'Ozark stream trout permits and reservoir licences are listed in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-wisconsin/', 'Wisconsin fishing licence guide',
+     'Inland, Great Lakes, and trout stamp permits are summarized in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-alabama/', 'Alabama fishing licence guide',
+     'Freshwater reservoir and Gulf saltwater licence details appear in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-connecticut/', 'Connecticut fishing licence guide',
+     'Long Island Sound marine and inland permits are covered in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-utah/', 'Utah fishing licence guide',
+     'Blue-ribbon tailwater and reservoir permits are listed in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-iowa/', 'Iowa fishing licence guide',
+     'Driftless trout fee and inland angling permits are summarized in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-mississippi/', 'Mississippi fishing licence guide',
+     'Freshwater crappie lakes and Gulf coast saltwater permits are in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-idaho/', 'Idaho fishing licence guide',
+     'Trout stream, steelhead, and salmon permit details appear in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-montana/', 'Montana fishing licence guide',
+     'Conservation licences, AIS passes, and river angling permits are in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-hawaii/', 'Hawaii fishing licence guide',
+     'Freshwater game fishing permits and shoreline marine rules are in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-rhode-island/', 'Rhode Island fishing licence guide',
+     'Saltwater registry and freshwater trout stamp rules appear in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-vermont/', 'Vermont fishing licence guide',
+     'Lake Champlain and Green Mountain stream permits are covered in the {link}.'),
+    ('/fishing-licenses/', '/fishing-licenses/us-federal/', 'US federal offshore permit guide',
+     'Highly Migratory Species and federal EEZ vessel permits are outlined in the {link}.'),
+
+    # --- /environments/ hub -> in-text editorial links for all 7 zero-impression kept waters ---
+    ('/environments/', '/environments/great-lakes/', 'Great Lakes water guide',
+     'Big-basin wind forecasts, pier edges, and tributary mouths are covered in the {link}.'),
+    ('/environments/', '/environments/kayak-fishing/', 'kayak fishing water guide',
+     'Launch selection, drift control, and compact rigging live in the {link}.'),
+    ('/environments/', '/environments/lakes-reservoirs/', 'lakes and reservoirs guide',
+     'Seasonal depth shifts, points, and submerged timber tactics are detailed in the {link}.'),
+    ('/environments/', '/environments/rivers-streams/', 'rivers and streams guide',
+     'Current seams, riffles, and pocket-water wading strategy appear in the {link}.'),
+    ('/environments/', '/environments/rocky-shores-kelp/', 'rocky shores and kelp guide',
+     'Swell safety, kelp-edge structure, and rockfish rigging live in the {link}.'),
+    ('/environments/', '/environments/spring-fed/', 'spring-fed streams guide',
+     'Clear-water stealth, drag-free drifts, and steady water temperatures are in the {link}.'),
+    ('/environments/', '/environments/surf-beaches/', 'surf and beach fishing guide',
+     'Reading troughs, sandbars, and tide stages from the sand is explained in the {link}.'),
+
+    # --- /guides/ hub -> in-text editorial links for all 6 zero-impression kept guides ---
+    ('/guides/', '/guides/fishing-waders-buying-guide/', 'fishing waders buying guide',
+     'Compare stockingfoot versus bootfoot builds, layering room, and sole grip in our {link}.'),
+    ('/guides/', '/guides/fishing-gear-you-already-own/', 'fishing gear you already own checklist',
+     'Avoid buying duplicate tackle before your next trip with the {link}.'),
+    ('/guides/', '/guides/fly-tying-for-beginners/', 'fly tying for beginners guide',
+     'Learn core tools, thread control, and first patterns in the {link}.'),
+    ('/guides/', '/guides/fly-tying-kit-buying-guide/', 'fly tying kit buying guide',
+     'Compare starter vises, bobbins, and material assortments in the {link}.'),
+    ('/guides/', '/guides/first-five-flies-to-tie/', 'first five flies to tie guide',
+     'Build confidence on the vise with durable trout patterns in the {link}.'),
+    ('/guides/', '/guides/how-to-tie-a-san-juan-worm/', 'how to tie a San Juan Worm guide',
+     'Walk through hook choice, chenille sizing, and thread wraps in the {link}.'),
+
+    # --- /trip-types/ hub -> in-text editorial links for zero-impression kept trip types ---
+    ('/trip-types/', '/trip-types/bank-wading/', 'bank and wading trips',
+     'Shoreline anglers fishing without a boat can start with {link}.'),
+    ('/trip-types/', '/trip-types/sight-fishing/', 'sight-fishing trips',
+     'Clear-water flats and shallow-river anglers hunting visible fish can read {link}.'),
+
+    # --- /north-america/ & /trips/ hubs -> in-text editorial links for all 8 zero-impression kept NA trips ---
+    ('/north-america/united-states/', '/north-america/united-states/california/lake-shasta-lake-and-reservoir-bass/', 'Lake Shasta bass and trout guide',
+     'Northern California reservoir anglers can check shoreline access and seasonal depths in the {link}.'),
+    ('/north-america/united-states/', '/north-america/united-states/georgia/lake-lanier-lake-and-reservoir-bass/', 'Lake Lanier striper and bass guide',
+     'North Georgia anglers planning striped bass or spotted bass days can use the {link}.'),
+    ('/north-america/united-states/', '/north-america/united-states/maine/moosehead-lake-coldwater-lake-fishing/', 'Moosehead Lake coldwater fishing guide',
+     'Maine lake trout, brook trout, and salmon planning is covered in the {link}.'),
+    ('/north-america/united-states/', '/north-america/united-states/maine/rangeley-lake-coldwater-lake-fishing/', 'Rangeley Lake coldwater fishing guide',
+     'Western Maine boat launches and seasonal coldwater windows are in the {link}.'),
+    ('/north-america/united-states/', '/north-america/united-states/nevada/lake-mead-nevada-base-lake-and-reservoir-bass/', 'Lake Mead striped bass and bass guide',
+     'Southwest desert reservoir launch and season notes live in the {link}.'),
+    ('/north-america/united-states/', '/north-america/united-states/oklahoma/grand-lake-o-the-cherokees-lake-and-reservoir-bass/', 'Grand Lake O\' the Cherokees bass guide',
+     'Northeastern Oklahoma access points and bass structure appear in the {link}.'),
+    ('/north-america/united-states/', '/north-america/united-states/utah/weber-river-river-trout-and-grayling/', 'Weber River trout fishing guide',
+     'Utah public-access corridor and water-level notes are detailed in the {link}.'),
+    ('/north-america/canada/', '/north-america/canada/manitoba/clear-lake-riding-mountain-area-coldwater-lake-fishing/', 'Clear Lake Manitoba coldwater guide',
+     'Riding Mountain coldwater lake planning and target species are covered in the {link}.'),
+    ('/trips/', '/north-america/united-states/', 'United States fishing trips',
+     'Filter kept US lakes, rivers, and coastal waters directly through {link}.'),
+    ('/tides/', '/tools/tides/', 'interactive tide chart tool',
+     'Look up live local high and low tides for any coastal water in the {link}.'),
+]
+
+GRID_STYLE = (
+    '<style>.recovery-hub-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));'
+    'gap:.55rem 1.4rem;padding-left:1.25rem;margin:.75rem 0 1.25rem}.recovery-hub-grid a{display:inline-block;padding:.15rem 0}'
+    '.recovery-notes p{margin:.55rem 0}</style>'
+)
+
+
+def _existing_hrefs(body):
+    return set(re.findall(r'href="(/[^"#?]*)"', body))
+
+
+def _clean_title(page):
+    return re.sub(r'\s*[|—]\s*Castward$', '', page['title']).strip()
+
+
+def _append_section(page, section_html):
+    page['body'] += section_html
+    if 'recovery-hub-grid' not in page.get('atlasAssets', ''):
+        page['atlasAssets'] = page.get('atlasAssets', '') + GRID_STYLE
+    page['modified'] = max(page.get('modified', ''), RECOVERY_DATE)
+
+
+def _is_kept(path, page, holds, origin):
+    if page.get('redirectTo') or path in holds:
+        return False
+    if origin:
+        return not page.get('noindex')
+    if not page.get('noindex'):
+        return True
+    assessment = page.get('indexAssessment')
+    if assessment:
+        return assessment.get('reasons') == ['Production canonical origin is not configured']
+    return False
+
+
+def install(pages, holds=(), origin=''):
+    """Ensure every hub lists its kept children and add in-text crawl links (max 1 link per paragraph)."""
+    holds = set(holds)
+    hub_links_added = 0
+    in_text_links_added = 0
+    modified_pages = set()
+
+    # 1. Hub child completeness (only kept indexable, non-redirect children)
+    hub_specs = [
+        ('/trip-types/', 'All destination and species trip guides',
+         lambda p: p.startswith('/trip-types/') and p != '/trip-types/'),
+        ('/north-america/united-states/', 'Indexed US fishing trip guides',
+         lambda p: p.startswith('/north-america/united-states/') and p.count('/') >= 5),
+        ('/north-america/canada/', 'Indexed Canada fishing trip guides',
+         lambda p: p.startswith('/north-america/canada/') and p.count('/') >= 5),
+        ('/continents/', 'Indexed regional fishing guides',
+         lambda p: p.startswith('/continents/') and p != '/continents/'),
+        ('/north-america/', 'United States and Canada trip hubs',
+         lambda p: p in ('/north-america/united-states/', '/north-america/canada/')),
+    ]
+
+    for hub, heading, pred in hub_specs:
+        if hub not in pages or not _is_kept(hub, pages[hub], holds, origin):
+            continue
+        existing = _existing_hrefs(pages[hub]['body'])
+        missing = sorted(
+            p for p, page in pages.items()
+            if pred(p) and _is_kept(p, page, holds, origin) and p not in existing
+        )
+        if not missing:
+            continue
+        items = ''.join(
+            '<li><a href="' + escape(p, quote=True) + '">' + escape(_clean_title(pages[p])) + '</a></li>'
+            for p in missing
+        )
+        block = (
+            '<section class="wrap prose-block" data-recovery-hub-children>'
+            '<h2>' + escape(heading) + '</h2>'
+            '<ul class="recovery-hub-grid">' + items + '</ul>'
+            '</section>'
+        )
+        _append_section(pages[hub], block)
+        hub_links_added += len(missing)
+        modified_pages.add(hub)
+
+    # 2. In-text contextual crawl links (strictly 1 new link per paragraph)
+    by_source = defaultdict(list)
+    for src, tgt, label, tmpl in CRAWL_LINKS:
+        assert src in pages and _is_kept(src, pages[src], holds, origin), f'Bad source: {src}'
+        assert tgt in pages and _is_kept(tgt, pages[tgt], holds, origin), f'Bad target: {tgt}'
+        assert '{link}' in tmpl and tmpl.count('{link}') == 1, f'Template must hold 1 link: {tmpl}'
+        by_source[src].append((tgt, label, tmpl))
+
+    for src, entries in by_source.items():
+        paras = []
+        seen_t = set()
+        for tgt, label, tmpl in entries:
+            if tgt in seen_t:
+                continue
+            seen_t.add(tgt)
+            anchor = '<a href="' + escape(tgt, quote=True) + '">' + escape(label) + '</a>'
+            sentence = tmpl.format(link=anchor)
+            assert sentence.count('<a href=') == 1, f'Max 1 link per paragraph violated on {src} -> {tgt}'
+            paras.append('<p>' + sentence + '</p>')
+            in_text_links_added += 1
+        if paras:
+            heading = 'Related guides and planning links' if src != '/' else 'Direct guides and planning tools'
+            block = (
+                '<section class="wrap prose-block recovery-notes" data-recovery-crawl-links>'
+                '<h2>' + escape(heading) + '</h2>'
+                + ''.join(paras)
+                + '</section>'
+            )
+            _append_section(pages[src], block)
+            modified_pages.add(src)
+
+    return hub_links_added, in_text_links_added, len(modified_pages)

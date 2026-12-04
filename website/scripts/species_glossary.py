@@ -63,10 +63,12 @@ def link(url, label, cls=''):
     return '<a' + (' class="' + cls + '"' if cls else '') + ' href="' + E(url, quote=True) + '">' + E(label) + '</a>'
 
 
-# A broad-name page that has exactly one matching species page is a duplicate of that page.
-# Only names with one unambiguous species are merged; mixed names (sea trout, pompano, permit,
-# bonefish, blue marlin, pacu) keep their broad-name page.
-MERGED_SPECIES = {g + '-group': g for g in ('lake-trout', 'brook-trout', 'mahi-mahi', 'swordfish', 'giant-trevally', 'zander', 'grayling', 'tarpon')}
+# A broad-name page that has an exact species split moves to the strongest matching species page.
+# Pacu-group stays separate until an exact Amazon/Guiana Myloplus species record is added.
+MERGED_SPECIES = {
+    **{g + '-group': g for g in ('lake-trout', 'brook-trout', 'mahi-mahi', 'swordfish', 'giant-trevally', 'zander', 'grayling', 'tarpon', 'blue-marlin', 'bonefish', 'permit', 'sea-trout')},
+    'pompano-group': 'florida-pompano',
+}
 
 
 def species_url(sid):
