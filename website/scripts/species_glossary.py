@@ -232,6 +232,8 @@ def install(pages, root, add, trips, data):
             ]
             body += '<section><h2>What else should a first-time bass angler know?</h2>' + ''.join('<details><summary>' + E(q) + '</summary><p>' + E(a) + '</p></details>' for q, a in questions) + '</section><details><summary>Sources (2)</summary><ul><li>' + link('https://www.dnr.state.mn.us/gofishing/how-catch-largemouth-bass.html', 'Minnesota DNR: where and how to catch largemouth bass') + '</li><li>' + link('https://www.dnr.state.mn.us/minnaqua/speciesprofile/largemouthbass.html', 'Minnesota DNR: shore access and beginner bait') + '</li></ul><p class="small">Checked November 2026</p></details><p>' + link('/environments/lakes-reservoirs/', 'Choose a lake trip') + ' · ' + link('/atlas/', 'Find a water on the map') + ' · ' + link('/fishing-licenses/', 'Check the licence') + '</p></div>'
             body += '<script type="application/ld+json">' + json.dumps({'@context':'https://schema.org','@type':'FAQPage','mainEntity':[{'@type':'Question','name':q,'acceptedAnswer':{'@type':'Answer','text':a}} for q,a in questions]}).replace('</','<\\/') + '</script>'
+        if s['id'] in ('dolly-varden', 'lake-trout', 'northern-pike', 'rainbow-trout', 'coho-salmon'):
+            body += '<p class="wrap">For an Alaska trip, check the ' + link('/fishing-licenses/us-alaska/', 'Alaska visitor fishing licence and king salmon stamp rules') + ' before you choose your permit.</p>'
         if s['id'] in ('rainbow-trout', 'cutthroat-trout', 'mountain-whitefish'):
             body += '<p class="wrap">For an Idaho trip, check the ' + link('/fishing-licenses/us-idaho/', 'Idaho visitor fishing licence and annual access fee') + ' before you buy.</p>'
         if s['id'] == 'green-sturgeon':

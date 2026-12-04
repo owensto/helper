@@ -187,7 +187,7 @@ ${live(`${set.length} ${set.length === 1 ? 'place' : 'places'}${state.water ? ' 
     card.innerHTML = `<div class="nm-result">
 <p class="nm-eyebrow">Your free fishing plan from ${esc(state.from.name)}</p>
 <h2 class="nm-title" tabindex="-1">${esc(pick.n)}</h2>
-${dly ? `<p class="nm-sub">Best day: <b>${esc(dayName(dly.time[best], best))}</b> · ${state.fish ? esc(state.fish) + ' · ' : ''}about ${dist(pick.d)} away</p>` : ''}
+${dly ? `<p class="nm-sub">Calmest, driest day: <b>${esc(dayName(dly.time[best], best))}</b> · ${state.fish ? esc(state.fish) + ' · ' : ''}about ${dist(pick.d)} away</p>` : ''}
 <section class="nm-box"><h2>Where</h2><p><b>${esc(pick.n)}</b>${pick.r ? ' · ' + esc(pick.r) : ''}</p><p>About ${dist(pick.d)} from ${esc(state.from.name)} in a straight line${pick.p ? '. The map point marks a broad area' : ''}.</p>
 ${pick.s.length ? `<p class="nm-chips">${[...pick.s].sort((a, b) => (b === state.fish) - (a === state.fish)).map(s => `<span${s === state.fish ? ' class="on"' : ''}>${esc(s)}</span>`).join('')}</p>` : ''}
 <a class="nm-cta" href="${esc(pick.u)}">Open the ${esc(pick.n)} guide →</a></section>
