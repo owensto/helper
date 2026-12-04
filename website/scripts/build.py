@@ -283,6 +283,13 @@ _rules.update(_merged)
 from search_discovery import related_collections
 related_collections(pages)
 
+# Search holds (scripts/search_holds.json): thin pages with no Google impressions stay live but leave the index and sitemaps.
+_holds = json.loads((ROOT/'scripts/search_holds.json').read_text())['paths']
+for _path in _holds:
+    assert _path in pages and not pages[_path].get('redirectTo'), _path
+    pages[_path]['noindex'] = True
+print('search holds', len(_holds))
+
 for path,p in pages.items():
     p['body']=p['body'].replace('/assets/ice-packing.js"', '/assets/ice-packing.js?v='+ASSET_VERSIONS['ice-packing.js']+'"')
     p['body']=p['body'].replace('/assets/trip-types.js\"', '/assets/trip-types.js?v='+ASSET_VERSIONS['trip-types.js']+'\"')
