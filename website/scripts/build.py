@@ -290,6 +290,11 @@ for _path in _holds:
     pages[_path]['noindex'] = True
 print('search holds', len(_holds))
 
+from licence_discovery import install as install_licence_discovery
+install_licence_discovery(pages, ROOT, TRIPS)
+from search_discovery import recovery_links
+recovery_links(pages)
+
 for path,p in pages.items():
     p['body']=p['body'].replace('/assets/ice-packing.js"', '/assets/ice-packing.js?v='+ASSET_VERSIONS['ice-packing.js']+'"')
     p['body']=p['body'].replace('/assets/trip-types.js\"', '/assets/trip-types.js?v='+ASSET_VERSIONS['trip-types.js']+'\"')

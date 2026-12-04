@@ -109,3 +109,24 @@ def related_collections(pages):
                 title = re.sub(r'\s*[|—]\s*Castward$', '', pages[target]['title'])
                 links.append('<li><a href="' + escape(target, quote=True) + '">' + escape(title) + '</a></li>')
             pages[path]['body'] += '<section class="wrap prose-block" data-related-collections><h2>' + label + '</h2><ul>' + ''.join(links) + '</ul></section>'
+
+
+def recovery_links(pages):
+    """December 4 measured targets: contextual discovery only, no article date change."""
+    import re
+    targets = [
+        ('/fishing-licenses/ph/', 'For a Philippines trip, check the {link} before you choose your water.', 'Philippines fishing licence and permit rules',
+         ['/fishing-licenses/', '/species/giant-trevally/', '/species/mahi-mahi/']),
+        ('/species/copper-shark/', 'Compare the {link} before you identify a coastal shark.', 'copper shark identification guide',
+         ['/species/', '/species/gummy-shark/', '/species/blacktip-shark/']),
+        ('/species/shoal-bass/', 'For a river bass trip, use the {link} to check the fish name and range.', 'shoal bass guide',
+         ['/species/', '/species/largemouth-bass/', '/species/spotted-bass/']),
+    ]
+    for target, sentence, label, sources in targets:
+        assert not pages[target].get('noindex'), target
+        for source in sources:
+            assert not pages[source].get('noindex'), source
+            addition = sentence.format(link='<a href="' + target + '">' + label + '</a>')
+            pages[source]['body'], count = re.subn(r'(<h1\b[^>]*>.*?</h1>.*?<p\b[^>]*>.*?)(</p>)',
+                lambda m: m[1] + ' ' + addition + m[2], pages[source]['body'], count=1, flags=re.S)
+            assert count == 1, source

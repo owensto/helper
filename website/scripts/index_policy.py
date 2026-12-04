@@ -138,20 +138,26 @@ def install(pages, trips, origin, dist):
 
 def write_sitemaps(dist, pages, origin, reviewed, limit=1000):
     entries = [(p, x) for p, x in sorted(pages.items()) if not x['noindex'] and not x.get('redirectTo')]
+    us_licences = [(p, x) for p, x in entries if p.startswith('/fishing-licenses/us-')]
+    entries = [(p, x) for p, x in entries if not p.startswith('/fishing-licenses/us-')]
     chunks = [entries[i:i + limit] for i in range(0, len(entries), limit)] or [[]]
-    for i, chunk in enumerate(chunks, 1):
+    named = [(f'sitemap-{i}.xml', chunk) for i, chunk in enumerate(chunks, 1)]
+    if us_licences:
+        named.append(('sitemap-us-licences.xml', us_licences))
+    if len(named) == 1:
+        named[0] = ('sitemap.xml', named[0][1])
+    for name, chunk in named:
         tree = ET.Element('urlset', xmlns=NS)
         for path, page in chunk:
             row = ET.SubElement(tree, 'url')
             ET.SubElement(row, 'loc').text = origin + path
             ET.SubElement(row, 'lastmod').text = page.get('modified', reviewed)
-        name = f'sitemap-{i}.xml' if len(chunks) > 1 else 'sitemap.xml'
         ET.ElementTree(tree).write(dist / name, encoding='utf-8', xml_declaration=True)
-    if len(chunks) > 1:
+    if len(named) > 1:
         tree = ET.Element('sitemapindex', xmlns=NS)
-        for i in range(1, len(chunks) + 1):
+        for name, _ in named:
             row = ET.SubElement(tree, 'sitemap')
-            ET.SubElement(row, 'loc').text = origin + f'/sitemap-{i}.xml'
+            ET.SubElement(row, 'loc').text = origin + '/' + name
         ET.ElementTree(tree).write(dist / 'sitemap.xml', encoding='utf-8', xml_declaration=True)
 
 
