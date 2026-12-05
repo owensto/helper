@@ -55,8 +55,10 @@ def install(pages, root, trips, data, habitats, articles):
     payload = json.dumps(index, ensure_ascii=False, separators=(',', ':')) + '\n'
     (root/'dist/assets/chat-index.json').write_text(payload)
     (root/'api/_chat-index.json').write_text(payload)
-    entry = '<link rel="stylesheet" href="'+asset(root, 'conditions.css')+'"><link rel="stylesheet" href="'+asset(root, 'chat.css')+'"><script src="'+asset(root, 'tools-boot.js')+'" data-conditions-src="'+asset(root, 'conditions.js')+'" data-chat-src="'+asset(root, 'chat.js')+'" data-plan-src="'+plan_src+'" defer></script>'
+    cond_css = '<link rel="stylesheet" href="'+asset(root, 'conditions.css')+'">'
+    chat_entry = '<link rel="stylesheet" href="'+asset(root, 'chat.css')+'"><script src="'+asset(root, 'tools-boot.js')+'" data-conditions-src="'+asset(root, 'conditions.js')+'" data-chat-src="'+asset(root, 'chat.js')+'" data-plan-src="'+plan_src+'" defer></script>'
     button = '<button class="chat-launch" type="button" data-chat-launch aria-haspopup="dialog" aria-controls="castward-chat">Plan with Castward</button><span class="chat-load-status" role="status"></span>'
-    for page in pages.values():
-        page['atlasAssets'] = page.get('atlasAssets', '') + entry
+    for path, page in pages.items():
+        needs_cond = 'data-conditions' in page.get('body', '') or path in ('/tools/weather/', '/tools/tides/', '/near-me/')
+        page['atlasAssets'] = page.get('atlasAssets', '') + (cond_css if needs_cond else '') + chat_entry
         page['body'] += button

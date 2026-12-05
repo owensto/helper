@@ -5,7 +5,7 @@ from datetime import datetime
 from html import escape as E
 
 PATH = '/tools/fishing-calendar/'
-REVIEWED = '2026-11-30'
+REVIEWED = '2026-12-05'
 NOAA_SPRING = 'https://oceanservice.noaa.gov/facts/springtide.html'
 NOAA_MOON = 'https://oceanservice.noaa.gov/facts/moon-tide.html'
 NOAA_LAKES = 'https://oceanservice.noaa.gov/facts/gltides.html'
@@ -41,6 +41,7 @@ def install(pages, root, add):
     full_27 = day_list([r for r in phases if r['utc'].startswith('2027') and r['phase'] == 'full'])
     new_27 = day_list([r for r in phases if r['utc'].startswith('2027') and r['phase'] == 'new'])
     faq = [
+        ('How do you read a lunar fishing calendar for 2026?', 'Match your trip dates to the NASA moon phase table to find new and full moons (spring tides with slightly larger coastal tide ranges) versus first and last quarter moons (neap tides with moderate ranges). Then check your local tide station, legal fishing season, and weather forecast.'),
         ('When are the full moons in 2027?', 'The 2027 full moons are on ' + full_27 + '. These dates are in Universal Time from the NASA table. Your local date can be one day earlier or later.'),
         ('When are the new moons in 2027?', 'The 2027 new moons are on ' + new_27 + '. These dates are in Universal Time from the NASA table.'),
         ('Is fishing better at a full moon or a new moon?', 'The sources for this page do not rate one moon phase above another for catching fish. They do show that the tide changes. NOAA states that average tidal ranges are slightly larger during full and new moons. On tidal water, those days move more water. Check the tide table for your place before you choose a day.'),
@@ -53,7 +54,7 @@ def install(pages, root, add):
     ]
     body = '''<div class="tide-page"><section class="tide-hero"><div class="wrap"><span class="eyebrow">CASTWARD / FIELD TOOLS</span><h1>Fishing calendar 2026 and 2027</h1>
 <p class="tide-lead">This fishing calendar gives the date and time of each new moon, first quarter, full moon and last quarter in 2026 and 2027, from the ''' + src + ''' table. It marks the spring tides that come with new and full moons and the neap tides that come with quarter moons. It does not rate days as good or bad. Your season, your licence, the tide table and the weather decide the day.</p>
-<p class="tide-next" data-cal-next role="status"></p></div></section><section class="wrap cal-page">
+<p class="tide-next" data-cal-next role="status">Next moon phase loads in your local time zone below.</p></div></section><section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Calendar sections"><a href="#month-view">Month view</a> · <a href="#moon-2026">2026 dates</a> · <a href="#moon-2027">2027 dates</a> · <a href="#tide-strength">Moon and tide</a> · <a href="#trip-plan">Plan a trip</a> · <a href="#calendar-questions">Questions</a></nav>
 <section id="month-view" class="cal-tool" data-fishing-calendar><h2>Month view in your time zone</h2>
 <p class="small">Select a day for its moon phase and trip tools. Moon times use your device’s time zone.</p>
@@ -87,6 +88,6 @@ def install(pages, root, add):
 <script type="application/ld+json">''' + json.dumps({'@context': 'https://schema.org', '@graph': [
         {'@type': 'Article', 'headline': 'Fishing calendar 2026 and 2027: moon phases and tide strength', 'mainEntityOfPage': 'https://castward.app' + PATH, 'dateModified': REVIEWED, 'author': {'@type': 'Organization', 'name': 'Castward', 'url': 'https://castward.app/about/'}, 'citation': [data['source'], NOAA_SPRING, NOAA_MOON, NOAA_LAKES]},
         {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}]}).replace('</', '<\\/') + '''</script></section></div>'''
-    add(PATH, 'Fishing calendar 2026-2027: moon phases and tides', 'Fishing calendar for 2026 and 2027: every new and full moon date from NASA, the spring and neap tides they bring, and how to plan a trip day.', body, 'tool')
+    add(PATH, 'Fishing Calendar 2026–2027: Lunar Moon Phases & Tides', '2026–2027 lunar fishing calendar with exact NASA new and full moon dates, NOAA spring and neap tide cycles, and sunrise times in your time zone.', body, 'tool')
     pages[PATH]['atlasAssets'] = '<link rel="stylesheet" href="/assets/field-reference.css"><link rel="stylesheet" href="' + asset(root, 'tide-stations.css') + '"><link rel="stylesheet" href="' + asset(root, 'fishing-calendar.css') + '"><script src="' + asset(root, 'fishing-calendar.js') + '" defer></script>'
     pages[PATH]['modified'] = REVIEWED

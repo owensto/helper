@@ -189,7 +189,7 @@ STYLE = """<style>
 .lic-hub-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
 .lic-hub-list b{display:block;font-weight:600}
 .lic-hub-list span{font-size:12px;color:var(--muted)}
-@media(max-width:820px){.lic-top,.lic-buy{grid-template-columns:1fr;gap:22px}.lic-two{grid-template-columns:1fr}.lic-cards{grid-template-columns:1fr 1fr}.lic-step{padding:26px 0}.lic-hub-list{grid-template-columns:1fr 1fr}}
+@media(max-width:820px){.lic2 h1{font-size:clamp(28px,7.4vw,36px);line-height:1.08;margin:6px 0 10px}.lic-top,.lic-buy{grid-template-columns:1fr;gap:16px}.lic-top{margin:4px 0 24px}.lic-top .lic-answer{font-size:1rem;line-height:1.5}.lic-ticket{padding:18px;gap:10px}.lic-ticket strong{font-size:34px}.lic-two{grid-template-columns:1fr}.lic-cards{grid-template-columns:1fr 1fr}.lic-step{padding:24px 0}.lic-hub-list{grid-template-columns:1fr 1fr}}
 </style>"""
 
 

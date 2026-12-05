@@ -1598,7 +1598,9 @@ body[data-page=home] .short-tile b {
   .footer-grid { grid-template-columns: 1fr; gap: 24px; }
   .footer-col ul { grid-template-columns: 1fr 1fr; gap: 2px 12px; }
 
-  .guide-landscape .scene-picture, .guide-landscape img { height: 240px; }
+  .guide-landscape .scene-picture, .guide-landscape img { height: 180px; }
+  .page-intro { padding: 14px 0 12px; }
+  .page-intro h1 { font-size: clamp(1.7rem, 7.2vw, 2.2rem); line-height: 1.1; }
   .collection-photo { height: 200px; }
   .trip-reading-chips { top: 68px; }
 

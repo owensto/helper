@@ -321,6 +321,10 @@ def install(pages, root, add, trips, data):
         assert '<section><h2>Source records</h2>' in body
         body = body.replace('<section><h2>Source records</h2>', compare + '<section><h2>Source records</h2>', 1)
         add(species_url(s['id']), s['name'] + ' fishing, local names and destinations | Castward', ('Compare the fish called ' + s['name'].lower() + '. Check scientific names, local names and linked waters before choosing your target.' if s['taxonType'] != 'species' else 'Find ' + s['name'].lower() + ' names, source-linked destinations, seasonal evidence and official fisheries links.'), body.replace('</header>', '</header>' + figure(s), 1), 'species-detail')
+        if pictures.get(s['id']):
+            pic = pictures[s['id']]
+            srcset = ', '.join(url + ' ' + str(w) + 'w' for url, w in pic['srcset'])
+            pages[species_url(s['id'])]['photoPreload'] = '<link rel="preload" as="image" imagesrcset="' + E(srcset, quote=True) + '" imagesizes="(max-width:760px) calc(100vw - 32px), 720px" fetchpriority="high">'
         if answer:
             pages[species_url(s['id'])].update(title=answer['title'], desc=answer['description'], modified=answer['updated'])
         if s['id'] == 'cachama':

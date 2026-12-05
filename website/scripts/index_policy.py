@@ -155,9 +155,10 @@ def write_sitemaps(dist, pages, origin, reviewed, limit=1000):
         ET.ElementTree(tree).write(dist / name, encoding='utf-8', xml_declaration=True)
     if len(named) > 1:
         tree = ET.Element('sitemapindex', xmlns=NS)
-        for name, _ in named:
+        for name, chunk in named:
             row = ET.SubElement(tree, 'sitemap')
             ET.SubElement(row, 'loc').text = origin + '/' + name
+            ET.SubElement(row, 'lastmod').text = max((p.get('modified', reviewed) for _, p in chunk), default=reviewed)
         ET.ElementTree(tree).write(dist / 'sitemap.xml', encoding='utf-8', xml_declaration=True)
 
 

@@ -132,18 +132,60 @@ def recovery_links(pages):
             pages[source]['body'], count = re.subn(r'(<h1\b[^>]*>.*?</h1>.*?<p\b[^>]*>.*?)(</p>)',
                 lambda m: m[1] + ' ' + addition + m[2], pages[source]['body'], count=1, flags=re.S)
             assert count == 1, source
-    # Home page routes to rebuilt pages that wait for a crawl (GSC last crawl before the rebuild).
-    home = [
-        ('/species/shoal-bass/', 'Shoal bass', 'Georgia, Florida and Alabama limits, and how to tell it from other river bass'),
-        ('/species/gummy-shark/', 'Gummy shark', 'Victoria and South Australia size and bag limits'),
-        ('/species/copper-shark/', 'Copper shark', 'marks to check and where it lives'),
-        ('/trip-types/buoy-10-salmon/', 'Buoy 10 salmon fishing', 'season plan by date, size limits and endorsements'),
-        ('/fishing-licenses/ph/', 'Philippines fishing licence', 'what the law says for visitors'),
+    # Home page routes to rebuilt and upgraded guides with agency tables.
+    home_species = [
+        ('/species/shoal-bass/', 'Shoal bass', 'Georgia, Florida and Alabama limits, and river bass ID'),
+        ('/species/gummy-shark/', 'Gummy shark', '45 cm size limit and Victoria / South Australia bag rules'),
+        ('/species/swordfish/', 'Swordfish', 'ocean stocks, 47-inch NOAA LJFL minimum and catch limits'),
+        ('/species/copper-shark/', 'Copper shark', 'bronze whaler ID marks and Australia state shark rules'),
+        ('/species/rainbow-bass/', 'Rainbow bass', 'Central America guapote ID and permit checks'),
+        ('/species/argentine-hake/', 'Argentine hake', 'Southwest Atlantic depth range, size and regional names'),
+        ('/species/bull-shark/', 'Bull shark', 'coastal and river habitat plus NOAA 54-inch limits'),
+        ('/species/pumpkinseed/', 'Pumpkinseed sunfish', 'red ear-flap ID, bluegill comparison and shallow habitat'),
+        ('/species/atlantic-white-marlin/', 'Atlantic white marlin', 'rounded fin ID and 66-inch NOAA HMS minimum'),
+        ('/species/gray-rockfish/', 'Kuromenuke (gray rockfish)', 'Northwest Pacific range and lookalike comparison'),
+        ('/species/black-drum/', 'Black drum', 'corvina negra Spanish names plus Texas and Florida slot limits'),
     ]
-    items = []
-    for target, label, note in home:
-        assert not pages[target].get('noindex') and not pages[target].get('redirectTo'), target
-        items.append('<li><a href="' + target + '">' + label + '</a>: ' + note + '</li>')
-    pages['/']['body'] += ('<section class="wrap prose-block" id="rules-and-fish-guides"><h2>Fish and rule guides with agency tables</h2>'
-                           '<p>Each guide takes its limits, dates or marks from the fisheries agency and links the source.</p>'
-                           '<ul>' + ''.join(items) + '</ul></section>')
+    home_licences = [
+        ('/fishing-licenses/ph/', 'Philippines fishing licence', 'RA 10654 leisure rules and municipal waters'),
+        ('/fishing-licenses/br-national/', 'Brazil fishing licence', 'R$20 shore and R$60 boat fees plus tourist passport steps'),
+        ('/fishing-licenses/ca-yukon/', 'Yukon fishing licence', 'non-resident fees and salmon catch card rules'),
+        ('/fishing-licenses/tn/', 'Tunisia fishing licence', 'shore rod exemption, boat permits and 5 kg catch limit'),
+        ('/fishing-licenses/bt/', 'Bhutan fishing permit', 'foreign angler daily fees, guide rule and catch-and-release'),
+        ('/fishing-licenses/kr/', 'South Korea fishing licence', 'venue licences, charter boat ID and closed zones'),
+        ('/fishing-licenses/mu/', 'Mauritius fishing licence', 'recreational registration exemption and marine park rules'),
+        ('/fishing-licenses/mt-malta/', 'Malta fishing licence', 'hook-and-line exemption and harbour creek permits'),
+        ('/fishing-licenses/jm-national/', 'Jamaica fishing licence', 'NFA registration and IrieFINS application steps'),
+        ('/fishing-licenses/na/', 'Namibia fishing permit', 'marine MFMR permits, inland licences and red-bait rules'),
+        ('/fishing-licenses/jp/', 'Japan fishing licence', 'shore finfish rules, river yugyoken tickets and boat laws'),
+        ('/fishing-licenses/ch-switzerland/', 'Switzerland fishing permit', 'cantonal short-term fees and SaNa requirements'),
+        ('/fishing-licenses/at-austria/', 'Austria fishing licence', 'provincial guest cards and water-right permits'),
+        ('/fishing-licenses/th/', 'Thailand fishing licence', 'sea rules, marine park bans and inland access checks'),
+        ('/fishing-licenses/tz/', 'Tanzania fishing licence', 'mainland beach exemption, boat permits and park rules'),
+        ('/fishing-licenses/my/', 'Malaysia fishing licence', 'free eRekreasi registration and Marine Department boat rules'),
+    ]
+    home_trips = [
+        ('/tools/fishing-calendar/', 'Fishing calendar 2026–2027', 'NASA new and full moon dates with NOAA spring and neap tides'),
+        ('/trip-types/buoy-10-salmon/', 'Buoy 10 salmon fishing', 'season plan by date, size limits and endorsements'),
+        ('/trips/eglinton-river/', 'Eglinton River, New Zealand', 'Nov–May trout season, 2-fish limit and bank/wading rules'),
+        ('/north-america/united-states/south-dakota/waubay-lake-ice-fishing/', 'Waubay Lake ice fishing', 'South Dakota species limits, 4-line rules and refuge checks'),
+        ('/trips/g-bhutan-manas-river-lodge/', 'Manas River, Bhutan', 'mahseer permits, certified guide rules and barbless fly setup'),
+    ]
+    def _home_list(rows):
+        out = []
+        for target, label, note in rows:
+            p = pages[target]
+            preview_only = p.get('indexAssessment', {}).get('reasons') == ['Production canonical origin is not configured']
+            assert (not p.get('noindex') or preview_only) and not p.get('redirectTo'), target
+            out.append('<li><a href="' + target + '">' + label + '</a>: ' + note + '</li>')
+        return '<ul>' + ''.join(out) + '</ul>'
+    pages['/']['body'] += (
+        '<section class="wrap prose-block" id="rules-and-fish-guides">'
+        '<h2>Fish, licence and trip guides with agency tables</h2>'
+        '<p>Each guide takes its limits, fees, dates or marks from the fisheries agency and links the primary source.</p>'
+        '<h3>Fish species and size limits</h3>' + _home_list(home_species) +
+        '<h3>Fishing licences and permits</h3>' + _home_list(home_licences) +
+        '<h3>Trip plans and lunar calendar</h3>' + _home_list(home_trips) +
+        '</section>'
+    )
+    pages['/']['modified'] = max(pages['/'].get('modified', ''), '2026-12-05')

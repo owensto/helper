@@ -1673,7 +1673,7 @@
         "url": "https://yukon.ca/en/outdoor-recreation-and-wildlife/fishing-and-boating/get-yukon-fishing-licence"
       },
       "buyUrl": "https://env.eservices.gov.yk.ca/WebUI/",
-      "summary": "Visitors generally need a Yukon fishing licence. Salmon other than kokanee also require a Yukon Salmon Conservation Catch Card.",
+      "summary": "Anglers aged 16 and older need a Yukon fishing licence (April 1 to March 31). Non-resident foreign visitors pay CAD 12.31 for 1 day, CAD 24.63 for 6 days, or CAD 43.11 for the season; fishing for salmon other than kokanee also requires a Yukon Salmon Conservation Catch Card.",
       "whoNeedsOne": [
         "Anglers aged 16 and older, unless exempt."
       ],
@@ -1758,9 +1758,151 @@
           "url": "https://yukon.ca/en/outdoor-recreation-and-wildlife/fishing-and-boating/get-yukon-fishing-licence"
         }
       ],
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "checkOfficial": "Confirm the salmon card fee and current salmon rules with Fisheries and Oceans Canada. The linked catch-card page redirects to the regional home page. Confirm any family-weekend exemption for your residency and dates.",
-      "contentModified": "2026-11-19"
+      "contentModified": "2026-12-05",
+      "title": "Yukon Fishing License: Non-Resident Fees & Online Rules",
+      "h1": "Yukon fishing licence: non-resident fees, salmon card and rules",
+      "description": "Non-resident Yukon fishing licences cost CAD 12.31 (1-day), CAD 24.63 (6-day) or CAD 43.11 (season). See Canadian rates, salmon card rules and official link.",
+      "feeTables": [
+        {
+          "title": "Yukon non-resident fishing licence fees",
+          "intro": "Official visitor rates listed by the Government of Yukon for the April 1 to March 31 licence year. Confirm current GST and annual inflation updates in Yukon Environment eServices before checkout.",
+          "columns": [
+            "Licence option",
+            "Who qualifies",
+            "Term",
+            "Price (CAD)"
+          ],
+          "rows": [
+            [
+              "Visitor 1-day licence",
+              "Canadian non-resident or foreign visitor (16+)",
+              "1 day",
+              "$12.31 CAD"
+            ],
+            [
+              "Canadian visitor 6-day licence",
+              "Canadian resident living outside Yukon (16+)",
+              "6 days",
+              "$18.47 CAD"
+            ],
+            [
+              "Canadian visitor season licence",
+              "Canadian resident living outside Yukon (16+)",
+              "Apr 1 – Mar 31",
+              "$30.79 CAD"
+            ],
+            [
+              "Foreign visitor 6-day licence",
+              "International visitor outside Canada (16+)",
+              "6 days",
+              "$24.63 CAD"
+            ],
+            [
+              "Foreign visitor season licence",
+              "International visitor outside Canada (16+)",
+              "Apr 1 – Mar 31",
+              "$43.11 CAD"
+            ],
+            [
+              "Youth under 16 (non-salmon)",
+              "Visitors under 16 with a licensed adult",
+              "Season",
+              "Free (shares adult limit)"
+            ],
+            [
+              "Yukon resident senior (65+)",
+              "Yukon residents aged 65 and older",
+              "Season",
+              "Free"
+            ]
+          ],
+          "note": "Salmon other than kokanee require a separate Yukon Salmon Conservation Catch Card, including for children. National parks require a separate Parks Canada fishing permit.",
+          "sources": [
+            {
+              "title": "Government of Yukon: Get a Yukon fishing licence",
+              "url": "https://yukon.ca/en/outdoor-recreation-and-wildlife/fishing-and-boating/get-yukon-fishing-licence"
+            }
+          ],
+          "checked": "2026-12-05"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Foreign visitor — 1 to 6 days on rivers or lakes",
+            "permit": "Buy a 1-day ($12.31 CAD) or 6-day ($24.63 CAD) foreign visitor licence; 3+ days costs less than daily licences.",
+            "authority": "Government of Yukon",
+            "source": "https://yukon.ca/en/outdoor-recreation-and-wildlife/fishing-and-boating/get-yukon-fishing-licence",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Canadian visitor (outside Yukon) — week or longer",
+            "permit": "Buy a Canadian visitor 6-day ($18.47 CAD) or full-season ($30.79 CAD) licence online via Yukon Environment eServices.",
+            "authority": "Government of Yukon",
+            "source": "https://yukon.ca/en/outdoor-recreation-and-wildlife/fishing-and-boating/get-yukon-fishing-licence",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Fishing for Yukon salmon (other than kokanee)",
+            "permit": "Add the Yukon Salmon Conservation Catch Card — required for every angler including children. Confirm current salmon openings with DFO.",
+            "authority": "Government of Yukon",
+            "source": "https://yukon.ca/en/outdoor-recreation-and-wildlife/fishing-and-boating/get-yukon-fishing-licence",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Special waters (Tetl'ámǟn, Wellesley Lake) or special methods",
+            "permit": "Add the free ($0 CAD) Additional Sport Fishing Licence before fishing listed special-management waters.",
+            "authority": "Government of Yukon",
+            "source": "https://yukon.ca/en/outdoor-recreation-and-wildlife/fishing-and-boating/get-yukon-fishing-licence",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Fishing inside Kluane or another national park",
+            "permit": "Yukon territorial licences do not cover national parks; obtain a separate Parks Canada fishing permit.",
+            "authority": "Government of Yukon",
+            "source": "https://yukon.ca/en/outdoor-recreation-and-wildlife/fishing-and-boating/get-yukon-fishing-licence",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Family trip with youth under 16",
+            "permit": "Visitors under 16 can fish without a general licence if sharing the catch limit of an accompanying licensed adult, but need their own salmon card for salmon.",
+            "authority": "Government of Yukon",
+            "source": "https://yukon.ca/en/outdoor-recreation-and-wildlife/fishing-and-boating/get-yukon-fishing-licence",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Buy your Yukon fishing licence online through Yukon Environment eServices before leaving cell coverage.",
+          "Choose the 6-day licence if fishing 3 or more days (foreign 6-day $24.63 vs three 1-day licences at $36.93).",
+          "Add a Yukon Salmon Conservation Catch Card for every angler — including kids — if targeting salmon other than kokanee.",
+          "Check whether your lake needs the free Additional Sport Fishing Licence or a Parks Canada national park permit.",
+          "Carry a printed or official copy of your licence at all times; sign paper licences on the signature block."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a non-resident Yukon fishing licence?",
+          "a": "International visitors pay $12.31 CAD for 1 day, $24.63 CAD for 6 days, or $43.11 CAD for the full season (April 1 to March 31). Canadian non-residents pay $12.31 CAD (1 day), $18.47 CAD (6 days), or $30.79 CAD (season). Confirm final checkout totals with GST in Yukon Environment eServices."
+        },
+        {
+          "q": "Can I buy a Yukon fishing licence online?",
+          "a": "Yes. Buy directly through Yukon Environment eServices (env.eservices.gov.yk.ca), at a Department of Environment office, or from authorized local vendors."
+        },
+        {
+          "q": "Do children under 16 need a Yukon fishing licence?",
+          "a": "Visitors under 16 do not need a general fishing licence when accompanied by a licensed adult and sharing that adult's catch limit. However, all children need their own Yukon Salmon Conservation Catch Card to fish for salmon other than kokanee."
+        },
+        {
+          "q": "Does a Yukon licence cover Kluane National Park?",
+          "a": "No. Fishing inside national parks requires a separate National Park fishing permit."
+        },
+        {
+          "q": "Do I need a separate stamp for salmon in the Yukon?",
+          "a": "Yes. Fishing for salmon other than kokanee requires a Yukon Salmon Conservation Catch Card in addition to your sport fishing licence, and current salmon openings should be confirmed with Fisheries and Oceans Canada."
+        }
+      ]
     },
     {
       "id": "ca-national-parks",
@@ -2395,12 +2537,12 @@
           "url": "https://www.mg.gov.br/servico/obter-licencas-para-pesca-amadora"
         }
       ],
-      "checked": "2026-12-01",
+      "checked": "2026-12-05",
       "checkOfficial": "Check the issued licence and local rules before fishing. The ministry page gives up to 24 hours for Pix or card issue, while the central service page gives up to three days. Neither payment nor a booking confirmation replaces an issued licence. Confirm any state permit, closed season and protected-water permission.",
-      "contentModified": "2026-12-01",
-      "title": "Brazil Fishing License: Tourist Fees & No-CPF Steps",
+      "contentModified": "2026-12-05",
+      "title": "Brazil Fishing License: R$20–R$60 Fees & Tourist Steps",
       "h1": "Brazil fishing license: tourist fees and no-CPF steps",
-      "description": "Brazil fishing licences cost R$20 from shore or R$60 from a boat per year. See the passport route without a CPF, payment steps and state permit checks.",
+      "description": "Brazil fishing licenses cost R$20/yr from shore or R$60/yr by boat. See the no-CPF tourist passport steps, payment flow and state permit rules.",
       "tripPlanning": {
         "rows": [
           {
@@ -2496,6 +2638,50 @@
         {
           "q": "Does a fishing licence let me fish during a closed season?",
           "a": "No. The federal licence remains subject to federal, state and municipal restrictions. Check the water and dates with the responsible local authority. Minas Gerais, for example, publishes separate piracema restrictions. Do not apply one state’s dates or permitted methods to the Amazon, another state or a protected area."
+        }
+      ],
+      "feeTables": [
+        {
+          "title": "Federal amateur fishing licence fees (Brazil)",
+          "intro": "Annual federal licences from the Ministry of Fisheries and Aquaculture (MPA). State permits in areas such as Minas Gerais are separate.",
+          "columns": [
+            "Category",
+            "Annual fee (BRL)",
+            "What it covers",
+            "Who uses it"
+          ],
+          "rows": [
+            [
+              "Shore fishing (Desembarcada)",
+              "R$20",
+              "Fishing from banks, beaches, piers or wading without a boat",
+              "Residents and foreign visitors fishing on foot"
+            ],
+            [
+              "Boat fishing (Embarcada)",
+              "R$60",
+              "Fishing from a boat plus all shore fishing privileges",
+              "Anglers on charters, river lodges or private boats"
+            ],
+            [
+              "Separate state licence (e.g. Minas Gerais)",
+              "Set by state",
+              "State-managed waters requiring an additional state permit",
+              "Check state agency rules before fishing inland waters"
+            ]
+          ],
+          "note": "Foreign visitors without a Brazilian CPF can have a Brazilian citizen submit the federal application using the visitor's passport details, then complete payment and final submission.",
+          "sources": [
+            {
+              "title": "Gov.br: Federal amateur fishing licence service and fees",
+              "url": "https://www.gov.br/pt-br/servicos/solicitar-licenca-de-pescador-amador-ou-esportivoo?id=23799&origem=servico"
+            },
+            {
+              "title": "MPA: Tourist passport application and fees",
+              "url": "https://www.gov.br/mpa/pt-br/assuntos/cadastro-registro-e-monitoramento/pescadora-e-pescador-amador-ou-esportivo/solicitar-registro-de-pescador-amador-1"
+            }
+          ],
+          "checked": "2026-12-05"
         }
       ]
     },
@@ -3019,7 +3205,7 @@
         "url": "https://www.fisheries.gov.jm/licensing-and-compliance/"
       },
       "buyUrl": "https://iriefins.nfa.gov.jm/application-types",
-      "summary": "Jamaica requires fishers and their vessels to register, including recreational fishers. Do not assume a charter booking removes the licence requirement; confirm your visitor documents with the authority.",
+      "summary": "Jamaica's National Fisheries Authority (NFA) requires fishers and vessels — including recreational fishers — to register and obtain a licence before fishing. Apply online through the NFA IrieFINS portal or at an NFA office with valid government ID and a passport-size photograph.",
       "whoNeedsOne": [
         "Recreational fishers and their vessels fall within the authority's licensing system."
       ],
@@ -3055,9 +3241,73 @@
           "url": "https://iriefins.nfa.gov.jm/application-types"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-05",
       "checkOfficial": "Confirm tourist eligibility, charter-client coverage, licence categories, fees, duration, shore rules and exemptions.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-12-05",
+      "title": "Jamaica Fishing License: Registration & IrieFINS Steps",
+      "h1": "Jamaica fishing licence: NFA registration and IrieFINS application",
+      "description": "Jamaica requires recreational fishers and vessels to register with the National Fisheries Authority via IrieFINS. See required ID, photo and charter checks.",
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Recreational angler registration",
+            "permit": "Register and apply through NFA's IrieFINS portal (iriefins.nfa.gov.jm) or at 2C Newport East, Kingston / NFA sub-offices before fishing.",
+            "authority": "National Fisheries Authority (IrieFINS)",
+            "source": "https://iriefins.nfa.gov.jm/application-types",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Documents required for application",
+            "permit": "Bring current government-issued photo ID (such as a passport) and a passport-size photograph.",
+            "authority": "National Fisheries Authority",
+            "source": "https://www.fisheries.gov.jm/nfa-urges-fishers-to-have-required-documents-ready-for-licence-applications/",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Guided charter boat trip",
+            "permit": "Do not assume a charter booking removes personal licensing; confirm charter-client coverage and vessel licence status with the NFA and captain.",
+            "authority": "National Fisheries Authority",
+            "source": "https://www.fisheries.gov.jm/licensing-and-compliance/",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Recreational vessel licensing",
+            "permit": "Vessels used for recreational fishing fall under NFA vessel licensing and compliance rules.",
+            "authority": "National Fisheries Authority",
+            "source": "https://www.fisheries.gov.jm/service/online-licensing-and-registration/",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Check your application category on the NFA IrieFINS portal (iriefins.nfa.gov.jm/application-types) before arrival.",
+          "Prepare a valid government ID (passport for visitors) and a passport-size photo for your application.",
+          "Confirm in writing with your charter operator and the NFA whether your booking covers individual visitor licensing.",
+          "Obtain the required licence before fishing or attempting to fish.",
+          "Verify closed seasons (such as lobster or conch) and fish sanctuary boundaries before your trip."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do you need a fishing licence in Jamaica?",
+          "a": "Yes. Jamaica's National Fisheries Authority requires fishers and fishing vessels — including recreational fishers — to register and hold the required licence before fishing."
+        },
+        {
+          "q": "How do you apply for a Jamaica fishing licence online?",
+          "a": "Submit an application through the National Fisheries Authority's IrieFINS online portal (iriefins.nfa.gov.jm) or apply in person at the NFA head office (2C Newport East, Kingston) or a regional sub-office."
+        },
+        {
+          "q": "What documents are needed for a Jamaica fishing licence?",
+          "a": "The NFA requires current government-issued identification (such as a passport) and a passport-size photograph."
+        },
+        {
+          "q": "Does a fishing charter in Jamaica include my licence?",
+          "a": "Do not assume a charter booking waives individual licensing. Confirm visitor coverage and vessel registration with the National Fisheries Authority and your captain before departure."
+        },
+        {
+          "q": "Does Jamaica publish tourist short-term fishing fees online?",
+          "a": "Current category fees and tourist rules should be confirmed directly inside the IrieFINS portal or with the NFA before payment."
+        }
+      ]
     },
     {
       "id": "ni-national",
@@ -3440,7 +3690,7 @@
         "url": "https://www.oesterreich.gv.at/de/themen/reisen_und_freizeit/freizeit-in-der-natur/fischen"
       },
       "buyUrl": null,
-      "summary": "Austria normally requires a provincial fishing card or guest card, plus permission for the chosen water. Rules differ between the nine provinces, so one province's card is not a countrywide permit.",
+      "summary": "Fishing in Austria normally requires two documents: a provincial fishing card or short-term guest card (Gastfischerkarte) and a separate licence from the water-right holder. Because all nine Austrian provinces set their own rules, one province's guest card does not cover another province.",
       "whoNeedsOne": [
         "Visitors normally need the fishing documents required by the province and the water-right holder."
       ],
@@ -3494,9 +3744,80 @@
           "url": "https://www.oesterreich.gv.at/de/themen/reisen_und_freizeit/freizeit-in-der-natur/fischen/2/Seite.3170029"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-05",
       "checkOfficial": "Confirm the province's visitor qualifications, prices, child rules and guide arrangements.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-12-05",
+      "title": "Austria Fishing License: Guest Cards & Water Permits",
+      "h1": "Austria fishing licence: provincial guest cards and water permits",
+      "description": "Fishing in Austria requires a provincial fishing or guest card (Gastfischerkarte) plus a water-right holder licence. Rules vary across all 9 provinces.",
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Short-term visitor in Vienna",
+            "permit": "Vienna guest fishing card (30 days) plus the water-right holder's permit; covers only the waters named on the card. Carry official photo ID.",
+            "authority": "oesterreich.gv.at (Vienna)",
+            "source": "https://www.oesterreich.gv.at/de/themen/reisen_und_freizeit/freizeit-in-der-natur/fischen/9/Seite.3170071",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Visitor fishing in Tyrol (Tirol)",
+            "permit": "Tyrol guest card (Gastfischerkarte, 14 days) obtained via the fishing-right holder or its outlets, plus water permission.",
+            "authority": "oesterreich.gv.at (Tyrol)",
+            "source": "https://www.oesterreich.gv.at/de/themen/reisen_und_freizeit/freizeit-in-der-natur/fischen/7/Seite.3170057",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Visitor fishing in Salzburg",
+            "permit": "Salzburg guest card (24 hours, 1 week, or 2 weeks) plus the water-right holder's licence.",
+            "authority": "oesterreich.gv.at (Salzburg)",
+            "source": "https://www.oesterreich.gv.at/de/themen/reisen_und_freizeit/freizeit-in-der-natur/fischen/5/Seite.3170045",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Visitor fishing in Carinthia (Kärnten)",
+            "permit": "Carinthia guest card plus the water-right holder's permit for the specific lake or river.",
+            "authority": "oesterreich.gv.at (Carinthia)",
+            "source": "https://www.oesterreich.gv.at/de/themen/reisen_und_freizeit/freizeit-in-der-natur/fischen/2/Seite.3170029",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Children fishing in Vienna",
+            "permit": "Children aged 6 to 13 may fish under an authorised adult's supervision in Vienna if the adult's permit records their permission.",
+            "authority": "oesterreich.gv.at (Vienna)",
+            "source": "https://www.oesterreich.gv.at/de/themen/reisen_und_freizeit/freizeit-in-der-natur/fischen/9/Seite.3170071",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Confirm which of Austria's 9 provinces manages your chosen river or lake.",
+          "Contact the water-right holder (club, hotel, or tackle shop) to buy both the provincial guest card and the water permit.",
+          "Bring official government photo ID (passport or national ID card) when buying and while fishing.",
+          "Check the exact water boundaries printed on your guest card — Vienna guest cards cover only named waters.",
+          "Confirm provincial youth rules and any catch-log or gear limits before casting."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Can tourists fish in Austria without taking the Austrian fishing exam?",
+          "a": "Yes. Austrian provinces such as Vienna (30 days), Tyrol (14 days), Salzburg (24 h / 1 week / 2 weeks), and Carinthia issue short-term guest fishing cards (Gastfischerkarten) through water-right holders, alongside the water permit."
+        },
+        {
+          "q": "Why do I need two permits to fish in Austria?",
+          "a": "You normally need both the provincial fishing card (or guest card) showing legal eligibility in that province AND a separate licence from the water-right holder (Revier) that owns fishing access to that water."
+        },
+        {
+          "q": "Does a Tyrol or Salzburg fishing guest card work across Austria?",
+          "a": "No. Each of Austria's nine provinces has its own fisheries law and guest card system."
+        },
+        {
+          "q": "What ID do I need to carry while fishing in Austria?",
+          "a": "Carry your provincial fishing or guest card, your water licence, and official photo ID (such as a passport) to show inspectors on request."
+        },
+        {
+          "q": "Can children fish with a parent in Vienna?",
+          "a": "Yes. In Vienna, children aged 6 to 13 can fish under an authorised adult's supervision when the adult's permit records their permission."
+        }
+      ]
     },
     {
       "id": "be-belgium",
@@ -4918,7 +5239,7 @@
         "url": "https://legislation.mt/eli/sl/425.1/eng/pdf"
       },
       "buyUrl": null,
-      "summary": "Ordinary hook-and-line fishing is exempt from the general fishing licence under Malta's regulations. The exemption does not open closed areas or remove special gear restrictions.",
+      "summary": "Under Malta's Fishing Regulations (Subsidiary Legislation 425.1), ordinary hook-and-line fishing — including jigging — is exempt from the general fishing licence. Restricted harbour zones such as Dockyard and French Creek require a special licence, and non-exempt gear or fishing from registered vessels requires Department authorisation.",
       "whoNeedsOne": [
         "People who use methods outside the listed licence exemptions need the Director's licence."
       ],
@@ -4948,10 +5269,74 @@
           "url": "https://legislation.mt/eli/sl/425.1/eng/pdf"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-05",
       "checkOfficial": "Confirm current species permits, catch reporting, boat and charter requirements. No general online purchase route is confirmed.",
-      "contentModified": "2026-11-20",
-      "licenceNeeded": "no"
+      "contentModified": "2026-12-05",
+      "licenceNeeded": "no",
+      "title": "Malta Fishing License: Shore Rules & Harbour Permits",
+      "h1": "Malta fishing licence: hook-and-line exemption and harbour permits",
+      "description": "Ordinary hook-and-line and jigging fishing at sea in Malta needs no general licence under SL 425.1. Special permits apply in Dockyard and French Creek.",
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Shore or sea rod-and-line / jigging",
+            "permit": "Exempt from the general fishing licence under Subsidiary Legislation 425.1, outside closed or prohibited zones.",
+            "authority": "Department of Fisheries and Aquaculture (SL 425.1)",
+            "source": "https://legislation.mt/eli/sl/425.1/eng/pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Dockyard Creek or French Creek",
+            "permit": "Special harbour licence required where regulations restrict these Grand Harbour creeks.",
+            "authority": "Department of Fisheries and Aquaculture (SL 425.1)",
+            "source": "https://legislation.mt/eli/sl/425.1/eng/pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Non-hook-and-line gear or registered vessels",
+            "permit": "Methods outside the listed exemptions require a personal, non-transferable licence from the Director of Fisheries.",
+            "authority": "Department of Fisheries and Aquaculture (SL 425.1)",
+            "source": "https://legislation.mt/eli/sl/425.1/eng/pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Closed areas, ports and protected species",
+            "permit": "Exemption never overrides closed areas, marine protected zones, or EU/Maltese species catch limits and reporting rules.",
+            "authority": "Department of Fisheries and Aquaculture (SL 425.1)",
+            "source": "https://legislation.mt/eli/sl/425.1/eng/pdf",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Use standard hook-and-line or jigging gear from open coastline to stay inside the SL 425.1 exemption.",
+          "Avoid Dockyard Creek and French Creek unless you hold the required special licence.",
+          "Verify local port, swimming-zone, and marine protected area closures before casting.",
+          "Contact the Department of Fisheries and Aquaculture before using non-exempt gear or fishing from a registered fishing vessel.",
+          "Check current Mediterranean minimum landing sizes and regulated species rules (such as bluefin tuna) before keeping fish."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do I need a fishing licence to fish from shore in Malta?",
+          "a": "No. Ordinary hook-and-line fishing (including jigging) is exempt from the general fishing licence under Malta's Fishing Regulations (SL 425.1), provided you avoid closed areas."
+        },
+        {
+          "q": "Where is a special fishing licence needed in Malta?",
+          "a": "Malta's regulations require a special licence for restricted harbour areas such as Dockyard Creek and French Creek, and a Director's licence for methods outside the hook-and-line exemption."
+        },
+        {
+          "q": "Can I share or transfer a Malta fishing licence?",
+          "a": "No. Any licence issued by the Department of Fisheries and Aquaculture is personal and cannot be transferred."
+        },
+        {
+          "q": "Does the hook-and-line exemption allow fishing in swimming zones or marine reserves?",
+          "a": "No. The licence exemption does not open closed areas, port restrictions, or marine protected zones."
+        },
+        {
+          "q": "Is there an online portal to buy a tourist fishing licence in Malta?",
+          "a": "No general tourist angling licence is sold online because standard hook-and-line sea fishing is exempt. Contact the Department of Fisheries and Aquaculture for special permits."
+        }
+      ]
     },
     {
       "id": "mc-monaco",
@@ -5830,7 +6215,7 @@
         "url": "https://www.weu.be.ch/de/start/themen/jagd-fischerei/fischerei/fischereipatent-beziehen.html"
       },
       "buyUrl": null,
-      "summary": "Fishing permissions depend on the canton and the chosen water. Check whether you need a cantonal permit or access through a leased fishery; a permit from one canton is not a national pass.",
+      "summary": "Switzerland has no national fishing licence — permits are issued by each canton or leased-water holder. In Canton of Bern, visitors can buy a 1-day permit (CHF 32) or 7-day permit (CHF 100) without a SaNa competence certificate, while 30-day (CHF 360) and annual (CHF 500 + CHF 50 fee) permits require recognised competence proof.",
       "whoNeedsOne": [
         "Visitors must meet the permit and qualification requirements for the canton and water.",
         "In Bern, non-residents can buy cantonal fishing permits."
@@ -5912,10 +6297,124 @@
           "url": "https://www.efj-shop.apps.be.ch/"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-05",
       "checkOfficial": "Confirm fees, SaNa or foreign-qualification acceptance, free-fishing exceptions and guide requirements with the chosen canton.",
-      "contentModified": "2026-11-20",
-      "licenceNeeded": "local"
+      "contentModified": "2026-12-05",
+      "licenceNeeded": "local",
+      "title": "Switzerland Fishing Permit: Cantonal Fees & SaNa Rules",
+      "h1": "Switzerland fishing permit: cantonal fees, short permits and SaNa rules",
+      "description": "Switzerland issues fishing permits by canton, not nationally. In Bern, 1-day permits cost CHF 32 and 7-day CHF 100 without SaNa; 30+ days require SaNa.",
+      "feeTables": [
+        {
+          "title": "Canton of Bern fishing permit fees (example cantonal schedule)",
+          "intro": "Each Swiss canton sets its own fees and lease rules. Canton of Bern publishes the following non-resident/visitor rates on weu.be.ch.",
+          "columns": [
+            "Bern permit type",
+            "Duration",
+            "Fee (CHF)",
+            "SaNa certificate needed?"
+          ],
+          "rows": [
+            [
+              "Day permit (Tagespatent)",
+              "1 day",
+              "CHF 32",
+              "No (read official fish-welfare leaflet)"
+            ],
+            [
+              "Week permit (Wochenpatent)",
+              "7 days",
+              "CHF 100",
+              "No (read official fish-welfare leaflet)"
+            ],
+            [
+              "Month permit (non-resident of canton)",
+              "30 days",
+              "CHF 360",
+              "Yes — SaNa or recognised proof required"
+            ],
+            [
+              "Year permit (non-resident of canton)",
+              "Calendar year",
+              "CHF 500 (+ CHF 50 conservation fee)",
+              "Yes — SaNa or recognised proof required"
+            ]
+          ],
+          "note": "Other cantons (such as Zurich leased districts) use different fees and access systems. Confirm cantonal rules and free shore-fishing exceptions (Freiangelrecht) before fishing.",
+          "sources": [
+            {
+              "title": "Canton of Bern: Permits and prices",
+              "url": "https://www.weu.be.ch/de/start/themen/jagd-fischerei/fischerei/fischen-kanton-bern/fischereipatente-preise.html"
+            },
+            {
+              "title": "Canton of Bern: Official permit web shop",
+              "url": "https://www.efj-shop.apps.be.ch/"
+            }
+          ],
+          "checked": "2026-12-05"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "1-day or 7-day tourist trip in Canton of Bern",
+            "permit": "Buy a Tagespatent (CHF 32) or Wochenpatent (CHF 100) online via efj-shop.apps.be.ch or the Fischen Bern app; no SaNa required.",
+            "authority": "Canton of Bern (WEU)",
+            "source": "https://www.weu.be.ch/de/start/themen/jagd-fischerei/fischerei/fischen-kanton-bern/fischereipatente-preise.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "30-day or annual stay in Canton of Bern",
+            "permit": "Non-residents pay CHF 360 (month) or CHF 500 + CHF 50 conservation fee (year) and must hold a SaNa or recognised competence certificate.",
+            "authority": "Canton of Bern (2026 Regulations)",
+            "source": "https://www.weu.be.ch/content/dam/weu/dokumente/lanat/de/fischerei/wie-wo-fischen/Reglement-Fischerei-DE-2026.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Leased fisheries (e.g. Canton of Zurich districts)",
+            "permit": "Fishing rights belong to local leaseholders (Fischereireviere); obtain permission directly from the leaseholder rather than a Bern patent.",
+            "authority": "Canton of Zurich",
+            "source": "https://www.zh.ch/de/umwelt-tiere/tiere/fischerei/fischereireviere.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Cross-canton lake or river trips",
+            "permit": "A permit from one canton does not cross cantonal borders; verify exact water boundaries on the permit before casting.",
+            "authority": "Canton of Bern (WEU)",
+            "source": "https://www.weu.be.ch/de/start/themen/jagd-fischerei/fischerei/fischen-kanton-bern/fischereipatent-beziehen.html",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Identify which canton (or leaseholder) controls your exact lake or river stretch.",
+          "For short trips in Bern, buy a 1-day (CHF 32) or 7-day (CHF 100) permit via efj-shop.apps.be.ch or the Fischen Bern app.",
+          "Read the mandatory cantonal fish-welfare and catch-recording rules if fishing without a SaNa certificate.",
+          "Verify whether your chosen canton recognises foreign fishing certificates for stays of 30 days or more.",
+          "Carry your permit and confirm water boundaries, closed seasons, and barbless hook rules before casting."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do tourists need a SaNa certificate to fish in Switzerland?",
+          "a": "Not for short-term permits in cantons like Bern. Day (CHF 32) and week (CHF 100) permits in Bern do not require a SaNa certificate, though anglers must read the official fish-welfare information. Permits of 30 days or longer require SaNa or recognised proof."
+        },
+        {
+          "q": "How much is a 1-day fishing permit in Switzerland?",
+          "a": "Prices are set by each canton. In Canton of Bern, a 1-day Tagespatent costs CHF 32 and a 7-day Wochenpatent costs CHF 100."
+        },
+        {
+          "q": "Does one Swiss fishing permit cover the whole country?",
+          "a": "No. Fishing permissions are managed separately by each canton and by local leaseholders (such as Zurich fishing districts)."
+        },
+        {
+          "q": "Where can I buy a Canton of Bern fishing permit online?",
+          "a": "Use the official Bern web shop (efj-shop.apps.be.ch), the Fischen Bern app, or one of 30+ authorized local agents."
+        },
+        {
+          "q": "Are leased rivers different from cantonal lakes in Switzerland?",
+          "a": "Yes. In cantons such as Zurich, river and stream stretches are leased districts (Fischereireviere) requiring permission from the leaseholder."
+        }
+      ]
     },
     {
       "id": "tr-turkey",
@@ -13907,7 +14406,7 @@
         "url": "https://ofs.dofps.gov.bt/apply/fishing?non_ndi_applicant=1"
       },
       "buyUrl": "https://ofs.dofps.gov.bt/apply/fishing?non_ndi_applicant=1",
-      "summary": "Visitors need a fishing permit for the approved water and dates. Foreign anglers must use a Bhutanese fishing guide and release their catch.",
+      "summary": "Foreign visitors need a water- and date-specific fishing permit from Bhutan's Department of Forests and Park Services (BTN 1,500–9,000/day depending on trout, mahseer, and normal vs high-end zones). Every foreign angler must hire a certified Bhutanese guide, use one single barbless artificial hook, and release all fish immediately.",
       "whoNeedsOne": [
         "Foreign visitors who fish in approved recreational waters."
       ],
@@ -13988,9 +14487,135 @@
           "url": "https://www.dofps.gov.bt/download/3165/"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-05",
       "checkOfficial": "Confirm the fee and approved fishing dates with the issuing forest or park office.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-12-05",
+      "title": "Bhutan Fishing Permit: Foreign Fees & Mandatory Guide",
+      "h1": "Bhutan fishing permit: visitor fees, mandatory guide and catch-and-release rules",
+      "description": "Foreign anglers in Bhutan need a DoFPS permit (BTN 1,500–9,000/day), a certified Bhutanese guide, single barbless hooks, and full catch-and-release.",
+      "feeTables": [
+        {
+          "title": "Bhutan foreign-angler fishing permit fees",
+          "intro": "Permit rates by water type and site category from the Department of Forests and Park Services and Ministry revised fee structure.",
+          "columns": [
+            "Permit category",
+            "Duration",
+            "Fee (BTN)",
+            "Scope"
+          ],
+          "rows": [
+            [
+              "Trout water — normal site",
+              "1 day",
+              "BTN 1,500",
+              "Within one forest division or park"
+            ],
+            [
+              "Trout water — normal site",
+              "1 week",
+              "BTN 6,000",
+              "Within one forest division or park"
+            ],
+            [
+              "Mahseer water — normal site",
+              "1 day",
+              "BTN 2,000",
+              "Within one forest division or park"
+            ],
+            [
+              "Mahseer water — normal site",
+              "1 week",
+              "BTN 8,000",
+              "Within one forest division or park"
+            ],
+            [
+              "Trout water — high-end site",
+              "1 day",
+              "BTN 5,000",
+              "Designated high-end trout water"
+            ],
+            [
+              "Mahseer water — high-end site (Zone 1 Manas Chhu)",
+              "1 day",
+              "BTN 9,000",
+              "Designated Manas Chhu Zone 1 mahseer water"
+            ]
+          ],
+          "note": "Apply through Online Forestry Services (ofs.dofps.gov.bt) with your passport number and certified Bhutanese guide's name. Confirm final fees and open dates with the issuing forest or park office.",
+          "sources": [
+            {
+              "title": "DoFPS: Online fishing permit application",
+              "url": "https://ofs.dofps.gov.bt/apply/fishing?non_ndi_applicant=1"
+            },
+            {
+              "title": "Ministry notice: Revised fee structure for Fishing (24 Jan 2022)",
+              "url": "https://www.moal.gov.bt/?p=1972"
+            }
+          ],
+          "checked": "2026-12-05"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Standard trout valley day or week trip",
+            "permit": "Normal-site trout permit: BTN 1,500/day or BTN 6,000/week within one division or park.",
+            "authority": "Department of Forests and Park Services",
+            "source": "https://ofs.dofps.gov.bt/apply/fishing?non_ndi_applicant=1",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Southern foothills mahseer river trip",
+            "permit": "Normal-site mahseer permit (BTN 2,000/day or BTN 8,000/week) or high-end Zone 1 Manas Chhu permit (BTN 9,000/day).",
+            "authority": "Department of Forests and Park Services",
+            "source": "https://www.moal.gov.bt/?p=1972",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Guide requirement for all foreign visitors",
+            "permit": "Compulsory certified Bhutanese fishing guide; enter the guide's name and each angler's passport on the OFS permit application.",
+            "authority": "MoENR Forest and Nature Conservation Rules 2023–2025 (ss. 194–196)",
+            "source": "https://www.moenr.gov.bt/wp-content/uploads/2017/07/Consolidated_Forest-and-Nature-Conservation-Rules-and-Regulations-2023-2025-1.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Gear and harvest rules",
+            "permit": "Artificial fly or lure with one single barbless hook only; strict immediate catch-and-release on all fish.",
+            "authority": "MoENR Forest and Nature Conservation Rules 2023–2025 (ss. 194–196)",
+            "source": "https://www.moenr.gov.bt/wp-content/uploads/2017/07/Consolidated_Forest-and-Nature-Conservation-Rules-and-Regulations-2023-2025-1.pdf",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Book a nationally certified Bhutanese fishing guide before submitting your permit application.",
+          "Apply on Online Forestry Services (ofs.dofps.gov.bt) selecting trout or mahseer water, site tier, district, and exact dates.",
+          "List every foreign angler's passport number and the guide's name on the permit.",
+          "Pinch all barbs or tie flies/lures with single barbless hooks only — live bait and treble hooks are barred.",
+          "Confirm open dates and auspicious religious closure days with the issuing forest or park office before travel."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a fishing permit in Bhutan for foreigners?",
+          "a": "Official DoFPS fees are BTN 1,500/day (BTN 6,000/week) for normal trout waters, BTN 2,000/day (BTN 8,000/week) for normal mahseer waters, BTN 5,000/day for high-end trout sites, and BTN 9,000/day for Zone 1 Manas Chhu high-end mahseer water."
+        },
+        {
+          "q": "Can foreigners fish alone in Bhutan?",
+          "a": "No. A certified Bhutanese fishing guide is mandatory for all foreign anglers, and the guide's name must appear on the permit application."
+        },
+        {
+          "q": "Where do you apply for a Bhutan fishing permit?",
+          "a": "Apply online through the Department of Forests and Park Services Online Forestry Services portal (ofs.dofps.gov.bt) for the exact district, water type, and dates."
+        },
+        {
+          "q": "Can you keep fish caught in Bhutan?",
+          "a": "No. Recreational anglers must use an artificial fly or lure with a single barbless hook and release every fish immediately."
+        },
+        {
+          "q": "Does one Bhutan permit cover both trout and mahseer waters?",
+          "a": "No. Permits are issued separately by water type (trout or mahseer), site category (normal or high-end), and specific forest division or park."
+        }
+      ]
     },
     {
       "id": "bw",
@@ -14551,7 +15176,7 @@
         "url": "https://www.jfa.maff.go.jp/j/kanri/gaikokujin_yugyo_en.html"
       },
       "buyUrl": null,
-      "summary": "Inland fishing can require a local cooperative's fishing ticket and compliance with prefectural rules. Foreign visitors also face specific boat restrictions; one river's ticket does not give access to another.",
+      "summary": "Japan has no national fishing licence. Foreign visitors may use small-scale rod-and-line methods from open sea shores without a licence, but inland rivers and lakes with fishing rights require a local fisheries cooperative ticket (yugyoken), and foreign anglers on boats of 3 gross tons or more must fish from a Japanese vessel controlled by a Japanese fisher.",
       "whoNeedsOne": [
         "Anglers who target species covered by a local cooperative's recreational fishing rules."
       ],
@@ -14583,10 +15208,74 @@
           "url": "https://www.jfa.maff.go.jp/j/yugyo/y_kisei/naisui_men/"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-05",
       "checkOfficial": "Confirm the ticket price and boat eligibility for your exact trip.",
-      "contentModified": "2026-11-20",
-      "licenceNeeded": "local"
+      "contentModified": "2026-12-05",
+      "licenceNeeded": "local",
+      "title": "Japan Fishing License: Do Foreign Visitors Need One?",
+      "h1": "Japan fishing licence: shore rules, river tickets and visitor boat laws",
+      "description": "Japan has no national fishing licence. Shore sea rod fishing needs no licence, inland rivers need a local cooperative ticket (yugyoken), and boats have rules.",
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Saltwater shore fishing (rod and line)",
+            "permit": "No national licence required for permitted small-scale shore rod methods; never take fishery-rights shellfish/seaweed or enter restricted ports.",
+            "authority": "Fisheries Agency of Japan (Foreign Nationals Guide)",
+            "source": "https://www.jfa.maff.go.jp/j/kanri/gaikokujin_yugyo_en.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Inland rivers and lakes (trout, ayu, freshwater)",
+            "permit": "Buy a local fisheries cooperative ticket (yugyoken) for that specific river or lake; one cooperative's ticket does not cover other waters.",
+            "authority": "Fisheries Agency of Japan (Inland Rules)",
+            "source": "https://www.jfa.maff.go.jp/j/yugyo/y_kisei/naisui_men/",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Boat fishing by foreign visitors (3+ gross tons)",
+            "permit": "Foreign nationals fishing from boats of 3 gross tons or more must use a Japanese vessel controlled by a Japanese fisher and obey prefectural rules.",
+            "authority": "Fisheries Agency of Japan (Foreign Nationals Guide)",
+            "source": "https://www.jfa.maff.go.jp/j/kanri/gaikokujin_yugyo_en.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Salmon in inland rivers",
+            "permit": "Catching salmon in inland waters is generally prohibited unless under a specific authorised exception.",
+            "authority": "Fisheries Agency of Japan (Foreign Nationals Guide)",
+            "source": "https://www.jfa.maff.go.jp/j/kanri/gaikokujin_yugyo_en.html",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "For any river or lake trip, confirm which local fisheries cooperative manages the water and buy its yugyoken ticket before casting.",
+          "On the coast, stick to finfish with rod and line — never harvest shellfish, sea urchins, octopus or seaweed covered by local fishery rights.",
+          "Obey all posted port No-Entry and No-Fishing signs and keep clear of commercial fishing nets.",
+          "For boat trips, book a licensed Japanese charter vessel (especially for boats of 3 gross tons or larger).",
+          "Never target salmon in inland rivers without verifying a specific official exception."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do you need a fishing licence in Japan?",
+          "a": "Japan has no nationwide fishing licence. Open coastal rod-and-line fishing for finfish needs no licence, but most inland rivers and lakes require buying a local fisheries cooperative ticket (yugyoken)."
+        },
+        {
+          "q": "Where do visitors buy a river fishing ticket in Japan?",
+          "a": "Buy the local cooperative's ticket for that exact river or lake through local tackle shops, cooperative offices, convenience-store ticketing machines where offered, or ask the prefecture fisheries section."
+        },
+        {
+          "q": "Can one Japanese river ticket be used on other rivers?",
+          "a": "No. Each local fisheries cooperative issues tickets only for its own designated river or lake waters."
+        },
+        {
+          "q": "Can foreign tourists fish from a boat in Japan?",
+          "a": "Yes, but the Fisheries Agency specifies that foreign visitors fishing from boats of 3 gross tons or more must fish on a Japanese vessel controlled by a Japanese fisher and follow prefectural rules."
+        },
+        {
+          "q": "Can you catch salmon in rivers in Japan?",
+          "a": "Inland river salmon fishing is generally prohibited in Japan except under specific authorised catch programs or exceptions. Check Fisheries Agency and prefectural rules first."
+        }
+      ]
     },
     {
       "id": "jo",
@@ -14807,7 +15496,7 @@
         "url": "https://www.dof.gov.my/en/frequently-asked-questions/licensing-faq/"
       },
       "buyUrl": null,
-      "summary": "The Fisheries Department does not issue a general individual fisherman's licence. Boat and gear licences, charter approvals and local water rules require separate checks.",
+      "summary": "The Department of Fisheries Malaysia does not issue a general individual fisherman's licence — it licenses vessels and gear instead. Sea and shore anglers can register free of charge in the eRekreasi app, while boats carrying recreational anglers require Marine Department approval and inland/state waters require local checks.",
       "whoNeedsOne": [],
       "exemptions": [
         "The department states that it licenses vessels and equipment rather than individual fishermen."
@@ -14839,10 +15528,74 @@
           "url": "https://erekreasi.dof.gov.my/"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-05",
       "checkOfficial": "Confirm state freshwater permits, park restrictions and any visitor registration. The national FAQ does not resolve these.",
-      "contentModified": "2026-11-20",
-      "licenceNeeded": "no"
+      "contentModified": "2026-12-05",
+      "licenceNeeded": "no",
+      "title": "Malaysia Fishing License: eRekreasi & Boat Rules",
+      "h1": "Malaysia fishing licence: eRekreasi registration and boat rules",
+      "description": "Malaysia's Department of Fisheries issues no personal fishing licence. Sea anglers can register free in eRekreasi; boats need Marine Department approval.",
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Recreational sea or shore rod fishing",
+            "permit": "No personal licence issued; anglers may register free of stated charge via the Department of Fisheries eRekreasi portal/app.",
+            "authority": "Department of Fisheries Malaysia (eRekreasi)",
+            "source": "https://www.dof.gov.my/en/services/captured-fisheries/recreation-fisheries-registration-erekreasi/",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Boats carrying recreational anglers (charters)",
+            "permit": "Boats carrying anglers require Marine Department recreational boat/operator approval (separate from commercial fishing gear licences).",
+            "authority": "Department of Fisheries Malaysia (Licensing FAQ)",
+            "source": "https://www.dof.gov.my/en/frequently-asked-questions/licensing-faq/",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Marine parks and protected island reefs",
+            "permit": "Verify marine park no-take boundaries before fishing — lack of a personal licence never opens marine parks to angling.",
+            "authority": "Department of Fisheries Malaysia (eRekreasi Portal)",
+            "source": "https://erekreasi.dof.gov.my/",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "State freshwater rivers, lakes and national parks",
+            "permit": "Inland freshwater rules and national park permits (such as Taman Negara or Sabah/Sarawak waters) are managed separately; check state rules first.",
+            "authority": "Department of Fisheries Malaysia (Licensing FAQ)",
+            "source": "https://www.dof.gov.my/en/frequently-asked-questions/licensing-faq/",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Register free on the Department of Fisheries eRekreasi portal or mobile app if fishing Malaysian sea or shore waters.",
+          "Verify that any charter boat holds Marine Department approval to carry recreational anglers.",
+          "Check marine park boundaries around islands (Tioman, Redang, Perhentian, etc.) where fishing is prohibited.",
+          "For freshwater rivers or national parks, confirm state forestry or park fishing permits before your trip.",
+          "Check local species protection and gear rules with your boat operator before departure."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do I need a fishing licence in Malaysia?",
+          "a": "The Department of Fisheries Malaysia does not issue a general individual angler licence — it licenses vessels and commercial gear rather than individual recreational fishermen."
+        },
+        {
+          "q": "What is Malaysia's eRekreasi registration?",
+          "a": "eRekreasi (erekreasi.dof.gov.my) is the Department of Fisheries Malaysia's free recreational fisheries registration portal and mobile app for sea and shore anglers."
+        },
+        {
+          "q": "Do fishing charter boats in Malaysia need a permit?",
+          "a": "Yes. Boats that carry anglers on recreational fishing trips require Marine Department approval, which is separate from commercial fishing-gear licences."
+        },
+        {
+          "q": "Does no personal licence mean I can fish in Malaysian national or marine parks?",
+          "a": "No. Marine parks and inland national parks enforce their own no-fishing zones or separate state park permits. Confirm park rules before fishing."
+        },
+        {
+          "q": "Are freshwater fishing rules in Malaysia the same in every state?",
+          "a": "No. The national FAQ covers federal fisheries licensing; inland freshwater rules and permits vary by state and park, so check with the local state authority."
+        }
+      ]
     },
     {
       "id": "mv",
@@ -14941,7 +15694,7 @@
         "url": "https://blueconomy.govmu.org/Documents/Fisheries%20Regulations/Fisheries%20Act%202023.pdf"
       },
       "buyUrl": null,
-      "summary": "Sport and recreational anglers do not need the artisanal fisher registration. Boat licensing is separate, and the exemption does not give permission to fish in a protected area.",
+      "summary": "Under Section 120(2) of Mauritius's Fisheries Act 2023, sport and recreational anglers do not need artisanal fisher registration. Boat licensing is separate, foreign vessels require specific licences, and no exemption permits fishing inside marine parks or reserves.",
       "whoNeedsOne": [],
       "exemptions": [
         "Sports and recreational anglers are exempt from fisher registration under section 120(2)."
@@ -14968,10 +15721,74 @@
           "url": "https://blueconomy.govmu.org/Documents/Fisheries%20Regulations/Fisheries%20Act%202023.pdf"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-05",
       "checkOfficial": "Confirm any additional personal authorisation, marine park rules and charter conditions. The verified exemption concerns fisher registration.",
-      "contentModified": "2026-11-20",
-      "licenceNeeded": "no"
+      "contentModified": "2026-12-05",
+      "licenceNeeded": "no",
+      "title": "Mauritius Fishing License: Shore, Boat & Park Rules",
+      "h1": "Mauritius fishing licence: rules for sport anglers and visitors",
+      "description": "Sport anglers in Mauritius are exempt from fisher registration under Section 120(2) of the Fisheries Act 2023. Check vessel licences and marine park bans.",
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Recreational shore or lagoon rod fishing",
+            "permit": "Exempt from fisher registration under Fisheries Act 2023 Section 120(2). Stay outside marine parks and reserves.",
+            "authority": "Ministry responsible for Fisheries (Fisheries Act 2023)",
+            "source": "https://blueconomy.govmu.org/Documents/Fisheries%20Regulations/Fisheries%20Act%202023.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Offshore big-game charter boat",
+            "permit": "No personal angler registration; verify the charter boat holds its required vessel licence under the Fisheries Act.",
+            "authority": "Ministry responsible for Fisheries (Fisheries Act 2023)",
+            "source": "https://blueconomy.govmu.org/Documents/Fisheries%20Regulations/Fisheries%20Act%202023.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Foreign-registered visiting vessel",
+            "permit": "A foreign fishing vessel requires the applicable licence before fishing in Mauritian waters.",
+            "authority": "Ministry responsible for Fisheries (Fisheries Act 2023)",
+            "source": "https://blueconomy.govmu.org/Documents/Fisheries%20Regulations/Fisheries%20Act%202023.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Marine parks and fishing reserves",
+            "permit": "Registration exemption does not authorize fishing inside protected marine parks or reserves; confirm boundaries before casting.",
+            "authority": "Ministry responsible for Fisheries (Fisheries Act 2023)",
+            "source": "https://blueconomy.govmu.org/Documents/Fisheries%20Regulations/Fisheries%20Act%202023.pdf",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Confirm your shore or lagoon spot is outside any Mauritius marine park or fishing reserve.",
+          "When booking offshore marlin or tuna trips, verify the operator runs a licensed vessel.",
+          "Never interfere with registered artisanal fishers' nets or lawful fishing activity.",
+          "If arriving on a foreign vessel, arrange vessel fishing licensing before fishing in Mauritian waters.",
+          "Confirm current species size limits and gear bans with your charter captain or fisheries office."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do tourists need a fishing licence in Mauritius?",
+          "a": "No personal fisher registration is required for sport and recreational anglers under Section 120(2) of the Mauritius Fisheries Act 2023."
+        },
+        {
+          "q": "Do I need a permit for deep-sea fishing charters in Mauritius?",
+          "a": "You do not buy an individual angler licence, but the boat itself must hold the required vessel licence. Confirm vessel licensing with your charter operator."
+        },
+        {
+          "q": "Can I fish anywhere along the beach in Mauritius?",
+          "a": "No. The recreational registration exemption does not allow fishing inside designated marine parks or reserves, and anglers must not interfere with registered fishers."
+        },
+        {
+          "q": "Can a visiting foreign yacht fish in Mauritius without a licence?",
+          "a": "No. Under the Fisheries Act 2023, a foreign fishing vessel needs the applicable licence before conducting fishing activities."
+        },
+        {
+          "q": "Where can I read Mauritius's official fishing law?",
+          "a": "The Ministry responsible for Fisheries publishes the full text of the Fisheries Act 2023 online (blueconomy.govmu.org)."
+        }
+      ]
     },
     {
       "id": "mn",
@@ -15361,7 +16178,7 @@
         "url": "https://mfmr.gov.na/directorate-operations"
       },
       "buyUrl": null,
-      "summary": "Recreational marine anglers need a fishing permit. Freshwater fishing has a separate licence, so confirm which permit covers your river or coast.",
+      "summary": "Recreational sea anglers in Namibia must hold a marine recreational fishing permit issued by the Ministry of Fisheries and Marine Resources (MFMR) and show it to inspectors on request. Inland freshwater fishing requires a separate regional licence, and cutting live red bait from rocks is prohibited.",
       "whoNeedsOne": [
         "People who harvest marine resources for recreation.",
         "People who fish inland waters unless a legal exemption applies."
@@ -15411,9 +16228,73 @@
           "url": "https://www.lac.org.na/laws/2017/6342.pdf"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-05",
       "checkOfficial": "Confirm current foreign-visitor fees, permit duration, closed areas and charter arrangements.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-12-05",
+      "title": "Namibia Fishing Permit: Marine vs Freshwater Rules",
+      "h1": "Namibia fishing permit: marine permits, freshwater licences and rules",
+      "description": "Marine recreational anglers in Namibia need an MFMR fishing permit; freshwater rivers require a separate regional licence. Check offices and red-bait rules.",
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Coastline, surf or boat sea fishing",
+            "permit": "Marine recreational fishing permit required before fishing — obtain in person at an MFMR office and carry it for inspection.",
+            "authority": "MFMR Directorate of Operations",
+            "source": "https://mfmr.gov.na/directorate-operations",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Inland rivers (Kavango, Zambezi, dams)",
+            "permit": "Separate freshwater recreational fishing licence required from the regional authority (marine permits do not cover rivers).",
+            "authority": "Kavango East Regional Council",
+            "source": "https://kavangoeastrc.gov.na/en/fishing-licences",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Bait collection on the coast",
+            "permit": "Do not cut or dislodge red bait from its substrate; collect only washed-up red bait under MFMR rules.",
+            "authority": "MFMR Recreational Harvesting Rules",
+            "source": "https://mfmr.gov.na/documents/411764/424491/Harvesting%2Bfor%2BRecreational%2BPurposes.pdf/7e61b71b-8050-6e35-a74c-d72c1368fd3a",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Permit levies and current visitor fees",
+            "permit": "Recreational marine permits carry statutory Marine Resources Fund levies; confirm current visitor fees and duration at the MFMR office.",
+            "authority": "Namibia Government Gazette 6342",
+            "source": "https://www.lac.org.na/laws/2017/6342.pdf",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Visit a Ministry of Fisheries and Marine Resources office (e.g. Swakopmund, Walvis Bay, Henties Bay or Lüderitz) to get your marine permit before fishing.",
+          "For Zambezi or Kavango freshwater trips, obtain the separate regional inland fishing licence.",
+          "Carry your permit on the beach or boat to present to fisheries inspectors on request.",
+          "Collect only washed-up red bait — never cut live red bait from intertidal rocks.",
+          "Confirm current bag limits, minimum sizes, and closed coastal park sections (such as Skeleton Coast zones) before casting."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do I need a fishing permit to fish from the beach in Namibia?",
+          "a": "Yes. Anyone harvesting marine resources for recreation in Namibia needs a marine recreational fishing permit from the Ministry of Fisheries and Marine Resources (MFMR)."
+        },
+        {
+          "q": "Where do you buy a Namibia fishing permit?",
+          "a": "Marine recreational permits are obtained in person at MFMR offices before fishing. Inland freshwater licences are obtained separately from regional offices."
+        },
+        {
+          "q": "Does a Namibia sea fishing permit cover inland rivers?",
+          "a": "No. Marine and freshwater licences are separate; river trips such as the Kavango or Zambezi require an inland fishing licence."
+        },
+        {
+          "q": "What are Namibia's rules on collecting red bait?",
+          "a": "Under MFMR recreational harvesting rules, anglers may collect only washed-up red bait and may not cut or dislodge attached red bait from rocks."
+        },
+        {
+          "q": "Do I need to carry my Namibia fishing permit while fishing?",
+          "a": "Yes. You must keep your permit with you and show it to a fisheries inspector on request."
+        }
+      ]
     },
     {
       "id": "np",
@@ -16024,12 +16905,12 @@
           "url": "https://lawphil.net/statutes/repacts/ra1966/ra_4850_1966.html"
         }
       ],
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "checkOfficial": "Confirm the local ordinance, foreign-visitor eligibility, protected-area or marine-sanctuary rules, and whether your charter operator holds the permits for the trip.",
-      "contentModified": "2026-12-04",
+      "contentModified": "2026-12-05",
       "title": "Philippines Fishing License: Do Visitors Need One?",
       "h1": "Philippines fishing licence: rules for anglers and visitors",
-      "description": "No national recreational fishing licence is sold in the Philippines. Check RA 10654 rules for leisure fishing, foreign visitors, 15 km municipal waters, MPAs, closed seasons and Laguna de Bay.",
+      "description": "No national recreational fishing licence is sold in the Philippines. Check RA 10654 leisure rules, 15 km municipal waters, MPAs and Laguna de Bay.",
       "tripPlanning": {
         "rows": [
           {
@@ -16658,7 +17539,7 @@
         "url": "https://elaw.klri.re.kr/eng_mobile/subjectViewer.do?hseq=56301&key=09&pCode=140&pName=Camping&type=subject"
       },
       "buyUrl": null,
-      "summary": "The official Act licenses fishing venues and registers fishing-boat businesses. It does not establish a clear general licence route for visiting anglers. Check local fishing restrictions and your operator's requirements before the trip.",
+      "summary": "South Korea's Fishing Management and Promotion Act licenses fishing venues and registers fishing-boat businesses rather than issuing a general personal angling licence. Obey local prohibited fishing zones, pay entry at licensed fishing venues, and show photo ID when boarding a registered fishing boat.",
       "whoNeedsOne": [],
       "exemptions": [],
       "options": [],
@@ -16677,9 +17558,73 @@
           "url": "https://elaw.klri.re.kr/eng_mobile/subjectViewer.do?hseq=56301&key=09&pCode=140&pName=Camping&type=subject"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-05",
       "checkOfficial": "Confirm any personal licence, local-water permit and current restrictions with the local government or registered operator.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-12-05",
+      "title": "South Korea Fishing License: Visitor Rules & Boat Laws",
+      "h1": "South Korea fishing licence: do visitors need one?",
+      "description": "South Korea has no general personal fishing licence. Pay-pond venues and charter boats are licensed under the Fishing Management and Promotion Act.",
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Shore or harbor sea fishing",
+            "permit": "No general personal licence under the national Act; strictly obey municipal 'prohibited fishing area' signs and port bans.",
+            "authority": "Korea Legislation Research Institute (Fishing Management and Promotion Act)",
+            "source": "https://elaw.klri.re.kr/eng_mobile/subjectViewer.do?hseq=56301&key=09&pCode=140&pName=Camping&type=subject",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Registered sea fishing charter boat",
+            "permit": "No individual licence, but use a registered fishing-boat business, provide passenger ID for the manifest, and follow life-jacket rules.",
+            "authority": "Korea Legislation Research Institute (Fishing Management and Promotion Act)",
+            "source": "https://elaw.klri.re.kr/eng_mobile/subjectViewer.do?hseq=56301&key=09&pCode=140&pName=Camping&type=subject",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Managed freshwater ponds or reservoirs",
+            "permit": "Licensed fishing venues charge a venue entry fee directly; confirm site rules and catch rules on arrival.",
+            "authority": "Korea Legislation Research Institute (Fishing Management and Promotion Act)",
+            "source": "https://elaw.klri.re.kr/eng_mobile/subjectViewer.do?hseq=56301&key=09&pCode=140&pName=Camping&type=subject",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Children under 14 on a fishing boat",
+            "permit": "Children under age 14 must be accompanied by a guardian when boarding a fishing vessel.",
+            "authority": "Korea Legislation Research Institute (Fishing Management and Promotion Act)",
+            "source": "https://elaw.klri.re.kr/eng_mobile/subjectViewer.do?hseq=56301&key=09&pCode=140&pName=Camping&type=subject",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Check local municipal signs before casting — fishing in a designated prohibited area carries statutory penalties.",
+          "Carry your passport or government ID when boarding a registered fishing boat for the passenger manifest.",
+          "Confirm the fishing-boat operator is registered and follow all onboard life-jacket instructions.",
+          "Ensure any child under 14 on a fishing boat has an adult guardian on board.",
+          "Ask local authorities or your venue operator about seasonal closed species and minimum size rules."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do I need a fishing licence in South Korea?",
+          "a": "South Korea does not issue a general personal recreational fishing licence. Instead, the Fishing Management and Promotion Act regulates licensed fishing venues, registered charter-boat businesses, and prohibited fishing areas."
+        },
+        {
+          "q": "What do foreigners need to go on a fishing boat in South Korea?",
+          "a": "Book a registered fishing-boat business, bring official photo ID (such as a passport) for the boat passenger manifest, and follow the captain's life-jacket rules."
+        },
+        {
+          "q": "Can children go on fishing boats in South Korea?",
+          "a": "Yes, but under the Fishing Management and Promotion Act a child under 14 must be accompanied by a guardian on board."
+        },
+        {
+          "q": "Where is fishing banned in South Korea?",
+          "a": "Local and national authorities designate prohibited fishing areas (such as certain reservoirs, water-source protection zones, and restricted breakwaters). Always verify posted local signs before casting."
+        },
+        {
+          "q": "Do I pay a fee at freshwater fishing venues in South Korea?",
+          "a": "Yes. Commercial fishing ponds and managed reservoirs operate as licensed venues and collect an entry fee on site rather than using a national angler card."
+        }
+      ]
     },
     {
       "id": "lk",
@@ -16894,7 +17839,7 @@
         "url": "https://trade.tanzania.go.tz/media/Fisheries-Act-No.-22-of-2003.pdf"
       },
       "buyUrl": null,
-      "summary": "Mainland law exempts rod-and-line or handline fishing from a beach without a fishing vessel. This exemption excludes declared trout streams and spawning grounds. Boat trips, conserved areas and Zanzibar need separate checks.",
+      "summary": "Under Section 22 of Tanzania's Fisheries Act, rod-and-line or handline fishing from a mainland beach without a fishing vessel is exempt from licensing — except in declared trout streams and spawning grounds. Boat trips, conserved areas, Tanzania National Parks (age 12+, ranger on board), and Zanzibar require separate permits and fees.",
       "whoNeedsOne": [
         "Boat fishing falls outside the beach rod-and-line exemption.",
         "Fishing in a conserved area needs a licence or other lawful authority."
@@ -16933,9 +17878,73 @@
           "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1568735609-Guidelines%20for%20Sports%20fishing.pdf"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-05",
       "checkOfficial": "Confirm current boat-fishing permits, fees and Zanzibar rules for the exact trip.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-12-05",
+      "title": "Tanzania Fishing License: Beach, Boat & Park Rules",
+      "h1": "Tanzania fishing licence: mainland beach exemption, boat and park rules",
+      "description": "Mainland Tanzania exempts beach rod fishing without a boat (outside trout streams and reserves). Boat fishing, national parks and Zanzibar need permits.",
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Mainland beach rod-and-line or handline (no boat)",
+            "permit": "Exempt from licensing under Fisheries Act Section 22 — except inside declared trout streams, spawning grounds, or conserved areas.",
+            "authority": "Ministry of Livestock and Fisheries (Fisheries Act No. 22 of 2003, s. 22)",
+            "source": "https://trade.tanzania.go.tz/media/Fisheries-Act-No.-22-of-2003.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Offshore or inshore fishing from a boat",
+            "permit": "Falls outside the beach exemption — vessel/fishing authorisation required; confirm charter compliance before boarding.",
+            "authority": "UNODC (Tanzania Fisheries Act s. 22 text)",
+            "source": "https://sherloc.unodc.org/cld/en/legislation/tza/fisheries_act_2003/part_v/sections_22_23_/sections_22_23.html?lng=en&tmpl=sherloc",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Sport fishing inside Tanzania National Parks (TANAPA)",
+            "permit": "Pay the TANAPA sport-fishing fee at the park or via government e-payment; anglers must be aged 12+ and carry a park ranger on board.",
+            "authority": "Tanzania National Parks (TANAPA Guidelines)",
+            "source": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1568735609-Guidelines%20for%20Sports%20fishing.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Declared trout streams, conserved areas, and Zanzibar",
+            "permit": "Beach exemption does not apply in declared trout streams, spawning grounds, or conserved areas; Zanzibar enforces separate fisheries permits.",
+            "authority": "Ministry of Livestock and Fisheries (Fisheries Act s. 22)",
+            "source": "https://trade.tanzania.go.tz/media/Fisheries-Act-No.-22-of-2003.pdf",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Confirm whether your trip is on the Tanzania mainland or Zanzibar (Zanzibar has separate authorities and permits).",
+          "For mainland beach casting, confirm you are outside declared trout streams, spawning grounds, and marine reserves.",
+          "For any boat or charter trip, verify vessel and fishing permits — charters are not covered by the beach exemption.",
+          "For national park waters, pay the TANAPA sport-fishing fee, verify anglers are 12+, and arrange the required onboard ranger.",
+          "Check current fee schedules and catch-and-release rules with the park or fisheries office before departure."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do I need a fishing licence to fish from the beach in Tanzania?",
+          "a": "On mainland Tanzania, rod-and-line or handline fishing from a beach without a vessel is exempt under Section 22 of the Fisheries Act, except in declared trout streams, spawning grounds, or conserved areas."
+        },
+        {
+          "q": "Does the Tanzania beach exemption cover boat fishing or charters?",
+          "a": "No. Fishing from a vessel falls outside the beach exemption, so boat trips and charters require separate licensing checks."
+        },
+        {
+          "q": "What are the rules for sport fishing in Tanzania National Parks?",
+          "a": "Where TANAPA permits sport fishing, each angler pays the park sport-fishing fee, anglers must be at least 12 years old, and a park ranger is required on board."
+        },
+        {
+          "q": "Are Zanzibar fishing rules the same as mainland Tanzania?",
+          "a": "No. Zanzibar manages its own marine fisheries rules and permits separately from mainland Tanzania."
+        },
+        {
+          "q": "Can I fish declared trout streams in Tanzania without a licence?",
+          "a": "No. Declared trout streams and spawning grounds are explicitly excluded from the Section 22 beach exemption."
+        }
+      ]
     },
     {
       "id": "th",
@@ -16947,7 +17956,7 @@
         "url": "https://iotc.org/sites/default/files/documents/2024/11/IOTC-2024-SC27-NR28E_Thailand.pdf"
       },
       "buyUrl": null,
-      "summary": "Thailand's official marine fisheries report states that recreational fishing is not regulated under its fisheries legislation. It therefore identifies no general marine recreational licence. Protected waters can still prohibit fishing, and freshwater access needs a separate check.",
+      "summary": "Thailand's official 2024 national report to the Indian Ocean Tuna Commission states that recreational fishing is not regulated under its fisheries legislation, so no general marine recreational licence exists. However, fishing is strictly barred inside fisheries sanctuaries and marine national parks, and inland lakes or ponds require owner or local permission.",
       "whoNeedsOne": [],
       "exemptions": [
         "The official marine fisheries report identifies no general recreational licensing scheme."
@@ -16971,10 +17980,74 @@
           "url": "https://www.fisheries.go.th/law/images/PR2558/6-royalfisheries.pdf"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-05",
       "checkOfficial": "Confirm current local rules, freshwater permission and any park authorisation. A park entrance ticket does not establish fishing permission.",
-      "contentModified": "2026-11-20",
-      "licenceNeeded": "no"
+      "contentModified": "2026-12-05",
+      "licenceNeeded": "no",
+      "title": "Thailand Fishing License: Sea, Park & Freshwater Rules",
+      "h1": "Thailand fishing licence: do visitors need one?",
+      "description": "Thailand issues no general marine recreational fishing licence (2024 IOTC report). Avoid marine national parks and sanctuaries; check inland water rules.",
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Open sea shore or charter fishing",
+            "permit": "No general marine recreational licence is issued or sold under Thailand's national fisheries report.",
+            "authority": "Department of Fisheries (IOTC 2024 National Report)",
+            "source": "https://iotc.org/sites/default/files/documents/2024/11/IOTC-2024-SC27-NR28E_Thailand.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Marine national parks and fisheries sanctuaries",
+            "permit": "No fishing without specific legal authorisation; a national park entry ticket does NOT grant permission to fish.",
+            "authority": "Department of Fisheries (Royal Ordinance on Fisheries)",
+            "source": "https://www.fisheries.go.th/law/images/PR2558/6-royalfisheries.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Private fishing parks and stocked lakes",
+            "permit": "No government licence; pay the park's daily ticket directly and follow venue barbless/catch-and-release rules.",
+            "authority": "Department of Fisheries (IOTC 2024 National Report)",
+            "source": "https://iotc.org/sites/default/files/documents/2024/11/IOTC-2024-SC27-NR28E_Thailand.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Public inland reservoirs or rivers",
+            "permit": "The marine no-licence statement does not grant unrestricted inland access; confirm sanctuary boundaries and local rules before fishing.",
+            "authority": "Department of Fisheries (Royal Ordinance on Fisheries)",
+            "source": "https://www.fisheries.go.th/law/images/PR2558/6-royalfisheries.pdf",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Verify your coastal beach, pier, or boat route stays outside marine national parks and fisheries sanctuaries.",
+          "Never assume a national park entrance ticket allows fishing — park fishing bans apply strictly.",
+          "On sea charters, ask your captain to confirm protected-area boundaries and coral-reef rules.",
+          "At freshwater reservoirs or temple waters, confirm local sanctuary rules before casting.",
+          "At commercial fishing parks, follow the venue's barbless hook, tackle, and fish-handling rules."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do tourists need a fishing licence in Thailand?",
+          "a": "No general marine recreational fishing licence is issued or sold in Thailand, according to Thailand's 2024 national report to the Indian Ocean Tuna Commission."
+        },
+        {
+          "q": "Can I fish in Thailand's marine national parks?",
+          "a": "No. Do not fish inside fisheries sanctuaries or marine national parks without specific legal authorisation. Paying a park entrance ticket does not give you permission to fish."
+        },
+        {
+          "q": "Do I need a licence to fish at freshwater fishing parks in Thailand?",
+          "a": "No government angler licence is required for commercial fishing parks; you pay the venue's access fee and follow its rules."
+        },
+        {
+          "q": "Are public rivers and reservoirs in Thailand open to fishing?",
+          "a": "Always check locally. Fisheries sanctuaries (including temple sanctuaries and conservation zones) prohibit fishing under the Royal Ordinance on Fisheries."
+        },
+        {
+          "q": "Where do Thailand's official fisheries rules come from?",
+          "a": "Thailand's Department of Fisheries administers the Royal Ordinance on Fisheries and publishes national marine fishery status reports via the Indian Ocean Tuna Commission."
+        }
+      ]
     },
     {
       "id": "to",
@@ -17037,7 +18110,7 @@
         "url": "https://lake.jort.tn/journal-officiel/fr/2025/048.pdf"
       },
       "buyUrl": null,
-      "summary": "Sea fishing with a rod from shore does not require the recreational authorisation. Boat fishing does; the permit belongs to the boat owner and allows accompanying anglers within the boat's capacity.",
+      "summary": "Sea fishing on foot from shore with a rod requires no recreational authorisation in Tunisia. Fishing from a pleasure boat requires the boat owner's authorisation (covering guests up to vessel capacity), with a limit of 1 active rod, 3 rods carried per angler, and 5 kg daily catch.",
       "whoNeedsOne": [
         "Owners of recreational fishing boats.",
         "Recreational spearfishers under separate conditions."
@@ -17069,9 +18142,80 @@
           "url": "https://lake.jort.tn/journal-officiel/fr/2025/048.pdf"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-05",
       "checkOfficial": "Confirm the application office, fees and inland-water permits.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-12-05",
+      "title": "Tunisia Fishing License: Shore vs Boat Rules & Limits",
+      "h1": "Tunisia fishing licence: shore exemption, boat permits and catch limits",
+      "description": "Shore rod fishing in Tunisia needs no recreational permit. Boat fishing requires the boat owner's authorisation, 1 active rod, and a 5 kg daily catch limit.",
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Shore sea fishing on foot with a rod",
+            "permit": "Exempt — no recreational fishing authorisation required under Tunisia's 2025 maritime decree.",
+            "authority": "Ministry of Agriculture, Water Resources and Maritime Fisheries (JORT 2025/048)",
+            "source": "https://lake.jort.tn/journal-officiel/fr/2025/048.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Fishing from a pleasure boat or charter",
+            "permit": "Boat authorisation required — held by the boat owner, covering accompanying anglers up to approved boat capacity.",
+            "authority": "Ministry of Agriculture, Water Resources and Maritime Fisheries (JORT 2025/048)",
+            "source": "https://lake.jort.tn/journal-officiel/fr/2025/048.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Rods and daily catch limits on a boat",
+            "permit": "Max 1 rod in use at a time, max 3 rods carried per angler, and 5 kg daily catch limit (or 1 single fish over 5 kg). Sale of catch is prohibited.",
+            "authority": "Ministry of Agriculture, Water Resources and Maritime Fisheries (JORT 2025/048)",
+            "source": "https://lake.jort.tn/journal-officiel/fr/2025/048.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Recreational spearfishing",
+            "permit": "Not covered by the shore-rod exemption; separate spearfishing authorisation and conditions apply.",
+            "authority": "Ministry of Agriculture, Water Resources and Maritime Fisheries (JORT 2025/048)",
+            "source": "https://lake.jort.tn/journal-officiel/fr/2025/048.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Inland freshwater dams or reservoirs",
+            "permit": "The maritime decree covers sea fishing; confirm inland-water permission and local access with the regional fisheries office.",
+            "authority": "Ministry of Agriculture, Water Resources and Maritime Fisheries (JORT 2025/048)",
+            "source": "https://lake.jort.tn/journal-officiel/fr/2025/048.pdf",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Fishing from the beach or rocks with a rod: confirm no local port or marine reserve ban applies to your spot.",
+          "Booking a boat trip: verify the boat owner holds a valid recreational boat fishing authorisation.",
+          "Pack no more than 3 rods per angler on board and fish only 1 rod at a time.",
+          "Keep daily retention within 5 kg per angler (or one single fish heavier than 5 kg) and never sell catch.",
+          "For spearfishing or inland reservoirs, confirm separate permits with the fisheries administration before fishing."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do tourists need a fishing licence to fish from shore in Tunisia?",
+          "a": "No. Sea fishing with a rod on foot from the shore does not require the recreational fishing authorisation under Tunisia's official maritime fishing rules (JORT 2025/048)."
+        },
+        {
+          "q": "Do I need a permit to fish from a boat in Tunisia?",
+          "a": "Yes, the pleasure boat must hold a recreational boat fishing authorisation. The boat owner holds the authorisation, which covers accompanying anglers within the vessel's approved capacity."
+        },
+        {
+          "q": "What is the recreational bag and rod limit in Tunisia?",
+          "a": "On a recreational boat, anglers may use 1 rod at a time, carry up to 3 rods per angler, and keep up to 5 kg of fish per day (or one single fish over 5 kg). Selling recreational catch is prohibited."
+        },
+        {
+          "q": "Does the shore exemption cover spearfishing?",
+          "a": "No. Recreational spearfishing is excluded from the shore-rod exemption and requires separate authorisation and compliance."
+        },
+        {
+          "q": "Can I buy a Tunisia fishing licence online?",
+          "a": "No general online angler licence is sold because shore rod anglers are exempt and boat authorisations are issued to the vessel owner."
+        }
+      ]
     },
     {
       "id": "ug",

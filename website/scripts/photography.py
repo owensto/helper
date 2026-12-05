@@ -48,10 +48,14 @@ def trip_photo(trip, sizes='100vw', eager=False, card=False):
 
 def trip_metadata(trip):
     slug = trip.get('id')
-    if slug not in TRIP_IMAGES:
+    if slug in TRIP_IMAGES:
+        return {'ogImage': f'/media/trips/{slug}-1200.webp', 'ogImageAlt': TRIP_IMAGES[slug]['alt'],
+                'photoPreload': f'<link rel="preload" as="image" type="image/avif" imagesrcset="{trip_srcset(slug, "avif")}" imagesizes="100vw" fetchpriority="high">'}
+    if not slug:
         return {}
-    return {'ogImage': f'/media/trips/{slug}-1200.webp', 'ogImageAlt': TRIP_IMAGES[slug]['alt'],
-            'photoPreload': f'<link rel="preload" as="image" type="image/avif" imagesrcset="{trip_srcset(slug, "avif")}" imagesizes="100vw" fetchpriority="high">'}
+    key = ALIASES.get(water_photo(trip), water_photo(trip))
+    avif = ', '.join('/media/scenes/' + Path(x['file']).name + f' {x["width"]}w' for x in MANIFEST if x['slot'] == key and x['kind'] == 'web' and x['file'].endswith('.avif'))
+    return {'photoPreload': f'<link rel="preload" as="image" type="image/avif" imagesrcset="{avif}" imagesizes="100vw" fetchpriority="high">'} if avif else {}
 
 
 def preview_photo(path, sizes="100vw", eager=False, fallback="inshore"):
