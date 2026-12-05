@@ -286,6 +286,18 @@ def jurisdiction_page(r, trips, near=()):
         cmp_link = f' <a class="link" href="{HUB}non-resident-prices/">Compare trip prices for all 50 states</a>.' if r.get('country') == 'United States' and r['id'] != 'us-federal' else ''
         body += step(n, 'Which licence can you buy?', option_cards(r) + f'<p class="lic-note">Prices from the official source, checked {checked}.{cmp_link}</p>')
         n += 1
+    for ft in r.get('feeTables') or []:
+        cols = ft['columns']
+        t = (f'<p>{E(ft["intro"])}</p>' if ft.get('intro') else '') + '<style>.lic-fees{overflow-x:auto}.lic-fees table{width:100%;min-width:640px;border-collapse:collapse}.lic-fees th,.lic-fees td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}.lic-fees thead th{font-size:13px}</style>'
+        t += f'<div class="guide-table lic-fees" role="region" tabindex="0" aria-label="{E(ft["title"])}"><table><thead><tr>' + ''.join(f'<th scope="col">{E(c)}</th>' for c in cols) + '</tr></thead><tbody>'
+        for row in ft['rows']:
+            t += f'<tr><th scope="row">{E(row[0])}</th>' + ''.join(f'<td>{E(c)}</td>' for c in row[1:]) + '</tr>'
+        t += '</tbody></table></div>'
+        if ft.get('note'):
+            t += f'<p>{E(ft["note"])}</p>'
+        t += '<p class="lic-note">Source: ' + '; '.join(link(x['url'], x['title']) for x in ft['sources']) + f'. Checked {nice_date(ft["checked"])}.</p>'
+        body += step(n, ft['title'], t)
+        n += 1
     if r.get('extras'):
         rows = ''.join(
             f'<li><b>{E(x["name"])}</b><i>{E(price_text(x))}</i>' + (f'<span>{E(x["when"])}</span>' if x.get('when') else '') + '</li>' for x in r['extras'])
