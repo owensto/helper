@@ -2260,6 +2260,16 @@
       "checked": "2026-12-04",
       "status": "text-inspected",
       "scopeNote": "June 2, 2026: fall Chinook forecast 636,500 adults; coho forecast 358,700 adults; mark-selective Chinook rules in part of the Buoy 10 fishery."
+    },
+    "d04-wdfw-fees": {
+      "url": "https://wdfw.wa.gov/licenses/fishing/types-fees",
+      "publisher": "WDFW",
+      "title": "Washington fishing license types and fees (effective January 1, 2026)",
+      "shortTitle": "WDFW fishing license types and fees",
+      "group": "Government/agency",
+      "checked": "2026-12-04",
+      "status": "text-inspected",
+      "scopeNote": "2026 Washington Columbia River salmon and steelhead endorsement fees: $8.75 adult resident/nonresident, $7.10 youth/senior."
     }
   },
   "trips": {
@@ -11721,7 +11731,9 @@
           "sources": [
             "d04-odfw-preseason",
             "d04-odfw-release",
-            "d17-wdfw-season"
+            "d17-wdfw-season",
+            "d17-hooks",
+            "d04-wdfw-fees"
           ],
           "table": {
             "heads": [
@@ -11764,6 +11776,16 @@
                 "All fall season",
                 "Release wild coho. Release all steelhead August 1–October 31",
                 "—"
+              ],
+              [
+                "Adult Chinook minimum size (permanent rule)",
+                "Longer than 24 inches (Chinook 15–24 inches are jacks; jack retention is closed Buoy 10 to Tongue Point/Rocky Point August 1–September 30)",
+                "Applies on open Chinook dates (ODFW 2026 regs, checked 2026-12-04)"
+              ],
+              [
+                "Columbia River endorsement (all fall season)",
+                "Oregon Columbia River Basin Endorsement ($9.75 annual with licence, $1/day daily; required for all ages) or Washington Columbia River salmon and steelhead endorsement ($8.75 adult, $7.10 youth/senior)",
+                "Required in addition to state licence and harvest tag (ODFW / WDFW, checked 2026-12-04)"
               ]
             ]
           }
