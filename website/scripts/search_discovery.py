@@ -162,14 +162,14 @@ def recovery_links(pages):
         ('/fishing-licenses/at-austria/', 'Austria fishing licence', 'provincial guest cards and water-right permits'),
         ('/fishing-licenses/th/', 'Thailand fishing licence', 'sea rules, marine park bans and inland access checks'),
         ('/fishing-licenses/tz/', 'Tanzania fishing licence', 'mainland beach exemption, boat permits and park rules'),
-        ('/fishing-licenses/my/', 'Malaysia fishing licence', 'free eRekreasi registration and Marine Department boat rules'),
+        ('/fishing-licenses/my/', 'Malaysia fishing licence', 'eRekreasi registration and Marine Department boat rules'),
     ]
     home_trips = [
         ('/tools/fishing-calendar/', 'Fishing calendar 2026–2027', 'NASA new and full moon dates with NOAA spring and neap tides'),
         ('/trip-types/buoy-10-salmon/', 'Buoy 10 salmon fishing', 'season plan by date, size limits and endorsements'),
         ('/trips/eglinton-river/', 'Eglinton River, New Zealand', 'Nov–May trout season, 2-fish limit and bank/wading rules'),
-        ('/north-america/united-states/south-dakota/waubay-lake-ice-fishing/', 'Waubay Lake ice fishing', 'South Dakota species limits, 4-line rules and refuge checks'),
-        ('/trips/g-bhutan-manas-river-lodge/', 'Manas River, Bhutan', 'mahseer permits, certified guide rules and barbless fly setup'),
+        ('/north-america/united-states/south-dakota/waubay-lake-ice-fishing/', 'Waubay Lake ice fishing', 'South Dakota species limits, 4-line rule and refuge checks'),
+        ('/trips/g-bhutan-manas-river-lodge/', 'Manas River, Bhutan', 'mahseer permits, guide rule and barbless fly setup'),
     ]
     def _home_list(rows):
         out = []

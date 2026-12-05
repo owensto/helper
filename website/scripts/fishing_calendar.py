@@ -88,6 +88,6 @@ def install(pages, root, add):
 <script type="application/ld+json">''' + json.dumps({'@context': 'https://schema.org', '@graph': [
         {'@type': 'Article', 'headline': 'Fishing calendar 2026 and 2027: moon phases and tide strength', 'mainEntityOfPage': 'https://castward.app' + PATH, 'dateModified': REVIEWED, 'author': {'@type': 'Organization', 'name': 'Castward', 'url': 'https://castward.app/about/'}, 'citation': [data['source'], NOAA_SPRING, NOAA_MOON, NOAA_LAKES]},
         {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}]}).replace('</', '<\\/') + '''</script></section></div>'''
-    add(PATH, 'Fishing Calendar 2026–2027: Lunar Moon Phases & Tides', '2026–2027 lunar fishing calendar with exact NASA new and full moon dates, NOAA spring and neap tide cycles, and sunrise times in your time zone.', body, 'tool')
+    add(PATH, 'Fishing Calendar 2026–2027: Lunar Moon Phases & Tides', '2026–2027 lunar fishing calendar with NASA new and full moon dates, NOAA spring and neap tide cycles, and sunrise and sunset times for a place you add.', body, 'tool')
     pages[PATH]['atlasAssets'] = '<link rel="stylesheet" href="/assets/field-reference.css"><link rel="stylesheet" href="' + asset(root, 'tide-stations.css') + '"><link rel="stylesheet" href="' + asset(root, 'fishing-calendar.css') + '"><script src="' + asset(root, 'fishing-calendar.js') + '" defer></script>'
     pages[PATH]['modified'] = REVIEWED

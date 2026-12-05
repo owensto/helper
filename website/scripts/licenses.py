@@ -267,7 +267,7 @@ def jurisdiction_page(r, trips, near=()):
         body += f'<p class="small">Updated {nice_date(r["contentModified"])} · By <a href="/about/">Castward</a></p>'
         body += '<section class="lic-step lic-plan"><h2>Which permit fits your trip?</h2><div class="guide-table lic-table" role="region" tabindex="0" aria-label="Choose a fishing permit"><table><thead><tr><th scope="col">Your trip</th><th scope="col">Permit and limit</th><th scope="col">Official source</th></tr></thead><tbody>'
         for row in plan['rows']:
-            body += f'<tr><th scope="row">{E(row["trip"])}</th><td>{E(row["permit"])}</td><td>{link(row["source"], row["authority"])}<br><small>Checked {nice_date(row["checked"])}</small></td></tr>'
+            body += f'<tr><th scope="row">{E(row["trip"])}</th><td>{E(row["permit"])}</td><td>{link(row["source"], row["authority"]) if row.get("source") else E(row["authority"])}<br><small>Checked {nice_date(row["checked"])}</small></td></tr>'
         body += '</tbody></table></div></section><section class="lic-step"><h2>What should you check before you leave?</h2><ul class="lic-checklist">'
         for item in plan['checklist']:
             body += f'<li><label><input type="checkbox"><span>{E(item)}</span></label></li>'
