@@ -305,7 +305,7 @@
           "url": "https://www2.gov.bc.ca/gov/content/sports-culture/recreation/fishing-hunting/fishing/recreational-freshwater-fishing-licence/conservation-surcharges"
         }
       ],
-      "checked": "2026-11-24",
+      "checked": "2026-12-05",
       "checkOfficial": "Listed freshwater fees and tidal fees exclude applicable taxes. Confirm water-specific restrictions before purchase.",
       "contentModified": "2026-12-05",
       "faq": [
@@ -463,14 +463,14 @@
             [
               "Shuswap Lake rainbow trout stamp",
               "Freshwater",
-              "See the provincial stamp page for the rule",
+              "When you keep a rainbow trout over 50 cm from Shuswap Lake (including Little Shuswap, Mara Lake and the South Thompson between them). Record retention immediately; not needed if you release all over 50 cm",
               "$11.43",
               "$22.86"
             ],
             [
               "Shuswap Lake char stamp",
               "Freshwater",
-              "See the provincial stamp page for the rule",
+              "When you keep a char over 60 cm from Shuswap Lake. Record retention immediately; not needed if you release all over 60 cm",
               "$11.43",
               "$22.86"
             ],
@@ -8493,16 +8493,22 @@
       "country": "United States",
       "region": "Louisiana",
       "authority": {
-        "name": "Louisiana Department of Wildlife and Fisheries",
+        "name": "Louisiana Department of Wildlife and Fisheries (LDWF)",
         "url": "https://www.wlf.louisiana.gov/page/recreational-fishing-licenses-and-permits"
       },
       "buyUrl": "https://louisianaoutdoors.com/licenses-and-permits",
-      "summary": "Anglers aged 18 or older need fishing coverage. Saltwater anglers generally need both Basic Fishing and Saltwater licences; a guide's licence alone is not the client licence.",
+      "summary": "Anyone 18 or older needs a Louisiana Basic Fishing License ($17 annual for residents; $30 for 5 days or $68 annual for non-residents). Fishing saltwater south of the designated saltwater line requires adding a Saltwater License ($15 resident annual; $30 non-resident 5-day or $60 annual, bringing combined totals to $32 resident annual, $60 visitor 5-day, or $128 visitor annual), unless you buy a 3-day Charter Passenger permit ($20 saltwater or $10 freshwater).",
       "whoNeedsOne": [
-        "Anglers aged 18 or older who take or possess fish."
+        "Residents and non-residents aged 18 or older fishing recreationally in Louisiana waters need a Basic Fishing License.",
+        "Anglers aged 18 or older fishing south of Louisiana’s designated saltwater line also need a Saltwater License (unless targeting and possessing freshwater fish only).",
+        "Private recreational anglers aged 18 or older landing offshore species (such as red snapper, grouper, amberjack, cobia, wahoo, mahi-mahi, tunas, or billfish) also need the free Recreational Offshore Landing Permit (ROLP).",
+        "Anglers aged 18 or older bowfishing in saltwater need the free Recreational Saltwater Bowfishing Permit (required since January 1, 2024)."
       ],
       "exemptions": [
-        "Children aged 17 or younger."
+        "Youth under age 18 (age 17 and younger), both resident and non-resident, do not need Basic Fishing, Saltwater, or ROLP permits.",
+        "Louisiana residents born before June 1, 1940 (with 6 months residency) qualify for a free Senior License (must carry a copy while fishing).",
+        "Charter passengers aboard a vessel with a licensed guide are covered by the captain’s Charter ROLP and Charter Bowfishing Permit, and can use a 3-day Charter Passenger permit ($20 saltwater / $10 freshwater) in place of Basic and Saltwater licenses.",
+        "Louisiana and Texas residents fishing shared border waters (Caddo Lake, Toledo Bend Reservoir, Sabine River, Sabine Lake, and Sabine Pass) may use their home-state resident license; Texas residents aged 65+ with a valid Special Texas Resident senior license may fish all Louisiana public waters."
       ],
       "options": [
         {
@@ -8518,7 +8524,7 @@
         {
           "name": "Non-resident Basic Fishing annual",
           "who": "non-resident",
-          "duration": "1 year",
+          "duration": "365 days",
           "price": 68,
           "currency": "USD",
           "water": "freshwater",
@@ -8528,7 +8534,7 @@
         {
           "name": "Charter Passenger Freshwater",
           "who": "any",
-          "duration": "3 days on a qualifying guided trip",
+          "duration": "3 days on a guided trip",
           "price": 10,
           "currency": "USD",
           "water": "freshwater"
@@ -8536,7 +8542,7 @@
         {
           "name": "Charter Passenger Saltwater",
           "who": "any",
-          "duration": "3 days on a qualifying charter vessel",
+          "duration": "3 days on a charter vessel",
           "price": 20,
           "currency": "USD",
           "water": "saltwater"
@@ -8544,56 +8550,299 @@
       ],
       "extras": [
         {
-          "name": "Non-resident Saltwater 5-day licence",
-          "when": "Added to Basic Fishing for saltwater fishing outside an applicable charter-passenger arrangement.",
+          "name": "Non-resident Saltwater 5-day / annual license",
+          "when": "Required on top of Basic Fishing when fishing saltwater south of the saltwater line outside a charter passenger permit.",
           "price": 30,
           "currency": "USD"
         },
         {
-          "name": "Recreational Offshore Landing Permit",
-          "when": "Required for private anglers aged 18 or older who possess listed offshore species.",
+          "name": "Recreational Offshore Landing Permit (ROLP)",
+          "when": "Required for private recreational anglers 18+ landing tunas, billfish, swordfish, amberjacks, groupers, snappers, hinds, cobia, wahoo, or dolphinfish.",
           "price": 0,
+          "currency": "USD"
+        },
+        {
+          "name": "Recreational Saltwater Bowfishing Permit",
+          "when": "Required since Jan 1, 2024 for private anglers 18+ taking saltwater fish with bowfishing gear.",
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "name": "Federal NOAA HMS Angling Permit (vessel)",
+          "when": "Required for private vessels fishing Atlantic tunas, sharks, swordfish, marlin, sailfish, or spearfish (24-hour NOAA reporting applies).",
+          "price": 20,
           "currency": "USD"
         }
       ],
-      "saltwater": "The Saltwater licence is normally an addition to Basic Fishing, not a replacement.",
-      "guidedTrips": "Clients need applicable standard licences or a charter-passenger licence. A captain's charter ROLP covers paid clients for that permit.",
+      "saltwater": "Louisiana divides fresh and saltwater along a statutory saltwater line across south Louisiana. Fishing south of that line requires both Basic Fishing and a Saltwater License ($15 resident annual, $30 visitor 5-day, $60 visitor annual) unless you target and possess freshwater fish only, or hold a 3-day Charter Passenger Saltwater permit ($20). Private offshore anglers landing reef fish or pelagics also need the free ROLP.",
+      "guidedTrips": "Anglers fishing with a licensed Louisiana charter guide can buy the 3-day Charter Passenger Saltwater permit ($20) or 3-day Charter Passenger Freshwater permit ($10) instead of Basic and Saltwater licenses. Paying charter clients are also covered under the captain’s Charter ROLP and Charter Bowfishing Permit.",
       "keyRules": [
-        "The saltwater charter-passenger licence requires a licensed guide aboard.",
-        "Listed offshore species need ROLP coverage before possession in Louisiana waters."
+        "You cannot buy a Saltwater License alone: a Basic Fishing License is always required first (except with a 3-day Charter Passenger permit).",
+        "Youth under age 18 (17 and younger) fish free in Louisiana without Basic, Saltwater, or ROLP permits.",
+        "Bona fide Louisiana residency requires 6 consecutive months of domicile plus a Louisiana driver’s license or ID valid for at least 6 months.",
+        "Annual licenses run 365 days from purchase; duplicates cost $2 (free online reprint; no duplicates for temporary licenses).",
+        "Online purchases email a PDF and temporary authorization number you can carry on your phone; Louisiana residents can also display licenses in LA Wallet."
       ],
-      "howToBuy": "Use the LDWF online licence service or an authorised licence vendor.",
+      "howToBuy": "Buy online at louisianaoutdoors.com, at LDWF Headquarters (2000 Quail Drive, Baton Rouge), or at licensed Louisiana retailers. Military, student, disability, Native, and lifetime licenses have separate verification steps through LDWF.",
       "sources": [
         {
-          "title": "Recreational licences",
+          "title": "LDWF: Recreational Fishing Licenses and Permits",
           "url": "https://www.wlf.louisiana.gov/page/recreational-fishing-licenses-and-permits"
         },
         {
-          "title": "LDWF fishing guide",
-          "url": "https://www.wlf.louisiana.gov/assets/Resources/Publications/Regulations/25LAFW.pdf"
+          "title": "LDWF: Special Licenses and Permits (Native, Senior, Military, Student, Lifetime)",
+          "url": "https://www.wlf.louisiana.gov/page/special-licenses-and-permits"
         },
         {
-          "title": "LDWF licence help",
-          "url": "https://support.louisianaoutdoors.com/hc/en-us/articles/40924740287252-Licenses-and-Permits"
+          "title": "Louisiana Revised Statutes 56:302.7 (Free Recreational Fishing Days)",
+          "url": "https://legis.la.gov/Legis/Law.aspx?d=105132"
         },
         {
-          "title": "LDWF 2026 fishing regulations, official published guide",
+          "title": "LDWF 2026 Official Fishing Regulations Guide",
           "url": "https://www.eregulations.com/assets/docs/resources/LA/26LAFW_LR4.pdf"
         }
       ],
-      "checked": "2026-11-23",
+      "checked": "2026-12-05",
       "checkOfficial": "The fee source is the 2025 guide. Confirm current prices and special gear permits at purchase. Use the authority page to confirm the current online purchase link.",
-      "contentModified": "2026-11-19",
+      "contentModified": "2026-12-05",
       "freeDays": {
         "has": "yes",
-        "rule": "The commission may designate no more than two days each year as free recreational fishing days (R.S. 56:302.7)",
+        "rule": "The Louisiana Wildlife and Fisheries Commission may designate up to two free recreational fishing days each year (R.S. 56:302.7).",
         "dates2027": "",
         "dates2026": "",
         "nonResidents": "yes",
-        "notes": "All rules for licensed recreational anglers apply.",
+        "notes": "Applies to residents and non-residents; all size, creel, and gear rules remain in effect.",
         "source": "https://legis.la.gov/Legis/Law.aspx?d=105132",
-        "checked": "2026-11-23"
-      }
+        "checked": "2026-12-05"
+      },
+      "description": "Louisiana fishing license fees: resident Basic $17 + Saltwater $15 ($32); visitor 5-day $60 or annual $128; 3-day charter $20. Age 18+, ROLP, LA/TX rules.",
+      "feeTables": [
+        {
+          "title": "Louisiana fishing license fees: Basic, Saltwater, Charter and Special",
+          "intro": "Annual licenses run 365 days from purchase. A Saltwater License always requires a matching Basic Fishing License. Active military, qualifying full-time Louisiana students, and resident anglers share the Resident column; Louisiana-born non-residents qualify for Nonresident Native 10-Day rates with a birth certificate.",
+          "columns": [
+            "License or permit",
+            "Resident / Military / Student",
+            "Non-resident annual",
+            "Non-resident 5-day",
+            "Non-resident Native 10-day"
+          ],
+          "rows": [
+            [
+              "Basic Fishing (freshwater legal gear)",
+              "$17.00",
+              "$68.00",
+              "$30.00",
+              "$17.00"
+            ],
+            [
+              "Saltwater (requires Basic Fishing)",
+              "$15.00",
+              "$60.00",
+              "$30.00",
+              "$15.00"
+            ],
+            [
+              "Combined Basic + Saltwater total",
+              "$32.00",
+              "$128.00",
+              "$60.00",
+              "$32.00"
+            ],
+            [
+              "Hook and Line (cane pole, no reel or artificial bait)",
+              "$5.00",
+              "Not sold",
+              "Not sold",
+              "$5.00"
+            ],
+            [
+              "Senior Hunting/Fishing (residents age 60+)",
+              "$5.00 (Free if born before June 1, 1940)",
+              "Not sold",
+              "Not sold",
+              "Not sold"
+            ],
+            [
+              "Louisiana Sportsman’s Paradise (all hunting + fresh/salt fishing)",
+              "$100.00",
+              "$400.00",
+              "$120.00",
+              "$100.00"
+            ],
+            [
+              "Charter Passenger Saltwater (3-day, with licensed guide)",
+              "$20.00",
+              "$20.00",
+              "Not applicable",
+              "Not applicable"
+            ],
+            [
+              "Charter Passenger Freshwater (3-day, with licensed guide)",
+              "$10.00",
+              "$10.00",
+              "Not applicable",
+              "Not applicable"
+            ],
+            [
+              "Recreational Offshore Landing Permit (ROLP, private boat)",
+              "Free",
+              "Free",
+              "Free",
+              "Free"
+            ],
+            [
+              "Recreational Saltwater Bowfishing Permit (age 18+)",
+              "Free",
+              "Free",
+              "Free",
+              "Free"
+            ],
+            [
+              "Federal NOAA HMS Angling Permit (vessel, tuna/billfish/sharks)",
+              "$20.00",
+              "$20.00",
+              "$20.00",
+              "$20.00"
+            ]
+          ],
+          "note": "Online purchases carry a small handling fee. Louisiana residents with a Louisiana driver’s license or ID can display LDWF licenses in the LA Wallet app; online buyers can also show the emailed PDF on a phone.",
+          "sources": [
+            {
+              "title": "LDWF: Recreational Fishing Licenses and Permits",
+              "url": "https://www.wlf.louisiana.gov/page/recreational-fishing-licenses-and-permits"
+            },
+            {
+              "title": "LDWF: Special Licenses and Permits (Native, Military, Student, Lifetime)",
+              "url": "https://www.wlf.louisiana.gov/page/special-licenses-and-permits"
+            }
+          ],
+          "checked": "2026-12-05"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Visitor guided saltwater charter (1-3 days)",
+            "permit": "Buy the 3-day Charter Passenger Saltwater permit ($20). It replaces both the $30 Basic and $30 Saltwater 5-day licenses, saving $40, and the captain’s Charter ROLP covers offshore landings.",
+            "authority": "LDWF Recreational Licenses",
+            "source": "https://www.wlf.louisiana.gov/page/recreational-fishing-licenses-and-permits",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Visitor DIY inshore marsh or bay trip (up to 5 days)",
+            "permit": "Buy Non-resident 5-day Basic ($30) + 5-day Saltwater ($30) = $60 total. If you fish freshwater only north of the saltwater line, you need only Basic ($30).",
+            "authority": "LDWF Recreational Licenses",
+            "source": "https://www.wlf.louisiana.gov/page/recreational-fishing-licenses-and-permits",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Visitor fishing more than two 5-day saltwater trips in a year",
+            "permit": "Two 5-day Basic + Saltwater combos cost $120; three cost $180. Annual Non-resident Basic ($68) + Saltwater ($60) = $128 for 365 days.",
+            "authority": "LDWF Recreational Licenses",
+            "source": "https://www.wlf.louisiana.gov/page/recreational-fishing-licenses-and-permits",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Visitor born in Louisiana (Non-resident Native)",
+            "permit": "Non-residents born in Louisiana pay $17 Basic + $15 Saltwater ($32 combined) for a 10-consecutive-day Native license by presenting a Louisiana birth certificate and driver’s license.",
+            "authority": "LDWF Special Licenses",
+            "source": "https://www.wlf.louisiana.gov/page/special-licenses-and-permits",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Private offshore boat targeting red snapper, grouper, cobia, or tuna",
+            "permit": "Requires Basic + Saltwater license plus the free LDWF Recreational Offshore Landing Permit (ROLP) for anglers 18+. Vessels targeting tunas, billfish, swordfish, or sharks also need the $20 federal NOAA HMS Angling Permit and 24-hour landing reports.",
+            "authority": "LDWF Offshore Permits",
+            "source": "https://www.wlf.louisiana.gov/page/recreational-fishing-licenses-and-permits",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "South of the saltwater line targeting freshwater bass or bream only",
+            "permit": "LDWF allows you to fish south of the designated saltwater line with only a Basic Fishing License as long as you target and possess freshwater fish only.",
+            "authority": "LDWF Saltwater Line Rule",
+            "source": "https://www.wlf.louisiana.gov/page/recreational-fishing-licenses-and-permits",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Caddo Lake, Toledo Bend, Sabine River, Sabine Lake, or Sabine Pass",
+            "permit": "Louisiana/Texas reciprocal agreement lets LA and TX residents fish these border waters (excluding the Gulf) on their home-state resident license. Residents 65+ with a valid senior license from LA or TX can fish all public waters of the other state.",
+            "authority": "LDWF LA/TX Reciprocal Agreement",
+            "source": "https://www.wlf.louisiana.gov/page/recreational-fishing-licenses-and-permits",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Louisiana resident age 60+ or honorably discharged veteran",
+            "permit": "Residents age 60+ buy the $5 Senior Hunting/Fishing License (covers Basic, Saltwater, hunting, and WMA access; free if born before June 1, 1940). Honorably discharged resident veterans qualify for a $20 combination hunting/fishing license.",
+            "authority": "LDWF Special Licenses",
+            "source": "https://www.wlf.louisiana.gov/page/special-licenses-and-permits",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Saltwater bowfishing (private boat or wade)",
+            "permit": "Anglers 18+ need Basic + Saltwater plus the free annual Recreational Saltwater Bowfishing Permit (paying charter clients are covered by the captain’s Charter Bowfishing Permit).",
+            "authority": "LDWF Recreational Licenses",
+            "source": "https://www.wlf.louisiana.gov/page/recreational-fishing-licenses-and-permits",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Free Fishing Days (statutory authority)",
+            "permit": "Under Louisiana R.S. 56:302.7, the Wildlife and Fisheries Commission may designate up to two free recreational fishing days per year open to residents and visitors; confirm exact annual dates on LDWF before going.",
+            "authority": "Louisiana Revised Statutes 56:302.7",
+            "source": "https://legis.la.gov/Legis/Law.aspx?d=105132",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Check whether your trip is with a licensed guide: a 3-day Charter Passenger Saltwater permit ($20) or Freshwater permit ($10) saves money over 5-day licenses.",
+          "Fishing DIY south of the saltwater line for redfish or speckled trout? Buy BOTH Basic Fishing and Saltwater licenses.",
+          "Verify whether anyone in your party is under 18 (completely exempt from Basic, Saltwater, and ROLP).",
+          "Heading offshore on a private boat for snapper, grouper, cobia, amberjack, mahi, or tuna? Register for the free ROLP and verify the vessel’s $20 federal HMS permit if targeting tuna or billfish.",
+          "Born in Louisiana but living out of state? Bring a copy of your Louisiana birth certificate and driver’s license to qualify for the $32 10-day Native combined rate.",
+          "Fishing Toledo Bend, Caddo Lake, or Sabine Lake from Texas? Verify your valid Texas resident license (or 65+ senior license for statewide LA waters).",
+          "Save the emailed LDWF PDF on your phone (or load LA Wallet for Louisiana residents) before launching into marsh areas with no cell service.",
+          "If bowfishing saltwater on your own boat, add the free annual Recreational Saltwater Bowfishing Permit."
+        ]
+      },
+      "freeFishingDays": "Louisiana R.S. 56:302.7 authorizes the Wildlife and Fisheries Commission to designate up to two free recreational fishing days each year for both residents and non-residents. Check LDWF announcements for the current year’s exact weekend; all creel and size limits still apply.",
+      "faq": [
+        {
+          "q": "How much is a Louisiana fishing license in 2026?",
+          "a": "Residents pay $17 for an annual Basic Fishing License plus $15 for a Saltwater License ($32 combined). Non-residents pay $30 Basic + $30 Saltwater ($60 combined) for 5 days, or $68 Basic + $60 Saltwater ($128 combined) for 365 days. Guided anglers can buy a 3-day Charter Passenger Saltwater permit for $20 or Freshwater for $10."
+        },
+        {
+          "q": "What age do you need a fishing license in Louisiana?",
+          "a": "Anglers aged 18 and older need a Louisiana fishing license. Both resident and non-resident youth aged 17 and under fish free without Basic, Saltwater, or ROLP permits."
+        },
+        {
+          "q": "Do I need both a Basic and a Saltwater license in Louisiana?",
+          "a": "Yes, if you fish for saltwater species south of Louisiana’s designated saltwater line on your own boat or from shore. A Saltwater License cannot be used without a Basic Fishing License. The only exceptions are fishing south of the line strictly for freshwater fish, or holding a 3-day Charter Passenger Saltwater permit ($20) with a licensed guide."
+        },
+        {
+          "q": "How does the $20 Louisiana Charter Passenger Saltwater license work?",
+          "a": "Both residents and non-residents fishing aboard a charter vessel with a licensed Louisiana guide on board can buy the $20 Charter Passenger Saltwater permit (valid 3 days) instead of Basic and Saltwater licenses. Freshwater guided trips have a $10 3-day Charter Passenger Freshwater option."
+        },
+        {
+          "q": "What is the Louisiana Recreational Offshore Landing Permit (ROLP)?",
+          "a": "ROLP is a free mandatory LDWF permit for private recreational anglers aged 18+ who possess tunas, billfish, swordfish, amberjacks, groupers, snappers, hinds, cobia, wahoo, or dolphinfish in Louisiana waters. Paying charter passengers are covered by the captain’s Charter ROLP, and anglers fishing only inshore species like speckled trout do not need it."
+        },
+        {
+          "q": "What is the Louisiana Senior Fishing License age and price?",
+          "a": "Louisiana residents aged 60 and older buy the $5 Senior Hunting/Fishing License, which replaces Basic Fishing, Saltwater, hunting licenses, and WMA access. Residents born before June 1, 1940 with 6 months of Louisiana residency receive a free senior license and must carry a copy while fishing."
+        },
+        {
+          "q": "Who qualifies for the Louisiana Non-resident Native 10-Day fishing license?",
+          "a": "Anyone born in Louisiana who now lives out of state can buy a 10-consecutive-day Non-resident Native Basic ($17) and Saltwater ($15) license ($32 combined) by showing a Louisiana birth certificate and driver’s license at a vendor or registering their birth certificate with LDWF."
+        },
+        {
+          "q": "Does a Texas fishing license work in Louisiana?",
+          "a": "Under the Louisiana/Texas reciprocal agreement, LA and TX residents can fish shared border waters—Caddo Lake, Toledo Bend Reservoir, Sabine River, Sabine Lake, and Sabine Pass (excluding the Gulf)—using their home-state resident license. In addition, Texas residents aged 65+ with a valid Special Texas Resident senior license can fish any Louisiana public freshwater or saltwater."
+        },
+        {
+          "q": "How long must you live in Louisiana to buy a resident fishing license?",
+          "a": "You must live continuously in Louisiana for 6 months immediately before applying, establish legal domicile in Louisiana, and present a Louisiana driver’s license or state ID valid for at least 6 months."
+        }
+      ]
     },
     {
       "id": "us-maine",
@@ -9877,18 +10126,22 @@
       "country": "United States",
       "region": "New York",
       "authority": {
-        "name": "New York State Department of Environmental Conservation",
-        "url": "https://dec.ny.gov/sites/default/files/2026-03/fishguide26.pdf"
+        "name": "New York State Department of Environmental Conservation (NYSDEC)",
+        "url": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/fishing-license"
       },
       "buyUrl": "https://decals.east.licensing.app/",
-      "summary": "Anglers aged 16 or older need a freshwater licence. Marine fishing uses a free registry, which also covers certain migratory fish in inland rivers.",
+      "summary": "Anyone 16 or older needs a New York freshwater fishing license ($25 annual, $12 for 7 days, or $5 for 1 day for residents; $50 annual, $28 for 7 days, or $10 for 1 day for non-residents), valid 365 days from purchase. Saltwater and migratory marine fishing in the Marine and Coastal District or tidal Hudson River requires the separate free Recreational Marine Fishing Registry.",
       "whoNeedsOne": [
-        "Freshwater anglers aged 16 or older.",
-        "Marine anglers aged 16 or older, including those targeting specified migratory marine fish inland."
+        "Anglers aged 16 or older fishing freshwater for fish, frogs, or personal-use baitfish.",
+        "Anglers aged 16 or older fishing saltwater in the Marine and Coastal District (including the tidal Hudson River south of the Governor Mario M. Cuomo Bridge) must enroll in the free Recreational Marine Fishing Registry.",
+        "Anglers aged 16 or older targeting migratory fish of the sea (such as striped bass or shad) in tidal waters of the Hudson, Delaware, or Mohawk rivers also need the free marine registry."
       ],
       "exemptions": [
-        "Children under 16.",
-        "2026 freshwater free days listed in the current guide: June 27–28, September 26, and November 11."
+        "Children under 16 need neither a freshwater fishing license nor a marine fishing registry enrollment.",
+        "Anglers fishing aboard an appropriately licensed New York party or charter boat in the Marine and Coastal District are exempt from the marine registry.",
+        "Connecticut and Rhode Island residents holding a valid marine fishing license from their home state do not need New York marine registration (New Jersey anglers must register in NY).",
+        "Freshwater fishing on designated Free Fishing Days (2026: Feb 14-15, June 27-28, Sept 26, Nov 11; 2027: Feb 13-14, June 26-27, Sept 25, Nov 11) or at an approved DEC Free Learn to Fish Clinic.",
+        "Resident farm landowners (and lessees/immediate family) fishing waters on farm land they occupy and cultivate, licensed fishing preserves, and enrolled Native American tribal members fishing on reservation land."
       ],
       "options": [
         {
@@ -9929,33 +10182,308 @@
           "water": "saltwater"
         }
       ],
-      "extras": [],
-      "saltwater": "The free marine registry applies in the Marine and Coastal District and for listed migratory marine species in state waters.",
-      "guidedTrips": null,
-      "keyRules": [
-        "All other fishing rules remain in effect on free fishing days.",
-        "The marine registry can apply on the Hudson and Delaware rivers."
-      ],
-      "howToBuy": "Obtain a licence or marine registration through DEC licence sales or a licence-issuing agent.",
-      "sources": [
+      "extras": [
         {
-          "title": "2026 freshwater fishing guide and marine registry",
-          "url": "https://dec.ny.gov/sites/default/files/2026-03/fishguide26.pdf"
+          "name": "Recreational Marine Fishing Registry",
+          "when": "Required for anglers 16+ in NY marine waters and for migratory marine fish in tidal Hudson, Delaware, or Mohawk waters.",
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "name": "NYC DEP Watershed / Long Island State Land Access Permit",
+          "when": "Required in addition to a fishing license on designated NYC reservoir lands and Long Island DEC properties.",
+          "price": 0,
+          "currency": "USD"
+        },
+        {
+          "name": "Recreational Lobster Permit",
+          "when": "NY residents only, required in addition to the marine registry to take lobsters recreationally.",
+          "price": 10,
+          "currency": "USD"
         }
       ],
-      "checked": "2026-11-24",
+      "saltwater": "A freshwater license does not cover saltwater fishing. Anglers 16+ fishing the Marine and Coastal District (including the tidal Hudson south of the Cuomo Bridge) or targeting migratory fish of the sea in tidal Hudson, Delaware, or Mohawk rivers must enroll in the free Recreational Marine Fishing Registry (valid 365 days, no lifetime option). Passengers on licensed NY party/charter boats and CT or RI residents with a valid home-state marine license are exempt.",
+      "guidedTrips": "On saltwater party and charter boats in New York marine waters, passengers fishing aboard an appropriately licensed vessel do not need the Recreational Marine Fishing Registry. On freshwater guided trips, each client aged 16 or older still needs an individual New York freshwater fishing license.",
+      "keyRules": [
+        "Annual freshwater licenses and marine registrations are valid 365 days from purchase, not on a fixed calendar year.",
+        "Residency requires a fixed permanent New York home for more than 30 days (one full year for lifetime licenses).",
+        "No reciprocity on Lake Ontario, Lake Erie, the Niagara River, or the St. Lawrence River; stay in New York waters unless you hold the neighboring license.",
+        "Carry your license or display it on the HuntFishNY mobile app; agents may charge a $1 print fee for counter printouts.",
+        "All size limits, seasons, and gear rules still apply on Free Fishing Days."
+      ],
+      "howToBuy": "Buy online through NYSDEC DECALS (decals.east.licensing.app), by phone at 1-866-933-2257, or at any License Issuing Agent. Store and display your active license in the official HuntFishNY mobile app.",
+      "sources": [
+        {
+          "title": "NYSDEC: Freshwater Fishing Licenses, Fees & Border Waters",
+          "url": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/fishing-license"
+        },
+        {
+          "title": "NYSDEC: Recreational Marine Fishing Registry",
+          "url": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/recreational-marine-fishing-registry"
+        },
+        {
+          "title": "NYSDEC: Lifetime Sporting Licenses",
+          "url": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/lifetime"
+        },
+        {
+          "title": "NYSDEC: Free and Reduced Fee Sporting Licenses",
+          "url": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/free-reduced-fee"
+        },
+        {
+          "title": "NYSDEC: Lake Champlain Reciprocal Fishing License",
+          "url": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/fishing-license/lake-champlain-reciprocal-fishing-license"
+        },
+        {
+          "title": "NYSDEC: General Sporting License & Residency Information",
+          "url": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/general-info"
+        },
+        {
+          "title": "NYSDEC: Free Fishing Days (2026 & 2027 Schedule)",
+          "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/learn-to-fish"
+        }
+      ],
+      "checked": "2026-12-05",
       "checkOfficial": "Use the authority page to confirm the current online purchase link. Confirm whether a guided trip covers the client's licence.",
-      "contentModified": "2026-11-19",
+      "contentModified": "2026-12-05",
       "freeDays": {
         "has": "yes",
-        "rule": "Designated Free Fishing Days each year, set by DEC: Presidents' Day weekend, a June weekend, National Hunting and Fishing Day and Veterans Day.",
-        "dates2027": "",
-        "dates2026": "February 14-15, June 27-28, September 26 and November 11, 2026",
+        "rule": "Designated Free Fishing Days each year, set by NYSDEC: Presidents' Day weekend, a late-June weekend, National Hunting and Fishing Day, and Veterans Day.",
+        "dates2026": "February 14-15, June 27-28, September 26, and November 11, 2026",
+        "dates2027": "February 13-14, June 26-27, September 25, and November 11, 2027",
         "nonResidents": "yes",
-        "notes": "Waives the freshwater fishing licence only, for age 16 and older. All other fishing regulations apply.",
-        "source": "https://dec.ny.gov/node/123581",
-        "checked": "2026-11-24"
-      }
+        "notes": "Waives the freshwater fishing license only, for anglers 16 and older. All other fishing regulations apply.",
+        "source": "https://dec.ny.gov/things-to-do/freshwater-fishing/learn-to-fish",
+        "checked": "2026-12-05"
+      },
+      "description": "New York fishing license fees: residents $25/yr ($5 age 70+), visitors $10/day, $28 7-day, $50/yr. Free marine registry, border waters, and free days.",
+      "feeTables": [
+        {
+          "title": "New York fishing license fees: freshwater, senior, lifetime and marine",
+          "intro": "Annual freshwater licenses and marine registrations run for 365 days from the date of purchase or enrollment. Resident rates require permanent New York residency for more than 30 days (one full year for lifetime licenses).",
+          "columns": [
+            "License or registration",
+            "Resident",
+            "Non-resident",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Freshwater annual (ages 16-69)",
+              "$25.00",
+              "$50.00",
+              "Valid 365 days from purchase"
+            ],
+            [
+              "Freshwater senior annual (age 70+)",
+              "$5.00",
+              "$50.00",
+              "Reduced rate for NY residents only"
+            ],
+            [
+              "Freshwater 7-day",
+              "$12.00",
+              "$28.00",
+              "Beats three 1-day visitor licenses ($30)"
+            ],
+            [
+              "Freshwater 1-day",
+              "$5.00",
+              "$10.00",
+              "Single calendar day"
+            ],
+            [
+              "Lifetime freshwater fishing (ages 0-69)",
+              "$460.00",
+              "Not sold",
+              "Requires 1 full year of NY residency"
+            ],
+            [
+              "Lifetime freshwater fishing (age 70+)",
+              "$65.00",
+              "Not sold",
+              "Requires 1 full year of NY residency"
+            ],
+            [
+              "Lifetime Sportsman combo (Hunt, Fish, Turkey)",
+              "$380 (<5) / $535 (5-11) / $765 (12-69) / $65 (70+)",
+              "Not sold",
+              "Does not include marine registry"
+            ],
+            [
+              "Disabled veteran annual (40%+ VA disability)",
+              "$5.00",
+              "Not sold",
+              "NY residents with VA disability letter"
+            ],
+            [
+              "Legally blind resident / eligible tribal member",
+              "Free",
+              "Not sold",
+              "Shinnecock, Unkechaug, or Haudenosaunee on NY reservations"
+            ],
+            [
+              "Active-duty military stationed in NY / full-time NY college student",
+              "Resident rates ($25 annual)",
+              "Pays resident rate",
+              "LES/orders or current full-time student ID required"
+            ],
+            [
+              "Recreational Marine Fishing Registry (age 16+)",
+              "Free",
+              "Free",
+              "Valid 365 days; no lifetime option; required in saltwater and tidal Hudson"
+            ],
+            [
+              "Recreational lobster permit (state marine waters)",
+              "$10.00",
+              "Not sold",
+              "NY residents only, in addition to marine registry"
+            ]
+          ],
+          "note": "License Issuing Agents may charge an optional $1 print fee for paper licenses printed at a counter. Buying online or displaying a digital copy in the HuntFishNY app avoids the print fee.",
+          "sources": [
+            {
+              "title": "NYSDEC: Freshwater Fishing Licenses",
+              "url": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/fishing-license"
+            },
+            {
+              "title": "NYSDEC: Lifetime Sporting Licenses",
+              "url": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/lifetime"
+            },
+            {
+              "title": "NYSDEC: Free and Reduced Fee Sporting Licenses",
+              "url": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/free-reduced-fee"
+            },
+            {
+              "title": "NYSDEC: Recreational Marine Fishing Registry",
+              "url": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/recreational-marine-fishing-registry"
+            }
+          ],
+          "checked": "2026-12-05"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Weekend visitor freshwater trip (1-2 days)",
+            "permit": "Buy 1-day licenses ($10 each; $20 for 2 days). On day 3, the 7-day license ($28) saves $2 over three 1-day permits.",
+            "authority": "NYSDEC Fishing Licenses",
+            "source": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/fishing-license",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Weeklong or repeat visitor freshwater trips",
+            "permit": "Non-resident 7-day is $28. Two 7-day trips ($56) cost more than the $50 annual license, which covers 365 days from purchase.",
+            "authority": "NYSDEC Fishing Licenses",
+            "source": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/fishing-license",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Long Island Sound, Atlantic surf, or NYC saltwater shore",
+            "permit": "No freshwater license needed, but anglers 16+ must enroll in the free Recreational Marine Fishing Registry (valid 365 days). CT and RI residents with their home marine license are exempt.",
+            "authority": "NYSDEC Marine Registry",
+            "source": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/recreational-marine-fishing-registry",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Licensed saltwater party or charter boat",
+            "permit": "Passengers aboard an appropriately licensed NY party or charter boat in the Marine and Coastal District do not need to enroll in the marine registry.",
+            "authority": "NYSDEC Marine Registry",
+            "source": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/recreational-marine-fishing-registry",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Hudson River or Delaware River striped bass / shad",
+            "permit": "Free Recreational Marine Fishing Registry required south of the Cuomo (Tappan Zee) Bridge and whenever targeting migratory fish of the sea in tidal Hudson, Delaware, or Mohawk waters. Freshwater species above the bridge need a freshwater license.",
+            "authority": "NYSDEC Marine Registry",
+            "source": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/recreational-marine-fishing-registry",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Lake Ontario, Lake Erie, Niagara, or St. Lawrence border waters",
+            "permit": "No reciprocity with Ontario, Quebec, or Pennsylvania on these four waters. A New York license covers only the New York side of the border.",
+            "authority": "NYSDEC Border Waters",
+            "source": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/fishing-license",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Lake Champlain, Delaware River boundary, Greenwood, or Indian Lake",
+            "permit": "Reciprocity applies: NY or VT license covers the Main and South sections of Lake Champlain (not VT Inland Sea or Four Bays); NY or PA license covers the boundary Delaware River; Greenwood Lake (NJ) and Indian Lake (CT) are reciprocal from boat or ice only.",
+            "authority": "NYSDEC Lake Champlain & Border Waters",
+            "source": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/fishing-license/lake-champlain-reciprocal-fishing-license",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "New York City reservoirs or Long Island state lands",
+            "permit": "A separate free NYC DEP Watershed Recreation Access Permit or DEC Long Island State Land Access Permit can be required in addition to your fishing license.",
+            "authority": "NYSDEC Access Permits",
+            "source": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/fishing-license",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Free Fishing Days (freshwater)",
+            "permit": "Residents and non-residents 16+ fish freshwater without a license on Feb 14-15, June 27-28, Sept 26, and Nov 11, 2026 (and Feb 13-14, June 26-27, Sept 25, and Nov 11, 2027). All seasons and limits still apply.",
+            "authority": "NYSDEC Free Fishing Days",
+            "source": "https://dec.ny.gov/things-to-do/freshwater-fishing/learn-to-fish",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "New York residents aged 70+ or active-duty military / students",
+            "permit": "Residents 70+ pay $5 annual or $65 lifetime freshwater. Active-duty military stationed in NY and full-time non-resident NY college students pay resident rates ($25 annual).",
+            "authority": "NYSDEC Free & Reduced Fee Licenses",
+            "source": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/free-reduced-fee",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Check whether your water is freshwater (paid license for ages 16+) or Marine and Coastal District / tidal migratory water (free Recreational Marine Fishing Registry).",
+          "Compare visitor trip length before buying: 1-day is $10, 7-day is $28 (cheaper at 3+ days), and annual is $50 (cheaper than two 7-day trips).",
+          "If fishing Lake Ontario, Lake Erie, the Niagara River, or the St. Lawrence River, stay on the New York side unless you also hold an Ontario, Quebec, or Pennsylvania license.",
+          "On Lake Champlain, verify you are in the Main or South reciprocal area before crossing toward Vermont; VT Four Bays and Inland Sea need a Vermont license.",
+          "Fishing NYC DEP reservoirs or Long Island state land? Apply for the free access permit ahead of your trip.",
+          "Download the HuntFishNY app or print your DECALS license before leaving cell coverage (agents may charge a $1 print fee at the counter).",
+          "If targeting tuna in state marine waters, add the federal NOAA Highly Migratory Species permit in addition to the free NY marine registry."
+        ]
+      },
+      "freeFishingDays": "2026 Free Fishing Days: February 14-15, June 27-28, September 26, and November 11. 2027 Free Fishing Days: February 13-14, June 26-27, September 25, and November 11. Open to both residents and non-residents for freshwater fishing; all seasons, size limits, and bag limits remain in effect.",
+      "faq": [
+        {
+          "q": "How much is a New York fishing license in 2026?",
+          "a": "Per NYSDEC, a New York resident freshwater fishing license costs $25 for an annual license (ages 16-69), $5 for seniors aged 70+, $12 for 7 days, or $5 for 1 day. Non-residents pay $50 for an annual license, $28 for 7 days, or $10 for 1 day. All annual licenses run 365 days from purchase."
+        },
+        {
+          "q": "Do you need a fishing license for saltwater fishing in New York?",
+          "a": "No paid license is required for saltwater fishing in New York, but anglers aged 16 or older must enroll in the free Recreational Marine Fishing Registry every 365 days. You are exempt if fishing aboard a licensed NY party or charter boat, or if you are a Connecticut or Rhode Island resident holding a valid home-state marine license."
+        },
+        {
+          "q": "What age do you need a fishing license in New York?",
+          "a": "Anglers aged 16 and older need a freshwater fishing license or marine registry enrollment. Youth aged 15 and under fish free in both New York freshwater and marine waters."
+        },
+        {
+          "q": "How much is a New York senior or lifetime fishing license?",
+          "a": "New York residents aged 70 and older qualify for a $5 annual freshwater fishing license or a $65 lifetime freshwater fishing license. Residents aged 0-69 pay $460 for a lifetime freshwater fishing license and must prove at least one full year of New York residency. There is no lifetime marine registry."
+        },
+        {
+          "q": "Does a New York freshwater license cover the Hudson River?",
+          "a": "It depends on location and species. South of the Governor Mario M. Cuomo (Tappan Zee) Bridge, and anywhere in tidal Hudson waters when targeting migratory fish of the sea such as striped bass or shad, anglers 16+ need the free Recreational Marine Fishing Registry. Above the bridge for freshwater species, a paid freshwater license is required."
+        },
+        {
+          "q": "Can I fish the Canadian or Pennsylvania side of Lake Ontario or Lake Erie with a NY license?",
+          "a": "No. NYSDEC confirms there is no fishing license reciprocity with Ontario, Quebec, or Pennsylvania on Lake Ontario, Lake Erie, the Niagara River, or the St. Lawrence River. Reciprocity applies on the boundary Delaware River (PA), Main/South Lake Champlain (VT), and Greenwood Lake (NJ) and Indian Lake (CT) from boat or ice only."
+        },
+        {
+          "q": "When are New York Free Fishing Days in 2026 and 2027?",
+          "a": "NYSDEC Free Fishing Days are February 14-15, June 27-28, September 26, and November 11 in 2026, and February 13-14, June 26-27, September 25, and November 11 in 2027. Both residents and non-residents can fish freshwater without a license on those dates while following all size and bag limits."
+        },
+        {
+          "q": "Do out-of-state college students or military members get resident rates in New York?",
+          "a": "Yes. Active-duty U.S. Armed Forces members stationed in New York (with LES or orders) and full-time non-resident students attending a New York State college or university (with current student ID or registrar letter) qualify for resident fishing license prices."
+        },
+        {
+          "q": "How long do you have to live in New York to get a resident fishing license?",
+          "a": "You must maintain a fixed, permanent New York residence for more than 30 days immediately before applying for an annual resident license, or for one full year immediately before applying for a New York lifetime license."
+        }
+      ]
     },
     {
       "id": "us-north-carolina",
@@ -10153,17 +10681,23 @@
       "country": "United States",
       "region": "Ohio",
       "authority": {
-        "name": "Ohio Department of Natural Resources, Division of Wildlife",
+        "name": "Ohio Department of Natural Resources (ODNR), Division of Wildlife",
         "url": "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/fishing-resources/fishing-licenses"
       },
       "buyUrl": "https://oh-web.s3licensing.com/Home",
-      "summary": "Anglers aged 16 or older generally need a fishing licence. Ohio's free fishing days apply to residents, so visitors should not assume an exemption.",
+      "summary": "Anyone 16 or older fishing Ohio public waters (including Lake Erie) needs a license: Ohio residents pay $25 annual, $14 for 1 day, or $10 annual at age 65+; non-residents pay $27.04 for 1 day, $52.00 for 3 days, or $76.96 annual (valid 365 days from purchase). A 1-day license can be credited toward an annual upgrade ($12 resident / $49.92 non-resident), and Ohio Free Fishing Days apply to Ohio residents only.",
       "whoNeedsOne": [
-        "Anglers aged 16 or older, unless exempt."
+        "Residents and non-residents aged 16 or older taking fish from Ohio public waters, including Lake Erie and public-access leased ponds.",
+        "Anglers aged 16 or older taking frogs or turtles on either public or private property in Ohio.",
+        "Active-duty U.S. military personnel stationed in Ohio (not on leave or furlough) must purchase a resident license."
       ],
       "exemptions": [
-        "Children under 16.",
-        "Private ponds, lakes, or reservoirs where fish do not migrate in or out, subject to the stated exceptions."
+        "Children under 16 years of age (exempt for fish, frogs, and turtles).",
+        "Persons fishing in privately owned ponds, lakes, or reservoirs where fish do not migrate in or out (unless leased for public fishing by ODNR).",
+        "Landowners (and their children) or qualifying agricultural tenants fishing on their own land and water, except state parks and state-owned lakes.",
+        "Active-duty U.S. Armed Forces members while on leave or furlough.",
+        "One person assisting an angler who holds a free mobility-impaired or blind fishing license when both share a single line.",
+        "Ohio residents only on designated Free Fishing Days (third Sunday in June and the Saturday before: June 20-21, 2026 under OAC 1501:31-13-10); visitors are NOT exempt."
       ],
       "options": [
         {
@@ -10198,36 +10732,256 @@
       ],
       "extras": [],
       "saltwater": null,
-      "guidedTrips": null,
+      "guidedTrips": "Ohio fishing charters and Lake Erie guides do not provide a blanket client fishing license; each angler aged 16 or older must carry an individual Ohio fishing license.",
       "keyRules": [
-        "Carry the licence and show it on request; a mobile copy is accepted.",
-        "Public-access leased ponds can require a licence.",
-        "A one-day licence can count toward an annual licence upgrade."
+        "Annual and multi-year licenses are valid 365 days (or 3, 5, or 10 years) from the date of purchase.",
+        "Carry your license while fishing and show it on request; displaying it on a mobile device is accepted.",
+        "A 1-day fishing license can be credited toward an annual upgrade ($12 resident / $49.92 non-resident).",
+        "Ohio Free Fishing Days apply to Ohio residents only—not out-of-state visitors.",
+        "A fishing license is also required to take frogs or turtles on public and private property (ages 16+)."
       ],
-      "howToBuy": "Use the Ohio Wildlife Licensing System or a licence sales outlet.",
+      "howToBuy": "Buy online through Ohio’s Wildlife Licensing System (oh-web.s3licensing.com / wildohio.gov), in the HuntFish OH mobile app, or at licensed Ohio retail agents. Free reprints are available online; agent duplicates cost $4.",
       "sources": [
         {
-          "title": "Fishing licences and exemptions",
+          "title": "ODNR Division of Wildlife: Ohio Fishing Licenses & Fees",
           "url": "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/fishing-resources/fishing-licenses"
         },
         {
-          "title": "2026 Ohio fishing regulations and licence fees",
+          "title": "Ohio Revised Code 1533.32 (Fishing Licenses, Senior Age & 1-Day Upgrade)",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-1533.32"
+        },
+        {
+          "title": "Ohio Administrative Code 1501:31-13-10 (Free Fishing Days — Residents Only)",
+          "url": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-13-10"
+        },
+        {
+          "title": "2026 Ohio Fishing Regulations",
           "url": "https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/wildlife/laws-regs-licenses/OhioFishingRegs_English.pdf"
         }
       ],
-      "checked": "2026-11-24",
+      "checked": "2026-12-05",
       "checkOfficial": "Use the authority page to confirm the current online purchase link. Confirm whether a guided trip covers the client's licence.",
-      "contentModified": "2026-11-19",
+      "contentModified": "2026-12-05",
       "freeDays": {
         "has": "yes",
         "rule": "The third Sunday in June and the Saturday immediately before it each year (Ohio Adm. Code 1501:31-13-10).",
-        "dates2027": "",
+        "dates2027": "June 19-20, 2027",
         "dates2026": "June 20-21, 2026",
         "nonResidents": "no",
         "notes": "Ohio residents only. All size and daily limits apply.",
         "source": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-13-10",
-        "checked": "2026-11-24"
-      }
+        "checked": "2026-12-05"
+      },
+      "description": "Ohio fishing license fees: residents $25/yr ($10 age 65+), visitors $27.04/day, $52 3-day, $76.96/yr. 1-day upgrade credit, Lake Erie, and resident free days.",
+      "feeTables": [
+        {
+          "title": "Ohio fishing license fees: resident, senior, multi-year and non-resident",
+          "intro": "Annual and multi-year licenses run 365 days (or 3, 5, or 10 years) from the date of purchase. Under Ohio Revised Code 1533.32, “senior” means an Ohio resident aged 65 or older at the time of application. Ohio residents born on or before December 31, 1937 get a free license.",
+          "columns": [
+            "License type",
+            "Resident",
+            "Non-resident",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "1-day license",
+              "$14.00",
+              "$27.04",
+              "Can be credited toward an annual upgrade"
+            ],
+            [
+              "3-day tourist license",
+              "Not sold",
+              "$52.00",
+              "Saves $2.08 vs two 1-day visitor licenses ($54.08)"
+            ],
+            [
+              "1-year (annual) license",
+              "$25.00",
+              "$76.96",
+              "Valid 365 days from purchase date"
+            ],
+            [
+              "1-year upgraded from a 1-day license",
+              "$12.00",
+              "$49.92",
+              "Applies 1-day fee credit toward annual total"
+            ],
+            [
+              "3-year multi-year license",
+              "$72.11",
+              "Not sold",
+              "Locks rate and avoids annual transaction fees"
+            ],
+            [
+              "5-year multi-year license",
+              "$120.18",
+              "Not sold",
+              "Ohio residents only"
+            ],
+            [
+              "10-year multi-year license",
+              "$240.36",
+              "Not sold",
+              "Ohio residents only"
+            ],
+            [
+              "Senior 1-year license (age 65+)",
+              "$10.00",
+              "Not sold",
+              "Ohio residents 65+ (ORC 1533.32)"
+            ],
+            [
+              "Senior 3-year / 5-year license (age 65+)",
+              "$27.04 / $45.07",
+              "Not sold",
+              "Ohio residents 65+"
+            ],
+            [
+              "Senior lifetime license (age 65+)",
+              "$84.24",
+              "Not sold",
+              "Includes mailed Ohio Conservation Card"
+            ],
+            [
+              "Youth lifetime (<16) / Adult lifetime",
+              "$430.56 / $599.04",
+              "Not sold",
+              "Youth must buy before 16th birthday; valid even if you move out of Ohio"
+            ],
+            [
+              "Ohio Conservation Card / Duplicate license",
+              "$4.00 / $4.00",
+              "N/A / $4.00",
+              "Free reprints available online at wildohio.gov"
+            ]
+          ],
+          "note": "Ohio does not charge a separate Lake Erie stamp or trout stamp for recreational fishing. Licensed anglers also receive a 10% lodging discount at nine Ohio State Park Lodges (promo code LICENSE, subject to blackout dates).",
+          "sources": [
+            {
+              "title": "ODNR Division of Wildlife: Ohio Fishing Licenses & Fees",
+              "url": "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/fishing-resources/fishing-licenses"
+            },
+            {
+              "title": "Ohio Revised Code 1533.32 (Fishing License & Senior Definition)",
+              "url": "https://codes.ohio.gov/ohio-revised-code/section-1533.32"
+            }
+          ],
+          "checked": "2026-12-05"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Visitor 1-day vs 2-day Lake Erie walleye trip",
+            "permit": "A 1-day non-resident license is $27.04. For 2 or 3 days, buy the 3-day license ($52.00)—it is already $2.08 cheaper than two 1-day licenses ($54.08).",
+            "authority": "ODNR Fishing Licenses",
+            "source": "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/fishing-resources/fishing-licenses",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Visitor deciding to extend after buying a 1-day license",
+            "permit": "Ohio lets you credit a 1-day license toward an annual license: pay $49.92 (non-resident) or $12.00 (resident) to upgrade within the valid 1-year window from the 1-day purchase.",
+            "authority": "ODNR & ORC 1533.32",
+            "source": "https://codes.ohio.gov/ohio-revised-code/section-1533.32",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Visitor making two 3-day Ohio trips within 12 months",
+            "permit": "Two 3-day non-resident licenses cost $104.00; one annual non-resident license costs $76.96 and lasts 365 days from purchase, saving $27.04.",
+            "authority": "ODNR Fishing Licenses",
+            "source": "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/fishing-resources/fishing-licenses",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Free Fishing Days weekend (third Sunday in June + Saturday before)",
+            "permit": "Ohio residents only may fish without a license on Free Fishing Days (June 20-21, 2026 under OAC 1501:31-13-10). Non-resident visitors still need a paid license on those dates.",
+            "authority": "Ohio Admin. Code 1501:31-13-10",
+            "source": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-13-10",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Ohio resident aged 65+ or born on/before Dec 31, 1937",
+            "permit": "Residents aged 65+ pay $10 annual, $27.04 (3-yr), $45.07 (5-yr), or $84.24 lifetime. Residents born on or before December 31, 1937 obtain a free license online or at any outlet.",
+            "authority": "ODNR & ORC 1533.32",
+            "source": "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/fishing-resources/fishing-licenses",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Private pond vs public-access leased pond",
+            "permit": "No license needed on private ponds where fish do not migrate in or out. Private ponds open to the public through an ODNR Division of Wildlife lease DO require a license.",
+            "authority": "ODNR License Exemptions",
+            "source": "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/fishing-resources/fishing-licenses",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Active-duty military, disabled veterans, and former POWs",
+            "permit": "Active-duty military on leave or furlough fish free; those stationed in Ohio buy a resident license. Qualifying Ohio disabled veterans and former POWs apply for a 5-year free license using Form DNR 9032.",
+            "authority": "ODNR Free License Eligibility",
+            "source": "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/fishing-resources/fishing-licenses",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Frogs and turtles in Ohio",
+            "permit": "Taking frogs or turtles requires an Ohio fishing license for anglers aged 16+ on both public and private property (unless exempt as landowner or agricultural tenant).",
+            "authority": "ODNR License Requirements",
+            "source": "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/fishing-resources/fishing-licenses",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Ohio State Park Lodge stay with a fishing license",
+            "permit": "Valid Ohio fishing license holders qualify for a 10% room/cabin discount at nine Ohio State Park Lodges (Maumee Bay, Salt Fork, Hocking Hills, and six others) with promo code LICENSE.",
+            "authority": "ODNR State Park Discounts",
+            "source": "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/fishing-resources/fishing-licenses",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Check visitor trip length: for 2+ days, the $52 3-day non-resident license already beats two 1-day permits ($54.08).",
+          "Bought a 1-day license and decided to keep fishing? Use the 1-day upgrade credit ($49.92 non-resident / $12 resident) instead of paying full annual price.",
+          "Visiting Ohio during June Free Fishing Days? Buy a visitor license—Ohio Free Fishing Days exempt Ohio residents only.",
+          "Fishing Lake Erie out of Port Clinton or Ashtabula? Stay in Ohio waters unless you also hold an Ontario, Michigan, or Pennsylvania license.",
+          "Fishing a private pond? Confirm whether it is leased by ODNR for public access (if leased, a license is required).",
+          "Save your Ohio Wildlife Licensing System license on your phone or print a free copy at wildohio.gov before launching.",
+          "Booking an Ohio State Park Lodge (like Maumee Bay for Lake Erie)? Ask for the 10% LICENSE holder discount."
+        ]
+      },
+      "freeFishingDays": "Ohio Free Fishing Days fall on the third Sunday in June and the Saturday before it each year (June 20-21, 2026 under OAC 1501:31-13-10). The exemption applies to Ohio residents only; non-residents still need a valid Ohio fishing license.",
+      "faq": [
+        {
+          "q": "How much is an Ohio fishing license in 2026?",
+          "a": "Per ODNR, Ohio residents pay $25 for an annual license (valid 365 days), $14 for 1 day, or $10 annual at age 65+. Non-residents pay $27.04 for 1 day, $52.00 for 3 days, or $76.96 for an annual license."
+        },
+        {
+          "q": "What age do you need a fishing license in Ohio?",
+          "a": "Anyone aged 16 or older needs an Ohio fishing license to fish public waters or take frogs and turtles. Youth under age 16 are exempt."
+        },
+        {
+          "q": "Can I upgrade an Ohio 1-day fishing license to an annual license?",
+          "a": "Yes. Under ODNR rules and ORC 1533.32, you can apply your 1-day license as credit toward an annual license: residents pay $12.00 to upgrade (from $14.00) and non-residents pay $49.92 (from $27.04, totaling $76.96)."
+        },
+        {
+          "q": "What age is a senior fishing license in Ohio?",
+          "a": "Under Ohio Revised Code 1533.32, Ohio residents aged 65 and older qualify for Senior licenses: $10.00 (1-year), $27.04 (3-year), $45.07 (5-year), or $84.24 (lifetime). Ohio residents born on or before December 31, 1937 qualify for a free license."
+        },
+        {
+          "q": "Do non-residents get Free Fishing Days in Ohio?",
+          "a": "No. Under Ohio Administrative Code 1501:31-13-10, Ohio Free Fishing Days (the third Sunday in June and the Saturday before: June 20-21, 2026) apply to Ohio residents only. Visitors still need a valid non-resident license."
+        },
+        {
+          "q": "Do I need a separate Lake Erie stamp or trout stamp in Ohio?",
+          "a": "No. Your standard Ohio fishing license covers Lake Erie walleye, perch, bass, and steelhead in Ohio waters with no extra stamp. You only need a separate license if you cross into Ontario, Michigan, or Pennsylvania waters."
+        },
+        {
+          "q": "Do you need a license to fish on a Lake Erie charter boat?",
+          "a": "Yes. Every passenger aged 16 or older on an Ohio Lake Erie charter needs an individual Ohio fishing license. For a 2- or 3-day charter weekend, the $52.00 3-day non-resident license costs less than two $27.04 1-day licenses."
+        },
+        {
+          "q": "Can I show my Ohio fishing license on my phone?",
+          "a": "Yes. ODNR allows anglers to carry and display their valid fishing license on a mobile device, or print a free copy online at wildohio.gov."
+        }
+      ]
     },
     {
       "id": "us-oklahoma",
