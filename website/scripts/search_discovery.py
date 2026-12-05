@@ -132,3 +132,18 @@ def recovery_links(pages):
             pages[source]['body'], count = re.subn(r'(<h1\b[^>]*>.*?</h1>.*?<p\b[^>]*>.*?)(</p>)',
                 lambda m: m[1] + ' ' + addition + m[2], pages[source]['body'], count=1, flags=re.S)
             assert count == 1, source
+    # Home page routes to rebuilt pages that wait for a crawl (GSC last crawl before the rebuild).
+    home = [
+        ('/species/shoal-bass/', 'Shoal bass', 'Georgia, Florida and Alabama limits, and how to tell it from other river bass'),
+        ('/species/gummy-shark/', 'Gummy shark', 'Victoria and South Australia size and bag limits'),
+        ('/species/copper-shark/', 'Copper shark', 'marks to check and where it lives'),
+        ('/trip-types/buoy-10-salmon/', 'Buoy 10 salmon fishing', 'season plan by date, size limits and endorsements'),
+        ('/fishing-licenses/ph/', 'Philippines fishing licence', 'what the law says for visitors'),
+    ]
+    items = []
+    for target, label, note in home:
+        assert not pages[target].get('noindex') and not pages[target].get('redirectTo'), target
+        items.append('<li><a href="' + target + '">' + label + '</a>: ' + note + '</li>')
+    pages['/']['body'] += ('<section class="wrap prose-block" id="rules-and-fish-guides"><h2>Fish and rule guides with agency tables</h2>'
+                           '<p>Each guide takes its limits, dates or marks from the fisheries agency and links the source.</p>'
+                           '<ul>' + ''.join(items) + '</ul></section>')
