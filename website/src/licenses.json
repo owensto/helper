@@ -14406,57 +14406,57 @@
         "url": "https://ofs.dofps.gov.bt/apply/fishing?non_ndi_applicant=1"
       },
       "buyUrl": "https://ofs.dofps.gov.bt/apply/fishing?non_ndi_applicant=1",
-      "summary": "Foreign visitors need a water- and date-specific fishing permit from Bhutan's Department of Forests and Park Services (BTN 1,500–9,000/day depending on trout, mahseer, and normal vs high-end zones). Every foreign angler must hire a certified Bhutanese guide, use one single barbless artificial hook, and release all fish immediately.",
+      "summary": "Foreign visitors need a water- and date-specific high-end recreational fishing permit from Bhutan's Department of Forests and Park Services (2025 amended rates: BTN 7,000/day trout water; BTN 8,000–12,000/day mahseer zones). Every non-Bhutanese angler must hire a Bhutanese fishing guide, use one single barbless artificial hook, and release all fish immediately.",
       "whoNeedsOne": [
         "Foreign visitors who fish in approved recreational waters."
       ],
       "exemptions": [],
       "options": [
         {
-          "name": "Trout water normal site permit (within one division/park)",
+          "name": "High-end trout water permit",
           "who": "non-resident",
           "duration": "1 day",
-          "price": 1500,
+          "price": 7000,
           "currency": "BTN",
           "water": "freshwater"
         },
         {
-          "name": "Trout water normal site permit (within one division/park)",
+          "name": "High-end trout water permit",
           "who": "non-resident",
           "duration": "1 week",
-          "price": 6000,
+          "price": 35000,
           "currency": "BTN",
           "water": "freshwater"
         },
         {
-          "name": "Mahseer water normal site permit (within one division/park)",
+          "name": "High-end mahseer Zone 3 permit",
           "who": "non-resident",
           "duration": "1 day",
-          "price": 2000,
-          "currency": "BTN",
-          "water": "freshwater"
-        },
-        {
-          "name": "Mahseer water normal site permit (within one division/park)",
-          "who": "non-resident",
-          "duration": "1 week",
           "price": 8000,
           "currency": "BTN",
           "water": "freshwater"
         },
         {
-          "name": "Trout water high-end site permit",
+          "name": "High-end mahseer Zone 2 permit",
           "who": "non-resident",
           "duration": "1 day",
-          "price": 5000,
+          "price": 10000,
           "currency": "BTN",
           "water": "freshwater"
         },
         {
-          "name": "Mahseer water high-end site permit, Zone 1 Manas Chhu",
+          "name": "High-end mahseer Zone 1 permit",
           "who": "non-resident",
           "duration": "1 day",
-          "price": 9000,
+          "price": 12000,
+          "currency": "BTN",
+          "water": "freshwater"
+        },
+        {
+          "name": "High-end mahseer Zone 1 permit",
+          "who": "non-resident",
+          "duration": "1 week",
+          "price": 60000,
           "currency": "BTN",
           "water": "freshwater"
         }
@@ -14471,20 +14471,12 @@
       "howToBuy": "Apply on Online Forestry Services: choose trout or mahseer water, category, district and dates, then enter your passport number and your Bhutanese guide's name. The forest office you select issues the permit.",
       "sources": [
         {
-          "title": "Online fishing permit application",
+          "title": "Department of Forests and Park Services: Online fishing permit application",
           "url": "https://ofs.dofps.gov.bt/apply/fishing?non_ndi_applicant=1"
         },
         {
-          "title": "Consolidated Forest and Nature Conservation Rules 2023–2025, sections 194–196",
+          "title": "MoENR Consolidated Forest and Nature Conservation Rules and Regulations 2023–2025 (2025 Amendment, ss. 190–203 & Annexure X)",
           "url": "https://www.moenr.gov.bt/wp-content/uploads/2017/07/Consolidated_Forest-and-Nature-Conservation-Rules-and-Regulations-2023-2025-1.pdf"
-        },
-        {
-          "title": "Ministry notice: Revised fee structure for Fishing (24 Jan 2022)",
-          "url": "https://www.moal.gov.bt/?p=1970"
-        },
-        {
-          "title": "Forest and Nature Conservation (Amendment) Rules 2022, sections 282-283A",
-          "url": "https://www.dofps.gov.bt/download/3165/"
         }
       ],
       "checked": "2026-12-05",
@@ -14492,64 +14484,71 @@
       "contentModified": "2026-12-05",
       "title": "Bhutan Fishing Permit: Foreign Fees & Mandatory Guide",
       "h1": "Bhutan fishing permit: visitor fees, mandatory guide and catch-and-release rules",
-      "description": "Foreign anglers in Bhutan need a DoFPS permit (BTN 1,500–9,000/day), a certified Bhutanese guide, single barbless hooks, and full catch-and-release.",
+      "description": "Foreign anglers in Bhutan need a DoFPS permit (BTN 7,000–12,000/day under 2025 rules), a Bhutanese guide, single barbless hooks, and catch-and-release.",
       "feeTables": [
         {
-          "title": "Bhutan foreign-angler fishing permit fees",
-          "intro": "Permit rates by water type and site category from the Department of Forests and Park Services and Ministry revised fee structure.",
+          "title": "Bhutan high-end recreational fishing permit fees (2025 amended rules)",
+          "intro": "Official permit fees from Annexure X of the Consolidated Forest and Nature Conservation Rules and Regulations 2023–2025 (as amended 2025). High-end permits are valid in normal fishing sites, mahseer permits cover trout water, and higher-zone permits cover lower zones (s. 193).",
           "columns": [
-            "Permit category",
-            "Duration",
-            "Fee (BTN)",
-            "Scope"
+            "Fishing zone / water",
+            "Non-Bhutanese 1 day",
+            "Non-Bhutanese 1 week",
+            "Non-Bhutanese 1 month",
+            "National 1 day"
           ],
           "rows": [
             [
-              "Trout water — normal site",
-              "1 day",
-              "BTN 1,500",
-              "Within one forest division or park"
+              "Mahseer Zone 1 (high-end)",
+              "BTN 12,000",
+              "BTN 60,000",
+              "BTN 180,000",
+              "BTN 3,000"
             ],
             [
-              "Trout water — normal site",
-              "1 week",
-              "BTN 6,000",
-              "Within one forest division or park"
+              "Mahseer Zone 2 (high-end)",
+              "BTN 10,000",
+              "BTN 50,000",
+              "BTN 150,000",
+              "BTN 2,500"
             ],
             [
-              "Mahseer water — normal site",
-              "1 day",
-              "BTN 2,000",
-              "Within one forest division or park"
-            ],
-            [
-              "Mahseer water — normal site",
-              "1 week",
+              "Mahseer Zone 3 (high-end)",
               "BTN 8,000",
-              "Within one forest division or park"
+              "BTN 45,000",
+              "BTN 135,000",
+              "BTN 2,000"
             ],
             [
-              "Trout water — high-end site",
-              "1 day",
-              "BTN 5,000",
-              "Designated high-end trout water"
+              "Trout water (high-end)",
+              "BTN 7,000",
+              "BTN 35,000",
+              "BTN 100,000",
+              "BTN 2,000"
             ],
             [
-              "Mahseer water — high-end site (Zone 1 Manas Chhu)",
-              "1 day",
-              "BTN 9,000",
-              "Designated Manas Chhu Zone 1 mahseer water"
+              "Normal fishing site — trout (personal consumption, nationals s. 198)",
+              "—",
+              "—",
+              "—",
+              "BTN 500 (1 wk BTN 1,500)"
+            ],
+            [
+              "Normal fishing site — mahseer (personal consumption, nationals s. 198)",
+              "—",
+              "—",
+              "—",
+              "BTN 1,000 (1 wk BTN 3,000)"
             ]
           ],
-          "note": "Apply through Online Forestry Services (ofs.dofps.gov.bt) with your passport number and certified Bhutanese guide's name. Confirm final fees and open dates with the issuing forest or park office.",
+          "note": "Apply through Online Forestry Services (ofs.dofps.gov.bt) with your passport number and Bhutanese fishing guide. Closed during spawning (Nov–Dec trout waters; Jun–Aug mahseer waters) and on the 8th, 15th, and 30th day of each Bhutanese calendar month plus major religious holidays (s. 203).",
           "sources": [
             {
               "title": "DoFPS: Online fishing permit application",
               "url": "https://ofs.dofps.gov.bt/apply/fishing?non_ndi_applicant=1"
             },
             {
-              "title": "Ministry notice: Revised fee structure for Fishing (24 Jan 2022)",
-              "url": "https://www.moal.gov.bt/?p=1972"
+              "title": "MoENR Consolidated Forest and Nature Conservation Rules 2023–2025 (Annexure X, 2025 Amendment)",
+              "url": "https://www.moenr.gov.bt/wp-content/uploads/2017/07/Consolidated_Forest-and-Nature-Conservation-Rules-and-Regulations-2023-2025-1.pdf"
             }
           ],
           "checked": "2026-12-05"
@@ -14558,62 +14557,62 @@
       "tripPlanning": {
         "rows": [
           {
-            "trip": "Standard trout valley day or week trip",
-            "permit": "Normal-site trout permit: BTN 1,500/day or BTN 6,000/week within one division or park.",
-            "authority": "Department of Forests and Park Services",
-            "source": "https://ofs.dofps.gov.bt/apply/fishing?non_ndi_applicant=1",
-            "checked": "2026-12-05"
-          },
-          {
-            "trip": "Southern foothills mahseer river trip",
-            "permit": "Normal-site mahseer permit (BTN 2,000/day or BTN 8,000/week) or high-end Zone 1 Manas Chhu permit (BTN 9,000/day).",
-            "authority": "Department of Forests and Park Services",
-            "source": "https://www.moal.gov.bt/?p=1972",
-            "checked": "2026-12-05"
-          },
-          {
-            "trip": "Guide requirement for all foreign visitors",
-            "permit": "Compulsory certified Bhutanese fishing guide; enter the guide's name and each angler's passport on the OFS permit application.",
-            "authority": "MoENR Forest and Nature Conservation Rules 2023–2025 (ss. 194–196)",
+            "trip": "High-end trout valley trip (non-Bhutanese)",
+            "permit": "High-end trout water permit: BTN 7,000/day, BTN 35,000/week, or BTN 100,000/month. Valid in trout waters and normal sites, not mahseer waters (s. 193).",
+            "authority": "MoENR / DoFPS (2025 Amendment, Annexure X & s. 193)",
             "source": "https://www.moenr.gov.bt/wp-content/uploads/2017/07/Consolidated_Forest-and-Nature-Conservation-Rules-and-Regulations-2023-2025-1.pdf",
             "checked": "2026-12-05"
           },
           {
-            "trip": "Gear and harvest rules",
-            "permit": "Artificial fly or lure with one single barbless hook only; strict immediate catch-and-release on all fish.",
-            "authority": "MoENR Forest and Nature Conservation Rules 2023–2025 (ss. 194–196)",
+            "trip": "High-end mahseer river trip (Zones 1–3)",
+            "permit": "Non-Bhutanese 1-day rates: BTN 12,000 (Zone 1), BTN 10,000 (Zone 2), BTN 8,000 (Zone 3); 1-week rates BTN 60,000 / 50,000 / 45,000. Mahseer permits also cover trout water (s. 193).",
+            "authority": "MoENR / DoFPS (2025 Amendment, Annexure X & s. 193)",
+            "source": "https://www.moenr.gov.bt/wp-content/uploads/2017/07/Consolidated_Forest-and-Nature-Conservation-Rules-and-Regulations-2023-2025-1.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Guide requirement for all non-Bhutanese anglers",
+            "permit": "Every non-Bhutanese national fishing must be accompanied by a Bhutanese fishing guide (s. 196); enter passport and guide details on OFS.",
+            "authority": "MoENR Consolidated Rules 2023–2025 (s. 196)",
+            "source": "https://ofs.dofps.gov.bt/apply/fishing?non_ndi_applicant=1",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Gear, catch-and-release, and closed seasons",
+            "permit": "Artificial fly or lure with one single barbless hook only; immediate catch-and-release (ss. 194–195). Closed Nov–Dec (trout), Jun–Aug (mahseer), and 8th/15th/30th Bhutanese calendar days (s. 203).",
+            "authority": "MoENR Consolidated Rules 2023–2025 (ss. 194–195, 203)",
             "source": "https://www.moenr.gov.bt/wp-content/uploads/2017/07/Consolidated_Forest-and-Nature-Conservation-Rules-and-Regulations-2023-2025-1.pdf",
             "checked": "2026-12-05"
           }
         ],
         "checklist": [
-          "Book a nationally certified Bhutanese fishing guide before submitting your permit application.",
-          "Apply on Online Forestry Services (ofs.dofps.gov.bt) selecting trout or mahseer water, site tier, district, and exact dates.",
-          "List every foreign angler's passport number and the guide's name on the permit.",
-          "Pinch all barbs or tie flies/lures with single barbless hooks only — live bait and treble hooks are barred.",
-          "Confirm open dates and auspicious religious closure days with the issuing forest or park office before travel."
+          "Book a Bhutanese fishing guide before submitting your permit application (mandatory for all non-Bhutanese anglers under s. 196).",
+          "Apply on Online Forestry Services (ofs.dofps.gov.bt) selecting trout or mahseer water, zone tier, division/park, and exact dates.",
+          "Check spawning closures (Nov–Dec trout waters; Jun–Aug mahseer waters) and the 8th, 15th, and 30th Bhutanese lunar month closed days (s. 203).",
+          "Use only artificial flies or artificial lures with one single barbless hook (s. 195); release all fish immediately (s. 194).",
+          "Carry your non-transferable permit and passport for forest-office inspection on the water."
         ]
       },
       "faq": [
         {
           "q": "How much is a fishing permit in Bhutan for foreigners?",
-          "a": "Official DoFPS fees are BTN 1,500/day (BTN 6,000/week) for normal trout waters, BTN 2,000/day (BTN 8,000/week) for normal mahseer waters, BTN 5,000/day for high-end trout sites, and BTN 9,000/day for Zone 1 Manas Chhu high-end mahseer water."
+          "a": "Under Bhutan’s 2025 amended Forest and Nature Conservation Rules (Annexure X), non-Bhutanese high-end recreational permits cost BTN 7,000/day (BTN 35,000/week) for trout water, and BTN 8,000/day (Zone 3), BTN 10,000/day (Zone 2), or BTN 12,000/day (Zone 1; BTN 60,000/week) for mahseer water."
         },
         {
           "q": "Can foreigners fish alone in Bhutan?",
-          "a": "No. A certified Bhutanese fishing guide is mandatory for all foreign anglers, and the guide's name must appear on the permit application."
+          "a": "No. Section 196 of the Forest and Nature Conservation Rules requires any non-Bhutanese national fishing in Bhutan to be accompanied by a Bhutanese fishing guide."
         },
         {
           "q": "Where do you apply for a Bhutan fishing permit?",
-          "a": "Apply online through the Department of Forests and Park Services Online Forestry Services portal (ofs.dofps.gov.bt) for the exact district, water type, and dates."
+          "a": "Apply online through the Department of Forests and Park Services Online Forestry Services portal (ofs.dofps.gov.bt) for the exact water type, zone, forest division or park, and dates."
         },
         {
-          "q": "Can you keep fish caught in Bhutan?",
-          "a": "No. Recreational anglers must use an artificial fly or lure with a single barbless hook and release every fish immediately."
+          "q": "Can you keep fish caught recreationally in Bhutan?",
+          "a": "No. Recreational fishing is restricted to catch and immediate release using rod and reel with artificial flies or lures rigged with one single barbless hook (sections 194–195)."
         },
         {
-          "q": "Does one Bhutan permit cover both trout and mahseer waters?",
-          "a": "No. Permits are issued separately by water type (trout or mahseer), site category (normal or high-end), and specific forest division or park."
+          "q": "Does a Bhutan mahseer permit also cover trout water?",
+          "a": "Yes. Under section 193(2), a permit for Mahseer water is allowed in trout water, whereas a permit for Trout water is not allowed in Mahseer water. Higher-zone and high-end permits also remain valid in lower zones and normal sites (s. 193)."
         }
       ]
     },
@@ -18147,7 +18146,7 @@
       "contentModified": "2026-12-05",
       "title": "Tunisia Fishing License: Shore vs Boat Rules & Limits",
       "h1": "Tunisia fishing licence: shore exemption, boat permits and catch limits",
-      "description": "Shore rod fishing in Tunisia needs no recreational permit. Boat fishing requires the boat owner's authorisation, 1 active rod, and a 5 kg daily catch limit.",
+      "description": "Shore rod fishing in Tunisia needs no recreational permit. Boat fishing needs vessel authorisation, 1 active rod, and a 5 kg daily catch limit.",
       "tripPlanning": {
         "rows": [
           {
