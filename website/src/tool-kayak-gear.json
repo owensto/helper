@@ -1,0 +1,104 @@
+{
+ "page": "",
+ "type": "gear",
+ "title": "Kayak safety gear checker",
+ "intro": "Choose your trip. The list shows what the US Coast Guard rules make a paddled or pedalled kayak carry.",
+ "questions": [
+  {
+   "id": "time",
+   "label": "When will you be on the water?",
+   "options": [
+    [
+     "day",
+     "Sunrise to sunset only"
+    ],
+    [
+     "night",
+     "Any time between sunset and sunrise"
+    ]
+   ]
+  },
+  {
+   "id": "water",
+   "label": "Where?",
+   "options": [
+    [
+     "inland",
+     "Inland lake or river, away from the coast"
+    ],
+    [
+     "coast",
+     "Sea, coastal bay or Great Lakes"
+    ]
+   ]
+  },
+  {
+   "id": "child",
+   "label": "Is a child under 13 aboard?",
+   "options": [
+    [
+     "no",
+     "No"
+    ],
+    [
+     "yes",
+     "Yes"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "when": {},
+   "text": "One approved wearable life jacket per person, the right size and within reach."
+  },
+  {
+   "when": {
+    "child": "yes"
+   },
+   "text": "The child must wear the life jacket under way. A state can set a different age."
+  },
+  {
+   "when": {},
+   "text": "A whistle or other means to make an efficient sound signal."
+  },
+  {
+   "when": {
+    "time": "night"
+   },
+   "text": "An all-round white light, or a torch or lantern ready to show."
+  },
+  {
+   "when": {
+    "time": "day"
+   },
+   "text": "A white light is not required in clear daylight. Pack one in case you are late or fog comes in."
+  },
+  {
+   "when": {
+    "time": "night",
+    "water": "coast"
+   },
+   "text": "Night distress signals: for example one approved electric distress light, or three hand-held red flares."
+  }
+ ],
+ "note": "Federal minimum only. A throwable cushion is not required on a kayak. A motor, or your state, can add rules.",
+ "sources": [
+  {
+   "label": "33 CFR 175 life jackets",
+   "url": "https://www.ecfr.gov/current/title-33/part-175/subpart-B"
+  },
+  {
+   "label": "33 CFR 175 distress signals",
+   "url": "https://www.ecfr.gov/current/title-33/part-175/subpart-C"
+  },
+  {
+   "label": "33 CFR 83.33 sound",
+   "url": "https://www.ecfr.gov/current/title-33/section-83.33"
+  },
+  {
+   "label": "33 CFR 83.25 light",
+   "url": "https://www.ecfr.gov/current/title-33/section-83.25"
+  }
+ ]
+}

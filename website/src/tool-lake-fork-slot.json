@@ -1,0 +1,35 @@
+{
+ "page": "/north-america/united-states/texas/lake-fork-lake-and-reservoir-bass/",
+ "afterHeading": "What is the bass slot limit on Lake Fork",
+ "type": "bands",
+ "title": "Lake Fork bass slot checker",
+ "intro": "Type the length of your largemouth bass in inches. The checker uses the rule on the TPWD Lake Fork page.",
+ "label": "Length of the largemouth bass (inches)",
+ "min": 1,
+ "max": 36,
+ "step": 0.25,
+ "bands": [
+  {
+   "max": 16,
+   "maxInclusive": true,
+   "result": "You may keep it. It is 16 inches or shorter.",
+   "detail": "It counts in your five black bass for the day."
+  },
+  {
+   "max": 24,
+   "maxInclusive": false,
+   "result": "Release it. It is inside the 16- to 24-inch slot.",
+   "detail": ""
+  },
+  {
+   "max": null,
+   "maxInclusive": true,
+   "result": "You may keep one fish of this size a day.",
+   "detail": "Only one largemouth of 24 inches or longer, and it counts in your five."
+  }
+ ],
+ "note": "For largemouth bass on Lake Fork only. Check the TPWD page before you keep a fish.",
+ "checked": "2026-12-06",
+ "sourceLabel": "TPWD: Lake Fork fishing regulations",
+ "sourceUrl": "https://tpwd.texas.gov/fishboat/fish/action/fishregs2.php?water=0433"
+}

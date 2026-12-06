@@ -175,13 +175,65 @@
     [coolant, bag, weight, unit].forEach(function (n) { n.addEventListener('input', update); n.addEventListener('change', update); });
     update();
   }
+  function gear(box, data) {
+    box.appendChild(el('h3', data.title));
+    if (data.intro) box.appendChild(el('p', data.intro));
+    var picks = {};
+    data.questions.forEach(function (q) {
+      var id = 'mx-gear-' + q.id;
+      box.appendChild(el('label', q.label, { 'for': id }));
+      var select = el('select', '', { id: id });
+      q.options.forEach(function (o) { select.appendChild(el('option', o[1], { value: o[0] })); });
+      box.appendChild(select); picks[q.id] = select;
+    });
+    var out = el('output', '', { 'aria-live': 'polite' });
+    box.appendChild(out);
+    function update() {
+      out.textContent = '';
+      var list = el('ul');
+      data.items.forEach(function (item) {
+        for (var k in item.when) if (picks[k].value !== item.when[k]) return;
+        list.appendChild(el('li', item.text));
+      });
+      out.appendChild(list);
+      if (data.note) out.appendChild(el('p', data.note));
+      var src = el('p', 'Rules from: ');
+      data.sources.forEach(function (x) { src.appendChild(sourceLink(x.url, x.label)); src.appendChild(document.createTextNode(' ')); });
+      out.appendChild(src);
+    }
+    for (var k in picks) picks[k].addEventListener('change', update);
+    update();
+  }
+  function bands(box, data) {
+    box.appendChild(el('h3', data.title));
+    if (data.intro) box.appendChild(el('p', data.intro));
+    var id = 'mx-bands-' + box.dataset.mxTool;
+    box.appendChild(el('label', data.label, { 'for': id }));
+    var input = el('input', '', { id: id, type: 'number', inputmode: 'decimal', min: String(data.min), max: String(data.max), step: String(data.step) });
+    var out = el('output', '', { 'aria-live': 'polite' });
+    box.appendChild(input); box.appendChild(out);
+    function update() {
+      var v = parseFloat(input.value);
+      out.textContent = '';
+      if (isNaN(v) || v < data.min || v > data.max) { out.textContent = 'Type a length from ' + data.min + ' to ' + data.max + ' inches.'; return; }
+      var b = data.bands.filter(function (x) { return x.max === null || v < x.max || (x.maxInclusive && v === x.max); })[0];
+      out.appendChild(el('strong', b.result));
+      if (b.detail) out.appendChild(el('p', b.detail));
+      if (data.note) out.appendChild(el('p', data.note));
+      var src = el('p', 'Rule from: ');
+      src.appendChild(sourceLink(data.sourceUrl, data.sourceLabel));
+      out.appendChild(src);
+    }
+    input.addEventListener('input', update);
+    update();
+  }
   function setup() {
     document.querySelectorAll('[data-mx-tool]').forEach(function (box) {
       var raw = box.querySelector('script[type="application/json"]');
       if (!raw || box.dataset.ready) return;
       box.dataset.ready = '1';
       var data = JSON.parse(raw.textContent);
-      if (box.dataset.mxTool === 'weather-checker') weather(box, data); else if (data.type === 'slot') slot(box, data); else if (data.type === 'dryice') dryice(box, data); else key(box, data);
+      if (box.dataset.mxTool === 'weather-checker') weather(box, data); else if (data.type === 'slot') slot(box, data); else if (data.type === 'dryice') dryice(box, data); else if (data.type === 'gear') gear(box, data); else if (data.type === 'bands') bands(box, data); else key(box, data);
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();

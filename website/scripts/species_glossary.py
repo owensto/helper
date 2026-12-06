@@ -9,7 +9,10 @@ from html import escape as E
 NON_PRIMARY_HOSTS = set("""flyfisherman.com sportfishingmag.com texasoutdoorsjournal.com carolinasportsman.com seward.com
 onthewater.com northernterritory.com fishingcairns.com.au globenewswire.com travelalaska.com lakeofthewoodsmn.com
 tourismchilliwack.com saltwatersportsman.com chesapeakebaysportfishing.com humdingersportfishing.com theflyshop.com
-warriorcabo.com calgarysflyshop.com gulfshores.com gohawaii.com visitfloridakeys.com visitflorida.com ccasouthcarolina.com southcarolinalowcountry.com""".split())
+warriorcabo.com calgarysflyshop.com gulfshores.com gohawaii.com visitfloridakeys.com visitflorida.com media.visitfloridakeys.com fishandhuntmaryland.com seazetheday.gr sweetwatertravel.com travelbelize.org bahamas.com oregon-inlet.com
+setflyfishing.com visitwales.com sportquestholidays.com bluesafariflyfishing.com himalayanriverfun.com balkan-fly-fishing.com troutandking.com plummerslodges.com
+fareastflyfishing.com visitsmaland.se fishingbooker.com yfspecialist.com visitcostarica.com amazonxtremefishing.com rewaecolodge.com costarica.org papatura.com
+zambiatourism.com southafrica.net visitfinland.com mauioceancenter.com ccasouthcarolina.com southcarolinalowcountry.com""".split())
 
 
 def is_primary(url):
@@ -88,6 +91,8 @@ def species_url(sid):
 
 
 def source_links(urls, compact=False):
+    if not urls:
+        return ''
     return ('<ul>' if compact else '<ul class="field-sources">') + ''.join('<li>' + link(u, 'Source ' + str(i)) + '</li>' for i, u in enumerate(dict.fromkeys(urls), 1)) + '</ul>'
 
 
@@ -187,7 +192,7 @@ def install(pages, root, add, trips, data):
             if s['id'] == 'sea-trout':
                 body += '<p class="wrap">For a US coastal trip, compare ' + link('/species/spotted-seatrout/', 'spotted seatrout') + ' and ' + link('/species/silver-seatrout/', 'silver seatrout') + '. For a river trip, check ' + link('/fishing-licenses/gb-england-and-wales/', 'England and Wales licences') + '.</p>'
             if s['id'] == 'giant-trevally':
-                body += '<p class="wrap">Check ' + link('/fishing-licenses/us-hawaii/', 'Hawaii fishing licences') + ', compare ' + link('/species/giant-trevally-group/', 'trevally name records') + ', then explore ' + link('/environments/reef-bottom/', 'reef and bottom trips') + '.</p>'
+                body += '<p class="wrap">Check ' + link('/fishing-licenses/us-hawaii/', 'Hawaii fishing licences') + ', compare ' + link('/species/bluefin-trevally/', 'bluefin trevally') + ', then explore ' + link('/environments/reef-bottom/', 'reef and bottom trips') + '.</p>'
             if s['id'] == 'barramundi':
                 body += '<p class="wrap">Check ' + link('/fishing-licenses/au-northern-territory/', 'Northern Territory fishing access') + ' before you travel, then compare ' + link('/environments/estuaries-mangroves/', 'estuary trips') + '.</p>'
             if s['id'] == 'mahi-mahi':
@@ -334,7 +339,7 @@ def install(pages, root, add, trips, data):
         body += '</ul></section><section><h2>Source records</h2>'
         if s['regions']:
             body += '<details><summary>Countries where this fish is recorded</summary><p>' + E(' · '.join(s['regions'])) + '</p><p class="small">A country record does not establish local abundance, fishing access or a legal target.</p></details>'
-        body += source_links(s['sourceUrls']) + '</section></article><aside class="field-aside"><span class="eyebrow">KNOW THE WORDS</span><h2>What do local anglers call this fish?</h2><p>Compare the local name with the scientific name before you choose your target.</p>' + link('/glossary/?q=' + s['id'], 'Search the glossary', 'btn outline') + '<p>' + link('/species/', 'All fish species') + '</p></aside></div>' + assets
+        body += source_links([u for u in s['sourceUrls'] if is_primary(u)]) + '</section></article><aside class="field-aside"><span class="eyebrow">KNOW THE WORDS</span><h2>What do local anglers call this fish?</h2><p>Compare the local name with the scientific name before you choose your target.</p>' + link('/glossary/?q=' + s['id'], 'Search the glossary', 'btn outline') + '<p>' + link('/species/', 'All fish species') + '</p></aside></div>' + assets
         ring = ring_next[s['id']]
         same = [x for x in genus_of.get(genus(s), []) if x['id'] != s['id']][:6]
         more = [x for x in ring if x not in same]

@@ -5,8 +5,18 @@ PAGES = {
 }
 
 CORRECTIONS = [
+    ('December 6, 2026', 'North Dakota fishing licence', 'The page said darkhouse spearfishers must register. The 2026-28 North Dakota Fishing Guide ended that rule.'),
+    ('December 6, 2026', 'South Dakota fishing licence', 'The visitor annual price left out the $25 Habitat Stamp. The total is now $105.'),
+    ('December 6, 2026', 'Tasmania and Alberta fishing licences', 'Both pages had missing prices. The Tasmania page now gives the inland and sea fees, and the Alberta page gives the fee of each residency group.'),
+    ('December 6, 2026', 'Alligator gar', 'The page did not name the Trinity River rule: only alligator gar under 48 inches may be kept there.'),
+    ('December 6, 2026', 'Giant trevally, greater amberjack and other sea fish', 'New Zealand rule links went to Fish & Game New Zealand, which licenses freshwater fishing only. They now go to Fisheries New Zealand. An aquarium and a magazine source were removed.'),
+    ('December 6, 2026', 'Andros, Cabo and Cairns trips', 'Season windows that came from a travel seller or a magazine were removed. The pages now show the Bahamas, Mexico and Queensland rules.'),
+    ('December 6, 2026', 'Lake Winnipeg, Lake Okeechobee and Ontario fly-in trips', 'Tourism and lodge credits were removed. The pages now show the Manitoba, Florida FWC and Ontario size and catch limits.'),
+    ('December 6, 2026', 'Islamorada and Lake Fork trips', 'The pages gave no limits. They now show the Florida FWC permit season and the TPWD bass slot.'),
+    ('December 6, 2026', 'Pier, surf and kayak guides', 'Credits to a tackle industry site were replaced by Florida FWC, National Weather Service and Coast Guard rules.'),
+    ('December 6, 2026', 'First tarpon trip and Outer Banks drum run', 'Two tourism sources were replaced by Florida FWC, and a broken sentence on harvest reports was fixed. The tarpon species page linked the Colorado licence by mistake; the link is gone.'),
     ('December 6, 2026', 'Spain fishing licence', 'The page said any visitor can buy the interregional freshwater licence and that it runs three years. Aragon states that it is for Spanish citizens and residents of Spain and that it is valid one year. The catch report in PescaREC is daily; the page no longer says "within 24 hours".'),
-    ('December 6, 2026', 'France fishing licence', 'The fine for fishing without a card is a flat 38 euros, not "up to" 38 euros. The card site has French and German, not English. The migratory fish supplement now shows its price of 20 euros.'),
+    ('December 6, 2026', 'France fishing licence', 'Fishing without a card can cost a fine of up to 450 euros. The 38 euro fine is for an angler who has a card but does not carry it (Service-Public.fr). The card site has French and German, not English. The migratory fish supplement now shows its price of 20 euros.'),
     ('December 6, 2026', 'New Mexico fishing licence', 'The lowest visitor price showed $12 without the $4 Habitat Management and Access Validation that adults must buy. It now shows the $16 total. The 2026 free fishing dates are added.'),
     ('December 6, 2026', 'Delaware fishing licence', 'The free fishing day rule now uses the law text: up to 2 days within National Fishing Week. The FIN number line now names who does not need one.'),
     ('December 6, 2026', 'Shortfin mako and bluefish', 'The New Zealand rule link went to Fish & Game New Zealand, which licenses freshwater fishing only. It now goes to Fisheries New Zealand.'),
@@ -82,7 +92,7 @@ def about_sections():
 
 def install(pages, add, intro, footer):
     sections = about_sections()
-    body = intro('CASTWARD / ABOUT', 'About Castward', 'Last updated December 5, 2026') + '<article class="wrap prose trust-content">' + ''.join('<section' + (' id="' + anchor + '"' if anchor else '') + '><h2>' + h + '</h2><p>' + p + '</p></section>' for h, p, anchor in sections) + '</article>'
+    body = intro('CASTWARD / ABOUT', 'About Castward', 'Last updated December 6, 2026') + '<article class="wrap prose trust-content">' + ''.join('<section' + (' id="' + anchor + '"' if anchor else '') + '><h2>' + h + '</h2><p>' + p + '</p></section>' for h, p, anchor in sections) + '</article>'
     body += credits().replace('<section class="section">', '<section class="section" id="photo-credits">', 1)
     add('/about/', 'About Castward: how we check fishing facts | Castward', 'What Castward is, how we check licence fees, seasons and limits against fisheries agency pages, how to send a correction, and how the site earns money.', body, 'trust')
     pages['/about/']['modified'] = '2026-12-06'

@@ -1,0 +1,79 @@
+{
+ "page": "/species/king-mackerel/",
+ "afterHeading": "How do you tell a king mackerel from a Spanish mackerel",
+ "title": "King or Spanish mackerel? Field ID key",
+ "intro": "Choose what you see on the fish. The key uses the marks on the Florida FWC and NOAA Fisheries pages. The lateral line and the dorsal fin count more than the spots.",
+ "names": {
+  "king": "king mackerel",
+  "spanish": "Spanish mackerel"
+ },
+ "note": "The key shows which fish the traits match. It is not a legal identification. Young king mackerel can have yellowish spots. A fish with a yellowish stripe on its side can be a cero, which this key does not cover.",
+ "traits": [
+  {
+   "id": "line",
+   "question": "What does the lateral line do below the second dorsal fin?",
+   "options": [
+    {
+     "label": "It drops sharply",
+     "points": {
+      "king": 3,
+      "spanish": 0
+     }
+    },
+    {
+     "label": "It slopes gently to the tail",
+     "points": {
+      "king": 0,
+      "spanish": 3
+     }
+    }
+   ],
+   "sourceLabel": "Florida FWC: king mackerel",
+   "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/mackerel/king-mackerel/"
+  },
+  {
+   "id": "dorsal",
+   "question": "Is there a dark blotch on the front of the first dorsal fin?",
+   "options": [
+    {
+     "label": "No, the fin is gray",
+     "points": {
+      "king": 3,
+      "spanish": 0
+     }
+    },
+    {
+     "label": "Yes, bluish-black",
+     "points": {
+      "king": 0,
+      "spanish": 3
+     }
+    }
+   ],
+   "sourceLabel": "Florida FWC: Spanish mackerel",
+   "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/mackerel/spanish-mackerel/"
+  },
+  {
+   "id": "spots",
+   "question": "Are there yellow spots on the sides?",
+   "options": [
+    {
+     "label": "Yes",
+     "points": {
+      "king": 0,
+      "spanish": 1
+     }
+    },
+    {
+     "label": "No",
+     "points": {
+      "king": 1,
+      "spanish": 0
+     }
+    }
+   ],
+   "sourceLabel": "NOAA Fisheries: king mackerel",
+   "sourceUrl": "https://www.fisheries.noaa.gov/species/king-mackerel"
+  }
+ ]
+}

@@ -11,20 +11,31 @@
         "url": "https://eservices.alberta.ca/visitors/fishing-licence.html"
       },
       "buyUrl": "https://www.albertarelm.com",
-      "summary": "Visitors aged 16 and older need a sportfishing licence. The senior exemption applies only to Alberta residents.",
+      "summary": "An Alberta sportfishing licence costs $30 for a resident aged 16 to 64, $62 for a Canadian from another province and $87 for a visitor from outside Canada. Visitors can also buy 1-day and 7-day licences. Before your first licence, the province charges $12 to activate a Wildlife Identification Number. GST is extra.",
       "whoNeedsOne": [
-        "Visitors aged 16 and older, unless another exemption applies."
+        "Alberta residents aged 16 to 64.",
+        "Visitors aged 16 and older, from Canada or abroad. A visitor aged 65 or older still needs a licence.",
+        "Anyone in those groups who fishes, even if all the fish go back."
       ],
       "exemptions": [
-        "Children under 16.",
+        "Anyone under 16, resident or visitor.",
         "Alberta residents aged 65 and older.",
-        "Holders of a Certificate of Indian Status under the Indian Act."
+        "First Nations people, defined as an Indian under the federal Indian Act.",
+        "Anyone on an Alberta Family Fishing Weekend. The next one is February 13 to 15, 2027."
       ],
       "options": [
         {
+          "name": "Alberta resident annual, ages 16 to 64",
+          "who": "resident",
+          "duration": "Annual, ends March 31",
+          "price": 30,
+          "currency": "CAD",
+          "water": "freshwater"
+        },
+        {
           "name": "Non-resident Canadian annual",
           "who": "non-resident",
-          "duration": "Annual",
+          "duration": "Annual, ends March 31",
           "price": 62,
           "currency": "CAD",
           "water": "freshwater"
@@ -48,7 +59,7 @@
         {
           "name": "Visitor from outside Canada annual",
           "who": "non-resident",
-          "duration": "Annual",
+          "duration": "Annual, ends March 31",
           "price": 87,
           "currency": "CAD",
           "water": "freshwater"
@@ -72,8 +83,14 @@
       ],
       "extras": [
         {
-          "name": "Wildlife Identification Number activation",
-          "when": "One-time activation; the guide lists a $2 online discount. GST is extra.",
+          "name": "Wildlife Identification Number (WiN) activation",
+          "when": "One-time fee before your first licence, plus GST. You pay $2 less if you create or renew the WiN online.",
+          "price": 12,
+          "currency": "CAD"
+        },
+        {
+          "name": "Special Harvest Licence, walleye",
+          "when": "Alberta residents only, for named lakes. Each one has two tags.",
           "price": 12,
           "currency": "CAD"
         }
@@ -81,24 +98,268 @@
       "saltwater": null,
       "guidedTrips": null,
       "keyRules": [
-        "Obtain a Wildlife Identification Number before an online purchase.",
-        "Exempt anglers must still follow the sportfishing rules.",
-        "Family Fishing Weekends: July 11–12, 2026 and February 13–15, 2027. All fishing rules still apply. A sportfishing licence is still needed with a Special Harvest Licence."
+        "The licence expires each year on March 31.",
+        "Carry the licence when you fish and when you move the fish. The AlbertaRELM app can hold an electronic copy.",
+        "One line per angler in open water. Two lines through the ice.",
+        "No more than three hooks on a line. Gaffs are illegal.",
+        "Live bait fish are illegal. Many waters also ban bait, so read the rules for your watershed unit.",
+        "Pull the drain plug before you move any boat. From May 1 to September 30, boats that enter across the eastern or southern border must be inspected.",
+        "An ice shelter left for more than 24 hours needs your WiN, or your name and phone number, on the outside.",
+        "Family Fishing Weekends need no licence: July 11–12, 2026 and February 13–15, 2027. All other rules apply. A sportfishing licence is still needed with a Special Harvest Licence."
       ],
-      "howToBuy": "Buy through AlbertaRELM after you obtain a Wildlife Identification Number.",
+      "howToBuy": "Buy on AlbertaRELM.com, in the AlbertaRELM app, or from one of more than 300 private licence issuers, such as sporting goods stores. Get a Wildlife Identification Number first, or apply for it as you buy. Help desk: 1-888-944-5494.",
       "sources": [
         {
-          "title": "Alberta fishing licence service",
-          "url": "https://eservices.alberta.ca/visitors/fishing-licence.html"
+          "title": "My Wild Alberta: Fishing Licences and Fees",
+          "url": "https://mywildalberta.ca/buy-licences/fishing-licenses-fees/default.aspx"
         },
         {
-          "title": "2026 Alberta Guide to Sportfishing Regulations: licence fees",
+          "title": "2026 Alberta Guide to Sportfishing Regulations",
           "url": "https://albertaregulations.ca/2026-Alberta-Guide-to-Sportfishing-Regulations.pdf"
+        },
+        {
+          "title": "My Wild Alberta: Fishing Licence FAQs",
+          "url": "https://mywildalberta.ca/fishing/regulations/fishing-licence-faqs.aspx"
+        },
+        {
+          "title": "Alberta eServices: fishing licences",
+          "url": "https://eservices.alberta.ca/visitors/fishing-licence.html"
         }
       ],
-      "checked": "2026-11-27",
-      "checkOfficial": "Confirm taxes and any Wildlife Identification Number fee at purchase. No client exemption for guided trips was confirmed.",
-      "contentModified": "2026-11-15"
+      "checked": "2026-12-06",
+      "checkOfficial": "Add GST and the WiN fee at checkout. The 2026 guide is the source for these prices; look for the 2027 guide before a trip after March 31, 2027.",
+      "contentModified": "2026-12-06",
+      "title": "Alberta Fishing License Cost: 2026 Fees and WiN Card",
+      "description": "Alberta fishing license fees for 2026: $30 for residents, $62 for other Canadians, $87 for visitors from abroad. 1-day, 7-day and WiN card costs in one table.",
+      "feeTables": [
+        {
+          "title": "Alberta fishing license fees by where you live",
+          "intro": "Alberta sets the price by residency. Fees are in Canadian dollars and leave out the 5% GST. The WiN activation fee is separate.",
+          "columns": [
+            "Licence",
+            "Alberta resident",
+            "Canadian from another province",
+            "Visitor from outside Canada"
+          ],
+          "rows": [
+            [
+              "Annual, ages 16 to 64",
+              "$30",
+              "$62",
+              "$87"
+            ],
+            [
+              "Annual, age 65 and older",
+              "No licence required",
+              "$62",
+              "$87"
+            ],
+            [
+              "7-day",
+              "Not available",
+              "$43",
+              "$57"
+            ],
+            [
+              "1-day",
+              "Not available",
+              "$27",
+              "$29"
+            ],
+            [
+              "Under 16",
+              "No licence required",
+              "No licence required",
+              "No licence required"
+            ],
+            [
+              "Canadian Armed Forces veteran",
+              "No charge",
+              "Not available",
+              "Not available"
+            ],
+            [
+              "Special Harvest Licence (walleye)",
+              "$12",
+              "Not available",
+              "Not available"
+            ]
+          ],
+          "note": "A resident veteran must confirm veteran status in the WiN profile, then carry the licence and the veteran identification.",
+          "sources": [
+            {
+              "title": "My Wild Alberta: Fishing Licences and Fees",
+              "url": "https://mywildalberta.ca/buy-licences/fishing-licenses-fees/default.aspx"
+            },
+            {
+              "title": "2026 Alberta Guide to Sportfishing Regulations",
+              "url": "https://albertaregulations.ca/2026-Alberta-Guide-to-Sportfishing-Regulations.pdf"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "WiN card, walleye tags and national parks: what else you need",
+          "intro": "The sportfishing licence is not always the only step. These are the other permits and fees in the 2026 guide.",
+          "columns": [
+            "Item",
+            "Who needs it",
+            "Cost",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Wildlife Identification Number (WiN)",
+              "Every angler who buys a licence",
+              "$12 one time, $2 less online, plus GST",
+              "Get it first. You can apply as you buy the licence."
+            ],
+            [
+              "Special Harvest Licence, Class A",
+              "Alberta residents who keep walleye at a named lake",
+              "$12",
+              "Walleye over 50 cm; two tags"
+            ],
+            [
+              "Special Harvest Licence, Class B",
+              "Alberta residents who keep walleye at a named lake",
+              "$12",
+              "Walleye 43 to 50 cm; two tags"
+            ],
+            [
+              "Special Harvest Licence, Class C",
+              "Alberta residents who keep walleye at a named lake",
+              "$12",
+              "Walleye under 43 cm; two tags"
+            ],
+            [
+              "National park fishing permit",
+              "Anyone who fishes in a national park, such as Banff or Jasper",
+              "Parks Canada sets the fee",
+              "The Alberta licence is not valid there"
+            ],
+            [
+              "Licence reprint",
+              "Anyone who loses a licence",
+              "$2 at a licence issuer, free online",
+              "Carry the licence when you fish"
+            ]
+          ],
+          "note": "In 2026 the three walleye classes went on sale on April 28, first come, first served, until each quota was gone. One angler could buy up to six, for twelve tags.",
+          "sources": [
+            {
+              "title": "2026 Alberta Guide to Sportfishing Regulations",
+              "url": "https://albertaregulations.ca/2026-Alberta-Guide-to-Sportfishing-Regulations.pdf"
+            },
+            {
+              "title": "My Wild Alberta: Fishing Licences and Fees",
+              "url": "https://mywildalberta.ca/buy-licences/fishing-licenses-fees/default.aspx"
+            },
+            {
+              "title": "My Wild Alberta: Fishing Licence FAQs",
+              "url": "https://mywildalberta.ca/fishing/regulations/fishing-licence-faqs.aspx"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "One day on an Alberta river, visitor from abroad",
+            "permit": "1-day licence: $29, plus the $12 WiN if you do not have one. GST is extra.",
+            "authority": "My Wild Alberta",
+            "source": "https://mywildalberta.ca/buy-licences/fishing-licenses-fees/default.aspx",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "A week of fishing, Canadian from another province",
+            "permit": "7-day licence: $43. The annual licence is $62.",
+            "authority": "My Wild Alberta",
+            "source": "https://mywildalberta.ca/buy-licences/fishing-licenses-fees/default.aspx",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Two weeks, visitor from abroad",
+            "permit": "Annual licence: $87. Two 7-day licences would cost $114.",
+            "authority": "My Wild Alberta",
+            "source": "https://mywildalberta.ca/buy-licences/fishing-licenses-fees/default.aspx",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Banff or Jasper National Park",
+            "permit": "National park fishing permit from Parks Canada. The Alberta licence does not count in the park.",
+            "authority": "My Wild Alberta licence FAQs",
+            "source": "https://mywildalberta.ca/fishing/regulations/fishing-licence-faqs.aspx",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "A provincial park",
+            "permit": "Alberta sportfishing licence.",
+            "authority": "My Wild Alberta licence FAQs",
+            "source": "https://mywildalberta.ca/fishing/regulations/fishing-licence-faqs.aspx",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Walleye to eat, Alberta resident",
+            "permit": "Read the limit for the lake. At a Special Harvest lake, add a $12 licence for each two tags.",
+            "authority": "2026 sportfishing guide",
+            "source": "https://albertaregulations.ca/2026-Alberta-Guide-to-Sportfishing-Regulations.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Children under 16",
+            "permit": "No licence. The same catch limits apply.",
+            "authority": "My Wild Alberta licence FAQs",
+            "source": "https://mywildalberta.ca/fishing/regulations/fishing-licence-faqs.aspx",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Find your residency class: Alberta, rest of Canada, or outside Canada.",
+          "Create a WiN online to save $2.",
+          "Choose the 1-day, 7-day or annual licence.",
+          "Check that the licence does not end on March 31 during your trip.",
+          "Check if your water is in a national park.",
+          "Read the bait and catch rules for your watershed unit.",
+          "Save the licence in the AlbertaRELM app or print it.",
+          "Pull the drain plug before you drive."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is an Alberta fishing license?",
+          "a": "For 2026 the annual licence is $30 for Alberta residents aged 16 to 64, $62 for other Canadians and $87 for visitors from outside Canada. These prices do not include GST or the one-time $12 WiN activation."
+        },
+        {
+          "q": "How much is a 1-day fishing license in Alberta?",
+          "a": "A 1-day licence is $27 for a Canadian from another province and $29 for a visitor from outside Canada. Alberta residents cannot buy a 1-day or 7-day licence; their annual licence is $30."
+        },
+        {
+          "q": "Do seniors need a fishing license in Alberta?",
+          "a": "An Alberta resident aged 65 or older needs no licence. A senior from another province or country does. The catch limits are the same for everyone."
+        },
+        {
+          "q": "What is a WiN card and how much does it cost?",
+          "a": "A Wildlife Identification Number, or WiN, identifies you in the Alberta licence system. You must have one before you buy a fishing licence. Activation is a one-time $12 fee plus GST, and $2 less if you do it online."
+        },
+        {
+          "q": "When does an Alberta fishing license expire?",
+          "a": "The province says fishing licences expire every year on March 31. An annual licence bought in February ends the next month."
+        },
+        {
+          "q": "Can I use my Alberta fishing license in Banff or Jasper?",
+          "a": "No. National parks have their own rules and need a national park fishing permit, which is valid only in the park. The Alberta licence works in provincial parks."
+        },
+        {
+          "q": "When can you fish without a license in Alberta?",
+          "a": "Residents and visitors can fish open waters without a licence on Family Fishing Weekends. The dates in the 2026 guide are July 11 and 12, 2026 and February 13 to 15, 2027. All other fishing rules apply."
+        },
+        {
+          "q": "Can visitors buy a walleye Special Harvest Licence in Alberta?",
+          "a": "No. The $12 Special Harvest Licence is only for Alberta residents. Visitors follow the normal walleye limit for the lake."
+        }
+      ]
     },
     {
       "id": "ca-british-columbia",
@@ -12629,15 +12890,19 @@
         "url": "https://www.mass.gov/info-details/license-types-and-fees"
       },
       "buyUrl": "https://massfishhunt.mass.gov/",
-      "summary": "Freshwater anglers aged 15 or older need a licence. Saltwater uses a separate permit from age 16, and seniors must obtain it even when it is free.",
+      "summary": "A 2026 Massachusetts freshwater fishing licence costs $40 for a resident and $50 for a visitor, or $30.50 for 3 days, plus a $5 stamp. MassWildlife requires it from age 15. Saltwater is a separate $10 permit from age 16, and it is free from age 60. Both end on December 31.",
       "whoNeedsOne": [
-        "Freshwater anglers aged 15 or older.",
-        "Saltwater anglers aged 16 or older, unless exempt."
+        "Freshwater anglers aged 15 or older, residents and visitors.",
+        "Saltwater anglers aged 16 or older, unless an exemption on this page applies.",
+        "Residents aged 15 to 17 and 70 or older. Their freshwater licence is free, but they must have it.",
+        "Saltwater anglers aged 60 or older. The permit has no fee, but they must get it."
       ],
       "exemptions": [
         "Freshwater anglers under 15.",
         "Saltwater anglers under 16.",
-        "Saltwater anglers on permitted for-hire vessels."
+        "Saltwater anglers on a for-hire boat that has a permit, such as a charter or head boat.",
+        "Saltwater anglers who meet the state definition of a disabled person in M.G.L. chapter 19C.",
+        "Visitors with a valid saltwater permit from Connecticut, New Hampshire or Rhode Island, under the conditions in the table below."
       ],
       "options": [
         {
@@ -12661,6 +12926,22 @@
           "tripDays": 365
         },
         {
+          "name": "Resident freshwater annual",
+          "who": "resident",
+          "duration": "Calendar year",
+          "price": 40,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident freshwater 3-day",
+          "who": "resident",
+          "duration": "3 days",
+          "price": 20,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
           "name": "Recreational saltwater permit",
           "who": "any",
           "duration": "Through December 31",
@@ -12672,7 +12953,7 @@
       "extras": [
         {
           "name": "Wildlands Conservation Stamp",
-          "when": "Added to all non-resident freshwater licences.",
+          "when": "Added to all non-resident freshwater licences and to the first resident licence of the year.",
           "price": 5,
           "currency": "USD",
           "withCompare": [
@@ -12681,26 +12962,41 @@
           ]
         }
       ],
-      "saltwater": "The marine permit costs the same for residents and visitors. Anglers aged 60 or older must obtain a free permit.",
-      "guidedTrips": "A permitted saltwater charter or head boat exempts its clients from the individual marine permit.",
+      "saltwater": "The saltwater permit costs the same for residents and visitors: $10, or free from age 60. The Division of Marine Fisheries gives an online total of $13.38 for the $10 permit and $2.89 for the free permit, with the handling and convenience fees.",
+      "guidedTrips": "A saltwater charter or head boat that has a permit covers its anglers, so you need no saltwater permit of your own on board. You need your own permit when you fish from shore, a pier or a private boat.",
       "keyRules": [
-        "Carry the current saltwater permit in paper or digital form.",
-        "Freshwater fees exclude the conservation stamp; online transaction fees can also apply."
+        "Carry the freshwater licence or the saltwater permit on paper or on your phone while you fish.",
+        "A freshwater licence does not cover salt water, and a saltwater permit does not cover lakes and rivers.",
+        "MassFishHunt adds $2.75 for each licence and 4.95% of the total when you buy online.",
+        "The discounted resident licences are only for US citizens.",
+        "Quabbin Reservoir also sells a 1-day fishing licence for $5. The state sets a separate season there, so check the Quabbin Fishing Guide."
       ],
-      "howToBuy": "Use MassFishHunt online or a licence sales location.",
+      "howToBuy": "Buy online in MassFishHunt, at a licence vendor such as a bait shop, or at a city or town clerk that sells licences. Each licence has a $2.75 administrative fee. Online adds 4.95% of the total, a vendor adds up to $1.50 and a clerk adds $1. MassWildlife and Division of Marine Fisheries offices add no fee, but they do not take cards. MassWildlife: (508) 389-6300.",
       "sources": [
         {
-          "title": "2026 licence fees",
+          "title": "MassWildlife and DMF: licence types and 2026 fees",
           "url": "https://www.mass.gov/info-details/license-types-and-fees"
         },
         {
-          "title": "Saltwater permit requirements",
+          "title": "DMF: recreational saltwater fishing permit",
           "url": "https://www.mass.gov/how-to/get-a-recreational-saltwater-fishing-permit"
+        },
+        {
+          "title": "MassWildlife: who needs a freshwater fishing licence",
+          "url": "https://www.mass.gov/info-details/who-needs-a-freshwater-fishing-license"
+        },
+        {
+          "title": "MassWildlife: freshwater fishing seasons and limits",
+          "url": "https://www.mass.gov/info-details/freshwater-fishing-regulations"
+        },
+        {
+          "title": "Massachusetts General Laws, chapter 131, section 11",
+          "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section11"
         }
       ],
-      "checked": "2026-11-23",
-      "checkOfficial": "Use the authority page to confirm the current online purchase link.",
-      "contentModified": "2026-11-19",
+      "checked": "2026-12-06",
+      "checkOfficial": "The fees here are the 2026 list. Look for the 2027 list before you buy for a trip after December 31. Ask your charter captain if the boat has a for-hire permit.",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "State law lets the director designate not more than 2 days each year as free recreational saltwater fishing days.",
@@ -12710,7 +13006,241 @@
         "notes": "Other laws and rules apply.",
         "source": "https://malegislature.gov/Laws/GeneralLaws/Parti/Titlexix/Chapter130/Section17c",
         "checked": "2026-11-23"
-      }
+      },
+      "title": "Massachusetts Fishing License Cost: 2026 Fees by Age",
+      "description": "Massachusetts fishing license fees for 2026: freshwater $40 resident, $50 visitor, $30.50 for 3 days, plus the $5 stamp. Saltwater permit $10, free at 60.",
+      "feeTables": [
+        {
+          "title": "Massachusetts freshwater fishing license fees for 2026",
+          "intro": "These are the prices on the MassWildlife fee list. The second price adds the $5 Wildlands Conservation Stamp, before the sales fees.",
+          "columns": [
+            "Freshwater licence",
+            "List price",
+            "With the $5 stamp"
+          ],
+          "rows": [
+            [
+              "Resident",
+              "$40.00",
+              "$45.00"
+            ],
+            [
+              "Resident, age 65 to 69",
+              "$20.00",
+              "$25.00"
+            ],
+            [
+              "Resident, age 70 or older",
+              "Free",
+              "Free"
+            ],
+            [
+              "Resident, age 15 to 17",
+              "Free",
+              "$5.00"
+            ],
+            [
+              "Resident, 3 days",
+              "$20.00",
+              "$25.00"
+            ],
+            [
+              "Non-resident",
+              "$50.00",
+              "$55.00"
+            ],
+            [
+              "Non-resident, age 15 to 17",
+              "$8.00",
+              "$13.00"
+            ],
+            [
+              "Non-resident, 3 days",
+              "$30.50",
+              "$35.50"
+            ],
+            [
+              "Quabbin Reservoir, 1 day",
+              "$5.00",
+              "No stamp listed"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "MassWildlife and DMF: licence types and 2026 fees",
+              "url": "https://www.mass.gov/info-details/license-types-and-fees"
+            }
+          ],
+          "checked": "2026-12-06",
+          "note": "A resident pays for the stamp once a year, with the first licence. A visitor pays for it with each licence."
+        },
+        {
+          "title": "Massachusetts saltwater permit: fees and other states",
+          "intro": "The saltwater permit is a Division of Marine Fisheries permit. Some neighbour state permits also work in Massachusetts marine waters.",
+          "columns": [
+            "Who you are",
+            "What you need in Massachusetts salt water"
+          ],
+          "rows": [
+            [
+              "Age 16 to 59",
+              "$10 permit ($13.38 online)"
+            ],
+            [
+              "Age 60 or older",
+              "Free permit ($2.89 in online fees)"
+            ],
+            [
+              "Under 16",
+              "No permit"
+            ],
+            [
+              "On a for-hire boat with a permit",
+              "No permit of your own"
+            ],
+            [
+              "You hold a New Hampshire or Rhode Island permit",
+              "No Massachusetts permit, if you are not a Massachusetts resident"
+            ],
+            [
+              "You hold a Connecticut permit",
+              "No Massachusetts permit, if you are a Connecticut resident"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "DMF: recreational saltwater fishing permit",
+              "url": "https://www.mass.gov/how-to/get-a-recreational-saltwater-fishing-permit"
+            }
+          ],
+          "checked": "2026-12-06",
+          "note": "It works the other way too. A Massachusetts permit is good in Maine and Rhode Island for anyone, in New Hampshire if you do not live there, and in Connecticut if you are a Massachusetts resident."
+        },
+        {
+          "title": "Massachusetts freshwater limits by fish",
+          "intro": "A short list of the statewide rules. Some waters have their own limits.",
+          "columns": [
+            "Fish",
+            "Keep per day",
+            "Minimum length"
+          ],
+          "rows": [
+            [
+              "Trout (brook, brown, rainbow, tiger)",
+              "6, with no more than 3 brook, brown or tiger",
+              "None statewide"
+            ],
+            [
+              "Largemouth and smallmouth bass",
+              "5 in total",
+              "12 inches"
+            ],
+            [
+              "Chain pickerel",
+              "5",
+              "15 inches"
+            ],
+            [
+              "Northern pike",
+              "1",
+              "28 inches"
+            ],
+            [
+              "Walleye",
+              "5",
+              "14 inches"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "MassWildlife: freshwater fishing seasons and limits",
+              "url": "https://www.mass.gov/info-details/freshwater-fishing-regulations"
+            }
+          ],
+          "checked": "2026-12-06",
+          "note": "The state lists a January 1 to December 31 season for each of these fish. Quabbin and Wachusett reservoirs have their own season dates."
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "A weekend on a lake or trout river",
+            "permit": "Non-resident 3-day freshwater licence: $30.50 plus the $5 stamp.",
+            "authority": "MassWildlife fees",
+            "source": "https://www.mass.gov/info-details/license-types-and-fees",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "More than one freshwater trip in a year",
+            "permit": "Non-resident annual: $50 plus the $5 stamp. It ends on December 31.",
+            "authority": "MassWildlife fees",
+            "source": "https://www.mass.gov/info-details/license-types-and-fees",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Surf, jetty or Cape Cod Canal",
+            "permit": "Saltwater permit: $10, or free from age 60. There is no short visitor version on the list.",
+            "authority": "Division of Marine Fisheries",
+            "source": "https://www.mass.gov/how-to/get-a-recreational-saltwater-fishing-permit",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "A charter or head boat",
+            "permit": "No permit of your own if the boat has a for-hire permit.",
+            "authority": "Division of Marine Fisheries",
+            "source": "https://www.mass.gov/how-to/get-a-recreational-saltwater-fishing-permit",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "A family with children",
+            "permit": "Under 15: no freshwater licence. Under 16: no saltwater permit.",
+            "authority": "MassWildlife",
+            "source": "https://www.mass.gov/info-details/who-needs-a-freshwater-fishing-license",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Decide if you will fish fresh water, salt water or both. They are two permits.",
+          "Check if your home state saltwater permit works in Massachusetts.",
+          "Buy in MassFishHunt and save the licence on your phone.",
+          "Add the $5 stamp and the sales fees to your budget.",
+          "Read the limits for your water before you keep a fish."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Massachusetts fishing license?",
+          "a": "For 2026, MassWildlife lists $40 for a resident and $50 for a visitor. A 3-day licence is $20 for a resident and $30.50 for a visitor. Visitors also pay the $5 Wildlands Conservation Stamp and the sales fees."
+        },
+        {
+          "q": "Do I need a license to fish in salt water in Massachusetts?",
+          "a": "Yes, from age 16 you need the recreational saltwater permit. It costs $10 for residents and visitors, and it is free from age 60. You need no permit on a for-hire boat that has its own."
+        },
+        {
+          "q": "Do seniors need a fishing license in Massachusetts?",
+          "a": "Yes. Residents aged 70 or older get the freshwater licence free, and residents aged 65 to 69 pay $20. The saltwater permit is free for anyone aged 60 or older. You must still get each one before you fish."
+        },
+        {
+          "q": "What age do you need a fishing license in Massachusetts?",
+          "a": "You need a freshwater licence from age 15 and a saltwater permit from age 16. The freshwater licence is free for residents aged 15 to 17."
+        },
+        {
+          "q": "Can I use a Rhode Island, New Hampshire or Connecticut permit in Massachusetts?",
+          "a": "In salt water, yes, with limits. A New Hampshire or Rhode Island permit works if you are not a Massachusetts resident. A Connecticut permit works if you live in Connecticut. None of them covers fresh water."
+        },
+        {
+          "q": "What is the Wildlands Conservation Stamp?",
+          "a": "It is a $5 charge that MassWildlife adds to each non-resident freshwater licence and to the first licence a resident buys each year."
+        },
+        {
+          "q": "When does a Massachusetts fishing license expire?",
+          "a": "On December 31. The freshwater licence and the saltwater permit are both for the calendar year, so a licence you buy in December is good only until the end of that month."
+        },
+        {
+          "q": "Where can I buy a Massachusetts fishing license?",
+          "a": "Buy it online in MassFishHunt, at a licence vendor, or at a city or town clerk that sells licences. MassWildlife and Division of Marine Fisheries offices charge no added sales fee."
+        }
+      ]
     },
     {
       "id": "us-michigan",
@@ -15300,13 +15830,17 @@
         "url": "https://gf.nd.gov/fishing/licensing"
       },
       "buyUrl": "https://gf.nd.gov/buy-apply",
-      "summary": "Anglers aged 16 or older need a fishing licence. Visiting children under 16 can keep their own limit only under the stated licensed-companion exemption.",
+      "summary": "A North Dakota fishing licence costs $27 for a resident and $68 for a visitor. Visitors can also buy 10 days for $58 or 3 days for $48. The North Dakota Game and Fish Department adds a yearly certificate: $2 for residents, $5 for visitors. The licence year is April 1 to March 31.",
       "whoNeedsOne": [
-        "Residents and non-residents aged 16 or older."
+        "Residents and non-residents aged 16 or older.",
+        "Non-residents under 16 who fish without a licensed companion.",
+        "Every paddlefish snagger, at any age, needs a paddlefish tag."
       ],
       "exemptions": [
-        "Non-residents under 16 accompanied by a valid fishing licence holder.",
-        "Free fishing days apply to North Dakota residents, not visitors."
+        "Residents under 16. They can keep their own limit.",
+        "Non-residents under 16 who are with a person who has a valid fishing licence. They can keep their own limit.",
+        "North Dakota residents on leave from active duty in the US military.",
+        "Residents on the four free fishing days each year. Visitors still need a licence on those days."
       ],
       "options": [
         {
@@ -15337,12 +15871,36 @@
           "water": "freshwater",
           "compare": "annual",
           "tripDays": 365
+        },
+        {
+          "name": "Non-resident married couple season",
+          "who": "non-resident",
+          "duration": "April 1 through March 31, two people",
+          "price": 108,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident season",
+          "who": "resident",
+          "duration": "April 1 through March 31",
+          "price": 27,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident aged 65 or older",
+          "who": "resident",
+          "duration": "April 1 through March 31",
+          "price": 10,
+          "currency": "USD",
+          "water": "freshwater"
         }
       ],
       "extras": [
         {
-          "name": "Fishing, Hunting, Furbearer Certificate",
-          "when": "Required with a non-resident fishing licence; one per licence year.",
+          "name": "Non-resident Fishing, Hunting, Furbearer Certificate",
+          "when": "Required with a non-resident fishing licence. One per person per licence year. The resident certificate is $2.",
           "price": 5,
           "currency": "USD",
           "withCompare": [
@@ -15352,7 +15910,7 @@
         },
         {
           "name": "Non-resident paddlefish tag",
-          "when": "Required for each paddlefish snagger, in addition to required fishing coverage.",
+          "when": "Required for each paddlefish snagger, as well as the fishing licence. One tag per person. The resident tag is $15.",
           "price": 35,
           "currency": "USD"
         }
@@ -15360,23 +15918,34 @@
       "saltwater": null,
       "guidedTrips": null,
       "keyRules": [
-        "Carry the licence; a stored digital image is accepted.",
-        "Darkhouse spearfishers must complete free registration."
+        "Carry the licence while you fish. A digital image on your phone is accepted.",
+        "State waters are open to fishing all year, apart from the closed areas in the Fishing Guide.",
+        "You no longer need to register for darkhouse spearfishing. The 2026-28 Fishing Guide removed that rule. The season is November 15 to March 15.",
+        "On the Red and Bois de Sioux rivers, a North Dakota or a Minnesota licence covers you in a boat or on the ice. From the bank, you need the licence of the state you stand in.",
+        "Paddlefish snagging is open May 1 to May 21, and it can close early."
       ],
-      "howToBuy": "Online, through the NDGF mobile app, at department offices, or at retail licence vendors.",
+      "howToBuy": "Buy online, in the NDGF mobile app, at a Game and Fish Department office, or at a retail licence vendor. You need the certificate only one time each licence year. Department phone: 701-328-6300.",
       "sources": [
         {
-          "title": "Fishing licence requirements",
+          "title": "NDGF: fishing licence requirements",
           "url": "https://gf.nd.gov/fishing/licensing"
         },
         {
-          "title": "Non-resident licences and fees",
+          "title": "NDGF: non-resident licences and fees",
           "url": "https://gf.nd.gov/licensing/nonresident"
+        },
+        {
+          "title": "NDGF: resident licences and fees",
+          "url": "https://gf.nd.gov/licensing/resident"
+        },
+        {
+          "title": "North Dakota 2026-28 Fishing Guide (PDF)",
+          "url": "https://gf.nd.gov/gnf/regulations/docs/fish/Fishing-Guide-2026-2028.pdf"
         }
       ],
-      "checked": "2026-11-24",
-      "checkOfficial": "Use the authority page to confirm the current online purchase link. Confirm whether a guided trip covers the client's licence.",
-      "contentModified": "2026-11-19",
+      "checked": "2026-12-06",
+      "checkOfficial": "Read the Fishing Guide page for your lake, because some waters have their own limits or a live baitfish ban. Ask your guide if your licence must be in hand before you launch.",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "Four designated days each year: one open-water weekend in June and one ice-fishing weekend in late December.",
@@ -15386,7 +15955,298 @@
         "notes": "Residents only. Paddlefish is not included. Nonresidents need a licence.",
         "source": "https://gf.nd.gov/gnf/regulations/docs/fish/Fishing-Guide-2026-2028.pdf",
         "checked": "2026-11-24"
-      }
+      },
+      "title": "North Dakota Fishing License Cost: 2026-27 Fees",
+      "description": "North Dakota fishing license fees: residents $27, visitors $68 a season, $58 for 10 days or $48 for 3 days, plus the $2 or $5 certificate. NDGF rules.",
+      "feeTables": [
+        {
+          "title": "North Dakota fishing license fees: resident and non-resident",
+          "intro": "These fees are on the North Dakota Game and Fish Department lists and in the 2026-28 Fishing Guide. The last column adds the $2 or $5 certificate.",
+          "columns": [
+            "Licence",
+            "Fee",
+            "Certificate",
+            "Total for one person"
+          ],
+          "rows": [
+            [
+              "Non-resident, 3 days",
+              "$48",
+              "$5",
+              "$53"
+            ],
+            [
+              "Non-resident, 10 days",
+              "$58",
+              "$5",
+              "$63"
+            ],
+            [
+              "Non-resident, season",
+              "$68",
+              "$5",
+              "$73"
+            ],
+            [
+              "Non-resident married couple, season",
+              "$108",
+              "$5",
+              "Certificate is per person: check the total at checkout"
+            ],
+            [
+              "Resident, season",
+              "$27",
+              "$2",
+              "$29"
+            ],
+            [
+              "Resident married couple, season",
+              "$42",
+              "$2",
+              "Certificate is per person: check the total at checkout"
+            ],
+            [
+              "Resident, age 65 or older",
+              "$10",
+              "$2",
+              "$12"
+            ],
+            [
+              "Resident, totally or permanently disabled",
+              "$10",
+              "$2",
+              "$12"
+            ],
+            [
+              "Resident veteran, 50% or more service disability",
+              "$10",
+              "$2",
+              "$12"
+            ],
+            [
+              "Resident combination (fishing and small game)",
+              "$62",
+              "$2",
+              "$64"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "NDGF: non-resident licences and fees",
+              "url": "https://gf.nd.gov/licensing/nonresident"
+            },
+            {
+              "title": "NDGF: resident licences and fees",
+              "url": "https://gf.nd.gov/licensing/resident"
+            },
+            {
+              "title": "North Dakota 2026-28 Fishing Guide (PDF)",
+              "url": "https://gf.nd.gov/gnf/regulations/docs/fish/Fishing-Guide-2026-2028.pdf"
+            }
+          ],
+          "checked": "2026-12-06",
+          "note": "The 10-day licence costs only $10 more than the 3-day licence, and the full season costs $10 more again."
+        },
+        {
+          "title": "North Dakota paddlefish tag: cost and season",
+          "intro": "You need a tag and a fishing licence to snag a paddlefish.",
+          "columns": [
+            "Item",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Tag fee",
+              "$15 resident, $35 non-resident, one tag per person"
+            ],
+            [
+              "Season",
+              "May 1 to May 21, with a possible early harvest closure"
+            ],
+            [
+              "Hours",
+              "7 a.m. to 7 p.m. Central Time"
+            ],
+            [
+              "Harvest days",
+              "Tuesday, Wednesday, Friday and Saturday. You must tag and keep the fish you snag"
+            ],
+            [
+              "Release-only days",
+              "Sunday, Monday and Thursday"
+            ],
+            [
+              "Season limit",
+              "One paddlefish"
+            ],
+            [
+              "Where",
+              "The Yellowstone River in North Dakota, and the Missouri River from the US Highway 85 bridge west to Montana, apart from a closed section"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "North Dakota 2026-28 Fishing Guide (PDF)",
+              "url": "https://gf.nd.gov/gnf/regulations/docs/fish/Fishing-Guide-2026-2028.pdf"
+            },
+            {
+              "title": "NDGF: non-resident licences and fees",
+              "url": "https://gf.nd.gov/licensing/nonresident"
+            }
+          ],
+          "checked": "2026-12-06",
+          "note": "If the harvest closes early, the state does not refund unused tags."
+        },
+        {
+          "title": "North Dakota daily and possession limits",
+          "intro": "Statewide limits from the 2026-28 Fishing Guide.",
+          "columns": [
+            "Fish",
+            "Daily",
+            "Possession"
+          ],
+          "rows": [
+            [
+              "Walleye, sauger and saugeye, in total",
+              "5",
+              "10"
+            ],
+            [
+              "Northern pike",
+              "5",
+              "10"
+            ],
+            [
+              "Largemouth and smallmouth bass, in total",
+              "5",
+              "10"
+            ],
+            [
+              "Yellow perch",
+              "20",
+              "40"
+            ],
+            [
+              "Crappie",
+              "10",
+              "20"
+            ],
+            [
+              "Bluegill",
+              "10",
+              "20"
+            ],
+            [
+              "Trout, in total",
+              "3",
+              "6"
+            ],
+            [
+              "White bass",
+              "30",
+              "60"
+            ],
+            [
+              "Channel catfish",
+              "5 east of Highway 1, 20 west of it",
+              "5 east, 40 west"
+            ],
+            [
+              "Muskellunge",
+              "1",
+              "1"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "North Dakota 2026-28 Fishing Guide (PDF)",
+              "url": "https://gf.nd.gov/gnf/regulations/docs/fish/Fishing-Guide-2026-2028.pdf"
+            }
+          ],
+          "checked": "2026-12-06",
+          "note": "On the Red and Bois de Sioux rivers the limit is 3 pike and 3 walleye, sauger or saugeye. Check the guide for length limits."
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "A long weekend on Devils Lake or Sakakawea",
+            "permit": "Non-resident 3-day licence and certificate: $53.",
+            "authority": "NDGF non-resident fees",
+            "source": "https://gf.nd.gov/licensing/nonresident",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "A week or more",
+            "permit": "Non-resident 10-day licence and certificate: $63.",
+            "authority": "NDGF non-resident fees",
+            "source": "https://gf.nd.gov/licensing/nonresident",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "An open-water trip and an ice trip",
+            "permit": "Season licence and certificate: $73. It is good from April 1 to March 31, so one licence covers summer and the next winter.",
+            "authority": "NDGF licence rules",
+            "source": "https://gf.nd.gov/fishing/licensing",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Children under 16 with you",
+            "permit": "No licence if they are with a licensed angler. They keep their own limit.",
+            "authority": "NDGF licence rules",
+            "source": "https://gf.nd.gov/fishing/licensing",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Spring paddlefish snagging",
+            "permit": "Fishing licence, certificate and paddlefish tag. The tag is $35 for a visitor.",
+            "authority": "2026-28 Fishing Guide",
+            "source": "https://gf.nd.gov/gnf/regulations/docs/fish/Fishing-Guide-2026-2028.pdf",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Check which side of April 1 your trip is on. The licence ends on March 31.",
+          "Add the $5 certificate to the licence price.",
+          "Save the licence on your phone.",
+          "Read the live bait rules for your lake.",
+          "Count your fish before the drive home. The possession limit applies."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a North Dakota fishing license for non-residents?",
+          "a": "The season licence is $68, 10 days is $58 and 3 days is $48. Add the $5 Fishing, Hunting, Furbearer Certificate one time each licence year. The totals are $73, $63 and $53."
+        },
+        {
+          "q": "How much is a resident fishing license in North Dakota?",
+          "a": "A resident aged 16 or older pays $27 plus the $2 certificate. Residents aged 65 or older pay $10 plus $2. A married couple licence is $42."
+        },
+        {
+          "q": "When does a North Dakota fishing license expire?",
+          "a": "On March 31. The licence year starts on April 1, so a season licence covers the summer and the ice season after it."
+        },
+        {
+          "q": "Do kids need a fishing license in North Dakota?",
+          "a": "Residents under 16 do not. Visitors under 16 do not need one if they are with a person who has a valid fishing licence. Anyone who snags paddlefish needs a tag."
+        },
+        {
+          "q": "Do I need to register for darkhouse spearfishing in North Dakota?",
+          "a": "No. The 2026-28 North Dakota Fishing Guide says the state no longer requires registration. You still need a fishing licence if you are 16 or older. The season is November 15 to March 15."
+        },
+        {
+          "q": "Can visitors fish free on North Dakota free fishing days?",
+          "a": "No. The free days are for North Dakota residents. The 2026-28 guide lists December 26-27, 2026, June 5-6, 2027 and December 26-27, 2027."
+        },
+        {
+          "q": "Does a Minnesota license work on the Red River?",
+          "a": "Yes, in a boat or on the ice between the banks of the Red and Bois de Sioux rivers where they separate the two states. From shore, you need a licence from the state you fish in."
+        },
+        {
+          "q": "Is North Dakota fishing open all year?",
+          "a": "Yes for hook and line in state waters, apart from the closed areas in the Fishing Guide. National wildlife refuges are closed unless the guide lists them as open."
+        }
+      ]
     },
     {
       "id": "us-ohio",
@@ -16447,12 +17307,14 @@
         "url": "https://gfp.sd.gov/license-types/"
       },
       "buyUrl": "https://license.gooutdoorssouthdakota.com/Licensing/CustomerLookup.aspx",
-      "summary": "Anglers aged 18 or older need a fishing licence. A visitor's three-day licence also needs a Habitat Stamp, while the one-day licence does not.",
+      "summary": "A 2026 South Dakota fishing licence costs $31 for a resident and $80 for a visitor. Visitors can also buy 3 days for $45 or 1 day for $26. Game, Fish and Parks adds a yearly Habitat Stamp, $10 resident or $25 visitor, except on a 1-day licence. Under 18 needs no licence.",
       "whoNeedsOne": [
-        "Residents and non-residents aged 18 or older."
+        "Residents and non-residents aged 18 or older.",
+        "Anyone in that age group who takes fish, turtles, bullfrogs or bait."
       ],
       "exemptions": [
-        "Children under 18 can fish and keep their own limit without a licence."
+        "Residents and visitors under 18. They can keep their own limit.",
+        "A person who helps an angler who has a GFP Angler Assistance permit."
       ],
       "options": [
         {
@@ -16483,41 +17345,333 @@
           "water": "freshwater",
           "compare": "annual",
           "tripDays": 365
+        },
+        {
+          "name": "Resident annual",
+          "who": "resident",
+          "duration": "December 15, 2025–January 31, 2027",
+          "price": 31,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident annual, age 65 or older",
+          "who": "resident",
+          "duration": "December 15, 2025–January 31, 2027",
+          "price": 17,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident 1-day",
+          "who": "resident",
+          "duration": "Selected calendar day",
+          "price": 10,
+          "currency": "USD",
+          "water": "freshwater"
         }
       ],
       "extras": [
         {
           "name": "Non-resident Habitat Stamp",
-          "when": "Required once per licence year from age 18 with most licences; one-day fishing licences are exempt.",
+          "when": "Required one time each licence year from age 18 with the 3-day and annual licences. The 1-day licence needs no stamp. The resident stamp is $10.",
           "price": 25,
-          "currency": "USD"
+          "currency": "USD",
+          "withCompare": [
+            "annual"
+          ]
         }
       ],
       "saltwater": null,
       "guidedTrips": null,
       "keyRules": [
-        "The one-day licence ends at midnight.",
+        "A 1-day licence starts at 12:01 a.m. and ends at midnight on its date. You can take one daily limit.",
+        "A 3-day licence runs for three days in a row and ends at midnight on the third day.",
+        "Show your licence and a photo ID if an officer asks and you are 18 or older.",
         "Licences cannot be transferred or refunded.",
-        "The listed prices exclude agent fees."
+        "On inland waters over Indian trust land, a non-member needs a tribal licence. On the Missouri River and its reservoirs, the state licence is enough from a boat. From tribal shore you can need a tribal licence or access permit."
       ],
-      "howToBuy": "Use the GFP online licence service, retail stores, bait shops, or participating county treasurers.",
+      "howToBuy": "Buy online through Game, Fish and Parks or in the GFP app, and print the licence at home. Retail stores, bait shops and some county treasurers also sell them: bring your state ID. An agent or the online store can add a fee of up to $4 for each licence. GFP: 605-223-7660.",
       "sources": [
         {
-          "title": "Licence types and costs",
+          "title": "South Dakota GFP: licence types and costs",
           "url": "https://gfp.sd.gov/license-types/"
         },
         {
-          "title": "2026 fishing handbook",
+          "title": "2026 South Dakota Fishing Handbook (PDF)",
           "url": "https://gfp.sd.gov/UserDocs/nav/FishingHandbook_2026.pdf"
         },
         {
-          "title": "General licence requirements",
+          "title": "South Dakota GFP: general licence requirements",
           "url": "https://gfp.sd.gov/fish-requirements/"
         }
       ],
-      "checked": "2026-11-25",
-      "checkOfficial": "Confirm whether a guided trip covers the client's licence.",
-      "contentModified": "2026-11-15"
+      "checked": "2026-12-06",
+      "checkOfficial": "The fees here are for the licence period that ends on January 31, 2027. Check the new price for a later trip. Check for tribal land before you fish from shore.",
+      "contentModified": "2026-12-06",
+      "title": "South Dakota Fishing License Cost: 2026 Fees and Stamp",
+      "description": "South Dakota fishing license fees for 2026: residents $31, visitors $80 a year, $45 for 3 days or $26 for 1 day. See when you need the $10 or $25 stamp.",
+      "feeTables": [
+        {
+          "title": "South Dakota fishing license fees for 2026",
+          "intro": "These are the Game, Fish and Parks prices for December 15, 2025 to January 31, 2027. The last column adds the Habitat Stamp, before the agent fee of up to $4.",
+          "columns": [
+            "Licence",
+            "Price",
+            "Habitat Stamp",
+            "Total"
+          ],
+          "rows": [
+            [
+              "Non-resident, 1 day",
+              "$26",
+              "Not needed",
+              "$26"
+            ],
+            [
+              "Non-resident, 3 days",
+              "$45",
+              "$25",
+              "$70"
+            ],
+            [
+              "Non-resident, annual",
+              "$80",
+              "$25",
+              "$105"
+            ],
+            [
+              "Resident, 1 day",
+              "$10",
+              "Not needed",
+              "$10"
+            ],
+            [
+              "Resident, annual",
+              "$31",
+              "$10",
+              "$41"
+            ],
+            [
+              "Resident, annual, age 65 or older",
+              "$17",
+              "$10",
+              "$27"
+            ],
+            [
+              "Resident combination (fishing and small game)",
+              "$60",
+              "$10",
+              "$70"
+            ],
+            [
+              "Resident combination, age 65 or older",
+              "$43",
+              "$10",
+              "$53"
+            ],
+            [
+              "Under 18, resident or visitor",
+              "No licence",
+              "Not needed",
+              "$0"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "South Dakota GFP: licence types and costs",
+              "url": "https://gfp.sd.gov/license-types/"
+            },
+            {
+              "title": "2026 South Dakota Fishing Handbook (PDF)",
+              "url": "https://gfp.sd.gov/UserDocs/nav/FishingHandbook_2026.pdf"
+            }
+          ],
+          "checked": "2026-12-06",
+          "note": "Two 1-day licences cost a visitor $52 with no stamp. A 3-day licence with the stamp costs $70. You buy the stamp only one time in a licence year, so a second 3-day trip costs $45."
+        },
+        {
+          "title": "Can you fish the border waters with a South Dakota license?",
+          "intro": "The rule changes with the neighbour state.",
+          "columns": [
+            "Border",
+            "What your licence covers"
+          ],
+          "rows": [
+            [
+              "Minnesota",
+              "A South Dakota or Minnesota licence covers the shared waters. You can launch or fish from either shore. Follow the rules of the state that licensed you"
+            ],
+            [
+              "Nebraska",
+              "A licence from either state covers the flowing Missouri River, its connected backwaters and the shared oxbow lakes. For 0.6 miles below Gavins Point Dam, an angler from a third state needs a Nebraska permit"
+            ],
+            [
+              "Iowa",
+              "Any licensed angler can fish the Big Sioux River border water from a boat or either bank. The stricter rule applies"
+            ],
+            [
+              "North Dakota",
+              "On the Missouri River near the line, follow the law of the state you are in"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "2026 South Dakota Fishing Handbook (PDF)",
+              "url": "https://gfp.sd.gov/UserDocs/nav/FishingHandbook_2026.pdf"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "South Dakota daily and possession limits",
+          "intro": "Statewide limits from the 2026 handbook. Many named waters and the border waters are different.",
+          "columns": [
+            "Fish",
+            "Daily",
+            "Possession"
+          ],
+          "rows": [
+            [
+              "Walleye, sauger and saugeye",
+              "4, only one 20 inches or longer",
+              "8"
+            ],
+            [
+              "Northern pike",
+              "6",
+              "12"
+            ],
+            [
+              "Largemouth and smallmouth bass, in total",
+              "5",
+              "10"
+            ],
+            [
+              "Trout, salmon and splake, in total",
+              "5",
+              "10"
+            ],
+            [
+              "Yellow perch",
+              "15",
+              "30"
+            ],
+            [
+              "Crappie",
+              "15",
+              "30"
+            ],
+            [
+              "Sunfish, in total",
+              "15",
+              "30"
+            ],
+            [
+              "Catfish, in total",
+              "10, only one flathead 30 inches or longer",
+              "20"
+            ],
+            [
+              "Muskellunge and tiger muskie",
+              "Release all",
+              "Release all"
+            ],
+            [
+              "Paddlefish",
+              "Special permit only",
+              "Special permit only"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "2026 South Dakota Fishing Handbook (PDF)",
+              "url": "https://gfp.sd.gov/UserDocs/nav/FishingHandbook_2026.pdf"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "One day on the water",
+            "permit": "Non-resident 1-day licence: $26. No Habitat Stamp.",
+            "authority": "GFP licence costs",
+            "source": "https://gfp.sd.gov/license-types/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "A weekend on Lake Oahe or Lake Sharpe",
+            "permit": "Non-resident 3-day licence and Habitat Stamp: $70.",
+            "authority": "2026 Fishing Handbook",
+            "source": "https://gfp.sd.gov/UserDocs/nav/FishingHandbook_2026.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "More than one long trip",
+            "permit": "Non-resident annual licence and Habitat Stamp: $105.",
+            "authority": "2026 Fishing Handbook",
+            "source": "https://gfp.sd.gov/UserDocs/nav/FishingHandbook_2026.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Children under 18",
+            "permit": "No licence. They keep their own limit.",
+            "authority": "GFP licence costs",
+            "source": "https://gfp.sd.gov/license-types/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Fishing from tribal shore",
+            "permit": "Ask the tribe. You can need a tribal licence or access permit.",
+            "authority": "GFP licence requirements",
+            "source": "https://gfp.sd.gov/fish-requirements/",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Choose 1 day, 3 days or the full year, then add the stamp.",
+          "Carry your photo ID with the licence.",
+          "Check the handbook for a special limit on your lake.",
+          "Check for tribal land if you fish from shore.",
+          "If you fish a border water, read that state’s rule in the table."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a South Dakota fishing license for non-residents?",
+          "a": "For 2026 the annual licence is $80, 3 days is $45 and 1 day is $26. The annual and 3-day licences also need the $25 Habitat Stamp, so they cost $105 and $70. An agent fee of up to $4 can apply."
+        },
+        {
+          "q": "Do I need a Habitat Stamp to fish in South Dakota?",
+          "a": "Yes, if you are 18 or older and buy an annual or 3-day licence. It is $10 for residents and $25 for visitors, one time each licence year. A 1-day licence does not need it."
+        },
+        {
+          "q": "What age do you need a fishing license in South Dakota?",
+          "a": "From age 18. Residents and visitors under 18 need no licence and can keep their own limit."
+        },
+        {
+          "q": "How much is a senior fishing license in South Dakota?",
+          "a": "A resident aged 65 or older pays $17 for the annual licence plus the $10 Habitat Stamp. The visitor list has no senior price."
+        },
+        {
+          "q": "How long is a South Dakota annual fishing license good for?",
+          "a": "The 2026 licence is good from December 15, 2025 to January 31, 2027."
+        },
+        {
+          "q": "Do I need a tribal license to fish the Missouri River in South Dakota?",
+          "a": "From a boat on the Missouri River and its reservoirs, a non-member needs only the state licence. From tribal shore you can need a tribal licence or access permit. Inland waters over Indian trust land need a tribal licence."
+        },
+        {
+          "q": "Can a visitor snag paddlefish in South Dakota?",
+          "a": "Only with a permit from the state lottery draw. The 2026 handbook lists 50 visitor snagging permits at $50 for October below Gavins Point Dam. The May season on Lake Francis Case has no visitor permits."
+        },
+        {
+          "q": "When is free fishing weekend in South Dakota?",
+          "a": "The 2026 handbook gave May 15 to 17, 2026. Look for the new dates from Game, Fish and Parks before you plan a trip around it."
+        }
+      ]
     },
     {
       "id": "us-tennessee",
@@ -18594,14 +19748,19 @@
         "url": "https://www.ifs.tas.gov.au/the-rules/angling-licence"
       },
       "buyUrl": "https://www.ifs.tas.gov.au/anglers/manage",
-      "summary": "An inland angling licence is required from age 14, including for most farm dams. Ordinary sea fishing with a rod needs no licence, but several marine methods and species need separate licences.",
+      "summary": "A Tasmanian inland angling licence costs $96 for an adult with one rod for the 2026-27 season. Short licences are $29 for 48 hours, $49 for 7 days and $76 for 28 days. You need one from age 14 to fish lakes and rivers. Rod and line fishing in the sea needs no licence.",
       "whoNeedsOne": [
-        "Anglers aged 14 or over in inland waters."
+        "Anyone aged 14 or older who fishes inland water with a rod, reel or line. Farm dams on private land count.",
+        "Anglers aged 14 to 17 need a licence too, but it is free.",
+        "Anyone aged 10 or older who fishes for whitebait, with a separate whitebait licence.",
+        "Sea fishers who use a rock lobster pot, ring or dive, take abalone or scallops, or use a graball net, mullet net, beach seine or set line."
       ],
       "exemptions": [
-        "Children under 14 may use one rod without an inland licence.",
-        "Anglers aged 14–17 still need an inland licence, but it is free.",
-        "Registered private fisheries have separate arrangements."
+        "Children under 14 with a single rod at an open inland water.",
+        "Anyone who fishes with rod and line in the sea.",
+        "Anyone at a registered private fishery.",
+        "Anyone who fishes for native fish, such as bream, in the listed indigenous fish waters. An unlicensed angler must release any trout.",
+        "Aboriginal fishers need no recreational sea fishing licence, but may need a Unique Identifying Code."
       ],
       "options": [
         {
@@ -18647,37 +19806,358 @@
       ],
       "extras": [
         {
-          "name": "Marine fishing licence",
-          "when": "For rock lobster, abalone, scallops, specified nets or set lines.",
-          "price": null,
+          "name": "Second rod, adult season",
+          "when": "Added to a one-rod adult season licence. For a short-term, senior, pensioner, young adult or 80+ licence the second rod is $9.50.",
+          "price": 19.5,
           "currency": "AUD"
         },
         {
           "name": "Whitebait licence",
-          "when": "For recreational whitebait fishing under its separate rules.",
+          "when": "Sold from 1 July to 11 November. It is $29 from age 80.",
           "price": 39,
+          "currency": "AUD"
+        },
+        {
+          "name": "Sea fishing licence, first type",
+          "when": "For rock lobster, abalone, scallops, nets or set lines. Each further type bought with it is $9.80. Concession price: $39.20.",
+          "price": 68.6,
           "currency": "AUD"
         }
       ],
-      "saltwater": "No licence is required for ordinary rod and line fishing. Marine licences run from 1 November to 31 October.",
+      "saltwater": "Rod and line fishing in the sea needs no licence. Rock lobster, abalone, scallops, nets and set lines need a sea fishing licence: $68.60 for the first type, or $39.20 with a concession. It is valid until 31 October 2027.",
       "guidedTrips": null,
       "keyRules": [
-        "Buy the correct one-rod or two-rod licence.",
-        "Check the open season for your inland water."
+        "Buy the two-rod licence if you want to fish with two rods.",
+        "Most inland waters have a closed season. Check yours before you travel.",
+        "The Seaward Limit divides inland and sea rules. On the River Derwent you need an inland licence to take trout upstream of the line from Dowsings Point to Store Point, although that water is marine.",
+        "Measure trout from the snout to the fork of the tail. Measure bream to the end of the tail.",
+        "Bag and size limits change from water to water."
       ],
-      "howToBuy": "Buy inland licences online, through Service Tasmania or licence agents. Buy marine licences through the Tasmanian recreational sea fishing portal.",
+      "howToBuy": "Buy an inland licence on the Inland Fisheries Service site, at a Service Tasmania shop, or at many tackle, outdoor and sports stores in Tasmania. Buy a sea licence at reclicence.fishing.tas.gov.au or a Service Tasmania centre.",
       "sources": [
         {
-          "title": "Inland licences and 2026–27 fees",
+          "title": "Inland Fisheries Service: Angling Licence (2026-27 prices)",
           "url": "https://www.ifs.tas.gov.au/the-rules/angling-licence"
         },
         {
-          "title": "Marine fishing licences",
+          "title": "Inland Fisheries Service: Season Dates and Times",
+          "url": "https://www.ifs.tas.gov.au/the-rules/season-dates-and-times"
+        },
+        {
+          "title": "Fishing Tasmania: Recreational Sea Fishing Licences",
           "url": "https://fishing.tas.gov.au/recreational-fishing/recreational-sea-fishing-licences"
+        },
+        {
+          "title": "Inland Fisheries Service: Whitebait Recreational Fishery",
+          "url": "https://www.ifs.tas.gov.au/whitebait-recreational-fishery"
+        },
+        {
+          "title": "Inland Fisheries Service: The Seaward Limit",
+          "url": "https://www.ifs.tas.gov.au/the-rules/the-seaward-limit"
+        },
+        {
+          "title": "Inland Fisheries Service: Bag and Size Limits",
+          "url": "https://www.ifs.tas.gov.au/the-rules/bag-and-size-limits"
         }
       ],
-      "checked": "2026-11-21",
-      "contentModified": "2026-11-15"
+      "checked": "2026-12-06",
+      "contentModified": "2026-12-06",
+      "title": "Tasmania Fishing Licence Cost: 2026-27 Trout and Sea Fees",
+      "description": "Tasmania fishing licence prices for 2026-27: $29 for 48 hours, $49 for 7 days, $96 a season with one rod. See who needs one and when sea fishing is free.",
+      "feeTables": [
+        {
+          "title": "Tasmania inland fishing licence prices, 2026-27",
+          "intro": "The Inland Fisheries Service sells one price to locals and visitors. All prices are in Australian dollars. A season runs from 1 August to 31 July.",
+          "columns": [
+            "Licence",
+            "1 rod",
+            "2 rods"
+          ],
+          "rows": [
+            [
+              "48 hours",
+              "$29.00",
+              "$38.50"
+            ],
+            [
+              "7 days",
+              "$49.00",
+              "$58.50"
+            ],
+            [
+              "28 days",
+              "$76.00",
+              "$85.50"
+            ],
+            [
+              "Season, adult",
+              "$96.00",
+              "$115.50"
+            ],
+            [
+              "Season, Seniors Card",
+              "$76.00",
+              "$85.50"
+            ],
+            [
+              "Season, pensioner",
+              "$52.50",
+              "$62.00"
+            ],
+            [
+              "Season, age 18 to 21",
+              "$52.50",
+              "$62.00"
+            ],
+            [
+              "Season, age 80 and older",
+              "$29.00",
+              "$38.50"
+            ],
+            [
+              "Season, age 14 to 17",
+              "No fee",
+              "No fee"
+            ],
+            [
+              "Five seasons, adult",
+              "$480.00",
+              "$578.00"
+            ],
+            [
+              "Five seasons, Seniors Card",
+              "$382.00",
+              "$431.00"
+            ],
+            [
+              "Five seasons, pensioner",
+              "$264.50",
+              "$313.50"
+            ],
+            [
+              "Five seasons, age 80 and older",
+              "$145.00",
+              "$192.50"
+            ]
+          ],
+          "note": "Show a Seniors Card or Pensioner Concession Card when you buy. A Health Care Card or a Veteran Gold, White or Orange card does not qualify for the pensioner price. A replacement licence is $3.50.",
+          "sources": [
+            {
+              "title": "Inland Fisheries Service: Angling Licence (2026-27 prices)",
+              "url": "https://www.ifs.tas.gov.au/the-rules/angling-licence"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Do you need a licence for sea fishing in Tasmania?",
+          "intro": "Fishing Tasmania needs a licence for gear and shellfish, not for a rod. The current sea licence year is 1 November 2026 to 31 October 2027, and no short-term sea licence is sold.",
+          "columns": [
+            "What you do",
+            "Licence",
+            "2026-27 cost"
+          ],
+          "rows": [
+            [
+              "Rod and line in the sea",
+              "None",
+              "Free"
+            ],
+            [
+              "Rock lobster by pot, ring or dive",
+              "Sea fishing licence",
+              "$68.60 for the first type"
+            ],
+            [
+              "Abalone or scallops",
+              "Sea fishing licence",
+              "$68.60 for the first type"
+            ],
+            [
+              "Graball net, mullet net, beach seine or set line",
+              "Sea fishing licence",
+              "$68.60 for the first type"
+            ],
+            [
+              "A further type, bought at the same time",
+              "Added to the sea licence",
+              "$9.80 each"
+            ],
+            [
+              "A further type, added later",
+              "Added to the sea licence",
+              "$19.60"
+            ],
+            [
+              "Concession card holders and under 16",
+              "Sea fishing licence",
+              "$39.20 for the first type"
+            ]
+          ],
+          "note": "All the licensed sea types except the beach seine are closed to children under 10. Season dates and catch limits also apply.",
+          "sources": [
+            {
+              "title": "Fishing Tasmania: Recreational Sea Fishing Licences",
+              "url": "https://fishing.tas.gov.au/recreational-fishing/recreational-sea-fishing-licences"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Tasmanian trout season dates, 2026-27",
+          "intro": "These are the key dates from the Inland Fisheries Service. Check your own water in the InFish app or the Tasmanian Inland Fishing Code.",
+          "columns": [
+            "Water",
+            "Opens",
+            "Closes"
+          ],
+          "rows": [
+            [
+              "Most waters (brown trout waters)",
+              "1 August 2026",
+              "2 May 2027"
+            ],
+            [
+              "Designated rainbow trout waters",
+              "3 October 2026",
+              "30 May 2027"
+            ],
+            [
+              "Canal Bay, Yingina / Great Lake",
+              "28 November 2026",
+              "28 March 2027"
+            ],
+            [
+              "Rest of Yingina / Great Lake",
+              "Open all year",
+              "Open all year"
+            ],
+            [
+              "Lakes Pedder, Burbury, Barrington and King William",
+              "Open all year",
+              "Open all year"
+            ],
+            [
+              "River Derwent below the New Norfolk Bridge",
+              "Open all year",
+              "Open all year"
+            ],
+            [
+              "Whitebait waters",
+              "1 October",
+              "11 November"
+            ]
+          ],
+          "note": "Lakes Mackintosh and Rosebery close on 30 May 2027. At some waters you may fish only from one hour before sunrise to three hours after sunset.",
+          "sources": [
+            {
+              "title": "Inland Fisheries Service: Season Dates and Times",
+              "url": "https://www.ifs.tas.gov.au/the-rules/season-dates-and-times"
+            },
+            {
+              "title": "Inland Fisheries Service: Whitebait Recreational Fishery",
+              "url": "https://www.ifs.tas.gov.au/whitebait-recreational-fishery"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "A weekend of trout fishing",
+            "permit": "48-hour inland licence: $29 with one rod, $38.50 with two.",
+            "authority": "Inland Fisheries Service",
+            "source": "https://www.ifs.tas.gov.au/the-rules/angling-licence",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "A one-week fly fishing trip",
+            "permit": "7-day inland licence: $49 with one rod. It costs less than two 48-hour licences.",
+            "authority": "Inland Fisheries Service",
+            "source": "https://www.ifs.tas.gov.au/the-rules/angling-licence",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "A month in a camper",
+            "permit": "28-day inland licence: $76 with one rod. A senior with a Seniors Card pays the same $76 for the full season.",
+            "authority": "Inland Fisheries Service",
+            "source": "https://www.ifs.tas.gov.au/the-rules/angling-licence",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Flathead from a beach or charter",
+            "permit": "No licence for rod and line in the sea. Size and bag limits apply.",
+            "authority": "Fishing Tasmania",
+            "source": "https://fishing.tas.gov.au/recreational-fishing/recreational-sea-fishing-licences",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "A dive for abalone or rock lobster",
+            "permit": "Sea fishing licence: $68.60 for the first type, $9.80 for the second. There is no short-term version.",
+            "authority": "Fishing Tasmania",
+            "source": "https://fishing.tas.gov.au/recreational-fishing/recreational-sea-fishing-licences",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Bream in a coastal lagoon",
+            "permit": "No licence in the listed indigenous fish waters. Release any trout.",
+            "authority": "Inland Fisheries Service",
+            "source": "https://www.ifs.tas.gov.au/the-rules/season-dates-and-times",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Teenagers aged 14 to 17",
+            "permit": "Free junior licence. They must still get it.",
+            "authority": "Inland Fisheries Service",
+            "source": "https://www.ifs.tas.gov.au/the-rules/angling-licence",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Decide: inland water, sea, or both.",
+          "Count the rods. Choose one or two.",
+          "Choose 48 hours, 7 days, 28 days or the season.",
+          "Get the free licence for each angler aged 14 to 17.",
+          "Check that your lake or river is open on your dates.",
+          "Read the bag and size limit for that water.",
+          "Bring your Seniors Card or Pensioner Concession Card."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a fishing licence in Tasmania?",
+          "a": "For 2026-27 an adult inland licence with one rod is $96 for the season, $76 for 28 days, $49 for 7 days or $29 for 48 hours. A second rod adds $19.50 to the adult season licence and $9.50 to a short licence."
+        },
+        {
+          "q": "Do you need a fishing licence in Tasmania for the sea?",
+          "a": "Not for rod and line. Fishing Tasmania says you need a sea licence for rock lobster, abalone, scallops, graball nets, mullet nets, beach seines and set lines."
+        },
+        {
+          "q": "Do tourists pay more for a Tasmanian fishing licence?",
+          "a": "No. The Inland Fisheries Service price list has no separate price for visitors. Visitors can buy the 48-hour, 7-day or 28-day licence."
+        },
+        {
+          "q": "What age do you need a fishing licence in Tasmania?",
+          "a": "From 14 in inland waters. The licence is free for ages 14 to 17. A child under 14 may fish an open inland water with a single rod and no licence."
+        },
+        {
+          "q": "Do you need a licence to fish a farm dam in Tasmania?",
+          "a": "Yes. From age 14 you need an inland angling licence at a farm dam on private property. A registered private fishery is the exception."
+        },
+        {
+          "q": "When is trout season in Tasmania?",
+          "a": "Most waters opened on 1 August 2026 and close on 2 May 2027. Designated rainbow trout waters run from 3 October 2026 to 30 May 2027. Some lakes, such as Lake Pedder and most of Yingina / Great Lake, are open all year."
+        },
+        {
+          "q": "When does a Tasmanian fishing licence expire?",
+          "a": "A season inland licence ends on 31 July. A sea fishing licence bought now ends on 31 October 2027."
+        },
+        {
+          "q": "Do pensioners need a fishing licence in Tasmania?",
+          "a": "Yes, at a lower price. A one-rod season is $52.50 with a Pensioner Concession Card, $76 with a Seniors Card and $29 from age 80."
+        }
+      ]
     },
     {
       "id": "au-victoria",

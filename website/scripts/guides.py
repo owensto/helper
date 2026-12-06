@@ -407,7 +407,7 @@ def install(pages, root, origin, add, trips, trip_card, intro, bread):
     florida = pages.get('/destinations/florida-keys/')
     if florida:
         florida['body'] += '<section class="wrap panel"><h2>Does your Florida outing need a license?</h2><p>Check shore, pier, and charter coverage with the <a href="/guides/florida-visitor-fishing-license-planner/">Florida visitor fishing license planner</a>.</p></section>'
-        florida['body'] += '<section class="wrap panel"><h2>Is this your first tarpon trip?</h2><p>Compare the region, method and release plan in the <a href="/guides/first-tarpon-fishing-trip/">Florida tarpon starter guide</a>.</p></section>'
+        florida['body'] += '<section class="wrap panel"><h2>Is this your first tarpon trip?</h2><p>Compare the region, method and release plan in the <a href="/guides/first-tarpon-fishing-trip/">first Florida tarpon trip guide</a>.</p></section>'
         florida['modified'] = '2026-11-15'
     for path in ['/species/tarpon/', '/species/indo-pacific-tarpon/']:
         if path in pages:

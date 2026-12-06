@@ -1,0 +1,118 @@
+{
+ "page": "/species/smallmouth-bass/",
+ "afterHeading": "How do you tell a smallmouth bass from a largemouth bass",
+ "title": "Smallmouth, largemouth or spotted bass? Field ID key",
+ "intro": "Choose what you see on the fish. The key uses the marks on the Texas Parks and Wildlife and Missouri Department of Conservation pages. Answer each question.",
+ "names": {
+  "smallmouth": "smallmouth bass",
+  "largemouth": "largemouth bass",
+  "spotted": "spotted bass (or a close relative such as Guadalupe or Alabama bass)"
+ },
+ "note": "The key shows which fish the traits match. It is not a legal identification. Small young largemouth bass do not show the long jaw. Check the agency rule for your water before you keep a fish.",
+ "traits": [
+  {
+   "id": "jaw",
+   "question": "With the mouth closed, where does the upper jaw end?",
+   "options": [
+    {
+     "label": "Well behind the back edge of the eye",
+     "points": {
+      "smallmouth": 0,
+      "largemouth": 3,
+      "spotted": 0
+     }
+    },
+    {
+     "label": "At or in front of the back edge of the eye",
+     "points": {
+      "smallmouth": 2,
+      "largemouth": 0,
+      "spotted": 2
+     }
+    }
+   ],
+   "sourceLabel": "Texas Parks and Wildlife: bass identification",
+   "sourceUrl": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/freshwater-fishing/bass-identification"
+  },
+  {
+   "id": "side",
+   "question": "What marks are on the side?",
+   "options": [
+    {
+     "label": "Separate vertical bars",
+     "points": {
+      "smallmouth": 3,
+      "largemouth": 0,
+      "spotted": 0
+     }
+    },
+    {
+     "label": "A broad, continuous dark stripe",
+     "points": {
+      "smallmouth": 0,
+      "largemouth": 3,
+      "spotted": 0
+     }
+    },
+    {
+     "label": "An irregular, broken stripe",
+     "points": {
+      "smallmouth": 0,
+      "largemouth": 0,
+      "spotted": 3
+     }
+    }
+   ],
+   "sourceLabel": "Texas Parks and Wildlife: bass identification",
+   "sourceUrl": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/freshwater-fishing/bass-identification"
+  },
+  {
+   "id": "belly",
+   "question": "What is on the belly?",
+   "options": [
+    {
+     "label": "Rows of dark spots",
+     "points": {
+      "smallmouth": 0,
+      "largemouth": 0,
+      "spotted": 3
+     }
+    },
+    {
+     "label": "No rows of dark spots",
+     "points": {
+      "smallmouth": 1,
+      "largemouth": 1,
+      "spotted": 0
+     }
+    }
+   ],
+   "sourceLabel": "Texas Parks and Wildlife: bass identification",
+   "sourceUrl": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/freshwater-fishing/bass-identification"
+  },
+  {
+   "id": "dorsal",
+   "question": "Are the two dorsal fins connected?",
+   "options": [
+    {
+     "label": "Yes, clearly connected",
+     "points": {
+      "smallmouth": 1,
+      "largemouth": 0,
+      "spotted": 0
+     }
+    },
+    {
+     "label": "No, nearly divided",
+     "points": {
+      "smallmouth": 0,
+      "largemouth": 2,
+      "spotted": 0
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: largemouth bass",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/largemouth-bass"
+  }
+ ]
+}

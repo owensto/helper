@@ -20,7 +20,7 @@ UNDISCOVERED = set(('alabama alaska arizona california colorado connecticut fede
 NOT_A_FISH_NAME = r'(?! (?:border|Bridge|Inlet|River|river|Rivers|basin|Basin|drainage|Valley|pollock|pompano|gar|bass|largemouth|cichlid|blackfish|plaice|skate|whitefish|rig|strain|stone crab|snook|paddlefish|silverside|kite|State University|Museum)\b)'
 
 # A state whose agency is cited only for a lookalike fish (Missouri smallmouth marks on the shoal bass page).
-NOT_HOME_WATER = {'/species/shoal-bass/': {'us-missouri'}, '/species/striped-bass/': {'us-hawaii'}}
+NOT_HOME_WATER = {'/species/shoal-bass/': {'us-missouri'}, '/species/striped-bass/': {'us-hawaii'}, '/species/tarpon/': {'us-colorado'}, '/species/smallmouth-bass/': {'us-florida', 'us-louisiana'}}
 
 
 def first_paragraph(body, links):

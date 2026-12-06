@@ -15,6 +15,10 @@ PLACES = {
     '/continents/south-america/': ('<section class="section library-section">', '<section class="wrap prose-block" data-related-collections>'),
     '/north-america/united-states/texas/': ('<section class="section library-section">', '<section class="wrap prose-block" data-related-collections>'),
     '/destinations/bozeman/': ('<div class="wrap"><div class="facts">', '<section class="wrap profile-species" id="target-species">'),
+    '/destinations/yakutat/': ('<div class="wrap"><div class="facts">', '<section class="wrap profile-species" id="target-species">'),
+    '/environments/piers-jetties-bridges/': ('<section class="section article-section">', '<section class="wrap prose-block" data-related-collections>'),
+    '/environments/surf-beaches/': ('<section class="section article-section">', '<section class="wrap prose-block" data-related-collections>'),
+    '/environments/kayak-fishing/': ('<section class="section article-section">', '<section class="wrap prose-block" data-related-collections>'),
     '/tools/weather/': ('<section class="tool-guide">', '</section>'),
     '/tools/tides/': ('<section class="tool-guide">', '<h2>Tide questions</h2>'),
 }

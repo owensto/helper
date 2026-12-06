@@ -67,6 +67,18 @@ MAX_1206_C2 = {
 }
 ANSWER_PAGES += [path for paths in MAX_1206_C2.values() for path in paths]
 
+# MAX 2026-12-06 cycle 3.
+MAX_1206_C3 = {
+    'Fishing licences': ['/fishing-licenses/' + j + '/' for j in ('us-massachusetts', 'us-north-dakota', 'us-south-dakota', 'ca-alberta', 'au-tasmania')],
+    'Fish and local names': ['/species/' + f + '/' for f in ('giant-trevally', 'pacific-bluefin-tuna', 'greater-amberjack', 'smallmouth-bass', 'king-mackerel', 'alligator-gar')],
+    'Waters and trip guides': ['/trip-types/' + s + '/' for s in ('ontario-fly-in-fishing', 'okeechobee-wild-shiner-bass', 'lake-winnipeg-greenbacks', 'fraser-white-sturgeon', 'andros-bonefishing', 'cabo-striped-marlin', 'cairns-heavy-tackle-black-marlin')] + [
+        '/destinations/yakutat/', '/north-america/united-states/texas/lake-fork-lake-and-reservoir-bass/',
+        '/north-america/united-states/georgia/chattahoochee-below-buford-dam-river-trout-and-grayling/',
+        '/north-america/united-states/florida/islamorada-flats-saltwater-flats/',
+        '/environments/piers-jetties-bridges/', '/environments/surf-beaches/', '/environments/kayak-fishing/'],
+}
+ANSWER_PAGES += [path for paths in MAX_1206_C3.values() for path in paths]
+
 
 def feeds(dist, pages, root, origin):
     if not origin:
@@ -95,6 +107,10 @@ def feeds(dist, pages, root, origin):
     topics['Waters and trip guides'] += MAX_1206_TRIPS
     for topic, paths in MAX_1206_C2.items():
         topics[topic] += paths
+    for topic, paths in MAX_1206_C3.items():
+        topics[topic] += paths
+    # Tide hub, then the state tide pages (the station pages are one click below).
+    topics['Tide charts'] = ['/tides/'] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)
     lines=['# Castward','','> Fishing trip guides, water guides, gear comparisons, and planning tools.','','Castward publishes destination and preparation information. Each fee, date and limit names the fisheries agency page it came from and the date we checked it. Confirm current rules with the cited fisheries authority.','','Full text answers and FAQs for the main pages: '+origin+'/llms-full.txt','How we check facts and correct errors: '+origin+'/about/']
     seen=set()
     for topic, paths in topics.items():
