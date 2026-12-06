@@ -31,8 +31,8 @@
       "checked": "2026-11-11"
     },
     "texas-slam": {
-      "title": "Saltwater Bag and Length Limits — Texas Parks & Wildlife",
-      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits",
+      "title": "Rebounding Flounder — Texas Parks & Wildlife Magazine, June 2012",
+      "url": "https://tpwmagazine.com/archive/2012/jun/ed_2_flounder/",
       "checked": "2026-12-06"
     },
     "texas-names": {
@@ -44,11 +44,6 @@
       "title": "Spotted Seatrout Fishery of the Gulf of Mexico — Gulf States Marine Fisheries Commission",
       "url": "https://www.gsmfc.org/publications/gsmfc%20number%20087.pdf",
       "checked": "2026-11-11"
-    },
-    "lowcountry-slam": {
-      "title": "Red Drum Marine Species Profile — South Carolina DNR",
-      "url": "https://www.dnr.sc.gov/marine/species/reddrum.html",
-      "checked": "2026-12-06"
     },
     "lowcountry-names": {
       "title": "Your Guide to Fishing on Hilton Head Island",
@@ -366,8 +361,8 @@
       "checked": "2026-11-11"
     },
     "doormat": {
-      "title": "Summer Flounder (Fluke) — NOAA Fisheries",
-      "url": "https://www.fisheries.noaa.gov/species/summer-flounder",
+      "title": "Rhode Island Recreational Saltwater Fishing magazine 2018 — RI Division of Marine Fisheries",
+      "url": "https://dem.ri.gov/sites/g/files/xkgbur861/files/programs/bnatres/marine/pdf/2018recmag.pdf",
       "checked": "2026-12-06"
     },
     "welsh-sewin": {
@@ -379,6 +374,11 @@
       "title": "Wai‘anae Baseline Environmental Study: ulua and papio — Hawaii DLNR",
       "url": "https://files.hawaii.gov/dlnr/reports-to-the-legislature/2009/bd/BD09-WaianaeBaselineEnvironmentalStudyFeb09.pdf",
       "checked": "2026-11-11"
+    },
+    "texas-limits": {
+      "title": "Saltwater Bag and Length Limits — Texas Parks & Wildlife",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits",
+      "checked": "2026-12-06"
     }
   },
   "regions": [
@@ -440,20 +440,10 @@
             "Flounder"
           ],
           "sources": [
-            "mississippi-slam",
-            "lowcountry-slam"
-          ],
-          "also_in": [
-            "lowcountry"
+            "mississippi-slam"
           ],
           "alternate_anchors": [
             "lowcountry-inshore-slam"
-          ],
-          "regional_notes": [
-            {
-              "region": "lowcountry",
-              "meaning": "A redfish, speckled trout, and flounder caught during the same day."
-            }
           ],
           "example": "We have the redfish and trout. One flounder would finish the slam."
         },
@@ -509,7 +499,7 @@
     {
       "id": "texas",
       "name": "Texas Gulf Coast",
-      "intro": "The usual Texas slam has a red, a trout, and a flounder. Down near South Padre, snook changes the game.",
+      "intro": "The Texas slam is a trout, a redfish, and a flounder in one day. Bull reds and specks are the everyday words.",
       "terms": [
         {
           "term": "Bull red",
@@ -539,36 +529,9 @@
           "species": [],
           "sources": [
             "midatlantic-names",
-            "texas-slam"
+            "texas-limits"
           ],
           "example": "Check the current size rules before you call it a slot fish."
-        },
-        {
-          "term": "South Texas grand slam",
-          "meaning": "The South Texas slam plus a tarpon in the same day.",
-          "species": [
-            "Red drum",
-            "Spotted seatrout",
-            "Common snook",
-            "Atlantic tarpon"
-          ],
-          "sources": [
-            "texas-slam"
-          ],
-          "example": "Now a tarpon would finish the South Texas grand slam."
-        },
-        {
-          "term": "South Texas slam",
-          "meaning": "A redfish, spotted seatrout, and snook caught in one day; this local version replaces the flounder with snook.",
-          "species": [
-            "Red drum",
-            "Spotted seatrout",
-            "Common snook"
-          ],
-          "sources": [
-            "texas-slam"
-          ],
-          "example": "That snook gives us a South Texas slam."
         },
         {
           "term": "Speck",
@@ -583,7 +546,7 @@
         },
         {
           "term": "Texas slam",
-          "meaning": "The traditional one-day combination of redfish, spotted seatrout, and southern flounder.",
+          "meaning": "A trout, a redfish, and a flounder caught by one angler in a single day.",
           "species": [
             "Red drum",
             "Spotted seatrout",
@@ -924,7 +887,7 @@
         },
         {
           "term": "Doormat",
-          "meaning": "A very large summer flounder (fluke), typically a heavy mature fish well above the legal minimum length.",
+          "meaning": "A very large summer flounder (fluke). A Rhode Island Division of Marine Fisheries magazine uses the word for a 10 lb fish.",
           "species": [
             "Summer flounder"
           ],

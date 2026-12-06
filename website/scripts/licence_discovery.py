@@ -19,6 +19,9 @@ UNDISCOVERED = set(('alabama alaska arizona california colorado connecticut fede
 # 'Alaska pollock' or 'Florida pompano' is a fish name, not a place where this fish lives.
 NOT_A_FISH_NAME = r'(?! (?:border|Bridge|Inlet|River|river|Rivers|basin|Basin|drainage|Valley|pollock|pompano|gar|bass|largemouth|cichlid|blackfish|plaice|skate|whitefish|rig|strain|stone crab|snook|paddlefish|silverside|kite|State University|Museum)\b)'
 
+# A state whose agency is cited only for a lookalike fish (Missouri smallmouth marks on the shoal bass page).
+NOT_HOME_WATER = {'/species/shoal-bass/': {'us-missouri'}}
+
 
 def first_paragraph(body, links):
     pattern = r'(<h1\b[^>]*>.*?</h1>.*?<p\b[^>]*>)(.*?)(</p>)'
@@ -68,7 +71,7 @@ def install(pages, root, trips):
         text = re.sub(r'(?:as far (?:north|south|east|west) as|strays? (?:north|south) to|University of|Museum of)\s+(?:[A-Z][a-z]+ ?){1,2}', ' ', text)
         # 'Georgia' between dots in a FishBase country list is the country, not the US state.
         text = re.sub(r'·\s*Georgia\s*·', '·', text)
-        matches = [r for r in us.values() if r['id'] != 'us-federal' and
+        matches = [r for r in us.values() if r['id'] != 'us-federal' and r['id'] not in NOT_HOME_WATER.get(path, ()) and
                    re.search(r'\b' + re.escape(r['name']) + r'\b' + NOT_A_FISH_NAME, text)]
         if matches:
             page['body'] = first_paragraph(page['body'], 'fishing licences for ' + ', '.join(anchor(r, short=True) for r in matches))
