@@ -411,19 +411,11 @@
     ],
     "regex": [
       [
-        "<span class=\"eyebrow\">CONTINENT → EDITORIAL REGION → COUNTRY</span><h1>South America</h1><p>(\\d+) existing trip profiles across (\\d+) country and jurisdiction collections\\.[^<]*</p>",
+        "<span class=\"eyebrow\">CONTINENT → REGION → COUNTRY</span><h1>South America</h1><p>(\\d+) fishing trips across (\\d+) countries[^<]*</p>",
         "<span class=\"eyebrow\">SOUTH AMERICA</span><h1>Fishing in South America</h1><p>\\1 trip pages in \\2 countries, with the season and the permit that each fisheries agency publishes.</p>"
       ],
       [
         "<div class=\"readiness-bar\">[^<]*</div>",
-        ""
-      ],
-      [
-        "EDITORIAL REGION · (\\d+) PROFILES",
-        "REGION · \\1 TRIPS"
-      ],
-      [
-        "<div class=\"spaced\"><a class=\"btn outline\" href=\"/production/south-america/\">[^<]*</a></div>",
         ""
       ],
       [

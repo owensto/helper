@@ -131,14 +131,14 @@ for r in REGIONS:
  if r=='North America':
   alias('/continents/north-america/','/north-america/');alias('/regions/north-america/','/north-america/');continue
  cts=sorted({t['country'] for t in ts});groups=SUBREGIONS[r]
- cb=bread(r,('/continents/','World atlas'))+intro('CONTINENT → EDITORIAL REGION → COUNTRY',E(r),str(len(ts))+' existing trip profiles across '+str(len(cts))+' country and jurisdiction collections. These are retained profiles, not a claim of newly completed continent-wide research.')
+ cb=bread(r,('/continents/','World atlas'))+intro('CONTINENT → REGION → COUNTRY',E(r),str(len(ts))+' fishing trips across '+str(len(cts))+' countries and territories. Choose a country, then a water.')
  cb+='<section class="section library-section"><div class="wrap"><div class="readiness-bar">'+E(readiness(ts))+'</div><div class="section-head"><h2>Explore by region.</h2></div><div class="country-grid">'
  for g,countries in groups.items():
   gts=[t for t in ts if t['country'] in countries];gp='/continents/'+rs+'/regions/'+SLUG(g)+'/'
-  cb+=navcard(gp,g,len(gts),', '.join(sorted({t['country'] for t in gts})),'EDITORIAL REGION')
+  cb+=navcard(gp,g,len(gts),', '.join(sorted({t['country'] for t in gts})),'REGION')
   collection(gp,g,gts,('/continents/'+rs+'/',r),'Selected '+g+' fishing profiles, organized for local research and practical preparation. Region names are editorial groupings, not claims of a formal geographic standard.')
  cb+='</div><div class="section-head spaced"><h2>Browse country collections.</h2></div><div class="country-jump">'+''.join(f'<a class="pill" href="/countries/{SLUG(c)}/">{E(c)} ↗</a>' for c in cts)+'</div><div class="section-head spaced"><h2>Source-checked places to start.</h2></div>'+cards([t for t in ts if t.get('indexEligible')])
- cb+=f'<div class="spaced"><a class="btn outline" href="/production/{rs}/">Open this continent’s production queue ↗</a></div></div></section>'
+ cb+='</div></section>'
  add(path,r+' fishing by region and country | Fishing Atlas',str(len(ts))+' retained '+r+' fishing profiles with country, regional and production navigation.',cb,'continent',not indexable(ts))
  alias('/regions/'+rs+'/',path)
 conbody+='</div><div class="panel spaced"><span class="eyebrow">ANTARCTICA / NO TRIP INVENTORY</span><h2>A visible coverage gap, not an invented product.</h2><p class="spaced">Atlas has no recreational fishing trip profiles or booking product for Antarctica. It is not included in the six populated collections or in the trip count.</p></div></div></section>'
