@@ -137,9 +137,9 @@ def install(pages, root, origin, add, trips, types):
         body += '<section id="species"><h2>Know the species.</h2><div class="type-table-wrap"><table><thead><tr><th>Local name</th><th>Standard name</th></tr></thead><tbody>'
         for s in kind['species']:
             body += '<tr><td>' + E(s['local_name']) + '</td><td>' + E(s['standard_name']) + (('<small>' + E(s['role']) + '</small>') if s.get('role') else '') + '</td></tr>'
-        body += '</tbody></table></div></section><section id="where"><h2>Where to go.</h2><p>' + E(kind['region']) + '. These destination profiles match the named water or departure base. Each retains its own research status.</p><div class="type-destinations">'
+        body += '</tbody></table></div></section><section id="where"><h2>Where to go.</h2><p>' + E(kind['region']) + '. These destination profiles match the named water or departure base.</p><div class="type-destinations">'
         for trip in destinations:
-            tier = {'detailed-guide':'Source-checked guide','trip-brief':'Source-linked brief','preparation-brief':'Research pending · preparation profile'}[trip['contentTier']]
+            tier = {'detailed-guide':'Source-checked guide','trip-brief':'Source-linked brief','preparation-brief':'Planning notes'}[trip['contentTier']]
             body += '<div><a class="trip-art" href="' + E(trip['canonicalPath'], quote=True) + '">' + trip_photo(trip, '(max-width: 700px) 100vw, 50vw') + '</a><span class="eyebrow">' + E(tier) + '</span><h3>' + link(trip['canonicalPath'], trip['place']) + '</h3>' + link(planner_url(kind, trip['id']), 'Use this destination preset') + '</div>'
         body += '</div></section><section id="season"><span class="eyebrow">CHECKED 10 NOVEMBER 2026</span><h2>The season, with context.</h2>' + paragraphs(kind['season']['window']) + citations(kind, season=True)
         if kind['uncertainties']:

@@ -79,9 +79,9 @@ def install(pages, root, origin, add, trips, destinations):
         local = [c for c in classics if c['slug'] in s['classicIds']]
         if local:
             body += '<section class="wrap section"><span class="eyebrow">ASK FOR IT BY NAME</span><h2>Local classics.</h2><div class="style-classics">'+''.join('<a href="/trip-types/'+c['slug']+'/">'+E(c['name'])+' ↗</a>' for c in local)+'</div></section>'
-        body += '<section class="wrap section"><h2>Every matching trip.</h2><p>Matches use the catalog’s habitat, method, access and local-classic records. Research status stays with each trip. A style match does not confirm an operator or season.</p><label for="style-search">Find a species or place<input type="search" id="style-search" placeholder="A fish, region or destination"></label><p id="style-count" role="status">'+str(len(matches))+' destinations</p><ul class="style-trip-list">'
+        body += '<section class="wrap section"><h2>Every matching trip.</h2><p>Matches use the catalog’s habitat, method, access and local-classic records. A style match does not confirm an operator or season.</p><label for="style-search">Find a species or place<input type="search" id="style-search" placeholder="A fish, region or destination"></label><p id="style-count" role="status">'+str(len(matches))+' destinations</p><ul class="style-trip-list">'
         for r in matches:
-            status = {'detailed-guide':'Source-checked guide','trip-brief':'Source-linked brief','preparation-brief':'Research pending'}[r['tier']]
+            status = {'detailed-guide':'Source-checked guide','trip-brief':'Source-linked brief','preparation-brief':'Planning notes'}[r['tier']]
             body += '<li data-style-trip data-search="'+E(' '.join([r['name'],r['region'],*r['species']]),quote=True)+'"><a href="'+E(r['path'],quote=True)+'">'+E(r['name'])+'</a><span>'+E(r['region'])+' · '+status+'</span></li>'
         body += '</ul><p id="style-empty" hidden>No matching trip. Try another species or place.</p></section><script src="/assets/trip-types.js" defer></script>'
         add(path(s),s['name']+(' trips' if s['name'].lower().endswith('fishing') else ' fishing trips')+' | Castward',s['definition'],body,'trip-style')

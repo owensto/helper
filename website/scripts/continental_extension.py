@@ -142,7 +142,7 @@ for r in REGIONS:
  add(path,r+' fishing by region and country | Fishing Atlas',str(len(ts))+' retained '+r+' fishing profiles with country, regional and production navigation.',cb,'continent',not indexable(ts))
  alias('/regions/'+rs+'/',path)
 conbody+='</div><div class="panel spaced"><span class="eyebrow">ANTARCTICA / NO TRIP INVENTORY</span><h2>A visible coverage gap, not an invented product.</h2><p class="spaced">Atlas has no recreational fishing trip profiles or booking product for Antarctica. It is not included in the six populated collections or in the trip count.</p></div></div></section>'
-add('/continents/','Fishing around the world: continent and regional atlas | Fishing Atlas','Browse six populated continental fishing collections and their research status, with no invented Antarctic trip inventory.',conbody,'continents')
+add('/continents/','Fishing around the world: continent and regional atlas | Fishing Atlas','Browse fishing trips on six continents: North America, South America, Europe, Africa, Asia and Oceania. Pick a continent, then a country and a water.',conbody,'continents')
 alias('/destinations/','/continents/')
 # Queue records describe required work. Importing them cannot set an article's review state.
 queues={r:[] for r in REGIONS}

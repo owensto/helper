@@ -6,6 +6,18 @@ from functools import lru_cache
 from html import escape as E
 
 
+NON_PRIMARY_HOSTS = set("""flyfisherman.com sportfishingmag.com texasoutdoorsjournal.com carolinasportsman.com seward.com
+onthewater.com northernterritory.com fishingcairns.com.au globenewswire.com travelalaska.com lakeofthewoodsmn.com
+tourismchilliwack.com saltwatersportsman.com chesapeakebaysportfishing.com humdingersportfishing.com theflyshop.com
+warriorcabo.com calgarysflyshop.com gulfshores.com gohawaii.com visitfloridakeys.com visitflorida.com ccasouthcarolina.com southcarolinalowcountry.com""".split())
+
+
+def is_primary(url):
+    """Agency, museum and FishBase pages are references; magazines, shops, charters and tourism sites are not."""
+    host = url.split('/')[2].lower()
+    return (host[4:] if host.startswith('www.') else host) not in NON_PRIMARY_HOSTS
+
+
 @lru_cache(maxsize=1)
 def catalogs(root):
     load = lambda name: json.loads((root / 'src' / name).read_text())
@@ -290,7 +302,11 @@ def install(pages, root, add, trips, data):
             key = (a['name'], a['region'], a.get('language', 'English'))
             if key in seen:
                 continue
-            seen.add(key); aliases.append(a)
+            # A local name stays only with an agency or FishBase reference (no magazine, shop, charter or tourism credit).
+            primary = [u for u in a['sourceUrls'] if is_primary(u)]
+            if not primary:
+                continue
+            seen.add(key); aliases.append({**a, 'sourceUrls': primary})
         if aliases:
             body += '<p>Check the scientific name: one local name can mean different fish.</p><div class="field-table-scroll"><table><caption>Local-name sources · catalogue reviewed ' + E(names_reviewed) + '</caption><thead><tr><th>Name</th><th>Region</th><th>Source</th></tr></thead><tbody>'
             for a in aliases:
@@ -299,9 +315,11 @@ def install(pages, root, add, trips, data):
         else:
             body += '<p>Use the scientific name when you compare local names.</p>'
         body += '</section><section id="seasons"><h2>Seasons</h2>'
-        for season in s['seasons']:
+        agency_seasons = [{**x, 'sourceUrls': [u for u in x['sourceUrls'] if is_primary(u)]} for x in s['seasons']]
+        agency_seasons = [x for x in agency_seasons if x['sourceUrls']]
+        for season in agency_seasons:
             body += '<h3>' + E(season['region']) + '</h3><p>' + E(season['text']) + '</p>' + source_links(season['sourceUrls'])
-        if not s['seasons']:
+        if not agency_seasons:
             body += '<p>Fishing seasons differ by water and region. Check the local fisheries agency for your chosen place and dates.</p>'
         else:
             body += '<p>These are fishing patterns from the linked sources. Check the agency for current legal seasons and closures.</p>'

@@ -17,7 +17,7 @@ UNDISCOVERED = set(('alabama alaska arizona california colorado connecticut fede
 
 
 # 'Alaska pollock' or 'Florida pompano' is a fish name, not a place where this fish lives.
-NOT_A_FISH_NAME = r'(?! (?:border|Inlet|River|river|Rivers|basin|Basin|drainage|Valley|pollock|pompano|gar|bass|largemouth|cichlid|blackfish|plaice|skate|whitefish|rig|strain|stone crab|snook)\b)'
+NOT_A_FISH_NAME = r'(?! (?:border|Inlet|River|river|Rivers|basin|Basin|drainage|Valley|pollock|pompano|gar|bass|largemouth|cichlid|blackfish|plaice|skate|whitefish|rig|strain|stone crab|snook|paddlefish|silverside|kite|State University|Museum)\b)'
 
 
 def first_paragraph(body, links):
@@ -60,7 +60,12 @@ def install(pages, root, trips):
         if page['kind'] != 'species-detail' or path in holds or page.get('redirectTo'):
             continue
         # Match complete state names in visible copy, never URL or citation attributes.
-        text = unescape(re.sub('<[^>]+>', ' ', page['body']))
+        # Links to other species pages hold fish names ('Mississippi paddlefish'), not places for this fish.
+        visible = re.sub(r'<a\b[^>]*href="/species/[^>]*>.*?</a>', ' ', page['body'], flags=re.S)
+        text = unescape(re.sub('<[^>]+>', ' ', visible))
+        # A vagrant report ('reported as far north as New York') or an institution name
+        # ('University of Michigan Museum of Zoology') is not a fishery.
+        text = re.sub(r'(?:as far (?:north|south|east|west) as|strays? (?:north|south) to|University of|Museum of)\s+(?:[A-Z][a-z]+ ?){1,2}', ' ', text)
         # 'Georgia' between dots in a FishBase country list is the country, not the US state.
         text = re.sub(r'·\s*Georgia\s*·', '·', text)
         matches = [r for r in us.values() if r['id'] != 'us-federal' and
