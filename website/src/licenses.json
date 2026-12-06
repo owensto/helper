@@ -9305,7 +9305,7 @@
         },
         {
           "title": "Licence questions",
-          "url": "https://www.wafwa.adfg.alaska.gov/index.cfm?adfg=license.general"
+          "url": "https://www.adfg.alaska.gov/index.cfm?adfg=license.general"
         },
         {
           "title": "2026 fishing licence requirements",
@@ -9320,7 +9320,7 @@
       "feeTables": [
         {
           "title": "Alaska sport fishing license and King Salmon Stamp fees (2026)",
-          "intro": "Official prices from the Alaska Department of Fish and Game (ADF&G). Annual licences and stamps run for the calendar year (January 1 through December 31).",
+          "intro": "Official prices from the Alaska Department of Fish and Game (ADF&G). Annual licences and stamps run from the date of purchase through December 31 of that calendar year.",
           "columns": [
             "Duration or tier",
             "Sport Fishing Licence",
@@ -9337,18 +9337,18 @@
             [
               "Resident low-income annual (fish/hunt/trap)",
               "$5.00",
-              "Check ADF&G exemption",
+              "Exempt",
               "$5.00 base"
             ],
             [
               "Resident blind annual",
               "$0.50",
-              "Check ADF&G exemption",
+              "Exempt",
               "$0.50 base"
             ],
             [
               "Resident senior 60+ or disabled veteran",
-              "Free (Permanent ID Card required)",
+              "Free (Permanent ID Card for age 60+; Disabled Veteran card for veterans with a 50% or greater service disability)",
               "Exempt (carry harvest record)",
               "Free with ADF&G ID card"
             ],
@@ -9412,8 +9412,8 @@
             ],
             [
               "Sport Fishing Harvest Record Card",
-              "All anglers in annual-limit fisheries",
-              "Free card required to immediately record harvested fish in fisheries with annual limits (such as king salmon and listed rainbow trout/steelhead waters)."
+              "Anglers in annual-limit fisheries",
+              "Licensed anglers record the fish on the licence; licence-exempt anglers (residents under 18, non-residents under 16, Permanent ID and Disabled Veteran card holders) need the free card. Record harvested fish at once in fisheries with annual limits (such as king salmon and listed rainbow trout/steelhead waters)."
             ],
             [
               "Emergency Orders",
@@ -9460,7 +9460,7 @@
           },
           {
             "trip": "Multiple Alaska trips in one calendar year",
-            "permit": "Non-resident Annual ($100; $200 with King Salmon Stamp) runs January 1 through December 31.",
+            "permit": "Non-resident Annual ($100; $200 with King Salmon Stamp) runs from the date of purchase through December 31.",
             "authority": "ADF&G Prices",
             "source": "https://www.adfg.alaska.gov/index.cfm?adfg=residentfishing.prices",
             "checked": "2026-12-06"
@@ -13858,7 +13858,7 @@
         "url": "https://www.michigan.gov/dnr/things-to-do/fishing/license-info"
       },
       "buyUrl": "https://www.mdnr-elicense.com/",
-      "summary": "Anglers aged 17 or older need a Michigan All-Species fishing licence, valid March 1 through March 31 of the next year. Resident annual costs $26 plus a $1 surcharge ($27 total); non-resident annual costs $76 plus $1 ($77 total); resident seniors 65+ pay $11 plus $1 ($12 total); and 24-hour daily licences cost $10 for residents and visitors alike.",
+      "summary": "Anglers aged 17 or older need a Michigan All-Species fishing licence, valid March 1 through March 31 of the next year. Resident annual costs $26, non-resident annual costs $76 and resident seniors 65+ pay $11; each price includes the $1 surcharge. 24-hour daily licences cost $10 for residents and visitors alike.",
       "whoNeedsOne": [
         "Anglers aged 17 or older in public waters.",
         "Adults who actively assist a minor."
@@ -13888,17 +13888,7 @@
           "tripDays": 365
         }
       ],
-      "extras": [
-        {
-          "name": "Annual licence surcharge",
-          "when": "Added to the annual fishing licence.",
-          "price": 1,
-          "currency": "USD",
-          "withCompare": [
-            "annual"
-          ]
-        }
-      ],
+      "extras": [],
       "saltwater": null,
       "guidedTrips": null,
       "keyRules": [
@@ -13935,35 +13925,35 @@
         "checked": "2026-11-23"
       },
       "title": "Michigan Fishing License Cost: 2026 Fees & All-Species",
-      "description": "Michigan fishing license fees for 2026–27: residents $26 (+$1 surcharge), visitors $76 (+$1 surcharge), daily $10, seniors $11 (+$1). Covers all species.",
+      "description": "Michigan fishing license fees for 2026–27: residents $26, visitors $76, seniors $11 (each includes the $1 surcharge), daily $10. Covers all species.",
       "feeTables": [
         {
           "title": "Michigan all-species fishing license fees (2026–27)",
-          "intro": "Prices from Michigan DNR and the March 2, 2026 DNR licence release. Annual licences carry an additional $1 surcharge and run March 1, 2026 through March 31, 2027.",
+          "intro": "Prices from the Michigan DNR licence page and the 2026 Michigan Fishing Regulations. The annual prices already include the $1 surcharge. Annual licences run March 1, 2026 through March 31, 2027.",
           "columns": [
             "Licence",
             "Who qualifies",
-            "Base fee",
-            "Total with $1 annual surcharge"
+            "Price",
+            "Notes"
           ],
           "rows": [
             [
               "Resident Annual All-Species",
               "Michigan residents age 17–64",
               "$26",
-              "$27"
+              "Includes the $1 surcharge"
             ],
             [
               "Resident Senior Annual All-Species",
               "Michigan residents age 65+ or legally blind",
               "$11",
-              "$12"
+              "Includes the $1 surcharge"
             ],
             [
               "Non-resident Annual All-Species",
               "Visitors age 17+",
               "$76",
-              "$77"
+              "Includes the $1 surcharge"
             ],
             [
               "Daily All-Species (24-hour)",
@@ -13987,32 +13977,36 @@
               "Resident Hunt/Fish Combo",
               "Residents (base hunt + 2 deer + annual fish)",
               "$76",
-              "Check eLicense checkout for surcharge"
+              "Includes the $1 surcharge"
             ],
             [
               "Senior Resident Hunt/Fish Combo",
               "Michigan residents age 65+",
               "$43",
-              "Check eLicense checkout for surcharge"
+              "Includes the $1 surcharge"
             ],
             [
               "Non-resident Hunt/Fish Combo",
               "Visitors (base hunt + 2 deer + annual fish)",
               "$266",
-              "Check eLicense checkout for surcharge"
+              "Includes the $1 surcharge"
             ],
             [
               "DNR Sportcard",
-              "Anglers without a Michigan driver's licence/ID",
+              "Anglers without a driver's licence or state ID",
               "$1.00",
-              "One-time card where required"
+              "Where required"
             ]
           ],
           "checked": "2026-12-06",
           "sources": [
             {
-              "title": "Michigan DNR — 2026 Fishing Licenses & Fee Info",
-              "url": "https://www.michigan.gov/dnr/about/newsroom/releases/2026/03/02/2026-michigan-fishing-licenses-now-available"
+              "title": "Michigan DNR — Fishing and hunting license information",
+              "url": "https://www.michigan.gov/dnr/things-to-do/fishing/license-info"
+            },
+            {
+              "title": "2026 fishing regulations",
+              "url": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/LED/digests/2026-Michigan-Fishing-Regulations_web_accessible.pdf?rev=757205538cf14691943cd322ed6bc9b2"
             }
           ]
         },
@@ -14032,13 +14026,13 @@
             ],
             [
               "Daily vs annual break-even",
-              "$10/day vs $77 non-resident annual",
-              "1 to 7 days costs $10 to $70 in 24-hour daily licences; at 8+ days in a season, the $77 non-resident annual licence is cheaper. For residents, 3+ days beats daily licences ($30 vs $27)."
+              "$10/day vs $76 non-resident annual",
+              "1 to 7 days costs $10 to $70 in 24-hour daily licences; at 8+ days in a season, the $76 non-resident annual licence is cheaper. For residents, 3+ days beats daily licences ($30 vs $26)."
             ],
             [
               "Youth under 17 & assisting adults",
               "Under 17 fish free; helpers need a licence",
-              "Youth under 17 need no licence (all fishing rules apply), but any adult aged 17+ who actively assists a child must hold a valid licence."
+              "Youth under 17 need no licence (all fishing rules apply), but any adult who actively assists a minor must hold a valid licence."
             ],
             [
               "Licence validity (13-month window)",
@@ -14048,7 +14042,7 @@
             [
               "Free Fishing Weekends",
               "Feb 14–15, 2026 and June 13–14, 2026",
-              "Open to residents and non-residents; Michigan Recreation Passport vehicle entry fee is also waived on both weekends (MCL 324.43534)."
+              "Open to residents and non-residents; Michigan Recreation Passport vehicle entry fee is also waived on both weekends."
             ]
           ],
           "checked": "2026-12-06",
@@ -14071,35 +14065,35 @@
           },
           {
             "trip": "Week-long Great Lakes or Upper Peninsula trip (7 days)",
-            "permit": "Seven 24-hour daily licences cost $70 vs $77 for the non-resident annual licence ($76 + $1 surcharge).",
+            "permit": "Seven 24-hour daily licences cost $70 vs $76 for the non-resident annual licence ($1 surcharge included).",
             "authority": "Michigan DNR",
             "source": "https://www.michigan.gov/dnr/about/newsroom/releases/2026/03/02/2026-michigan-fishing-licenses-now-available",
             "checked": "2026-12-06"
           },
           {
             "trip": "Two or more trips in 2026–27 (8+ days total)",
-            "permit": "Non-resident Annual All-Species: $77 total ($76 + $1 surcharge), valid through March 31, 2027.",
+            "permit": "Non-resident Annual All-Species: $76 ($1 surcharge included), valid through March 31, 2027.",
             "authority": "Michigan DNR",
             "source": "https://www.michigan.gov/dnr/about/newsroom/releases/2026/03/02/2026-michigan-fishing-licenses-now-available",
             "checked": "2026-12-06"
           },
           {
             "trip": "Parent taking kids under 17 fishing",
-            "permit": "Kids under 17 fish free (optional $2 youth licence); any adult aged 17+ actively helping cast, set hooks, or reel needs a licence.",
+            "permit": "Kids under 17 fish free (optional $2 youth licence); any adult actively assisting a minor needs a licence. An adult without a licence may bait the hook, fix tangles, cast for a young angler and help land or unhook a fish.",
             "authority": "Michigan DNR",
             "source": "https://www.michigan.gov/dnr/things-to-do/fishing/license-info",
             "checked": "2026-12-06"
           },
           {
             "trip": "Michigan resident senior age 65+",
-            "permit": "Senior Annual All-Species costs $12 total ($11 + $1 surcharge) and covers all species including trout and Great Lakes.",
+            "permit": "Senior Annual All-Species costs $11 ($1 surcharge included) and covers all species including trout and Great Lakes.",
             "authority": "Michigan DNR",
             "source": "https://www.michigan.gov/dnr/about/newsroom/releases/2026/03/02/2026-michigan-fishing-licenses-now-available",
             "checked": "2026-12-06"
           }
         ],
         "checklist": [
-          "Pick daily ($10 per 24 hours) for trips of 1 to 7 days, or annual ($77 non-resident / $27 resident) for 8+ visitor days or 3+ resident days.",
+          "Pick daily ($10 per 24 hours) for trips of 1 to 7 days, or annual ($76 non-resident / $26 resident) for 8+ visitor days or 3+ resident days.",
           "Set the exact start date and time when buying a 24-hour daily licence on mdnr-elicense.com or the Michigan DNR Hunt Fish app.",
           "Carry both your digital/printed licence and the identification used to buy it.",
           "No extra trout, salmon, or Great Lakes stamp is needed — Michigan licences are all-species.",
@@ -14111,11 +14105,11 @@
       "faq": [
         {
           "q": "How much is a Michigan fishing license for non-residents?",
-          "a": "For 2026–27, a non-resident annual all-species fishing licence costs $76 plus a $1 surcharge ($77 total). Non-residents can also buy 24-hour daily all-species licences for $10 per day."
+          "a": "For 2026–27, a non-resident annual all-species fishing licence costs $76, which includes the $1 surcharge. Non-residents can also buy 24-hour daily all-species licences for $10 per day."
         },
         {
           "q": "How much is a resident fishing license in Michigan?",
-          "a": "A resident annual all-species fishing licence costs $26 plus a $1 surcharge ($27 total). Residents aged 65 or older (or legally blind) pay $11 plus $1 ($12 total), and 24-hour daily licences cost $10."
+          "a": "A resident annual all-species fishing licence costs $26, which includes the $1 surcharge. Residents aged 65 or older (or legally blind) pay $11, and 24-hour daily licences cost $10."
         },
         {
           "q": "Do you need a separate trout or salmon stamp in Michigan?",
@@ -14123,7 +14117,7 @@
         },
         {
           "q": "What age do you need a fishing license in Michigan?",
-          "a": "Anyone aged 17 or older must hold a Michigan fishing licence to fish public waters. Youth under 17 can fish free (with an optional $2 voluntary licence), though any adult aged 17+ actively helping them needs a licence."
+          "a": "Anyone aged 17 or older must hold a Michigan fishing licence to fish public waters. Youth under 17 can fish free (with an optional $2 voluntary licence), though any adult actively assisting them needs a licence."
         },
         {
           "q": "How long is a Michigan 1-day fishing license valid?",
@@ -14139,7 +14133,7 @@
         },
         {
           "q": "Why does Michigan add $1 to annual fishing licenses?",
-          "a": "Per Michigan DNR's March 2, 2026 notice, annual resident ($26), senior ($11), and non-resident ($76) fishing licences carry an additional $1 surcharge, bringing totals to $27, $12, and $77."
+          "a": "Michigan law adds a $1 surcharge to the annual resident, senior and non-resident fishing licences (MCL 324.43532a). The 2026 Michigan Fishing Regulations show the prices with the surcharge included: $26, $11 and $76."
         }
       ]
     },
@@ -17538,7 +17532,7 @@
             ],
             [
               "Lake Texoma licence",
-              "Residents and non-residents age 18+",
+              "Residents and non-residents age 16+",
               "$12",
               "January 1 to December 31"
             ],
@@ -20311,7 +20305,7 @@
         },
         {
           "title": "Daily and annual licence guidance",
-          "url": "https://wgfd.wyo.gov/Ask-Game-and-Fish/Keri%2C-should-I-buy-a-daily-or-annual-fishing-licen"
+          "url": "https://wgfd.wyo.gov/media/33248/download?inline="
         },
         {
           "title": "Yellowstone fishing permits",
@@ -20360,7 +20354,7 @@
               "Resident youth 12-month fishing",
               "Wyoming residents age 14 to 17",
               "$3.00",
-              "Check WGFD stamp exemption for youth"
+              "Plus $21.50 Conservation Stamp ($24.50 total)"
             ],
             [
               "Resident lifetime fish + Conservation Stamp",
@@ -20378,7 +20372,7 @@
               "Non-resident 5-day fishing",
               "Visitors age 14+",
               "$56.00",
-              "5 consecutive days (check stamp exemption)"
+              "5 consecutive days; no Conservation Stamp required"
             ],
             [
               "Non-resident daily fishing",
@@ -20390,7 +20384,7 @@
               "Non-resident youth 12-month fishing",
               "Visitors under age 18 (ages 14 to 17)",
               "$15.00",
-              "Under 14 free with licensed adult"
+              "Plus $21.50 Conservation Stamp ($36.50 total); under 14 free with licensed adult"
             ],
             [
               "12-month Conservation Stamp",
@@ -20430,7 +20424,7 @@
             [
               "Youth under age 14",
               "No licence needed",
-              "Resident youth under 14 fish free; non-resident youth under 14 fish free when accompanied by a licensed adult (fish count toward the adult's creel limit unless youth buys a $15 youth licence)."
+              "Resident youth under 14 fish free; non-resident youth under 14 fish free when accompanied by a licensed adult (fish count toward the adult's creel limit unless the youth buys a $15 youth licence plus the $21.50 Conservation Stamp)."
             ],
             [
               "Yellowstone National Park",
@@ -20489,9 +20483,9 @@
           },
           {
             "trip": "Non-resident child under 14 fishing with a parent",
-            "permit": "Free when accompanied by a licensed adult (counts in adult's limit), or buy a $15 non-resident youth 12-month licence for a separate limit.",
-            "authority": "WGFD Ask Game and Fish",
-            "source": "https://wgfd.wyo.gov/Ask-Game-and-Fish/Keri%2C-should-I-buy-a-daily-or-annual-fishing-licen",
+            "permit": "Free when accompanied by a licensed adult (counts in adult's limit), or buy a $15 non-resident youth 12-month licence plus the $21.50 Conservation Stamp ($36.50) for a separate limit.",
+            "authority": "WGFD 2026 Fishing Regulations",
+            "source": "https://wgfd.wyo.gov/media/33248/download?inline=",
             "checked": "2026-12-06"
           }
         ],
@@ -20524,7 +20518,7 @@
         },
         {
           "q": "How much is a resident Wyoming fishing license?",
-          "a": "A resident 12-month fishing licence costs $27 plus the $21.50 Conservation Stamp ($48.50 total). Resident daily licences cost $6 with no Conservation Stamp required, and resident youth (14–17) pay $3."
+          "a": "A resident 12-month fishing licence costs $27 plus the $21.50 Conservation Stamp ($48.50 total). Resident daily licences cost $6 with no Conservation Stamp required, and resident youth (14–17) pay $3 plus the $21.50 Conservation Stamp."
         },
         {
           "q": "When is Wyoming Free Fishing Day?",
@@ -20932,7 +20926,7 @@
         "url": "https://pir.sa.gov.au/fishing-and-aquaculture/recreational-fishing/rules"
       },
       "buyUrl": "https://www.sawater.com.au/forms/buy-a-fishing-permit",
-      "summary": "You do not need a general recreational fishing licence for saltwater, coastal, or River Murray rod-and-line fishing in South Australia. You DO need an SA Water permit to fish designated public reservoirs ($12 for 3 days, $24 for 10 days, or $39.75 annually; under 16 free) and PIRSA registration for recreational rock lobster pots.",
+      "summary": "You do not need a general recreational fishing licence for saltwater, coastal, or River Murray rod-and-line fishing in South Australia. You DO need an SA Water permit to fish designated public reservoirs ($12 for 3 days, $24 for 10 days, or $39.75 annually; under 16 free with a permit holder) and PIRSA registration for recreational rock lobster pots.",
       "whoNeedsOne": [],
       "exemptions": [],
       "options": [
@@ -21033,7 +21027,7 @@
               "Youth under 16 at SA Water reservoirs",
               "Free (no permit)",
               "Free (no permit)",
-              "Children under 16 fish SA Water reservoirs without a permit"
+              "Children under 16 fish SA Water reservoirs without a permit when they are with a permit holder"
             ]
           ],
           "checked": "2026-12-06",
@@ -21046,7 +21040,7 @@
         },
         {
           "title": "Where permits and gear registrations apply in South Australia",
-          "intro": "Concession reservoir rates apply to Australian Commonwealth Pensioner Concession Card and South Australian State Concession Card holders.",
+          "intro": "Concession reservoir rates apply to holders of a Pensioner Concession Card, Health Care Card, Commonwealth Seniors Health Care Card, State Concession Card, Seniors Card or full-time Australian student card.",
           "columns": [
             "Water or gear",
             "Agency",
@@ -21094,14 +21088,14 @@
           },
           {
             "trip": "Weekend fishing at Myponga or Happy Valley Reservoir",
-            "permit": "SA Water 3-day reservoir permit: $12.00 AUD ($9.55 concession). Under 16 free.",
+            "permit": "SA Water 3-day reservoir permit: $12.00 AUD ($9.55 concession). Under 16 free with a permit holder.",
             "authority": "SA Water",
             "source": "https://www.sawater.com.au/forms/buy-a-fishing-permit",
             "checked": "2026-12-06"
           },
           {
             "trip": "Ten-day reservoir tour across Adelaide Hills & Mid North",
-            "permit": "SA Water 10-day reservoir permit: $24.00 AUD ($19.10 concession). Under 16 free.",
+            "permit": "SA Water 10-day reservoir permit: $24.00 AUD ($19.10 concession). Under 16 free with a permit holder.",
             "authority": "SA Water",
             "source": "https://www.sawater.com.au/forms/buy-a-fishing-permit",
             "checked": "2026-12-06"
@@ -21124,11 +21118,11 @@
         "checklist": [
           "For saltwater, jetty, beach, or River Murray fishing, confirm PIRSA size, bag, boat, and closure rules (no general licence needed).",
           "Buy an SA Water permit online before fishing Happy Valley, Myponga, South Para, Warren, Bundaleer, Tod, Aroona Dam, or Beetaloo.",
-          "Carry your SA Water permit and photo ID at reservoir reserves.",
-          "Bring your Commonwealth Pensioner or SA State Concession Card if buying the reduced concession reservoir permit.",
+          "Carry your SA Water permit and identification at reservoir reserves.",
+          "Bring your concession card (pensioner, health care, seniors or student) if buying the reduced concession reservoir permit.",
           "Check South Australia Marine Park Sanctuary Zone boundaries before anchoring or casting.",
           "Register rock lobster pots with PIRSA before deploying any pot.",
-          "Check seasonal closures (such as Gulf snapper closures) on the PIRSA site before keeping fish."
+          "Check fishing closures (such as the snapper closure in Spencer Gulf and Gulf St Vincent) on the PIRSA site before keeping fish."
         ]
       },
       "faq": [
@@ -21146,11 +21140,11 @@
         },
         {
           "q": "Do children need a fishing permit at South Australia reservoirs?",
-          "a": "No. Children under 16 can fish at designated SA Water reservoirs without a permit."
+          "a": "No. Children under 16 can fish at designated SA Water reservoirs without a permit if they are with someone who has a permit."
         },
         {
           "q": "Who qualifies for a concession reservoir fishing permit in South Australia?",
-          "a": "Holders of an Australian Commonwealth Pensioner Concession Card or a South Australian State Concession Card qualify for SA Water's concession permit rates ($9.55 / $19.10 / $32.00 AUD)."
+          "a": "Holders of a Pensioner Concession Card, Health Care Card, Commonwealth Seniors Health Care Card, State Concession Card, Seniors Card or full-time Australian student card qualify for SA Water's concession permit rates ($9.55 / $19.10 / $32.00 AUD)."
         },
         {
           "q": "Do visitors from interstate or overseas need a fishing licence in South Australia?",

@@ -16,7 +16,7 @@
       "url": "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSoutheastYakutat.fishingOpps&fishery=Yakutat+Halibut"
     },
     "keys": {
-      "label": "Florida Keys tourism: fishing information and directory",
+      "label": "Florida FWC: saltwater recreational fishing regulations",
       "url": "https://myfwc.com/fishing/saltwater/recreational/"
     },
     "montana": {
@@ -869,7 +869,7 @@
     },
     "world-release-keys-islamorada": {
       "label": "NOAA Florida Keys National Marine Sanctuary — Fishing",
-      "url": "https://floridakeys.noaa.gov/onthewater/fishing.html"
+      "url": "https://floridakeys.noaa.gov/visitor_information/things-to-do/fishing.html"
     },
     "world-release-keys-season": {
       "label": "Florida FWC — Bonefish & Permit Regulations",
@@ -5057,11 +5057,11 @@
     },
     "world-noaa-keys-fishing": {
       "label": "NOAA Florida Keys National Marine Sanctuary — Fishing",
-      "url": "https://floridakeys.noaa.gov/onthewater/fishing.html"
+      "url": "https://floridakeys.noaa.gov/visitor_information/things-to-do/fishing.html"
     },
     "world-tpwd-freshwater": {
       "label": "Texas Parks & Wildlife — Freshwater Fishing Regulations",
-      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/freshwater-fishing"
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/freshwater-fishing/bag-length-limits"
     },
     "world-mn-dnr-fishing": {
       "label": "Minnesota DNR — Fishing Overview and Rules",
@@ -5386,7 +5386,7 @@
         "boat"
       ],
       "description": "From a quiet skiff to a day offshore. Pick the experience, then pack for it.",
-      "overview": "The Keys offer distinct flats, backcountry and offshore experiences. The tourism directory lists tarpon, bonefish and permit among flats targets, and mahi, sailfish and tuna offshore.",
+      "overview": "The Keys offer distinct flats, backcountry and offshore experiences. Tarpon, bonefish and permit are the flats targets; mahi, sailfish and tuna are the offshore targets. Florida FWC sets the size, bag and season rules for each fish.",
       "season": "Choose your target first, then ask a local captain which dates fit.",
       "planning": "Confirm the actual departure island, trip style, shade, equipment and passenger capacity. A listing somewhere in the Keys is not necessarily close to your accommodation.",
       "sourceIds": [
@@ -5394,10 +5394,10 @@
       ],
       "defaultStyle": "flats",
       "operator": {
-        "name": "Florida Keys fishing directory",
-        "type": "Local tourism directory",
+        "name": "Florida FWC saltwater fishing rules",
+        "type": "State agency",
         "url": "https://myfwc.com/fishing/saltwater/recreational/",
-        "note": "Browse independent operators by island and fishing style. Atlas does not hold their availability."
+        "note": "Read the size limits, seasons and licence rules for your target fish before you book a guide."
       },
       "tripStyleIds": [
         "inshore-flats",
