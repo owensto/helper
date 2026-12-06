@@ -6,7 +6,7 @@ PAGES = {
 
 CORRECTIONS = [
     ('December 6, 2026', 'Non-resident fishing license cost table (Michigan row)', 'Michigan 3-day and 7-day cells showed the $76 annual licence instead of multi-day daily pricing; the table now calculates $30 (3 days) and $70 (7 days) from Michigan DNR $10 daily licences.'),
-    ('December 6, 2026', 'North Carolina fishing licence', 'Missing inland licence prices were populated from the NCWRC fee schedule ($32 resident / $56 non-resident annual; $12 / $29 10-day) alongside NC DMF coastal CRFL fees and the $8 Mountain Heritage Trout 3-day licence.'),
+    ('December 6, 2026', 'North Carolina fishing licence', 'Missing inland licence prices were populated from the NCWRC fee schedule ($32 resident / $56 non-resident annual; $12 / $29 10-day) alongside NC DMF coastal CRFL fees and the $11 Mountain Heritage Trout 3-day licence.'),
     ('December 6, 2026', 'Tarakihi, black marlin, milkfish and yellowfin tuna', 'Remaining freshwater Fish & Game New Zealand rule links on these marine species were replaced with Fisheries New Zealand (MPI) marine recreational rules.'),
     ('December 6, 2026', 'Seasonal evidence register and fishing glossary', 'Tour-operator, tourism-board, retail and magazine reference links were filtered out of /seasons/ and /glossary/ so only agency, statute, museum and FishBase sources render.'),
     ('December 6, 2026', 'North Dakota fishing licence', 'The page said darkhouse spearfishers must register. The 2026-28 North Dakota Fishing Guide ended that rule.'),
