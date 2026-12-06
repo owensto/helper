@@ -92,7 +92,11 @@ def listing(items):
 
 
 def citations(kind, season=False):
+    from species_glossary import is_primary
     urls = kind['season']['source_urls'] if season else [s['url'] for s in kind['sources']]
+    urls = [u for u in urls if is_primary(u)]
+    if not urls:
+        return ''
     labels = {s['url']: s['title'] for s in kind['sources']}
     return '<div class="type-citations">' + ''.join(link(u, labels.get(u, 'Research source')) for u in urls) + '</div>'
 
@@ -146,7 +150,7 @@ def install(pages, root, origin, add, trips, types):
             body += '<div class="type-note">' + listing(kind['uncertainties']) + '</div>'
         body += '<p>A seasonal pattern, a provider schedule, and a legal opening are different facts. Confirm the current rule for the exact water and trip category.</p><h3>Official rules and permissions</h3><div class="type-citations">' + ''.join(link(r['url'], r['label']) for r in kind['regulations']) + '</div></section>'
         body += '<section id="method"><h2>How it is fished.</h2><p class="type-method">' + E(kind['method']) + '.</p>' + paragraphs(kind['fishingNotes']) + '<p><b>Planning format:</b> ' + E(kind['format']) + '. Confirm the actual duration with the provider.</p></section>'
-        body += '<section id="kit"><span class="eyebrow">EDITORIAL PREPARATION ADVICE</span><h2>What to bring.</h2>' + listing(kind['bring']) + '<a class="btn" href="' + E(planner_url(kind), quote=True) + '">Customize this local-classic preset ↗</a></section>'
+        body += '<section id="kit"><span class="eyebrow">PACKING CHECKLIST</span><h2>What to bring.</h2>' + listing(kind['bring']) + '<a class="btn" href="' + E(planner_url(kind), quote=True) + '">Customize this local-classic preset ↗</a></section>'
         body += '<section id="guide"><h2>What a guide provides.</h2><p>No provider inclusions are confirmed here. Use this trip-specific list to ask what the actual guide supplies. Mark an item “Guide provides” only after confirmation.</p>' + listing(kind['guideChecklist']) + '</section>'
         body += '<section id="local-terms"><h2>Words from this water.</h2><dl class="type-terms">' + ''.join('<div><dt>' + link('/glossary/#' + term_id(g['term']), g['term']) + '</dt><dd>' + E(g['definition']) + '</dd></div>' for g in kind['glossary']) + '</dl></section>'
         body += '<section id="faq"><h2>Before you go.</h2>' + ''.join('<details class="type-faq"><summary>' + E(f['question']) + '</summary><p>' + E(f['answer']) + '</p></details>' for f in kind['faq']) + '</section>'
@@ -157,7 +161,13 @@ def install(pages, root, origin, add, trips, types):
                 body += '<article class="reel-card"><video controls playsinline preload="none" width="720" height="1280" poster="' + base + '.jpg" aria-label="' + E(v['title'], quote=True) + '"><source data-src="' + base + '.mp4" type="video/mp4"><track kind="captions" src="' + base + '.vtt" srclang="en" label="English" default></video><h3>' + E(v['title']) + '</h3>' + link('/videos/#' + v['slug'], 'Film library') + '<noscript>' + link(base + '.mp4', 'Play the film') + '</noscript></article>'
             body += '</div></section><script src="/assets/videos.js" defer></script>'
         body += '<section id="book-a-guide" class="type-book-slot" data-guide-slot="empty"><span class="eyebrow">BOOK A GUIDE</span><h2>Make the local plan.</h2><p>No guide listings or live availability are confirmed for this trip type. Castward does not take a booking here.</p><p>Use the preset to prepare your questions. Confirm the provider, date, route, equipment, and price directly before you book.</p><a class="btn" href="' + E(planner_url(kind), quote=True) + '">Prepare a guide inquiry ↗</a></section>'
-        body += '<section id="sources"><h2>Sources and scope.</h2><p>Sources checked 10 November 2026. Confirm current access, rules and provider availability before you book.</p><ol class="type-source-list">' + ''.join('<li>' + link(s['url'], s['title']) + '<p>' + E(s['publisher_type'] + '. ' + s['access'] + '.') + '</p></li>' for s in kind['sources']) + '</ol></section></article></div>'
+        from species_glossary import is_primary
+        primary_sources = [s for s in kind['sources'] if is_primary(s['url'])]
+        if primary_sources:
+            src_items = ''.join('<li>' + link(s['url'], s['title']) + '<p>' + E(s['publisher_type'] + '. ' + s['access'] + '.') + '</p></li>' for s in primary_sources)
+        else:
+            src_items = ''.join('<li>' + link(r['url'], r['label']) + '<p>Official fisheries agency reference.</p></li>' for r in kind['regulations'])
+        body += '<section id="sources"><h2>Sources and scope.</h2><p>Sources checked 10 November 2026. Confirm current access, rules and provider availability before you book.</p><ol class="type-source-list">' + src_items + '</ol></section></article></div>'
         faq = {'@context':'https://schema.org','@type':'FAQPage','mainEntity':[{'@type':'Question','name':f['question'],'acceptedAnswer':{'@type':'Answer','text':f['answer']}} for f in kind['faq']]}
         if origin:
             faq['url'] = origin + path

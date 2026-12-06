@@ -399,7 +399,10 @@ def install(pages, root, add, trips, data):
                 body += '</div>' + trip_links(entry['relatedTrips'], 3, compact=True)
                 if not entry['relatedTrips']:
                     body += '<p class="small">' + link('/trips/', 'Explore trip methods') + '</p>'
-                body += '<details><summary>Sources</summary>' + source_links(entry['sourceUrls'], compact=True) + '</details></dd>'
+                primary_urls = [u for u in entry['sourceUrls'] if is_primary(u)]
+                if primary_urls:
+                    body += '<details><summary>Sources</summary>' + source_links(primary_urls, compact=True) + '</details>'
+                body += '</dd>'
             body += '</div>'
         body += '</dl></section>'
     body += '<p id="glossary-empty" hidden>No term found. Try a fish name or another region.</p></section>' + assets

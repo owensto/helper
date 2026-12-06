@@ -17,7 +17,7 @@ UNDISCOVERED = set(('alabama alaska arizona california colorado connecticut fede
 
 
 # 'Alaska pollock' or 'Florida pompano' is a fish name, not a place where this fish lives.
-NOT_A_FISH_NAME = r'(?! (?:border|Inlet|River|river|Rivers|basin|Basin|drainage|Valley|pollock|pompano|gar|bass|largemouth|cichlid|blackfish|plaice|skate|whitefish|rig|strain|stone crab|snook|paddlefish|silverside|kite|State University|Museum)\b)'
+NOT_A_FISH_NAME = r'(?! (?:border|Bridge|Inlet|River|river|Rivers|basin|Basin|drainage|Valley|pollock|pompano|gar|bass|largemouth|cichlid|blackfish|plaice|skate|whitefish|rig|strain|stone crab|snook|paddlefish|silverside|kite|State University|Museum)\b)'
 
 
 def first_paragraph(body, links):
