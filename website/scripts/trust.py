@@ -5,6 +5,15 @@ PAGES = {
 }
 
 CORRECTIONS = [
+    ('December 6, 2026', 'North Carolina delayed harvest trout', 'The page gave June 5, 2027 as the Friday that ends catch and release. That Friday is June 4, 2027; harvest opens on Saturday, June 5.'),
+    ('December 6, 2026', 'South Africa fishing permit', 'The page gave no price for the sea angling permit. It now shows the fees of Government Notice 795: R45 for four weeks or R69 for a year, plus a R7 application fee.'),
+    ('December 6, 2026', 'Common snook', 'The Florida rules are now shown for the nine FWC regions with the closed dates of each region. The page no longer treats Florida as two coasts.'),
+    ('December 6, 2026', 'Walleye', 'Local names and season notes that came from magazines, lodges and tourism pages were removed. The walleye and sauger marks now come from the Minnesota DNR.'),
+    ('December 6, 2026', 'Detroit River, Kenai River and New Jersey tautog trips', 'Season lines that came from charter listings, a tourism page and a magazine were replaced by the Michigan DNR, Ontario, Alaska Department of Fish and Game and NJDEP rules.'),
+    ('December 6, 2026', 'Merino wool base layers', 'Fabric claims credited to a shop and a maker journal were removed, with the fabric weight table that had no other source. The fabric table now uses OSHA and Woolmark.'),
+    ('December 6, 2026', 'Barramundi and northern pike', 'A tour listing and three lodge articles were removed as sources. The licence line on the pike page linked the US state of Georgia by mistake, and the mahi-mahi page linked Oregon; both links are gone.'),
+    ('December 6, 2026', 'Nebraska fishing permit', 'A free fishing day rule with no agency source was removed.'),
+    ('December 6, 2026', 'Montana first fly fishing trip', 'The page now shows the Montana Fish, Wildlife & Parks visitor prices with the check date.'),
     ('December 5, 2026', 'New Brunswick fishing licence', 'The page said it knew of no saltwater exemption. The province states that tidal waters need no fishing licence. The page now says so.'),
     ('December 5, 2026', 'West Virginia fishing licence', 'The lowest visitor price showed $3 without the required $13 stamp. It now shows the $16 total, and the annual licences show the calendar-year end date.'),
     ('December 5, 2026', 'Brown trout on 42 inland trip pages', 'Trips such as the upper Kennebec and the Manistee below Tippy Dam named the fish "Sea trout". The source for each water records brown trout, and the pages now say brown trout.'),
@@ -64,7 +73,7 @@ def install(pages, add, intro, footer):
     body = intro('CASTWARD / ABOUT', 'About Castward', 'Last updated December 5, 2026') + '<article class="wrap prose trust-content">' + ''.join('<section' + (' id="' + anchor + '"' if anchor else '') + '><h2>' + h + '</h2><p>' + p + '</p></section>' for h, p, anchor in sections) + '</article>'
     body += credits().replace('<section class="section">', '<section class="section" id="photo-credits">', 1)
     add('/about/', 'About Castward: how we check fishing facts | Castward', 'What Castward is, how we check licence fees, seasons and limits against fisheries agency pages, how to send a correction, and how the site earns money.', body, 'trust')
-    pages['/about/']['modified'] = '2026-12-05'
+    pages['/about/']['modified'] = '2026-12-06'
     for slug, (title, sections) in LEGAL.items():
         add('/'+slug+'/', title+' | Castward', title+' for the Castward fishing atlas, planner and contact service.', legal_body(slug,title,sections,intro), 'trust')
         pages['/'+slug+'/']['modified']='2026-11-10'

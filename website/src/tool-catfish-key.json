@@ -1,0 +1,107 @@
+{
+ "page": "/species/channel-catfish/",
+ "title": "Channel catfish or blue catfish? Field ID key",
+ "intro": "Choose what you see on the fish. The key uses the traits that the Missouri Department of Conservation and Texas Parks and Wildlife publish. The anal fin is the firm check.",
+ "names": {
+  "channel": "channel catfish",
+  "blue": "blue catfish"
+ },
+ "note": "The key shows which fish the traits match. It is not a legal identification. Large channel catfish can lose their spots, and the two fish can crossbreed. Release a fish that you cannot name.",
+ "traits": [
+  {
+   "id": "edge",
+   "question": "What shape is the outer edge of the anal fin (the long fin on the belly ahead of the tail)?",
+   "options": [
+    {
+     "label": "Rounded outward",
+     "points": {
+      "channel": 3,
+      "blue": 0
+     }
+    },
+    {
+     "label": "Straight, like the edge of a comb",
+     "points": {
+      "channel": 0,
+      "blue": 3
+     }
+    }
+   ],
+   "sourceLabel": "Texas Parks and Wildlife: catfish comparison and identification",
+   "sourceUrl": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/freshwater-fishing/catfish-identification"
+  },
+  {
+   "id": "rays",
+   "question": "How many rays are in the anal fin?",
+   "options": [
+    {
+     "label": "24 to 29",
+     "points": {
+      "channel": 3,
+      "blue": 0
+     }
+    },
+    {
+     "label": "30 or more",
+     "points": {
+      "channel": 0,
+      "blue": 3
+     }
+    },
+    {
+     "label": "I cannot count them",
+     "points": {
+      "channel": 0,
+      "blue": 0
+     }
+    }
+   ],
+   "sourceLabel": "Texas Parks and Wildlife: channel catfish",
+   "sourceUrl": "https://tpwd.texas.gov/huntwild/wild/species/ccf/"
+  },
+  {
+   "id": "spots",
+   "question": "Are there dark spots on the back and sides?",
+   "options": [
+    {
+     "label": "Yes, scattered dark spots",
+     "points": {
+      "channel": 2,
+      "blue": 0
+     }
+    },
+    {
+     "label": "No spots",
+     "points": {
+      "channel": 0,
+      "blue": 1
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: channel catfish",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/channel-catfish"
+  },
+  {
+   "id": "profile",
+   "question": "What is the profile of the back, from the dorsal fin forward?",
+   "options": [
+    {
+     "label": "Gently sloping and slightly rounded",
+     "points": {
+      "channel": 1,
+      "blue": 0
+     }
+    },
+    {
+     "label": "Steep and straight, wedge-shaped",
+     "points": {
+      "channel": 0,
+      "blue": 1
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: blue catfish",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/blue-catfish"
+  }
+ ]
+}

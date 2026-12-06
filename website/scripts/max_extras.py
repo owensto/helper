@@ -43,12 +43,12 @@ def plain(text):
     return re.sub(r'\[([^\]]+)\]\((?:/[^)\s]*|https://[^)\s]+)\)', r'\1', text)
 
 
-def table_html(t):
+def table_html(t, checked=CHECKED):
     head = ''.join('<th scope="col">' + inline(h) + '</th>' for h in t['headers'])
     rows = ''.join('<tr><th scope="row">' + inline(r[0]) + '</th>' + ''.join('<td>' + inline(c) + '</td>' for c in r[1:]) + '</tr>' for r in t['rows'])
     src = ''
     if t.get('sourceUrl'):
-        src = '<p class="mx-src">Source: <a class="link" href="' + E(t['sourceUrl'], quote=True) + '" target="_blank" rel="noopener noreferrer">' + E(t.get('sourceLabel') or t['sourceUrl']) + '</a>. Checked ' + CHECKED + '.</p>'
+        src = '<p class="mx-src">Source: <a class="link" href="' + E(t['sourceUrl'], quote=True) + '" target="_blank" rel="noopener noreferrer">' + E(t.get('sourceLabel') or t['sourceUrl']) + '</a>. Checked ' + checked + '.</p>'
     return '<h3>' + inline(t['title']) + '</h3><div class="field-table-scroll"><table><caption class="sr-only">' + E(plain(t['title'])) + '</caption><thead><tr>' + head + '</tr></thead><tbody>' + rows + '</tbody></table></div>' + src
 
 
@@ -113,7 +113,7 @@ def install(pages, root, asset_tag):
             top = top.replace('<div class="wrap">', '<div>', 1)
         detail = '<link rel="stylesheet" href="/assets/field-reference.css">' if 'field-reference.css' not in body else ''
         detail += ''.join('<p>' + inline(p) + '</p>' for p in x.get('paragraphs', []))
-        detail += ''.join(table_html(t) for t in x.get('tables', []))
+        detail += ''.join(table_html(t, x.get('checked', CHECKED)) for t in x.get('tables', []))
         detail += tool_html(x.get('tool'), root)
         new_faq = faq[1:]
         if path == '/tools/tides/':
@@ -126,7 +126,7 @@ def install(pages, root, asset_tag):
             detail += '<h2>' + E(x.get('faqTitle', 'Questions and answers')) + '</h2>' + faq_html(new_faq)
             detail_block = detail
         if x.get('sources'):
-            sources = '<details><summary>Sources (' + str(len(x['sources'])) + ')</summary><ul>' + ''.join('<li><a class="link" href="' + E(s['url'], quote=True) + '" target="_blank" rel="noopener noreferrer">' + E(s['label']) + '</a></li>' for s in x['sources']) + '</ul><p class="mx-src">Checked ' + CHECKED + '. The agency page is the authority when it and Castward differ.</p></details>'
+            sources = '<details><summary>Sources (' + str(len(x['sources'])) + ')</summary><ul>' + ''.join('<li><a class="link" href="' + E(s['url'], quote=True) + '" target="_blank" rel="noopener noreferrer">' + E(s['label']) + '</a></li>' for s in x['sources']) + '</ul><p class="mx-src">Checked ' + x.get('checked', CHECKED) + '. The agency page is the authority when it and Castward differ.</p></details>'
             if detail_block:
                 detail_block += sources
             else:
@@ -154,16 +154,29 @@ def install(pages, root, asset_tag):
             page['title'] = x['title']
         if x.get('description'):
             page['desc'] = x['description']
-        page['modified'] = MODIFIED
+        page['modified'] = x.get('modified', MODIFIED)
         if x.get('sources'):
             page['citations'] = [s['url'] for s in x['sources']]
         done.append(path)
-    for path, (name, pattern) in TOOL_PAGES.items():
+    tools = dict(TOOL_PAGES)
+    # Tool files that name their page: src/tool-<name>.json with "page" and an optional "afterHeading" pattern.
+    # The tool goes after the first table that follows the heading (or after the first paragraph when there is no table).
+    for tool_file in sorted((root / 'src').glob('tool-*.json')):
+        data = json.loads(tool_file.read_text())
+        if not data.get('page'):
+            continue
+        heading = data.get('afterHeading', 'How do you tell')
+        tools[data['page'] + '#' + tool_file.stem[5:]] = (tool_file.stem[5:], r'<h2[^>]*>[^<]*(?:' + heading + r')[^<]*</h2>(?:(?:(?!<h2).)*?</table>(?:</div>)?|.*?</p>)')
+    for key, (name, pattern) in tools.items():
+        path = key.split('#')[0]
         page = pages[path]
+        assert not page.get('noindex') and not page.get('redirectTo'), path
         m = re.search(pattern, page['body'], re.S | re.I)
         assert m, (path, name)
-        page['body'] = page['body'][:m.end()] + STYLE + tool_html(name, root) + page['body'][m.end():] + asset_tag('max-tools.js')
-        done.append(path + ' tool')
+        script = '' if 'max-tools.js' in page['body'] else asset_tag('max-tools.js')
+        style = '' if 'mx-tool{' in page['body'] else STYLE
+        page['body'] = page['body'][:m.end()] + style + tool_html(name, root) + page['body'][m.end():] + script
+        done.append(path + ' tool ' + name)
     return done
 
 

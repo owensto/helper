@@ -368,7 +368,7 @@ def install(pages, root, origin, add, trips, trip_card, intro, bread):
     for tid, guide in content['trips'].items():
         path = by_id[tid]['canonicalPath']
         pages[path].update(title=guide['title'] + ' | Castward', desc=guide['description'],
-                           body=render(guide, content, trips, root, origin, path), modified=DATE, guideStyle=True)
+                           body=render(guide, content, trips, root, origin, path), modified=guide.get('updated', DATE), guideStyle=True)
         pages[path]['guideSourceNumbers'] = page_source_numbers(guide, content, root, path)
         pages[path].update(trip_metadata(by_id[guide['destination']]))
     for guide in content['articles']:

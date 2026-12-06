@@ -641,7 +641,13 @@ GRID_STYLE = (
 # MAX cycle 2 (2026-12-05): links between the rebuilt pages and the kept pages that name the same water, fish or rule.
 import json as _json
 from pathlib import Path as _Path
-CRAWL_LINKS += [tuple(row) for row in _json.loads((_Path(__file__).resolve().parents[1] / 'src/max-links.json').read_text())]
+_MAX_ROWS = _json.loads((_Path(__file__).resolve().parents[1] / 'src/max-links.json').read_text())
+CRAWL_LINKS += [tuple(row[:4]) for row in _MAX_ROWS]
+# A row may hold a 5th field: the date the link was added (the source page takes it as its modified date).
+LINK_DATES = {}
+for _row in _MAX_ROWS:
+    if len(_row) > 4:
+        LINK_DATES[_row[0]] = max(LINK_DATES.get(_row[0], ''), _row[4])
 
 
 def _existing_hrefs(body):
@@ -746,6 +752,7 @@ def install(pages, holds=(), origin=''):
                 + '</section>'
             )
             _append_section(pages[src], block)
+            pages[src]['modified'] = max(pages[src].get('modified', ''), LINK_DATES.get(src, ''))
             modified_pages.add(src)
 
     return hub_links_added, in_text_links_added, len(modified_pages)

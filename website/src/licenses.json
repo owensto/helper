@@ -12219,17 +12219,20 @@
         "url": "https://outdoornebraska.gov/permits/fishing-permits/"
       },
       "buyUrl": "https://www.gooutdoorsne.com/login",
-      "summary": "Anglers aged 16 or older need a fishing permit. Visiting children under 16 need a companion who holds a Nebraska fishing permit.",
+      "summary": "A visitor pays $17.50 for a 1-day Nebraska fishing permit, $40 for 3 days or $95.50 for the year. Residents pay $12, $33 or $41. The Nebraska Game and Parks Commission requires the permit from age 16, and each price includes the Aquatic Habitat Stamp and a $3 issue fee. Annual permits end on December 31.",
       "whoNeedsOne": [
-        "Anglers aged 16 or older.",
-        "Non-residents under 16 without the required licensed companion."
+        "Residents and non-residents aged 16 and over.",
+        "Non-residents under 16 who fish without a companion who has a Nebraska fishing permit.",
+        "Anyone who takes fish, bullfrogs, snapping turtles, barred salamanders or mussels by any legal method."
       ],
       "exemptions": [
-        "Non-residents under 16 when accompanied by a Nebraska fishing permit holder."
+        "Residents under 16.",
+        "Non-residents under 16 who are accompanied by someone who has a Nebraska fishing permit.",
+        "Everyone on Free Fishing and Park Entry Day, one day a year set by the commission."
       ],
       "options": [
         {
-          "name": "Non-resident 1-day",
+          "name": "Non-resident 1-day fishing permit",
           "who": "non-resident",
           "duration": "1 day",
           "price": 17.5,
@@ -12239,7 +12242,7 @@
           "tripDays": 1
         },
         {
-          "name": "Non-resident 3-day",
+          "name": "Non-resident 3-day fishing permit",
           "who": "non-resident",
           "duration": "3 days",
           "price": 40,
@@ -12248,67 +12251,368 @@
           "tripDays": 3
         },
         {
-          "name": "Non-resident annual",
+          "name": "Non-resident annual fishing permit",
           "who": "non-resident",
-          "duration": "2026 licence year",
+          "duration": "Calendar year (ends December 31)",
           "price": 95.5,
           "currency": "USD",
           "water": "freshwater",
           "compare": "annual",
           "tripDays": 365
+        },
+        {
+          "name": "Non-resident 3-year fishing permit",
+          "who": "non-resident",
+          "duration": "3 years",
+          "price": 248.5,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Non-resident 5-year fishing permit",
+          "who": "non-resident",
+          "duration": "5 years",
+          "price": 375,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident 1-day fishing permit",
+          "who": "resident",
+          "duration": "1 day",
+          "price": 12,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident 3-day fishing permit",
+          "who": "resident",
+          "duration": "3 days",
+          "price": 33,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident annual fishing permit",
+          "who": "resident",
+          "duration": "Calendar year (ends December 31)",
+          "price": 41,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident 3-year fishing permit",
+          "who": "resident",
+          "duration": "3 years",
+          "price": 98.5,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident 5-year fishing permit",
+          "who": "resident",
+          "duration": "5 years",
+          "price": 146,
+          "currency": "USD",
+          "water": "freshwater"
         }
       ],
       "extras": [
         {
           "name": "Aquatic Habitat Stamp",
-          "when": "Included in the listed fishing permit prices.",
+          "when": "Included in the price of the fishing permits listed here. You do not buy it separately.",
           "price": null,
           "currency": "USD"
         },
         {
-          "name": "Non-resident boat AIS stamp",
-          "when": "Required yearly for motorised boats registered outside Nebraska.",
-          "price": null,
+          "name": "Non-resident Aquatic Invasive Species Stamp (boat)",
+          "when": "Required each year for a motorized boat registered outside Nebraska, before you launch. The 2026 Fishing Guide lists $20.50, with the $3 issue fee.",
+          "price": 20.5,
           "currency": "USD"
         }
       ],
       "saltwater": null,
       "guidedTrips": null,
       "keyRules": [
-        "The fishing permit includes the Aquatic Habitat Stamp.",
-        "An out-of-state motorised boat needs its separate AIS stamp."
+        "Carry the fishing permit while you fish. A mobile permit on a phone or tablet is accepted.",
+        "The listed prices include the Aquatic Habitat Stamp and a $3 issue fee.",
+        "All permits expire at midnight on December 31 of the year for which they are issued. Multiple-year permits expire on December 31 of the last year.",
+        "A motorized boat registered in another state needs the Aquatic Invasive Species Stamp on the starboard, rearward side of the hull above the water line.",
+        "Paddlefish needs a separate permit: $35 for residents and $60 for non-residents, with the $7 application fee."
       ],
-      "howToBuy": "Use Nebraska Game and Parks' online permit service.",
+      "howToBuy": "Buy online: the commission sends buyers to GoOutdoorsNE.com, where you log in as a Recreational User. You can also buy at commission permitting offices, such as Lincoln, Omaha, Norfolk, Kearney, North Platte, Alliance and Bassett, or from an authorized permit agent.",
       "sources": [
         {
-          "title": "Fishing permits",
+          "title": "Nebraska Game and Parks Commission: Fishing permits",
           "url": "https://outdoornebraska.gov/permits/fishing-permits/"
         },
         {
-          "title": "2026 permit prices",
-          "url": "https://digital.outdoornebraska.gov/i/1542421-fishing-guide-2026/3"
+          "title": "Nebraska Game and Parks Commission: 2026 Fishing Guide, Fishing Permit and Stamp Fees (page 4)",
+          "url": "https://digital.outdoornebraska.gov/i/1542421-fishing-guide-2026-web/3"
         },
         {
-          "title": "Fishing guide",
-          "url": "https://outdoornebraska.gov/guides-maps/fishing-guides-reports/fishing-guide/"
+          "title": "Nebraska Game and Parks Commission: 2026 Fishing Guide, Permit Information (page 5)",
+          "url": "https://digital.outdoornebraska.gov/i/1542421-fishing-guide-2026-web/4"
         },
         {
-          "title": "Boat AIS stamp",
+          "title": "Nebraska Game and Parks Commission: 2026 Fishing Guide, AIS stamp and Free Fishing and Park Entry Day (page 22)",
+          "url": "https://digital.outdoornebraska.gov/i/1542421-fishing-guide-2026-web/21"
+        },
+        {
+          "title": "Nebraska Game and Parks Commission: Aquatic Invasive Species Stamp",
           "url": "https://outdoornebraska.gov/permits/fishing-permits/ais-stamp/"
+        },
+        {
+          "title": "Nebraska Revised Statute 37-405 (permit expiration)",
+          "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=37-405"
+        },
+        {
+          "title": "Nebraska Revised Statute 37-318 (free fishing day)",
+          "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=37-318"
         }
       ],
-      "checked": "2026-11-24",
-      "checkOfficial": "Confirm the boat AIS fee and guide coverage. Use the authority page to confirm the current online purchase link.",
-      "contentModified": "2026-11-19",
+      "checked": "2026-12-06",
+      "checkOfficial": "Confirm the price at checkout, and the boat stamp fee if you bring a boat from another state. Ask the commission for this year's Free Fishing and Park Entry Day date.",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
-        "rule": "One day between March 15 and October 15 each year, set by the commission. The agency holds it on the Saturday before Memorial Day weekend.",
+        "rule": "One day between March 15 and October 15 each year, set by the commission.",
         "dates2027": "",
         "dates2026": "",
         "nonResidents": "yes",
-        "notes": "Fishing regulations apply. Park entry permit also waived; camping and lodging fees apply.",
+        "notes": "Residents and non-residents can fish without a permit, and no park entry permit is needed that day. Other fishing regulations apply. The commission publishes the date.",
         "source": "https://nebraskalegislature.gov/laws/statutes.php?statute=37-318",
-        "checked": "2026-11-24"
+        "checked": "2026-12-06"
+      },
+      "title": "Nebraska Fishing License (Permit) Cost: 2026 Fees",
+      "description": "Nebraska fishing permit fees for 2026: visitors pay $17.50 for 1 day, $40 for 3 days or $95.50 a year; residents $12, $33 or $41. Stamp included.",
+      "feeTables": [
+        {
+          "title": "Nebraska fishing permit fees 2026: resident and non-resident",
+          "intro": "These prices are from the commission's 2026 Fishing Guide. Each one includes the Aquatic Habitat Stamp and the $3 issue fee.",
+          "columns": [
+            "Permit",
+            "Resident",
+            "Non-resident"
+          ],
+          "rows": [
+            [
+              "1-day fishing",
+              "$12",
+              "$17.50"
+            ],
+            [
+              "3-day fishing",
+              "$33",
+              "$40"
+            ],
+            [
+              "Annual fishing",
+              "$41",
+              "$95.50"
+            ],
+            [
+              "3-year fishing",
+              "$98.50",
+              "$248.50"
+            ],
+            [
+              "5-year fishing",
+              "$146",
+              "$375"
+            ],
+            [
+              "Annual fish and hunt",
+              "$57",
+              "$205.50"
+            ],
+            [
+              "Paddlefish (with $7 application fee)",
+              "$35",
+              "$60"
+            ],
+            [
+              "Under 16",
+              "No permit",
+              "No permit beside a Nebraska permit holder"
+            ]
+          ],
+          "note": "An annual permit ends on December 31, at any purchase date. For a trip of 4 days or more in one year, compare two short permits with the annual price.",
+          "sources": [
+            {
+              "title": "NGPC 2026 Fishing Guide: Fishing Permit and Stamp Fees",
+              "url": "https://digital.outdoornebraska.gov/i/1542421-fishing-guide-2026-web/3"
+            },
+            {
+              "title": "Nebraska Revised Statute 37-405",
+              "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=37-405"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Nebraska lifetime, senior and special permits, and the boat stamp",
+          "intro": "The 2026 Fishing Guide lists these permits and stamps. Senior and veteran permits are for Nebraska residents.",
+          "columns": [
+            "Permit or stamp",
+            "Price",
+            "Who it is for"
+          ],
+          "rows": [
+            [
+              "Senior fish and hunt, annual",
+              "$5",
+              "Resident seniors age 69 and older"
+            ],
+            [
+              "Veteran fish and hunt, annual",
+              "$5",
+              "Resident veterans age 64 and older"
+            ],
+            [
+              "Deployed military, annual",
+              "$5",
+              "Resident permit listed in the guide"
+            ],
+            [
+              "Special fishing permit, annual",
+              "$8",
+              "Residents with a disability who cannot cast or retrieve unassisted; covers one helper"
+            ],
+            [
+              "Resident lifetime fishing",
+              "$616 (age 0-15), $710 (age 16-45), $616 (age 46 and over)",
+              "Nebraska residents"
+            ],
+            [
+              "Non-resident lifetime fishing",
+              "$929 (age 0-16), $1,306 (age 17 and over)",
+              "Non-residents"
+            ],
+            [
+              "Aquatic Habitat Stamp",
+              "Included",
+              "In the price of the fishing permits above; paddlefish, senior, veteran and disabled permits do not require it"
+            ],
+            [
+              "Non-resident Aquatic Invasive Species Stamp",
+              "$20.50 a year",
+              "Motorized boats registered outside Nebraska"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "NGPC 2026 Fishing Guide: Fishing Permit and Stamp Fees",
+              "url": "https://digital.outdoornebraska.gov/i/1542421-fishing-guide-2026-web/3"
+            },
+            {
+              "title": "NGPC 2026 Fishing Guide: Permit Information",
+              "url": "https://digital.outdoornebraska.gov/i/1542421-fishing-guide-2026-web/4"
+            },
+            {
+              "title": "NGPC 2026 Fishing Guide: Nonresident Aquatic Invasive Species Stamp",
+              "url": "https://digital.outdoornebraska.gov/i/1542421-fishing-guide-2026-web/21"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much is a Nebraska fishing license?",
+          "a": "The 2026 Fishing Guide lists $41 for a resident annual fishing permit and $95.50 for a non-resident. A 1-day permit is $12 for residents and $17.50 for non-residents. A 3-day permit is $33 or $40. The Aquatic Habitat Stamp is included."
+        },
+        {
+          "q": "How much is a 1-day fishing permit in Nebraska?",
+          "a": "A 1-day fishing permit costs $12 for a Nebraska resident and $17.50 for a non-resident in the 2026 Fishing Guide. The price includes the $3 issue fee and the Aquatic Habitat Stamp."
+        },
+        {
+          "q": "Do I need to buy the Aquatic Habitat Stamp separately?",
+          "a": "No. The Nebraska Game and Parks Commission states that the fishing permit includes the required Aquatic Habitat Stamp. The stamp pays for the program that improves fishing waters."
+        },
+        {
+          "q": "At what age do you need a fishing permit in Nebraska?",
+          "a": "At age 16. The commission requires a permit of residents and non-residents age 16 and over. A non-resident under 16 needs no permit when accompanied by someone who has a Nebraska fishing permit."
+        },
+        {
+          "q": "Can I buy a Nebraska fishing permit online?",
+          "a": "Yes. The commission sells fishing permits at GoOutdoorsNE.com, where you log in as a Recreational User. You can show the permit on a phone or tablet. Commission permitting offices and authorized permit agents also sell permits."
+        },
+        {
+          "q": "When does a Nebraska fishing permit expire?",
+          "a": "On December 31. State law says permits expire at midnight on December 31 of the year for which they are issued. A 3-year or 5-year permit expires on December 31 of its last year."
+        },
+        {
+          "q": "Do I need a stamp to bring my boat to Nebraska?",
+          "a": "Yes, if it is a motorized boat registered in another state. You need the Nonresident Aquatic Invasive Species Stamp each year before you launch. The 2026 Fishing Guide lists $20.50, which includes a $3 issuing fee."
+        },
+        {
+          "q": "Does Nebraska have a free fishing day?",
+          "a": "Yes. Free Fishing and Park Entry Day is held one day each year. State law puts it between March 15 and October 15 on a date that the commission sets. Residents and non-residents can fish without a permit that day."
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "One day of fishing",
+            "permit": "1-day permit: $17.50 for a visitor, $12 for a resident.",
+            "authority": "NGPC 2026 Fishing Guide",
+            "source": "https://digital.outdoornebraska.gov/i/1542421-fishing-guide-2026-web/3",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "A weekend, up to 3 days",
+            "permit": "3-day permit: $40 for a visitor, $33 for a resident.",
+            "authority": "NGPC 2026 Fishing Guide",
+            "source": "https://digital.outdoornebraska.gov/i/1542421-fishing-guide-2026-web/3",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Several trips in one calendar year",
+            "permit": "Annual permit: $95.50 for a visitor. It ends on December 31.",
+            "authority": "Nebraska Revised Statute 37-405",
+            "source": "https://nebraskalegislature.gov/laws/statutes.php?statute=37-405",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Child under 16 from another state",
+            "permit": "No permit when accompanied by someone who has a Nebraska fishing permit.",
+            "authority": "NGPC 2026 Fishing Guide",
+            "source": "https://digital.outdoornebraska.gov/i/1542421-fishing-guide-2026-web/4",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "You bring a motorized boat from another state",
+            "permit": "Add the Nonresident Aquatic Invasive Species Stamp: $20.50 a year in the 2026 guide.",
+            "authority": "NGPC 2026 Fishing Guide",
+            "source": "https://digital.outdoornebraska.gov/i/1542421-fishing-guide-2026-web/21",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Paddlefish archery or snagging season",
+            "permit": "Separate paddlefish permit: $60 for a visitor, $35 for a resident.",
+            "authority": "NGPC 2026 Fishing Guide",
+            "source": "https://digital.outdoornebraska.gov/i/1542421-fishing-guide-2026-web/3",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Free Fishing and Park Entry Day",
+            "permit": "No fishing permit and no park entry permit that day.",
+            "authority": "Nebraska Revised Statute 37-318",
+            "source": "https://nebraskalegislature.gov/laws/statutes.php?statute=37-318",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Count the anglers aged 16 and over.",
+          "Choose 1-day, 3-day or annual. An annual permit ends on December 31.",
+          "Buy at GoOutdoorsNE.com and save the mobile permit on your phone.",
+          "Do not add an Aquatic Habitat Stamp: it is in the price.",
+          "Out-of-state motorized boat? Buy the Aquatic Invasive Species Stamp before you launch.",
+          "State park or recreation area? A vehicle park entry permit is separate.",
+          "Read the regulations for your lake in the Fishing Guide.",
+          "Carry the permit while you fish."
+        ]
       }
     },
     {
@@ -12321,17 +12625,20 @@
         "url": "https://www.ndow.org/apply-buy/fishing/"
       },
       "buyUrl": "https://nevada.licensing.app/",
-      "summary": "Anglers aged 12 or older need a fishing licence. A person who helps another angler also needs a licence.",
+      "summary": "A visitor aged 18 or older pays $18 for a 1-day Nevada fishing permit, plus $7 for each consecutive day, or $80 for a licence that runs 1 year from the day you buy it. Residents pay $9, $3 and $40. Ages 12 to 17 pay $15. The Nevada Department of Wildlife (NDOW) sells them online, and a processing fee is extra.",
       "whoNeedsOne": [
-        "Anglers aged 12 or older.",
-        "People who assist another person with fishing."
+        "Anyone aged 12 or older who fishes in Nevada. NDOW says you must have the licence with you in the field.",
+        "A person who does not fish but assists another angler, at any age of the angler.",
+        "Anglers aged 16 or older on Lake Tahoe and Topaz Lake, and aged 12 or older on Lake Mead, Lake Mohave and the Colorado River."
       ],
       "exemptions": [
-        "Children under 12 need no base fishing licence."
+        "Children under 12. A non-resident child under 12 may take no more than 50 percent of the daily and possession limit.",
+        "Children under 16 on Lake Tahoe and Topaz Lake.",
+        "Everyone on Free Fishing Day, the second Saturday in June. Limits and other regulations still apply."
       ],
       "options": [
         {
-          "name": "Non-resident adult 1-day",
+          "name": "Non-resident 1-day fishing permit (ages 18 and older)",
           "who": "non-resident",
           "duration": "1 day",
           "price": 18,
@@ -12342,7 +12649,7 @@
           "extraDay": 7
         },
         {
-          "name": "Non-resident additional consecutive day",
+          "name": "Each consecutive day added to a non-resident 1-day permit",
           "who": "non-resident",
           "duration": "1 additional consecutive day",
           "price": 7,
@@ -12351,9 +12658,17 @@
           "supplementOnly": true
         },
         {
-          "name": "Non-resident adult annual",
+          "name": "Non-resident Interstate Boundary Waters licence (Colorado River, Lake Mead, Lake Mohave, Lake Tahoe and Topaz Lake only)",
           "who": "non-resident",
-          "duration": "1 year",
+          "duration": "1 year from purchase",
+          "price": 30,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Non-resident annual fishing licence (ages 18 and older)",
+          "who": "non-resident",
+          "duration": "1 year from purchase",
           "price": 80,
           "currency": "USD",
           "water": "freshwater",
@@ -12361,9 +12676,34 @@
           "tripDays": 365
         },
         {
-          "name": "Youth combination, ages 12–17",
+          "name": "Youth hunt and fish combination licence, ages 12-17 (resident or non-resident)",
           "who": "any",
-          "duration": "1 year",
+          "duration": "1 year from purchase",
+          "price": 15,
+          "currency": "USD",
+          "water": "freshwater",
+          "supplementOnly": true
+        },
+        {
+          "name": "Resident 1-day fishing permit (ages 18 and older)",
+          "who": "resident",
+          "duration": "1 day",
+          "price": 9,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident annual fishing licence (ages 18 and older)",
+          "who": "resident",
+          "duration": "1 year from purchase",
+          "price": 40,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident senior specialty hunt and fish combination (age 65+, 6 months residency)",
+          "who": "resident",
+          "duration": "1 year from purchase",
           "price": 15,
           "currency": "USD",
           "water": "freshwater"
@@ -12373,32 +12713,307 @@
       "saltwater": null,
       "guidedTrips": null,
       "keyRules": [
-        "Carry the licence while in the field.",
-        "Check the season and limits for the specific water."
+        "A fishing licence is valid for 1 year from the date of purchase. A 1-day permit is valid until midnight of the date on it.",
+        "NDOW prices do not include the processing fee that is added at checkout.",
+        "You may use no more than two lines. Lake Mead, Lake Mohave and the Colorado River have more tackle limits.",
+        "The $30 Interstate Boundary Waters licence is for the Colorado River, Lake Mead, Lake Mohave, Lake Tahoe and Topaz Lake only. It is not valid on other Nevada waters.",
+        "Pyramid Lake is managed by the Pyramid Lake Paiute Tribe. Ask the tribe about its regulations and licence.",
+        "The possession limit is two times the daily limit of the water where you caught the fish."
       ],
-      "howToBuy": "Buy through the official online link. Listed prices exclude the processing fee.",
+      "howToBuy": "Buy online at any time of year in the licensing system that NDOW links from its fishing page. For help, NDOW gives the phone number 855-542-6369. First-time applicants for the disability, disabled veteran and Native American specialty licences must apply through an NDOW office.",
       "sources": [
         {
-          "title": "Fishing licences and fees",
+          "title": "NDOW: Apply & Buy Fishing (eligibility and licence costs)",
           "url": "https://www.ndow.org/apply-buy/fishing/"
         },
         {
-          "title": "Fishing regulations",
-          "url": "https://www.ndow.org/rules-regulations/"
+          "title": "NDOW Nevada Fishing Regulations: Licenses, Permits & Fees",
+          "url": "https://www.eregulations.com/nevada/fishing/licenses-permits-fees"
+        },
+        {
+          "title": "NDOW Nevada Fishing Regulations: General Statewide Regulations",
+          "url": "https://www.eregulations.com/nevada/fishing/general-statewide-regulations"
+        },
+        {
+          "title": "NDOW Nevada Fishing Regulations: Western Region (Lake Tahoe and Topaz Lake)",
+          "url": "https://www.eregulations.com/nevada/fishing/western-region-regulations"
+        },
+        {
+          "title": "NDOW Nevada Fishing Regulations: Southern Region (Lake Mead, Lake Mohave, Colorado River)",
+          "url": "https://www.eregulations.com/nevada/fishing/southern-region-regulations"
+        },
+        {
+          "title": "Nevada Revised Statutes, Chapter 502 (NRS 502.010, 502.045, 502.090, 502.240)",
+          "url": "https://www.leg.state.nv.us/nrs/nrs-502.html"
+        },
+        {
+          "title": "NDOW: Nevada Free Fishing Day",
+          "url": "https://www.ndow.org/blog/nevada-free-fishing-day/"
         }
       ],
-      "checked": "2026-11-24",
-      "checkOfficial": "Confirm whether a guided trip covers the client's licence.",
-      "contentModified": "2026-11-15",
+      "checked": "2026-12-06",
+      "checkOfficial": "Confirm the processing fee at checkout, and read the regional regulations for the water you plan to fish.",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "The second Saturday in June each year.",
-        "dates2027": "",
+        "dates2027": "June 12, 2027",
         "dates2026": "June 13, 2026",
         "nonResidents": "yes",
-        "notes": "Applies to public waters. All limits, seasons, closures and other regulations apply.",
+        "notes": "No licence is needed for adults or children on any public water. All limits and other regulations apply. NDOW states that the day always falls on the second Saturday in June; in 2027 that is June 12.",
         "source": "https://www.ndow.org/blog/nevada-free-fishing-day/",
-        "checked": "2026-11-24"
+        "checked": "2026-12-06"
+      },
+      "title": "Nevada Fishing License Cost: Fees and Buy Online",
+      "description": "Nevada fishing license fees from NDOW: visitors pay $18 for 1 day or $80 a year, residents $9 or $40, youth 12-17 $15. Boundary water rules, free day.",
+      "feeTables": [
+        {
+          "title": "Nevada fishing licence fees: resident and non-resident",
+          "intro": "NDOW lists these prices on its fishing page. They do not include the processing fee. A youth fishing licence is sold only as the youth hunt and fish combination.",
+          "columns": [
+            "Licence",
+            "Resident",
+            "Non-resident",
+            "Valid for"
+          ],
+          "rows": [
+            [
+              "Annual fishing licence (ages 18 and older)",
+              "$40",
+              "$80",
+              "1 year from the date of purchase"
+            ],
+            [
+              "1-day fishing permit (ages 18 and older)",
+              "$9",
+              "$18",
+              "Until midnight of the date on the permit"
+            ],
+            [
+              "Each consecutive day added to a 1-day permit",
+              "$3",
+              "$7",
+              "The next day"
+            ],
+            [
+              "Youth hunt and fish combination (ages 12-17)",
+              "$15",
+              "$15",
+              "1 year from the date of purchase"
+            ],
+            [
+              "Adult hunt and fish combination (ages 18 and older)",
+              "$75",
+              "$155",
+              "1 year from the date of purchase"
+            ],
+            [
+              "Interstate Boundary Waters licence",
+              "Not sold to residents",
+              "$30",
+              "1 year from the date of purchase"
+            ],
+            [
+              "Children under 12",
+              "No licence",
+              "No licence, half the limit",
+              "-"
+            ]
+          ],
+          "note": "Example: a visitor who fishes 3 days in a row pays $18 + $7 + $7 = $32 before the processing fee.",
+          "sources": [
+            {
+              "title": "NDOW: Apply & Buy Fishing",
+              "url": "https://www.ndow.org/apply-buy/fishing/"
+            },
+            {
+              "title": "NDOW Nevada Fishing Regulations: Licenses, Permits & Fees",
+              "url": "https://www.eregulations.com/nevada/fishing/licenses-permits-fees"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Nevada resident specialty licences",
+          "intro": "These are annual hunt and fish combination licences for Nevada residents. NDOW counts you as a resident after 6 months in the state.",
+          "columns": [
+            "Specialty licence",
+            "Price",
+            "Condition"
+          ],
+          "rows": [
+            [
+              "Senior",
+              "$15",
+              "Age 65 or older with 6 months of continuous Nevada residency"
+            ],
+            [
+              "Serviceman",
+              "$15",
+              "Nevada resident on active duty outside Nevada; NDOW offices only"
+            ],
+            [
+              "Severely disabled",
+              "$15",
+              "First application through an NDOW office"
+            ],
+            [
+              "Disabled veteran",
+              "$15",
+              "Service-connected disability of 50 percent or more; first application through an NDOW office"
+            ],
+            [
+              "Native American",
+              "$10",
+              "Resident Native American with a letter of eligibility; first application through an NDOW office"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "NDOW: Apply & Buy Fishing",
+              "url": "https://www.ndow.org/apply-buy/fishing/"
+            },
+            {
+              "title": "NDOW Nevada Fishing Regulations: Licenses, Permits & Fees",
+              "url": "https://www.eregulations.com/nevada/fishing/licenses-permits-fees"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Licences for Lake Tahoe, Topaz Lake, Lake Mead, Lake Mohave and the Colorado River",
+          "intro": "Nevada shares these waters with California and Arizona. The NDOW regulations list which licences are accepted on each one.",
+          "columns": [
+            "Water",
+            "No licence under age",
+            "Licences NDOW accepts"
+          ],
+          "rows": [
+            [
+              "Lake Tahoe and Topaz Lake",
+              "16",
+              "Nevada fishing licence, Nevada Interstate Boundary Waters licence, Nevada short-term fishing permit or California fishing licence"
+            ],
+            [
+              "Lake Mead, Lake Mohave and the Colorado River",
+              "12",
+              "Nevada fishing licence, Nevada Interstate Boundary Waters licence, Nevada short-term fishing permit or Arizona fishing licence"
+            ]
+          ],
+          "note": "State law says the reciprocal agreements do not cover rivers that cross the state line.",
+          "sources": [
+            {
+              "title": "NDOW Nevada Fishing Regulations: Western Region",
+              "url": "https://www.eregulations.com/nevada/fishing/western-region-regulations"
+            },
+            {
+              "title": "NDOW Nevada Fishing Regulations: Southern Region",
+              "url": "https://www.eregulations.com/nevada/fishing/southern-region-regulations"
+            },
+            {
+              "title": "NRS 502.045",
+              "url": "https://www.leg.state.nv.us/nrs/nrs-502.html"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much is a Nevada fishing license?",
+          "a": "NDOW lists $40 for a resident annual fishing licence and $80 for a non-resident. A 1-day permit is $9 for residents and $18 for non-residents. Ages 12 to 17 pay $15 for the youth combination licence. A processing fee is extra."
+        },
+        {
+          "q": "How much is a 1-day fishing license in Nevada?",
+          "a": "The 1-day fishing permit is $9 for a resident and $18 for a non-resident aged 18 or older. Each consecutive day that you add costs $3 for a resident or $7 for a non-resident. The permit is valid until midnight of the date on it."
+        },
+        {
+          "q": "Can I buy a Nevada fishing license online?",
+          "a": "Yes. NDOW says licences can be bought online at any time of year, and its fishing page links to the state licensing system. The listed prices do not include the processing fee."
+        },
+        {
+          "q": "At what age do you need a fishing license in Nevada?",
+          "a": "At age 12. NDOW requires anyone 12 or older to have a fishing licence in the field. On Lake Tahoe and Topaz Lake the age is 16. A non-resident child under 12 may keep only half of the limit."
+        },
+        {
+          "q": "How long is a Nevada fishing license valid?",
+          "a": "One year from the day you buy it. Nevada law (NRS 502.090) makes each fishing licence valid for 1 year beginning on the purchase date, so it does not end with the calendar year."
+        },
+        {
+          "q": "Can I fish Lake Tahoe with a California license?",
+          "a": "Yes. The NDOW regulations accept a Nevada fishing licence, a Nevada Interstate Boundary Waters licence, a Nevada short-term permit or a California fishing licence on Lake Tahoe and Topaz Lake. Anglers under 16 need no licence there."
+        },
+        {
+          "q": "Can I fish Lake Mead with an Arizona license?",
+          "a": "Yes. On Lake Mead, Lake Mohave and the Colorado River the NDOW regulations accept a Nevada fishing licence, a Nevada Interstate Boundary Waters licence, a Nevada short-term permit or an Arizona fishing licence. Anglers under 12 need no licence."
+        },
+        {
+          "q": "When is Free Fishing Day in Nevada?",
+          "a": "NDOW holds it on the second Saturday in June each year. In 2026 it was June 13, and the rule gives June 12 in 2027. No licence is needed on public waters that day, for adults or children. Limits still apply."
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "One day on a Nevada lake or river",
+            "permit": "1-day fishing permit: $18 for a visitor, $9 for a resident.",
+            "authority": "NDOW Apply & Buy Fishing",
+            "source": "https://www.ndow.org/apply-buy/fishing/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "A long weekend, 3 days in a row",
+            "permit": "1-day permit plus 2 consecutive days: $32 for a visitor ($18 + $7 + $7), $15 for a resident.",
+            "authority": "NDOW Apply & Buy Fishing",
+            "source": "https://www.ndow.org/apply-buy/fishing/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Several trips in 12 months",
+            "permit": "Annual fishing licence: $80 for a visitor. It runs 1 year from the purchase date.",
+            "authority": "NDOW Fishing Regulations",
+            "source": "https://www.eregulations.com/nevada/fishing/licenses-permits-fees",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "A year of trips to Lake Mead, Lake Mohave, the Colorado River, Lake Tahoe or Topaz Lake only",
+            "permit": "Interstate Boundary Waters licence: $30 for a visitor. An Arizona licence (Mead, Mohave, Colorado River) or a California licence (Tahoe, Topaz) is also accepted.",
+            "authority": "NDOW Fishing Regulations",
+            "source": "https://www.eregulations.com/nevada/fishing/southern-region-regulations",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Teenager aged 12 to 17",
+            "permit": "Youth combination licence: $15, resident or visitor. On Lake Tahoe and Topaz Lake no licence is needed under 16.",
+            "authority": "NDOW Apply & Buy Fishing",
+            "source": "https://www.ndow.org/apply-buy/fishing/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Child under 12",
+            "permit": "No licence. A visiting child may keep half of the limit.",
+            "authority": "NRS 502.010",
+            "source": "https://www.leg.state.nv.us/nrs/nrs-502.html",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Second Saturday in June",
+            "permit": "Free Fishing Day: no licence on public waters.",
+            "authority": "NDOW Free Fishing Day",
+            "source": "https://www.ndow.org/blog/nevada-free-fishing-day/",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Count the anglers aged 12 or older, and anyone who will help them fish.",
+          "Choose a 1-day permit with added days or the annual licence.",
+          "For a boundary water, check which state licences are accepted.",
+          "Buy online and add the processing fee.",
+          "Carry the licence in the field.",
+          "Read the regional regulations for your water: season, hours and limits.",
+          "Fishing Pyramid Lake? Contact the Pyramid Lake Paiute Tribe for its licence.",
+          "Use no more than two lines."
+        ]
       }
     },
     {
@@ -20353,7 +20968,7 @@
         "url": "https://www.dffe.gov.za/mediareleases/onlineapplication_recreationalfishingpermits"
       },
       "buyUrl": "https://www.fishing.dffe.gov.za",
-      "summary": "For sea fishing in South Africa, buy a recreational permit through DFFE eFishing; freshwater rules depend on the province. In Western Cape public freshwater, anglers over six need a CapeNature licence: R45, with 2–5 working days to process. That licence does not cover the sea or national parks.",
+      "summary": "A South Africa sea fishing permit for angling costs R52 for four weeks or R76 for a year: the R45 or R69 permit fee plus a R7 application fee, from the fee notice on the eFishing portal of the Department of Forestry, Fisheries and the Environment. A CapeNature freshwater angling licence for Western Cape public waters costs R45.",
       "whoNeedsOne": [
         "Recreational marine anglers.",
         "Freshwater anglers where provincial rules require a licence; Western Cape public waters require one above age six."
@@ -20363,18 +20978,34 @@
       ],
       "options": [
         {
-          "name": "Marine monthly recreational permit",
+          "name": "Marine angling permit, short term (R45 + R7 application fee)",
           "who": "any",
-          "duration": "1 month",
-          "price": null,
+          "duration": "4 weeks",
+          "price": 52,
           "currency": "ZAR",
           "water": "saltwater"
         },
         {
-          "name": "Marine annual recreational permit",
+          "name": "Marine angling permit, annual (R69 + R7 application fee)",
           "who": "any",
           "duration": "1 year",
-          "price": null,
+          "price": 76,
+          "currency": "ZAR",
+          "water": "saltwater"
+        },
+        {
+          "name": "Marine spearfishing permit, short term (R50 + R7 application fee)",
+          "who": "any",
+          "duration": "4 weeks",
+          "price": 57,
+          "currency": "ZAR",
+          "water": "saltwater"
+        },
+        {
+          "name": "Marine spearfishing permit, annual (R87 + R7 application fee)",
+          "who": "any",
+          "duration": "1 year",
+          "price": 94,
           "currency": "ZAR",
           "water": "saltwater"
         },
@@ -20399,16 +21030,22 @@
       "guidedTrips": null,
       "keyRules": [
         "Choose Recreational Permit for a personal marine outing. The Local Vessel License service is a separate vessel service.",
-        "Check the current marine fee in the official application before payment. The public home page does not state a price.",
+        "The DFFE permit terms say the marine permit applies only in the ocean and river mouths. It is not a freshwater licence.",
+        "The fee notice on the eFishing portal sets R45 (short term) or R69 (annual) for angling plus a R7 application fee. Check the total in the application before you pay.",
+        "The DFFE permit terms prohibit the use of drones when angling.",
         "A CapeNature freshwater licence does not cover marine fish, marine waters or South African National Park locations, including Table Mountain National Park.",
         "For Western Cape private farm dams, CapeNature states that an angling licence is not required. Get the landowner’s permission.",
         "Check species limits, closed seasons and area restrictions with the authority for the water. A permit is not permission to fish everywhere."
       ],
-      "howToBuy": "For a marine trip, open DFFE eFishing and choose Recreational Permit. Register or sign in, choose the activity and monthly or annual term, pay, then download the permit. For Western Cape freshwater, send CapeNature its completed application and supporting documents, including proof of payment. CapeNature lists 2–5 working days for processing; apply before the trip.",
+      "howToBuy": "For a marine trip, open DFFE eFishing and choose Recreational Permit. Register or sign in, choose the activity and the monthly or annual term, pay, then download the permit. DFFE accepts Visa and Mastercard cards and EFT; its FAQ says an EFT payment needs manual processing, so pay by card when the trip is close. The same FAQ says Apple devices may not download the permit, so have another device ready. For Western Cape freshwater, send CapeNature its completed application and supporting documents, including proof of payment. CapeNature lists 2–5 working days for processing; apply before the trip.",
       "sources": [
         {
           "title": "DFFE eFishing: monthly and annual activity lists",
           "url": "https://www.fishing.dffe.gov.za/ords/r/epermit/mlep/home"
+        },
+        {
+          "title": "Government Gazette 33518, Government Notice 795: recreational permit and application fees",
+          "url": "https://www.gov.za/sites/default/files/gcis_document/201409/33518795.pdf"
         },
         {
           "title": "CapeNature: freshwater fee, age, processing time and exclusions",
@@ -20431,46 +21068,46 @@
           "url": "https://www.dffe.gov.za/sites/default/files/docs/licensesandpermits/fishingpermit_e.guideline.pdf"
         }
       ],
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "checkOfficial": "Before a charter, ask which personal permit and activity category each angler needs. For freshwater outside the Western Cape, use that province’s authority and the chosen water’s rules. Do not use the Western Cape price or age rule as a national freshwater rule.",
-      "contentModified": "2026-11-29",
-      "description": "Choose a South Africa fishing licence for sea or freshwater. Use DFFE eFishing for marine permits; check the Western Cape R45 licence and 2–5 working days.",
+      "contentModified": "2026-12-06",
+      "description": "South Africa fishing permit cost: sea angling R52 for 4 weeks or R76 a year with the R7 application fee; Western Cape freshwater licence R45. Buy online.",
       "tripPlanning": {
         "rows": [
           {
             "trip": "Sea angling",
-            "permit": "DFFE recreational permit with the Angling activity. Monthly and annual options. Price: not stated on the public home page.",
-            "authority": "DFFE eFishing",
-            "source": "https://www.fishing.dffe.gov.za/ords/r/epermit/mlep/home",
-            "checked": "2026-11-29"
+            "permit": "DFFE recreational permit with the Angling activity. Short term (4 weeks): R45 plus the R7 application fee. Annual: R69 plus R7.",
+            "authority": "DFFE eFishing; Government Notice 795",
+            "source": "https://www.gov.za/sites/default/files/gcis_document/201409/33518795.pdf",
+            "checked": "2026-12-06"
           },
           {
             "trip": "Spearfishing or cast-netting at sea",
-            "permit": "Choose the separate Spear Fishing or Use of Cast or Throw Nets activity. Do not assume an Angling selection covers it.",
-            "authority": "DFFE eFishing",
-            "source": "https://www.fishing.dffe.gov.za/ords/r/epermit/mlep/home",
-            "checked": "2026-11-29"
+            "permit": "Choose the separate Spear Fishing or Use of Cast or Throw Nets activity: R50 short term or R87 annual, plus the R7 application fee. An Angling selection does not cover it.",
+            "authority": "DFFE eFishing; Government Notice 795",
+            "source": "https://www.gov.za/sites/default/files/gcis_document/201409/33518795.pdf",
+            "checked": "2026-12-06"
           },
           {
             "trip": "Western Cape public freshwater",
             "permit": "CapeNature angling licence for anglers over six: R45. Processing: 2–5 working days. No marine or national park coverage.",
             "authority": "CapeNature",
             "source": "https://www.capenature.co.za/recreational-fishing-permit-dams-and-rivers",
-            "checked": "2026-11-29"
+            "checked": "2026-12-06"
           },
           {
             "trip": "Western Cape private farm dam",
             "permit": "CapeNature says no angling licence is needed for a privately owned farm dam. Landowner permission still matters.",
             "authority": "CapeNature",
             "source": "https://www.capenature.co.za/recreational-fishing-permit-dams-and-rivers",
-            "checked": "2026-11-29"
+            "checked": "2026-12-06"
           },
           {
             "trip": "National park or another province",
             "permit": "Do not carry the Western Cape rule across this boundary. Confirm permission with the park or province before choosing the water.",
             "authority": "CapeNature",
             "source": "https://www.capenature.co.za/recreational-fishing-permit-dams-and-rivers",
-            "checked": "2026-11-29"
+            "checked": "2026-12-06"
           }
         ],
         "checklist": [
@@ -20484,20 +21121,28 @@
       },
       "faq": [
         {
+          "q": "How much is a fishing licence in South Africa?",
+          "a": "For sea angling, the fee notice on the DFFE eFishing portal sets R45 for a short-term permit of four weeks and R69 for an annual permit, plus a R7 application fee: R52 or R76 in total. Spearfishing and cast-net permits are R50 or R87 plus R7. CapeNature lists R45 for its Western Cape freshwater angling licence. Check the total in the application before you pay."
+        },
+        {
           "q": "Can I buy a South Africa fishing permit online?",
-          "a": "Yes. DFFE eFishing offers monthly and annual recreational marine permits. The official process lets you register, choose a permit type and validity period, pay and download the permit. Start with Recreational Permit on the official portal."
+          "a": "Yes. DFFE eFishing offers monthly and annual recreational marine permits. You register, choose a permit type and validity period, pay and download the permit. DFFE states that the fees are not refundable once the permit is issued, so check the activity and the dates first."
         },
         {
           "q": "Can a visitor apply with a passport number?",
           "a": "Yes. The DFFE user guide accepts an ID number or passport number in the application. It also asks for contact details, the permit period, a start date and the activities. Download the issued permit and keep a copy with you while fishing."
         },
         {
-          "q": "How much is a fishing licence in South Africa?",
-          "a": "There is no single price for every water and activity. CapeNature lists R45 for its Western Cape freshwater angling licence. The DFFE public home page lists monthly and annual marine activities but does not state their prices. Check the fee for your selected marine activity in the official application."
+          "q": "Does the marine permit cover dams and rivers?",
+          "a": "No. The DFFE permit terms say the permit applies only in the ocean and river mouths and cannot be used in freshwater systems, which may include dams, rivers and lakes. DFFE says freshwater falls under the provincial authorities. In the Western Cape that is CapeNature."
         },
         {
-          "q": "How early should I apply for a Western Cape freshwater licence?",
-          "a": "CapeNature lists 2–5 working days to obtain a licence. Send the completed application and supporting documents, including proof of payment, before your trip. Its page does not promise same-day issue."
+          "q": "Does an angling permit cover every marine activity?",
+          "a": "No. DFFE lists angling, spearfishing, cast-netting and other activities separately. Select the activity you need. Check the current species, season and area rules as well: the application category alone does not show whether your planned catch is lawful."
+        },
+        {
+          "q": "Do pensioners get a free recreational fishing permit?",
+          "a": "No. The DFFE eFishing FAQ says full payment is required for each recreational permit."
         },
         {
           "q": "Does my child need a Western Cape freshwater licence?",
@@ -20506,21 +21151,137 @@
         {
           "q": "Does a freshwater licence cover Table Mountain National Park?",
           "a": "No. CapeNature explicitly excludes South African National Park locations, including Table Mountain National Park. Contact the park about the exact water and activity before you travel."
-        },
-        {
-          "q": "Is a fishing vessel licence the same as my angling permit?",
-          "a": "No. The government vessel service concerns the vessel, its South African registration and a SAMSA safety certificate. For a personal marine fishing trip, start with the Recreational Permit section of DFFE eFishing. Ask the skipper about the vessel requirements separately."
-        },
-        {
-          "q": "Can I buy a permit without internet access?",
-          "a": "The government’s permit-platform announcement retains the Post Office route for people without internet access. Check that the branch can issue the permit before you travel there. The announcement also explains the online route, where you can download the permit after payment."
-        },
-        {
-          "q": "Does an angling permit cover every marine activity?",
-          "a": "No. DFFE lists angling, spearfishing, cast-netting and other activities separately. Select the activity you need. Check the current species, season and area rules as well: the application category alone does not show whether your planned catch is lawful."
         }
       ],
-      "licenceNeeded": "mixed"
+      "licenceNeeded": "mixed",
+      "title": "South Africa Fishing Licence: Cost & Permit Fees",
+      "feeTables": [
+        {
+          "title": "South Africa marine recreational permit fees (ZAR)",
+          "intro": "These are the permit fees in Government Notice 795, the fee notice that DFFE lists as the fee structure on its eFishing documents page. The notice also sets a R7 fee for each recreational permit application. The portal calls the short-term permit a monthly permit; the notice says it is valid for four weeks.",
+          "columns": [
+            "Activity",
+            "Short-term permit (4 weeks)",
+            "Annual permit",
+            "With the R7 application fee"
+          ],
+          "rows": [
+            [
+              "Angling",
+              "R45",
+              "R69",
+              "R52 short term, R76 annual"
+            ],
+            [
+              "Spearfishing",
+              "R50",
+              "R87",
+              "R57 short term, R94 annual"
+            ],
+            [
+              "Use of cast or throw net",
+              "R50",
+              "R87",
+              "R57 short term, R94 annual"
+            ],
+            [
+              "Mollusks, including octopus, squid, worms, other invertebrates and aquatic plants",
+              "R50",
+              "R87",
+              "R57 short term, R94 annual"
+            ],
+            [
+              "Mud crab",
+              "R50",
+              "R87",
+              "R57 short term, R94 annual"
+            ],
+            [
+              "Marine aquarium fish",
+              "R50",
+              "R87",
+              "R57 short term, R94 annual"
+            ],
+            [
+              "West Coast rock lobster",
+              "No short-term permit in the notice",
+              "R87",
+              "R94 annual"
+            ],
+            [
+              "East Coast rock lobster",
+              "No short-term permit in the notice",
+              "R87",
+              "R94 annual"
+            ],
+            [
+              "Scuba diving in marine protected areas",
+              "R42",
+              "R85",
+              "R49 short term, R92 annual"
+            ],
+            [
+              "Additional fee per vessel (only payable by the skipper)",
+              "R50",
+              "R87",
+              "Shown in the application"
+            ]
+          ],
+          "note": "The notice took effect on 1 October 2010 and is the fee document on the portal today. The application shows the application fee, the permit amount and the total before you pay. That total is the amount that counts. DFFE says the fees are not refundable once the permit is issued.",
+          "sources": [
+            {
+              "title": "Government Gazette 33518, Government Notice 795 (10 September 2010): Marine Living Resources Act fees",
+              "url": "https://www.gov.za/sites/default/files/gcis_document/201409/33518795.pdf"
+            },
+            {
+              "title": "DFFE eFishing: permit lists and documents",
+              "url": "https://www.fishing.dffe.gov.za/ords/r/epermit/mlep/home"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Conditions DFFE prints on the recreational permit",
+          "intro": "The DFFE user guide shows the terms that you accept before payment. These are the ones a visiting angler should read first.",
+          "columns": [
+            "Condition",
+            "What the permit terms say"
+          ],
+          "rows": [
+            [
+              "Where the permit applies",
+              "Only in the ocean and river mouths under the Marine Living Resources Act. It cannot be used for fishing in freshwater systems, which may include dams, rivers and lakes."
+            ],
+            [
+              "Marine protected areas",
+              "Before you fish in a marine protected area, check that area's regulations to see whether recreational fishing is permitted there."
+            ],
+            [
+              "Closed areas",
+              "No fishing is permitted in a closed area specified in regulation 10 of the Marine Living Resources Act regulations."
+            ],
+            [
+              "Drones",
+              "The use of drones is prohibited when angling."
+            ],
+            [
+              "West Coast rock lobster",
+              "A person must be 12 years old or older to purchase this permit."
+            ],
+            [
+              "Refunds",
+              "The permit is not refundable if lost, stolen or damaged."
+            ]
+          ],
+          "sources": [
+            {
+              "title": "DFFE Recreational Permit user guide (terms and disclaimer screen)",
+              "url": "https://www.dffe.gov.za/sites/default/files/docs/licensesandpermits/fishingpermit_e.guideline.pdf"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ]
     },
     {
       "id": "kr",

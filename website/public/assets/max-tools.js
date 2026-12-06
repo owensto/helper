@@ -70,7 +70,7 @@
       var rank = Object.keys(score).sort(function (a, b) { return score[b] - score[a]; });
       var top = rank.filter(function (k) { return score[k] === score[rank[0]] && score[k] > 0; });
       var p = el('p');
-      if (!top.length) p.textContent = 'These answers do not match one fish. Count the pores under the jaw again.';
+      if (!top.length) p.textContent = (data.noMatch || 'These answers do not match one fish. Count the pores under the jaw again.');
       else if (top.length > 1) p.textContent = 'These answers fit more than one fish: ' + top.map(function (k) { return names[k] || k; }).join(' or ') + '. Answer more questions.';
       else p.appendChild(el('strong', 'Your answers fit: ' + (names[top[0]] || top[0]) + '.'));
       out.appendChild(p);
@@ -85,13 +85,57 @@
     }
     selects.forEach(function (s) { s.addEventListener('change', update); });
   }
+  function slot(box, data) {
+    box.appendChild(el('h3', data.title || 'Slot and season checker'));
+    if (data.intro) box.appendChild(el('p', data.intro));
+    box.appendChild(el('label', data.regionLabel || 'Where will you fish?', { 'for': 'mx-slot-region' }));
+    var region = el('select', '', { id: 'mx-slot-region' });
+    region.appendChild(el('option', 'Choose a region', { value: '' }));
+    data.regions.forEach(function (r, i) { region.appendChild(el('option', r.name, { value: String(i) })); });
+    box.appendChild(region);
+    box.appendChild(el('label', 'Date', { 'for': 'mx-slot-date' }));
+    var date = el('input', '', { id: 'mx-slot-date', type: 'date' });
+    box.appendChild(date);
+    box.appendChild(el('label', 'Total length of the fish (inches)', { 'for': 'mx-slot-len' }));
+    var len = el('input', '', { id: 'mx-slot-len', type: 'number', min: '1', max: '60', step: '0.25', inputmode: 'decimal' });
+    box.appendChild(len);
+    var out = el('output', 'Choose a region.', { 'aria-live': 'polite' });
+    box.appendChild(out);
+    var months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+    function words(md) { var p = md.split('-'); return months[+p[0] - 1] + ' ' + (+p[1]); }
+    function inRange(md, from, to) { return from <= to ? (md >= from && md <= to) : (md >= from || md <= to); }
+    function update() {
+      out.textContent = '';
+      if (region.value === '') { out.textContent = 'Choose a region.'; return; }
+      var r = data.regions[+region.value];
+      var closedText = r.closedText || r.closed.map(function (c) { return words(c[0]) + ' to ' + words(c[1]); }).join(' and ');
+      out.appendChild(el('p', r.name + ': slot ' + r.minIn + ' to ' + r.maxIn + ' inches total length. Closed to harvest ' + closedText + '.' + (r.area ? ' ' + r.area : '')));
+      if (date.value) {
+        var md = date.value.slice(5);
+        var shut = r.closed.some(function (c) { return inRange(md, c[0], c[1]); });
+        out.appendChild(el('strong', shut ? 'On ' + words(md) + ' the harvest season is closed in this region. Release every snook.' : 'On ' + words(md) + ' the harvest season is open in this region by these dates.'));
+      }
+      var n = parseFloat(len.value);
+      if (!isNaN(n)) {
+        var p = el('p');
+        p.appendChild(el('strong', n < r.minIn ? n + ' inches is under the slot. Release the fish.' : n > r.maxIn ? n + ' inches is over the slot. Release the fish.' : n + ' inches is inside the slot.'));
+        out.appendChild(p);
+      }
+      if (data.bagLimit) out.appendChild(el('p', 'Bag limit: ' + data.bagLimit + '.' + (data.gear ? ' Gear: ' + data.gear + '.' : '')));
+      if (data.note) out.appendChild(el('p', data.note));
+      var src = el('p', 'Rules from: ');
+      src.appendChild(sourceLink(r.sourceUrl || data.sourceUrl, r.sourceLabel || data.sourceLabel || 'agency page'));
+      out.appendChild(src);
+    }
+    [region, date, len].forEach(function (n) { n.addEventListener('input', update); n.addEventListener('change', update); });
+  }
   function setup() {
     document.querySelectorAll('[data-mx-tool]').forEach(function (box) {
       var raw = box.querySelector('script[type="application/json"]');
       if (!raw || box.dataset.ready) return;
       box.dataset.ready = '1';
       var data = JSON.parse(raw.textContent);
-      if (box.dataset.mxTool === 'weather-checker') weather(box, data); else key(box, data);
+      if (box.dataset.mxTool === 'weather-checker') weather(box, data); else if (data.type === 'slot') slot(box, data); else key(box, data);
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();

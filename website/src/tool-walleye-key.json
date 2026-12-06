@@ -1,0 +1,100 @@
+{
+ "page": "/species/walleye/",
+ "title": "Walleye or sauger? Field ID key",
+ "intro": "Choose what you see on the fish. The key uses the marks in the Minnesota DNR fish identification guide and the Missouri Department of Conservation field guide.",
+ "names": {
+  "walleye": "walleye",
+  "sauger": "sauger"
+ },
+ "note": "The key shows which fish the traits match. It is not a legal identification. A walleye and sauger hybrid (saugeye) shares marks of both parents; Minnesota counts the hybrid in its combined walleye and sauger limit. Check the agency rule for your water.",
+ "traits": [
+  {
+   "id": "spots",
+   "question": "Are there dark spots on the spiny (first) dorsal fin?",
+   "options": [
+    {
+     "label": "No spots",
+     "points": {
+      "walleye": 2,
+      "sauger": 0
+     }
+    },
+    {
+     "label": "Yes, dark spots",
+     "points": {
+      "walleye": 0,
+      "sauger": 2
+     }
+    }
+   ],
+   "sourceLabel": "Minnesota DNR: fishing regulations, illustrated fish of Minnesota",
+   "sourceUrl": "https://files.dnr.state.mn.us/rlp/regulations/fishing/fishing_regs.pdf"
+  },
+  {
+   "id": "blotch",
+   "question": "Is there a dark blotch at the rear base of the spiny dorsal fin?",
+   "options": [
+    {
+     "label": "Yes, a dark area near the last few spines",
+     "points": {
+      "walleye": 3,
+      "sauger": 0
+     }
+    },
+    {
+     "label": "No dark area",
+     "points": {
+      "walleye": 0,
+      "sauger": 3
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: sauger",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/sauger"
+  },
+  {
+   "id": "tail",
+   "question": "What is on the bottom tip of the tail?",
+   "options": [
+    {
+     "label": "A clear white spot",
+     "points": {
+      "walleye": 2,
+      "sauger": 0
+     }
+    },
+    {
+     "label": "No white spot, or only a thin pale edge",
+     "points": {
+      "walleye": 0,
+      "sauger": 2
+     }
+    }
+   ],
+   "sourceLabel": "Minnesota DNR: walleye and sauger",
+   "sourceUrl": "https://www.dnr.state.mn.us/fish/walleye/index.html"
+  },
+  {
+   "id": "sides",
+   "question": "What marks are on the sides?",
+   "options": [
+    {
+     "label": "Mottled, with no distinct saddle marks",
+     "points": {
+      "walleye": 1,
+      "sauger": 0
+     }
+    },
+    {
+     "label": "Distinct dark blotches or saddle marks",
+     "points": {
+      "walleye": 0,
+      "sauger": 1
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: walleye",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/walleye"
+  }
+ ]
+}

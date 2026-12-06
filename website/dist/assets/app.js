@@ -2,7 +2,17 @@
 (function(){
   'use strict';
   const D=window.ATLAS_DATA,C=window.ATLAS_CONFIG||{},E=window.AtlasEngine;
-  if(!D||!E)return;
+  if(!D||!E){
+    document.addEventListener('click',event=>{
+      const button=event.target.closest('[data-action="menu"]');
+      if(!button)return;
+      const nav=document.getElementById('site-nav');
+      if(!nav)return;
+      const open=nav.classList.toggle('open');
+      button.setAttribute('aria-expanded',String(open));
+    });
+    return;
+  }
   const PREVIEW=window.ATLAS_PREVIEW===true;
   const K={plan:'fishing-atlas.plan.v1',events:'fishing-atlas.events.v1',attribution:'fishing-atlas.attribution.v1'};
   const labels={river:'River / wade',boat:'Boat / offshore',flats:'Flats / skiff',float:'River float',...(D.styleLabels||{})};

@@ -17,7 +17,7 @@ UNDISCOVERED = set(('alabama alaska arizona california colorado connecticut fede
 
 
 # 'Alaska pollock' or 'Florida pompano' is a fish name, not a place where this fish lives.
-NOT_A_FISH_NAME = r'(?! (?:River|river|Rivers|basin|Basin|drainage|Valley|pollock|pompano|gar|bass|largemouth|cichlid|blackfish|plaice|skate|whitefish|rig|strain|stone crab|snook)\b)'
+NOT_A_FISH_NAME = r'(?! (?:border|Inlet|River|river|Rivers|basin|Basin|drainage|Valley|pollock|pompano|gar|bass|largemouth|cichlid|blackfish|plaice|skate|whitefish|rig|strain|stone crab|snook)\b)'
 
 
 def first_paragraph(body, links):
@@ -61,6 +61,8 @@ def install(pages, root, trips):
             continue
         # Match complete state names in visible copy, never URL or citation attributes.
         text = unescape(re.sub('<[^>]+>', ' ', page['body']))
+        # 'Georgia' between dots in a FishBase country list is the country, not the US state.
+        text = re.sub(r'·\s*Georgia\s*·', '·', text)
         matches = [r for r in us.values() if r['id'] != 'us-federal' and
                    re.search(r'\b' + re.escape(r['name']) + r'\b' + NOT_A_FISH_NAME, text)]
         if matches:

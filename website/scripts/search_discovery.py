@@ -48,6 +48,16 @@ ANSWER_PAGES = [
     '/fishing-licenses/ca-newfoundland-and-labrador/', '/continents/south-america/', '/destinations/bozeman/',
 ]
 ANSWER_TRIPS.append('/north-america/united-states/alaska/nushagak-river-remote-lodge-and-expedition/')
+MAX_1206_TRIPS = ['/north-america/united-states/texas/port-aransas-aransas-bay-inshore-estuary-fishing/', '/north-america/united-states/alaska/goodnews-river-remote-lodge-and-expedition/']
+ANSWER_TRIPS += MAX_1206_TRIPS
+ANSWER_PAGES += [
+    '/fishing-licenses/za/', '/fishing-licenses/us-nevada/', '/fishing-licenses/us-nebraska/',
+    '/species/skipjack-tuna/', '/species/blackfin-tuna/', '/species/mangrove-red-snapper/', '/species/spotted-gar/', '/species/sheepshead/',
+    '/species/common-snook/', '/species/channel-catfish/', '/species/black-crappie/', '/species/walleye/', '/species/chinook-salmon/',
+    '/guides/florida-keys-fishing-packing-list/', '/guides/what-to-bring-on-a-guided-fishing-trip/', '/guides/first-offshore-fishing-charter-checklist/',
+    '/guides/montana-first-fly-fishing-trip/', '/guides/merino-wool-fishing-base-layers/', '/guides/fly-tying-kit-buying-guide/',
+    '/trip-types/detroit-river-walleye-jigging/', '/trip-types/kenai-silver-salmon/', '/trip-types/new-jersey-tog-fishing/', '/trip-types/texoma-stripers/',
+]
 
 
 def feeds(dist, pages, root, origin):
@@ -70,6 +80,11 @@ def feeds(dist, pages, root, origin):
     topics['Packing and trip preparation'] += ['/guides/' + g + '/' for g in ('florida-visitor-fishing-license-planner', 'best-time-to-fish-florida-keys', 'fishing-layering-system-guide', 'fishing-waders-buying-guide', 'inshore-vs-offshore-fishing-charter', 'guided-fishing-trip-questions', 'first-five-flies-to-tie')]
     topics['Fish and local names'] += ['/species/' + fish + '/' for fish in ('mahi-mahi', 'barramundi', 'northern-pike', 'cisco', 'pacific-chub-mackerel', 'haddock')]
     topics['Waters and trip guides'] += ['/trip-types/gulf-red-snapper-season/', '/trip-types/north-carolina-delayed-harvest-trout/', '/continents/south-america/', '/destinations/bozeman/']
+    # MAX 2026-12-06 cycle 1.
+    topics['Fishing licences'] += ['/fishing-licenses/' + j + '/' for j in ('za', 'us-nevada', 'us-nebraska')]
+    topics['Packing and trip preparation'] += ['/guides/' + g + '/' for g in ('what-to-bring-on-a-guided-fishing-trip', 'montana-first-fly-fishing-trip', 'merino-wool-fishing-base-layers', 'fly-tying-kit-buying-guide')]
+    topics['Fish and local names'] += ['/species/' + fish + '/' for fish in ('skipjack-tuna', 'blackfin-tuna', 'mangrove-red-snapper', 'spotted-gar', 'sheepshead', 'common-snook', 'channel-catfish', 'black-crappie', 'walleye', 'chinook-salmon')]
+    topics['Waters and trip guides'] += MAX_1206_TRIPS
     lines=['# Castward','','> Fishing trip guides, water guides, gear comparisons, and planning tools.','','Castward publishes destination and preparation information. Each fee, date and limit names the fisheries agency page it came from and the date we checked it. Confirm current rules with the cited fisheries authority.','','Full text answers and FAQs for the main pages: '+origin+'/llms-full.txt','How we check facts and correct errors: '+origin+'/about/']
     seen=set()
     for topic, paths in topics.items():

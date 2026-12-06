@@ -161,7 +161,7 @@
       "chinook-salmon",
       "coho-salmon"
     ],
-    "descriptionWords": 143,
+    "descriptionWords": 264,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/alaska/nushagak-river-remote-lodge-and-expedition/",
     "reasons": []
@@ -189,7 +189,7 @@
       "chinook-salmon",
       "rainbow-trout"
     ],
-    "descriptionWords": 142,
+    "descriptionWords": 313,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/alaska/goodnews-river-remote-lodge-and-expedition/",
     "reasons": []
@@ -1803,7 +1803,7 @@
       "rock-bass",
       "white-bass"
     ],
-    "descriptionWords": 146,
+    "descriptionWords": 180,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/south-dakota/waubay-lake-ice-fishing/",
     "reasons": []
@@ -2301,7 +2301,7 @@
       "sea-trout",
       "walleye"
     ],
-    "descriptionWords": 142,
+    "descriptionWords": 258,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/michigan/manistee-river-tippy-dam-reach-steelhead-and-anadromous-trout/",
     "reasons": []
@@ -2777,7 +2777,7 @@
       "sea-trout",
       "smallmouth-bass"
     ],
-    "descriptionWords": 146,
+    "descriptionWords": 255,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/maine/kennebec-river-upper-reach-river-trout-and-grayling/",
     "reasons": []
@@ -4198,6 +4198,7 @@
     "place": "Islamorada / flats",
     "eligible": true,
     "verifiedSpeciesIds": [
+      "bonefish",
       "permit",
       "red-drum",
       "tarpon"
@@ -4277,12 +4278,14 @@
     "id": "na-us-fl-007",
     "place": "Biscayne Bay",
     "eligible": false,
-    "verifiedSpeciesIds": [],
+    "verifiedSpeciesIds": [
+      "bonefish"
+    ],
     "descriptionWords": 0,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/florida/biscayne-bay-saltwater-flats/",
     "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
+      "Only 1 verified individual target species with source links; at least 2 required",
       "Water-specific description has 0 words; at least 120 required"
     ]
   },
@@ -4293,6 +4296,7 @@
     "verifiedSpeciesIds": [
       "black-drum",
       "red-drum",
+      "spotted-seatrout",
       "tarpon"
     ],
     "descriptionWords": 143,
@@ -4335,6 +4339,7 @@
     "place": "Boca Grande",
     "eligible": true,
     "verifiedSpeciesIds": [
+      "florida-pompano",
       "gulf-flounder",
       "red-drum",
       "sheepshead",
@@ -4460,6 +4465,7 @@
     "eligible": true,
     "verifiedSpeciesIds": [
       "red-drum",
+      "spotted-seatrout",
       "tarpon"
     ],
     "descriptionWords": 144,
@@ -4829,7 +4835,7 @@
       "spotted-seatrout",
       "tarpon"
     ],
-    "descriptionWords": 579,
+    "descriptionWords": 1322,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/texas/port-aransas-aransas-bay-inshore-estuary-fishing/",
     "reasons": []
@@ -6862,12 +6868,14 @@
     "id": "g-mexico-ascension-bay",
     "place": "Ascension Bay",
     "eligible": false,
-    "verifiedSpeciesIds": [],
+    "verifiedSpeciesIds": [
+      "bonefish",
+      "permit"
+    ],
     "descriptionWords": 0,
     "seasonSection": true,
     "canonicalPath": "/north-america/mexico/quintana-roo/ascension-bay-saltwater-flats/",
     "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
       "Water-specific description has 0 words; at least 120 required"
     ]
   },
@@ -6875,12 +6883,14 @@
     "id": "g-mexico-espiritu-santo-bay",
     "place": "Esp\u00edritu Santo Bay",
     "eligible": false,
-    "verifiedSpeciesIds": [],
+    "verifiedSpeciesIds": [
+      "permit"
+    ],
     "descriptionWords": 0,
     "seasonSection": true,
     "canonicalPath": "/north-america/mexico/quintana-roo/espiritu-santo-bay-saltwater-flats/",
     "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
+      "Only 1 verified individual target species with source links; at least 2 required",
       "Water-specific description has 0 words; at least 120 required"
     ]
   },
@@ -7069,14 +7079,15 @@
   {
     "id": "keys-flats",
     "place": "Florida Keys flats and backcountry",
-    "eligible": false,
-    "verifiedSpeciesIds": [],
+    "eligible": true,
+    "verifiedSpeciesIds": [
+      "bonefish",
+      "permit"
+    ],
     "descriptionWords": 165,
     "seasonSection": true,
     "canonicalPath": "/trips/keys-flats/",
-    "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required"
-    ]
+    "reasons": []
   },
   {
     "id": "keys-offshore",
@@ -7094,25 +7105,28 @@
     "id": "andros-bonefish",
     "place": "Andros, The Bahamas",
     "eligible": false,
-    "verifiedSpeciesIds": [],
+    "verifiedSpeciesIds": [
+      "bonefish"
+    ],
     "descriptionWords": 160,
     "seasonSection": true,
     "canonicalPath": "/trips/andros-bonefish/",
     "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required"
+      "Only 1 verified individual target species with source links; at least 2 required"
     ]
   },
   {
     "id": "belize-permit",
     "place": "Placencia, Punta Gorda and Belize flats",
-    "eligible": false,
-    "verifiedSpeciesIds": [],
+    "eligible": true,
+    "verifiedSpeciesIds": [
+      "bonefish",
+      "permit"
+    ],
     "descriptionWords": 161,
     "seasonSection": true,
     "canonicalPath": "/trips/belize-permit/",
-    "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required"
-    ]
+    "reasons": []
   },
   {
     "id": "belize-reef",
@@ -7342,7 +7356,7 @@
       "rainbow-trout",
       "sea-trout"
     ],
-    "descriptionWords": 162,
+    "descriptionWords": 172,
     "seasonSection": true,
     "canonicalPath": "/trips/eglinton-river/",
     "reasons": []
@@ -9704,12 +9718,14 @@
     "id": "g-bahamas-acklins-flats",
     "place": "Acklins flats",
     "eligible": false,
-    "verifiedSpeciesIds": [],
+    "verifiedSpeciesIds": [
+      "bonefish"
+    ],
     "descriptionWords": 0,
     "seasonSection": true,
     "canonicalPath": "/trips/g-bahamas-acklins-flats/",
     "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
+      "Only 1 verified individual target species with source links; at least 2 required",
       "Water-specific description has 0 words; at least 120 required"
     ]
   },
@@ -9717,12 +9733,14 @@
     "id": "g-bahamas-crooked-island-flats",
     "place": "Crooked Island flats",
     "eligible": false,
-    "verifiedSpeciesIds": [],
+    "verifiedSpeciesIds": [
+      "bonefish"
+    ],
     "descriptionWords": 0,
     "seasonSection": true,
     "canonicalPath": "/trips/g-bahamas-crooked-island-flats/",
     "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
+      "Only 1 verified individual target species with source links; at least 2 required",
       "Water-specific description has 0 words; at least 120 required"
     ]
   },
@@ -9731,6 +9749,8 @@
     "place": "Bimini",
     "eligible": true,
     "verifiedSpeciesIds": [
+      "blue-marlin",
+      "bonefish",
       "swordfish",
       "tarpon"
     ],
@@ -9743,12 +9763,14 @@
     "id": "g-bahamas-ragged-island",
     "place": "Ragged Island",
     "eligible": false,
-    "verifiedSpeciesIds": [],
+    "verifiedSpeciesIds": [
+      "bonefish"
+    ],
     "descriptionWords": 0,
     "seasonSection": true,
     "canonicalPath": "/trips/g-bahamas-ragged-island/",
     "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
+      "Only 1 verified individual target species with source links; at least 2 required",
       "Water-specific description has 0 words; at least 120 required"
     ]
   },
@@ -9769,12 +9791,14 @@
     "id": "g-bahamas-abaco",
     "place": "Abaco",
     "eligible": false,
-    "verifiedSpeciesIds": [],
+    "verifiedSpeciesIds": [
+      "bonefish"
+    ],
     "descriptionWords": 0,
     "seasonSection": true,
     "canonicalPath": "/trips/g-bahamas-abaco/",
     "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
+      "Only 1 verified individual target species with source links; at least 2 required",
       "Water-specific description has 0 words; at least 120 required"
     ]
   },
@@ -9783,13 +9807,13 @@
     "place": "Exuma",
     "eligible": false,
     "verifiedSpeciesIds": [
+      "bonefish",
       "wahoo"
     ],
     "descriptionWords": 0,
     "seasonSection": true,
     "canonicalPath": "/trips/g-bahamas-exuma/",
     "reasons": [
-      "Only 1 verified individual target species with source links; at least 2 required",
       "Water-specific description has 0 words; at least 120 required"
     ]
   },
@@ -9797,12 +9821,14 @@
     "id": "g-bahamas-long-island-bahamas",
     "place": "Long Island \u2014 Bahamas",
     "eligible": false,
-    "verifiedSpeciesIds": [],
+    "verifiedSpeciesIds": [
+      "bonefish"
+    ],
     "descriptionWords": 0,
     "seasonSection": true,
     "canonicalPath": "/trips/g-bahamas-long-island-bahamas/",
     "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
+      "Only 1 verified individual target species with source links; at least 2 required",
       "Water-specific description has 0 words; at least 120 required"
     ]
   },
@@ -9823,12 +9849,14 @@
     "id": "g-cuba-jardines-de-la-reina",
     "place": "Jardines de la Reina",
     "eligible": false,
-    "verifiedSpeciesIds": [],
+    "verifiedSpeciesIds": [
+      "bonefish",
+      "permit"
+    ],
     "descriptionWords": 0,
     "seasonSection": true,
     "canonicalPath": "/trips/g-cuba-jardines-de-la-reina/",
     "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
       "Water-specific description has 0 words; at least 120 required"
     ]
   },
@@ -9836,12 +9864,14 @@
     "id": "g-cuba-cayo-largo",
     "place": "Cayo Largo",
     "eligible": false,
-    "verifiedSpeciesIds": [],
+    "verifiedSpeciesIds": [
+      "bonefish",
+      "permit"
+    ],
     "descriptionWords": 0,
     "seasonSection": true,
     "canonicalPath": "/trips/g-cuba-cayo-largo/",
     "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
       "Water-specific description has 0 words; at least 120 required"
     ]
   },
@@ -9849,12 +9879,14 @@
     "id": "g-cuba-cayo-romano",
     "place": "Cayo Romano",
     "eligible": false,
-    "verifiedSpeciesIds": [],
+    "verifiedSpeciesIds": [
+      "bonefish",
+      "permit"
+    ],
     "descriptionWords": 0,
     "seasonSection": true,
     "canonicalPath": "/trips/g-cuba-cayo-romano/",
     "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
       "Water-specific description has 0 words; at least 120 required"
     ]
   },
@@ -9862,12 +9894,14 @@
     "id": "g-cuba-zapata",
     "place": "Zapata",
     "eligible": false,
-    "verifiedSpeciesIds": [],
+    "verifiedSpeciesIds": [
+      "bonefish",
+      "permit"
+    ],
     "descriptionWords": 0,
     "seasonSection": true,
     "canonicalPath": "/trips/g-cuba-zapata/",
     "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
       "Water-specific description has 0 words; at least 120 required"
     ]
   },
@@ -9875,12 +9909,14 @@
     "id": "g-cuba-cayo-santa-maria",
     "place": "Cayo Santa Mar\u00eda",
     "eligible": false,
-    "verifiedSpeciesIds": [],
+    "verifiedSpeciesIds": [
+      "bonefish",
+      "permit"
+    ],
     "descriptionWords": 0,
     "seasonSection": true,
     "canonicalPath": "/trips/g-cuba-cayo-santa-maria/",
     "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
       "Water-specific description has 0 words; at least 120 required"
     ]
   },
@@ -9976,7 +10012,7 @@
       "copper-mahseer",
       "putitor-mahseer"
     ],
-    "descriptionWords": 161,
+    "descriptionWords": 164,
     "seasonSection": true,
     "canonicalPath": "/trips/g-bhutan-manas-river-lodge/",
     "reasons": []
@@ -10537,12 +10573,14 @@
     "id": "g-tonga-vavau",
     "place": "Vava\u2019u",
     "eligible": false,
-    "verifiedSpeciesIds": [],
+    "verifiedSpeciesIds": [
+      "indo-pacific-blue-marlin"
+    ],
     "descriptionWords": 0,
     "seasonSection": true,
     "canonicalPath": "/trips/g-tonga-vavau/",
     "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
+      "Only 1 verified individual target species with source links; at least 2 required",
       "Water-specific description has 0 words; at least 120 required"
     ]
   },
@@ -10551,6 +10589,7 @@
     "place": "Apia",
     "eligible": true,
     "verifiedSpeciesIds": [
+      "indo-pacific-blue-marlin",
       "wahoo",
       "yellowfin-tuna"
     ],
@@ -10641,12 +10680,14 @@
     "id": "g-cook-islands-aitutaki",
     "place": "Aitutaki",
     "eligible": false,
-    "verifiedSpeciesIds": [],
+    "verifiedSpeciesIds": [
+      "roundjaw-bonefish"
+    ],
     "descriptionWords": 0,
     "seasonSection": true,
     "canonicalPath": "/trips/g-cook-islands-aitutaki/",
     "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
+      "Only 1 verified individual target species with source links; at least 2 required",
       "Water-specific description has 0 words; at least 120 required"
     ]
   },
@@ -10669,12 +10710,14 @@
     "id": "g-kiribati-kiritimati-saltwater-flats",
     "place": "Kiritimati \u2014 saltwater flats",
     "eligible": false,
-    "verifiedSpeciesIds": [],
+    "verifiedSpeciesIds": [
+      "roundjaw-bonefish"
+    ],
     "descriptionWords": 0,
     "seasonSection": true,
     "canonicalPath": "/trips/g-kiribati-kiritimati-saltwater-flats/",
     "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
+      "Only 1 verified individual target species with source links; at least 2 required",
       "Water-specific description has 0 words; at least 120 required"
     ]
   },
@@ -10697,12 +10740,14 @@
     "id": "g-kiribati-tabuaeran-fanning-island",
     "place": "Tabuaeran \u2014 Fanning Island",
     "eligible": false,
-    "verifiedSpeciesIds": [],
+    "verifiedSpeciesIds": [
+      "roundjaw-bonefish"
+    ],
     "descriptionWords": 0,
     "seasonSection": true,
     "canonicalPath": "/trips/g-kiribati-tabuaeran-fanning-island/",
     "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
+      "Only 1 verified individual target species with source links; at least 2 required",
       "Water-specific description has 0 words; at least 120 required"
     ]
   },
@@ -10883,12 +10928,14 @@
     "id": "g-mauritius-st-brandon",
     "place": "St. Brandon",
     "eligible": false,
-    "verifiedSpeciesIds": [],
+    "verifiedSpeciesIds": [
+      "roundjaw-bonefish",
+      "snubnose-pompano"
+    ],
     "descriptionWords": 0,
     "seasonSection": true,
     "canonicalPath": "/trips/g-mauritius-st-brandon/",
     "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
       "Water-specific description has 0 words; at least 120 required"
     ]
   },

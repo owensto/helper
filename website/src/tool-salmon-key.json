@@ -1,0 +1,186 @@
+{
+ "page": "/species/chinook-salmon/",
+ "title": "Chinook, coho, sockeye, pink or chum? Salmon ID key",
+ "intro": "Choose what you see on an ocean-phase (bright) salmon. The key uses the mouth, gum line, tail and back marks from the Washington Department of Fish and Wildlife ID card.",
+ "note": "The key shows which salmon the marks match. It is not a legal identification, and marks change on spawning fish in fresh water. Release a fish that you cannot name.",
+ "names": {
+  "chinook": "Chinook (king) salmon",
+  "coho": "coho (silver) salmon",
+  "sockeye": "sockeye (red) salmon",
+  "pink": "pink (humpy) salmon",
+  "chum": "chum (dog) salmon"
+ },
+ "traits": [
+  {
+   "id": "gum",
+   "question": "What colour is the gum line at the base of the lower teeth?",
+   "options": [
+    {
+     "label": "Black",
+     "points": {
+      "chinook": 2,
+      "coho": 0,
+      "sockeye": 0,
+      "pink": 2,
+      "chum": 0
+     }
+    },
+    {
+     "label": "White",
+     "points": {
+      "chinook": 0,
+      "coho": 2,
+      "sockeye": 2,
+      "pink": 0,
+      "chum": 2
+     }
+    }
+   ],
+   "sourceLabel": "WDFW: Pacific salmon ID card",
+   "sourceUrl": "https://wdfw.wa.gov/sites/default/files/2024-08/pacific-salmon-id-card-2024-4.pdf"
+  },
+  {
+   "id": "mouth",
+   "question": "What colour is the inside of the mouth?",
+   "options": [
+    {
+     "label": "Dark",
+     "points": {
+      "chinook": 2,
+      "coho": 0,
+      "sockeye": 0,
+      "pink": 0,
+      "chum": 0
+     }
+    },
+    {
+     "label": "White or light",
+     "points": {
+      "chinook": 0,
+      "coho": 1,
+      "sockeye": 1,
+      "pink": 1,
+      "chum": 1
+     }
+    }
+   ],
+   "sourceLabel": "WDFW: Pacific salmon ID card",
+   "sourceUrl": "https://wdfw.wa.gov/sites/default/files/2024-08/pacific-salmon-id-card-2024-4.pdf"
+  },
+  {
+   "id": "tail",
+   "question": "Where are the spots on the tail?",
+   "options": [
+    {
+     "label": "Spots on both lobes",
+     "points": {
+      "chinook": 2,
+      "coho": 0,
+      "sockeye": 0,
+      "pink": 0,
+      "chum": 0
+     }
+    },
+    {
+     "label": "Large oval spots on both lobes, no silver on the tail",
+     "points": {
+      "chinook": 0,
+      "coho": 0,
+      "sockeye": 0,
+      "pink": 3,
+      "chum": 0
+     }
+    },
+    {
+     "label": "Spots only on the upper lobe",
+     "points": {
+      "chinook": 0,
+      "coho": 3,
+      "sockeye": 0,
+      "pink": 0,
+      "chum": 0
+     }
+    },
+    {
+     "label": "No spots on the tail",
+     "points": {
+      "chinook": 0,
+      "coho": 0,
+      "sockeye": 2,
+      "pink": 0,
+      "chum": 2
+     }
+    }
+   ],
+   "sourceLabel": "Alaska Department of Fish and Game: coho salmon",
+   "sourceUrl": "https://www.adfg.alaska.gov/index.cfm?adfg=cohosalmon.main"
+  },
+  {
+   "id": "back",
+   "question": "What marks are on the back?",
+   "options": [
+    {
+     "label": "Spots",
+     "points": {
+      "chinook": 1,
+      "coho": 1,
+      "sockeye": 0,
+      "pink": 1,
+      "chum": 0
+     }
+    },
+    {
+     "label": "No spots",
+     "points": {
+      "chinook": 0,
+      "coho": 0,
+      "sockeye": 2,
+      "pink": 0,
+      "chum": 1
+     }
+    },
+    {
+     "label": "No spots, with faint vertical bars on the side",
+     "points": {
+      "chinook": 0,
+      "coho": 0,
+      "sockeye": 0,
+      "pink": 0,
+      "chum": 3
+     }
+    }
+   ],
+   "sourceLabel": "WDFW: Pacific salmon ID card",
+   "sourceUrl": "https://wdfw.wa.gov/sites/default/files/2024-08/pacific-salmon-id-card-2024-4.pdf"
+  },
+  {
+   "id": "teeth",
+   "question": "What are the teeth like?",
+   "options": [
+    {
+     "label": "Large or medium, sharp teeth",
+     "points": {
+      "chinook": 1,
+      "coho": 1,
+      "sockeye": 0,
+      "pink": 0,
+      "chum": 1
+     }
+    },
+    {
+     "label": "Almost no teeth",
+     "points": {
+      "chinook": 0,
+      "coho": 0,
+      "sockeye": 2,
+      "pink": 2,
+      "chum": 0
+     }
+    }
+   ],
+   "sourceLabel": "WDFW: Pacific salmon ID card",
+   "sourceUrl": "https://wdfw.wa.gov/sites/default/files/2024-08/pacific-salmon-id-card-2024-4.pdf"
+  }
+ ],
+ "afterHeading": "What is the difference between Chinook"
+}

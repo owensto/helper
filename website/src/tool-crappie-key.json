@@ -1,0 +1,85 @@
+{
+ "page": "/species/black-crappie/",
+ "title": "Black crappie or white crappie? Field ID key",
+ "intro": "Choose what you see on the fish. The key uses the traits that the Missouri Department of Conservation, Minnesota DNR and Texas Parks and Wildlife publish. The dorsal spine count is the firm check.",
+ "names": {
+  "black": "black crappie",
+  "white": "white crappie"
+ },
+ "note": "The key shows which fish the traits match. It is not a legal identification. Minnesota DNR says the two species are difficult to distinguish, so count the spines again if the answers do not agree.",
+ "traits": [
+  {
+   "id": "spines",
+   "question": "How many sharp spines are at the front of the dorsal (top) fin?",
+   "options": [
+    {
+     "label": "7 or 8",
+     "points": {
+      "black": 3,
+      "white": 0
+     }
+    },
+    {
+     "label": "6 or fewer",
+     "points": {
+      "black": 0,
+      "white": 3
+     }
+    },
+    {
+     "label": "I cannot count them",
+     "points": {
+      "black": 0,
+      "white": 0
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: black crappie",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/black-crappie"
+  },
+  {
+   "id": "pattern",
+   "question": "What is the dark pattern on the sides?",
+   "options": [
+    {
+     "label": "Irregular speckles and blotches",
+     "points": {
+      "black": 2,
+      "white": 0
+     }
+    },
+    {
+     "label": "Vertical bars, often faint",
+     "points": {
+      "black": 0,
+      "white": 2
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: white crappie",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/white-crappie"
+  },
+  {
+   "id": "shade",
+   "question": "How dark is the fish overall?",
+   "options": [
+    {
+     "label": "Dark overall",
+     "points": {
+      "black": 1,
+      "white": 0
+     }
+    },
+    {
+     "label": "Pale and silvery",
+     "points": {
+      "black": 0,
+      "white": 1
+     }
+    }
+   ],
+   "sourceLabel": "Minnesota DNR: crappie biology and identification",
+   "sourceUrl": "https://www.dnr.state.mn.us/fish/crappie/biology.html"
+  }
+ ]
+}
