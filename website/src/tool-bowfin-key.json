@@ -1,0 +1,130 @@
+{
+ "page": "/species/bowfin/",
+ "afterHeading": "How do you tell a bowfin from a northern snakehead",
+ "title": "Bowfin or northern snakehead? Field ID key",
+ "intro": "Choose what you see on the fish. The key uses the marks that USGS, Maryland DNR and New York DEC publish. The anal fin and the pelvic fins are the firm checks.",
+ "names": {
+  "bowfin": "bowfin (native)",
+  "snakehead": "northern snakehead (invasive)"
+ },
+ "note": "The key shows which fish the traits match. It is not a legal identification. If the marks match a snakehead, do not release the fish: follow the state agency instructions and report it.",
+ "traits": [
+  {
+   "id": "anal",
+   "question": "How long is the anal fin (underside, near the tail)?",
+   "options": [
+    {
+     "label": "Short, much smaller than the fin on the back",
+     "points": {
+      "bowfin": 3,
+      "snakehead": 0
+     }
+    },
+    {
+     "label": "Long, about the same size as the fin on the back",
+     "points": {
+      "bowfin": 0,
+      "snakehead": 3
+     }
+    }
+   ],
+   "sourceLabel": "USGS Nonindigenous Aquatic Species: northern snakehead",
+   "sourceUrl": "https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=2265"
+  },
+  {
+   "id": "pelvic",
+   "question": "Where are the pelvic fins (the paired fins on the belly)?",
+   "options": [
+    {
+     "label": "Far back on the body",
+     "points": {
+      "bowfin": 3,
+      "snakehead": 0
+     }
+    },
+    {
+     "label": "Directly behind or beneath the pectoral fins",
+     "points": {
+      "bowfin": 0,
+      "snakehead": 3
+     }
+    }
+   ],
+   "sourceLabel": "USGS Nonindigenous Aquatic Species: northern snakehead",
+   "sourceUrl": "https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=2265"
+  },
+  {
+   "id": "gular",
+   "question": "Is there a bony plate between the lower jaws?",
+   "options": [
+    {
+     "label": "Yes, a bony plate under the chin",
+     "points": {
+      "bowfin": 3,
+      "snakehead": 0
+     }
+    },
+    {
+     "label": "I cannot check it",
+     "points": {
+      "bowfin": 0,
+      "snakehead": 0
+     }
+    }
+   ],
+   "sourceLabel": "USGS Nonindigenous Aquatic Species: northern snakehead",
+   "sourceUrl": "https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=2265"
+  },
+  {
+   "id": "tail",
+   "question": "What shape is the tail fin?",
+   "options": [
+    {
+     "label": "Rounded",
+     "points": {
+      "bowfin": 1,
+      "snakehead": 0
+     }
+    },
+    {
+     "label": "Truncate, not rounded",
+     "points": {
+      "bowfin": 0,
+      "snakehead": 1
+     }
+    }
+   ],
+   "sourceLabel": "Maryland DNR: snakehead identification sheet",
+   "sourceUrl": "https://dnr.maryland.gov/fisheries/documents/snakehead_id.pdf"
+  },
+  {
+   "id": "marks",
+   "question": "What marks do you see?",
+   "options": [
+    {
+     "label": "A black spot at the base of the tail",
+     "points": {
+      "bowfin": 1,
+      "snakehead": 0
+     }
+    },
+    {
+     "label": "Dark irregular blotches along the sides",
+     "points": {
+      "bowfin": 0,
+      "snakehead": 1
+     }
+    },
+    {
+     "label": "Neither is clear",
+     "points": {
+      "bowfin": 0,
+      "snakehead": 0
+     }
+    }
+   ],
+   "sourceLabel": "Maryland DNR: snakehead identification sheet",
+   "sourceUrl": "https://dnr.maryland.gov/fisheries/documents/snakehead_id.pdf"
+  }
+ ]
+}

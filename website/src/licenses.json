@@ -2192,74 +2192,317 @@
         "url": "https://www.princeedwardisland.ca/en/information/land-and-environment/angling-resources-and-information-centre"
       },
       "buyUrl": "https://www.princeedwardisland.ca/en/service/buy-an-angling-licence-online",
-      "summary": "Anglers aged 16 and older need an angling licence, including visitors. The basic fee does not replace the Wildlife Conservation Fund charge.",
+      "summary": "Everyone aged 16 or older needs an angling licence to fish fresh water on Prince Edward Island, and visitors pay the resident price. For the 2026 season the licence is $10 and the Wildlife Conservation Fund fee is $20 for ages 16 to 64, so most adults pay $30 plus HST. Children under 16 need no licence.",
       "whoNeedsOne": [
-        "Resident and visiting anglers aged 16 and older."
+        "Residents and visitors aged 16 and older. The province sells one licence for both.",
+        "Anyone aged 16 to 64 also pays the Wildlife Conservation Fund fee, including anglers who get a courtesy licence."
       ],
       "exemptions": [
-        "Children under 16.",
-        "Courtesy licences have no basic fee for ages 16–18 and 60+, but conservation charges can still apply.",
-        "Active Canadian Forces members and veterans receive a courtesy licence with no conservation charge.",
-        "The 2026 Free Family Fishing Weekend ran May 15–18. All other fishing rules still applied."
+        "Children under 16 need no angling licence and pay no Wildlife Conservation Fund fee.",
+        "Ages 16 to 18 and 60 and older get a courtesy angling licence free of charge. The Wildlife Conservation Fund fee still applies: $20 to age 64, $13 from age 65.",
+        "Active Canadian Forces members and Canadian Forces veterans get a courtesy licence and pay no Wildlife Conservation Fund fee. The province can ask for proof of status.",
+        "No licence is required to fish smelts.",
+        "Free Family Fishing weekend is the May long weekend. In 2026 it ran from May 15 to May 18. No licence was required, and all other rules applied."
       ],
       "options": [
         {
-          "name": "Annual basic licence",
+          "name": "Angling licence, residents and non-residents ($10 licence + $20 Wildlife Conservation Fund fee, ages 16 to 64)",
           "who": "any",
           "duration": "2026 season",
           "price": 10,
+          "badgePrice": 30,
           "currency": "CAD",
           "water": "freshwater"
         },
         {
-          "name": "Family 5-day basic licence",
+          "name": "Family Five-Day Fishing Licence, you, your spouse and dependants ($5 licence + $5 Wildlife Conservation Fund fee)",
           "who": "any",
           "duration": "5 consecutive days; available after May 1",
           "price": 5,
+          "badgePrice": 10,
           "currency": "CAD",
           "water": "freshwater"
         }
       ],
       "extras": [
         {
-          "name": "Wildlife Conservation Fund, ages 16–64",
-          "when": "Added to an annual licence unless exempt.",
+          "name": "Wildlife Conservation Fund fee, ages 16 to 64",
+          "when": "Paid with the angling licence or courtesy licence.",
           "price": 20,
           "currency": "CAD"
         },
         {
-          "name": "Wildlife Conservation Fund, ages 65+",
-          "when": "Added to an annual licence unless exempt.",
+          "name": "Wildlife Conservation Fund fee, age 65 and over",
+          "when": "Paid with the courtesy licence.",
           "price": 13,
           "currency": "CAD"
         },
         {
-          "name": "Family 5-day conservation charge",
-          "when": "Added to the family licence.",
+          "name": "Wildlife Conservation Fund fee, Family Five-Day Fishing Licence",
+          "when": "Paid with the family licence.",
           "price": 5,
           "currency": "CAD"
         }
       ],
-      "saltwater": "For saltwater species such as mackerel and striped bass, check Fisheries and Oceans Canada rules. Do not use the freshwater licence table to infer coastal requirements.",
+      "saltwater": "The province sends questions on saltwater species, such as mackerel and striped bass, to Fisheries and Oceans Canada (1-506-851-6227). DFO sets the seasons, limits and gear in tidal water. In 2026 the striped bass season in Prince Edward Island tidal waters runs April 15 to October 31, with a limit of four fish from 50 cm to 65 cm. Mackerel is open April 1 to December 31 with a limit of 20.",
       "guidedTrips": null,
       "keyRules": [
-        "Print and sign the emailed licence.",
-        "Check the Angling Summary for current restrictions."
+        "The licence comes by email as soon as you pay. Print it and sign it.",
+        "The online licence service accepts VISA, VISA Debit, MasterCard and Debit MasterCard.",
+        "The freshwater season opens April 15 in most locations. Opening and closing dates vary by water and species.",
+        "Read the Angling Summary for the season and limit on your water.",
+        "Most of the Island is private land. Ask the landowner before you cross private land to reach the water.",
+        "In tidal waters, striped bass anglers must use single barbless hooks."
       ],
-      "howToBuy": "Buy online through the province or from an angling licence vendor.",
+      "howToBuy": "Buy online from the Government of Prince Edward Island or from an angling licence vendor on the Island. The province emails the licence as soon as you complete the purchase. For the 2026 season the online service opened on April 1.",
       "sources": [
         {
-          "title": "2026 angling licences and conservation charges",
+          "title": "Government of Prince Edward Island: Angling Resources and Information Centre (2026 licence and Wildlife Conservation Fund fees)",
           "url": "https://www.princeedwardisland.ca/en/information/land-and-environment/angling-resources-and-information-centre"
         },
         {
-          "title": "Online purchase and licence instructions",
+          "title": "Government of Prince Edward Island: Buy an Angling Licence Online",
           "url": "https://www.princeedwardisland.ca/en/service/buy-an-angling-licence-online"
+        },
+        {
+          "title": "Fisheries and Oceans Canada, Gulf Region: Striped Bass Recreational Fishery in the Southern Gulf of St. Lawrence in 2026",
+          "url": "https://www.glf.dfo-mpo.gc.ca/en/striped-bass-recreational-fishery-southern-gulf-st-lawrence-2026"
+        },
+        {
+          "title": "Fisheries and Oceans Canada, Gulf Region: Recreational Fishing for Mackerel",
+          "url": "https://www.glf.dfo-mpo.gc.ca/en/node/316"
         }
       ],
-      "checked": "2026-11-28",
-      "checkOfficial": "Listed fees exclude HST. Confirm the rules for tidal species and any guide-client exemption.",
-      "contentModified": "2026-11-15"
+      "checked": "2026-12-06",
+      "checkOfficial": "Add HST to each fee. Read the Angling Summary for your water, and ask DFO about saltwater fish before you go.",
+      "contentModified": "2026-12-06",
+      "title": "Prince Edward Island Fishing Licence Cost and Rules",
+      "description": "Prince Edward Island fishing licence: $10 plus a $20 Wildlife Conservation Fund fee, the same for visitors. Family 5-day $5 + $5. HST is extra.",
+      "feeTables": [
+        {
+          "title": "Prince Edward Island fishing licence fees for the 2026 season",
+          "intro": "The province lists one set of fees for residents and non-residents. Each total is the licence fee plus the Wildlife Conservation Fund (WCF) fee from the same page. Prices are in Canadian dollars and HST is extra.",
+          "columns": [
+            "Angler",
+            "Licence fee",
+            "WCF fee",
+            "Total before HST"
+          ],
+          "rows": [
+            [
+              "Under 16",
+              "No licence required",
+              "Exempt",
+              "$0"
+            ],
+            [
+              "Age 16 to 18",
+              "Courtesy licence, free",
+              "$20",
+              "$20"
+            ],
+            [
+              "Age 19 to 59",
+              "$10",
+              "$20",
+              "$30"
+            ],
+            [
+              "Age 60 to 64",
+              "Courtesy licence, free",
+              "$20",
+              "$20"
+            ],
+            [
+              "Age 65 and over",
+              "Courtesy licence, free",
+              "$13",
+              "$13"
+            ],
+            [
+              "Family Five-Day (you, spouse and dependants)",
+              "$5",
+              "$5",
+              "$10"
+            ],
+            [
+              "Active Canadian Forces member or veteran",
+              "Courtesy licence",
+              "Exempt",
+              "$0"
+            ]
+          ],
+          "note": "The Family Five-Day Fishing Licence runs for five consecutive days and is available after May 1 each year. The province will post the 2027 fees on the same page.",
+          "sources": [
+            {
+              "title": "Government of Prince Edward Island: Angling Resources and Information Centre",
+              "url": "https://www.princeedwardisland.ca/en/information/land-and-environment/angling-resources-and-information-centre"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Prince Edward Island seasons and tidal water rules in 2026",
+          "intro": "The province manages freshwater angling. Fisheries and Oceans Canada (DFO) manages saltwater fish such as striped bass and mackerel, and the province sends saltwater questions to DFO at 1-506-851-6227.",
+          "columns": [
+            "Fishery",
+            "Season",
+            "Limit and gear",
+            "Agency"
+          ],
+          "rows": [
+            [
+              "Freshwater fish (trout, Atlantic salmon)",
+              "Opens April 15 in most locations; dates vary by water and species",
+              "Read the Angling Summary for your water",
+              "Province"
+            ],
+            [
+              "Smelt, dip net",
+              "April 1 to June 15",
+              "60 smelts per person per day; no licence required",
+              "Province"
+            ],
+            [
+              "Smelt, angling in inland water",
+              "April 15 to September 15",
+              "60 smelts per person per day; no licence required",
+              "Province"
+            ],
+            [
+              "Striped bass, tidal waters",
+              "April 15 to October 31",
+              "4 per day and 4 in possession; keep only fish from 50 cm to 65 cm total length; single barbless hooks",
+              "DFO"
+            ],
+            [
+              "Striped bass, inland waters",
+              "April 15 to September 15",
+              "Same bag and size; one line with up to three single barbless hooks",
+              "DFO"
+            ],
+            [
+              "Atlantic mackerel, tidal waters",
+              "April 1 to December 31",
+              "20 per person, daily and in possession; no minimum size; one line with up to three hooks",
+              "DFO"
+            ]
+          ],
+          "note": "The mackerel notice is dated May 8, 2025 and DFO lists it as in effect. The striped bass notice is dated April 14, 2026.",
+          "sources": [
+            {
+              "title": "Government of Prince Edward Island: Angling Resources and Information Centre",
+              "url": "https://www.princeedwardisland.ca/en/information/land-and-environment/angling-resources-and-information-centre"
+            },
+            {
+              "title": "Fisheries and Oceans Canada, Gulf Region: Striped Bass Recreational Fishery in the Southern Gulf of St. Lawrence in 2026",
+              "url": "https://www.glf.dfo-mpo.gc.ca/en/striped-bass-recreational-fishery-southern-gulf-st-lawrence-2026"
+            },
+            {
+              "title": "Fisheries and Oceans Canada, Gulf Region: Recreational Fishing for Mackerel",
+              "url": "https://www.glf.dfo-mpo.gc.ca/en/node/316"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Adult visitor, a week of brook trout fishing",
+            "permit": "Angling licence $10 plus the $20 Wildlife Conservation Fund fee: $30 before HST. Visitors pay the same price as residents.",
+            "authority": "Government of Prince Edward Island",
+            "source": "https://www.princeedwardisland.ca/en/information/land-and-environment/angling-resources-and-information-centre",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Family holiday, five days or less",
+            "permit": "Family Five-Day Fishing Licence: $5 plus a $5 Wildlife Conservation Fund fee. It covers you, your spouse and dependants for five consecutive days, and is available after May 1.",
+            "authority": "Government of Prince Edward Island",
+            "source": "https://www.princeedwardisland.ca/en/information/land-and-environment/angling-resources-and-information-centre",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Angler aged 65 or older",
+            "permit": "Courtesy licence at no charge, plus the $13 Wildlife Conservation Fund fee.",
+            "authority": "Government of Prince Edward Island",
+            "source": "https://www.princeedwardisland.ca/en/information/land-and-environment/angling-resources-and-information-centre",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Children under 16",
+            "permit": "No licence and no Wildlife Conservation Fund fee.",
+            "authority": "Government of Prince Edward Island",
+            "source": "https://www.princeedwardisland.ca/en/information/land-and-environment/angling-resources-and-information-centre",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Striped bass from a beach or bridge",
+            "permit": "DFO rules apply in tidal water: April 15 to October 31, four fish from 50 cm to 65 cm, single barbless hooks. Call DFO at 1-506-851-6227 with licence questions.",
+            "authority": "Fisheries and Oceans Canada, Gulf Region",
+            "source": "https://www.glf.dfo-mpo.gc.ca/en/striped-bass-recreational-fishery-southern-gulf-st-lawrence-2026",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Mackerel from a wharf",
+            "permit": "DFO rules apply: April 1 to December 31, 20 mackerel per person, one line with up to three hooks.",
+            "authority": "Fisheries and Oceans Canada, Gulf Region",
+            "source": "https://www.glf.dfo-mpo.gc.ca/en/node/316",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "May long weekend",
+            "permit": "Free Family Fishing weekend: no angling licence required. In 2026 it ran May 15 to 18.",
+            "authority": "Government of Prince Edward Island",
+            "source": "https://www.princeedwardisland.ca/en/information/land-and-environment/angling-resources-and-information-centre",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Count the anglers aged 16 or older in your group.",
+          "Choose the season licence or the Family Five-Day licence.",
+          "Add the Wildlife Conservation Fund fee for each age group, then HST.",
+          "Buy online and use an email address you can open on the trip.",
+          "Print and sign the licence.",
+          "Read the Angling Summary for your river or pond.",
+          "For saltwater fish, read the DFO Gulf Region notice for the species.",
+          "Ask the landowner before you cross private land."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a fishing licence in Prince Edward Island?",
+          "a": "For the 2026 season the angling licence is $10 and the Wildlife Conservation Fund fee is $20 for ages 16 to 64, so an adult pays $30 plus HST. Anglers aged 65 and over pay only the $13 fund fee. The Family Five-Day Fishing Licence is $5 plus a $5 fund fee."
+        },
+        {
+          "q": "Do visitors pay more than residents for a PEI fishing licence?",
+          "a": "No. The Government of Prince Edward Island lists one 2026 angling licence that \"includes both Residents and Non-Residents\" at $10 a year plus HST. The Wildlife Conservation Fund fee is the same for both."
+        },
+        {
+          "q": "Who needs a fishing licence on Prince Edward Island?",
+          "a": "Everyone aged 16 and older needs an angling licence. Children under 16 do not. Ages 16 to 18 and 60 and older get a courtesy licence free of charge, but they still pay the Wildlife Conservation Fund fee unless they are a Canadian Forces member or veteran."
+        },
+        {
+          "q": "What is the Wildlife Conservation Fund fee?",
+          "a": "It is a fee that the province adds to each angling licence: $20 a year for ages 16 to 64, $13 for age 65 and over, and $5 on the Family Five-Day Fishing Licence. Youth under 16 and active Canadian Forces members and veterans are exempt."
+        },
+        {
+          "q": "What is the Family Five-Day Fishing Licence?",
+          "a": "It lets you, your spouse and your dependants fish for five consecutive days. It costs $5 plus a $5 Wildlife Conservation Fund fee, before HST, and is available after May 1 each year."
+        },
+        {
+          "q": "Where do I buy a PEI fishing licence?",
+          "a": "Buy it online from the Government of Prince Edward Island or from an angling licence vendor on the Island. The licence comes to your email as soon as you pay. Print it and sign it."
+        },
+        {
+          "q": "What are the striped bass and mackerel rules in PEI tidal water?",
+          "a": "Fisheries and Oceans Canada sets them. In 2026 striped bass is open April 15 to October 31 in tidal waters, with four fish a day from 50 cm to 65 cm and single barbless hooks. Mackerel is open April 1 to December 31 with a limit of 20 per person."
+        },
+        {
+          "q": "When is free fishing weekend in PEI?",
+          "a": "Free Family Fishing weekend is the May long weekend each year. In 2026 it ran from May 15 to Monday May 18. You did not need an angling licence, but all other regulations applied."
+        }
+      ]
     },
     {
       "id": "ca-quebec",
@@ -5572,8 +5815,8 @@
         "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2117"
       },
       "buyUrl": "https://www.cartedepeche.fr/49-cartes-de-peche.htm",
-      "summary": "You need a freshwater carte de pêche to fish any connected public or private water in France (buy online at cartedepeche.fr; annual Carte Interfédérale costs €114 in 2026 across 91 reciprocal départements, plus 7-day Hebdomadaire and 1-day Journalière holiday cards priced by département). Fishing without a card carries a fine of up to €450 (€38 if you hold a valid card but cannot show it); closed private ponds (eaux closes) need no carte de pêche, and marine angling uses free RecFishing registration from February 12, 2026 for listed species.",
-      "description": "France fishing licence (carte de pêche) 2026 rules and fees: €114 Carte Interfédérale (91 départements), 7-day Hebdomadaire and 1-day cards, rod limits, €450 fine, private ponds, and sea RecFishing.",
+      "summary": "You need a carte de pêche to fish fresh water in France that connects to the river network, and you buy it at cartedepeche.fr. Each approved association sets its own price. The Carte Interfédérale, which covers reciprocal waters in 91 départements, costs €114 in 2026 and €115 in 2027; the 2027 cards go on sale on December 16, 2026. Fishing without a card carries a fine of up to €450. Closed private ponds (eaux closes) need no card, and sea angling has no general paid licence.",
+      "description": "France fishing licence (carte de pêche) cost: Carte Interfédérale €114 in 2026 and €115 in 2027, 7-day card €37, rules, fines and reciprocity by group.",
       "whoNeedsOne": [
         "All anglers (residents and visitors of any age) fishing in French freshwater connected to the natural river network ('eaux libres'), whether public rivers/canals or private-bank rivers where fish can pass freely.",
         "Every freshwater carte de pêche includes membership in an approved local association (AAPPMA), the statutory association fee, and the national aquatic-environment fee (CPMA).",
@@ -5586,7 +5829,7 @@
       ],
       "options": [
         {
-          "name": "Carte Interfédérale (Personne majeure, 18+, up to 4 rods, 91 reciprocal départements — EHGO/CHI/URNE)",
+          "name": "Carte Interfédérale (adult 18+, up to 4 lines, reciprocal waters in 91 départements; €114 in 2026, €115 in 2027)",
           "who": "any",
           "duration": "Calendar year (Jan 1 – Dec 31)",
           "price": 114,
@@ -5594,7 +5837,7 @@
           "water": "freshwater"
         },
         {
-          "name": "Carte Personne majeure (single département, 18+, up to 4 rods; price set by département/AAPPMA)",
+          "name": "Carte Personne majeure (adult 18+, one association, up to 4 lines; each association sets the price)",
           "who": "any",
           "duration": "Calendar year",
           "price": null,
@@ -5602,15 +5845,15 @@
           "water": "freshwater"
         },
         {
-          "name": "Carte Hebdomadaire (holiday card, 7 consecutive days, up to 4 rods; price set on cartedepeche.fr)",
+          "name": "Carte Hebdomadaire (7 consecutive days, up to 4 lines; national 2027 price)",
           "who": "any",
           "duration": "7 consecutive days",
-          "price": null,
+          "price": 37,
           "currency": "EUR",
           "water": "freshwater"
         },
         {
-          "name": "Carte Journalière (1-day pass, chosen AAPPMA/département only, up to 4 rods; price set by département)",
+          "name": "Carte Journalière (1 day, valid only on the chosen fishing place, up to 4 lines; each association sets the price)",
           "who": "any",
           "duration": "1 day",
           "price": null,
@@ -5618,7 +5861,7 @@
           "water": "freshwater"
         },
         {
-          "name": "Carte Découverte Femme (women 18+, 1 rod only, all legal methods; price set on cartedepeche.fr)",
+          "name": "Carte Découverte Femme (women 18+, 1 line; national 2027 price €43)",
           "who": "any",
           "duration": "Calendar year",
           "price": null,
@@ -5626,7 +5869,7 @@
           "water": "freshwater"
         },
         {
-          "name": "Carte Personne mineure (youth under 18, up to 4 rods; price set on cartedepeche.fr)",
+          "name": "Carte Personne mineure (under 18 on January 1, up to 4 lines; national 2027 price €28)",
           "who": "any",
           "duration": "Calendar year",
           "price": null,
@@ -5634,7 +5877,7 @@
           "water": "freshwater"
         },
         {
-          "name": "Carte Découverte -12 ans (children under 12, 1 rod only; price set on cartedepeche.fr)",
+          "name": "Carte Découverte -12 ans (under 12 on January 1, 1 line; national 2027 price €9)",
           "who": "any",
           "duration": "Calendar year",
           "price": null,
@@ -5644,15 +5887,15 @@
       ],
       "extras": [
         {
-          "name": "Vignette EHGO (reciprocity stamp)",
-          "when": "Add to a single-département Carte Personne majeure to expand access to reciprocal AAPPMA waters across all 91 EHGO/CHI/URNE départements.",
+          "name": "Reciprocity stamp (vignette)",
+          "when": "Add it to a single-département Carte Personne majeure to fish the reciprocal waters of the 91 EHGO, CHI and URNE départements. EHGO lists €40; the national federation lists €45 for 2027.",
           "price": 40,
           "currency": "EUR"
         },
         {
-          "name": "Water-right holder's permission / migratory-fish supplement",
-          "when": "Required on non-reciprocal AAPPMA stretches, private beats, or designated migratory salmon/sea-trout waters; check the département federation rules before fishing.",
-          "price": null,
+          "name": "Salmon and sea trout supplement",
+          "when": "Service Public lists a €20 supplement to the aquatic environment fee for salmon and sea trout fishing. On waters outside your card, you also need the permission of the fishing-right holder.",
+          "price": 20,
           "currency": "EUR"
         },
         {
@@ -5665,47 +5908,57 @@
       "saltwater": "No general paid licence is required for recreational sea angling in France, and you may not sell recreational catch. Under EU Regulation 2023/2842 (effective in France from February 12, 2026 via the RecFishing app, or Catchmachine where specified in the Mediterranean), recreational sea anglers targeting designated sensitive species must register and report catches daily. Standard shore/boat tackle caps apply (up to 12 hooks total across rigged lines, with one lure counting as one hook, unless stricter local rules apply).",
       "guidedTrips": "Fishing with a guide does not replace your freshwater carte de pêche on connected waters; each angler still needs a valid individual card (such as a Carte Journalière or Hebdomadaire) for that sector.",
       "keyRules": [
-        "Fine for fishing without a valid carte de pêche: up to €450 (Service Public F2117). If you hold a valid card but do not have it with you during an inspection, the fine is up to €38.",
-        "Rod limits in 2nd-category freshwater (carp, pike, zander, coarse fish): up to 4 rods per angler on standard adult, youth, weekly and daily cards (1 rod on Découverte Femme and Découverte -12 ans), max 2 hooks or 3 artificial flies per line.",
-        "Rod limits in 1st-category freshwater (trout/salmonid rivers): 1 rod on non-public (private-domain) stretches and up to 2 rods on public-domain rivers or lakes designated by the prefect; check local departmental prefectoral orders (arrêtés préfectoraux) for stricter limits.",
-        "Carry your carte de pêche (printed or digital as accepted by the federation) whenever fishing; 2027 annual cards open on cartedepeche.fr on December 16, 2026.",
-        "Bait and local rules: live bait, night carp zones, minimum sizes and closed seasons vary by département and water category — confirm the local departmental fishing guide before bringing bait or fishing.",
-        "Do not sell any recreational freshwater or marine catch."
+        "Fine for fishing without a carte de pêche: up to €450 (Service Public F2117). If you hold a card but do not have it with you, the fine is €38.",
+        "Fishing in a forbidden place carries a fine of up to €750. Fishing outside the open season or outside the permitted hours carries a fine of up to €450.",
+        "First-category (trout) waters are open from the second Saturday of March to the third Sunday of September. Pike is open from January 1 to the last Sunday of January and from the last Saturday of April to December 31.",
+        "Adult, under-18, weekly and daily cards allow up to 4 lines; the Découverte Femme and Découverte -12 ans cards allow 1 line (cartedepeche.fr). Check the prefect's order of the département for stricter limits.",
+        "The carte de pêche is not required on the national fishing promotion day, the first Sunday of June.",
+        "Cards for the 2027 season go on sale on cartedepeche.fr on December 16, 2026. The 2026 cards stay on sale until the end of the season.",
+        "Live bait, night carp zones, minimum sizes and closed seasons vary by département: read the département fishing guide before you fish.",
+        "Do not sell any recreational catch."
       ],
-      "howToBuy": "Buy online at cartedepeche.fr (available in English, French and German) by selecting the département and AAPPMA where you plan to fish, or buy in person from a local tackle shop or association dealer. Print or save the card before fishing.",
+      "howToBuy": "Buy online at cartedepeche.fr: choose the association, the card and the options, pay by bank card, then print the card. The site is in French and German. With no printer, choose home delivery for €6. You can also buy from the association or from a dealer that shows the sign \"Ici, cartes de pêche\" (tackle shop, newsagent, café).",
       "sources": [
         {
-          "title": "Service Public (F2117) — Freshwater angling licence, AAPPMA/CPMA, closed waters and €450 / €38 fines (verified Nov 27, 2026)",
+          "title": "Service Public (F2117): freshwater card, price parts, RMA caps, seasons, closed waters and fines",
           "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2117"
         },
         {
-          "title": "Service Public (F2118) — Marine recreational fishing rules, hook limits and RecFishing (2026)",
+          "title": "Service Public (F2118): sea angling, RecFishing registration and bluefin tuna authorisation",
           "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2118"
         },
         {
-          "title": "Ministère chargé de la Mer — Recreational sea fishing & EU RecFishing effective Feb 12, 2026",
+          "title": "Ministère chargé de la Mer: recreational sea fishing",
           "url": "https://www.mer.gouv.fr/peche-de-loisir-en-mer"
         },
         {
-          "title": "cartedepeche.fr — Official 2026 card types, rod limits and 2027 launch date (Dec 16, 2026)",
+          "title": "cartedepeche.fr: card types, line limits and 2027 sale date (December 16, 2026)",
           "url": "https://www.cartedepeche.fr/49-cartes-de-peche.htm"
         },
         {
-          "title": "EHGO — Official 2026 Carte Interfédérale (€114) and Vignette EHGO (€40) across 91 départements",
+          "title": "Fédération Nationale de la Pêche en France: reciprocity groups and 2027 national card prices",
+          "url": "https://www.generationpeche.fr/206-la-reciprocite.htm"
+        },
+        {
+          "title": "EHGO: Carte Interfédérale (€114) and vignette (€40) for 91 départements",
           "url": "https://ehgo.fr/cartes-de-peche/"
+        },
+        {
+          "title": "cartedepeche.fr: questions and answers (printing, home delivery)",
+          "url": "https://www.cartedepeche.fr/79-foire-aux-questions.htm"
         }
       ],
-      "checked": "2026-11-29",
-      "checkOfficial": "Check cartedepeche.fr for exact single-département, weekly and daily prices (which vary by département/AAPPMA), local closed seasons, night-carp rules, and any migratory-fish supplement.",
-      "contentModified": "2026-11-29",
+      "checked": "2026-12-06",
+      "checkOfficial": "Check cartedepeche.fr for the exact price of the single-département, weekly and daily cards of your association, and the département guide for local seasons, night carp rules and migratory fish rules.",
+      "contentModified": "2026-12-06",
       "faq": [
         {
           "q": "Do I need a fishing licence to fish in France?",
           "a": "Yes, for all freshwater rivers, canals and lakes connected to the natural water network ('eaux libres'), whether you are a French resident or a tourist. Buy a carte de pêche online at cartedepeche.fr before fishing. You do not need a national carte de pêche on legally closed private ponds ('eaux closes') or for general sea angling, though landowner permission and 2026 RecFishing marine rules still apply."
         },
         {
-          "q": "How much is a fishing licence in France in 2026?",
-          "a": "The annual Carte Interfédérale costs €114 in 2026 and covers reciprocal AAPPMA waters across 91 départements (or add the €40 Vignette EHGO stamp to a single-département Carte Personne majeure). Holiday anglers can buy a 7-day Carte Hebdomadaire or 1-day Carte Journalière on cartedepeche.fr; exact prices for single-département, weekly, daily, women's discovery and youth cards are set by each département and AAPPMA."
+          "q": "How much is a fishing licence in France in 2026 and 2027?",
+          "a": "Each approved association sets its own card price, so there is no single national fee. The Carte Interfédérale, which covers reciprocal waters in 91 départements, is €114 in 2026 and €115 in 2027. For 2027 the national federation lists €37 for the 7-day card, €43 for the Découverte Femme card, €28 for under-18s and €9 for under-12s. The 2027 cards go on sale on December 16, 2026."
         },
         {
           "q": "How many rods can you fish with in France?",
@@ -5713,11 +5966,11 @@
         },
         {
           "q": "What is the fine for fishing without a licence in France?",
-          "a": "Under Service Public (F2117), fishing in French freshwater without a valid carte de pêche carries a fine of up to €450. If you have a valid carte de pêche but cannot present it during a bailiff or police check, the fine is up to €38."
+          "a": "Service Public (F2117) states that fishing without a carte de pêche carries a fine of up to €450. If you hold a card but do not have it with you, the fine is €38. Fishing in a forbidden place carries a fine of up to €750, and fishing outside the open season or the permitted hours up to €450."
         },
         {
           "q": "What do AAPPMA and CPMA mean on a French fishing licence?",
-          "a": "An AAPPMA (Association Agréée de Pêche et de Protection du Milieu Aquatique) is the approved local angling association you join when you buy a carte de pêche. CPMA (Cotisation Pêche et Milieu Aquatique) is the national aquatic-environment fee managed by the Fédération Nationale de la Pêche that is bundled into every freshwater card."
+          "a": "An AAPPMA is the approved local angling association that you join when you buy a carte de pêche. The CPMA is the fishing and aquatic environment contribution managed by the national federation. Service Public lists three parts in the card price: the CPMA, the association and federation dues, and the aquatic environment fee (RMA), which is capped at €10 a year, €4 for 7 days and €1 for one day."
         },
         {
           "q": "Do I need a carte de pêche for private carp lakes in France?",
@@ -5731,7 +5984,209 @@
           "q": "Can I take my own fishing bait to France?",
           "a": "Artificial lures and standard dry baits are generally straightforward to bring for personal use, but live fish bait and species rules are controlled at the département level (for example, non-native or invasive species cannot be used as live bait, and animal-origin products entering the EU from non-EU countries such as the UK face customs restrictions). Always check the departmental fishing regulations and current EU customs rules before travelling with natural or live bait."
         }
-      ]
+      ],
+      "title": "France Fishing Licence (Carte de Pêche): 2026-2027 Cost",
+      "feeTables": [
+        {
+          "title": "France fishing licence (carte de pêche) prices for 2026 and 2027",
+          "intro": "Service Public states that each approved association sets the price of its card freely. The national federation gives one price for the Carte Interfédérale and national prices for four other cards. Cards for the 2027 season go on sale on cartedepeche.fr on December 16, 2026.",
+          "columns": [
+            "Card",
+            "Who and what",
+            "Price",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Carte Interfédérale, 2026",
+              "Adult, reciprocal waters in 91 départements",
+              "€114",
+              "EHGO"
+            ],
+            [
+              "Carte Interfédérale, 2027",
+              "Adult, reciprocal waters in 91 départements",
+              "€115",
+              "National federation"
+            ],
+            [
+              "Reciprocity stamp (vignette)",
+              "Added to a single-département adult card",
+              "€40 (EHGO); €45 for 2027 (national federation)",
+              "EHGO and national federation"
+            ],
+            [
+              "Carte Hebdomadaire, 2027",
+              "7 consecutive days, up to 4 lines",
+              "€37",
+              "National federation"
+            ],
+            [
+              "Carte Découverte Femme, 2027",
+              "Women over 18, 1 line, all year",
+              "€43",
+              "National federation"
+            ],
+            [
+              "Carte Personne mineure, 2027",
+              "Under 18 on January 1, up to 4 lines, all year",
+              "€28",
+              "National federation"
+            ],
+            [
+              "Carte Découverte -12 ans, 2027",
+              "Under 12 on January 1, 1 line, all year",
+              "€9",
+              "National federation"
+            ],
+            [
+              "Carte Personne majeure (one département)",
+              "Adult, up to 4 lines, all year",
+              "Set by each association",
+              "Service Public"
+            ],
+            [
+              "Carte Journalière",
+              "1 day, only on the chosen fishing place",
+              "Set by each association",
+              "Service Public"
+            ],
+            [
+              "Salmon and sea trout supplement",
+              "Added to the aquatic environment fee",
+              "€20",
+              "Service Public"
+            ]
+          ],
+          "note": "The four national 2027 prices apply where the département uses the nationally advised price. cartedepeche.fr shows the exact price when you choose your association. Home delivery of a printed card adds €6.",
+          "sources": [
+            {
+              "title": "Fédération Nationale de la Pêche en France: La réciprocité",
+              "url": "https://www.generationpeche.fr/206-la-reciprocite.htm"
+            },
+            {
+              "title": "Entente Halieutique du Grand Ouest (EHGO): Cartes de pêche",
+              "url": "https://ehgo.fr/cartes-de-peche/"
+            },
+            {
+              "title": "Service Public (F2117): Pêche de loisir en eau douce",
+              "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2117"
+            },
+            {
+              "title": "cartedepeche.fr: Toutes nos cartes",
+              "url": "https://www.cartedepeche.fr/49-cartes-de-peche.htm"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "French fishing reciprocity groups: where one card works",
+          "intro": "A carte de pêche gives access to the waters of the association you join. Associations and federations share waters through five reciprocity groups. The Carte Interfédérale covers the reciprocal associations of the 91 départements of the first three groups.",
+          "columns": [
+            "Group",
+            "Size",
+            "In the Carte Interfédérale?"
+          ],
+          "rows": [
+            [
+              "Entente Halieutique du Grand Ouest (EHGO)",
+              "34 federations for 37 départements",
+              "Yes"
+            ],
+            [
+              "Club Halieutique Interdépartemental (CHI)",
+              "36 départements",
+              "Yes"
+            ],
+            [
+              "Union Réciprocitaire du Nord-Est (URNE)",
+              "17 départements",
+              "Yes"
+            ],
+            [
+              "Réciprocité Savoie (73 and 74)",
+              "2 départements",
+              "No, a separate group"
+            ],
+            [
+              "Réciprocité Ardèche (07) / Lozère (48)",
+              "2 départements",
+              "No, a separate group"
+            ]
+          ],
+          "note": "The under-12, under-18, Découverte Femme and 7-day cards get CHI / EHGO / URNE reciprocity at no extra cost when the card is from an association with interdepartmental reciprocity and its département applies the national price. On cartedepeche.fr an icon shows if an association has interdepartmental reciprocity, reciprocity inside the département only, or none.",
+          "sources": [
+            {
+              "title": "Fédération Nationale de la Pêche en France: La réciprocité",
+              "url": "https://www.generationpeche.fr/206-la-reciprocite.htm"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "One week on a river or lake in one area",
+            "permit": "Carte Hebdomadaire: 7 consecutive days, up to 4 lines. National price €37 for 2027.",
+            "authority": "Fédération Nationale de la Pêche en France",
+            "source": "https://www.generationpeche.fr/206-la-reciprocite.htm",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "One day beside your holiday house",
+            "permit": "Carte Journalière: valid only on the chosen fishing place. The association sets the price.",
+            "authority": "cartedepeche.fr",
+            "source": "https://www.cartedepeche.fr/49-cartes-de-peche.htm",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "A season across several regions",
+            "permit": "Carte Interfédérale: €114 in 2026, €115 in 2027, for the reciprocal waters of 91 départements.",
+            "authority": "EHGO and national federation",
+            "source": "https://ehgo.fr/cartes-de-peche/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Children on a family trip",
+            "permit": "Carte Découverte -12 ans (1 line, €9 for 2027) or Carte Personne mineure (under 18, €28 for 2027).",
+            "authority": "Fédération Nationale de la Pêche en France",
+            "source": "https://www.generationpeche.fr/206-la-reciprocite.htm",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Salmon or sea trout river",
+            "permit": "A €20 supplement applies for salmon and sea trout. Ask the département federation about the water.",
+            "authority": "Service Public (F2117)",
+            "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2117",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Closed private carp lake (eau close)",
+            "permit": "No carte de pêche. You need the permission of the owner.",
+            "authority": "Service Public (F2117)",
+            "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2117",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Savoie, Haute-Savoie, Ardèche or Lozère",
+            "permit": "These départements have their own reciprocity groups. Check the card cover on cartedepeche.fr before you pay.",
+            "authority": "Fédération Nationale de la Pêche en France",
+            "source": "https://www.generationpeche.fr/206-la-reciprocite.htm",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Find the département and the association (AAPPMA) for your water.",
+          "Look at the reciprocity icon of that association on cartedepeche.fr.",
+          "Choose the card by trip length: 1 day, 7 days or the year.",
+          "For a trip after January 1, buy the 2027 card (on sale from December 16, 2026).",
+          "Add the salmon and sea trout supplement if you need it.",
+          "Print the card, or order home delivery in good time.",
+          "Read the département fishing guide for seasons, sizes and bait rules.",
+          "Carry the card each time you fish."
+        ]
+      }
     },
     {
       "id": "de-germany",
@@ -7178,18 +7633,29 @@
         "url": "https://www.mapa.gob.es/es/pesca/temas/pesca-maritima-de-recreo/preguntas-frecuentes"
       },
       "buyUrl": null,
-      "summary": "The autonomous communities issue fishing licences, with separate freshwater and sea systems. A freshwater licence does not replace a reserved-water permit, and an interregional licence covers only participating communities.",
+      "summary": "Spain has no national fishing licence. Each autonomous community issues its own freshwater licence, and the coastal communities issue the sea licence. One interregional freshwater licence covers 10 communities for €25 a year, but only Spanish citizens and foreigners resident in Spain can get it. A visitor buys the licence of the community where the water is; Aragon accepts a passport. Sea anglers also register and report catches each day in the PescaREC app.",
       "whoNeedsOne": [
-        "Freshwater anglers need the applicable regional or interregional licence.",
-        "Marine anglers need the regional licence for their method; some species also require national authorisation."
+        "Freshwater anglers need the licence of the autonomous community where they fish, or the interregional licence if they qualify and the community takes part.",
+        "Sea anglers need the recreational licence from a coastal autonomous community, or from Ceuta or Melilla, for shore, boat or underwater fishing.",
+        "Boat owners who fish for species under special protection (Annex II of Royal Decree 347/2011) need a specific authorisation from the ministry."
       ],
-      "exemptions": [],
+      "exemptions": [
+        "Aragon: fishing licences for children under 14 who live in Aragon are free and valid for one year. This exemption does not apply to the interregional licence."
+      ],
       "options": [
         {
-          "name": "Interregional freshwater licence",
-          "who": "any",
-          "duration": "1 year",
+          "name": "Interregional freshwater licence (10 communities; Spanish citizens and foreigners resident in Spain only)",
+          "who": "resident",
+          "duration": "1 year from issue",
           "price": 25,
+          "currency": "EUR",
+          "water": "freshwater"
+        },
+        {
+          "name": "Aragon regional freshwater licence, first issue (the Aragon fee table is headed 2020; a passport is accepted)",
+          "who": "any",
+          "duration": "See the Aragon licence page",
+          "price": 11.67,
           "currency": "EUR",
           "water": "freshwater"
         }
@@ -7208,44 +7674,275 @@
           "currency": "EUR"
         }
       ],
-      "saltwater": "Coastal communities issue shore, boat and underwater licences. The ministry also administers special-species authorisations and the PescaREC declaration system.",
+      "saltwater": "Coastal autonomous communities, and the cities of Ceuta and Melilla, issue the recreational sea licence for shore, boat and underwater fishing, and you follow the rules of the coast where you fish. For a boat, the valid licence is the one from the community where the boat has its home port. The ministry issues the authorisation for species under special protection. All sea anglers with a regional licence must register and report their catches each day in PescaREC; the app became mandatory on March 20, 2026.",
       "guidedTrips": null,
       "keyRules": [
-        "Check that the licence covers your autonomous community.",
-        "Obtain the permit for a reserved freshwater fishing ground.",
-        "Declare the required marine catches, including releases, in PescaREC within 24 hours after the fishing activity.",
-        "The interregional licence covers Andalusia, Aragon, Castilla-La Mancha, Castilla y Leon, Madrid, Valencia, Extremadura, Galicia, Asturias and Murcia."
+        "The interregional licence covers Andalusia, Aragon, Castilla-La Mancha, Castilla y León, Madrid, Valencia, Extremadura, Galicia, Asturias and Murcia.",
+        "Foreigners can get the interregional licence only if they are resident in Spain (Government of Aragon).",
+        "A reserved freshwater fishing ground (coto) needs its own permit.",
+        "Sea anglers register and report the catches of each fishing day in PescaREC. You can delegate the report to an authorised person.",
+        "Recreational fishing that aims to kill bluefin tuna is prohibited, and swordfish cannot be caught, kept on board or landed.",
+        "Sea catches must meet the minimum sizes in Royal Decree 560/1995 and the species list in Annex I of Royal Decree 347/2011."
       ],
-      "howToBuy": "Get the licence of the autonomous community where you fish, through that community's official licence service or offices; freshwater and sea licences are separate. Buy reserved-water (coto) permits from the same community's system.",
+      "howToBuy": "Get the licence from the autonomous community where you fish, through its official licence service or offices; freshwater and sea licences are separate. In Aragon you can apply online or at an office of the Aragon Institute of Environmental Management (INAGA) with a DNI, NIE, passport or national identity card, and pay by bank card. Buy reserved-water (coto) permits from the same community.",
       "sources": [
         {
-          "title": "Marine recreational licence questions",
+          "title": "Ministerio de Agricultura, Pesca y Alimentación: sea angling questions (licences, protected species, bluefin tuna, swordfish)",
           "url": "https://www.mapa.gob.es/es/pesca/temas/pesca-maritima-de-recreo/preguntas-frecuentes"
         },
         {
-          "title": "2026 agreement on interregional freshwater licences",
-          "url": "https://www.mapa.gob.es/dam/mapa/contenido/prensa/notas-de-prensa/documentos/documentos-2026/26-03-10-licicaz.pdf"
-        },
-        {
-          "title": "Castilla y Leon fishing-ground permits",
-          "url": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1284933058677/Tramite/1284390457440/Tramite"
-        },
-        {
-          "title": "PescaREC registration and catch declarations",
+          "title": "Ministerio de Agricultura, Pesca y Alimentación: PescaREC (mandatory from March 20, 2026)",
           "url": "https://www.mapa.gob.es/es/pesca/temas/pesca-maritima-de-recreo/pesca-rec"
         },
         {
-          "title": "PescaREC declaration duties from March 2026",
-          "url": "https://www.juntadeandalucia.es/organismos/agriculturapescaaguaydesarrollorural/areas/pesca-acuicultura/pesca-maritima-recreo/salidas-capturas-pesca-maritima-recreo.html"
+          "title": "Gobierno de Aragón: interregional licences (10 communities, €25, one year, residents of Spain)",
+          "url": "https://www.aragon.es/licencias-de-caza-y-pesca-en-aragon/informacion-general-y-requisitos/licencias-interautonomicas"
         },
         {
-          "title": "Participating communities and 2026 interregional fee",
-          "url": "https://www.aragon.es/licencias-de-caza-y-pesca-en-aragon/informacion-general-y-requisitos/licencias-interautonomicas"
+          "title": "Gobierno de Aragón: licence fees and payment",
+          "url": "https://www.aragon.es/licencias-de-caza-y-pesca-en-aragon/informacion-general-y-requisitos/pago-de-licencias"
+        },
+        {
+          "title": "Gobierno de Aragón: fishing licence application (identification, questions and answers)",
+          "url": "https://www.aragon.es/tramitador/-/tramite/solicitud-licencia-pesca-1"
+        },
+        {
+          "title": "Gobierno de Aragón: first licence, documents",
+          "url": "https://www.aragon.es/licencias-de-caza-y-pesca-en-aragon/informacion-general-y-requisitos/primera-licencia"
+        },
+        {
+          "title": "Ministerio de Agricultura, Pesca y Alimentación: 2026 agreement on interregional licences",
+          "url": "https://www.mapa.gob.es/dam/mapa/contenido/prensa/notas-de-prensa/documentos/documentos-2026/26-03-10-licicaz.pdf"
+        },
+        {
+          "title": "Junta de Castilla y León: fishing-ground permits",
+          "url": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1284933058677/Tramite/1284390457440/Tramite"
         }
       ],
-      "checked": "2026-11-20",
-      "checkOfficial": "Confirm visitor identification requirements, local fishing-ground access and charter-client rules.",
-      "contentModified": "2026-11-20"
+      "checked": "2026-12-06",
+      "checkOfficial": "Confirm the fee and the documents with the licence service of the community where you fish, and ask about reserved fishing grounds and charter-client rules.",
+      "contentModified": "2026-12-06",
+      "title": "Spain Fishing Licence: Cost, Regions and Visitor Rules",
+      "description": "Fishing licence Spain: each region issues its own. The 10-region freshwater licence is €25 a year, for residents of Spain only. Sea licence and PescaREC rules.",
+      "feeTables": [
+        {
+          "title": "Spain freshwater fishing licence cost: interregional and Aragon",
+          "intro": "Each autonomous community sets its own licence fee by law. These are the fees on the Government of Aragon licence pages. For a different community, read the fee on that community's licence service.",
+          "columns": [
+            "Licence",
+            "Where it is valid",
+            "Who can get it",
+            "Fee"
+          ],
+          "rows": [
+            [
+              "Interregional fishing licence",
+              "Andalusia, Aragon, Castilla-La Mancha, Castilla y León, Madrid, Valencia, Extremadura, Galicia, Asturias and Murcia",
+              "Spanish citizens and foreigners resident in Spain",
+              "€25, valid one year from issue"
+            ],
+            [
+              "Aragon fishing licence, first issue",
+              "Aragon",
+              "Adults with a DNI, NIE, passport or national identity card",
+              "€11.67"
+            ],
+            [
+              "Aragon fishing licence, renewal by direct debit, email or online",
+              "Aragon",
+              "Licence holders",
+              "€11.67"
+            ],
+            [
+              "Aragon fishing licence, renewal after a postal notice",
+              "Aragon",
+              "Licence holders",
+              "€11.89"
+            ],
+            [
+              "Aragon fishing licence, issued at an office counter",
+              "Aragon",
+              "Applicants at an administration office",
+              "€12.97"
+            ],
+            [
+              "Aragon fishing licence, child under 14 resident in Aragon",
+              "Aragon",
+              "Residents of Aragon",
+              "Free, valid one year"
+            ]
+          ],
+          "note": "The Aragon fee table is headed \"Ejercicio 2020\" on the page read on 2026-12-06; the page states that the fees are set each year by law, so confirm the amount when you pay. The interregional licence has no age exemptions. It covers all fishing methods, but not the permits of river basin bodies or reserved fishing grounds.",
+          "sources": [
+            {
+              "title": "Gobierno de Aragón: Licencias interautonómicas",
+              "url": "https://www.aragon.es/licencias-de-caza-y-pesca-en-aragon/informacion-general-y-requisitos/licencias-interautonomicas"
+            },
+            {
+              "title": "Gobierno de Aragón: Pago de tasas de licencias de caza y pesca",
+              "url": "https://www.aragon.es/licencias-de-caza-y-pesca-en-aragon/informacion-general-y-requisitos/pago-de-licencias"
+            },
+            {
+              "title": "Gobierno de Aragón: Solicitud de licencia de pesca",
+              "url": "https://www.aragon.es/tramitador/-/tramite/solicitud-licencia-pesca-1"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Spain fishing licence types: freshwater, sea and PescaREC",
+          "intro": "Which office issues the paper depends on the water and on the fish.",
+          "columns": [
+            "Fishing",
+            "What you need",
+            "Who issues it"
+          ],
+          "rows": [
+            [
+              "Rivers, lakes and reservoirs",
+              "Freshwater licence of the autonomous community, or the interregional licence in its 10 communities",
+              "The autonomous community"
+            ],
+            [
+              "Reserved freshwater fishing grounds (cotos)",
+              "A permit for the fishing ground, added to the licence",
+              "The autonomous community"
+            ],
+            [
+              "Sea, from shore, boat or underwater",
+              "Recreational sea licence; you follow the rules of the coast where you fish",
+              "A coastal autonomous community, Ceuta or Melilla"
+            ],
+            [
+              "Sea, from a boat",
+              "The licence of the community where the boat has its home port",
+              "That coastal community"
+            ],
+            [
+              "Species under special protection (Annex II, Royal Decree 347/2011)",
+              "A specific authorisation, requested by the boat owner",
+              "Ministry of Agriculture, Fisheries and Food"
+            ],
+            [
+              "All sea angling with a regional sea licence",
+              "Registration and a daily catch report in PescaREC, mandatory from March 20, 2026",
+              "Ministry app, free on Android and iOS"
+            ],
+            [
+              "Bluefin tuna",
+              "Recreational fishing that aims to kill bluefin tuna is prohibited; release each fish alive",
+              "Ministry rule"
+            ],
+            [
+              "Swordfish",
+              "Capture, keeping on board and landing are prohibited",
+              "Ministry rule"
+            ]
+          ],
+          "note": "There are 25 marine reserves in Spain. Recreational fishing is authorised only in some zones of some reserves, under the rules of each reserve.",
+          "sources": [
+            {
+              "title": "Ministerio de Agricultura, Pesca y Alimentación: Pesca marítima de recreo, preguntas frecuentes",
+              "url": "https://www.mapa.gob.es/es/pesca/temas/pesca-maritima-de-recreo/preguntas-frecuentes"
+            },
+            {
+              "title": "Ministerio de Agricultura, Pesca y Alimentación: PescaREC",
+              "url": "https://www.mapa.gob.es/es/pesca/temas/pesca-maritima-de-recreo/pesca-rec"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Visitor from abroad, trout or barbel in Aragon",
+            "permit": "Aragon regional fishing licence. A valid passport is accepted; first issue is €11.67 on the Aragon fee table (headed 2020).",
+            "authority": "Gobierno de Aragón",
+            "source": "https://www.aragon.es/licencias-de-caza-y-pesca-en-aragon/informacion-general-y-requisitos/pago-de-licencias",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Resident of Spain who fishes in several regions",
+            "permit": "Interregional fishing licence: €25, one year from issue, valid in 10 communities.",
+            "authority": "Gobierno de Aragón",
+            "source": "https://www.aragon.es/licencias-de-caza-y-pesca-en-aragon/informacion-general-y-requisitos/licencias-interautonomicas",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Catalonia, the Basque Country, Navarre or another community outside the 10",
+            "permit": "The interregional licence is not valid there. Get that community's own licence.",
+            "authority": "Gobierno de Aragón",
+            "source": "https://www.aragon.es/licencias-de-caza-y-pesca-en-aragon/informacion-general-y-requisitos/licencias-interautonomicas",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Reserved trout water (coto)",
+            "permit": "Regional licence plus the permit for that fishing ground.",
+            "authority": "Junta de Castilla y León",
+            "source": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1284933058677/Tramite/1284390457440/Tramite",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Shore or boat fishing in the sea",
+            "permit": "Recreational sea licence from the coastal community, plus PescaREC registration and a catch report for each day.",
+            "authority": "Ministerio de Agricultura, Pesca y Alimentación",
+            "source": "https://www.mapa.gob.es/es/pesca/temas/pesca-maritima-de-recreo/pesca-rec",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Offshore trip where tuna are possible",
+            "permit": "The boat owner needs the ministry authorisation for protected species. Bluefin tuna must go back alive.",
+            "authority": "Ministerio de Agricultura, Pesca y Alimentación",
+            "source": "https://www.mapa.gob.es/es/pesca/temas/pesca-maritima-de-recreo/preguntas-frecuentes",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Name the autonomous community where the water is.",
+          "Decide: fresh water or sea. The two licences are separate.",
+          "If you live in Spain, check if the 10-community interregional licence covers your trip.",
+          "If you live abroad, apply for the regional licence with your passport.",
+          "Ask if your water is a reserved fishing ground (coto) that needs a permit.",
+          "For the sea, install PescaREC and register before the first day.",
+          "Report the catches of each sea fishing day.",
+          "Read the size limits and closed seasons of the community."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do I need a fishing licence in Spain?",
+          "a": "Yes. For rivers, lakes and reservoirs you need the freshwater licence of the autonomous community where you fish. For the sea, from shore, boat or underwater, the ministry states that you must hold the recreational licence issued by a coastal autonomous community or by Ceuta or Melilla."
+        },
+        {
+          "q": "How much is a fishing licence in Spain?",
+          "a": "There is no single national price, because each autonomous community sets its own fee. The interregional freshwater licence for 10 communities is €25 for one year. The Government of Aragon lists €11.67 for the first issue of its regional fishing licence, in a fee table headed 2020."
+        },
+        {
+          "q": "Can a tourist get the Spanish interregional fishing licence?",
+          "a": "No. The Government of Aragon states that the applicant must be a Spanish citizen or a foreigner resident in Spain, and that foreigners can get it \"only if they are resident in Spain\". A visitor needs the regional licence of the community where the water is."
+        },
+        {
+          "q": "Can a foreign visitor buy a regional fishing licence with a passport?",
+          "a": "In Aragon, yes. The Aragon licence service lists licences for adults identified by DNI, NIE or other identification, namely a passport or national identity card. Other communities set their own document rules, so check the licence service of the community where you fish."
+        },
+        {
+          "q": "Which regions does the interregional fishing licence cover?",
+          "a": "Andalusia, Aragon, Castilla-La Mancha, Castilla y León, Madrid, the Valencian Community, Extremadura, Galicia, Asturias and Murcia. It is valid for one year from the issue date and covers all fishing methods. Reserved fishing grounds and river basin permits are separate."
+        },
+        {
+          "q": "Is a sea fishing licence from one Spanish region valid in another?",
+          "a": "The ministry explains that for boat fishing the licence is the one issued by the community where the boat has its home port, and that the communities set up cooperation for mutual recognition. You must follow the rules of the coast where you fish."
+        },
+        {
+          "q": "What is PescaREC and is it mandatory?",
+          "a": "PescaREC is the ministry's free app to register sea anglers and report catches. Its use is mandatory from March 20, 2026 under Royal Decree 214/2026. It applies to all sea anglers who hold a regional recreational sea licence. You report the catches of each fishing day, and you can delegate the report to an authorised person."
+        },
+        {
+          "q": "Can you keep bluefin tuna or swordfish in Spain?",
+          "a": "The ministry states that recreational fishing aimed at killing bluefin tuna is prohibited and that all tuna must go back to the sea alive, with a narrow exception when the season is open, quota remains and the death could not be avoided. Swordfish cannot be caught, kept on board or landed."
+        }
+      ]
     },
     {
       "id": "se-sweden",
@@ -9072,32 +9769,28 @@
       "country": "United States",
       "region": "Delaware",
       "authority": {
-        "name": "Delaware Department of Natural Resources and Environmental Control",
+        "name": "Delaware Department of Natural Resources and Environmental Control (DNREC), Division of Fish and Wildlife",
         "url": "https://dnrec.delaware.gov/fish-wildlife/licenses/"
       },
       "buyUrl": "https://epermitting.dnrec.delaware.gov/",
-      "summary": "Visitors aged 16 or older need a licence for fresh and tidal waters. A licence exemption does not always remove the separate FIN registration requirement.",
+      "summary": "A Delaware fishing licence costs $8.50 for a resident aged 16 to 64 and $20 for a non-resident aged 16 or older. A visitor can also buy a 7-day licence for $12.50. DNREC's one licence covers fresh and tidal waters, crabs and clams, and ends on December 31. Each angler aged 16 or older also needs a free FIN number.",
       "whoNeedsOne": [
-        "Non-residents aged 16 or older.",
-        "Recreational fish, crab, and clam harvesters, unless exempt."
+        "Delaware residents aged 16 to 64.",
+        "Non-residents aged 16 and older. A visitor aged 65 or older still needs a licence.",
+        "Anyone in those age groups who fishes, crabs or clams in fresh or tidal Delaware waters.",
+        "Anyone who takes bait fish with a net, line, hook or the other gear DNREC lists."
       ],
       "exemptions": [
-        "Children under 16 need no general fishing licence.",
-        "Resident seniors have an exemption that does not extend to visiting seniors."
+        "Children under 16. They need no licence and no FIN number.",
+        "Delaware residents aged 65 and older, with proof of age and residency. They still need the free FIN number each year.",
+        "The operator of a vehicle that has a valid Delaware surf fishing vehicle permit, while the vehicle is on a designated Delaware State Park surf fishing beach. Other anglers in the vehicle need a licence.",
+        "Anglers on a boat that has a Delaware boat fishing licence, while they fish from that boat.",
+        "Paying passengers, captain and crew on a licensed charter boat or head boat, while they fish aboard.",
+        "Residents who own or live on a Delaware farm of 20 acres or more, and family who live there, on that farm."
       ],
       "options": [
         {
-          "name": "Non-resident annual",
-          "who": "non-resident",
-          "duration": "Annual",
-          "price": 20,
-          "currency": "USD",
-          "water": "both",
-          "compare": "annual",
-          "tripDays": 365
-        },
-        {
-          "name": "Non-resident 7-day",
+          "name": "Non-resident 7-day fishing licence",
           "who": "non-resident",
           "duration": "7 consecutive days",
           "price": 12.5,
@@ -9105,64 +9798,376 @@
           "water": "both",
           "compare": "short",
           "tripDays": 7
+        },
+        {
+          "name": "Non-resident fishing licence (annual)",
+          "who": "non-resident",
+          "duration": "Calendar year (ends December 31)",
+          "price": 20,
+          "currency": "USD",
+          "water": "both",
+          "compare": "annual",
+          "tripDays": 365
+        },
+        {
+          "name": "Resident fishing licence (ages 16 to 64)",
+          "who": "resident",
+          "duration": "Calendar year (ends December 31)",
+          "price": 8.5,
+          "currency": "USD",
+          "water": "both"
+        },
+        {
+          "name": "Boat fishing licence, boat of 20 feet or less",
+          "who": "any",
+          "duration": "Calendar year (ends December 31)",
+          "price": 40,
+          "currency": "USD",
+          "water": "both",
+          "supplementOnly": true
+        },
+        {
+          "name": "Boat fishing licence, boat over 20 feet",
+          "who": "any",
+          "duration": "Calendar year (ends December 31)",
+          "price": 50,
+          "currency": "USD",
+          "water": "both",
+          "supplementOnly": true
         }
       ],
       "extras": [
         {
-          "name": "Fisherman Information Network number",
-          "when": "Required registration; issued with most individual fishing licences.",
+          "name": "Fisherman Information Network (FIN) number",
+          "when": "Required each year from age 16 before you fish in Delaware waters. There is no fee. It comes with an individual fishing licence. Licence-exempt anglers, and anglers who fish under a non-resident boat fishing licence, get it apart through Digital DNREC.",
           "price": 0,
           "currency": "USD"
         },
         {
-          "name": "Non-resident trout stamp",
-          "when": "Required from age 12 in designated trout streams during the stated spring and autumn periods.",
+          "name": "Non-resident trout stamp (age 12 and over)",
+          "when": "Required in a designated trout stream from the first Saturday in April to June 30 and from the first Saturday in October to November 30. DNREC applies the stream stamp rules to the stocked trout ponds also.",
           "price": 6.2,
+          "currency": "USD"
+        },
+        {
+          "name": "Resident trout stamp (ages 16 to 64)",
+          "when": "Same waters and dates as the non-resident stamp. Residents aged 65 and older are exempt.",
+          "price": 4.2,
+          "currency": "USD"
+        },
+        {
+          "name": "Resident young angler trout stamp (ages 12 to 15)",
+          "when": "Same waters and dates. No fishing licence is necessary under 16.",
+          "price": 2.1,
           "currency": "USD"
         }
       ],
-      "saltwater": "One general licence covers fresh and tidal waters, including recreational crabs and clams.",
+      "saltwater": "One general licence covers fresh and tidal waters, with recreational crabs and clams. DNREC says a resident may take a bushel of crabs and 100 clams, and a non-resident a bushel of crabs and 50 clams. You need no Delaware licence if you fish only in federal ocean waters outside the 3-mile limit.",
       "guidedTrips": null,
       "keyRules": [
-        "A non-resident boat licence does not cover fishing from shore.",
-        "The surf-vehicle permit exemption covers the vehicle operator, not every passenger."
+        "A fishing licence is for the calendar year. State law says it expires on December 31 of the year of issue.",
+        "A boat fishing licence covers everyone who fishes on that one boat. It does not move to another boat.",
+        "A non-resident boat fishing licence does not cover the owner on shore or on a pond bank. For that, a non-resident needs the annual or 7-day licence.",
+        "The surf fishing vehicle permit exemption is for the vehicle operator only.",
+        "Delaware has no licence reciprocity with another state. A Maryland boat licence does not cover Delaware waters.",
+        "Between the upstream tip of Artificial Island and the Pennsylvania line, Delaware's jurisdiction on the Delaware River goes to the New Jersey low tide line. A boat angler there needs a Delaware licence.",
+        "Trout: 6 a day in the designated streams and 4 in the fly-fishing-only sections. No minimum size."
       ],
-      "howToBuy": "Use Digital DNREC, authorised licence agents, or the DNREC licensing desk in Dover. Agent fees can apply.",
+      "howToBuy": "Buy online in Digital DNREC, the state's ePermitting system. You can also buy from an authorised licence agent or at the licensing desk in DNREC's Richardson and Robbins Building, 89 Kings Highway SW, Dover. The DNREC fee list shows an agent fee of $2.50 beside each fishing licence and $1 beside each trout stamp. Licensing office: 302-739-9918.",
       "sources": [
         {
-          "title": "Recreational licensing",
-          "url": "https://dnrec.delaware.gov/fish-wildlife/licenses/"
-        },
-        {
-          "title": "Licence fees",
+          "title": "DNREC: Fish and Wildlife licence fees",
           "url": "https://dnrec.delaware.gov/fish-wildlife/licenses/fees/"
         },
         {
-          "title": "Fishing licence questions",
+          "title": "DNREC: Recreational licensing, FIN numbers, trout stamps and surf fishing",
+          "url": "https://dnrec.delaware.gov/fish-wildlife/licenses/"
+        },
+        {
+          "title": "DNREC: Fishing licence questions and answers",
           "url": "https://dnrec.delaware.gov/fish-wildlife/licenses/fishing-license-questions/"
         },
         {
-          "title": "Freshwater trout rules",
+          "title": "DNREC: Licence exemptions and exceptions",
+          "url": "https://dnrec.delaware.gov/fish-wildlife/licenses/exemptions/"
+        },
+        {
+          "title": "DNREC: Freshwater trout fishing",
           "url": "https://dnrec.delaware.gov/fish-wildlife/fishing/freshwater-trout/"
         },
         {
-          "title": "Online licence purchase",
-          "url": "https://dnrec.delaware.gov/fish-wildlife/licenses/automated/"
+          "title": "Delaware Code Title 7, Chapter 5, Subchapter I (sections 502, 508, 510 and 520)",
+          "url": "https://delcode.delaware.gov/title7/c005/sc01/index.html"
+        },
+        {
+          "title": "State of Delaware News: free fishing days June 6 and 7, 2026",
+          "url": "https://news.delaware.gov/2026/05/07/dnrec-announces-june-6-and-7-will-be-free-fishing-days-in-delaware-waters/"
         }
       ],
-      "checked": "2026-11-22",
-      "checkOfficial": "Confirm whether a guided trip covers the client's licence.",
-      "contentModified": "2026-11-15",
+      "checked": "2026-12-06",
+      "checkOfficial": "Confirm the total at checkout with the agent fee. Ask your captain if the boat has a charter, head boat or boat fishing licence. Read the trout stocking schedule if you fish the stocked streams.",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
-        "rule": "State law lets DNREC designate two free fishing days a year.",
+        "rule": "State law lets the DNREC Secretary designate up to 2 days in National Fishing Week each year as free sport fishing days (7 Del. C. § 520).",
         "dates2027": "",
         "dates2026": "Saturday, June 6 and Sunday, June 7, 2026",
         "nonResidents": "yes",
-        "notes": "Covers fishing, crabbing and clamming. Age 16+ still need a free FIN number. Size and daily limits apply.",
+        "notes": "Covers fishing, crabbing and clamming for residents and visitors. Anglers aged 16 and older still need the free FIN number. Size and daily limits apply.",
         "source": "https://news.delaware.gov/2026/05/07/dnrec-announces-june-6-and-7-will-be-free-fishing-days-in-delaware-waters/",
-        "checked": "2026-11-22"
-      }
+        "checked": "2026-12-06"
+      },
+      "title": "Delaware Fishing License Cost: 2026 Fees and FIN Number",
+      "description": "Delaware fishing license fees: residents pay $8.50, visitors $20 a year or $12.50 for 7 days. Trout stamp, boat licence and free FIN number rules from DNREC.",
+      "feeTables": [
+        {
+          "title": "Delaware fishing license fees: resident and non-resident",
+          "intro": "These are the fees on the DNREC Division of Fish and Wildlife fee list. The non-resident licence and boat licence fees are also in the Delaware Code, Title 7, section 508.",
+          "columns": [
+            "Licence or stamp",
+            "Delaware resident",
+            "Non-resident",
+            "Agent fee on the list"
+          ],
+          "rows": [
+            [
+              "Fishing licence, calendar year",
+              "$8.50 (ages 16 to 64)",
+              "$20.00 (age 16 and over)",
+              "$2.50"
+            ],
+            [
+              "7-day fishing licence",
+              "Not sold",
+              "$12.50 (age 16 and over)",
+              "$2.50"
+            ],
+            [
+              "Trout stamp",
+              "$4.20 (ages 16 to 64)",
+              "$6.20 (age 12 and over)",
+              "$1.00"
+            ],
+            [
+              "Young angler trout stamp (ages 12 to 15)",
+              "$2.10",
+              "Not sold: use the $6.20 stamp",
+              "$1.00"
+            ],
+            [
+              "Boat fishing licence, 20 feet or less",
+              "$40.00",
+              "$40.00",
+              "$2.50"
+            ],
+            [
+              "Boat fishing licence, over 20 feet",
+              "$50.00",
+              "$50.00",
+              "$2.50"
+            ],
+            [
+              "FIN number",
+              "Free",
+              "Free",
+              "None listed"
+            ],
+            [
+              "Under 16",
+              "No licence",
+              "No licence",
+              "-"
+            ],
+            [
+              "Age 65 and older",
+              "No licence (free FIN number necessary)",
+              "Licence necessary",
+              "-"
+            ]
+          ],
+          "note": "A licence ends on December 31 at any purchase date. For a visitor, the 7-day licence costs $7.50 less than the annual licence, so a second trip in the same year makes the annual licence the lower price.",
+          "sources": [
+            {
+              "title": "DNREC licence fees",
+              "url": "https://dnrec.delaware.gov/fish-wildlife/licenses/fees/"
+            },
+            {
+              "title": "Delaware Code Title 7, sections 508 and 510",
+              "url": "https://delcode.delaware.gov/title7/c005/sc01/index.html"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Delaware FIN number, age and exemption rules",
+          "intro": "The FIN number is Delaware's angler register. It is free, and a licence exemption does not always remove it.",
+          "columns": [
+            "Angler",
+            "Licence",
+            "FIN number"
+          ],
+          "rows": [
+            [
+              "Child under 16",
+              "Not necessary",
+              "Not necessary"
+            ],
+            [
+              "Resident aged 16 to 64",
+              "Necessary, $8.50",
+              "Issued with the licence"
+            ],
+            [
+              "Resident aged 65 or older",
+              "Exempt, with proof of age and residency",
+              "Necessary each year, free"
+            ],
+            [
+              "Non-resident aged 16 or older (also 65 and older)",
+              "Necessary, $20 a year or $12.50 for 7 days",
+              "Issued with the licence"
+            ],
+            [
+              "Operator of a vehicle with a surf fishing vehicle permit, on a designated State Park beach",
+              "Exempt",
+              "Necessary, free"
+            ],
+            [
+              "Other anglers in that vehicle",
+              "Necessary",
+              "Issued with the licence"
+            ],
+            [
+              "Guest on a boat with a boat fishing licence",
+              "Exempt on that boat",
+              "Necessary, free; a non-resident boat licence issues no FIN number"
+            ],
+            [
+              "Passenger who fishes only from a licensed charter boat or head boat",
+              "Covered by the boat's licence",
+              "Not necessary"
+            ],
+            [
+              "Everyone on a free fishing day",
+              "Not necessary",
+              "Necessary from age 16, free"
+            ]
+          ],
+          "note": "Get the free FIN number in Digital DNREC or from a licence agent before you fish.",
+          "sources": [
+            {
+              "title": "DNREC licence exemptions",
+              "url": "https://dnrec.delaware.gov/fish-wildlife/licenses/exemptions/"
+            },
+            {
+              "title": "DNREC fishing licence questions",
+              "url": "https://dnrec.delaware.gov/fish-wildlife/licenses/fishing-license-questions/"
+            },
+            {
+              "title": "DNREC recreational licensing",
+              "url": "https://dnrec.delaware.gov/fish-wildlife/licenses/"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "A week at the beach or on Delaware Bay",
+            "permit": "Non-resident 7-day licence: $12.50, for 7 consecutive days. It covers fish, crabs and clams.",
+            "authority": "DNREC licence fees",
+            "source": "https://dnrec.delaware.gov/fish-wildlife/licenses/fees/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Two or more trips in one calendar year",
+            "permit": "Non-resident annual licence: $20. It ends on December 31.",
+            "authority": "Delaware Code Title 7, section 510",
+            "source": "https://delcode.delaware.gov/title7/c005/sc01/index.html",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "A charter boat or head boat trip",
+            "permit": "The boat's licence covers paying passengers while they fish aboard. No separate FIN number for anglers who fish only from that boat.",
+            "authority": "DNREC recreational licensing",
+            "source": "https://dnrec.delaware.gov/fish-wildlife/licenses/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Surf fishing from a permitted vehicle on a State Park beach",
+            "permit": "The vehicle operator is exempt. Each other angler needs a licence. Exempt anglers need the free FIN number.",
+            "authority": "DNREC licence exemptions",
+            "source": "https://dnrec.delaware.gov/fish-wildlife/licenses/exemptions/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Stocked trout in White Clay Creek or the other designated streams",
+            "permit": "Licence and a trout stamp: $6.20 for a non-resident aged 12 or over, in the spring and autumn stamp periods.",
+            "authority": "DNREC freshwater trout",
+            "source": "https://dnrec.delaware.gov/fish-wildlife/fishing/freshwater-trout/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Your own boat with several guests",
+            "permit": "Boat fishing licence: $40 for 20 feet or less, $50 over 20 feet. It covers all anglers on that boat. Guests still need the free FIN number.",
+            "authority": "DNREC fishing licence questions",
+            "source": "https://dnrec.delaware.gov/fish-wildlife/licenses/fishing-license-questions/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Children under 16",
+            "permit": "No licence and no FIN number. A trout stamp is necessary from age 12 in the trout waters.",
+            "authority": "DNREC licence exemptions",
+            "source": "https://dnrec.delaware.gov/fish-wildlife/licenses/exemptions/",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Count the anglers aged 16 and over. Each one needs a licence or an exemption.",
+          "Choose the 7-day licence ($12.50) or the annual licence ($20).",
+          "Buy in Digital DNREC and save or print the licence.",
+          "Find the FIN number on the licence. If you are exempt from the licence, get the free FIN number.",
+          "Charter or head boat? Ask the captain to confirm the boat's licence.",
+          "Trout stream or stocked pond? Add the trout stamp from age 12.",
+          "Read the size and daily limits in the Delaware Fishing Guide.",
+          "If you cross to New Jersey or Maryland waters, check that state's licence."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Delaware fishing license?",
+          "a": "DNREC lists $8.50 for a resident aged 16 to 64 and $20 for a non-resident aged 16 or older. A non-resident 7-day licence is $12.50. The fee list shows a $2.50 agent fee beside each of these licences."
+        },
+        {
+          "q": "What is a FIN number in Delaware?",
+          "a": "It is the Fisherman Information Network number. DNREC requires it each year from age 16 before you fish in Delaware waters. It is free. It comes with an individual fishing licence, and licence-exempt anglers get it apart through Digital DNREC."
+        },
+        {
+          "q": "Do seniors need a fishing license in Delaware?",
+          "a": "Delaware residents aged 65 and older are exempt, with proof of age and residency. They must get the free FIN number each year. Non-residents aged 65 and older must buy a licence."
+        },
+        {
+          "q": "Does a Delaware fishing license cover saltwater, crabbing and clamming?",
+          "a": "Yes. DNREC says the licence covers fresh and tidal waters and is valid for recreational crabbing and clamming. A resident may take a bushel of crabs and 100 clams. A non-resident may take a bushel of crabs and 50 clams."
+        },
+        {
+          "q": "When does a Delaware fishing license expire?",
+          "a": "On December 31. State law makes a fishing licence valid for the calendar year that starts on January 1, at any purchase date. The non-resident 7-day licence is good for 7 consecutive days."
+        },
+        {
+          "q": "Do I need a trout stamp in Delaware?",
+          "a": "Yes, in a designated trout stream from the first Saturday in April to June 30 and from the first Saturday in October to November 30. The stamp is $4.20 for residents aged 16 to 64, $2.10 for residents aged 12 to 15 and $6.20 for non-residents aged 12 and older."
+        },
+        {
+          "q": "Do I need a license on a charter boat or to surf fish in Delaware?",
+          "a": "Not on a licensed charter boat or head boat: the boat's licence covers paying passengers while they fish aboard. On a State Park surf fishing beach, only the operator of the vehicle that has the surf fishing vehicle permit is exempt. Other anglers need a licence."
+        },
+        {
+          "q": "Does Delaware have free fishing days?",
+          "a": "Yes. State law lets DNREC designate up to 2 days in National Fishing Week each year. In 2026 they were Saturday, June 6 and Sunday, June 7. Anglers aged 16 and older still needed the free FIN number, and size and daily limits applied."
+        }
+      ]
     },
     {
       "id": "us-florida",
@@ -13443,31 +14448,36 @@
       "country": "United States",
       "region": "New Mexico",
       "authority": {
-        "name": "New Mexico Department of Wildlife",
+        "name": "New Mexico Department of Wildlife (NMDOW)",
         "url": "https://wildlife.dgf.nm.gov/fishing/licenses-permits/"
       },
       "buyUrl": "https://onlinesales.wildlife.state.nm.us/",
-      "summary": "Anglers aged 12 or older need a state fishing licence outside exempt waters. Federal forest and BLM land can require a Habitat Stamp in addition to the access validation.",
+      "summary": "A New Mexico annual fishing licence costs $35 for a resident and $90 for a non-resident in the 2026-2027 licence year. One day is $12 and five days is $30. The New Mexico Department of Wildlife requires a licence from age 12. Adults add the $4 HMAV, and the $10 Habitat Stamp on US Forest Service and BLM land.",
       "whoNeedsOne": [
-        "Residents and non-residents aged 12 or older."
+        "Residents and non-residents aged 12 and older.",
+        "Anglers aged 18 and older also need the Habitat Management and Access Validation once each licence year.",
+        "Anglers aged 12 and older also need the Habitat Stamp to fish on US Forest Service and Bureau of Land Management lands."
       ],
       "exemptions": [
-        "Children aged 11 or younger.",
-        "State licences are not required on tribal reservations or private Class-A lakes; separate local rules apply."
+        "Children aged 11 or younger, resident or non-resident.",
+        "Anglers on tribal reservations and on private Class-A lakes. The state licence is not required there; the tribe or the owner sets the rules.",
+        "Everyone on the free fishing weekends: the first Saturday and Sunday in June and the last Saturday and Sunday in September.",
+        "New Mexico residents aged 70 and older get a free licence. They must still get that licence."
       ],
       "options": [
         {
-          "name": "One-day fishing",
+          "name": "One-day fishing licence (adults add the $4 HMAV: $16 total)",
           "who": "any",
           "duration": "1 day",
           "price": 12,
           "currency": "USD",
           "water": "freshwater",
           "compare": "short",
-          "tripDays": 1
+          "tripDays": 1,
+          "badgePrice": 16
         },
         {
-          "name": "Five-day fishing",
+          "name": "Five-day fishing licence",
           "who": "any",
           "duration": "5 days",
           "price": 30,
@@ -13476,32 +14486,71 @@
           "tripDays": 5
         },
         {
-          "name": "Non-resident annual",
+          "name": "Non-resident annual fishing licence",
           "who": "non-resident",
-          "duration": "April 1, 2026–March 31, 2027",
+          "duration": "April 1, 2026 to March 31, 2027",
           "price": 90,
           "currency": "USD",
           "water": "freshwater",
           "compare": "annual",
           "tripDays": 365
+        },
+        {
+          "name": "Non-resident junior annual fishing licence (ages 12 to 17)",
+          "who": "any",
+          "duration": "April 1, 2026 to March 31, 2027",
+          "price": 20,
+          "currency": "USD",
+          "water": "freshwater",
+          "supplementOnly": true
+        },
+        {
+          "name": "Resident annual fishing licence",
+          "who": "resident",
+          "duration": "April 1, 2026 to March 31, 2027",
+          "price": 35,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident junior annual fishing licence (ages 12 to 17)",
+          "who": "resident",
+          "duration": "April 1, 2026 to March 31, 2027",
+          "price": 5,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident senior annual fishing licence (ages 65 to 69)",
+          "who": "resident",
+          "duration": "April 1, 2026 to March 31, 2027",
+          "price": 8,
+          "currency": "USD",
+          "water": "freshwater"
         }
       ],
       "extras": [
         {
-          "name": "Habitat Management and Access Validation",
-          "when": "Required once per licence year from age 18, except with free licences.",
+          "name": "Habitat Management and Access Validation (HMAV)",
+          "when": "Required once each licence year (April 1 to March 31) with a fishing licence. Not required at age 17 or younger, or with a free fishing licence. The online shop adds it to the first licence purchase of an adult. It does not replace the Habitat Stamp.",
           "price": 4,
           "currency": "USD"
         },
         {
           "name": "Habitat Stamp",
-          "when": "Required from age 12 on US Forest Service and BLM lands, except with free licences.",
+          "when": "Required from age 12 to fish on US Forest Service and Bureau of Land Management lands. One stamp for the licence year. Not required at age 11 or younger, or with a free fishing licence.",
+          "price": 10,
+          "currency": "USD"
+        },
+        {
+          "name": "Second Rod Validation",
+          "when": "Required from age 12 to fish with two rods. Not required with a free fishing licence. Three rods are not legal.",
           "price": 10,
           "currency": "USD"
         },
         {
           "name": "Gila Trout Fishing Permit",
-          "when": "Required in the department's listed Gila trout waters.",
+          "when": "Free. Required to fish Black Canyon, Gilita Creek, Mineral Creek, Mogollon Creek, Sapillo Creek, the West Fork Gila River (headwaters to the East Fork confluence), Whitewater Creek and Willow Creek, with their tributaries.",
           "price": 0,
           "currency": "USD"
         }
@@ -13509,33 +14558,276 @@
       "saltwater": null,
       "guidedTrips": null,
       "keyRules": [
-        "A Second Rod Validation is required for two rods from age 12 unless exempt.",
-        "Three rods are not allowed."
+        "Licences are valid April 1 through March 31 of the next year.",
+        "All New Mexico fishing licences are nonrefundable.",
+        "A per-transaction vendor fee applies to purchases, the rule book says.",
+        "Trout and kokanee: 5 a day in combination, with no more than 2 lake trout and 2 cutthroat trout. Special Trout Waters have other limits.",
+        "Special Trout Waters have three signs: Red Chile (catch and release, tackle restrictions), Green Chile (2 trout a day, tackle restrictions) and Xmas Chile (2 trout a day, any legal tackle).",
+        "The San Juan River from Navajo Dam downstream 3.75 miles is Red Chile water: single barbless hook, catch and release, and no more than 2 flies or lures on a line.",
+        "To qualify for resident fees, a US citizen must have been domiciled in New Mexico for not less than 90 days before the application."
       ],
-      "howToBuy": "Use the online sales portal, licence vendors, department offices, or 1-888-248-6866.",
+      "howToBuy": "Buy online at onlinesales.wildlife.state.nm.us, by phone at 1-888-248-6866, or over the counter at a licence vendor or a New Mexico Department of Wildlife office. You can print the licence from your NMDOW account. The free Gila Trout Fishing Permit is under \"free permits\" after you buy the licence.",
       "sources": [
         {
-          "title": "Fishing licences and permits",
+          "title": "New Mexico Department of Wildlife: Fishing licences and permits",
           "url": "https://wildlife.dgf.nm.gov/fishing/licenses-permits/"
         },
         {
-          "title": "2026–2027 fishing rules and fees",
+          "title": "NMDOW 2026-2027 New Mexico Fishing Rules and Info (licence fees, pages 6 to 9; Special Trout Waters, pages 20 to 23)",
           "url": "https://wildlife.dgf.nm.gov/wp-content/uploads/2026/03/2026-2027-FISH-RIB_Online.pdf"
+        },
+        {
+          "title": "New Mexico Register: 19.31.4.16 NMAC, free fishing weekends",
+          "url": "https://www.srca.nm.gov/nmac/nmregister/xxxiv/19.31.4amend.html"
         }
       ],
-      "checked": "2026-11-24",
-      "checkOfficial": "Confirm whether a guided trip covers the client's licence.",
-      "contentModified": "2026-11-15",
+      "checked": "2026-12-06",
+      "checkOfficial": "Confirm the total at checkout with the vendor fee. Find out if your water is on US Forest Service or BLM land (Habitat Stamp), on tribal land (tribal permit) or a Special Trout Water (tackle and bag rules).",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "The first consecutive Saturday and Sunday in June and the last consecutive Saturday and Sunday in September each year (19.31.4.16 NMAC).",
         "dates2027": "",
-        "dates2026": "",
+        "dates2026": "June 6-7 and September 26-27, 2026",
         "nonResidents": "yes",
-        "notes": "No licence or stamps needed on public waters. Bag limits and all other rules apply.",
+        "notes": "No fishing licence or stamps are needed on public waters. Bag limits, tackle restrictions and all other rules apply.",
         "source": "https://www.srca.nm.gov/nmac/nmregister/xxxiv/19.31.4amend.html",
-        "checked": "2026-11-24"
-      }
+        "checked": "2026-12-06"
+      },
+      "title": "New Mexico Fishing License Cost: 2026-27 Fees and Stamps",
+      "description": "New Mexico fishing license fees to March 2027: annual $35 resident, $90 non-resident; 1 day $12; 5 days $30. Plus the $4 HMAV and $10 Habitat Stamp.",
+      "feeTables": [
+        {
+          "title": "New Mexico fishing license fees 2026-2027: resident and non-resident",
+          "intro": "These fees are on the License Fees page of the department's 2026-2027 rule book. The licence year is April 1, 2026 to March 31, 2027.",
+          "columns": [
+            "Licence",
+            "Resident",
+            "Non-resident"
+          ],
+          "rows": [
+            [
+              "Annual fishing",
+              "$35.00",
+              "$90.00"
+            ],
+            [
+              "One-day fishing",
+              "$12.00",
+              "$12.00"
+            ],
+            [
+              "Five-day fishing",
+              "$30.00",
+              "$30.00"
+            ],
+            [
+              "Junior annual fishing (ages 12 to 17)",
+              "$5.00",
+              "$20.00"
+            ],
+            [
+              "Senior annual fishing (ages 65 to 69)",
+              "$8.00",
+              "Not available"
+            ],
+            [
+              "Annual fishing, age 70 and older",
+              "Free",
+              "Not available"
+            ],
+            [
+              "Disabled annual fishing",
+              "$8.00",
+              "Not available"
+            ],
+            [
+              "Game-hunting and fishing",
+              "$42.00",
+              "Not available"
+            ],
+            [
+              "Age 11 or younger",
+              "No licence",
+              "No licence"
+            ]
+          ],
+          "note": "A per-transaction vendor fee applies. Resident active-duty military and veterans get 50% off, and residents in SNAP get 25% off, the rule book says.",
+          "sources": [
+            {
+              "title": "NMDOW 2026-2027 Fishing Rules and Info: License Fees",
+              "url": "https://wildlife.dgf.nm.gov/wp-content/uploads/2026/03/2026-2027-FISH-RIB_Online.pdf"
+            },
+            {
+              "title": "NMDOW fishing licences and permits",
+              "url": "https://wildlife.dgf.nm.gov/fishing/licenses-permits/"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "New Mexico stamps and validations: HMAV, Habitat Stamp and second rod",
+          "intro": "The licence is not the full price for an adult. The department adds one validation for all adults and one stamp for federal forest and BLM land.",
+          "columns": [
+            "Stamp or validation",
+            "Price",
+            "Who needs it",
+            "Who does not"
+          ],
+          "rows": [
+            [
+              "Habitat Management and Access Validation (HMAV)",
+              "$4.00",
+              "Anglers aged 18 and older, once each licence year",
+              "Age 17 or younger; holders of a free fishing licence"
+            ],
+            [
+              "Habitat Stamp",
+              "$10.00",
+              "Anglers aged 12 and older on US Forest Service and BLM lands",
+              "Age 11 or younger; holders of a free fishing licence; anglers on state, county or city property and on private property"
+            ],
+            [
+              "Second Rod Validation",
+              "$10.00",
+              "Anglers aged 12 and older who fish with two rods",
+              "Holders of a free fishing licence"
+            ],
+            [
+              "Gila Trout Fishing Permit",
+              "Free",
+              "Anglers on the 8 listed Gila trout waters",
+              "Anglers on all other waters"
+            ],
+            [
+              "Free fishing weekends",
+              "Free",
+              "-",
+              "Everyone on public waters: no licence and no stamps (19.31.4.16 NMAC)"
+            ]
+          ],
+          "note": "Example for an adult visitor: one day on a state park lake is $12 + $4 = $16. One day on a national forest stream is $12 + $4 + $10 = $26. The HMAV and the Habitat Stamp are paid one time in the licence year. The glossary of the rule book also names National Park Service lands, where fishing is allowed, for the Habitat Stamp.",
+          "sources": [
+            {
+              "title": "NMDOW 2026-2027 Fishing Rules and Info: License Fees and License Information",
+              "url": "https://wildlife.dgf.nm.gov/wp-content/uploads/2026/03/2026-2027-FISH-RIB_Online.pdf"
+            },
+            {
+              "title": "NMDOW fishing licences and permits",
+              "url": "https://wildlife.dgf.nm.gov/fishing/licenses-permits/"
+            },
+            {
+              "title": "19.31.4.16 NMAC",
+              "url": "https://www.srca.nm.gov/nmac/nmregister/xxxiv/19.31.4amend.html"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "One day on the San Juan River below Navajo Dam",
+            "permit": "One-day licence $12 + HMAV $4 for an adult. Red Chile water: catch and release, single barbless hook.",
+            "authority": "NMDOW 2026-2027 Fishing Rules and Info",
+            "source": "https://wildlife.dgf.nm.gov/wp-content/uploads/2026/03/2026-2027-FISH-RIB_Online.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "A long weekend, up to 5 days",
+            "permit": "Five-day licence $30 + HMAV $4 for an adult.",
+            "authority": "NMDOW 2026-2027 Fishing Rules and Info",
+            "source": "https://wildlife.dgf.nm.gov/wp-content/uploads/2026/03/2026-2027-FISH-RIB_Online.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "A stream in a national forest or on BLM land",
+            "permit": "Add the $10 Habitat Stamp from age 12.",
+            "authority": "NMDOW fishing licences and permits",
+            "source": "https://wildlife.dgf.nm.gov/fishing/licenses-permits/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Several trips between April 1 and March 31",
+            "permit": "Non-resident annual licence $90; resident $35. Plus the HMAV, and the Habitat Stamp where it applies.",
+            "authority": "NMDOW 2026-2027 Fishing Rules and Info",
+            "source": "https://wildlife.dgf.nm.gov/wp-content/uploads/2026/03/2026-2027-FISH-RIB_Online.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Teenagers aged 12 to 17",
+            "permit": "A licence is necessary. Junior annual: $20 non-resident, $5 resident. No HMAV under 18.",
+            "authority": "NMDOW 2026-2027 Fishing Rules and Info",
+            "source": "https://wildlife.dgf.nm.gov/wp-content/uploads/2026/03/2026-2027-FISH-RIB_Online.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Gila trout streams",
+            "permit": "Add the free Gila Trout Fishing Permit for the 8 listed waters.",
+            "authority": "NMDOW fishing licences and permits",
+            "source": "https://wildlife.dgf.nm.gov/fishing/licenses-permits/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "A tribal lake or stream",
+            "permit": "No state licence. The tribal government issues its own permission.",
+            "authority": "NMDOW 2026-2027 Fishing Rules and Info",
+            "source": "https://wildlife.dgf.nm.gov/wp-content/uploads/2026/03/2026-2027-FISH-RIB_Online.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Free fishing weekend",
+            "permit": "No licence and no stamps on public waters: first weekend of June and last weekend of September.",
+            "authority": "19.31.4.16 NMAC",
+            "source": "https://www.srca.nm.gov/nmac/nmregister/xxxiv/19.31.4amend.html",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Count the anglers aged 12 and over. Each one needs a licence.",
+          "Choose one-day ($12), five-day ($30) or annual.",
+          "Adults: the $4 HMAV is added one time in the licence year.",
+          "National forest or BLM land? Add the $10 Habitat Stamp.",
+          "Two rods? Add the $10 Second Rod Validation.",
+          "Gila trout water? Get the free permit.",
+          "Look for the Red, Green or Xmas Chile sign on Special Trout Waters.",
+          "Print the licence from your NMDOW account or keep the copy with you."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a New Mexico fishing license?",
+          "a": "For the 2026-2027 licence year the department lists $35 for a resident annual licence and $90 for a non-resident. A one-day licence is $12 and a five-day licence is $30 for residents and non-residents. Adults add the $4 Habitat Management and Access Validation."
+        },
+        {
+          "q": "How much is a one-day fishing license in New Mexico?",
+          "a": "$12 for residents and non-residents. An angler aged 18 or older also pays the $4 Habitat Management and Access Validation once in the licence year, so a first day costs $16. On US Forest Service or BLM land, add the $10 Habitat Stamp."
+        },
+        {
+          "q": "At what age do you need a fishing license in New Mexico?",
+          "a": "At age 12. The department says anglers 12 years and older must have a New Mexico fishing licence. Resident and non-resident anglers aged 11 or younger need no licence."
+        },
+        {
+          "q": "Who needs the New Mexico Habitat Stamp and the HMAV?",
+          "a": "Anglers aged 12 and older who fish on US Forest Service and Bureau of Land Management lands in New Mexico. The stamp is $10 for one licence year. It is separate from the $4 Habitat Management and Access Validation, which anglers aged 18 and older buy once each licence year."
+        },
+        {
+          "q": "When does a New Mexico fishing license expire?",
+          "a": "Annual licences are valid from April 1 through March 31 of the next year. The 2026-2027 licence ends on March 31, 2027, at any purchase date."
+        },
+        {
+          "q": "Do seniors fish free in New Mexico?",
+          "a": "New Mexico residents aged 70 and older get a free annual fishing licence, with no Habitat Stamp, HMAV or Second Rod Validation. Residents aged 65 to 69 pay $8. The department does not give free licences to non-residents."
+        },
+        {
+          "q": "Does New Mexico have free fishing days?",
+          "a": "Yes, two weekends each year under 19.31.4.16 NMAC: the first Saturday and Sunday in June and the last Saturday and Sunday in September. The 2026-2027 rule book lists June 6-7 and September 26-27, 2026. No licence is needed and all other rules apply."
+        },
+        {
+          "q": "Do I need a state license to fish on tribal land in New Mexico?",
+          "a": "No. The department says a New Mexico fishing licence is not required on tribal reservations and private Class-A lakes. You need permission from the tribal government for those waters."
+        }
+      ]
     },
     {
       "id": "us-new-york",

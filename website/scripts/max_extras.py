@@ -13,6 +13,7 @@ MODIFIED = '2026-12-05'
 # path -> (marker the answer block goes before, marker the detail block goes before; None = end of body)
 PLACES = {
     '/continents/south-america/': ('<section class="section library-section">', '<section class="wrap prose-block" data-related-collections>'),
+    '/north-america/united-states/texas/': ('<section class="section library-section">', '<section class="wrap prose-block" data-related-collections>'),
     '/destinations/bozeman/': ('<div class="wrap"><div class="facts">', '<section class="wrap profile-species" id="target-species">'),
     '/tools/weather/': ('<section class="tool-guide">', '</section>'),
     '/tools/tides/': ('<section class="tool-guide">', '<h2>Tide questions</h2>'),

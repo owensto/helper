@@ -1,0 +1,150 @@
+{
+ "page": "/species/brook-trout/",
+ "afterHeading": "How do you tell a brook trout from a brown trout",
+ "title": "Brook, brown or rainbow trout? Field ID key",
+ "intro": "Choose what you see on the fish. The key uses the marks on the Virginia DWR and North Carolina Wildlife Resources Commission trout pages. Colour changes with water and season, so answer each question.",
+ "names": {
+  "brook": "brook trout",
+  "brown": "brown trout",
+  "rainbow": "rainbow trout"
+ },
+ "note": "The key shows which fish the traits match. It is not a legal identification. Crosses such as tiger trout share marks of both parents. Check the agency rule for your water before you keep a fish.",
+ "traits": [
+  {
+   "id": "spots",
+   "question": "What are the spots like?",
+   "options": [
+    {
+     "label": "Pale spots on a dark body",
+     "points": {
+      "brook": 3,
+      "brown": 0,
+      "rainbow": 0
+     }
+    },
+    {
+     "label": "Dark spots on a light body",
+     "points": {
+      "brook": 0,
+      "brown": 2,
+      "rainbow": 2
+     }
+    }
+   ],
+   "sourceLabel": "Virginia DWR: brook trout",
+   "sourceUrl": "https://dwr.virginia.gov/wildlife/information/brook-trout/"
+  },
+  {
+   "id": "back",
+   "question": "Are there worm-like marks on the back?",
+   "options": [
+    {
+     "label": "Yes",
+     "points": {
+      "brook": 3,
+      "brown": 0,
+      "rainbow": 0
+     }
+    },
+    {
+     "label": "No",
+     "points": {
+      "brook": 0,
+      "brown": 1,
+      "rainbow": 1
+     }
+    }
+   ],
+   "sourceLabel": "Virginia DWR: brook trout",
+   "sourceUrl": "https://dwr.virginia.gov/wildlife/information/brook-trout/"
+  },
+  {
+   "id": "fins",
+   "question": "What is on the leading edge of the lower fins?",
+   "options": [
+    {
+     "label": "A white edge with a black band next to it",
+     "points": {
+      "brook": 3,
+      "brown": 0,
+      "rainbow": 0
+     }
+    },
+    {
+     "label": "A white edge or white tips, no black band",
+     "points": {
+      "brook": 0,
+      "brown": 0,
+      "rainbow": 1
+     }
+    },
+    {
+     "label": "No white and black edge",
+     "points": {
+      "brook": 0,
+      "brown": 1,
+      "rainbow": 0
+     }
+    }
+   ],
+   "sourceLabel": "Virginia DWR: brown trout",
+   "sourceUrl": "https://dwr.virginia.gov/wildlife/information/brown-trout/"
+  },
+  {
+   "id": "tail",
+   "question": "What is the tail fin like?",
+   "options": [
+    {
+     "label": "Forked, with prominent black spots all over it",
+     "points": {
+      "brook": 0,
+      "brown": 0,
+      "rainbow": 3
+     }
+    },
+    {
+     "label": "Square, with no spots or only some spots",
+     "points": {
+      "brook": 0,
+      "brown": 2,
+      "rainbow": 0
+     }
+    },
+    {
+     "label": "No spots throughout the tail",
+     "points": {
+      "brook": 1,
+      "brown": 1,
+      "rainbow": 0
+     }
+    }
+   ],
+   "sourceLabel": "Virginia DWR: rainbow trout",
+   "sourceUrl": "https://dwr.virginia.gov/wildlife/information/rainbow-trout/"
+  },
+  {
+   "id": "stripe",
+   "question": "Is there a broad pink to red stripe along the side?",
+   "options": [
+    {
+     "label": "Yes",
+     "points": {
+      "brook": 0,
+      "brown": 0,
+      "rainbow": 2
+     }
+    },
+    {
+     "label": "No",
+     "points": {
+      "brook": 0,
+      "brown": 0,
+      "rainbow": 0
+     }
+    }
+   ],
+   "sourceLabel": "North Carolina Wildlife Resources Commission: rainbow trout",
+   "sourceUrl": "https://www.ncwildlife.gov/species/rainbow-trout"
+  }
+ ]
+}

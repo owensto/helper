@@ -1,0 +1,66 @@
+{
+ "page": "/guides/one-week-fishing-trip-checklist/",
+ "type": "dryice",
+ "afterHeading": "Flying home with frozen fish",
+ "title": "Frozen fish flight checker: dry ice and gel packs",
+ "intro": "Choose what keeps the fish cold, the bag type and the dry ice weight. The result shows the FAA and TSA passenger rules that apply.",
+ "note": "These are United States federal passenger rules. Your airline can set a lower dry ice limit. The TSA officer makes the final decision at the checkpoint.",
+ "checked": "2026-12-06",
+ "limitKg": 2.5,
+ "limitLb": 5.5,
+ "coolants": [
+  {
+   "id": "dry-ice",
+   "label": "Dry ice"
+  },
+  {
+   "id": "gel",
+   "label": "Gel packs or ice"
+  },
+  {
+   "id": "none",
+   "label": "No coolant (frozen fish only)"
+  }
+ ],
+ "bags": [
+  {
+   "id": "carry-on",
+   "label": "Carry-on bag"
+  },
+  {
+   "id": "checked",
+   "label": "Checked bag"
+  }
+ ],
+ "messages": {
+  "dryOver": "Over the FAA limit. A passenger may carry 2.5 kg (5.5 lb) of dry ice or less per package and per passenger. Use less dry ice, or add frozen gel packs.",
+  "dryOkChecked": "Inside the FAA limit of 2.5 kg (5.5 lb). Get airline approval. Use a package that is not airtight so the carbon dioxide gas can escape. Mark it “Dry ice” or “Carbon dioxide, solid” with the net weight of dry ice, or a note that it is 2.5 kg (5.5 lb) or less.",
+  "dryOkCarry": "Inside the FAA limit of 2.5 kg (5.5 lb). Get airline approval. Use a package that is not airtight so the carbon dioxide gas can escape. TSA lists dry ice as “Check with airline” for carry-on bags.",
+  "dryNoWeight": "Enter the net weight of dry ice. The FAA limit is 2.5 kg (5.5 lb) per package and per passenger.",
+  "gelCarry": "Allowed when the gel packs or ice are frozen solid at screening. If they are partly melted, slushy or have liquid at the bottom, they must meet the TSA 3-1-1 liquids rule.",
+  "gelChecked": "Allowed. TSA lists gel ice packs and ice as permitted in checked bags.",
+  "noneAny": "Allowed. TSA permits meat, seafood and other non-liquid food in carry-on and checked bags."
+ },
+ "sources": [
+  {
+   "label": "FAA PackSafe: dry ice",
+   "url": "https://www.faa.gov/hazmat/packsafe/dry-ice"
+  },
+  {
+   "label": "49 CFR 175.10(a)(10)",
+   "url": "https://www.ecfr.gov/current/title-49/section-175.10"
+  },
+  {
+   "label": "TSA: dry ice",
+   "url": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/dry-ice"
+  },
+  {
+   "label": "TSA: gel ice packs",
+   "url": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/gel-ice-packs"
+  },
+  {
+   "label": "TSA: fresh meat and seafood",
+   "url": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/fresh-meat-and-seafood"
+  }
+ ]
+}

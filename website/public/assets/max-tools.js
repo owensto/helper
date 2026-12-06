@@ -93,9 +93,9 @@
     region.appendChild(el('option', 'Choose a region', { value: '' }));
     data.regions.forEach(function (r, i) { region.appendChild(el('option', r.name, { value: String(i) })); });
     box.appendChild(region);
-    box.appendChild(el('label', 'Date', { 'for': 'mx-slot-date' }));
+    var dated = data.regions.some(function (r) { return r.closed.length && !r.catchAndRelease; });
     var date = el('input', '', { id: 'mx-slot-date', type: 'date' });
-    box.appendChild(date);
+    if (dated) { box.appendChild(el('label', 'Date', { 'for': 'mx-slot-date' })); box.appendChild(date); }
     box.appendChild(el('label', 'Total length of the fish (inches)', { 'for': 'mx-slot-len' }));
     var len = el('input', '', { id: 'mx-slot-len', type: 'number', min: '1', max: '60', step: '0.25', inputmode: 'decimal' });
     box.appendChild(len);
@@ -108,20 +108,27 @@
       out.textContent = '';
       if (region.value === '') { out.textContent = 'Choose a region.'; return; }
       var r = data.regions[+region.value];
+      var fish = data.fish || 'snook';
       var closedText = r.closedText || r.closed.map(function (c) { return words(c[0]) + ' to ' + words(c[1]); }).join(' and ');
-      out.appendChild(el('p', r.name + ': slot ' + r.minIn + ' to ' + r.maxIn + ' inches total length. Closed to harvest ' + closedText + '.' + (r.area ? ' ' + r.area : '')));
-      if (date.value) {
-        var md = date.value.slice(5);
-        var shut = r.closed.some(function (c) { return inRange(md, c[0], c[1]); });
-        out.appendChild(el('strong', shut ? 'On ' + words(md) + ' the harvest season is closed in this region. Release every snook.' : 'On ' + words(md) + ' the harvest season is open in this region by these dates.'));
+      if (r.catchAndRelease) {
+        out.appendChild(el('p', r.name + ': ' + (r.season || 'Catch and release only') + '. No ' + fish + ' may be kept.' + (r.area ? ' ' + r.area : '')));
+        out.appendChild(el('strong', 'Release every ' + fish + ' in this region.'));
+      } else {
+        out.appendChild(el('p', r.name + ': slot ' + r.minIn + ' to ' + r.maxIn + ' inches total length. ' + (closedText ? 'Closed to harvest ' + closedText + '.' : (r.season || 'Open all year') + '.') + (r.area ? ' ' + r.area : '')));
+        if (date.value && r.closed.length) {
+          var md = date.value.slice(5);
+          var shut = r.closed.some(function (c) { return inRange(md, c[0], c[1]); });
+          out.appendChild(el('strong', shut ? 'On ' + words(md) + ' the harvest season is closed in this region. Release every ' + fish + '.' : 'On ' + words(md) + ' the harvest season is open in this region by these dates.'));
+        }
+        var n = parseFloat(len.value);
+        if (!isNaN(n)) {
+          var p = el('p');
+          p.appendChild(el('strong', n < r.minIn ? n + ' inches is under the slot. Release the fish.' : n > r.maxIn ? n + ' inches is over the slot. Release the fish.' : n + ' inches is inside the slot.'));
+          out.appendChild(p);
+        }
       }
-      var n = parseFloat(len.value);
-      if (!isNaN(n)) {
-        var p = el('p');
-        p.appendChild(el('strong', n < r.minIn ? n + ' inches is under the slot. Release the fish.' : n > r.maxIn ? n + ' inches is over the slot. Release the fish.' : n + ' inches is inside the slot.'));
-        out.appendChild(p);
-      }
-      if (data.bagLimit) out.appendChild(el('p', 'Bag limit: ' + data.bagLimit + '.' + (data.gear ? ' Gear: ' + data.gear + '.' : '')));
+      var bag = r.bag || data.bagLimit;
+      if (bag) out.appendChild(el('p', 'Bag limit: ' + bag + '.' + (r.vesselLimit && r.vesselLimit !== bag ? ' Vessel limit: ' + r.vesselLimit + '.' : '') + (data.gear ? ' Gear: ' + data.gear + '.' : '')));
       if (data.note) out.appendChild(el('p', data.note));
       var src = el('p', 'Rules from: ');
       src.appendChild(sourceLink(r.sourceUrl || data.sourceUrl, r.sourceLabel || data.sourceLabel || 'agency page'));
@@ -129,13 +136,52 @@
     }
     [region, date, len].forEach(function (n) { n.addEventListener('input', update); n.addEventListener('change', update); });
   }
+  function dryice(box, data) {
+    box.appendChild(el('h3', data.title));
+    if (data.intro) box.appendChild(el('p', data.intro));
+    function pick(id, label, list) {
+      box.appendChild(el('label', label, { 'for': id }));
+      var select = el('select', '', { id: id });
+      list.forEach(function (o) { select.appendChild(el('option', o.label, { value: o.id })); });
+      box.appendChild(select);
+      return select;
+    }
+    var coolant = pick('mx-ice-coolant', 'What keeps the fish cold?', data.coolants);
+    var bag = pick('mx-ice-bag', 'Which bag?', data.bags);
+    var weightLabel = el('label', 'Net weight of dry ice', { 'for': 'mx-ice-weight' });
+    var weight = el('input', '', { id: 'mx-ice-weight', type: 'number', min: '0', max: '100', step: '0.1', inputmode: 'decimal' });
+    var unit = el('select', '', { id: 'mx-ice-unit', 'aria-label': 'Weight unit' });
+    unit.appendChild(el('option', 'pounds', { value: 'lb' })); unit.appendChild(el('option', 'kilograms', { value: 'kg' }));
+    [weightLabel, weight, unit].forEach(function (n) { box.appendChild(n); });
+    var out = el('output', '', { 'aria-live': 'polite' });
+    box.appendChild(out);
+    function update() {
+      var dry = coolant.value === 'dry-ice', carry = bag.value === 'carry-on', m = data.messages, text;
+      [weightLabel, weight, unit].forEach(function (n) { n.style.display = dry ? '' : 'none'; });
+      if (dry) {
+        var w = parseFloat(weight.value);
+        if (isNaN(w) || w <= 0) text = m.dryNoWeight;
+        else if ((unit.value === 'kg' && w > data.limitKg) || (unit.value === 'lb' && w > data.limitLb)) text = m.dryOver;
+        else text = carry ? m.dryOkCarry : m.dryOkChecked;
+      } else if (coolant.value === 'gel') text = carry ? m.gelCarry : m.gelChecked;
+      else text = m.noneAny;
+      out.textContent = '';
+      out.appendChild(el('strong', text));
+      if (data.note) out.appendChild(el('p', data.note));
+      var src = el('p', 'Rules from: ');
+      data.sources.forEach(function (x) { src.appendChild(sourceLink(x.url, x.label)); src.appendChild(document.createTextNode(' ')); });
+      out.appendChild(src);
+    }
+    [coolant, bag, weight, unit].forEach(function (n) { n.addEventListener('input', update); n.addEventListener('change', update); });
+    update();
+  }
   function setup() {
     document.querySelectorAll('[data-mx-tool]').forEach(function (box) {
       var raw = box.querySelector('script[type="application/json"]');
       if (!raw || box.dataset.ready) return;
       box.dataset.ready = '1';
       var data = JSON.parse(raw.textContent);
-      if (box.dataset.mxTool === 'weather-checker') weather(box, data); else if (data.type === 'slot') slot(box, data); else key(box, data);
+      if (box.dataset.mxTool === 'weather-checker') weather(box, data); else if (data.type === 'slot') slot(box, data); else if (data.type === 'dryice') dryice(box, data); else key(box, data);
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();

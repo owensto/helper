@@ -58,6 +58,14 @@ ANSWER_PAGES += [
     '/guides/montana-first-fly-fishing-trip/', '/guides/merino-wool-fishing-base-layers/', '/guides/fly-tying-kit-buying-guide/',
     '/trip-types/detroit-river-walleye-jigging/', '/trip-types/kenai-silver-salmon/', '/trip-types/new-jersey-tog-fishing/', '/trip-types/texoma-stripers/',
 ]
+# MAX 2026-12-06 cycle 2.
+MAX_1206_C2 = {
+    'Fishing licences': ['/fishing-licenses/' + j + '/' for j in ('us-delaware', 'us-new-mexico', 'ca-prince-edward-island', 'fr-france', 'es-spain')],
+    'Packing and trip preparation': ['/guides/' + g + '/' for g in ('how-to-choose-a-fishing-guide', 'one-week-fishing-trip-checklist', 'fishing-gear-you-already-own', 'fly-tying-for-beginners')],
+    'Fish and local names': ['/species/' + f + '/' for f in ('shortfin-mako', 'golden-dorado', 'bowfin', 'striped-bass', 'red-drum', 'brook-trout')],
+    'Waters and trip guides': ['/north-america/united-states/texas/', '/north-america/united-states/montana/gallatin-river-river-trout-and-grayling/'] + ['/trip-types/' + t + '/' for t in ('boca-grande-tarpon', 'outer-banks-drum-run', 'steelhead-alley', 'seward-halibut-salmon-combo', 'san-diego-night-jig-bluefin', 'pei-giant-bluefin', 'madison-salmonfly-hatch')],
+}
+ANSWER_PAGES += [path for paths in MAX_1206_C2.values() for path in paths]
 
 
 def feeds(dist, pages, root, origin):
@@ -85,6 +93,8 @@ def feeds(dist, pages, root, origin):
     topics['Packing and trip preparation'] += ['/guides/' + g + '/' for g in ('what-to-bring-on-a-guided-fishing-trip', 'montana-first-fly-fishing-trip', 'merino-wool-fishing-base-layers', 'fly-tying-kit-buying-guide')]
     topics['Fish and local names'] += ['/species/' + fish + '/' for fish in ('skipjack-tuna', 'blackfin-tuna', 'mangrove-red-snapper', 'spotted-gar', 'sheepshead', 'common-snook', 'channel-catfish', 'black-crappie', 'walleye', 'chinook-salmon')]
     topics['Waters and trip guides'] += MAX_1206_TRIPS
+    for topic, paths in MAX_1206_C2.items():
+        topics[topic] += paths
     lines=['# Castward','','> Fishing trip guides, water guides, gear comparisons, and planning tools.','','Castward publishes destination and preparation information. Each fee, date and limit names the fisheries agency page it came from and the date we checked it. Confirm current rules with the cited fisheries authority.','','Full text answers and FAQs for the main pages: '+origin+'/llms-full.txt','How we check facts and correct errors: '+origin+'/about/']
     seen=set()
     for topic, paths in topics.items():

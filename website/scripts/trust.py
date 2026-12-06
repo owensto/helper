@@ -5,6 +5,18 @@ PAGES = {
 }
 
 CORRECTIONS = [
+    ('December 6, 2026', 'Spain fishing licence', 'The page said any visitor can buy the interregional freshwater licence and that it runs three years. Aragon states that it is for Spanish citizens and residents of Spain and that it is valid one year. The catch report in PescaREC is daily; the page no longer says "within 24 hours".'),
+    ('December 6, 2026', 'France fishing licence', 'The fine for fishing without a card is a flat 38 euros, not "up to" 38 euros. The card site has French and German, not English. The migratory fish supplement now shows its price of 20 euros.'),
+    ('December 6, 2026', 'New Mexico fishing licence', 'The lowest visitor price showed $12 without the $4 Habitat Management and Access Validation that adults must buy. It now shows the $16 total. The 2026 free fishing dates are added.'),
+    ('December 6, 2026', 'Delaware fishing licence', 'The free fishing day rule now uses the law text: up to 2 days within National Fishing Week. The FIN number line now names who does not need one.'),
+    ('December 6, 2026', 'Shortfin mako and bluefish', 'The New Zealand rule link went to Fish & Game New Zealand, which licenses freshwater fishing only. It now goes to Fisheries New Zealand.'),
+    ('December 6, 2026', 'Golden dorado', 'The page called the name a broad fishing name. It is one species, Salminus brasiliensis. A tour operator source was replaced by FishBase and the U.S. Fish and Wildlife Service.'),
+    ('December 6, 2026', 'Striped bass', 'The licence line linked Hawaii; the link is gone. The Chesapeake season row came from a charter page and now uses the Maryland DNR dates. The rules answer now gives the ASMFC slot limits.'),
+    ('December 6, 2026', 'Bowfin and brook trout', 'Rule links to NOAA marine pages and a Northern Territory page were removed from these two freshwater fish.'),
+    ('December 6, 2026', 'Steelhead Alley, Madison River, Seward, San Diego bluefin and Prince Edward Island bluefin trips', 'Season lines that came from a magazine, a tourism page or a search excerpt were removed. The pages now show the agency rules for each water with the year of the rule.'),
+    ('December 6, 2026', 'Boca Grande tarpon and Outer Banks drum run', 'The pages had no rule numbers. They now show the Florida FWC gear rules for Boca Grande Pass and the North Carolina red drum slot, hook and harvest report rules.'),
+    ('December 6, 2026', 'Fly tying for beginners and Elk Hair Caddis', 'Tool, material and recipe notes credited to a shop were replaced by the Minnesota DNR and the Fly Fishers International manual. The first pattern is now the Woolly Bugger, as in both sources.'),
+    ('December 6, 2026', 'Gallatin River and Texas trips', 'Template lines with no fact were removed. The Gallatin page now separates the Yellowstone National Park rules from the Montana rules.'),
     ('December 6, 2026', 'North Carolina delayed harvest trout', 'The page gave June 5, 2027 as the Friday that ends catch and release. That Friday is June 4, 2027; harvest opens on Saturday, June 5.'),
     ('December 6, 2026', 'South Africa fishing permit', 'The page gave no price for the sea angling permit. It now shows the fees of Government Notice 795: R45 for four weeks or R69 for a year, plus a R7 application fee.'),
     ('December 6, 2026', 'Common snook', 'The Florida rules are now shown for the nine FWC regions with the closed dates of each region. The page no longer treats Florida as two coasts.'),
