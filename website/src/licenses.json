@@ -10257,7 +10257,7 @@
         "url": "https://cpw.state.co.us/activities/fishing/fishing-licenses-and-dates"
       },
       "buyUrl": "https://www.cpwshop.com/licensing.page",
-      "summary": "Anglers aged 16 or older need a fishing licence. Most adults also pay for a Habitat Stamp; the first two daily licences are exempt.",
+      "summary": "Anglers age 16 and older need a Colorado fishing licence; youth age 15 and under fish free. Colorado Parks and Wildlife (CPW) annual licences run 13 months (March 1 through March 31 of the following year) and cost $44.87 for residents 18–63 ($12.96 for resident seniors 64+ and resident youth 16–17) or $124.01 for non-residents ($41.04 for 5 days, $21.90 for 1 day, $9.13 each additional day), plus the $12.76 Annual Habitat Stamp for ages 18–64.",
       "whoNeedsOne": [
         "Anglers aged 16 or older."
       ],
@@ -10276,9 +10276,18 @@
           "tripDays": 1
         },
         {
+          "name": "Non-resident additional day",
+          "who": "non-resident",
+          "duration": "Per additional day",
+          "price": 9.13,
+          "currency": "USD",
+          "water": "freshwater",
+          "supplementOnly": true
+        },
+        {
           "name": "Non-resident 5-day",
           "who": "non-resident",
-          "duration": "5 days",
+          "duration": "5 consecutive days",
           "price": 41.04,
           "currency": "USD",
           "water": "freshwater",
@@ -10287,11 +10296,12 @@
         {
           "name": "Non-resident annual",
           "who": "non-resident",
-          "duration": "March 1, 2026–March 31, 2027",
+          "duration": "March 1 through March 31 (13 months)",
           "price": 124.01,
           "currency": "USD",
           "water": "freshwater",
-          "compare": "annual"
+          "compare": "annual",
+          "tripDays": 365
         }
       ],
       "extras": [
@@ -10299,7 +10309,12 @@
           "name": "Habitat Stamp",
           "when": "Usually required once yearly for buyers aged 18–64; the first two one-day/additional-day licences are exempt.",
           "price": 12.76,
-          "currency": "USD"
+          "currency": "USD",
+          "withCompare": [
+            "short",
+            "annual"
+          ],
+          "exemptOneDay": true
         },
         {
           "name": "Second-rod stamp",
@@ -10317,21 +10332,21 @@
       "howToBuy": "Online, at CPW offices or licence agents, or by phone at 1-800-244-5613.",
       "sources": [
         {
-          "title": "Fishing licences and dates",
+          "title": "Colorado Parks & Wildlife — Fishing Licenses and Dates",
           "url": "https://cpw.state.co.us/activities/fishing/fishing-licenses-and-dates"
         },
         {
-          "title": "Acceptable identification",
-          "url": "https://cpw.state.co.us/acceptable-identification-purchase-license"
+          "title": "Colorado Parks & Wildlife — Habitat Stamp",
+          "url": "https://cpw.state.co.us/habitat-stamp"
         },
         {
-          "title": "Habitat Stamp",
-          "url": "https://cpw.state.co.us/habitat-stamp"
+          "title": "Colorado Parks & Wildlife — Acceptable Identification",
+          "url": "https://cpw.state.co.us/acceptable-identification-purchase-license"
         }
       ],
-      "checked": "2026-11-22",
+      "checked": "2026-12-06",
       "checkOfficial": "Confirm whether a guided trip covers the client's licence.",
-      "contentModified": "2026-11-15",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "The first full weekend of June each year.",
@@ -10341,7 +10356,231 @@
         "notes": "Fishing licence and Habitat Stamp waived. All other rules apply.",
         "source": "https://cpw.state.co.us/event/fishing/2026/06/experience-world-class-fishing-colorado-free-june-6-7",
         "checked": "2026-11-22"
-      }
+      },
+      "title": "Colorado Fishing License Cost: 2026 CPW Fees & Stamps",
+      "description": "Colorado fishing license fees from CPW: resident $44.87 ($12.96 senior 64+), visitor $124.01 annual, $41.04 5-day, $21.90 1-day, plus $12.76 Habitat Stamp.",
+      "feeTables": [
+        {
+          "title": "Colorado fishing license fees (CPW)",
+          "intro": "Prices from Colorado Parks and Wildlife (CPW). All licence fees include the $1.25 search-and-rescue fee and $1.50 Wildlife Education Fund fee. Annual licences run 13 months (March 1 through March 31 of the following year).",
+          "columns": [
+            "Licence",
+            "Who qualifies",
+            "Price",
+            "Valid period"
+          ],
+          "rows": [
+            [
+              "Resident Adult Annual Fishing",
+              "CO residents age 18–63",
+              "$44.87",
+              "March 1–March 31 (13 months)"
+            ],
+            [
+              "Resident Senior Annual Fishing",
+              "CO residents age 64+",
+              "$12.96",
+              "March 1–March 31 (13 months)"
+            ],
+            [
+              "Resident Youth Annual Fishing",
+              "CO residents age 16–17",
+              "$12.96",
+              "March 1–March 31 (13 months)"
+            ],
+            [
+              "Resident Small Game & Fishing Combo",
+              "CO residents age 18–63 (Senior 64+: $38.03)",
+              "$64.02",
+              "March 1–March 31 (13 months)"
+            ],
+            [
+              "Resident 1-Day / Additional-Day Fishing",
+              "CO residents age 16+",
+              "$18.07 / $9.13",
+              "Selected day(s)"
+            ],
+            [
+              "Non-resident Annual Fishing",
+              "Visitors age 16+",
+              "$124.01",
+              "March 1–March 31 (13 months)"
+            ],
+            [
+              "Non-resident 5-Day Fishing",
+              "Visitors age 16+",
+              "$41.04",
+              "5 consecutive days"
+            ],
+            [
+              "Non-resident 1-Day Fishing",
+              "Visitors age 16+",
+              "$21.90",
+              "1 selected day"
+            ],
+            [
+              "Non-resident Additional-Day Fishing",
+              "Visitors age 16+ (added to 1-day)",
+              "$9.13",
+              "Per additional day"
+            ],
+            [
+              "Annual Habitat Stamp (mandatory 18–64)",
+              "Residents & visitors age 18–64 (once/year)",
+              "$12.76",
+              "Licence year (exempt on first 2 daily passes)"
+            ],
+            [
+              "Second-Rod Stamp",
+              "Licensed anglers & youth under 16",
+              "$14.24",
+              "Licence year"
+            ],
+            [
+              "Annual ANS Boat Stamp",
+              "Motorboats & sailboats",
+              "$25.00 res / $50.00 non-res",
+              "Calendar / boating season"
+            ]
+          ],
+          "note": "Ages 18–64 pay the $12.76 Habitat Stamp once per year with an annual or 5-day licence, or starting on the third 1-day/additional-day licence.",
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "CPW Fishing Licenses and Dates",
+              "url": "https://cpw.state.co.us/activities/fishing/fishing-licenses-and-dates"
+            },
+            {
+              "title": "CPW Habitat Stamp",
+              "url": "https://cpw.state.co.us/habitat-stamp"
+            }
+          ]
+        },
+        {
+          "title": "Colorado Habitat Stamp, Second-Rod Stamp and TAN rules",
+          "intro": "Colorado has specific stamp exemptions and delivery rules that change your true trip total.",
+          "columns": [
+            "Rule or stamp",
+            "Cost",
+            "What to know"
+          ],
+          "rows": [
+            [
+              "Habitat Stamp exemption on 1–2 daily passes",
+              "$0 on first 2; $12.76 on 3rd",
+              "First two 1-day or additional-day licences per year are exempt from the $12.76 Habitat Stamp; the 3rd triggers it"
+            ],
+            [
+              "Senior discount starts at age 64",
+              "$12.96 (res 64+)",
+              "Colorado residents qualify for senior pricing at age 64 (not 65); seniors 65+ are also exempt from the Habitat Stamp"
+            ],
+            [
+              "Second-Rod Stamp for youth under 16",
+              "$14.24",
+              "Youth 15 and under fish free with one rod, but still need a $14.24 Second-Rod Stamp to fish two rods"
+            ],
+            [
+              "Temporary Authorization Number (TAN)",
+              "Included",
+              "Valid 45 days after purchase; 1-day and 5-day orders within 15 days of start are not mailed — carry the emailed TAN"
+            ],
+            [
+              "Free Fishing Weekend",
+              "Free (res & visitors)",
+              "First full weekend of June each year; fishing licence and Habitat Stamp both waived"
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "CPW Fishing Licenses and Dates",
+              "url": "https://cpw.state.co.us/activities/fishing/fishing-licenses-and-dates"
+            }
+          ]
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "1 day",
+            "permit": "Non-resident 1-Day ($21.90): Exempt from the $12.76 Habitat Stamp.",
+            "authority": "CPW Fishing Licenses and Dates",
+            "source": "https://cpw.state.co.us/activities/fishing/fishing-licenses-and-dates",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "2 days",
+            "permit": "1-Day + 1 Additional-Day ($31.03): Both daily licences are exempt from the $12.76 Habitat Stamp.",
+            "authority": "CPW Fishing Licenses and Dates",
+            "source": "https://cpw.state.co.us/activities/fishing/fishing-licenses-and-dates",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "3 days",
+            "permit": "1-Day + 2 Additional-Days (+ Stamp) ($52.92): Third daily licence triggers $12.76 Habitat Stamp ($40.16 + $12.76); 5-Day is $53.80 ($0.88 more for 2 extra days).",
+            "authority": "CPW Fishing Licenses and Dates",
+            "source": "https://cpw.state.co.us/activities/fishing/fishing-licenses-and-dates",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "4 to 5 consecutive days",
+            "permit": "Non-resident 5-Day + Habitat Stamp ($53.80): Covers 5 consecutive days ($41.04 + $12.76) vs $62.05 for 4 daily passes.",
+            "authority": "CPW Fishing Licenses and Dates",
+            "source": "https://cpw.state.co.us/activities/fishing/fishing-licenses-and-dates",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "3+ separate trips in 13 months",
+            "permit": "Non-resident Annual + Habitat Stamp ($136.77): Covers 13 months ($124.01 + $12.76) vs $135.88 for three 5-day passes.",
+            "authority": "CPW Fishing Licenses and Dates",
+            "source": "https://cpw.state.co.us/activities/fishing/fishing-licenses-and-dates",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Bring government-issued ID to buy online at cpwshop.com or from a CPW agent.",
+          "Write down or print your Temporary Authorization Number (TAN) if buying a 1-day or 5-day licence within 15 days of your trip — CPW does not mail those short-term licences.",
+          "Budget for the $12.76 Habitat Stamp if you are age 18–64 buying an annual, 5-day or third daily licence.",
+          "Add the $14.24 Second-Rod Stamp if you plan to fish two lines (even youth under 16 need this stamp for a second rod).",
+          "Check Gold Medal Water artificial-flies-and-lures-only rules in the current Colorado Fishing Brochure.",
+          "Motorized and sailboat visitors must buy the $50 non-resident ANS Stamp and complete mandatory boat inspections."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Colorado fishing license for non-residents?",
+          "a": "CPW non-resident fishing licences (age 16+) cost $21.90 for 1 day, $9.13 for each additional day, $41.04 for 5 days or $124.01 for an annual licence. Visitors ages 18–64 also pay a once-per-year $12.76 Habitat Stamp with annual, 5-day or third daily licences (first two 1-day/additional-day passes are exempt)."
+        },
+        {
+          "q": "When does a Colorado annual fishing license expire?",
+          "a": "Colorado annual fishing licences are valid for 13 months, from March 1 through March 31 of the following year."
+        },
+        {
+          "q": "Do I need to buy a Colorado Habitat Stamp with a 1-day fishing license?",
+          "a": "No for your first two daily licences. CPW exempts customers buying their first two 1-day or additional-day fishing licences from the $12.76 Habitat Stamp; the stamp is assessed on your third daily licence or any 5-day/annual licence (ages 18–64)."
+        },
+        {
+          "q": "At what age do you need a fishing license in Colorado?",
+          "a": "Anglers age 16 and older need a Colorado fishing licence. Youth age 15 and under fish free with one rod, though youth under 16 still need a $14.24 Second-Rod Stamp to use two rods."
+        },
+        {
+          "q": "What is the senior fishing license age in Colorado?",
+          "a": "Colorado residents qualify for the $12.96 Senior Annual Fishing License at age 64 (not 65). Residents and non-residents age 65 and older are also exempt from the Annual Habitat Stamp."
+        },
+        {
+          "q": "How do I use a Temporary Authorization Number (TAN) in Colorado?",
+          "a": "When you buy online, CPW emails a Temporary Authorization Number (TAN) valid for 45 days. For 1-day or 5-day licences starting within 15 days, CPW does not mail a physical card — print or write down the TAN and carry it on the water."
+        },
+        {
+          "q": "Does a Colorado fishing license cover two rods?",
+          "a": "No. A standard licence covers one rod. To fish with a second rod where legal, buy the $14.24 Second-Rod Stamp."
+        },
+        {
+          "q": "When is Colorado Free Fishing Weekend?",
+          "a": "Colorado Free Fishing Weekend is the first full weekend of June each year, open to both residents and non-residents with both the fishing licence and Habitat Stamp waived."
+        }
+      ]
     },
     {
       "id": "us-connecticut",
@@ -11222,7 +11461,7 @@
         "url": "https://georgiawildlife.com/licenses-permits-passes/choose"
       },
       "buyUrl": "https://gooutdoorsgeorgia.com/",
-      "summary": "Visitors aged 16 or older need a fishing licence in fresh and salt water. Saltwater fishing also needs the free SIP permit.",
+      "summary": "Anglers age 16 and older need a Georgia fishing licence for fresh and salt water; youth age 15 and under fish free. Georgia DNR annual fishing licences run 365 days from purchase and cost $15 for residents 16–64 ($4 senior 65+, $5 for 1-day + $1/additional day) and $50 for non-residents ($10 for 1-day + $3.50/additional day), plus a $3 transaction fee. Saltwater requires the free annual SIP permit, and mountain trout requires a paid Trout License.",
       "whoNeedsOne": [
         "Non-residents aged 16 or older.",
         "People who actively help an angler, such as by baiting a hook or netting a fish."
@@ -11285,17 +11524,21 @@
       "howToBuy": "Use Go Outdoors Georgia, licence agents, or phone sales. Transaction fees apply.",
       "sources": [
         {
-          "title": "Choose a licence",
+          "title": "Georgia DNR WRD — Choose Your License (Fees & Rules)",
           "url": "https://georgiawildlife.com/licenses-permits-passes/choose"
         },
         {
-          "title": "Licence questions",
+          "title": "Georgia DNR WRD — License Help & Transaction Fees",
           "url": "https://georgiawildlife.com/licenses-permits-passes/help"
+        },
+        {
+          "title": "Georgia DNR WRD — Free Fishing Days",
+          "url": "https://georgiawildlife.com/nfbw"
         }
       ],
-      "checked": "2026-11-22",
+      "checked": "2026-12-06",
       "checkOfficial": "Confirm the trout licence price and charter coverage.",
-      "contentModified": "2026-11-15",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "Two Saturdays during National Fishing and Boating Week in June, and National Hunting and Fishing Day in September.",
@@ -11305,7 +11548,229 @@
         "notes": "Georgia residents only. Fishing and trout licence waived on public waters.",
         "source": "https://georgiawildlife.com/nfbw",
         "checked": "2026-11-22"
-      }
+      },
+      "title": "Georgia Fishing License Cost: 2026 DNR Fees, SIP & Trout",
+      "description": "Georgia fishing license fees (GA DNR): resident $15 ($4 senior 65+), visitor $50 annual or $10 + $3.50/add-day, free SIP saltwater permit, mountain trout rules.",
+      "feeTables": [
+        {
+          "title": "Georgia fishing license fees (GA DNR WRD)",
+          "intro": "Prices from Georgia Department of Natural Resources Wildlife Resources Division. Annual licences cover 365 days from the date of purchase. A $3.00 transaction fee applies once per online or retail sub-agent transaction.",
+          "columns": [
+            "Licence",
+            "Who qualifies",
+            "Price (excl. $3 transaction fee)",
+            "Valid period"
+          ],
+          "rows": [
+            [
+              "Resident Annual Fishing",
+              "GA residents age 16–64 (fresh & salt, excl. mountain trout)",
+              "$15.00",
+              "365 days from purchase"
+            ],
+            [
+              "Resident 1-Day + Additional Days",
+              "GA residents age 16–64 (stack up to 10 add-days)",
+              "$5.00 + $1.00/add-day",
+              "1 to 11 consecutive days"
+            ],
+            [
+              "Resident Senior Annual Fishing",
+              "GA residents age 65+ (born before July 1, 1952: free lifetime)",
+              "$4.00",
+              "365 days from purchase"
+            ],
+            [
+              "Resident Senior Lifetime (Sportsman's)",
+              "GA residents age 65+ born on/after July 1, 1952",
+              "$70.00 (or $7/yr)",
+              "Lifetime (includes trout)"
+            ],
+            [
+              "Resident Optional Youth Fishing",
+              "GA residents age 15 and under (includes mountain trout)",
+              "$10.00",
+              "Multi-year until 17th birthday"
+            ],
+            [
+              "Resident Annual Combo / Sportsman's",
+              "GA residents age 16–64 (Sportsman's includes trout)",
+              "$30.00 / $65.00",
+              "365 days from purchase"
+            ],
+            [
+              "Non-resident Annual Fishing",
+              "Visitors age 16+ (fresh & salt, excl. mountain trout)",
+              "$50.00",
+              "365 days from purchase"
+            ],
+            [
+              "Non-resident 1-Day + Additional Days",
+              "Visitors age 16+ (stack up to 10 add-days)",
+              "$10.00 + $3.50/add-day",
+              "1 to 11 consecutive days"
+            ],
+            [
+              "Non-resident Annual Combo / Sportsman's",
+              "Visitors age 16+ (Sportsman's includes trout)",
+              "$150.00 / $400.00",
+              "365 days from purchase"
+            ],
+            [
+              "Saltwater Information Program (SIP)",
+              "All saltwater anglers age 16+ (even if fishing-licence-exempt)",
+              "Free",
+              "1 year from issuance"
+            ],
+            [
+              "Mountain Trout License",
+              "Age 16+ fishing for or possessing mountain trout",
+              "Paid add-on (confirm on GoOutdoorsGeorgia)",
+              "Included in Sportsman's & Optional Youth"
+            ]
+          ],
+          "note": "Online and authorized retail sub-agents charge a single $3.00 transaction fee per order covering all licences bought together.",
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "Georgia DNR Choose Your License",
+              "url": "https://georgiawildlife.com/licenses-permits-passes/choose"
+            },
+            {
+              "title": "Georgia DNR License Help",
+              "url": "https://georgiawildlife.com/licenses-permits-passes/help"
+            }
+          ]
+        },
+        {
+          "title": "Georgia SIP saltwater permit, mountain trout and free fishing days",
+          "intro": "Saltwater anglers and north Georgia mountain trout anglers each have one required add-on on top of a basic fishing licence.",
+          "columns": [
+            "Add-on or rule",
+            "Cost",
+            "Who needs it and key details"
+          ],
+          "rows": [
+            [
+              "Saltwater Information Program (SIP) Permit",
+              "Free",
+              "Required annually for all saltwater anglers age 16+, even if you hold a full-privilege licence or are exempt from a fishing licence"
+            ],
+            [
+              "Mountain Trout License",
+              "Paid add-on",
+              "Required age 16+ to fish for or possess mountain trout; basic fishing licence is prerequisite (included in Sportsman's & Optional Youth)"
+            ],
+            [
+              "Youth under 16",
+              "Free",
+              "Both resident and non-resident youth age 15 and under fish free without a fishing licence"
+            ],
+            [
+              "365-day rolling term",
+              "Standard",
+              "Annual licences cover 365 days from purchase and can be stacked for multi-year coverage"
+            ],
+            [
+              "Free Fishing Days (2027)",
+              "Free (GA residents only)",
+              "June 5, June 12 and September 25, 2027; fishing and trout licences waived for Georgia residents on public waters"
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "Georgia DNR Choose Your License",
+              "url": "https://georgiawildlife.com/licenses-permits-passes/choose"
+            },
+            {
+              "title": "Georgia DNR Free Fishing Days",
+              "url": "https://georgiawildlife.com/nfbw"
+            }
+          ]
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "1 day",
+            "permit": "Non-resident 1-Day ($10.00): Covers fresh and salt water (add free SIP for saltwater).",
+            "authority": "Georgia DNR Choose Your License",
+            "source": "https://georgiawildlife.com/licenses-permits-passes/choose",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "3 consecutive days",
+            "permit": "1-Day + 2 Additional Days ($17.00): One of the lowest 3-day visitor licence costs in the US.",
+            "authority": "Georgia DNR Choose Your License",
+            "source": "https://georgiawildlife.com/licenses-permits-passes/choose",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "7 consecutive days",
+            "permit": "1-Day + 6 Additional Days ($31.00): Saves $19 compared with the annual licence.",
+            "authority": "Georgia DNR Choose Your License",
+            "source": "https://georgiawildlife.com/licenses-permits-passes/choose",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "11 consecutive days (max stack)",
+            "permit": "1-Day + 10 Additional Days ($45.00): Maximum consecutive short-term stack — only $5 below the 365-day annual.",
+            "authority": "Georgia DNR Choose Your License",
+            "source": "https://georgiawildlife.com/licenses-permits-passes/choose",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "2+ week-long trips in 365 days",
+            "permit": "Non-resident Annual Fishing ($50.00): Beats two 7-day trips ($62) and runs 365 days from purchase.",
+            "authority": "Georgia DNR Choose Your License",
+            "source": "https://georgiawildlife.com/licenses-permits-passes/choose",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Buy online at gooutdoorsgeorgia.com in one checkout so you pay the $3.00 transaction fee only once.",
+          "Add the free annual Saltwater Information Program (SIP) permit before fishing Georgia's coast, marshes or barrier islands — required for all anglers age 16+ even if fishing-licence-exempt.",
+          "Add a Trout License (age 16+) before fishing north Georgia mountain trout streams or the Chattahoochee below Buford Dam.",
+          "Remember you can stack up to 10 additional consecutive days onto a 1-day licence ($3.50/day non-resident, $1/day resident) before it expires.",
+          "Check Georgia WRD rules for native shoal bass rivers (Flint and Chattahoochee basins) and Georgia Bass Slam waters.",
+          "Keep a free digital copy or print a free replacement online anytime while your licence is active."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Georgia fishing license for residents and non-residents?",
+          "a": "Georgia DNR annual fishing licences cost $15 for residents (ages 16–64; $4 for seniors 65+) and $50 for non-residents. Short-term licences cost $5 for 1 day plus $1 per additional consecutive day for residents, or $10 for 1 day plus $3.50 per additional day for non-residents. A $3.00 transaction fee applies per order."
+        },
+        {
+          "q": "Do I need a separate saltwater fishing license in Georgia?",
+          "a": "Your basic Georgia fishing licence covers both freshwater and saltwater, but every saltwater angler age 16 and older must also obtain the free annual Saltwater Information Program (SIP) permit — even if they hold a Sportsman's licence or are exempt from a fishing licence."
+        },
+        {
+          "q": "Do I need a trout license in Georgia?",
+          "a": "Yes. Anglers age 16 and older need a paid Trout License in addition to a basic fishing licence to fish for or possess mountain trout in Georgia (trout privileges are already included with Sportsman's and Optional Youth licences)."
+        },
+        {
+          "q": "How long is a Georgia annual fishing license valid?",
+          "a": "Georgia annual fishing licences cover 365 days from the date of purchase, not a fixed calendar year."
+        },
+        {
+          "q": "At what age do you need a fishing license in Georgia?",
+          "a": "Anglers age 16 and older need a Georgia fishing licence. Both resident and non-resident youth age 15 and under fish free."
+        },
+        {
+          "q": "Can non-residents fish on Georgia Free Fishing Days?",
+          "a": "No. Georgia's Free Fishing Days (June 5, June 12 and September 25, 2027) apply to Georgia residents only. Out-of-state visitors need a valid licence on those days."
+        },
+        {
+          "q": "How many consecutive days can I stack on a Georgia 1-day license?",
+          "a": "Georgia lets you add up to 10 additional consecutive days (for 11 consecutive days total) at the reduced daily rate ($1/day resident, $3.50/day non-resident) as long as the licence has not expired."
+        },
+        {
+          "q": "Do Georgia seniors get a free fishing license?",
+          "a": "Georgia residents born before July 1, 1952 qualify for a free lifetime licence. Residents age 65 and older born on or after July 1, 1952 pay $4 for an annual senior fishing licence (or $70 for a discounted Senior Lifetime Sportsman's licence)."
+        }
+      ]
     },
     {
       "id": "us-hawaii",
@@ -13875,7 +14340,8 @@
           "currency": "USD",
           "water": "freshwater",
           "compare": "short",
-          "tripDays": 1
+          "tripDays": 1,
+          "extraDay": 10
         },
         {
           "name": "Non-resident annual all-species",
@@ -14147,7 +14613,7 @@
         "url": "https://www.dnr.state.mn.us/fishing/index.html"
       },
       "buyUrl": "https://licenses.dnr.state.mn.us/",
-      "summary": "Anglers aged 16 or older need a fishing licence. Visiting children under 16 must use a parent's or guardian's licence or obtain a youth licence.",
+      "summary": "Anglers age 16 and older need a Minnesota fishing licence; youth 15 and under fish free and ages 16–17 pay $5 (resident or non-resident). Under Minnesota Statute 97A.475, resident adult annual licences cost $25 ($40 married couple) and non-resident annual licences cost $51 including the mandatory $5 non-resident surcharge ($14 for 24 hours, $36 for 72 hours, $43 for 7 days), plus a $1 agent fee.",
       "whoNeedsOne": [
         "Anglers aged 16 or older.",
         "Visiting children under 16 who do not fish under a parent's or guardian's licence."
@@ -14220,26 +14686,26 @@
       "howToBuy": "Use the Minnesota DNR online licence shop.",
       "sources": [
         {
-          "title": "Fishing licence overview",
-          "url": "https://www.dnr.state.mn.us/fishing/index.html"
+          "title": "Minnesota DNR — Fishing licenses",
+          "url": "https://www.dnr.state.mn.us/licenses/fishing/index.html"
         },
         {
-          "title": "Official licence shop",
-          "url": "https://licenses.dnr.state.mn.us/?catalogItem=Stamps"
+          "title": "Minnesota Statutes § 97A.475 — License Fees",
+          "url": "https://www.revisor.mn.gov/statutes/cite/97A.475"
         },
         {
-          "title": "2026 fishing regulations",
+          "title": "Minnesota Statutes § 97C.305 — Trout-and-Salmon Stamp",
+          "url": "https://www.revisor.mn.gov/statutes/cite/97C.305"
+        },
+        {
+          "title": "Minnesota DNR — Fishing regulations PDF",
           "url": "https://files.dnr.state.mn.us/rlp/regulations/fishing/fishing_regs.pdf"
-        },
-        {
-          "title": "Official license-free dates and conditions",
-          "url": "https://www.dnr.state.mn.us/minnaqua/icefishing/index.html"
         }
       ],
-      "checked": "2026-11-27",
+      "checked": "2026-12-06",
       "checkOfficial": "Confirm whether a guided trip covers the client's licence.",
       "freeFishingDays": "January 16–18, 2027: Minnesota residents may fish without a license when accompanied by a child aged 15 or younger. This resident exemption does not cover visiting adults.",
-      "contentModified": "2026-11-15",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "Three weekends each year: Take a Kid Ice Fishing Weekend (January), Take a Mom Fishing Weekend (May) and Take a Kid Fishing Weekend (June).",
@@ -14249,7 +14715,242 @@
         "notes": "Kid weekends: Minnesota residents 16 or older must fish with a child 15 or younger. Mom weekend: mothers who live in Minnesota.",
         "source": "https://dnr.state.mn.us/fishing/seasons.html",
         "checked": "2026-11-22"
-      }
+      },
+      "title": "Minnesota Fishing License Cost: 2026 DNR Fees & Stamps",
+      "description": "Minnesota fishing license fees from MN DNR & Minn. Stat. 97A.475: resident $25, visitor $51 annual or $14/$36/$43 short-term, $10 trout stamp, voluntary walleye stamp.",
+      "feeTables": [
+        {
+          "title": "Minnesota fishing license fees (MN DNR & Minn. Stat. § 97A.475)",
+          "intro": "Statutory fees from Minn. Stat. § 97A.475 Subd. 6–7. Non-resident prices below include the mandatory $5 non-resident surcharge (§ 97A.475 Subd. 7(b)), which does not apply to 24-hour or youth 16–17 licences. MN DNR adds a $1.00 issuing agent fee. Annual licences run March 1 through February 28.",
+          "columns": [
+            "Licence",
+            "Who qualifies",
+            "Price (excl. $1 agent fee)",
+            "Valid period"
+          ],
+          "rows": [
+            [
+              "Resident Annual Individual",
+              "MN residents age 18+",
+              "$25.00",
+              "March 1–February 28"
+            ],
+            [
+              "Resident Annual Married Couple",
+              "MN resident married couple age 18+",
+              "$40.00",
+              "March 1–February 28"
+            ],
+            [
+              "Resident 3-Year Individual",
+              "MN residents age 18+",
+              "$71.00",
+              "3 consecutive licence years"
+            ],
+            [
+              "Resident 24-Hour / 72-Hour",
+              "MN residents age 18+",
+              "$12.00 / $14.00",
+              "24 or 72 consecutive hours"
+            ],
+            [
+              "Youth Annual (Resident or Non-resident)",
+              "Anglers age 16–17 (exempt from $5 non-res surcharge)",
+              "$5.00",
+              "March 1–February 28"
+            ],
+            [
+              "Non-resident Annual Individual",
+              "Visitors age 18+ ($46 base + $5 surcharge)",
+              "$51.00",
+              "March 1–February 28"
+            ],
+            [
+              "Non-resident Annual Family",
+              "Visitors: parent(s) + dependent kids under 16 ($63 + $5)",
+              "$68.00",
+              "March 1–February 28"
+            ],
+            [
+              "Non-resident 14-Day Married Couple",
+              "Visiting married couple ($49 + $5 surcharge)",
+              "$54.00",
+              "14 consecutive days"
+            ],
+            [
+              "Non-resident 7-Day Individual",
+              "Visitors age 18+ ($38 base + $5 surcharge)",
+              "$43.00",
+              "7 consecutive days"
+            ],
+            [
+              "Non-resident 72-Hour Individual",
+              "Visitors age 18+ ($31 base + $5 surcharge)",
+              "$36.00",
+              "72 consecutive hours"
+            ],
+            [
+              "Non-resident 24-Hour Individual",
+              "Visitors age 18+ (exempt from $5 surcharge)",
+              "$14.00",
+              "24 consecutive hours"
+            ],
+            [
+              "Dark House Spearing (add-on)",
+              "Age 18+ with valid angling licence",
+              "$6.00 res / $17.00 non-res ($12 + $5)",
+              "Winter spearing season"
+            ]
+          ],
+          "note": "Prices shown do not include the $1.00 agent/issuing fee listed by Minnesota DNR.",
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "Minnesota Statutes § 97A.475",
+              "url": "https://www.revisor.mn.gov/statutes/cite/97A.475"
+            },
+            {
+              "title": "Minnesota DNR Fishing Licenses",
+              "url": "https://www.dnr.state.mn.us/licenses/fishing/index.html"
+            }
+          ]
+        },
+        {
+          "title": "Minnesota stamps, age rules and free fishing weekends",
+          "intro": "Trout and salmon require a stamp for ages 18–64 on most annual/7-day licences, while the Walleye Stamp is completely voluntary.",
+          "columns": [
+            "Rule or stamp",
+            "Cost",
+            "Who needs it and key details"
+          ],
+          "rows": [
+            [
+              "Trout & Salmon Stamp Validation",
+              "$10.00",
+              "Required age 18–64 to fish designated trout waters or possess trout/salmon (Minn. Stat. § 97C.305); exempt on 24-hour, 72-hour, youth and age 65+"
+            ],
+            [
+              "Walleye Stamp (voluntary)",
+              "$5.00 validation ($5.75 pictorial)",
+              "Voluntary conservation donation only — NOT required to fish for or keep walleye"
+            ],
+            [
+              "Youth under 16",
+              "Free",
+              "Resident and non-resident anglers age 15 and under need no licence or trout stamp"
+            ],
+            [
+              "Free Fishing Weekends (2027)",
+              "Free (MN residents only)",
+              "Take a Kid Ice (Jan 16–18), Take a Mom (May 8–9), Take a Kid (June 4–6); visitors still need a licence"
+            ],
+            [
+              "Fish House / Dark House Shelter Licence",
+              "See MN DNR",
+              "Required for portable shelters left unattended overnight and non-portable ice shelters on Minnesota lakes"
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "Minnesota Statutes § 97C.305",
+              "url": "https://www.revisor.mn.gov/statutes/cite/97C.305"
+            },
+            {
+              "title": "Minnesota DNR Fishing Licenses",
+              "url": "https://www.dnr.state.mn.us/licenses/fishing/index.html"
+            }
+          ]
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "1 day",
+            "permit": "Non-resident 24-Hour ($14.00): Exempt from the $5 surcharge and exempt from the $10 Trout Stamp.",
+            "authority": "Minnesota Statutes § 97A.475",
+            "source": "https://www.revisor.mn.gov/statutes/cite/97A.475",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "2 days",
+            "permit": "Two 24-Hour licences ($28.00): Saves $8 compared with the 72-hour licence ($36.00).",
+            "authority": "Minnesota Statutes § 97A.475",
+            "source": "https://www.revisor.mn.gov/statutes/cite/97A.475",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "3 consecutive days",
+            "permit": "Non-resident 72-Hour ($36.00): Saves $6 compared with three 24-hour licences ($42.00).",
+            "authority": "Minnesota Statutes § 97A.475",
+            "source": "https://www.revisor.mn.gov/statutes/cite/97A.475",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "4 to 7 consecutive days",
+            "permit": "Non-resident 7-Day ($43.00): Beats 72-hour + 24-hour ($50.00).",
+            "authority": "Minnesota Statutes § 97A.475",
+            "source": "https://www.revisor.mn.gov/statutes/cite/97A.475",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "8+ days or 2 weekend trips",
+            "permit": "Non-resident Annual Individual ($51.00): Costs only $8 more than a 7-day licence and runs March 1–February 28.",
+            "authority": "Minnesota Statutes § 97A.475",
+            "source": "https://www.revisor.mn.gov/statutes/cite/97A.475",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Visiting couple for 1–2 weeks",
+            "permit": "Non-resident 14-Day Married Couple ($54.00): Saves $32 compared with two individual 7-day licences ($86.00).",
+            "authority": "Minnesota Statutes § 97A.475",
+            "source": "https://www.revisor.mn.gov/statutes/cite/97A.475",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Have your Social Security Number ready when creating a Minnesota DNR Electronic Licensing System profile (required by MN DNR for non-commercial licences).",
+          "Check the March 1–February 28 licence year before booking a late-winter ice fishing trip that crosses February 28.",
+          "Add the $10 Trout & Salmon Stamp only if you are age 18–64 on an annual/7-day licence and fishing designated trout streams/lakes or keeping trout or salmon.",
+          "Skip the Walleye Stamp unless you want to donate — it is optional and never required to target walleye.",
+          "Check Lake of the Woods, Rainy River, Mississippi River and St. Croix border-water rules in the MN DNR regulations PDF before crossing state or Ontario lines.",
+          "Check our Minnesota fishing guide and ice-fishing packing list for opener dates and shelter rules."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Minnesota fishing license for residents and non-residents?",
+          "a": "Under Minn. Stat. § 97A.475, a Minnesota resident adult annual fishing licence is $25 ($40 married couple), and a non-resident annual licence is $51 ($46 base plus the mandatory $5 non-resident surcharge). Short-term non-resident options cost $14 (24-hour), $36 (72-hour) and $43 (7-day). MN DNR adds a $1.00 agent fee."
+        },
+        {
+          "q": "Do I need a Walleye Stamp to fish for walleye in Minnesota?",
+          "a": "No. Minnesota's $5 Walleye Stamp is a strictly voluntary conservation contribution. You do not need a Walleye Stamp to fish for or keep walleye."
+        },
+        {
+          "q": "Who needs a Minnesota Trout and Salmon Stamp?",
+          "a": "Under Minn. Stat. § 97C.305, licensed anglers ages 18 through 64 need the $10 Trout & Salmon Stamp validation to fish in designated trout streams or trout lakes, or to possess trout or salmon. Anglers on 24-hour or 72-hour licences, youth under 18 and seniors 65+ are exempt."
+        },
+        {
+          "q": "When does a Minnesota fishing license expire?",
+          "a": "All Minnesota annual fishing licences run from March 1 through February 28 of the following year. Late-winter ice fishing trips starting March 1 require the new year's licence."
+        },
+        {
+          "q": "What age do kids need a fishing license in Minnesota?",
+          "a": "Youth age 15 and younger fish free in Minnesota (both residents and non-residents). Teens ages 16 and 17 pay $5 for an annual youth licence, and non-resident youth 16–17 are exempt from the $5 non-resident surcharge."
+        },
+        {
+          "q": "Can out-of-state visitors fish on Minnesota Free Fishing Weekends?",
+          "a": "No. Minnesota's Take a Kid Ice Fishing, Take a Mom Fishing and Take a Kid Fishing weekends apply only to Minnesota residents. Out-of-state visitors need a valid licence on those weekends."
+        },
+        {
+          "q": "Is it cheaper to buy two 24-hour licenses or a 72-hour license in Minnesota?",
+          "a": "For a non-resident fishing 2 days, two 24-hour licences cost $28 ($14 each, exempt from the $5 surcharge), saving $8 over the $36 72-hour licence. For 3 days, the $36 72-hour licence saves $6 over three 24-hour passes."
+        },
+        {
+          "q": "Does Minnesota require a separate ice fishing license?",
+          "a": "No. Your standard Minnesota angling licence covers hook-and-line ice fishing. You only need an extra Dark House Spearing licence ($6 resident / $17 non-resident) if spearing, or a shelter licence for unattended overnight/non-portable fish houses."
+        }
+      ]
     },
     {
       "id": "us-mississippi",
@@ -14460,7 +15161,7 @@
         "url": "https://fwp.mt.gov/buyandapply/fishinglicenses"
       },
       "buyUrl": "https://ols.fwp.mt.gov/",
-      "summary": "Anglers aged 12 or older need a base fishing licence, Conservation Licence, and AIS prevention pass. The advertised base price does not include both required additions.",
+      "summary": "Anglers age 12 and older need three items to fish Montana state waters: a Conservation License ($8 resident / $10 non-resident), an Angler AIS Prevention Pass ($2 resident / $7.50 non-resident) and a Base Fishing License. All-in Montana FWP totals are $31 for a resident season ($15 for 2 days) and $117.50 for a non-resident season ($73.50 for 5 days, $31.50 for 1 day). Youth 11 and under fish free.",
       "whoNeedsOne": [
         "Residents and non-residents aged 12 or older."
       ],
@@ -14529,18 +15230,22 @@
       "howToBuy": "Use FWP's online licence purchase service.",
       "sources": [
         {
-          "title": "Fishing licences and permits",
+          "title": "Montana FWP — Fishing Licenses & Permits",
           "url": "https://fwp.mt.gov/buyandapply/fishinglicenses"
         },
         {
-          "title": "Official license-free dates and conditions",
+          "title": "Montana FWP — 2026 Fishing Regulations PDF",
           "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/regulations/2026-fishing-regulations-final-for-web.pdf"
+        },
+        {
+          "title": "Montana Code § 87-2-311 — Free Fishing Weekends",
+          "url": "https://mca.legmt.gov/bills/mca/title_0870/chapter_0020/part_0030/section_0110/0870-0020-0030-0110.html"
         }
       ],
-      "checked": "2026-11-27",
+      "checked": "2026-12-06",
       "checkOfficial": "Confirm whether a guided trip covers the client's licence.",
       "freeFishingDays": "The 2026 free fishing weekends were May 9–10 and June 20–21. The exemption applied to residents and nonresidents; seasons, restrictions, and bag limits remained in force. Check FWP for the next dates.",
-      "contentModified": "2026-11-15",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "Mother's Day weekend and Father's Day weekend each year.",
@@ -14550,7 +15255,213 @@
         "notes": "Seasons, restrictions and bag limits apply. Paddlefish and bull trout fishing still require licences.",
         "source": "https://mca.legmt.gov/bills/mca/title_0870/chapter_0020/part_0030/section_0110/0870-0020-0030-0110.html",
         "checked": "2026-11-22"
-      }
+      },
+      "title": "Montana Fishing License Cost: 2026 FWP Total Fees & AIS",
+      "description": "Montana fishing license true totals (FWP): age 12+, resident $31 season ($15 2-day), visitor $117.50 season, $73.50 5-day, $31.50 1-day incl. Conservation & AIS.",
+      "feeTables": [
+        {
+          "title": "Montana fishing license fees and mandatory add-ons (FWP)",
+          "intro": "Official fees from Montana Fish, Wildlife & Parks (FWP). Every angler age 12+ must hold a Conservation License AND an Angler AIS Prevention Pass (AISPP) in addition to the Base Fishing License. The licence year runs March 1 through the last day of February.",
+          "columns": [
+            "Item or package",
+            "Who qualifies",
+            "Base fee",
+            "True all-in total (incl. Conservation + AISPP)"
+          ],
+          "rows": [
+            [
+              "Resident Full-Season Fishing",
+              "MT residents age 18–61",
+              "$21.00",
+              "$31.00 ($21 + $8 Conservation + $2 AISPP)"
+            ],
+            [
+              "Resident Youth (12–17) / Senior (62+) Full-Season",
+              "MT residents 12–17 or 62+",
+              "$10.50",
+              "$16.50 ($10.50 + $4 Conservation + $2 AISPP)"
+            ],
+            [
+              "Resident 2-Day Short-Term",
+              "MT residents age 12+ (2 consecutive calendar days)",
+              "$5.00",
+              "$15.00 adult ($11.00 youth 12–17 / senior 62+)"
+            ],
+            [
+              "Non-resident Full-Season Fishing",
+              "Visitors age 12+",
+              "$100.00",
+              "$117.50 ($100 + $10 Conservation + $7.50 AISPP)"
+            ],
+            [
+              "Non-resident 5-Day Short-Term",
+              "Visitors age 12+ (5 consecutive calendar days)",
+              "$56.00",
+              "$73.50 ($56 + $10 Conservation + $7.50 AISPP)"
+            ],
+            [
+              "Non-resident 1-Day Short-Term",
+              "Visitors age 12+ (1 calendar day)",
+              "$14.00",
+              "$31.50 ($14 + $10 Conservation + $7.50 AISPP)"
+            ],
+            [
+              "Conservation License (required once/year)",
+              "Age 12+ (required to buy fishing licence)",
+              "$8 res / $4 youth-sr / $10 non-res",
+              "Paid once per licence year"
+            ],
+            [
+              "Angler AIS Prevention Pass — AISPP (required once/year)",
+              "Age 12+ (required to fish MT state waters)",
+              "$2.00 res / $7.50 non-res",
+              "Paid once per licence year"
+            ],
+            [
+              "Youth 11 and under",
+              "Residents & visitors age 11 or younger",
+              "Free",
+              "$0 (exempt from Conservation & AISPP too)"
+            ]
+          ],
+          "note": "Conservation License and AISPP are paid once per March 1–February licence year; subsequent short-term fishing days in the same year cost only the base fishing fee.",
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "Montana FWP Fishing Licenses & Permits",
+              "url": "https://fwp.mt.gov/buyandapply/fishinglicenses"
+            }
+          ]
+        },
+        {
+          "title": "Montana age threshold, Yellowstone Park and free weekend rules",
+          "intro": "Montana's lower licence age (12+) and separate Yellowstone National Park permit catch many visiting anglers by surprise.",
+          "columns": [
+            "Rule",
+            "Details",
+            "What to check"
+          ],
+          "rows": [
+            [
+              "Licence starts at age 12",
+              "Everyone age 12+ needs Conservation + AISPP + Base Fishing",
+              "Youth 11 and under are completely exempt (still follow limits/regs)"
+            ],
+            [
+              "Three Fishing Districts + Exceptions",
+              "Eastern, Central and Western districts have standard rules plus water-specific Exceptions",
+              "Always read the specific river's Exceptions in the FWP regulations PDF"
+            ],
+            [
+              "Yellowstone National Park waters",
+              "Montana FWP licences are NOT valid inside Yellowstone National Park",
+              "Buy a separate Yellowstone National Park fishing permit on Recreation.gov"
+            ],
+            [
+              "Free Fishing Weekends (MCA § 87-2-311)",
+              "Mother's Day weekend and Father's Day weekend each year (residents & visitors)",
+              "Paddlefish and bull trout still require licences; all limits apply"
+            ],
+            [
+              "Resident Senior discount at age 62",
+              "Montana residents age 62+ get half-price Conservation ($4) and Season Fishing ($10.50)",
+              "Lower threshold than most states (62 instead of 65)"
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "Montana FWP Fishing Licenses & Permits",
+              "url": "https://fwp.mt.gov/buyandapply/fishinglicenses"
+            },
+            {
+              "title": "Montana Code § 87-2-311",
+              "url": "https://mca.legmt.gov/bills/mca/title_0870/chapter_0020/part_0030/section_0110/0870-0020-0030-0110.html"
+            }
+          ]
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "1 day",
+            "permit": "1-Day + Conservation + AISPP ($31.50): $14 + $10 + $7.50.",
+            "authority": "Montana FWP Fishing Licenses & Permits",
+            "source": "https://fwp.mt.gov/buyandapply/fishinglicenses",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "2 days",
+            "permit": "Two 1-Day + Conservation + AISPP ($45.50): $28 + $17.50 (saves $28 over 5-day).",
+            "authority": "Montana FWP Fishing Licenses & Permits",
+            "source": "https://fwp.mt.gov/buyandapply/fishinglicenses",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "3 days",
+            "permit": "Three 1-Day + Conservation + AISPP ($59.50): $42 + $17.50 (saves $14 over 5-day).",
+            "authority": "Montana FWP Fishing Licenses & Permits",
+            "source": "https://fwp.mt.gov/buyandapply/fishinglicenses",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "4 to 5 consecutive days",
+            "permit": "5-Day + Conservation + AISPP ($73.50): 4 single days also total $73.50 — 5-day gives day 5 free.",
+            "authority": "Montana FWP Fishing Licenses & Permits",
+            "source": "https://fwp.mt.gov/buyandapply/fishinglicenses",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "8+ days or two 5-day trips",
+            "permit": "Full-Season + Conservation + AISPP ($117.50): Beats two 5-day passes ($129.50) and covers March 1–end of February.",
+            "authority": "Montana FWP Fishing Licenses & Permits",
+            "source": "https://fwp.mt.gov/buyandapply/fishinglicenses",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Buy all three required items (Conservation License, AIS Prevention Pass and Base Fishing License) in one transaction at ols.fwp.mt.gov.",
+          "Include teens ages 12–15 in your licence budget — Montana starts licensing at age 12, not 16.",
+          "Check the FWP Fishing District (Eastern, Central or Western) AND the specific river's Exceptions (such as Gallatin or Madison River rules) before casting.",
+          "If crossing into Yellowstone National Park (including upper Gallatin/Madison stretches inside the park), buy a separate Yellowstone National Park fishing permit.",
+          "Clean, drain and dry waders, drift boats and gear and stop at all watercraft inspection stations.",
+          "Check our Bozeman, Gallatin River and Madison River guides for river-specific rules."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much does a Montana fishing license really cost for non-residents?",
+          "a": "Montana requires three items for visitors age 12+: a $10 Conservation License, a $7.50 Angler AIS Prevention Pass and a Base Fishing License ($14 1-day, $56 5-day or $100 full season). True all-in visitor totals are $31.50 for 1 day, $73.50 for 5 days and $117.50 for the full season."
+        },
+        {
+          "q": "At what age do you need a fishing license in Montana?",
+          "a": "Anyone age 12 and older needs a Montana fishing licence, Conservation License and AIS Prevention Pass. Youth age 11 and younger fish free and are exempt from all three."
+        },
+        {
+          "q": "When does a Montana fishing license expire?",
+          "a": "Montana Full Season fishing licences run from March 1 through the last day of February of the following year."
+        },
+        {
+          "q": "Do I have to pay the Conservation License and AIS pass on every short-term trip?",
+          "a": "No. Both the Conservation License ($8 resident / $10 non-resident) and the Angler AIS Prevention Pass ($2 resident / $7.50 non-resident) are paid once per March 1–February licence year. Additional 1-day or 5-day passes in the same year cost only the base fishing fee."
+        },
+        {
+          "q": "Does a Montana fishing license cover Yellowstone National Park?",
+          "a": "No. Waters inside Yellowstone National Park require a separate Yellowstone National Park fishing permit; Montana FWP licences apply to state waters outside the park."
+        },
+        {
+          "q": "Is it cheaper to buy three 1-day licenses or a 5-day license in Montana?",
+          "a": "For 3 days, three 1-day visitor licences plus the once-yearly Conservation and AIS fees total $59.50 ($42 + $17.50), saving $14 over the 5-day total ($73.50). At 4 or 5 days, the 5-day pass ($73.50 total) ties or beats daily passes."
+        },
+        {
+          "q": "When are Montana's Free Fishing Weekends?",
+          "a": "Under MCA § 87-2-311, Montana holds Free Fishing Weekends on Mother's Day weekend and Father's Day weekend each year for both residents and non-residents (paddlefish and bull trout still require licences)."
+        },
+        {
+          "q": "What is the resident senior fishing license age in Montana?",
+          "a": "Montana residents qualify for discounted senior rates at age 62 ($4 Conservation License + $2 AISPP + $10.50 Full-Season Fishing = $16.50 total)."
+        }
+      ]
     },
     {
       "id": "us-nebraska",
@@ -16546,7 +17457,7 @@
         "url": "https://www.ncwildlife.gov/hunting/license-types-and-fees"
       },
       "buyUrl": "https://gooutdoorsnorthcarolina.com/",
-      "summary": "Anglers aged 16 or older generally need inland or coastal fishing coverage. An inland licence does not cover coastal waters.",
+      "summary": "Anglers age 16 and older need a North Carolina fishing licence; youth under 16 fish free in inland, trout and coastal waters. North Carolina separates inland licences (NCWRC: $32 resident / $56 non-resident annual; $12 / $29 for 10 days; includes Public Mountain Trout Waters) from Coastal Recreational Fishing Licenses (NC DMF: $20 resident / $40 non-resident annual; $9 / $15 for 10 days). Annual licences run 12 months from purchase, plus a $5 transaction fee per order.",
       "whoNeedsOne": [
         "Anglers aged 16 or older in public inland waters.",
         "Anglers aged 16 or older in coastal waters, unless exempt."
@@ -16556,23 +17467,23 @@
       ],
       "options": [
         {
-          "name": "Non-resident inland annual",
-          "who": "non-resident",
-          "duration": "Annual",
-          "price": null,
-          "currency": "USD",
-          "water": "freshwater"
-        },
-        {
           "name": "Non-resident inland 10-day",
           "who": "non-resident",
           "duration": "10 consecutive days",
-          "price": null,
+          "price": 29,
           "currency": "USD",
           "water": "freshwater"
         },
         {
-          "name": "Non-resident coastal 10-day",
+          "name": "Non-resident inland annual",
+          "who": "non-resident",
+          "duration": "12 months",
+          "price": 56,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Non-resident coastal 10-day (CRFL)",
           "who": "non-resident",
           "duration": "10 consecutive days",
           "price": 15,
@@ -16582,7 +17493,7 @@
           "tripDays": 10
         },
         {
-          "name": "Non-resident coastal annual",
+          "name": "Non-resident coastal annual (CRFL)",
           "who": "non-resident",
           "duration": "12 months",
           "price": 40,
@@ -16590,9 +17501,30 @@
           "water": "saltwater",
           "compare": "annual",
           "tripDays": 365
+        },
+        {
+          "name": "Mountain Heritage Trout 3-day",
+          "who": "any",
+          "duration": "3 consecutive days",
+          "price": 8,
+          "currency": "USD",
+          "water": "freshwater"
         }
       ],
-      "extras": [],
+      "extras": [
+        {
+          "name": "Order transaction fee",
+          "when": "Applies once per total order on Go Outdoors North Carolina or agents ($5 per order).",
+          "price": 5,
+          "currency": "USD"
+        },
+        {
+          "name": "Mandatory saltwater harvest reporting",
+          "when": "Required for red drum, flounder, spotted seatrout, striped bass and weakfish kept in coastal/joint waters (NC DEQ).",
+          "price": 0,
+          "currency": "USD"
+        }
+      ],
       "saltwater": "Coastal waters require a Coastal Recreational Fishing Licence. Either coastal or inland coverage is valid in joint waters.",
       "guidedTrips": null,
       "keyRules": [
@@ -16602,21 +17534,25 @@
       "howToBuy": "Use Go Outdoors North Carolina or a Wildlife Service Agent.",
       "sources": [
         {
-          "title": "Licence types and exemptions",
+          "title": "NCWRC — License Types and Fees",
           "url": "https://www.ncwildlife.gov/hunting/license-types-and-fees"
         },
         {
-          "title": "Coastal recreational licences",
+          "title": "NCWRC — Official Fishing Licenses & Fees (eRegulations)",
+          "url": "https://www.eregulations.com/northcarolina/hunting-fishing/fishing-licenses/"
+        },
+        {
+          "title": "NC DMF — Coastal Recreational Fishing Licenses",
           "url": "https://www.deq.nc.gov/about/divisions/marine-fisheries/licenses-permits-and-leases/recreational-fishing-licenses"
         },
         {
-          "title": "Inland licence law",
+          "title": "N.C. G.S. § 113-271 & § 113-276 (Free Fishing Day)",
           "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_113/GS_113-271.html"
         }
       ],
-      "checked": "2026-11-24",
+      "checked": "2026-12-06",
       "checkOfficial": "Confirm inland licence fees, tribal permits, and charter coverage.",
-      "contentModified": "2026-11-15",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "July 4 of each year is a free fishing day by state law (G.S. 113-276(m)).",
@@ -16626,7 +17562,229 @@
         "notes": "No hook-and-line licence needed in public waters. All other laws and rules apply.",
         "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_113/GS_113-276.html",
         "checked": "2026-11-24"
-      }
+      },
+      "title": "North Carolina Fishing License Cost: Inland & Coastal Fees",
+      "description": "North Carolina fishing license fees (NCWRC & NC DMF): inland $32 res / $56 visitor ($12/$29 10-day), coastal CRFL $20/$40 ($9/$15 10-day), Mountain Heritage Trout $8.",
+      "feeTables": [
+        {
+          "title": "North Carolina inland and coastal fishing license fees (NCWRC & NC DMF)",
+          "intro": "Current fees from the NC Wildlife Resources Commission (inland) and NC Division of Marine Fisheries (coastal). Annual licences run 12 months from the date of purchase. A $5 transaction fee applies to the total order.",
+          "columns": [
+            "Licence",
+            "Waters covered",
+            "Resident (16+)",
+            "Non-resident (16+)"
+          ],
+          "rows": [
+            [
+              "State Inland Fishing (Annual)",
+              "Inland, joint & Public Mountain Trout Waters (NOT coastal)",
+              "$32.00",
+              "$56.00"
+            ],
+            [
+              "Inland Fishing (10-Day)",
+              "Inland, joint & Public Mountain Trout Waters (10 consecutive days)",
+              "$12.00",
+              "$29.00"
+            ],
+            [
+              "Coastal Recreational Fishing — CRFL (Annual)",
+              "Coastal & joint waters (NOT inland)",
+              "$20.00",
+              "$40.00"
+            ],
+            [
+              "Coastal Recreational Fishing — CRFL (10-Day)",
+              "Coastal & joint waters (10 consecutive days)",
+              "$9.00",
+              "$15.00"
+            ],
+            [
+              "Unified Inland/Coastal Fishing (Annual)",
+              "All inland, trout, joint & coastal waters",
+              "$51.00",
+              "Not offered"
+            ],
+            [
+              "Unified Sportsman/Coastal (Annual)",
+              "Hunting + inland, trout & coastal fishing",
+              "$85.00",
+              "Not offered"
+            ],
+            [
+              "Mountain Heritage Trout (3-Day)",
+              "Designated Mountain Heritage Trout Waters only (3 consecutive days)",
+              "$8.00",
+              "$8.00"
+            ],
+            [
+              "Comprehensive Inland Lifetime",
+              "Lifetime statewide inland & trout waters",
+              "$326.00",
+              "Not offered"
+            ],
+            [
+              "Coastal CRFL Lifetime (age 12+)",
+              "Lifetime coastal & joint waters",
+              "$326.00",
+              "$652.00"
+            ]
+          ],
+          "note": "Inland licences already include Public Mountain Trout Waters — North Carolina does not charge a separate trout stamp. Add $5 transaction fee per order.",
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "NCWRC Fishing Licenses (eRegulations)",
+              "url": "https://www.eregulations.com/northcarolina/hunting-fishing/fishing-licenses/"
+            },
+            {
+              "title": "NC DMF Recreational Fishing Licenses",
+              "url": "https://www.deq.nc.gov/about/divisions/marine-fisheries/licenses-permits-and-leases/recreational-fishing-licenses"
+            }
+          ]
+        },
+        {
+          "title": "Inland vs coastal vs joint waters and exemptions in North Carolina",
+          "intro": "Buying the wrong water licence is the most common mistake on North Carolina coastal-plain rivers and Outer Banks trips.",
+          "columns": [
+            "Water or exemption",
+            "Licence required",
+            "Key rule"
+          ],
+          "rows": [
+            [
+              "Inland waters & Public Mountain Trout Waters",
+              "Inland Fishing Licence",
+              "Coastal CRFL is NOT valid in inland waters; no extra trout stamp needed"
+            ],
+            [
+              "Coastal saltwater (ocean, surf, sounds)",
+              "Coastal CRFL",
+              "Inland licence is NOT valid in coastal waters; ocean piers with blanket licences cover pier anglers"
+            ],
+            [
+              "Joint fishing waters (tidal rivers/estuaries)",
+              "Either Inland OR Coastal CRFL",
+              "Both inland and coastal hook-and-line licences authorize fishing in joint waters"
+            ],
+            [
+              "Youth under age 16",
+              "None (free)",
+              "Exempt from all inland, mountain trout and coastal fishing licences"
+            ],
+            [
+              "Free Fishing Day (July 4)",
+              "None (free for all)",
+              "July 4 every year by G.S. 113-276(m), open to both residents and visitors"
+            ],
+            [
+              "Non-resident NC college students",
+              "Resident rates",
+              "Eligible for resident licences at a Wildlife Service Agent with valid student ID"
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "NCWRC License Information",
+              "url": "https://www.eregulations.com/northcarolina/hunting/license-information"
+            },
+            {
+              "title": "NC DMF Recreational Fishing Licenses",
+              "url": "https://www.deq.nc.gov/about/divisions/marine-fisheries/licenses-permits-and-leases/recreational-fishing-licenses"
+            }
+          ]
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "1–3 days in designated Mountain Heritage Trout towns",
+            "permit": "Mountain Heritage Trout 3-Day ($8.00): Saves $21 over a 10-day inland licence ($29), valid in designated MHT waters only.",
+            "authority": "NCWRC Fishing Licenses (eRegulations)",
+            "source": "https://www.eregulations.com/northcarolina/hunting-fishing/fishing-licenses/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "1–10 days inland / general mountain trout",
+            "permit": "Non-resident Inland 10-Day ($29.00): Covers 10 consecutive days including all Public Mountain Trout Waters.",
+            "authority": "NCWRC Fishing Licenses (eRegulations)",
+            "source": "https://www.eregulations.com/northcarolina/hunting-fishing/fishing-licenses/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "2+ inland trips within 12 months",
+            "permit": "Non-resident Inland Annual ($56.00): Beats two 10-day inland licences ($58) and runs 12 months from purchase.",
+            "authority": "NCWRC Fishing Licenses (eRegulations)",
+            "source": "https://www.eregulations.com/northcarolina/hunting-fishing/fishing-licenses/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "1–10 days Outer Banks / coast",
+            "permit": "Non-resident Coastal 10-Day (CRFL) ($15.00): Covers surf, sounds, ocean and joint waters for 10 consecutive days.",
+            "authority": "NCWRC Fishing Licenses (eRegulations)",
+            "source": "https://www.eregulations.com/northcarolina/hunting-fishing/fishing-licenses/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "3+ coastal trips within 12 months",
+            "permit": "Non-resident Coastal Annual (CRFL) ($40.00): Beats three 10-day coastal licences ($45) and runs 12 months from purchase.",
+            "authority": "NCWRC Fishing Licenses (eRegulations)",
+            "source": "https://www.eregulations.com/northcarolina/hunting-fishing/fishing-licenses/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Combined mountain + coast trip (visitor)",
+            "permit": "Inland 10-Day + Coastal 10-Day ($44.00): No non-resident Unified licence exists; buying both in one checkout pays only one $5 fee.",
+            "authority": "NCWRC Fishing Licenses (eRegulations)",
+            "source": "https://www.eregulations.com/northcarolina/hunting-fishing/fishing-licenses/",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Buy online at gooutdoorsnorthcarolina.com in a single cart if you need both Inland and Coastal licences so you pay the $5 transaction fee only once.",
+          "Confirm whether your water is Inland, Joint or Coastal before checkout — coastal surf/sounds require the CRFL, while inland rivers and lakes require the Inland licence.",
+          "Do not buy an extra trout stamp — NCWRC inland licences already include Public Mountain Trout Waters.",
+          "If fishing only designated Mountain Heritage Trout Waters (such as town stretches in western NC) for up to 3 days, buy the $8 Mountain Heritage Trout 3-Day licence online or by phone (833-950-0575; not sold at retail agents).",
+          "Check NC DEQ mandatory saltwater harvest reporting rules before keeping red drum, flounder, spotted seatrout, striped bass or weakfish.",
+          "See our Outer Banks drum run and North Carolina delayed harvest trout guides for water-specific dates and gear rules."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a North Carolina fishing license for residents and non-residents?",
+          "a": "Annual Inland licences cost $32 for residents and $56 for non-residents (10-day: $12 resident / $29 non-resident). Annual Coastal Recreational Fishing Licenses (CRFL) cost $20 for residents and $40 for non-residents (10-day: $9 resident / $15 non-resident). Residents can buy a Unified Inland/Coastal annual licence for $51. A $5 transaction fee applies per order."
+        },
+        {
+          "q": "Does a North Carolina inland fishing license cover saltwater?",
+          "a": "No. An inland licence covers inland waters, Public Mountain Trout Waters and joint waters, but does not authorize fishing in coastal saltwater. Saltwater fishing requires a Coastal Recreational Fishing License (CRFL)."
+        },
+        {
+          "q": "Do I need a separate trout stamp in North Carolina?",
+          "a": "No. Standard NCWRC inland fishing licences (both annual and 10-day) include Public Mountain Trout Waters and trout waters on game lands. Anglers fishing only designated Mountain Heritage Trout Waters for 1–3 days can instead buy the standalone $8 Mountain Heritage Trout 3-Day licence."
+        },
+        {
+          "q": "How long is a North Carolina annual fishing license valid?",
+          "a": "Unless otherwise specified, North Carolina annual inland and coastal fishing licences are valid for 12 months from the date of purchase."
+        },
+        {
+          "q": "Is there a non-resident combo inland and coastal license in North Carolina?",
+          "a": "No. The $51 Unified Inland/Coastal Recreational Fishing License is available only to North Carolina residents. Visitors fishing both inland and coastal waters buy separate inland and coastal licences."
+        },
+        {
+          "q": "At what age do you need a fishing license in North Carolina?",
+          "a": "Anglers age 16 and older need a fishing licence. Youth under age 16 are exempt from all inland, mountain trout and coastal fishing licence requirements."
+        },
+        {
+          "q": "When is North Carolina Free Fishing Day?",
+          "a": "By state law (G.S. 113-276(m)), July 4 is Free Fishing Day across North Carolina every year for both residents and non-residents in public waters."
+        },
+        {
+          "q": "Do I need a license to fish from a pier or charter boat in North Carolina?",
+          "a": "Many North Carolina ocean fishing piers and licensed for-hire charter boats carry blanket CRFL coverage for customers; ask the pier or captain before buying an individual CRFL."
+        }
+      ]
     },
     {
       "id": "us-north-dakota",
@@ -17791,7 +18949,7 @@
         "url": "https://www.pa.gov/agencies/fishandboat/fishing/buy-fishing-license-permit"
       },
       "buyUrl": "https://huntfish.pa.gov/",
-      "summary": "Anglers aged 16 or older need a fishing licence. The one-day tourist licence includes trout and Lake Erie permits but is invalid March 15–April 30.",
+      "summary": "Anglers age 16 and older need a Pennsylvania fishing licence; youth under 16 fish free. Pennsylvania Fish and Boat Commission (PFBC) 2026 fees include the $1.00 agent fee and $0.97 transaction fee: resident annual $27.97 ($14.47 senior 65+), non-resident annual $60.97 ($31.97 for 1-day or 3-day tourist, $39.47 for 7-day tourist), plus Trout ($14.97), Lake Erie ($9.97) or Combo ($20.97) permits.",
       "whoNeedsOne": [
         "Residents and visitors aged 16 or older, unless exempt."
       ],
@@ -17867,17 +19025,21 @@
       "howToBuy": "Use the PFBC online purchase link or a fishing licence issuing agent.",
       "sources": [
         {
-          "title": "2026 licences and permits",
+          "title": "PFBC — Buy a Fishing License or Permit (2026 Pricing)",
           "url": "https://www.pa.gov/agencies/fishandboat/fishing/buy-fishing-license-permit"
         },
         {
-          "title": "Licence requirement",
+          "title": "PFBC — Buy a Fishing License Service",
           "url": "https://www.pa.gov/services/fishandboat/buy-a-fishing-license"
+        },
+        {
+          "title": "PFBC — Fishing Regulations & Fish-for-Free Days",
+          "url": "https://www.pa.gov/agencies/fishandboat/fishing/regulations"
         }
       ],
-      "checked": "2026-11-25",
+      "checked": "2026-12-06",
       "checkOfficial": "Use the authority page to confirm the current online purchase link. Confirm whether a guided trip covers the client's licence.",
-      "contentModified": "2026-11-19",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "",
@@ -17887,7 +19049,230 @@
         "notes": "No fishing licence, Trout/Salmon permit or Lake Erie permit needed. All other fishing regulations apply.",
         "source": "https://pa.gov/agencies/fishandboat/fishing/regulations",
         "checked": "2026-11-22"
-      }
+      },
+      "title": "Pennsylvania Fishing License Cost: 2026 PFBC Fees & Permits",
+      "description": "Pennsylvania fishing license fees (PFBC): resident $27.97, senior $14.47, visitor $60.97 annual or $31.97 3-day / $39.47 7-day, Trout $14.97, Lake Erie $9.97.",
+      "feeTables": [
+        {
+          "title": "Pennsylvania fishing license and permit fees (PFBC 2026)",
+          "intro": "Prices from the Pennsylvania Fish and Boat Commission (PFBC). Every listed price already includes the $1.00 issuing agent fee and $0.97 transaction fee. Annual licences are valid December 1 through December 31 of the following year (up to 13 months).",
+          "columns": [
+            "Licence or permit",
+            "Age / eligibility",
+            "2026 cost (all fees included)",
+            "Key notes"
+          ],
+          "rows": [
+            [
+              "Resident Annual",
+              "PA residents age 16–64",
+              "$27.97",
+              "Multi-year: 3-yr $79.97, 5-yr $131.97, 10-yr $261.97"
+            ],
+            [
+              "Senior Resident Annual / Lifetime",
+              "PA residents age 65+",
+              "$14.47 / $86.97",
+              "3-yr $39.47, 5-yr $64.47"
+            ],
+            [
+              "1-Day Resident",
+              "PA residents age 16+",
+              "$14.47",
+              "Not valid March 15–April 30"
+            ],
+            [
+              "Non-resident Annual",
+              "Visitors age 16+",
+              "$60.97",
+              "Multi-year: 3-yr $178.97, 5-yr $296.97, 10-yr $591.97"
+            ],
+            [
+              "Non-resident PA Student Annual",
+              "Full-time PA college students age 16+",
+              "$27.97",
+              "Same rate as resident annual"
+            ],
+            [
+              "1-Day Tourist (Non-resident)",
+              "Visitors age 16+",
+              "$31.97",
+              "Includes Trout & Lake Erie permits; NOT valid March 15–April 30"
+            ],
+            [
+              "3-Day Tourist (Non-resident)",
+              "Visitors age 16+",
+              "$31.97",
+              "Valid year-round; Trout & Lake Erie permits extra"
+            ],
+            [
+              "7-Day Tourist (Non-resident)",
+              "Visitors age 16+",
+              "$39.47",
+              "Valid year-round; Trout & Lake Erie permits extra"
+            ],
+            [
+              "Voluntary Youth / Mentored Youth",
+              "Under age 16",
+              "$2.97 / $0.00",
+              "Under 16 fish free; Mentored Youth Permit lets youth fish Mentored Youth Days"
+            ],
+            [
+              "Trout Permit",
+              "Age 16+ (res & non-res)",
+              "$14.97",
+              "Required to fish stocked trout waters or keep trout"
+            ],
+            [
+              "Lake Erie Permit",
+              "Age 16+ (res & non-res)",
+              "$9.97",
+              "Required for Lake Erie, Presque Isle Bay & tributaries"
+            ],
+            [
+              "Combination Trout / Lake Erie Permit",
+              "Age 16+ (res & non-res)",
+              "$20.97",
+              "Saves $3.97 compared with buying both permits separately ($24.94)"
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "PFBC 2026 Fishing License Pricing",
+              "url": "https://www.pa.gov/agencies/fishandboat/fishing/buy-fishing-license-permit"
+            }
+          ]
+        },
+        {
+          "title": "Pennsylvania Trout, Lake Erie and blackout-date rules",
+          "intro": "Pay close attention to the March 15–April 30 blackout on 1-day licences and the Steelhead Alley Combo permit saving.",
+          "columns": [
+            "Rule",
+            "Details",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "1-Day blackout (March 15–April 30)",
+              "1-Day Resident ($14.47) and 1-Day Tourist ($31.97) cannot be used March 15–April 30",
+              "Spring opening-day visitors must buy a 3-day, 7-day or annual licence"
+            ],
+            [
+              "1-Day Tourist permit bundle",
+              "1-Day Tourist ($31.97) includes Trout & Lake Erie permits outside March 15–April 30",
+              "Saves $20.97 on a single fall Steelhead Alley day trip vs 3-day + Combo ($52.94)"
+            ],
+            [
+              "Steelhead Alley (Lake Erie tributaries)",
+              "Requires base licence + Combination Trout/Lake Erie Permit ($20.97) for steelhead/trout",
+              "Combo saves $3.97 over separate Trout ($14.97) + Lake Erie ($9.97) permits"
+            ],
+            [
+              "Display rule",
+              "No physical display badge required",
+              "Carry a printed copy or digital copy on your phone for officer inspection"
+            ],
+            [
+              "Fish-for-Free Days",
+              "Two statewide days per year (2026: May 24 & July 4); residents & visitors",
+              "Base licence, Trout Permit and Lake Erie Permit all waived"
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "PFBC 2026 Fishing License Pricing",
+              "url": "https://www.pa.gov/agencies/fishandboat/fishing/buy-fishing-license-permit"
+            },
+            {
+              "title": "PFBC Regulations",
+              "url": "https://www.pa.gov/agencies/fishandboat/fishing/regulations"
+            }
+          ]
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "1 day on Lake Erie tribs (May 1–Mar 14)",
+            "permit": "1-Day Tourist ($31.97): Includes Trout & Lake Erie permits (saves $20.97 over 3-day + Combo).",
+            "authority": "PFBC 2026 Fishing License Pricing",
+            "source": "https://www.pa.gov/agencies/fishandboat/fishing/buy-fishing-license-permit",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "2–3 days warmwater (no trout/Erie)",
+            "permit": "3-Day Tourist ($31.97): Same price as 1-day Tourist and valid year-round.",
+            "authority": "PFBC 2026 Fishing License Pricing",
+            "source": "https://www.pa.gov/agencies/fishandboat/fishing/buy-fishing-license-permit",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "2–3 days trout (incl. Mar 15–Apr 30)",
+            "permit": "3-Day Tourist + Trout Permit ($46.94): 1-day Tourist is blocked during spring trout season.",
+            "authority": "PFBC 2026 Fishing License Pricing",
+            "source": "https://www.pa.gov/agencies/fishandboat/fishing/buy-fishing-license-permit",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "4–7 days warmwater",
+            "permit": "7-Day Tourist ($39.47): Saves $24.47 over two 3-day Tourist licences ($63.94).",
+            "authority": "PFBC 2026 Fishing License Pricing",
+            "source": "https://www.pa.gov/agencies/fishandboat/fishing/buy-fishing-license-permit",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "2+ weekend trips in a year",
+            "permit": "Non-resident Annual ($60.97): Beats two 3-day passes ($63.94) and runs up to 13 months (Dec 1–Dec 31).",
+            "authority": "PFBC 2026 Fishing License Pricing",
+            "source": "https://www.pa.gov/agencies/fishandboat/fishing/buy-fishing-license-permit",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Buy online at huntfish.pa.gov and save the digital PDF on your phone — Pennsylvania no longer requires wearing a paper badge on your hat or vest.",
+          "If fishing a single day for trout or Lake Erie steelhead between May 1 and March 14, choose the $31.97 1-Day Tourist because it bundles both Trout and Lake Erie permits.",
+          "Between March 15 and April 30, 1-day licences are unavailable — buy a 3-day ($31.97), 7-day ($39.47) or annual licence plus the $14.97 Trout Permit.",
+          "For multi-day Erie steelhead trips, buy the $20.97 Combination Trout/Lake Erie Permit instead of paying $24.94 separately.",
+          "Register kids under 16 for the free Mentored Youth Permit ($0.00) if fishing Mentored Youth Trout Day.",
+          "See our Steelhead Alley guide for Erie tributary rules and seasons."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Pennsylvania fishing license for residents and non-residents?",
+          "a": "PFBC 2026 prices (including the $1.00 agent and $0.97 transaction fees) are $27.97 for a resident annual licence ($14.47 senior 65+), $60.97 for a non-resident annual licence, $31.97 for a 1-day or 3-day Tourist licence and $39.47 for a 7-day Tourist licence."
+        },
+        {
+          "q": "Why do the 1-Day Tourist and 3-Day Tourist licenses both cost $31.97?",
+          "a": "The 1-Day Tourist licence ($31.97) includes both the Trout Permit and Lake Erie Permit, making it a bargain for a single trout or steelhead day, but it is not valid March 15–April 30. The 3-Day Tourist ($31.97) is valid year-round but does not include Trout or Lake Erie permits."
+        },
+        {
+          "q": "When does a Pennsylvania annual fishing license expire?",
+          "a": "Annual Pennsylvania fishing licences go on sale December 1 and remain valid through December 31 of the following year (up to 13 months)."
+        },
+        {
+          "q": "At what age do you need a fishing license in Pennsylvania?",
+          "a": "Anglers age 16 and older need a Pennsylvania fishing licence. Youth under 16 fish free (an optional $2.97 Voluntary Youth licence or free Mentored Youth Permit is also available)."
+        },
+        {
+          "q": "Do I need both a Trout Permit and a Lake Erie Permit for Erie steelhead?",
+          "a": "Yes. Fishing Lake Erie tributaries for steelhead/trout requires both permits (age 16+). The $20.97 Combination Trout/Lake Erie Permit covers both and saves $3.97 compared with buying them separately ($14.97 + $9.97)."
+        },
+        {
+          "q": "Do I still have to display my Pennsylvania fishing license on my clothing?",
+          "a": "No. PFBC does not require anglers to display licences, as long as you can show a printed copy or digital copy on your phone when requested by an officer."
+        },
+        {
+          "q": "Can out-of-state visitors fish on Pennsylvania Fish-for-Free Days?",
+          "a": "Yes. Both residents and non-residents may fish without a fishing licence, Trout Permit or Lake Erie Permit on Pennsylvania's two annual Fish-for-Free Days (all size, creel and season rules still apply)."
+        },
+        {
+          "q": "Can out-of-state college students get resident rates in Pennsylvania?",
+          "a": "Yes. PFBC offers a Non-Resident PA Student Annual licence for $27.97, matching the resident annual rate."
+        }
+      ]
     },
     {
       "id": "us-rhode-island",
@@ -19607,7 +20992,7 @@
         "url": "https://wdfw.wa.gov/licenses/fishing/types-fees"
       },
       "buyUrl": "https://fishhunt.dfw.wa.gov/#/login",
-      "summary": "Anglers aged 16 or older need the correct fishing licence. Children can still need catch record cards and species endorsements.",
+      "summary": "Anglers age 16 and older need a Washington fishing licence for freshwater, saltwater or shellfish; youth 15 and under fish free (Catch Record Cards still required for salmon, steelhead, sturgeon, halibut and Puget Sound crab). Following the July 1, 2025 WDFW fee update, resident annual licences cost $39.95 freshwater, $40.71 saltwater or $74.37 combination, while non-residents pay $115.85 freshwater, $81.70 saltwater, $170.00 combination or $27.05–$48.30 for 1–3 day combinations.",
       "whoNeedsOne": [
         "Anglers aged 16 or older.",
         "Anglers of all ages who need a catch record card for their target species."
@@ -19627,6 +21012,15 @@
           "tripDays": 1
         },
         {
+          "name": "Non-resident 2-day combination",
+          "who": "non-resident",
+          "duration": "2 consecutive days",
+          "price": 39.19,
+          "currency": "USD",
+          "water": "both",
+          "tripDays": 2
+        },
+        {
           "name": "Non-resident 3-day combination",
           "who": "non-resident",
           "duration": "3 consecutive days",
@@ -19638,7 +21032,7 @@
         {
           "name": "Non-resident annual freshwater",
           "who": "non-resident",
-          "duration": "Annual",
+          "duration": "April 1 through March 31",
           "price": 115.85,
           "currency": "USD",
           "water": "freshwater",
@@ -19648,7 +21042,7 @@
         {
           "name": "Non-resident annual saltwater",
           "who": "non-resident",
-          "duration": "Annual",
+          "duration": "April 1 through March 31",
           "price": 81.7,
           "currency": "USD",
           "water": "saltwater"
@@ -19656,7 +21050,7 @@
         {
           "name": "Non-resident annual combination",
           "who": "non-resident",
-          "duration": "Annual",
+          "duration": "April 1 through March 31",
           "price": 170,
           "currency": "USD",
           "water": "both",
@@ -19665,21 +21059,27 @@
       ],
       "extras": [
         {
-          "name": "Fish catch record card",
-          "when": "Required for covered species such as salmon, steelhead and sturgeon; separate halibut charges can apply.",
+          "name": "Fish Catch Record Card",
+          "when": "Required for all ages (including youth 15 and under) for salmon, steelhead, sturgeon, halibut ($7.59 card) and Puget Sound Dungeness crab.",
           "price": 0,
           "currency": "USD"
         },
         {
-          "name": "Columbia River salmon and steelhead endorsement",
-          "when": "Required from age 15 for salmon or steelhead in the Columbia and its tributaries; youth rates differ.",
-          "price": null,
+          "name": "Columbia River Salmon & Steelhead Endorsement",
+          "when": "Required age 15+ to fish for salmon or steelhead in the Columbia River and tributaries ($8.75 adult; $7.10 senior 70+ and youth 15).",
+          "price": 8.75,
           "currency": "USD"
         },
         {
-          "name": "Puget Sound crab endorsement",
-          "when": "Required for Puget Sound Dungeness crab.",
-          "price": null,
+          "name": "Puget Sound Crab Endorsement",
+          "when": "Required for Puget Sound Dungeness crab ($11.89 with annual licence; $5.05 with temporary licence).",
+          "price": 11.89,
+          "currency": "USD"
+        },
+        {
+          "name": "Two-Pole Endorsement",
+          "when": "Allows a second rod on designated waters ($20.23 adult; $8.09 resident senior 70+).",
+          "price": 20.23,
           "currency": "USD"
         }
       ],
@@ -19692,21 +21092,21 @@
       "howToBuy": "Use MyWDFW or Fish Washington mobile licensing, online sales, licence dealers, or 360-902-2464.",
       "sources": [
         {
-          "title": "2026 licence types and fees",
+          "title": "WDFW — Fishing license types and fees",
           "url": "https://wdfw.wa.gov/licenses/fishing/types-fees"
         },
         {
-          "title": "Fishing and shellfishing licences",
+          "title": "WDFW — Fishing licenses overview",
           "url": "https://wdfw.wa.gov/licenses/fishing"
         },
         {
-          "title": "Endorsements",
-          "url": "https://wdfw.wa.gov/licenses/fishing/endorsements"
+          "title": "WDFW — Free Fishing Weekend",
+          "url": "https://wdfw.wa.gov/fishing/free"
         }
       ],
-      "checked": "2026-11-26",
+      "checked": "2026-12-06",
       "checkOfficial": "Confirm catch-record returns, endorsement fees for your age and term, emergency closures, and guide coverage. Use the authority page to confirm the current online purchase link.",
-      "contentModified": "2026-11-19",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "The first weekend after the first Monday in June each year",
@@ -19716,7 +21116,243 @@
         "notes": "Licence still required for salmon, steelhead, sturgeon, halibut and all shellfish. Size limits, bag limits and closures apply.",
         "source": "https://wdfw.wa.gov/fishing/free",
         "checked": "2026-11-22"
-      }
+      },
+      "title": "Washington Fishing License Cost: 2026 WDFW Fees & Rules",
+      "description": "Washington fishing license fees from WDFW: resident annual $39.95 freshwater / $74.37 combo, visitor $115.85 / $170 or $27.05–$48.30 short-term, plus endorsements.",
+      "feeTables": [
+        {
+          "title": "Washington fishing license fees (WDFW)",
+          "intro": "Prices from Washington Department of Fish and Wildlife (WDFW) following the July 1, 2025 legislative update. Listed fees include all applicable transaction fees. Annual licences run April 1 through March 31.",
+          "columns": [
+            "Licence",
+            "Who qualifies",
+            "Price",
+            "Valid period"
+          ],
+          "rows": [
+            [
+              "Resident Annual Freshwater",
+              "WA residents age 16–69 (includes Vehicle Access Pass)",
+              "$39.95",
+              "April 1–March 31"
+            ],
+            [
+              "Resident Annual Saltwater",
+              "WA residents age 16–69 (includes Vehicle Access Pass)",
+              "$40.71",
+              "April 1–March 31"
+            ],
+            [
+              "Resident Annual Combination",
+              "WA residents age 16–69 (fresh, salt, shellfish + Vehicle Access Pass)",
+              "$74.37",
+              "April 1–March 31"
+            ],
+            [
+              "Resident Fish Washington Package",
+              "WA residents age 16–69 (combo + Columbia, Crab, Two-Pole)",
+              "$101.88",
+              "April 1–March 31"
+            ],
+            [
+              "Resident Senior Freshwater / Saltwater / Combo",
+              "WA residents age 70+",
+              "$9.59 / $10.35 / $28.83",
+              "April 1–March 31"
+            ],
+            [
+              "Resident 1-Day / 2-Day / 3-Day Combination",
+              "WA residents age 16+",
+              "$14.90 / $20.98 / $25.53",
+              "1, 2 or 3 consecutive days"
+            ],
+            [
+              "Non-resident Annual Freshwater",
+              "Visitors age 16+ (includes Vehicle Access Pass)",
+              "$115.85",
+              "April 1–March 31"
+            ],
+            [
+              "Non-resident Annual Saltwater",
+              "Visitors age 16+ (includes Vehicle Access Pass)",
+              "$81.70",
+              "April 1–March 31"
+            ],
+            [
+              "Non-resident Annual Combination",
+              "Visitors age 16+ (fresh, salt, shellfish + Vehicle Access Pass)",
+              "$170.00",
+              "April 1–March 31"
+            ],
+            [
+              "Non-resident 1-Day / 2-Day / 3-Day Combination",
+              "Visitors age 16+ (fresh, salt and shellfish)",
+              "$27.05 / $39.19 / $48.30",
+              "1, 2 or 3 consecutive days"
+            ],
+            [
+              "Shellfish / Seaweed Annual",
+              "Age 16+ (not needed with Combination)",
+              "$21.58 res / $47.39 non-res",
+              "April 1–March 31"
+            ],
+            [
+              "Razor Clam Annual / 3-Day",
+              "Age 16+ (not needed with Shellfish or Combo)",
+              "$17.44–$28.07 / $11.79",
+              "Annual or 3 consecutive days"
+            ]
+          ],
+          "note": "Annual Combination, Freshwater, Saltwater and Fish Washington licences include a WDFW Vehicle Access Pass for WDFW-managed lands; state parks still require a Discover Pass ($51.50 annual / $11.50 one-day).",
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "WDFW Fishing License Types and Fees",
+              "url": "https://wdfw.wa.gov/licenses/fishing/types-fees"
+            }
+          ]
+        },
+        {
+          "title": "Washington endorsements, Catch Record Cards and free weekend",
+          "intro": "Short-term and annual licences both require endorsements where applicable, and Catch Record Cards apply to youth under 16 too.",
+          "columns": [
+            "Item or rule",
+            "Cost",
+            "Who needs it and key rule"
+          ],
+          "rows": [
+            [
+              "Columbia River Salmon & Steelhead Endorsement",
+              "$8.75 ($7.10 senior 70+ / youth 15)",
+              "Required age 15+ to fish for salmon or steelhead in the Columbia River and its tributaries"
+            ],
+            [
+              "Puget Sound Dungeness Crab Endorsement",
+              "$11.89 annual / $5.05 temporary",
+              "Required to crab for Dungeness crab in Puget Sound; paired with a Shellfish or Combination licence"
+            ],
+            [
+              "Two-Pole Endorsement",
+              "$20.23 ($8.09 resident senior 70+)",
+              "Allows fishing with two poles in WDFW-designated waters"
+            ],
+            [
+              "Catch Record Card (Standard / + Halibut)",
+              "Free / $7.59 with Halibut",
+              "Required for all ages (including youth 15 and under) for salmon, steelhead, sturgeon, halibut and Puget Sound crab"
+            ],
+            [
+              "Aquatic Invasive Species Prevention Permit",
+              "$24.00",
+              "Required for out-of-state registered boats and seaplanes before launching in Washington"
+            ],
+            [
+              "Free Fishing Weekend (June 12–13, 2027)",
+              "Free (licence waived)",
+              "First weekend after the first Monday in June; excludes salmon, steelhead, sturgeon, halibut and all shellfish"
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "WDFW Fishing License Types and Fees",
+              "url": "https://wdfw.wa.gov/licenses/fishing/types-fees"
+            },
+            {
+              "title": "WDFW Free Fishing Weekend",
+              "url": "https://wdfw.wa.gov/fishing/free"
+            }
+          ]
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "1 day (any water)",
+            "permit": "Non-resident 1-Day Combination ($27.05): Covers freshwater, saltwater and shellfish for one day.",
+            "authority": "WDFW Fishing License Types and Fees",
+            "source": "https://wdfw.wa.gov/licenses/fishing/types-fees",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "2 consecutive days",
+            "permit": "Non-resident 2-Day Combination ($39.19): Saves $14.91 compared with two 1-day passes ($54.10).",
+            "authority": "WDFW Fishing License Types and Fees",
+            "source": "https://wdfw.wa.gov/licenses/fishing/types-fees",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "3 consecutive days",
+            "permit": "Non-resident 3-Day Combination ($48.30): Saves $17.94 over 2-day + 1-day ($66.24).",
+            "authority": "WDFW Fishing License Types and Fees",
+            "source": "https://wdfw.wa.gov/licenses/fishing/types-fees",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "6+ saltwater days in one licence year",
+            "permit": "Non-resident Annual Saltwater ($81.70): Beats two 3-day Combos ($96.60) and includes a Vehicle Access Pass.",
+            "authority": "WDFW Fishing License Types and Fees",
+            "source": "https://wdfw.wa.gov/licenses/fishing/types-fees",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "8+ freshwater days in one licence year",
+            "permit": "Non-resident Annual Freshwater ($115.85): Beats three 3-day Combos ($144.90) through March 31.",
+            "authority": "WDFW Fishing License Types and Fees",
+            "source": "https://wdfw.wa.gov/licenses/fishing/types-fees",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "4+ mixed trips in one licence year",
+            "permit": "Non-resident Annual Combination ($170.00): Beats four 3-day Combos ($193.20) across fresh, salt and shellfish.",
+            "authority": "WDFW Fishing License Types and Fees",
+            "source": "https://wdfw.wa.gov/licenses/fishing/types-fees",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Buy online at fishhunt.dfw.wa.gov or through the WDFW mobile licensing app (new for 2026) before reaching remote rivers.",
+          "Add the Columbia River Salmon & Steelhead Endorsement ($8.75, or $7.10 for age 15 / resident senior 70+) for Buoy 10 or any Columbia tributary.",
+          "Request a free Catch Record Card (or $7.59 Halibut card) for every angler — including kids 15 and under — targeting salmon, steelhead, sturgeon or crab.",
+          "Check whether your launch site is WDFW land (covered by the Vehicle Access Pass on annual licences) or a Washington State Park (requires Discover Pass).",
+          "Out-of-state motorboats need the $24 Aquatic Invasive Species Prevention Permit before launching.",
+          "Check WDFW emergency rule updates before fishing salmon or steelhead rivers."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Washington fishing license for residents and non-residents?",
+          "a": "WDFW resident annual licences (ages 16–69) cost $39.95 for freshwater, $40.71 for saltwater or $74.37 for a Combination licence. Non-resident annual licences cost $115.85 for freshwater, $81.70 for saltwater or $170.00 for a Combination licence, and short-term Combination passes cost $27.05 (1 day), $39.19 (2 days) or $48.30 (3 days). All listed WDFW prices include transaction fees."
+        },
+        {
+          "q": "At what age do you need a Washington fishing license?",
+          "a": "Anglers age 16 and older need a fishing licence. Youth age 15 and younger fish free without a base licence, but they still need a Catch Record Card for salmon, steelhead, sturgeon, halibut and Puget Sound Dungeness crab, and youth age 15 need the $7.10 Columbia River endorsement when fishing for Columbia salmon or steelhead."
+        },
+        {
+          "q": "When does a Washington annual fishing license expire?",
+          "a": "Washington annual fishing licences run on a fixed licence year from April 1 through March 31 of the following year, regardless of the purchase date."
+        },
+        {
+          "q": "Does a Washington fishing license include a Discover Pass?",
+          "a": "No. Annual Freshwater, Saltwater, Combination and Fish Washington licences include a WDFW Vehicle Access Pass for WDFW-managed lands, not a Discover Pass. Washington State Parks and DNR lands require a Discover Pass ($51.50 annual or $11.50 one-day)."
+        },
+        {
+          "q": "Do visitors need the Columbia River endorsement on a 1-day or 3-day license?",
+          "a": "Yes. WDFW short-term 1–3 day Combination licences require the same endorsements as annual licences, including the $8.75 Columbia River Salmon & Steelhead Endorsement for Columbia Basin salmon or steelhead."
+        },
+        {
+          "q": "What is excluded from Washington Free Fishing Weekend?",
+          "a": "Washington Free Fishing Weekend (June 12–13, 2027) waives the general fishing licence and Discover Pass on state lands, but licences and Catch Record Cards are still required for salmon, steelhead, sturgeon, halibut and all shellfish."
+        },
+        {
+          "q": "Is there a Washington senior fishing license discount?",
+          "a": "Yes. Washington residents age 70 and older pay reduced WDFW rates: $9.59 annual freshwater, $10.35 annual saltwater, $28.83 annual Combination, $49.85 Fish Washington, $7.10 Columbia River endorsement and $8.09 Two-Pole endorsement."
+        },
+        {
+          "q": "Do I need a separate license for Puget Sound crabbing?",
+          "a": "Yes. You need either a Shellfish/Seaweed licence or a Combination licence plus a Puget Sound Crab Endorsement ($11.89 with an annual licence or $5.05 with a temporary licence) and a Catch Record Card."
+        }
+      ]
     },
     {
       "id": "us-west-virginia",
@@ -20106,7 +21742,7 @@
         "url": "https://dnr.wisconsin.gov/topic/Fishing/outreach/FishingLicenses"
       },
       "buyUrl": "https://gowild.wi.gov/",
-      "summary": "Most anglers aged 16 or older need a fishing licence. A normal one-day licence still needs a trout or salmon stamp for those species.",
+      "summary": "Anglers age 16 and older need a Wisconsin fishing licence; youth 15 and under and anglers born before 1927 fish free. Wisconsin DNR annual licences run April 1 through March 31 and cost $20 for residents ($5 first-time buyer, $7 junior 16–17 or senior 65+, $31 spousal) and $55 for non-residents ($28.75 first-time buyer, $70 family, $15 1-day, $29 4-day, $33 15-day), plus $10 stamps for inland trout or Great Lakes salmon/trout.",
       "whoNeedsOne": [
         "Residents and visitors aged 16 or older, unless exempt."
       ],
@@ -20127,7 +21763,7 @@
         {
           "name": "Non-resident 4-day",
           "who": "non-resident",
-          "duration": "4 days",
+          "duration": "4 consecutive days",
           "price": 29,
           "currency": "USD",
           "water": "freshwater",
@@ -20136,7 +21772,7 @@
         {
           "name": "Non-resident 15-day",
           "who": "non-resident",
-          "duration": "15 days",
+          "duration": "15 consecutive days",
           "price": 33,
           "currency": "USD",
           "water": "freshwater",
@@ -20145,7 +21781,7 @@
         {
           "name": "Non-resident annual",
           "who": "non-resident",
-          "duration": "Annual",
+          "duration": "April 1 through March 31",
           "price": 55,
           "currency": "USD",
           "water": "freshwater",
@@ -20153,9 +21789,9 @@
           "tripDays": 365
         },
         {
-          "name": "Great Lakes 2-day, with salmon/trout stamp",
+          "name": "Great Lakes 2-day (includes salmon/trout stamp)",
           "who": "any",
-          "duration": "2 days",
+          "duration": "2 consecutive days",
           "price": 14,
           "currency": "USD",
           "water": "freshwater"
@@ -20184,25 +21820,21 @@
       "howToBuy": "Use Go Wild online or a DNR licence vendor.",
       "sources": [
         {
-          "title": "Fishing licences",
+          "title": "Wisconsin DNR — Fishing Licenses and Fees",
           "url": "https://dnr.wisconsin.gov/topic/Fishing/outreach/FishingLicenses"
         },
         {
-          "title": "Non-resident licence prices",
-          "url": "https://dnr.wisconsin.gov/GoWild/nonresident.html"
+          "title": "Wisconsin DNR — Free Fishing Weekends",
+          "url": "https://dnr.wisconsin.gov/topic/Fishing/anglereducation/freeFishingWeekend"
         },
         {
-          "title": "One-day licence rules",
-          "url": "https://dnr.wisconsin.gov/topic/Fishing/outreach/onedaylicense"
-        },
-        {
-          "title": "Go Wild purchase guidance",
-          "url": "https://dnr.wisconsin.gov/sites/default/files/topic/GoWild/tutorials/SpousalAndFamilyFishingLicenses.pdf"
+          "title": "Wisconsin DNR — GoWild Licensing Portal",
+          "url": "https://gowild.wi.gov/"
         }
       ],
-      "checked": "2026-11-26",
+      "checked": "2026-12-06",
       "checkOfficial": "Confirm whether a guided trip covers the client's licence.",
-      "contentModified": "2026-11-15",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "",
@@ -20212,7 +21844,237 @@
         "notes": "No licence, trout stamp or salmon stamp needed. Some trout waters are closed. Bag limits, size limits and species rules apply.",
         "source": "https://dnr.wisconsin.gov/topic/Fishing/anglereducation/freefishingweekend.html",
         "checked": "2026-11-22"
-      }
+      },
+      "title": "Wisconsin Fishing License Cost: 2026 DNR Fees & Stamps",
+      "description": "Wisconsin fishing license fees from WI DNR: resident $20 ($5 first-time), visitor $55 annual ($28.75 first-time), $29 4-day, $33 15-day, $10 trout/salmon stamps.",
+      "feeTables": [
+        {
+          "title": "Wisconsin fishing license fees (WI DNR)",
+          "intro": "Official fees from Wisconsin Department of Natural Resources. Annual licences run April 1 through March 31 of the following year.",
+          "columns": [
+            "Licence",
+            "Who qualifies",
+            "Resident",
+            "Non-resident"
+          ],
+          "rows": [
+            [
+              "Annual Individual Fishing",
+              "Age 18–64 resident / age 16+ non-resident",
+              "$20.00",
+              "$55.00"
+            ],
+            [
+              "First-Time Buyer Annual",
+              "First WI fishing licence (or none in past 10 years)",
+              "$5.00",
+              "$28.75"
+            ],
+            [
+              "Annual Spousal / Family",
+              "WI married couple ($31) / Non-res family incl. kids 16–17 ($70)",
+              "$31.00",
+              "$70.00"
+            ],
+            [
+              "Junior (16–17) / Senior (65+)",
+              "Wisconsin residents only",
+              "$7.00",
+              "Standard non-res rate"
+            ],
+            [
+              "1-Day Fishing (upgradeable)",
+              "Age 16+ (upgrade to annual for $12.75 res / $40.75 non-res)",
+              "$8.00",
+              "$15.00"
+            ],
+            [
+              "4-Day Fishing",
+              "Non-residents age 16+",
+              "Not offered",
+              "$29.00"
+            ],
+            [
+              "15-Day Individual / 15-Day Family",
+              "Non-residents (Family includes children 16–17)",
+              "Not offered",
+              "$33.00 / $45.00"
+            ],
+            [
+              "2-Day Great Lakes Fishing",
+              "Includes Great Lakes Salmon/Trout Stamp",
+              "$14.00",
+              "$14.00"
+            ],
+            [
+              "2-Day Inland Lake Trout",
+              "Includes Inland Trout Stamp (residents only)",
+              "$14.00",
+              "Not offered"
+            ],
+            [
+              "Inland Trout Stamp",
+              "Required for inland trout unless exempt",
+              "$10.00",
+              "$10.00"
+            ],
+            [
+              "Great Lakes Salmon/Trout Stamp",
+              "Required for Lake Michigan / Superior trout & salmon",
+              "$10.00",
+              "$10.00"
+            ],
+            [
+              "Hook & Line Sturgeon Tag (Inland / WI-MI)",
+              "Sturgeon harvest tag (Lake Winnebago spearing $20/$65)",
+              "$20.00",
+              "$50.00"
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "Wisconsin DNR Fishing Licenses",
+              "url": "https://dnr.wisconsin.gov/topic/Fishing/outreach/FishingLicenses"
+            }
+          ]
+        },
+        {
+          "title": "Wisconsin stamps, upgrades and Free Fishing Weekends",
+          "intro": "Wisconsin offers generous first-time discounts, 1-day upgrade credits and two statewide free weekends every year.",
+          "columns": [
+            "Rule or benefit",
+            "Details",
+            "Cost / saving"
+          ],
+          "rows": [
+            [
+              "First-Time Buyer discount",
+              "For first-time buyers or anglers who have not held a WI licence in 10 years",
+              "$5 res / $28.75 non-res annual"
+            ],
+            [
+              "1-Day upgrade credit",
+              "Upgrade a 1-day licence to an annual licence during the same licence year",
+              "Pay $12.75 res or $40.75 non-res difference"
+            ],
+            [
+              "2-Day Great Lakes bundle",
+              "Covers Lake Michigan, Lake Superior & tributaries up to first dam, stamp included",
+              "$14.00 for both residents and visitors"
+            ],
+            [
+              "Youth & legacy exemption",
+              "Youth age 15 and under and anglers born before 1927 fish free",
+              "$0"
+            ],
+            [
+              "2027 Free Fishing Weekends",
+              "January 16–17, 2027 (ice) and June 5–6, 2027 (summer); residents & visitors",
+              "$0 (trout & salmon stamps waived too)"
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "Wisconsin DNR Fishing Licenses",
+              "url": "https://dnr.wisconsin.gov/topic/Fishing/outreach/FishingLicenses"
+            },
+            {
+              "title": "Wisconsin DNR Free Fishing Weekends",
+              "url": "https://dnr.wisconsin.gov/topic/Fishing/anglereducation/freeFishingWeekend"
+            }
+          ]
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "1 day inland",
+            "permit": "Non-resident 1-Day ($15.00): Upgradeable to annual later for $40.75.",
+            "authority": "Wisconsin DNR Fishing Licenses",
+            "source": "https://dnr.wisconsin.gov/topic/Fishing/outreach/FishingLicenses",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "2 days on Lake Michigan or Superior",
+            "permit": "2-Day Great Lakes Fishing ($14.00): Includes the $10 Great Lakes Stamp (beats 1-day + stamp at $25).",
+            "authority": "Wisconsin DNR Fishing Licenses",
+            "source": "https://dnr.wisconsin.gov/topic/Fishing/outreach/FishingLicenses",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "2 to 4 days inland (repeat visitor)",
+            "permit": "Non-resident 4-Day ($29.00): Beats two 1-day licences ($30).",
+            "authority": "Wisconsin DNR Fishing Licenses",
+            "source": "https://dnr.wisconsin.gov/topic/Fishing/outreach/FishingLicenses",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "First WI trip in 10+ years (2+ days)",
+            "permit": "Non-resident First-Time Buyer Annual ($28.75): Cheaper than a 4-day ($29) and lasts all year through March 31.",
+            "authority": "Wisconsin DNR Fishing Licenses",
+            "source": "https://dnr.wisconsin.gov/topic/Fishing/outreach/FishingLicenses",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "5 to 15 days inland (repeat visitor)",
+            "permit": "Non-resident 15-Day ($33.00): Costs only $4 more than a 4-day licence ($29).",
+            "authority": "Wisconsin DNR Fishing Licenses",
+            "source": "https://dnr.wisconsin.gov/topic/Fishing/outreach/FishingLicenses",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Family of 2+ adults & teens 16–17 (up to 15 days)",
+            "permit": "Non-resident 15-Day Family ($45.00): Saves $21+ compared with two individual 15-day licences ($66).",
+            "authority": "Wisconsin DNR Fishing Licenses",
+            "source": "https://dnr.wisconsin.gov/topic/Fishing/outreach/FishingLicenses",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Check if you qualify for the First-Time Buyer Annual ($5 resident / $28.75 non-resident) on gowild.wi.gov before paying $29 for a 4-day pass.",
+          "Buy the $14 2-Day Great Lakes licence for short Lake Michigan or Lake Superior trips — the $10 Great Lakes Salmon/Trout Stamp is already built in.",
+          "Remember that Wisconsin's licence year ends March 31, so spring trips starting April 1 need a new annual licence.",
+          "Add the $10 Inland Trout Stamp if fishing Driftless Area or other inland trout streams.",
+          "Check Lake Winnebago sturgeon spearing deadlines (October 31 purchase deadline; August 1 upriver application deadline) if planning winter spearing.",
+          "Have a valid driver's licence or Social Security Number ready when buying on GoWild."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Wisconsin fishing license for non-residents?",
+          "a": "WI DNR non-resident licences cost $15 (1-day), $29 (4-day), $33 (15-day), $45 (15-day family), $55 (annual individual) or $70 (annual family, including children ages 16–17). Qualifying first-time non-resident buyers pay $28.75 for an annual licence."
+        },
+        {
+          "q": "Who qualifies for the Wisconsin First-Time Buyer fishing license?",
+          "a": "Residents ($5) and non-residents ($28.75) who are buying a Wisconsin fishing licence for the first time — or who have not held one in the past 10 years — qualify for the discounted annual licence."
+        },
+        {
+          "q": "When does a Wisconsin annual fishing license expire?",
+          "a": "Wisconsin annual fishing licences run from April 1 through March 31 of the following year."
+        },
+        {
+          "q": "At what age do you need a fishing license in Wisconsin?",
+          "a": "Anglers age 16 and older need a Wisconsin fishing licence. Kids 15 and under and anglers born before 1927 fish free."
+        },
+        {
+          "q": "Do I need a stamp for trout or salmon in Wisconsin?",
+          "a": "Yes. You need the $10 Inland Trout Stamp for inland trout waters and the $10 Great Lakes Salmon/Trout Stamp for Lake Michigan and Lake Superior trout or salmon, unless covered by the $14 2-Day Great Lakes licence or fishing on a Free Fishing Weekend."
+        },
+        {
+          "q": "Can visitors fish on Wisconsin Free Fishing Weekends?",
+          "a": "Yes. Both residents and non-residents can fish without a licence, trout stamp or salmon stamp on January 16–17, 2027 and June 5–6, 2027 (third full weekend in January and first full weekend in June)."
+        },
+        {
+          "q": "What does a Wisconsin non-resident Family fishing license cover?",
+          "a": "It covers a married couple (or parent) plus their children ages 16 and 17 for $70 annual or $45 for 15 days. WI DNR notes that grandchildren ages 16 and 17 are not included."
+        },
+        {
+          "q": "Can I upgrade a Wisconsin 1-day license to an annual license?",
+          "a": "Yes. A 1-day licence ($8 resident / $15 non-resident) can be upgraded to an annual licence in the same season by paying $12.75 (resident) or $40.75 (non-resident)."
+        }
+      ]
     },
     {
       "id": "us-wyoming",

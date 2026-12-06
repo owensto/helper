@@ -12,7 +12,12 @@ tourismchilliwack.com saltwatersportsman.com chesapeakebaysportfishing.com humdi
 warriorcabo.com calgarysflyshop.com gulfshores.com gohawaii.com visitfloridakeys.com visitflorida.com media.visitfloridakeys.com fishandhuntmaryland.com seazetheday.gr sweetwatertravel.com travelbelize.org bahamas.com oregon-inlet.com
 setflyfishing.com visitwales.com sportquestholidays.com bluesafariflyfishing.com himalayanriverfun.com balkan-fly-fishing.com troutandking.com plummerslodges.com
 fareastflyfishing.com visitsmaland.se fishingbooker.com yfspecialist.com visitcostarica.com amazonxtremefishing.com rewaecolodge.com costarica.org papatura.com
-zambiatourism.com southafrica.net visitfinland.com mauioceancenter.com ccasouthcarolina.com southcarolinalowcountry.com""".split())
+zambiatourism.com southafrica.net visitfinland.com mauioceancenter.com ccasouthcarolina.com southcarolinalowcountry.com
+barefootfishingsafaris.com.au visitnorway.com orvis.com howtoflyfish.orvis.com news.orvis.com takemefishing.org sportsmanslodges.com
+in-fisherman.com outdoorlife.com midcurrent.com coastalanglermag.com louisianasportsman.com ms-sportsman.com mississippisportsman.com
+fishingagain.com fishingworld.com northernontario.travel travelmanitoba.com tourismpei.com travelnevada.com michigan.org visitglades.org
+wildfishcostarica.com troutmongolia.com thekautapengroup.com pyramidlakeflyfishing.com grenadala.greatergrenada.com grenadalake.greatergrenada.com
+jeff-forseeflyfishing.squarespace.com americancarpsociety.com""".split())
 
 
 def is_primary(url):
@@ -241,7 +246,7 @@ def install(pages, root, add, trips, data):
         if s['id'] == 'sand-steenbras':
             body = heading('Species / Sand steenbras', 'Sand steenbras (Lithognathus mormyrus)', 'Sand steenbras is Lithognathus mormyrus, also called striped seabream. Look for a silver body with dark bands that fade toward the belly. Reef Life Survey describes these marks and lists the species in several marine regions. Use the scientific name when comparing local names, then check the rules for your chosen water.')
             body += '<div class="wrap"><p class="small">Updated November 17, 2026 · ' + link('https://reeflife.org/species/lithognathus-mormyrus/', 'Reef Life Survey: sand steenbras') + '</p></div>'
-        if s['id'] == 'tarakihi':
+        if s['id'] == 'tarakihi' and not answer:
             body = heading('Species / Tarakihi', 'Tarakihi (Nemadactylus macropterus)', 'Tarakihi is Nemadactylus macropterus, known in Australia as jackass morwong. Look for the dark band behind its head and an unusually long ray in the pectoral fin. It lives around southern Australia and New Zealand. Match those features with the scientific name before you compare local names or plan a trip.')
             body += '<div class="wrap"><p class="small">Updated November 17, 2026 · ' + link('https://fishesofaustralia.net.au/home/species/433', 'Fishes of Australia: jackass morwong identification') + '</p></div>'
         if s['id'] == 'common-dace':
@@ -362,7 +367,7 @@ def install(pages, root, add, trips, data):
             pages[species_url(s['id'])].update(title='Cachama fish (Colossoma macropomum): tambaqui', desc='Cachama is Colossoma macropomum, also called tambaqui, black pacu or gamitana. Check its native river basins, regional names and linked destinations.', modified='2026-11-18')
         if s['id'] == 'largemouth-bass':
             pages[species_url(s['id'])].update(desc='Find largemouth bass from a pier or bank near weeds, lily pads and fallen wood. Use the beginner habitat table, bait advice and official rules.', modified='2026-11-17')
-        if s['id'] == 'tarakihi':
+        if s['id'] == 'tarakihi' and not s.get('searchAnswer'):
             pages[species_url(s['id'])].update(title='Tarakihi (Nemadactylus macropterus): names and ID', desc='Tarakihi is Nemadactylus macropterus, or jackass morwong. Check its dark shoulder band, long pectoral-fin ray, local names and fishing destinations.', modified='2026-11-17')
         if s['id'] == 'common-dace':
             pages[species_url(s['id'])].update(title='Common dace (Leuciscus leuciscus): names and ID', desc='Identify common dace, Leuciscus leuciscus, by its slender silver body, forked tail and small mouth. Check river habitat, local names and destinations.', modified='2026-11-17')

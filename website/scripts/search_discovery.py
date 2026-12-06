@@ -86,6 +86,14 @@ MAX_1206_C4 = {
 }
 ANSWER_PAGES += [path for paths in MAX_1206_C4.values() for path in paths]
 
+# MAX 2026-12-06 cycle 5 (Neon lead).
+MAX_1206_C5 = {
+    'Fishing licences': ['/fishing-licenses/' + j + '/' for j in ('us-washington', 'us-minnesota', 'us-colorado', 'us-north-carolina', 'us-wisconsin', 'us-pennsylvania', 'us-montana', 'us-georgia')],
+    'Fish and local names': ['/species/tarakihi/', '/species/cusk/'],
+    'Waters and trip guides': ['/destinations/florida-keys/', '/environments/saltwater-flats/', '/environments/offshore/', '/environments/estuaries-mangroves/'],
+}
+ANSWER_PAGES += [path for paths in MAX_1206_C5.values() for path in paths]
+
 
 def feeds(dist, pages, root, origin):
     if not origin:
@@ -117,6 +125,8 @@ def feeds(dist, pages, root, origin):
     for topic, paths in MAX_1206_C3.items():
         topics[topic] += paths
     for topic, paths in MAX_1206_C4.items():
+        topics[topic] += paths
+    for topic, paths in MAX_1206_C5.items():
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
     topics['Tide charts'] = ['/tides/'] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)

@@ -215,8 +215,12 @@ add('/species/','Find fishing trips by species | Fishing Atlas','Find researched
 
 # Public seasonal evidence register: no invented universal seasonal heatmap.
 seasonbody=bread('Seasonal evidence')+intro('WHEN TO GO / EVIDENCE REGISTER','Seasonal detail, without false precision.','A runoff program, a winter migration and a summer insect opportunity are different kinds of seasonal evidence. The scope of each reference stays visible.')+'<section class="section library-section"><div class="wrap narrow"><div class="note">Dates below are broad source references—not weather forecasts, guaranteed availability, legal opening dates or catch probabilities. A partial month does not become a full-month promise.</div>'
+from species_glossary import is_primary as _is_primary_source
 for t in TRIPS:
     for win in t.get('seasonWindows',[]):
+        src_obj=SOURCES.get(win['source'])
+        if src_obj and src_obj.get('url') and not _is_primary_source(src_obj['url']):
+            continue
         seasonbody+=f'<section class="season-register-row"><span class="eyebrow">{E(t["country"])}</span><h2><a href="{E(t.get("canonicalPath","/trips/"+t["id"]+"/"),quote=True)}">{E(t["title"])}</a></h2><div class="tag-row">'+''.join(f'<span class="pill">{MONTHS[m-1]}</span>' for m in win['months'])+f'</div><p>{E(win["label"])}</p>{source_link(win["source"])}</section>'
 seasonbody+='<section class="prose-block"><h2>What remains unknown.</h2><p>The remaining trip guides have qualitative seasonal discussion, but this edition does not establish a dependable month range for them. The planner does not translate missing evidence into a confident recommendation.</p><a class="btn" href="/trips/">Explore all trip guides ↗</a></section></div></section>'
 add('/seasons/','Fishing seasons: documented windows and their limits | Fishing Atlas','Inspect source-backed seasonal windows, partial months and historical qualifications before choosing a fishing trip.',seasonbody,'season-register')
