@@ -7,18 +7,22 @@ Also: one Article and one BreadcrumbList per page (dedupe_schema), used by build
 import json, re
 from html import escape as E
 
-CHECKED = '5 Dec 2026'
-MODIFIED = '2026-12-05'
+CHECKED = '6 Dec 2026'
+MODIFIED = '2026-12-06'
 
 # path -> (marker the answer block goes before, marker the detail block goes before; None = end of body)
 PLACES = {
     '/continents/south-america/': ('<section class="section library-section">', '<section class="wrap prose-block" data-related-collections>'),
+    '/north-america/': ('<section class="section library-section">', '</section>'),
     '/north-america/united-states/texas/': ('<section class="section library-section">', '<section class="wrap prose-block" data-related-collections>'),
+    '/north-america/united-states/minnesota/': ('<section class="section library-section">', '<section class="wrap prose-block" data-related-collections>'),
     '/destinations/bozeman/': ('<div class="wrap"><div class="facts">', '<section class="wrap profile-species" id="target-species">'),
     '/destinations/yakutat/': ('<div class="wrap"><div class="facts">', '<section class="wrap profile-species" id="target-species">'),
     '/environments/piers-jetties-bridges/': ('<section class="section article-section">', '<section class="wrap prose-block" data-related-collections>'),
     '/environments/surf-beaches/': ('<section class="section article-section">', '<section class="wrap prose-block" data-related-collections>'),
     '/environments/kayak-fishing/': ('<section class="section article-section">', '<section class="wrap prose-block" data-related-collections>'),
+    '/tides/': ('<div class="wrap tide-body">', '<section class="wrap prose-block recovery-notes" data-recovery-crawl-links>'),
+    '/seasons/': ('<section class="section library-section">', '</section>'),
     '/tools/weather/': ('<section class="tool-guide">', '</section>'),
     '/tools/tides/': ('<section class="tool-guide">', '<h2>Tide questions</h2>'),
 }
@@ -105,7 +109,7 @@ def install(pages, root, asset_tag):
     done = []
     for path, x in records.items():
         page = pages[path]
-        assert not page.get('noindex') and not page.get('redirectTo'), path
+        assert not page.get('redirectTo') and (not page.get('noindex') or page.get('indexAssessment', {}).get('reasons') == ['Production canonical origin is not configured']), path
         body = page['body']
         first, second = PLACES[path]
         for pattern, repl in x.get('regex', []):
@@ -175,7 +179,7 @@ def install(pages, root, asset_tag):
     for key, (name, pattern) in tools.items():
         path = key.split('#')[0]
         page = pages[path]
-        assert not page.get('noindex') and not page.get('redirectTo'), path
+        assert not page.get('redirectTo') and (not page.get('noindex') or page.get('indexAssessment', {}).get('reasons') == ['Production canonical origin is not configured']), path
         m = re.search(pattern, page['body'], re.S | re.I)
         assert m, (path, name)
         script = '' if 'max-tools.js' in page['body'] else asset_tag('max-tools.js')

@@ -379,22 +379,22 @@ def trip_cost(r, n):
     """Lowest adult non-resident licence cost for a trip of n days, from the record's own options.
     Returns (total, label, extra lines) or None."""
     opts = [o for o in r.get('options', []) if o.get('tripDays')]
-    need = lambda kind: [x for x in r.get('extras', []) if kind in (x.get('withCompare') or [])]
-    plus = lambda kind: sum(x['price'] for x in need(kind))
+    need = lambda kind, days=None: [x for x in r.get('extras', []) if kind in (x.get('withCompare') or []) and not (days == 1 and x.get('exemptOneDay'))]
+    plus = lambda kind, days=None: sum(x['price'] for x in need(kind, days))
     cands = []
     for o in opts:
         kind = 'annual' if o['tripDays'] >= 365 else 'short'
         if o['tripDays'] >= n:
-            cands.append((round(o['price'] + plus(kind), 2), o['tripDays'], o['name'], kind))
+            cands.append((round(o['price'] + plus(kind, o['tripDays']), 2), o['tripDays'], o['name'], kind, o['tripDays']))
         if o.get('extraDay') is not None:
-            cands.append((round(o['price'] + (n - 1) * o['extraDay'] + plus('short'), 2), n, f'{n} days at the daily price', 'short'))
+            cands.append((round(o['price'] + (n - 1) * o['extraDay'] + plus('short', n), 2), n, f'{n} days at the daily price', 'short', n))
     if not cands:
         return None
-    total, _, label, kind = min(cands)
-    lines = [f'Includes the required {x["name"]}, {usd(x["price"])}' for x in need(kind)]
+    total, _, label, kind, used_days = min(cands)
+    lines = [f'Includes the required {x["name"]}, {usd(x["price"])}' for x in need(kind, used_days)]
     one = [o for o in opts if o['tripDays'] == 1 and o.get('extraDay') is None]
     if one:
-        alt = round(min(o['price'] for o in one) * n + plus('short'), 2)
+        alt = round(min(o['price'] for o in one) * n + plus('short', 1), 2)
         if alt < total:
             lines.append(f'{n} one-day licences cost {usd(alt)}')
     return total, label, lines

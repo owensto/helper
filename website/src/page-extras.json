@@ -963,24 +963,6 @@
         "url": "https://myfwc.com/license/recreational/saltwater-fishing/shoreline-faqs/"
       }
     ],
-    "replace": [
-      [
-        "Take Me Fishing advises leaving enough line beyond the rod tip when landing a fish from a kayak.",
-        "Federal rules require a wearable, Coast Guard-approved life jacket within reach for each person in a kayak."
-      ],
-      [
-        "https://www.takemefishing.org/how-to-fish/fishing-tips/kayak-fishing-tips/",
-        "https://www.ecfr.gov/current/title-33/part-175/subpart-B"
-      ],
-      [
-        "Take Me Fishing — Kayak Fishing Tips",
-        "US Coast Guard rules — 33 CFR part 175, life jackets"
-      ],
-      [
-        "Kayak tackle organization, positioning and fish landing.",
-        "Life jacket rules for kayaks."
-      ]
-    ],
     "checked": "6 Dec 2026",
     "modified": "2026-12-06"
   },
@@ -1141,24 +1123,6 @@
         "url": "https://www.weather.gov/safety/great-lakes"
       }
     ],
-    "replace": [
-      [
-        "Piers, seawalls and related structures provide cover for bait and fish; tide, time and position affect fishing.",
-        "FWC lists king mackerel, cobia, black drum and sheepshead among the fish you can meet from a Florida pier."
-      ],
-      [
-        "https://www.takemefishing.org/saltwater-fishing/types-of-saltwater-fishing/saltwater-pier-surf-fishing/",
-        "https://myfwc.com/fishing/saltwater/outreach/how-to-fish/"
-      ],
-      [
-        "Take Me Fishing — Saltwater Pier and Surf Fishing",
-        "Florida Fish and Wildlife Conservation Commission — Pier fishing tips"
-      ],
-      [
-        "Pier structure, shoreline cover and the effect of tide and location.",
-        "Pier species, pier nets and safe release from a pier."
-      ]
-    ],
     "checked": "6 Dec 2026",
     "modified": "2026-12-06"
   },
@@ -1178,7 +1142,7 @@
         "headers": [
           "Level in the Surf Zone Forecast",
           "What the National Weather Service says",
-          "What I do with a surf rod"
+          "What to do with a surf rod"
         ],
         "rows": [
           [
@@ -1296,24 +1260,6 @@
         "label": "FWC: saltwater fishing tips",
         "url": "https://myfwc.com/fishing/saltwater/outreach/how-to-fish/"
       }
-    ],
-    "replace": [
-      [
-        "Troughs between the beach and sandbars, plus gaps through the bars, concentrate useful surf fishing lanes.",
-        "Rip currents run through the gaps in sandbars. They look like dark, narrow lanes between the breaking waves."
-      ],
-      [
-        "https://www.takemefishing.org/getmedia/2fa26371-1fd8-43ea-b54b-d155746eb3d3/How-to-Surf-Fish-Tailored-Tackle-Take-Me-Fishing-Book.pdf",
-        "https://www.weather.gov/safety/ripcurrent-science"
-      ],
-      [
-        "Take Me Fishing / Tailored Tackle — How to Surf Fish",
-        "National Weather Service — Rip Current Science"
-      ],
-      [
-        "Beach troughs, sandbars, cuts and surf rigs.",
-        "Sandbar gaps, dark lanes and rip current types."
-      ]
     ],
     "checked": "6 Dec 2026",
     "modified": "2026-12-06"
@@ -1446,6 +1392,414 @@
       {
         "label": "ADF&G: Southeast emergency orders",
         "url": "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.R1"
+      }
+    ]
+  },
+  "/tides/": {
+    "checked": "6 Dec 2026",
+    "answer": {
+      "q": "How do NOAA tide charts help you plan a coastal fishing trip?",
+      "a": "Castward's coastal tide charts publish 45-day high and low tide predictions directly from NOAA CO-OPS stations, never hand-typed or modelled estimates. Check whether your coast has a semidiurnal (Atlantic), mixed semidiurnal (Pacific), or diurnal (Gulf) cycle, and pair the daily high/low curve with NASA moon phases to see spring and neap tidal ranges before launching."
+    },
+    "paragraphs": [
+      "Tides are long-period ocean waves driven by the gravitational pull of the moon and sun as the Earth rotates. Because the moon orbits in the same direction Earth spins, a lunar tidal day takes 24 hours and 50 minutes — shifting each day's high and low tides about 50 minutes later than the day before. Use the state and station index above to open your nearest NOAA CO-OPS station or check [the 3-day tide tool](/tools/tides/) and [2026–2027 fishing calendar](/tools/fishing-calendar/)."
+    ],
+    "tables": [
+      {
+        "title": "Three U.S. coastal tidal cycles explained (NOAA National Ocean Service)",
+        "headers": [
+          "Tidal cycle",
+          "Highs and lows per lunar day (24h 50m)",
+          "Where it occurs on U.S. coasts",
+          "Trip planning takeaway"
+        ],
+        "rows": [
+          [
+            "Semidiurnal",
+            "2 highs and 2 lows of roughly equal height",
+            "U.S. East Coast (Maine to Florida Atlantic)",
+            "Two balanced incoming and outgoing pushes each day; water swings reverse roughly every 6 hours 12 minutes."
+          ],
+          [
+            "Mixed semidiurnal",
+            "2 highs and 2 lows of noticeably different heights",
+            "U.S. West Coast (California, Oregon, Washington, Alaska)",
+            "Check the lower low tide ('minus tide') for exposed rocks, bar crossings, and shallow boat launches."
+          ],
+          [
+            "Diurnal",
+            "1 high and 1 low per lunar day",
+            "Many areas of the U.S. Gulf of Mexico",
+            "Longer single tidal pushes with smaller vertical range; wind direction can add to or cancel astronomical water levels."
+          ]
+        ],
+        "sourceLabel": "NOAA National Ocean Service — Types and Causes of Tidal Cycles",
+        "sourceUrl": "https://oceanservice.noaa.gov/education/tutorial_tides/tides07_cycles.html"
+      },
+      {
+        "title": "Spring tides vs neap tides (NOAA National Ocean Service)",
+        "headers": [
+          "Tide phase",
+          "Moon alignment",
+          "Tidal range effect",
+          "How often it occurs"
+        ],
+        "rows": [
+          [
+            "Spring tide",
+            "New moon and full moon (Earth, sun, and moon aligned)",
+            "Larger vertical range: higher highs, lower lows, and stronger astronomical water movement",
+            "Twice per lunar month (about every 14–15 days)"
+          ],
+          [
+            "Neap tide",
+            "First-quarter and third-quarter moons (sun and moon at right angles)",
+            "Smaller, moderate vertical range because solar and lunar pulls partly cancel",
+            "Twice per lunar month, about 7 days after each spring tide"
+          ]
+        ],
+        "sourceLabel": "NOAA National Ocean Service — What Are Spring and Neap Tides?",
+        "sourceUrl": "https://oceanservice.noaa.gov/facts/springtide.html"
+      }
+    ],
+    "faqTitle": "Tide chart questions and answers",
+    "faq": [
+      {
+        "q": "Where do Castward's tide times come from?",
+        "a": "Every high and low tide prediction across Castward's station pages comes directly from NOAA Center for Operational Oceanographic Products and Services (CO-OPS) harmonic predictions."
+      },
+      {
+        "q": "Why do high and low tides shift about 50 minutes later each day?",
+        "a": "NOAA notes that a lunar day lasts 24 hours and 50 minutes because the moon moves forward in its orbit while the Earth rotates once, pushing daily tidal cycles roughly 50 minutes later."
+      },
+      {
+        "q": "What is the difference between a spring tide and a neap tide?",
+        "a": "Spring tides happen near new and full moons when the sun and moon align, producing larger tidal ranges. Neap tides happen seven days later at quarter moons, producing smaller, moderate ranges. Neither name refers to the spring season."
+      },
+      {
+        "q": "Why does the Gulf of Mexico often show only one high tide a day?",
+        "a": "Continental coastlines and basin shape create a diurnal tidal cycle across much of the Gulf of Mexico, giving one high and one low tide per lunar day instead of two."
+      },
+      {
+        "q": "Can weather change the water height shown on a tide chart?",
+        "a": "Yes. NOAA tide charts predict astronomical water levels only. Strong onshore or offshore winds, atmospheric pressure drops, and river runoff can push real-time water higher or lower than predicted."
+      },
+      {
+        "q": "How far ahead do Castward station tide pages show predictions?",
+        "a": "Each station page shows a rolling 45-day NOAA CO-OPS prediction window updated daily, plus a printable monthly calendar view."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NOAA National Ocean Service — Types and Causes of Tidal Cycles",
+        "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides07_cycles.html"
+      },
+      {
+        "label": "NOAA National Ocean Service — What Are Spring and Neap Tides?",
+        "url": "https://oceanservice.noaa.gov/facts/springtide.html"
+      }
+    ]
+  },
+  "/seasons/": {
+    "checked": "6 Dec 2026",
+    "answer": {
+      "q": "When do North American fishing seasons and licence years start?",
+      "a": "Fishing seasons and licence years are set by each state, provincial, or federal agency — there is no single national opening day. Licence years commonly expire December 31 (Alaska, Colorado, South Carolina), last day of February (Kentucky, Minnesota), March 31 (Michigan, New Mexico, Alberta, British Columbia), or run 365 rolling days from purchase (Oklahoma, New York, Virginia)."
+    },
+    "paragraphs": [
+      "Always check two dates before booking a trip: when your fishing licence expires and whether your target species has a closed spawning window or in-season emergency order. Pair the documented regional notes below with [fishing licences by state and country](/fishing-licenses/) and [the 2026–2027 lunar fishing calendar](/tools/fishing-calendar/)."
+    ],
+    "tables": [
+      {
+        "title": "Sample agency licence-year cycles and key 2026–2027 openers",
+        "headers": [
+          "Jurisdiction",
+          "Annual licence validity",
+          "Documented seasonal benchmark",
+          "Agency"
+        ],
+        "rows": [
+          [
+            "[Minnesota](/north-america/united-states/minnesota/)",
+            "March 1 to last day of February",
+            "Stream trout Apr 11, 2026 (Apr 10, 2027); Fishing Opener May 9, 2026 (May 15, 2027); Muskie Jun 6, 2026 (Jun 5, 2027)",
+            "Minnesota DNR"
+          ],
+          [
+            "[Michigan](/fishing-licenses/us-michigan/)",
+            "March 1 through March 31 of next year",
+            "13-month All-Species window covers summer open water and winter ice; Free Fishing Weekends Feb 14–15 & Jun 13–14, 2026",
+            "Michigan DNR"
+          ],
+          [
+            "[Alaska](/fishing-licenses/us-alaska/)",
+            "Calendar year (Jan 1 to Dec 31)",
+            "Freshwater and marine salmon runs regulated in-season by ADF&G Emergency Orders; Situk lower river Oct 15–Jun 14 (<60)",
+            "ADF&G"
+          ],
+          [
+            "[Oklahoma](/fishing-licenses/us-oklahoma/)",
+            "365 rolling days from purchase",
+            "State-designated winter/year-round trout areas; Lake Texoma border licence runs Jan 1 to Dec 31",
+            "ODWC"
+          ],
+          [
+            "[Kentucky](/fishing-licenses/us-kentucky/)",
+            "March 1 to last day of February",
+            "Year-round tailwater trout on Cumberland River ($10.57 permit); Free Fishing Weekend Jun 6–7, 2026",
+            "KDFWR"
+          ],
+          [
+            "[South Dakota](/fishing-licenses/us-south-dakota/)",
+            "December 15 to January 31 of second year",
+            "Free Fishing Weekend May 15–17, 2026; check GFP Handbook for border-water walleye seasons",
+            "SD GFP"
+          ]
+        ],
+        "sourceLabel": "Minnesota DNR, Michigan DNR, ADF&G, ODWC, KDFWR & SD GFP",
+        "sourceUrl": "https://www.dnr.state.mn.us/fishing/seasons.html"
+      }
+    ],
+    "faqTitle": "Fishing season questions and answers",
+    "faq": [
+      {
+        "q": "Does a US fishing license always run from January 1 to December 31?",
+        "a": "No. Some states use calendar-year licences (such as Alaska and West Virginia), others run 365 days from purchase (such as Oklahoma and New York), and northern states often run March 1 through February 28 or March 31 (Minnesota, Michigan, Kentucky)."
+      },
+      {
+        "q": "Do fishing seasons vary by species inside the same state?",
+        "a": "Yes. States frequently open trout, walleye, bass, and muskellunge on different dates and enforce separate spawning closures on named rivers, tailwaters, and border lakes."
+      },
+      {
+        "q": "How do federal saltwater seasons differ from state seasons?",
+        "a": "Federal waters (typically 3 nautical miles offshore, or 9 nautical miles off Texas and Florida's Gulf coast) follow NOAA Fisheries and regional council rules (50 CFR 622/635/660), which can open and close on different dates than state coastal waters."
+      },
+      {
+        "q": "Can an agency close a fishing season after the annual guidebook is printed?",
+        "a": "Yes. Agencies such as ADF&G in Alaska, ODFW/WDFW on the Columbia River, and NOAA Fisheries issue in-season Emergency Orders or temporary rules when run counts or quotas are met."
+      },
+      {
+        "q": "Where can I check non-resident fishing license prices across all 50 states?",
+        "a": "Use Castward's [non-resident fishing license cost comparison](/fishing-licenses/non-resident-prices/) to compare 3-day, 7-day, and full-year adult visitor prices with required stamps included."
+      },
+      {
+        "q": "Does Castward rate days as good or bad for fishing?",
+        "a": "No. Castward lists only official agency season dates, NASA moon phases, and NOAA tide predictions so anglers can check real local rules rather than unverified ratings."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Minnesota DNR — Fishing Seasons",
+        "url": "https://www.dnr.state.mn.us/fishing/seasons.html"
+      },
+      {
+        "label": "Michigan DNR — Fishing License Information",
+        "url": "https://www.michigan.gov/dnr/things-to-do/fishing/license-info"
+      },
+      {
+        "label": "ADF&G — Sport Fishing Licenses",
+        "url": "https://www.adfg.alaska.gov/index.cfm?adfg=sportlicense.main"
+      }
+    ]
+  },
+  "/north-america/united-states/minnesota/": {
+    "checked": "6 Dec 2026",
+    "answer": {
+      "q": "When are Minnesota's fishing opener dates and free weekends in 2026–2027?",
+      "a": "Per Minnesota DNR, the statewide Fishing Opener is May 9, 2026 (May 15, 2027), statewide inland stream trout opens April 11, 2026 (April 10, 2027), southeastern inland trout streams open January 1, and muskellunge opens June 6, 2026 (June 5, 2027). Minnesota's fishing licence year runs March 1 through the last day of February."
+    },
+    "paragraphs": [
+      "Minnesota splits its fishing calendar across inland lakes, southeastern trout streams, northern border waters, and Lake Superior. Before booking a cabin or ice house, confirm your [Minnesota fishing licence](/fishing-licenses/us-minnesota/) and review our [Minnesota ice fishing packing list](/guides/minnesota-ice-fishing-packing-list/) or [fish house rental checklist](/guides/minnesota-fish-house-rental-checklist/)."
+    ],
+    "tables": [
+      {
+        "title": "Minnesota DNR fishing opener dates (2026–2027)",
+        "headers": [
+          "Season or fishery",
+          "2026 opener",
+          "2027 opener",
+          "Water scope"
+        ],
+        "rows": [
+          [
+            "Southeast trout",
+            "January 1, 2026",
+            "January 1, 2027",
+            "Southeastern inland streams"
+          ],
+          [
+            "Stream trout (statewide)",
+            "April 11, 2026",
+            "April 10, 2027",
+            "Statewide inland streams"
+          ],
+          [
+            "Minnesota Fishing Opener (walleye, northern pike, bass)",
+            "May 9, 2026",
+            "May 15, 2027",
+            "Minnesota inland waters (check bass harvest zone dates)"
+          ],
+          [
+            "Muskellunge",
+            "June 6, 2026",
+            "June 5, 2027",
+            "Minnesota waters"
+          ]
+        ],
+        "sourceLabel": "Minnesota DNR — Fishing Seasons",
+        "sourceUrl": "https://www.dnr.state.mn.us/fishing/seasons.html"
+      },
+      {
+        "title": "Minnesota DNR special free-fishing weekends (2026–2027)",
+        "headers": [
+          "Weekend",
+          "2026 dates",
+          "2027 dates",
+          "Scope"
+        ],
+        "rows": [
+          [
+            "Take a Kid Ice Fishing Weekend",
+            "January 17–19, 2026",
+            "January 16–18, 2027",
+            "Statewide (Minnesota residents taking youth under 16)"
+          ],
+          [
+            "Take a Mom Fishing Weekend",
+            "May 9–10, 2026",
+            "May 8–9, 2027",
+            "Statewide (Minnesota mothers fish without a licence)"
+          ],
+          [
+            "Take a Kid Fishing Weekend",
+            "June 5–7, 2026",
+            "June 4–6, 2027",
+            "Statewide (Minnesota residents taking youth under 16)"
+          ]
+        ],
+        "sourceLabel": "Minnesota DNR — Fishing Seasons",
+        "sourceUrl": "https://www.dnr.state.mn.us/fishing/seasons.html"
+      }
+    ],
+    "faqTitle": "Minnesota fishing trip questions",
+    "faq": [
+      {
+        "q": "When is the 2026 Minnesota Fishing Opener?",
+        "a": "Minnesota DNR sets the 2026 statewide Fishing Opener for Saturday, May 9, 2026, and the 2027 opener for Saturday, May 15, 2027."
+      },
+      {
+        "q": "When does Minnesota muskellunge season open?",
+        "a": "Muskellunge opens June 6, 2026 and June 5, 2027 on Minnesota waters (always confirm border-water dates separately)."
+      },
+      {
+        "q": "When does a Minnesota fishing license expire?",
+        "a": "Minnesota's fishing licence year runs March 1 through the last day of February of the following year (the 2026–27 licence runs through February 28, 2027)."
+      },
+      {
+        "q": "When does Minnesota stream trout season open?",
+        "a": "Southeastern inland streams open January 1 (catch-and-release winter season), and statewide inland stream trout opens April 11, 2026 (April 10, 2027)."
+      },
+      {
+        "q": "Do visitors need a Minnesota fishing license on Take a Mom or Take a Kid weekends?",
+        "a": "Check Minnesota DNR eligibility rules carefully — Minnesota's Take a Kid and Take a Mom licence waivers apply to Minnesota residents, so out-of-state visitors should hold a valid [Minnesota fishing licence](/fishing-licenses/us-minnesota/)."
+      },
+      {
+        "q": "Do border lakes like Lake of the Woods or Rainy River follow inland opener dates?",
+        "a": "Not always. Border waters shared with Canada, Wisconsin, South Dakota, North Dakota, and Iowa carry separate season dates and limits in the Minnesota DNR Fishing Regulations."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Minnesota DNR — Fishing Seasons",
+        "url": "https://www.dnr.state.mn.us/fishing/seasons.html"
+      },
+      {
+        "label": "Minnesota DNR — Fishing Overview",
+        "url": "https://www.dnr.state.mn.us/fishing/index.html"
+      }
+    ]
+  },
+  "/north-america/": {
+    "checked": "6 Dec 2026",
+    "answer": {
+      "q": "How do fishing licences and rules differ across the US, Canada, and Mexico?",
+      "a": "North America has no single cross-border fishing licence. In the United States, each of the 50 states sets its own freshwater and coastal licences (with federal NOAA permits for Atlantic tunas, billfish, and sharks). In Canada, provinces and territories licence freshwater while Fisheries and Oceans Canada (DFO) licences Pacific tidal waters. In Mexico, CONAPESCA sets federal sportfishing permits and NOM-017-PESC-1994 bag limits."
+    },
+    "paragraphs": [
+      "Use the country collections below to jump straight to your state, province, or Mexican coast, and pair every trip with our [fishing licence directory](/fishing-licenses/), [50-state non-resident price comparison](/fishing-licenses/non-resident-prices/), and [coastal NOAA tide charts](/tides/)."
+    ],
+    "tables": [
+      {
+        "title": "North America fishing licensing and jurisdiction summary",
+        "headers": [
+          "Country",
+          "Who issues licences",
+          "Special boundary or federal permit to check",
+          "Castward starting point"
+        ],
+        "rows": [
+          [
+            "United States",
+            "50 individual state fish and wildlife agencies",
+            "National parks (such as Yellowstone), tribal reservations, and federal NOAA HMS permits (Atlantic tunas, billfish, sharks) require separate permits.",
+            "[US non-resident licence prices](/fishing-licenses/non-resident-prices/)"
+          ],
+          [
+            "Canada",
+            "13 provincial/territorial agencies (freshwater) + DFO (BC tidal) + Parks Canada (national parks)",
+            "Non-Canadian anglers pay a separate tier in Ontario, Alberta, Manitoba, and BC; Fraser River sturgeon requires a separate Conservation Licence.",
+            "[BC](/fishing-licenses/ca-british-columbia/), [Ontario](/fishing-licenses/ca-ontario/) & [Alberta](/fishing-licenses/ca-alberta/) licences"
+          ],
+          [
+            "Mexico",
+            "CONAPESCA (federal sportfishing permits)",
+            "NOM-017-PESC-1994 reserves billfish within 50 nautical miles for sportfishing (1 billfish counts as 5 of the 10-fish general daily saltwater limit); boat anglers need permits while shore fishing is exempt.",
+            "[Cabo striped marlin rules](/trip-types/cabo-striped-marlin/)"
+          ]
+        ],
+        "sourceLabel": "State Wildlife Agencies, DFO Canada, NOAA Fisheries & CONAPESCA NOM-017-PESC-1994",
+        "sourceUrl": "https://www.fisheries.noaa.gov/topic/recreational-fishing"
+      }
+    ],
+    "faqTitle": "North America fishing planning questions",
+    "faq": [
+      {
+        "q": "Can one fishing license cover more than one US state?",
+        "a": "Generally no. Each state issues its own licence, though specific border lakes and rivers (such as Lake Texoma between Oklahoma and Texas, or Missouri–Arkansas border lakes with a $10 resident WRL add-on) have narrow reciprocity agreements."
+      },
+      {
+        "q": "Do you need a separate fishing license inside US National Parks?",
+        "a": "It depends on the park. Yellowstone National Park requires its own separate NPS fishing permit (a Wyoming or Montana licence is not valid there), while other parks such as Great Smoky Mountains or Chattahoochee River NRA accept the surrounding state licence."
+      },
+      {
+        "q": "Do non-residents pay more for fishing licences in Canada?",
+        "a": "Yes. Provinces such as Ontario, Alberta, Manitoba, and British Columbia price Canadian non-residents and international (non-Canadian) visitors on separate fee tiers, plus one-time cards like Ontario's Outdoors Card or Alberta's WiN."
+      },
+      {
+        "q": "Do you need a fishing permit to fish from the beach in Mexico?",
+        "a": "Under Mexico's federal sportfishing rules, anglers fishing from a vessel need a personal sportfishing permit, while fishing from shore without a vessel is exempt from the permit requirement."
+      },
+      {
+        "q": "When do US states offer Free Fishing Days?",
+        "a": "Most US states hold one to four Free Fishing Days per year, commonly during National Fishing and Boating Week in early June. Some states include non-residents (Oklahoma, Wyoming, Arkansas, Kentucky, Michigan, South Dakota) while others restrict free days to residents only (Ohio, North Dakota)."
+      },
+      {
+        "q": "Where can I check coastal tide charts for North American saltwater trips?",
+        "a": "Open Castward's [NOAA tide charts hub](/tides/) to view 45-day high and low tide predictions across U.S. coastal states."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NOAA Fisheries — Recreational Fishing",
+        "url": "https://www.fisheries.noaa.gov/topic/recreational-fishing"
+      },
+      {
+        "label": "Minnesota DNR — Fishing Seasons",
+        "url": "https://www.dnr.state.mn.us/fishing/seasons.html"
+      },
+      {
+        "label": "ADF&G — Sport Fishing Licenses",
+        "url": "https://www.adfg.alaska.gov/index.cfm?adfg=sportlicense.main"
       }
     ]
   }

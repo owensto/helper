@@ -9191,7 +9191,7 @@
         "url": "https://www.adfg.alaska.gov/index.cfm?adfg=sportlicense.main"
       },
       "buyUrl": "https://store.adfg.alaska.gov/",
-      "summary": "Non-residents aged 16 or older need a sport fishing licence. A king salmon stamp is normally required even when you release the fish.",
+      "summary": "Alaska residents aged 18–59 pay $20 for an annual sport fishing licence ($10 for a King Salmon Stamp); residents 60+ fish free with an ADF&G Permanent ID Card. Non-residents aged 16+ pay $15 (1-day), $30 (3-day), $45 (7-day), $75 (14-day), or $100 (annual), plus matching King Salmon Stamp fees when targeting king salmon.",
       "whoNeedsOne": [
         "Non-residents aged 16 or older.",
         "Residents aged 18 or older, unless exempt."
@@ -9312,9 +9312,211 @@
           "url": "https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/northern/2026northern_sfregs_licensing.pdf"
         }
       ],
-      "checked": "2026-11-27",
+      "checked": "2026-12-06",
       "checkOfficial": "Check current fishery restrictions and annual harvest-record requirements before each outing.",
-      "contentModified": "2026-11-15"
+      "contentModified": "2026-12-06",
+      "title": "Alaska Fishing License Cost: 2026 Fees & King Stamp",
+      "description": "Alaska sport fishing license fees for 2026: residents $20, visitors $15 to $100, plus matching $10 to $100 King Salmon Stamps and age rules from ADF&G.",
+      "feeTables": [
+        {
+          "title": "Alaska sport fishing license and King Salmon Stamp fees (2026)",
+          "intro": "Official prices from the Alaska Department of Fish and Game (ADF&G). Annual licences and stamps run for the calendar year (January 1 through December 31).",
+          "columns": [
+            "Duration or tier",
+            "Sport Fishing Licence",
+            "King Salmon Stamp",
+            "Combined total (if targeting king salmon)"
+          ],
+          "rows": [
+            [
+              "Resident annual (ages 18–59)",
+              "$20.00",
+              "$10.00",
+              "$30.00"
+            ],
+            [
+              "Resident low-income annual (fish/hunt/trap)",
+              "$5.00",
+              "Check ADF&G exemption",
+              "$5.00 base"
+            ],
+            [
+              "Resident blind annual",
+              "$0.50",
+              "Check ADF&G exemption",
+              "$0.50 base"
+            ],
+            [
+              "Resident senior 60+ or disabled veteran",
+              "Free (Permanent ID Card required)",
+              "Exempt (carry harvest record)",
+              "Free with ADF&G ID card"
+            ],
+            [
+              "Non-resident 1-day (age 16+)",
+              "$15.00",
+              "$15.00",
+              "$30.00"
+            ],
+            [
+              "Non-resident 3-day (age 16+)",
+              "$30.00",
+              "$30.00",
+              "$60.00"
+            ],
+            [
+              "Non-resident 7-day (age 16+)",
+              "$45.00",
+              "$45.00",
+              "$90.00"
+            ],
+            [
+              "Non-resident 14-day (age 16+)",
+              "$75.00",
+              "$75.00",
+              "$150.00"
+            ],
+            [
+              "Non-resident annual (age 16+)",
+              "$100.00",
+              "$100.00",
+              "$200.00"
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "ADF&G Sport Fishing License Prices",
+              "url": "https://www.adfg.alaska.gov/index.cfm?adfg=residentfishing.prices"
+            }
+          ]
+        },
+        {
+          "title": "Alaska age thresholds, king salmon stamp rules and harvest records",
+          "intro": "Non-residents need a licence two years younger than Alaska residents (16 vs 18), and king salmon stamps apply even to catch-and-release fishing.",
+          "columns": [
+            "Rule",
+            "Who it affects",
+            "Official ADF&G rule"
+          ],
+          "rows": [
+            [
+              "Minimum licensing age",
+              "Residents 18+ vs non-residents 16+",
+              "Alaska residents under 18 and non-residents under 16 need no sport fishing licence, but still need a free Harvest Record Card for annual-limit species."
+            ],
+            [
+              "King Salmon Stamp rule",
+              "Anyone targeting king (Chinook) salmon",
+              "Required even if practicing catch-and-release, except in stocked lakes or for exempt licence holders."
+            ],
+            [
+              "Sport Fishing Harvest Record Card",
+              "All anglers in annual-limit fisheries",
+              "Free card required to immediately record harvested fish in fisheries with annual limits (such as king salmon and listed rainbow trout/steelhead waters)."
+            ],
+            [
+              "Emergency Orders",
+              "All Alaska freshwater and marine waters",
+              "ADF&G modifies salmon seasons and limits in-season by Emergency Order; check your area office page before launching."
+            ],
+            [
+              "Combo hunting + sport fishing",
+              "Non-resident annual combo",
+              "Non-resident Annual Hunting + Sport Fishing costs $260 ($175 / $190 / $205 / $235 with 1-, 3-, 7-, or 14-day sport fishing)."
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "ADF&G Sport Fishing Licenses Overview",
+              "url": "https://www.adfg.alaska.gov/index.cfm?adfg=sportlicense.main"
+            }
+          ]
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "One-day halibut or salmon charter out of Seward or Homer",
+            "permit": "Non-resident 1-Day ($15) + 1-Day King Salmon Stamp ($15 if targeting kings) = $15 or $30.",
+            "authority": "ADF&G Prices",
+            "source": "https://www.adfg.alaska.gov/index.cfm?adfg=residentfishing.prices",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Week-long Kenai, Bristol Bay, or Situk lodge trip",
+            "permit": "Non-resident 7-Day ($45) + 7-Day King Salmon Stamp ($45 if targeting kings) = $45 or $90.",
+            "authority": "ADF&G Prices",
+            "source": "https://www.adfg.alaska.gov/index.cfm?adfg=residentfishing.prices",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Two-week Alaska road trip",
+            "permit": "Non-resident 14-Day ($75; or $150 with King Salmon Stamp) saves $15/$30 over two 7-day licences.",
+            "authority": "ADF&G Prices",
+            "source": "https://www.adfg.alaska.gov/index.cfm?adfg=residentfishing.prices",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Multiple Alaska trips in one calendar year",
+            "permit": "Non-resident Annual ($100; $200 with King Salmon Stamp) runs January 1 through December 31.",
+            "authority": "ADF&G Prices",
+            "source": "https://www.adfg.alaska.gov/index.cfm?adfg=residentfishing.prices",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Youth under 16 (non-resident) keeping a king salmon",
+            "permit": "No licence or stamp fee, but must carry and fill out a free ADF&G Sport Fishing Harvest Record Card.",
+            "authority": "ADF&G Main",
+            "source": "https://www.adfg.alaska.gov/index.cfm?adfg=sportlicense.main",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Buy your Alaska licence and King Salmon Stamp online at store.adfg.alaska.gov before flying into remote towns.",
+          "Include a King Salmon Stamp if your target river or charter has any chance of hooking king salmon — it applies even to catch-and-release.",
+          "Print or download the free Harvest Record Card for youth under 16 and seniors 60+ fishing annual-limit waters.",
+          "Check ADF&G Emergency Orders for your exact drainage (Kenai, Situk, Kuskokwim, Southeast) the morning you fish.",
+          "Note the calendar-year expiry (December 31) on annual licences and stamps.",
+          "Check guided halibut charter day-of-week and size restrictions on NOAA/ADF&G before booking.",
+          "Pack a waterproof copy of your licence and harvest record along with photo ID."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a non-resident fishing license in Alaska?",
+          "a": "ADF&G charges non-residents aged 16 and older $15 for 1 day, $30 for 3 days, $45 for 7 days, $75 for 14 days, and $100 for a calendar-year annual licence."
+        },
+        {
+          "q": "How much is an Alaska King Salmon Stamp?",
+          "a": "Residents pay $10 annually. Non-residents pay the same fee as their licence duration: $15 (1-day), $30 (3-day), $45 (7-day), $75 (14-day), or $100 (annual)."
+        },
+        {
+          "q": "Do I need a King Salmon Stamp in Alaska for catch and release?",
+          "a": "Yes. ADF&G requires a King Salmon Stamp to fish for king salmon even if you release every fish, except in stocked lakes or for exempt anglers."
+        },
+        {
+          "q": "What age do you need a fishing license in Alaska?",
+          "a": "Non-residents need a sport fishing licence starting at age 16. Alaska residents need one starting at age 18, and residents aged 60 or older fish free after obtaining an ADF&G Permanent Identification Card."
+        },
+        {
+          "q": "How much is a resident fishing license in Alaska?",
+          "a": "An Alaska resident annual sport fishing licence costs $20.00 (ages 18–59). Qualifying low-income residents pay $5.00 for a combined fish/hunt/trap licence, and blind residents pay $0.50."
+        },
+        {
+          "q": "Do kids under 16 need any paperwork to fish in Alaska?",
+          "a": "Non-residents under 16 (and residents under 18) do not need a paid licence, but they must carry a free ADF&G Sport Fishing Harvest Record Card in fisheries with annual harvest limits."
+        },
+        {
+          "q": "Does a 7-day Alaska fishing license cover both freshwater and saltwater?",
+          "a": "Yes. One Alaska sport fishing licence covers both freshwater and marine sport fisheries statewide, though king salmon require the separate King Salmon Stamp."
+        },
+        {
+          "q": "When does an Alaska annual fishing license expire?",
+          "a": "Annual Alaska sport fishing licences and King Salmon Stamps are valid for the calendar year and expire December 31."
+        }
+      ]
     },
     {
       "id": "us-arizona",
@@ -9403,7 +9605,7 @@
         "url": "https://www.agfc.com/resources/licensing/fishing-license-descriptions-and-fees/"
       },
       "buyUrl": "https://ar-web.s3licensing.com/",
-      "summary": "Anglers aged 16 or older need a fishing licence. A trout permit also applies in specified trout waters, even if you keep no trout.",
+      "summary": "Anglers aged 16 or older need an Arkansas fishing licence. Residents pay $10.50 a year ($3.50 for age 65+); non-residents pay $15 for 1 day, $30 for 3 days (72 hours), or $60 annually. Keeping trout or fishing named tailwaters requires a Trout Permit ($10 resident, $20 non-resident).",
       "whoNeedsOne": [
         "Anyone aged 16 or older who takes or attempts to take aquatic wildlife."
       ],
@@ -9463,9 +9665,9 @@
           "url": "https://www.agfc.com/resources/licensing/fishing-license-descriptions-and-fees/"
         }
       ],
-      "checked": "2026-11-22",
+      "checked": "2026-12-06",
       "checkOfficial": "Use the authority page to confirm the current online purchase link.",
-      "contentModified": "2026-11-19",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "",
@@ -9475,7 +9677,227 @@
         "notes": "Set each year by governor's proclamation. Trout stamp also waived. Daily limits and length limits apply.",
         "source": "https://www.agfc.com/?p=20553",
         "checked": "2026-11-22"
-      }
+      },
+      "title": "Arkansas Fishing License Cost: 2026 Fees & Trout Permit",
+      "description": "Arkansas fishing license fees for 2026: residents $10.50, visitors $60 a year, $30 for 3 days, or $15 for 1 day, plus the $10/$20 trout permit rules.",
+      "feeTables": [
+        {
+          "title": "Arkansas fishing license and trout permit fees for 2026",
+          "intro": "Prices from the Arkansas Game and Fish Commission (AGFC). Anyone 16 or older needs a valid licence except at licensed put-and-take pay lakes.",
+          "columns": [
+            "Licence or permit",
+            "Code",
+            "Price",
+            "Valid period and notes"
+          ],
+          "rows": [
+            [
+              "Resident Fisheries Conservation License",
+              "FSH",
+              "$10.50",
+              "Annual; residents age 16+"
+            ],
+            [
+              "Resident Combination Sportsman's License",
+              "CS",
+              "$35.50",
+              "Hunt + fish; expires June 30"
+            ],
+            [
+              "Resident 65-Plus Annual Fishing",
+              "PAF",
+              "$3.50",
+              "Arkansas residents age 65+"
+            ],
+            [
+              "Resident 65-Plus Annual Combination",
+              "PAC",
+              "$4.50",
+              "Arkansas residents age 65+; hunt + fish"
+            ],
+            [
+              "Non-resident Annual Fishing",
+              "NRF",
+              "$60",
+              "Annual; visitors age 16+"
+            ],
+            [
+              "Non-resident 1-Day Fishing",
+              "NT1",
+              "$15",
+              "One specified day"
+            ],
+            [
+              "Non-resident 3-Day Trip Fishing",
+              "NT3",
+              "$30",
+              "72 hours from specified start time"
+            ],
+            [
+              "Resident Trout Permit",
+              "TPR",
+              "$10",
+              "Required to retain trout or fish named trout waters"
+            ],
+            [
+              "Non-resident Trout Permit",
+              "TPN",
+              "$20",
+              "Required in addition to NRF, NT1, or NT3 for trout"
+            ],
+            [
+              "White River Border Lakes License",
+              "WRL",
+              "$10",
+              "AR residents only; covers MO waters of Bull Shoals, Norfork & Table Rock"
+            ],
+            [
+              "Alligator Gar Trophy Tag",
+              "AGT",
+              "Free ($5 app)",
+              "Required to harvest alligator gar >36 in; apply Nov 1–Dec 31"
+            ],
+            [
+              "Paddlefish Trophy Tag",
+              "PFT",
+              "Free ($5 app)",
+              "White River above Beaver Lake (Apr 15–Jun 15; max 2, >=34 in eye-to-fork)"
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "AGFC Fishing License Descriptions and Fees",
+              "url": "https://www.agfc.com/resources/licensing/fishing-license-descriptions-and-fees/"
+            }
+          ]
+        },
+        {
+          "title": "Arkansas trout-permit waters, border rules and free weekend",
+          "intro": "Even catch-and-release anglers need a Trout Permit when fishing inside AGFC's designated tailwater trout zones.",
+          "columns": [
+            "Rule or water",
+            "What applies",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Designated trout tailwaters",
+              "Trout Permit required even for catch-and-release",
+              "Applies below Beaver Lake, Bull Shoals Lake, Norfork Lake, Greers Ferry Lake, Lake Greeson, and east of Highway 59 on the Spavinaw Creek drainage (verify full list in AGFC guidebook)."
+            ],
+            [
+              "Trout Permit + visitor trip total",
+              "$35 (1-day), $50 (3-day), or $80 (annual)",
+              "Non-resident Trout Permit ($20) is an add-on to NT1 ($15), NT3 ($30), or NRF ($60)."
+            ],
+            [
+              "Missouri border reservoirs (residents)",
+              "$10 White River Border Lakes License (WRL)",
+              "Lets Arkansas resident licence holders fish the Missouri portions of Bull Shoals, Norfork, and Table Rock lakes without a Missouri non-resident licence."
+            ],
+            [
+              "Pay lakes exemption",
+              "No state licence needed",
+              "Anglers fishing at licensed put-and-take pay lakes are exempt from AGFC fishing licences."
+            ],
+            [
+              "Free Fishing Weekend",
+              "Noon Fri, June 12 to midnight Sun, June 14, 2026",
+              "Open to residents and non-residents; Trout Permit is also waived during Free Fishing Weekend. Size and bag limits still apply."
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "AGFC License Fees & Free Fishing Weekend",
+              "url": "https://www.agfc.com/resources/licensing/fishing-license-descriptions-and-fees/"
+            }
+          ]
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Weekend trout trip on the White or Norfork River",
+            "permit": "Non-resident 3-Day (NT3, $30 for 72 hours) + Non-resident Trout Permit (TPN, $20) = $50 total.",
+            "authority": "AGFC Fees",
+            "source": "https://www.agfc.com/resources/licensing/fishing-license-descriptions-and-fees/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Single-day bass trip on Lake Ouachita or Millwood",
+            "permit": "Non-resident 1-Day (NT1): $15 (no trout permit needed for warmwater bass/crappie).",
+            "authority": "AGFC Fees",
+            "source": "https://www.agfc.com/resources/licensing/fishing-license-descriptions-and-fees/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Two separate weekend trips in Arkansas",
+            "permit": "Non-resident Annual (NRF, $60) equals two 3-day trips ($60) and saves money from day 7 onward.",
+            "authority": "AGFC Fees",
+            "source": "https://www.agfc.com/resources/licensing/fishing-license-descriptions-and-fees/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Arkansas resident fishing Missouri side of Bull Shoals or Norfork",
+            "permit": "Resident FSH ($10.50) + White River Border Lakes License (WRL, $10) = $20.50.",
+            "authority": "AGFC Fees",
+            "source": "https://www.agfc.com/resources/licensing/fishing-license-descriptions-and-fees/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Arkansas resident age 65+",
+            "permit": "65-Plus Annual Fishing (PAF) costs $3.50 (+$10 TPR if trout fishing).",
+            "authority": "AGFC Fees",
+            "source": "https://www.agfc.com/resources/licensing/fishing-license-descriptions-and-fees/",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Confirm age: anglers 16 and older need a licence in Arkansas (under 16 fish free).",
+          "Add the Trout Permit ($10 resident / $20 non-resident) before wading or boating below Bull Shoals, Norfork, Beaver, Greers Ferry, or Lake Greeson dams.",
+          "Set the exact start hour on a 3-Day Trip Licence (NT3) — it runs 72 consecutive hours from that start time.",
+          "Check dam generation schedules before wading White River or Little Red River tailwaters.",
+          "If you are an Arkansas resident crossing into Missouri on Bull Shoals, Norfork, or Table Rock, add the $10 WRL permit.",
+          "Apply between November 1 and December 31 if you want an Alligator Gar Trophy Tag (>36 in).",
+          "Carry your digital or printed AGFC licence while on the water."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a non-resident fishing license in Arkansas?",
+          "a": "For 2026, AGFC charges $15 for a 1-day non-resident licence (NT1), $30 for a 3-day / 72-hour trip licence (NT3), and $60 for a non-resident annual licence (NRF)."
+        },
+        {
+          "q": "Do I need a trout permit in Arkansas if I practice catch and release?",
+          "a": "Yes on designated trout waters. AGFC requires a Trout Permit ($10 resident, $20 non-resident) to keep trout anywhere OR to fish inside listed trout tailwaters below Beaver, Bull Shoals, Norfork, Greers Ferry, and Lake Greeson dams."
+        },
+        {
+          "q": "How much is a resident fishing license in Arkansas?",
+          "a": "The annual Resident Fisheries Conservation License (FSH) costs $10.50. Arkansas residents aged 65 and older can buy the 65-Plus Annual Fishing License (PAF) for $3.50."
+        },
+        {
+          "q": "What age do you need a fishing license in Arkansas?",
+          "a": "Anyone aged 16 or older must carry a valid fishing licence in Arkansas. Youth aged 15 and under do not need a fishing licence or trout permit."
+        },
+        {
+          "q": "How long does the Arkansas 3-day fishing license last?",
+          "a": "The Non-resident 3-Day Trip Fishing License (NT3, $30) is valid for 72 consecutive hours from the start time you select when buying it."
+        },
+        {
+          "q": "When is Arkansas Free Fishing Weekend?",
+          "a": "Arkansas Free Fishing Weekend runs from noon Friday, June 12 to midnight Sunday, June 14, 2026. Residents and non-residents need no fishing licence or trout permit during those hours, though bag and size limits still apply."
+        },
+        {
+          "q": "Does an Arkansas license cover Bull Shoals or Norfork Lake in Missouri?",
+          "a": "Only if you are an Arkansas resident who adds the $10 White River Border Lakes License (WRL), which covers the Missouri portions of Bull Shoals, Norfork, and Table Rock lakes."
+        },
+        {
+          "q": "Do you need a special tag for alligator gar in Arkansas?",
+          "a": "Yes to keep an alligator gar over 36 inches. Anglers must obtain an Alligator Gar Trophy Tag (AGT), which is free if drawn after a $5 application fee during the November 1–December 31 window."
+        }
+      ]
     },
     {
       "id": "us-california",
@@ -11746,7 +12168,7 @@
         "url": "https://fw.ky.gov/licenses/pages/fees.aspx"
       },
       "buyUrl": "https://app.fw.ky.gov/solar/",
-      "summary": "Anglers aged 16 or older generally need a fishing licence. The Cumberland River trout-permit rule also covers anglers who release all their fish.",
+      "summary": "Anglers aged 16 or older need a Kentucky fishing licence. The licence year runs March 1 through the last day of February. Non-residents pay $15.86 for 1 day, $37.00 for 7 days, or $58.14 annually; residents pay $7.40 daily, $24.31 annually, or $44.38 for a joint married couple. A $10.57 Trout Permit applies to both residents and visitors.",
       "whoNeedsOne": [
         "Anglers aged 16 or older, unless licence-exempt."
       ],
@@ -11813,9 +12235,9 @@
           "url": "https://app.fw.ky.gov/fisheries/WaterbodyDetail.aspx?wid=186"
         }
       ],
-      "checked": "2026-11-23",
+      "checked": "2026-12-06",
       "checkOfficial": "Confirm whether a guided trip covers the client's licence.",
-      "contentModified": "2026-11-15",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "The first full weekend in June each year",
@@ -11825,7 +12247,191 @@
         "notes": "No fishing license or trout permit required. All other fishing regulations, including size and harvest limits, apply.",
         "source": "https://fw.ky.gov/Pages/Free-Fishing-Weekend.aspx",
         "checked": "2026-11-23"
-      }
+      },
+      "title": "Kentucky Fishing License Cost: 2026 Fees & Trout Permit",
+      "description": "Kentucky fishing license fees for 2026–27: residents $24.31, visitors $58.14 a year, $37 for 7 days, or $15.86 daily, plus the $10.57 trout permit.",
+      "feeTables": [
+        {
+          "title": "Kentucky fishing license and trout permit fees (2026–27)",
+          "intro": "Fees from the Kentucky Department of Fish and Wildlife Resources (KDFWR). Annual licences run March 1 through the last day of February.",
+          "columns": [
+            "Licence or permit",
+            "Resident fee",
+            "Non-resident fee",
+            "Valid period"
+          ],
+          "rows": [
+            [
+              "Annual Fishing",
+              "$24.31",
+              "$58.14",
+              "March 1 through last day of February"
+            ],
+            [
+              "1-Day Fishing",
+              "$7.40",
+              "$15.86",
+              "Selected 1 day"
+            ],
+            [
+              "7-Day Fishing",
+              "Not available",
+              "$37.00",
+              "7 consecutive days"
+            ],
+            [
+              "Joint Married Couple Annual Fishing",
+              "$44.38",
+              "Not available",
+              "March 1 through last day of February"
+            ],
+            [
+              "3-Year Fishing",
+              "$58.14",
+              "Not available",
+              "3 licence years"
+            ],
+            [
+              "Trout Permit",
+              "$10.57",
+              "$10.57",
+              "Licence year; required to keep trout or fish listed Cumberland River waters"
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "KDFWR License Fees",
+              "url": "https://fw.ky.gov/licenses/pages/fees.aspx"
+            }
+          ]
+        },
+        {
+          "title": "Kentucky trout water rules, age exemptions and free weekend",
+          "intro": "Check Cumberland River tailwater rules before wading below Wolf Creek Dam, even when releasing every trout.",
+          "columns": [
+            "Rule",
+            "Who it affects",
+            "Official KDFWR requirement"
+          ],
+          "rows": [
+            [
+              "Cumberland River & Hatchery Creek trout permit",
+              "All licensed anglers (even catch-and-release)",
+              "A $10.57 Trout Permit is required to fish the Cumberland River tailwater section, its tributaries to the first riffle, and Hatchery Creek, or to harvest trout anywhere in Kentucky."
+            ],
+            [
+              "Youth exemption",
+              "Residents and non-residents age 15 and under",
+              "No fishing licence or trout permit required for youth under 16."
+            ],
+            [
+              "Licence year timing",
+              "All annual licence holders",
+              "Every annual licence expires on the last day of February regardless of purchase month — compare the $37 7-day licence if visiting in January or February."
+            ],
+            [
+              "Break-even for visitors",
+              "1-day vs 7-day vs annual",
+              "3 days of 1-day licences cost $47.58, so the $37.00 7-day licence is cheaper starting on day 3. Two 7-day trips ($74) exceed the $58.14 annual licence."
+            ],
+            [
+              "Free Fishing Weekend",
+              "June 6–7, 2026 (first full weekend in June)",
+              "Residents and non-residents need no fishing licence or trout permit; all size and harvest limits still apply."
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "KDFWR Fees & Free Fishing Weekend",
+              "url": "https://fw.ky.gov/Pages/Free-Fishing-Weekend.aspx"
+            }
+          ]
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "One or two days on Kentucky Lake or Lake Barkley",
+            "permit": "Non-resident 1-Day ($15.86/day; $31.72 for 2 days). Cheaper than the 7-day option for up to 2 days.",
+            "authority": "KDFWR Fees",
+            "source": "https://fw.ky.gov/licenses/pages/fees.aspx",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Three to seven days in Kentucky",
+            "permit": "Non-resident 7-Day ($37.00) beats three 1-day licences ($47.58) by $10.58.",
+            "authority": "KDFWR Fees",
+            "source": "https://fw.ky.gov/licenses/pages/fees.aspx",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Cumberland River tailwater trout trip",
+            "permit": "Base licence (1-day $15.86, 7-day $37.00, or annual $58.14) + $10.57 Trout Permit — required even for catch-and-release below Wolf Creek Dam.",
+            "authority": "KDFWR Waterbody Detail",
+            "source": "https://app.fw.ky.gov/fisheries/WaterbodyDetail.aspx?wid=186",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Two or more trips in one licence year (Mar–Feb)",
+            "permit": "Non-resident Annual ($58.14) costs less than two 7-day licences ($74.00).",
+            "authority": "KDFWR Fees",
+            "source": "https://fw.ky.gov/licenses/pages/fees.aspx",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Married Kentucky resident couple",
+            "permit": "Joint Married Couple Annual Fishing costs $44.38, saving $4.24 over two individual $24.31 resident licences.",
+            "authority": "KDFWR Fees",
+            "source": "https://fw.ky.gov/licenses/pages/fees.aspx",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Check the calendar: Kentucky annual licences expire on the last day of February, not 365 days from purchase.",
+          "For a 3- to 7-day visitor trip, buy the $37.00 7-day licence rather than multiple $15.86 daily licences.",
+          "Add the $10.57 Trout Permit before fishing Hatchery Creek or the Cumberland River tailwater, even if releasing every fish.",
+          "Check Kentucky–Tennessee border reciprocity rules before crossing state lines on Kentucky Lake, Lake Barkley, or Dale Hollow.",
+          "Check Wolf Creek Dam generation flows before wading the Cumberland River.",
+          "Verify whether a Sportsman's License bundles your trout permit if you also hunt in Kentucky.",
+          "Keep your electronic licence copy saved offline in the KDFWR portal or phone wallet."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a non-resident fishing license in Kentucky?",
+          "a": "KDFWR charges $15.86 for a 1-day non-resident licence, $37.00 for a 7-day licence, and $58.14 for an annual licence running March 1 through the last day of February."
+        },
+        {
+          "q": "How much is a resident fishing license in Kentucky?",
+          "a": "A Kentucky resident annual fishing licence costs $24.31, a 1-day licence costs $7.40, a joint married couple annual licence costs $44.38, and a 3-year resident fishing licence costs $58.14."
+        },
+        {
+          "q": "When does a Kentucky fishing license expire?",
+          "a": "Kentucky's licence year runs from March 1 through the last day of February each year. An annual licence bought in winter still expires at the end of February."
+        },
+        {
+          "q": "Do you need a trout permit on the Cumberland River in Kentucky?",
+          "a": "Yes. Both residents and non-residents need the $10.57 Trout Permit to fish the specified Cumberland River tailwater, its tributaries up to the first riffle, and Hatchery Creek — even if releasing all fish."
+        },
+        {
+          "q": "What age do you need a fishing license in Kentucky?",
+          "a": "Anglers aged 16 and older need a Kentucky fishing licence. Youth aged 15 and younger (both residents and non-residents) do not need a licence or trout permit."
+        },
+        {
+          "q": "Is a 7-day Kentucky fishing license cheaper than daily licenses?",
+          "a": "Yes starting at three days. Three non-resident 1-day licences cost $47.58, while a non-resident 7-day licence costs $37.00."
+        },
+        {
+          "q": "When is Kentucky Free Fishing Weekend?",
+          "a": "Kentucky Free Fishing Weekend is the first full weekend in June (June 6–7, 2026). Residents and non-residents can fish without a licence or trout permit, while all size and bag limits remain in force."
+        },
+        {
+          "q": "Where can I buy a Kentucky fishing license online?",
+          "a": "Buy directly from KDFWR's online portal (app.fw.ky.gov/solar/) or from authorised Kentucky licence agents."
+        }
+      ]
     },
     {
       "id": "us-louisiana",
@@ -13037,7 +13643,7 @@
             [
               "Resident, age 15 to 17",
               "Free",
-              "$5.00"
+              "Free"
             ],
             [
               "Resident, 3 days",
@@ -13252,7 +13858,7 @@
         "url": "https://www.michigan.gov/dnr/things-to-do/fishing/license-info"
       },
       "buyUrl": "https://www.mdnr-elicense.com/",
-      "summary": "Anglers aged 17 or older need an all-species fishing licence. An adult who actively helps a child also needs a licence.",
+      "summary": "Anglers aged 17 or older need a Michigan All-Species fishing licence, valid March 1 through March 31 of the next year. Resident annual costs $26 plus a $1 surcharge ($27 total); non-resident annual costs $76 plus $1 ($77 total); resident seniors 65+ pay $11 plus $1 ($12 total); and 24-hour daily licences cost $10 for residents and visitors alike.",
       "whoNeedsOne": [
         "Anglers aged 17 or older in public waters.",
         "Adults who actively assist a minor."
@@ -13315,9 +13921,9 @@
           "url": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/LED/digests/2026-Michigan-Fishing-Regulations_web_accessible.pdf?rev=757205538cf14691943cd322ed6bc9b2"
         }
       ],
-      "checked": "2026-11-23",
+      "checked": "2026-12-06",
       "checkOfficial": "Confirm whether a guided trip covers the client's licence.",
-      "contentModified": "2026-11-15",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "A Saturday and the following Sunday in January or February each year, plus one other day or two consecutive days set by the department.",
@@ -13327,7 +13933,215 @@
         "notes": "All other fishing regulations apply. The Recreation Passport is also waived on both weekends.",
         "source": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-324-43534",
         "checked": "2026-11-23"
-      }
+      },
+      "title": "Michigan Fishing License Cost: 2026 Fees & All-Species",
+      "description": "Michigan fishing license fees for 2026–27: residents $26 (+$1 surcharge), visitors $76 (+$1 surcharge), daily $10, seniors $11 (+$1). Covers all species.",
+      "feeTables": [
+        {
+          "title": "Michigan all-species fishing license fees (2026–27)",
+          "intro": "Prices from Michigan DNR and the March 2, 2026 DNR licence release. Annual licences carry an additional $1 surcharge and run March 1, 2026 through March 31, 2027.",
+          "columns": [
+            "Licence",
+            "Who qualifies",
+            "Base fee",
+            "Total with $1 annual surcharge"
+          ],
+          "rows": [
+            [
+              "Resident Annual All-Species",
+              "Michigan residents age 17–64",
+              "$26",
+              "$27"
+            ],
+            [
+              "Resident Senior Annual All-Species",
+              "Michigan residents age 65+ or legally blind",
+              "$11",
+              "$12"
+            ],
+            [
+              "Non-resident Annual All-Species",
+              "Visitors age 17+",
+              "$76",
+              "$77"
+            ],
+            [
+              "Daily All-Species (24-hour)",
+              "Residents or non-residents age 17+",
+              "$10 / day",
+              "$10 (no annual surcharge; purchaser sets start date/time)"
+            ],
+            [
+              "Youth Annual All-Species (voluntary)",
+              "Residents or non-residents under age 17",
+              "$2",
+              "$2 (optional; youth under 17 fish free without it)"
+            ],
+            [
+              "Underwater Spearfishing",
+              "Residents or non-residents",
+              "Free",
+              "Free (a $1 DNR Sportcard may be needed)"
+            ],
+            [
+              "Resident Hunt/Fish Combo",
+              "Residents (base hunt + 2 deer + annual fish)",
+              "$76",
+              "Check eLicense checkout for surcharge"
+            ],
+            [
+              "Senior Resident Hunt/Fish Combo",
+              "Michigan residents age 65+",
+              "$43",
+              "Check eLicense checkout for surcharge"
+            ],
+            [
+              "Non-resident Hunt/Fish Combo",
+              "Visitors (base hunt + 2 deer + annual fish)",
+              "$266",
+              "Check eLicense checkout for surcharge"
+            ],
+            [
+              "DNR Sportcard",
+              "Anglers without a Michigan driver's licence/ID",
+              "$1.00",
+              "One-time card where required"
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "Michigan DNR — 2026 Fishing Licenses & Fee Info",
+              "url": "https://www.michigan.gov/dnr/about/newsroom/releases/2026/03/02/2026-michigan-fishing-licenses-now-available"
+            }
+          ]
+        },
+        {
+          "title": "Michigan all-species coverage, age rules and free weekends",
+          "intro": "One Michigan All-Species licence covers inland lakes, trout streams, salmon rivers, and the Michigan waters of the Great Lakes with no extra species stamps.",
+          "columns": [
+            "Rule",
+            "Requirement",
+            "Official MI DNR details"
+          ],
+          "rows": [
+            [
+              "No separate trout or salmon stamp",
+              "Included in All-Species licence",
+              "Covers inland bass, walleye, pike, panfish, inland trout, Great Lakes salmon/steelhead, and Lake St. Clair without add-on stamps."
+            ],
+            [
+              "Daily vs annual break-even",
+              "$10/day vs $77 non-resident annual",
+              "1 to 7 days costs $10 to $70 in 24-hour daily licences; at 8+ days in a season, the $77 non-resident annual licence is cheaper. For residents, 3+ days beats daily licences ($30 vs $27)."
+            ],
+            [
+              "Youth under 17 & assisting adults",
+              "Under 17 fish free; helpers need a licence",
+              "Youth under 17 need no licence (all fishing rules apply), but any adult aged 17+ who actively assists a child must hold a valid licence."
+            ],
+            [
+              "Licence validity (13-month window)",
+              "March 1 through March 31 of next year",
+              "2026 licences stay valid through March 31, 2027, covering both summer open water and winter ice fishing."
+            ],
+            [
+              "Free Fishing Weekends",
+              "Feb 14–15, 2026 and June 13–14, 2026",
+              "Open to residents and non-residents; Michigan Recreation Passport vehicle entry fee is also waived on both weekends (MCL 324.43534)."
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "Michigan DNR License Info & MCL 324.43534",
+              "url": "https://www.michigan.gov/dnr/things-to-do/fishing/license-info"
+            }
+          ]
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Weekend steelhead or salmon trip (2–3 days)",
+            "permit": "Daily All-Species: $10 per 24 hours ($20 for 2 days, $30 for 3 days). Set the exact start hour so two mornings can fit in one 24-hour window.",
+            "authority": "Michigan DNR",
+            "source": "https://www.michigan.gov/dnr/things-to-do/fishing/license-info",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Week-long Great Lakes or Upper Peninsula trip (7 days)",
+            "permit": "Seven 24-hour daily licences cost $70 vs $77 for the non-resident annual licence ($76 + $1 surcharge).",
+            "authority": "Michigan DNR",
+            "source": "https://www.michigan.gov/dnr/about/newsroom/releases/2026/03/02/2026-michigan-fishing-licenses-now-available",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Two or more trips in 2026–27 (8+ days total)",
+            "permit": "Non-resident Annual All-Species: $77 total ($76 + $1 surcharge), valid through March 31, 2027.",
+            "authority": "Michigan DNR",
+            "source": "https://www.michigan.gov/dnr/about/newsroom/releases/2026/03/02/2026-michigan-fishing-licenses-now-available",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Parent taking kids under 17 fishing",
+            "permit": "Kids under 17 fish free (optional $2 youth licence); any adult aged 17+ actively helping cast, set hooks, or reel needs a licence.",
+            "authority": "Michigan DNR",
+            "source": "https://www.michigan.gov/dnr/things-to-do/fishing/license-info",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Michigan resident senior age 65+",
+            "permit": "Senior Annual All-Species costs $12 total ($11 + $1 surcharge) and covers all species including trout and Great Lakes.",
+            "authority": "Michigan DNR",
+            "source": "https://www.michigan.gov/dnr/about/newsroom/releases/2026/03/02/2026-michigan-fishing-licenses-now-available",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Pick daily ($10 per 24 hours) for trips of 1 to 7 days, or annual ($77 non-resident / $27 resident) for 8+ visitor days or 3+ resident days.",
+          "Set the exact start date and time when buying a 24-hour daily licence on mdnr-elicense.com or the Michigan DNR Hunt Fish app.",
+          "Carry both your digital/printed licence and the identification used to buy it.",
+          "No extra trout, salmon, or Great Lakes stamp is needed — Michigan licences are all-species.",
+          "Verify state park / boating access Recreation Passport requirements (waived on the two Free Fishing Weekends).",
+          "Check mandatory harvest reporting rules for lake sturgeon, muskellunge, or special waters in the 2026 Fishing Guide.",
+          "Confirm state-line border rules before crossing into Ontario, Ohio, Indiana, or Wisconsin waters on the Great Lakes."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Michigan fishing license for non-residents?",
+          "a": "For 2026–27, a non-resident annual all-species fishing licence costs $76 plus a $1 surcharge ($77 total). Non-residents can also buy 24-hour daily all-species licences for $10 per day."
+        },
+        {
+          "q": "How much is a resident fishing license in Michigan?",
+          "a": "A resident annual all-species fishing licence costs $26 plus a $1 surcharge ($27 total). Residents aged 65 or older (or legally blind) pay $11 plus $1 ($12 total), and 24-hour daily licences cost $10."
+        },
+        {
+          "q": "Do you need a separate trout or salmon stamp in Michigan?",
+          "a": "No. Michigan sells an all-species fishing licence that covers trout, salmon, steelhead, inland gamefish, and Great Lakes waters with no extra species stamps."
+        },
+        {
+          "q": "What age do you need a fishing license in Michigan?",
+          "a": "Anyone aged 17 or older must hold a Michigan fishing licence to fish public waters. Youth under 17 can fish free (with an optional $2 voluntary licence), though any adult aged 17+ actively helping them needs a licence."
+        },
+        {
+          "q": "How long is a Michigan 1-day fishing license valid?",
+          "a": "A Michigan daily all-species licence ($10) is valid for 24 consecutive hours starting at the exact date and time the buyer selects at checkout."
+        },
+        {
+          "q": "When does a Michigan annual fishing license expire?",
+          "a": "Michigan annual fishing licences run from March 1 of the issue year through March 31 of the following year (2026 licences expire March 31, 2027)."
+        },
+        {
+          "q": "When are Michigan Free Fishing Weekends in 2026?",
+          "a": "Michigan's 2026 Free Fishing Weekends are February 14–15, 2026 and June 13–14, 2026. Both residents and non-residents fish without a licence, and the Recreation Passport is waived at state parks and boating access sites."
+        },
+        {
+          "q": "Why does Michigan add $1 to annual fishing licenses?",
+          "a": "Per Michigan DNR's March 2, 2026 notice, annual resident ($26), senior ($11), and non-resident ($76) fishing licences carry an additional $1 surcharge, bringing totals to $27, $12, and $77."
+        }
+      ]
     },
     {
       "id": "us-minnesota",
@@ -15851,7 +16665,8 @@
           "currency": "USD",
           "water": "freshwater",
           "compare": "short",
-          "tripDays": 3
+          "tripDays": 3,
+          "badgePrice": 53
         },
         {
           "name": "Non-resident 10-day",
@@ -15860,7 +16675,8 @@
           "price": 58,
           "currency": "USD",
           "water": "freshwater",
-          "tripDays": 10
+          "tripDays": 10,
+          "badgePrice": 63
         },
         {
           "name": "Non-resident season",
@@ -15870,7 +16686,8 @@
           "currency": "USD",
           "water": "freshwater",
           "compare": "annual",
-          "tripDays": 365
+          "tripDays": 365,
+          "badgePrice": 73
         },
         {
           "name": "Non-resident married couple season",
@@ -16566,7 +17383,7 @@
         "url": "https://www.wildlifedepartment.com/licensing/regs/license-requirements"
       },
       "buyUrl": "https://gooutdoorsoklahoma.com/",
-      "summary": "Anglers aged 18 or older generally need a fishing licence. A Lake Texoma licence has its own boundary and is not valid below the dam.",
+      "summary": "Anglers aged 18 or older need an Oklahoma fishing licence. Non-residents pay $26 for 1 day or $81 for 365 days; residents pay $11 for 1 day or $31 for 365 days. Lake Texoma requires its own $12 calendar-year licence for fishing both state sides, and a free paddlefish permit is required for all ages.",
       "whoNeedsOne": [
         "Anglers aged 18 or older who take, attempt to take, or possess aquatic organisms."
       ],
@@ -16633,9 +17450,9 @@
           "url": "https://www.wildlifedepartment.com/fishing/regs/trout-regulations"
         }
       ],
-      "checked": "2026-11-24",
+      "checked": "2026-12-06",
       "checkOfficial": "Confirm land-access permit prices, local fishing permits, and guide coverage.",
-      "contentModified": "2026-11-15",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "",
@@ -16645,7 +17462,227 @@
         "notes": "No state licence needed for anyone. A free paddlefish permit is still required. Some city permits may still be required.",
         "source": "https://www.wildlifedepartment.com/fishing/regs/regulation-changes",
         "checked": "2026-11-24"
-      }
+      },
+      "title": "Oklahoma Fishing License Cost: 2026 Fees & Lake Texoma",
+      "description": "Oklahoma fishing license fees for 2026: residents $31, visitors $81 a year or $26 for 1 day, plus the $12 Lake Texoma license and free paddlefish permit.",
+      "feeTables": [
+        {
+          "title": "Oklahoma fishing license fees for 2026",
+          "intro": "Prices from the Oklahoma Department of Wildlife Conservation (ODWC). Annual fishing licences run 365 days from the date of purchase.",
+          "columns": [
+            "Licence",
+            "Who qualifies",
+            "Price",
+            "Valid period"
+          ],
+          "rows": [
+            [
+              "Resident annual fishing",
+              "Oklahoma residents age 18+",
+              "$31",
+              "365 days from purchase"
+            ],
+            [
+              "Resident 1-day fishing",
+              "Oklahoma residents age 18+",
+              "$11",
+              "Selected day, expires at midnight"
+            ],
+            [
+              "Resident annual combo (fish + hunt)",
+              "Oklahoma residents age 18+",
+              "$53",
+              "365 days from purchase"
+            ],
+            [
+              "Resident 3-year combo",
+              "Residents with 6+ months residency",
+              "$121",
+              "3 years from issue"
+            ],
+            [
+              "Resident disability 5-year combo",
+              "Qualifying disability benefit recipients (6+ months residency)",
+              "$20",
+              "5 years from issue"
+            ],
+            [
+              "Resident lifetime fishing",
+              "Residents with 6+ months residency",
+              "$375",
+              "Lifetime"
+            ],
+            [
+              "Resident senior 65+ lifetime fishing",
+              "Residents turning 65+ in current calendar year (6+ months residency)",
+              "$30",
+              "Lifetime"
+            ],
+            [
+              "Resident senior 65+ lifetime combo",
+              "Residents turning 65+ in current calendar year (6+ months residency)",
+              "$60",
+              "Lifetime"
+            ],
+            [
+              "Non-resident annual fishing",
+              "Visitors age 18+",
+              "$81",
+              "365 days from purchase"
+            ],
+            [
+              "Non-resident 1-day fishing",
+              "Visitors age 18+",
+              "$26",
+              "Selected day, expires at midnight"
+            ],
+            [
+              "Lake Texoma licence",
+              "Residents and non-residents age 18+",
+              "$12",
+              "January 1 to December 31"
+            ],
+            [
+              "Paddlefish permit",
+              "All anglers fishing for paddlefish, any age or residency",
+              "Free",
+              "January 1 to December 31"
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "ODWC License Fees",
+              "url": "https://www.wildlifedepartment.com/licensing/regs/license-fees"
+            }
+          ]
+        },
+        {
+          "title": "Oklahoma special permits, trout rules and free fishing days",
+          "intro": "Oklahoma has no separate state trout stamp, but state-designated trout waters carry strict gear and stringer rules.",
+          "columns": [
+            "Rule or permit",
+            "Cost and requirement",
+            "Key boundary or limit"
+          ],
+          "rows": [
+            [
+              "State-designated trout waters",
+              "Covered by base fishing licence (no separate state trout stamp)",
+              "1 rod and reel per angler; 3 trout daily combined (exceptions on parts of Blue, Lower Illinois and Lower Mountain Fork rivers); marked stringer; no culling"
+            ],
+            [
+              "Lake Texoma border licence",
+              "$12 calendar year (Jan 1 to Dec 31)",
+              "Covers both Oklahoma and Texas sides of Lake Texoma; NOT valid below Texoma Dam"
+            ],
+            [
+              "Paddlefish permit",
+              "Free (mandatory for all ages, including lifetime holders)",
+              "Required before fishing for paddlefish; check ODWC annual harvest reporting rules"
+            ],
+            [
+              "Land Access Permit",
+              "Required on listed ODWC WMAs and OLAP areas",
+              "Applies to residents 18 to 63 and non-residents of any age, including lifetime holders"
+            ],
+            [
+              "Free Fishing Days",
+              "June 5–6, 2027 (residents and non-residents)",
+              "No state fishing licence required; free paddlefish permit and city permits still apply"
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "ODWC Trout Regulations & License Fees",
+              "url": "https://www.wildlifedepartment.com/fishing/regs/trout-regulations"
+            }
+          ]
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "One or two days on an Oklahoma lake",
+            "permit": "Non-resident 1-day licence: $26 per day ($52 for two days). Cheaper than the $81 annual licence up to three days.",
+            "authority": "ODWC License Fees",
+            "source": "https://www.wildlifedepartment.com/licensing/regs/license-fees",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Four or more fishing days in a year",
+            "permit": "Non-resident annual licence: $81 for 365 rolling days (four 1-day licences cost $104).",
+            "authority": "ODWC License Fees",
+            "source": "https://www.wildlifedepartment.com/licensing/regs/license-fees",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Striped bass trip on Lake Texoma",
+            "permit": "Lake Texoma licence: $12 (Jan 1 to Dec 31) covers both Oklahoma and Texas waters on the lake, not below the dam.",
+            "authority": "ODWC License Fees",
+            "source": "https://www.wildlifedepartment.com/licensing/regs/license-fees",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Trout fishing on Lower Mountain Fork or Lower Illinois",
+            "permit": "Standard Oklahoma fishing licence (age 18+); no extra trout permit. Use one rod and a personal stringer tagged with your customer ID.",
+            "authority": "ODWC Trout Regulations",
+            "source": "https://www.wildlifedepartment.com/fishing/regs/trout-regulations",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Fishing with kids under 18",
+            "permit": "Youth under 18 fish without a general licence; they still need the free Paddlefish Permit if targeting paddlefish.",
+            "authority": "ODWC License Requirements",
+            "source": "https://www.wildlifedepartment.com/licensing/regs/license-requirements",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Buy your Oklahoma licence online at GoOutdoorsOklahoma.com before reaching the ramp.",
+          "Compare 1-day ($26) against annual ($81): four or more days in 12 months makes the annual licence cheaper.",
+          "Add the $12 Lake Texoma licence if crossing the Texas state line on Lake Texoma (and hold a state licence if fishing below Texoma Dam).",
+          "Register for the free Paddlefish Permit if targeting paddlefish, regardless of age or lifetime status.",
+          "On state trout waters, pack one rod per person and label each angler's stringer with their ODWC customer ID.",
+          "Check whether your municipal lake (such as Close To Home waters) requires a city permit.",
+          "Check Land Access Permit rules before fishing ODWC Wildlife Management Areas or OLAP properties."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a non-resident fishing license in Oklahoma?",
+          "a": "For 2026, a non-resident annual fishing licence costs $81 and runs 365 days from purchase. A non-resident 1-day licence costs $26 and expires at midnight on the chosen day."
+        },
+        {
+          "q": "What age do you need a fishing license in Oklahoma?",
+          "a": "Anyone aged 18 or older needs a valid Oklahoma fishing licence to take or possess fish, unless an exemption applies. Youth 17 and under do not need a general fishing licence."
+        },
+        {
+          "q": "Do you need a separate trout stamp in Oklahoma?",
+          "a": "No. Oklahoma does not charge a separate state trout permit. Your regular fishing licence covers state-designated trout waters, where a 1-rod limit, marked stringer rule, and no-culling rule apply."
+        },
+        {
+          "q": "Does the $12 Lake Texoma license work below Texoma Dam?",
+          "a": "No. The $12 Lake Texoma licence covers both the Oklahoma and Texas portions of Lake Texoma itself from January 1 through December 31, and is not valid below Texoma Dam."
+        },
+        {
+          "q": "How much is a senior fishing license in Oklahoma?",
+          "a": "Oklahoma residents with at least six months residency who turn 65 or older during the calendar year can buy a Senior Citizen Lifetime Fishing licence for $30 (or Lifetime Combination for $60)."
+        },
+        {
+          "q": "Do you need a permit to fish for paddlefish in Oklahoma?",
+          "a": "Yes. ODWC requires a free annual Paddlefish Permit for every angler fishing for paddlefish, regardless of age, residency, or lifetime licence status."
+        },
+        {
+          "q": "When are Oklahoma Free Fishing Days?",
+          "a": "ODWC lists June 5–6, 2027 as Oklahoma Free Fishing Days for both residents and non-residents. State licence fees are waived, though the free paddlefish permit and any city permits still apply."
+        },
+        {
+          "q": "When does an Oklahoma annual fishing license expire?",
+          "a": "Standard resident ($31) and non-resident ($81) annual fishing licences are valid for 365 days from the date of purchase, while the $12 Lake Texoma licence runs January 1 through December 31."
+        }
+      ]
     },
     {
       "id": "us-oregon",
@@ -17378,8 +18415,10 @@
           "price": 25,
           "currency": "USD",
           "withCompare": [
+            "short",
             "annual"
-          ]
+          ],
+          "exemptOneDay": true
         }
       ],
       "saltwater": null,
@@ -17671,7 +18710,17 @@
           "q": "When is free fishing weekend in South Dakota?",
           "a": "The 2026 handbook gave May 15 to 17, 2026. Look for the new dates from Game, Fish and Parks before you plan a trip around it."
         }
-      ]
+      ],
+      "freeDays": {
+        "has": "yes",
+        "rule": "",
+        "dates2026": "May 15-17, 2026",
+        "dates2027": "",
+        "nonResidents": "yes",
+        "notes": "No fishing licence required for residents or non-residents; all size, daily, and possession limits still apply.",
+        "source": "https://gfp.sd.gov/UserDocs/nav/FishingHandbook_2026.pdf",
+        "checked": "2026-12-06"
+      }
     },
     {
       "id": "us-tennessee",
@@ -19181,7 +20230,7 @@
         "url": "https://wgfd.wyo.gov/licenses-applications/license-fee-list"
       },
       "buyUrl": "https://wgfapps.wyo.gov/elso/ELSOWelcome.aspx",
-      "summary": "Anglers aged 14 or older generally need a fishing licence. A state licence does not provide Yellowstone National Park fishing coverage.",
+      "summary": "Anglers aged 14 or older need a Wyoming fishing licence on state waters. Non-residents pay $14 daily, $56 for 5 consecutive days, or $102 for 12 months plus a $21.50 Conservation Stamp on annual licences. Daily licences do not require the Conservation Stamp, and Yellowstone National Park requires its own separate permit.",
       "whoNeedsOne": [
         "Residents and visitors aged 14 or older, unless exempt."
       ],
@@ -19269,9 +20318,9 @@
           "url": "https://www.nps.gov/yell/planyourvisit/fishing.htm"
         }
       ],
-      "checked": "2026-11-26",
+      "checked": "2026-12-06",
       "checkOfficial": "Confirm the five-day Conservation Stamp exemption, child catch limits, tribal permits, and guide coverage. Use the authority page to confirm the current online purchase link.",
-      "contentModified": "2026-11-19",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "The first Saturday of National Fishing and Boating Week each year",
@@ -19281,7 +20330,215 @@
         "notes": "Not valid in Wind River Reservation or Yellowstone National Park. Creel and size limits, gear rules and stream closures apply.",
         "source": "https://wgfd.wyo.gov/news-events/wyoming-free-fishing-day-june-6-events-planned-throughout-state",
         "checked": "2026-11-22"
-      }
+      },
+      "title": "Wyoming Fishing License Cost: 2026 Fees & Stamp Rules",
+      "description": "Wyoming fishing license fees for 2026: residents $27, visitors $102 a year, $56 for 5 days, or $14 daily. See when the $21.50 Conservation Stamp applies.",
+      "feeTables": [
+        {
+          "title": "Wyoming fishing license fees for 2026",
+          "intro": "Fees from the Wyoming Game and Fish Department (WGFD) license fee list. Annual 12-month licences require a $21.50 Conservation Stamp unless you hold a lifetime stamp.",
+          "columns": [
+            "Licence",
+            "Who qualifies",
+            "Base price",
+            "Conservation Stamp note"
+          ],
+          "rows": [
+            [
+              "Resident 12-month fishing",
+              "Wyoming residents age 18+",
+              "$27.00",
+              "+$21.50 stamp required ($48.50 total)"
+            ],
+            [
+              "Resident daily fishing",
+              "Wyoming residents age 14+",
+              "$6.00",
+              "No Conservation Stamp required"
+            ],
+            [
+              "Resident youth 12-month fishing",
+              "Wyoming residents age 14 to 17",
+              "$3.00",
+              "Check WGFD stamp exemption for youth"
+            ],
+            [
+              "Resident lifetime fish + Conservation Stamp",
+              "Qualifying Wyoming residents",
+              "$496.50",
+              "Includes lifetime Conservation Stamp"
+            ],
+            [
+              "Non-resident 12-month fishing",
+              "Visitors age 18+",
+              "$102.00",
+              "+$21.50 stamp required ($123.50 total)"
+            ],
+            [
+              "Non-resident 5-day fishing",
+              "Visitors age 14+",
+              "$56.00",
+              "5 consecutive days (check stamp exemption)"
+            ],
+            [
+              "Non-resident daily fishing",
+              "Visitors age 14+",
+              "$14.00",
+              "No Conservation Stamp required"
+            ],
+            [
+              "Non-resident youth 12-month fishing",
+              "Visitors under age 18 (ages 14 to 17)",
+              "$15.00",
+              "Under 14 free with licensed adult"
+            ],
+            [
+              "12-month Conservation Stamp",
+              "Annual fishing/hunting licence holders",
+              "$21.50",
+              "Valid 12 months; one stamp covers fish and hunt"
+            ],
+            [
+              "Lifetime Conservation Stamp",
+              "Residents and non-residents",
+              "$185.50",
+              "Covers annual Conservation Stamp requirement for life"
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "WGFD License Fee List",
+              "url": "https://wgfd.wyo.gov/licenses-applications/license-fee-list"
+            }
+          ]
+        },
+        {
+          "title": "Wyoming trip boundaries, youth rules and free fishing day",
+          "intro": "State fishing licences do not cover Yellowstone National Park or the Wind River Indian Reservation.",
+          "columns": [
+            "Rule or water",
+            "Requirement",
+            "Official details"
+          ],
+          "rows": [
+            [
+              "Daily vs 5-day vs annual break-even",
+              "Compare total trip days",
+              "1–3 days: $14/day ($14–$42). 4–5 consecutive days: 5-day ($56) equals four dailies and beats five dailies ($70). 9+ days in 12 months: annual + stamp ($123.50) beats nine dailies ($126)."
+            ],
+            [
+              "Youth under age 14",
+              "No licence needed",
+              "Resident youth under 14 fish free; non-resident youth under 14 fish free when accompanied by a licensed adult (fish count toward the adult's creel limit unless youth buys a $15 youth licence)."
+            ],
+            [
+              "Yellowstone National Park",
+              "Separate NPS fishing permit required",
+              "A Wyoming state licence is NOT valid inside Yellowstone National Park. Barbless hooks and lead-free tackle apply inside the park."
+            ],
+            [
+              "Wind River Reservation",
+              "Separate Tribal permit required",
+              "State licences and Wyoming Free Fishing Day do not cover Wind River Reservation waters."
+            ],
+            [
+              "Wyoming Free Fishing Day",
+              "June 6, 2026 (first Saturday of National Fishing & Boating Week)",
+              "Open to residents and non-residents on Wyoming state waters; excludes Yellowstone NP and Wind River Reservation."
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "WGFD & NPS Yellowstone Fishing Rules",
+              "url": "https://www.nps.gov/yell/planyourvisit/fishing.htm"
+            }
+          ]
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "One to three days on the North Platte or Snake River",
+            "permit": "Non-resident daily licence: $14/day ($14–$42 total). No Conservation Stamp required on daily licences.",
+            "authority": "WGFD Fee List",
+            "source": "https://wgfd.wyo.gov/licenses-applications/license-fee-list",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Five-day Wyoming trout trip",
+            "permit": "Non-resident 5-day licence: $56 (saves $14 over five daily licences at $70).",
+            "authority": "WGFD Fee List",
+            "source": "https://wgfd.wyo.gov/licenses-applications/license-fee-list",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Multiple Wyoming trips across 12 months",
+            "permit": "Non-resident 12-month licence ($102) + Conservation Stamp ($21.50) = $123.50 total.",
+            "authority": "WGFD Fee List",
+            "source": "https://wgfd.wyo.gov/licenses-applications/license-fee-list",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Fishing inside Yellowstone National Park",
+            "permit": "Buy a separate Yellowstone National Park fishing permit through NPS/Recreation.gov; state licences do not cover park waters.",
+            "authority": "NPS Yellowstone",
+            "source": "https://www.nps.gov/yell/planyourvisit/fishing.htm",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Non-resident child under 14 fishing with a parent",
+            "permit": "Free when accompanied by a licensed adult (counts in adult's limit), or buy a $15 non-resident youth 12-month licence for a separate limit.",
+            "authority": "WGFD Ask Game and Fish",
+            "source": "https://wgfd.wyo.gov/Ask-Game-and-Fish/Keri%2C-should-I-buy-a-daily-or-annual-fishing-licen",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Count total Wyoming fishing days: 1–3 days use $14 daily licences; 4–5 consecutive days use the $56 5-day licence.",
+          "Add the $21.50 Conservation Stamp whenever buying a 12-month resident ($27) or non-resident ($102) fishing licence.",
+          "Buy a separate Yellowstone National Park permit if crossing into Yellowstone; state licences stop at the park boundary.",
+          "Check Wind River Reservation permit requirements before fishing reservation rivers or lakes.",
+          "Check AIS (Aquatic Invasive Species) decal rules if launching a watercraft in Wyoming.",
+          "Verify special stream rules (artificial flies and lures only, catch-and-release reaches, and spawning closures) in the WGFD regulations.",
+          "Save a copy of your electronic licence on your phone before entering canyon waters without cell service."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a non-resident fishing license in Wyoming?",
+          "a": "For 2026, a non-resident 12-month fishing licence costs $102 plus the $21.50 Conservation Stamp ($123.50 total). Short-term visitor options cost $14 per day or $56 for 5 consecutive days."
+        },
+        {
+          "q": "Do I need a Conservation Stamp with a Wyoming daily fishing license?",
+          "a": "No. WGFD exempts daily fishing licences from the $21.50 Conservation Stamp. You need the Conservation Stamp with annual resident ($27) and non-resident ($102) fishing licences."
+        },
+        {
+          "q": "Does a Wyoming fishing license cover Yellowstone National Park?",
+          "a": "No. Yellowstone National Park requires its own separate NPS fishing permit and enforces park-specific rules including barbless hooks and lead-free tackle."
+        },
+        {
+          "q": "At what age do you need a fishing license in Wyoming?",
+          "a": "Anglers aged 14 and older need a Wyoming fishing licence. Residents under 14 fish free; non-residents under 14 fish free when accompanied by an adult with a valid Wyoming fishing licence."
+        },
+        {
+          "q": "How much is a resident Wyoming fishing license?",
+          "a": "A resident 12-month fishing licence costs $27 plus the $21.50 Conservation Stamp ($48.50 total). Resident daily licences cost $6 with no Conservation Stamp required, and resident youth (14–17) pay $3."
+        },
+        {
+          "q": "When is Wyoming Free Fishing Day?",
+          "a": "Wyoming Free Fishing Day is the first Saturday of National Fishing and Boating Week (June 6, 2026). Both residents and visitors may fish state waters without a licence, excluding Yellowstone NP and the Wind River Reservation."
+        },
+        {
+          "q": "Should I buy daily licenses or a 5-day license in Wyoming?",
+          "a": "Non-resident daily licences cost $14 each, so 1 to 3 days ($14 to $42) is cheaper by the day. At 4 consecutive days ($56) it ties the 5-day licence, and at 5 consecutive days the $56 5-day licence saves $14."
+        },
+        {
+          "q": "Does Wyoming require a separate trout stamp?",
+          "a": "No. Wyoming does not sell a separate trout stamp; trout fishing on state waters is included in the base fishing licence (plus the Conservation Stamp for annual licences)."
+        }
+      ]
     },
     {
       "id": "us-federal",
@@ -19675,7 +20932,7 @@
         "url": "https://pir.sa.gov.au/fishing-and-aquaculture/recreational-fishing/rules"
       },
       "buyUrl": "https://www.sawater.com.au/forms/buy-a-fishing-permit",
-      "summary": "South Australia has no general recreational fishing licence. A reservoir fishing permit is required at reservoirs open to fishing.",
+      "summary": "You do not need a general recreational fishing licence for saltwater, coastal, or River Murray rod-and-line fishing in South Australia. You DO need an SA Water permit to fish designated public reservoirs ($12 for 3 days, $24 for 10 days, or $39.75 annually; under 16 free) and PIRSA registration for recreational rock lobster pots.",
       "whoNeedsOne": [],
       "exemptions": [],
       "options": [
@@ -19733,10 +20990,181 @@
           "url": "https://www.sawater.com.au/forms/buy-a-fishing-permit"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-06",
       "checkOfficial": "Confirm the current reservoir permit price and any special gear registrations.",
-      "contentModified": "2026-11-20",
-      "licenceNeeded": "no"
+      "contentModified": "2026-12-06",
+      "licenceNeeded": "no",
+      "feeTables": [
+        {
+          "title": "South Australia fishing permit fees (SA Water reservoirs)",
+          "intro": "General coastal, jetty, beach, boat, and River Murray rod-and-line fishing in South Australia requires no licence. Public reservoirs open to angling require an SA Water fishing permit.",
+          "columns": [
+            "Permit or fishery",
+            "Standard fee (AUD)",
+            "Concession fee (AUD)",
+            "Coverage and age rule"
+          ],
+          "rows": [
+            [
+              "General coastal, beach, jetty, boat & River Murray angling",
+              "No licence required",
+              "No licence required",
+              "PIRSA size, bag, boat, gear, and marine park rules still apply"
+            ],
+            [
+              "SA Water reservoir permit — 3 days",
+              "$12.00",
+              "$9.55",
+              "3 consecutive days; required age 16+"
+            ],
+            [
+              "SA Water reservoir permit — 10 days",
+              "$24.00",
+              "$19.10",
+              "10 consecutive days; required age 16+"
+            ],
+            [
+              "SA Water reservoir permit — Annual",
+              "$39.75",
+              "$32.00",
+              "12 months from start date; required age 16+"
+            ],
+            [
+              "Youth under 16 at SA Water reservoirs",
+              "Free (no permit)",
+              "Free (no permit)",
+              "Children under 16 fish SA Water reservoirs without a permit"
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "SA Water — Buy a Fishing Permit",
+              "url": "https://www.sawater.com.au/forms/buy-a-fishing-permit"
+            }
+          ]
+        },
+        {
+          "title": "Where permits and gear registrations apply in South Australia",
+          "intro": "Concession reservoir rates apply to Australian Commonwealth Pensioner Concession Card and South Australian State Concession Card holders.",
+          "columns": [
+            "Water or gear",
+            "Agency",
+            "Rule to check before fishing"
+          ],
+          "rows": [
+            [
+              "Designated SA Water reservoirs",
+              "SA Water",
+              "Permit required at Bundaleer, Happy Valley, Myponga, South Para, Tod, and Warren Reservoir Reserves, plus Aroona Dam and Beetaloo Reservoir. Permits are non-refundable."
+            ],
+            [
+              "Recreational rock lobster pots",
+              "PIRSA",
+              "Pots must be registered with PIRSA before use and follow zone gear rules, escape gaps, and sea lion exclusion device requirements."
+            ],
+            [
+              "Marine Park Sanctuary Zones",
+              "PIRSA / DEW",
+              "All recreational fishing is prohibited inside South Australia Marine Park Sanctuary Zones even though no statewide licence exists."
+            ],
+            [
+              "Species size, bag & seasonal closures",
+              "PIRSA",
+              "Check PIRSA recreational fishing rules for snapper closures, King George whiting, Murray cod, and bronze whaler / gummy shark limits before keeping fish."
+            ]
+          ],
+          "checked": "2026-12-06",
+          "sources": [
+            {
+              "title": "SA Water & PIRSA Recreational Fishing",
+              "url": "https://pir.sa.gov.au/fishing-and-aquaculture/recreational-fishing/rules"
+            }
+          ]
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Beach, jetty, or boat fishing on Eyre Peninsula or Kangaroo Island",
+            "permit": "No recreational fishing licence required; follow PIRSA bag/size limits and check Marine Park Sanctuary Zone maps.",
+            "authority": "PIRSA Rules",
+            "source": "https://pir.sa.gov.au/fishing-and-aquaculture/recreational-fishing/rules",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Weekend fishing at Myponga or Happy Valley Reservoir",
+            "permit": "SA Water 3-day reservoir permit: $12.00 AUD ($9.55 concession). Under 16 free.",
+            "authority": "SA Water",
+            "source": "https://www.sawater.com.au/forms/buy-a-fishing-permit",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Ten-day reservoir tour across Adelaide Hills & Mid North",
+            "permit": "SA Water 10-day reservoir permit: $24.00 AUD ($19.10 concession). Under 16 free.",
+            "authority": "SA Water",
+            "source": "https://www.sawater.com.au/forms/buy-a-fishing-permit",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Frequent reservoir visits over 12 months",
+            "permit": "SA Water annual reservoir permit: $39.75 AUD ($32.00 concession) beats two 10-day permits ($48.00).",
+            "authority": "SA Water",
+            "source": "https://www.sawater.com.au/forms/buy-a-fishing-permit",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Fishing the River Murray in South Australia",
+            "permit": "No general fishing licence required; check PIRSA native fish limits (Murray cod catch-and-release rules and callop limits).",
+            "authority": "PIRSA Rules",
+            "source": "https://pir.sa.gov.au/fishing-and-aquaculture/recreational-fishing/rules",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "For saltwater, jetty, beach, or River Murray fishing, confirm PIRSA size, bag, boat, and closure rules (no general licence needed).",
+          "Buy an SA Water permit online before fishing Happy Valley, Myponga, South Para, Warren, Bundaleer, Tod, Aroona Dam, or Beetaloo.",
+          "Carry your SA Water permit and photo ID at reservoir reserves.",
+          "Bring your Commonwealth Pensioner or SA State Concession Card if buying the reduced concession reservoir permit.",
+          "Check South Australia Marine Park Sanctuary Zone boundaries before anchoring or casting.",
+          "Register rock lobster pots with PIRSA before deploying any pot.",
+          "Check seasonal closures (such as Gulf snapper closures) on the PIRSA site before keeping fish."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do you need a fishing licence in South Australia?",
+          "a": "No general recreational fishing licence is required for coastal, jetty, beach, boat, or River Murray rod-and-line fishing in South Australia. Separate permits apply at designated public reservoirs and for registering rock lobster pots."
+        },
+        {
+          "q": "How much is a South Australia reservoir fishing permit?",
+          "a": "SA Water charges $12.00 AUD for 3 consecutive days ($9.55 concession), $24.00 AUD for 10 consecutive days ($19.10 concession), and $39.75 AUD for an annual 12-month permit ($32.00 concession)."
+        },
+        {
+          "q": "Which South Australia reservoirs require a fishing permit?",
+          "a": "SA Water requires a permit to fish Bundaleer, Happy Valley, Myponga, South Para, Tod, and Warren Reservoir Reserves, as well as Aroona Dam and Beetaloo Reservoir."
+        },
+        {
+          "q": "Do children need a fishing permit at South Australia reservoirs?",
+          "a": "No. Children under 16 can fish at designated SA Water reservoirs without a permit."
+        },
+        {
+          "q": "Who qualifies for a concession reservoir fishing permit in South Australia?",
+          "a": "Holders of an Australian Commonwealth Pensioner Concession Card or a South Australian State Concession Card qualify for SA Water's concession permit rates ($9.55 / $19.10 / $32.00 AUD)."
+        },
+        {
+          "q": "Do visitors from interstate or overseas need a fishing licence in South Australia?",
+          "a": "No general licence is required for interstate or overseas visitors fishing coastal waters or the River Murray, though visitors aged 16+ need an SA Water permit to fish open reservoirs."
+        },
+        {
+          "q": "Do you need to register rock lobster pots in South Australia?",
+          "a": "Yes. Recreational rock lobster pots must be registered with PIRSA before use and meet PIRSA's zone gear specifications."
+        },
+        {
+          "q": "Are SA Water reservoir fishing permits refundable?",
+          "a": "No. SA Water states that all reservoir fishing permits are non-refundable, so review site conditions of access before purchasing."
+        }
+      ]
     },
     {
       "id": "au-tasmania",

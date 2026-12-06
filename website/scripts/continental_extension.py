@@ -68,7 +68,7 @@ def alias(old,new):
 
 def readiness(ts):
  c=Counter(t['contentTier'] for t in ts)
- return f'{c["detailed-guide"]} source-checked guides · {c["trip-brief"]} source-linked briefs · {c["preparation-brief"]} preparation frameworks awaiting local research'
+ return f'{len(ts)} fishing trips · {c["detailed-guide"]} full guides'
 
 def cards(ts):return '<div class="world-grid">'+''.join(trip_card(t) for t in sorted(ts,key=lambda x:(not x.get('indexEligible'),x.get('state',''),x['place'])))+'</div>'
 def indexable(ts):return sum(t.get('indexEligible',False) for t in ts)>=2
@@ -108,7 +108,7 @@ for country,cslug in COUNTRY_PATH.items():
  alias('/countries/'+SLUG(country)+'/',cp)
  for rg in regions:
   rts=[t for t in ts if t['subregion']==rg]
-  collection(cp+'regions/'+SLUG(rg)+'/',rg,rts,(cp,country),'An editorial collection of '+str(len(rts))+' trips in '+rg+'. Start with the specific water and access, then build the equipment plan.')
+  collection(cp+'regions/'+SLUG(rg)+'/',rg,rts,(cp,country),'Browse '+str(len(rts))+' fishing trips in '+rg+'. Start with the specific water and access, then build your tackle list.')
 
 na=[t for t in TRIPS if t['region']=='North America']
 extra=[t for t in na if not t.get('planId')]
@@ -136,7 +136,7 @@ for r in REGIONS:
  for g,countries in groups.items():
   gts=[t for t in ts if t['country'] in countries];gp='/continents/'+rs+'/regions/'+SLUG(g)+'/'
   cb+=navcard(gp,g,len(gts),', '.join(sorted({t['country'] for t in gts})),'REGION')
-  collection(gp,g,gts,('/continents/'+rs+'/',r),'Selected '+g+' fishing profiles, organized for local research and practical preparation. Region names are editorial groupings, not claims of a formal geographic standard.')
+  collection(gp,g,gts,('/continents/'+rs+'/',r),'Fishing trips in '+g+', grouped by region for local rules and tackle planning.')
  cb+='</div><div class="section-head spaced"><h2>Browse country collections.</h2></div><div class="country-jump">'+''.join(f'<a class="pill" href="/countries/{SLUG(c)}/">{E(c)} ↗</a>' for c in cts)+'</div><div class="section-head spaced"><h2>Source-checked places to start.</h2></div>'+cards([t for t in ts if t.get('indexEligible')])
  cb+='</div></section>'
  add(path,r+' fishing by region and country | Fishing Atlas',str(len(ts))+' retained '+r+' fishing profiles with country, regional and production navigation.',cb,'continent',not indexable(ts))
