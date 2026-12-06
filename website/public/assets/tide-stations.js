@@ -195,6 +195,29 @@
     page.querySelectorAll('[data-v]').forEach(el => { const v = Number(el.dataset.v), digits = (el.dataset.v.split('.')[1] || '').length > 1 ? 2 : 1; el.textContent = el.hasAttribute('data-bare') ? fmt(v, digits).replace(/ (ft|m)$/, '') : fmt(v, digits); });
     draw(); if (selected) select(selected); tick();
   });
+  // First-screen week and fishing times: start at the station's today.
+  const week = [...page.querySelectorAll('[data-wday]')], fish = [...page.querySelectorAll('[data-fday]')];
+  function roll() {
+    const today = stamp(now()).slice(0, 10);
+    let n = 0;
+    if (week.some(r => r.dataset.wday >= today)) week.forEach(r => { r.hidden = r.dataset.wday < today || ++n > 8; r.classList.toggle('today', r.dataset.wday === today); });
+    if (fish.some(r => r.dataset.fday >= today)) fish.forEach(r => { r.hidden = r.dataset.fday < today; });
+  }
+  roll(); setInterval(roll, 60000);
+  // Month calendar: switch month, print one sheet.
+  const sheets = [...page.querySelectorAll('[data-sheet]')];
+  page.querySelectorAll('[data-month]').forEach(b => b.addEventListener('click', () => {
+    page.querySelectorAll('[data-month]').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    sheets.forEach(x => { x.hidden = x.dataset.sheet !== b.dataset.month; });
+  }));
+  const printMonth = page.querySelector('[data-print-month]');
+  if (printMonth) printMonth.addEventListener('click', () => {
+    const sheet = sheets.find(x => !x.hidden).cloneNode(true), style = document.createElement('style');
+    sheet.classList.add('print-sheet'); style.textContent = '@page{size:landscape;margin:9mm}';
+    document.body.append(sheet); document.head.append(style); document.body.classList.add('print-month');
+    addEventListener('afterprint', () => { sheet.remove(); style.remove(); document.body.classList.remove('print-month'); }, {once: true});
+    window.print();
+  });
   page.querySelector('[data-print]').addEventListener('click', () => window.print());
   const startDay = stamp(Math.max(firstDay, Math.min(lastDay, now()))).slice(0, 10);
   select(rows.some(r => r.dataset.day === startDay) ? startDay : rows[0].dataset.day);

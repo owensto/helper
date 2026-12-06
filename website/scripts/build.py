@@ -304,6 +304,8 @@ recovery_links(pages)
 from index_recovery_links import install as install_index_recovery_links
 print('index recovery links (hub_children, in_text, pages)', install_index_recovery_links(pages, _holds, CONFIG['siteUrl']))
 from max_extras import install as install_max_extras, dedupe_schema
+from tide_extras import install_links as install_tide_links
+print('tide links (states, pages)', install_tide_links(pages))
 print('max extras', install_max_extras(pages, ROOT, lambda name: '<script src="/assets/'+name+'?v=20261206b" defer></script>'))
 
 for path,p in pages.items():

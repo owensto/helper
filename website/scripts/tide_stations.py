@@ -6,6 +6,8 @@ import re
 from datetime import date, datetime, timedelta
 from html import escape as E
 
+import tide_extras as X
+
 STATES = {'AK': 'Alaska', 'AL': 'Alabama', 'CA': 'California', 'CT': 'Connecticut', 'DE': 'Delaware', 'FL': 'Florida', 'GA': 'Georgia', 'HI': 'Hawaii', 'LA': 'Louisiana', 'MA': 'Massachusetts', 'MD': 'Maryland', 'ME': 'Maine', 'MS': 'Mississippi', 'NC': 'North Carolina', 'NH': 'New Hampshire', 'NJ': 'New Jersey', 'NY': 'New York', 'OR': 'Oregon', 'PA': 'Pennsylvania', 'RI': 'Rhode Island', 'SC': 'South Carolina', 'TX': 'Texas', 'VA': 'Virginia', 'WA': 'Washington'}
 DATUM_URL = 'https://tidesandcurrents.noaa.gov/datum_options.html'
 SPRING_URL = 'https://oceanservice.noaa.gov/facts/springtide.html'
@@ -101,11 +103,14 @@ def install(pages, root, add, trips):
         rows = [[r[0], 0.0 if -0.05 < r[1] < 0.05 else r[1], r[2]] for r in s['predictions'] if today <= r[0][:10] <= last]
         if len(rows) < 30:
             continue  # data file is out of date for this station: do not publish an empty table
-        s = dict(s, rows=rows, name=tidy(s['name']), stateName=STATES[s['state']])
-        s['path'] = '/tides/' + slug(s['stateName']) + '/' + slug(s['name']) + '/'
+        noaa_name = tidy(s['name'])
+        s = dict(s, rows=rows, name=X.DISPLAY.get(noaa_name, noaa_name), noaaName=noaa_name, stateName=STATES[s['state']])
+        s['path'] = '/tides/' + slug(s['stateName']) + '/' + slug(noaa_name) + '/'
         stations.append(s)
     assert len({s['path'] for s in stations}) == len(stations)
-    by_id = {s['id']: s for s in stations}
+    pr = {s['id']: X.profile(s, today) for s in stations}
+    grid = X.sky_grid(day0, 11)
+    phase_by = {p['utc'][:10]: p['phase'] for p in moon}
     all_names = {s['id']: tidy(s['name']) for s in data['stations']}
     for s in stations:
         name, state, rows = s['name'], s['stateName'], s['rows']
@@ -119,9 +124,7 @@ def install(pages, root, add, trips):
         pill = lambda t, v, k: '<span class="pill pill-' + k + '" data-t="' + t + '"><b>' + ('High' if k == 'H' else 'Low') + '</b> ' + clock(t) + ' <i data-v="%.1f">%.1f ft</i></span>' % (v, v)
         chip = lambda t, v, k: '<div class="tide-chip tide-' + k + '"><small>' + ('High tide' if k == 'H' else 'Low tide') + '</small><strong>' + clock(t) + '</strong><span data-v="%.1f">%.1f ft</span></div>' % (v, v)
         today_cells = ''.join(chip(t, v, k) for t, v, k in days[first_day])
-        phase_by = {}
-        for p in moon:
-            phase_by[p['utc'][:10]] = p['phase']
+        win = X.windows(s, grid, list(days)[:8])
         table = ''
         ranges = {day: max(v for _, v, _ in items) - min(v for _, v, _ in items) for day, items in days.items()}
         widest = max(ranges.values()) or 1
@@ -138,12 +141,14 @@ def install(pages, root, add, trips):
         mn, gt = s['datums'].get('MN'), s['datums'].get('GT')
         kind = 'a harmonic station: NOAA computes its predictions from the tidal constituents measured there' if s['type'] == 'R' else 'a subordinate station: NOAA computes its predictions from a reference station' + (' (' + E(all_names.get(s['reference_id'], 'station ' + s['reference_id'])) + ', ' + s['reference_id'] + ')' if s.get('reference_id') else '') + ' with time and height offsets'
         noaa = 'https://tidesandcurrents.noaa.gov/noaatidepredictions.html?id=' + s['id']
-        facts = [('NOAA station', '<a href="' + noaa + '">' + s['id'] + ' — ' + E(name) + '</a>'), ('Station type', kind[0].upper() + kind[1:] + '.'), ('Position', '%.4f, %.4f' % (s['lat'], s['lon']))]
+        facts = [('NOAA station', '<a href="' + noaa + '">' + s['id'] + ' — ' + E(s['noaaName']) + '</a>'), ('Station type', kind[0].upper() + kind[1:] + '.'), ('Position', '%.4f, %.4f' % (s['lat'], s['lon']))]
         if mn:
             facts.append(('Mean range of tide', '%.2f ft (the difference between mean high water and mean low water)' % mn))
         if gt:
             facts.append(('Great diurnal range', '%.2f ft (mean higher high water to mean lower low water)' % gt))
         facts += [('Highest predicted tide, next ' + str(len(days)) + ' days', '%.1f ft on %s at %s' % (top[1], day_label(top[0][:10]), clock(top[0]))), ('Lowest predicted tide, next ' + str(len(days)) + ' days', '%.1f ft on %s at %s' % (low[1], day_label(low[0][:10]), clock(low[0]))), ('Height datum', '<a href="' + DATUM_URL + '">MLLW, Mean Lower Low Water</a>'), ('Times', 'Local time at the station, with daylight time when it applies')]
+        if s.get('epoch'):
+            facts.append(('Datum period', 'NOAA averages the ' + str(s['epoch']).replace('-', '–') + ' water levels'))
         near_trips = [(trip_by[t['id']], t['km']) for t in s['trips'] if t['id'] in trip_by]
         near_trips = [(t, d) for t, d in near_trips if t.get('canonicalPath', '/trips/' + t['id'] + '/') in pages and not pages[t.get('canonicalPath', '/trips/' + t['id'] + '/')].get('redirectTo')]
         trip_html = ''.join('<li><a href="' + t.get('canonicalPath', '/trips/' + t['id'] + '/') + '">' + E(t['title']) + '</a> <span class="small">· about ' + str(max(1, round(d * 0.621))) + ' mi from the station</span></li>' for t, d in near_trips[:6])
@@ -152,6 +157,7 @@ def install(pages, root, add, trips):
         other_html = ''.join('<li><a href="' + o['path'] + '">' + E(o['name']) + ', ' + o['state'] + '</a> <span class="small">· ' + str(round(km(s, o) * 0.621)) + ' mi</span></li>' for o in others if km(s, o) < 400)
         spring = [day_label(p['utc'][:10]) + ' (' + ('new' if p['phase'] == 'new' else 'full') + ' moon)' for p in moon if p['phase'] in ('new', 'full') and today <= p['utc'][:10] <= last]
         faq = [('What are the tide times at ' + short + ' today?', 'On ' + day_label(first_day) + ' the NOAA predictions for ' + name + ' are: ' + '; '.join(('high' if k == 'H' else 'low') + ' tide at ' + clock(t) + ' (' + ('%.1f' % v) + ' ft)' for t, v, k in days[first_day]) + '. The table on this page gives the next ' + str(len(days)) + ' days.'),
+               ('When are the best fishing times at ' + short + ' by tide and moon?', X.windows_answer(win[0], day_label)),
                ('How many tides a day does ' + short + ' have?', 'The NOAA predictions for this station show ' + pattern + ' on most days in this period.')]
         if mn:
             faq.append(('What is the tidal range at ' + short + '?', 'NOAA gives a mean range of tide of %.2f feet for station %s. In the next %d days the predicted tides go from %.1f feet to %.1f feet above MLLW.' % (mn, s['id'], len(days), low[1], top[1])))
@@ -174,18 +180,20 @@ def install(pages, root, add, trips):
         weather = '<section class="conditions-card tide-weather" data-conditions-card data-lat="%s" data-lon="%s" data-salt="false" data-name="%s"><span class="eyebrow">WEATHER AT THE STATION</span><h2>%s weather now</h2><div data-card-weather><p>Scroll to this card to load the forecast.</p></div><div class="conditions-controls"><a href="/tools/weather/">Full fishing weather forecast ↗</a></div></section>' % (s['lat'], s['lon'], E(name, quote=True), E(short))
         body = ('<div class="tide-page" data-tide-page data-tz="' + str(s.get('tz') or 0) + '" data-dst="' + ('0' if s['state'] == 'HI' else '1') + '">'
                 '<section class="tide-hero"><div class="wrap"><span class="eyebrow"><a href="/tides/">TIDE CHARTS</a> / <a href="/tides/' + slug(state) + '/">' + E(state.upper()) + '</a></span><h1>Tide chart for ' + E(name) + ', ' + E(state) + '</h1>'
-                '<p class="tide-lead">Tide times for ' + E(name) + ' from NOAA station ' + s['id'] + '. The table gives each predicted high and low tide for the next ' + str(len(days)) + ' days, in local time, with the height in feet above MLLW. Updated ' + day_label(today) + ', ' + today[:4] + '.</p>'
-                '<div class="tide-live"><div class="tide-gauge" data-gauge hidden><svg viewBox="0 0 120 120" aria-hidden="true"><defs><clipPath id="gauge-clip"><circle cx="60" cy="60" r="54"/></clipPath></defs><circle cx="60" cy="60" r="54" fill="#0b2420" stroke="#fff9e955" stroke-width="2"/><g clip-path="url(#gauge-clip)"><g data-gauge-water><path class="wave wave-b" d="M-120 0 q15 -8 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 V130 H-120z"/><path class="wave wave-a" d="M-120 0 q15 -7 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 V130 H-120z"/></g></g></svg><div><small>WATER LEVEL NOW (ESTIMATE)</small><strong data-gauge-value></strong><span data-gauge-trend></span></div></div><p class="tide-next" data-tide-next role="status"></p></div>'
+                '<p class="tide-lead">High and low tides from NOAA station ' + s['id'] + ', in local time and feet above MLLW. Updated ' + day_label(today) + ', ' + today[:4] + '.</p>'
                 '<h2 id="today" data-today-title>Tide times on ' + day_label(first_day) + '</h2><div class="tide-today" data-today-chips>' + today_cells + '</div>'
+                + X.week_table(days, today, day_label) +
+                '<div class="tide-live"><div class="tide-gauge" data-gauge hidden><svg viewBox="0 0 120 120" aria-hidden="true"><defs><clipPath id="gauge-clip"><circle cx="60" cy="60" r="54"/></clipPath></defs><circle cx="60" cy="60" r="54" fill="#0b2420" stroke="#fff9e955" stroke-width="2"/><g clip-path="url(#gauge-clip)"><g data-gauge-water><path class="wave wave-b" d="M-120 0 q15 -8 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 V130 H-120z"/><path class="wave wave-a" d="M-120 0 q15 -7 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 V130 H-120z"/></g></g></svg><div><small>WATER LEVEL NOW (ESTIMATE)</small><strong data-gauge-value></strong><span data-gauge-trend></span></div></div><p class="tide-next" data-tide-next role="status"></p></div>'
                 '<div class="tide-stats">' + stats + '</div></div></section>'
-                '<div class="wrap tide-body"><nav class="tide-nav" aria-label="Page sections"><a href="#chart">Tide chart</a><a href="#tide-table">Tide table</a><a href="#extremes">Highest and lowest</a><a href="#station">Station</a><a href="#fishing">Fishing</a><a href="#questions">Questions</a>'
+                '<div class="wrap tide-body"><nav class="tide-nav" aria-label="Page sections"><a href="#chart">Tide chart</a><a href="#windows">Fishing times</a><a href="#calendar">Print calendar</a><a href="#tide-table">45-day table</a><a href="#extremes">Highest and lowest</a><a href="#station">Station</a><a href="#fishing">Fishing</a><a href="#questions">Questions</a>'
                 '<span class="tide-tools"><button type="button" data-unit-toggle aria-pressed="false">Show meters</button><button type="button" data-print>Print</button></span></nav>'
                 '<section id="chart"><h2>' + E(short) + ' tide chart</h2><div class="tide-controls" data-chart-controls hidden><div class="seg" role="group" aria-label="Chart length"><button type="button" data-win="1">1 day</button><button type="button" data-win="3">3 days</button><button type="button" data-win="7" aria-pressed="true">7 days</button></div><div class="seg"><button type="button" data-step="-1" aria-label="Earlier">←</button><button type="button" data-goto-today>Today</button><button type="button" data-step="1" aria-label="Later">→</button></div><label>Go to date <input type="date" data-chart-date min="' + first_day + '" max="' + list(days)[-1] + '" value="' + first_day + '"></label></div><p class="tide-readout" data-chart-readout role="status" hidden>Move over the chart to read the water level at any time.</p><div data-chart-live>' + chart([r for r in rows if r[0][:10] < (datetime.strptime(first_day, '%Y-%m-%d') + timedelta(days=7)).strftime('%Y-%m-%d')], name) + '</div></section>'
+                + X.windows_section(s, short, win, day_label) + X.calendar_section(s, short, name + ', ' + state, X.local_phases(s, moon), today) +
                 '<section id="tide-table"><h2>' + E(short) + ' tide table: next ' + str(len(days)) + ' days</h2><p class="small">Select a day to see it on the chart. The bar shows the size of the tide on each day: the difference between the highest and the lowest water.</p><div class="seg tide-filter" data-table-filter hidden role="group" aria-label="Days to show"><button type="button" data-filter="all" aria-pressed="true">All days</button><button type="button" data-filter="weekend">Weekends</button><button type="button" data-filter="moon">New and full moon</button><button type="button" data-filter="big">Largest tides</button></div><div class="field-table-scroll"><table class="tide-table tide-days"><caption>Source: NOAA CO-OPS predictions for station ' + s['id'] + ', retrieved ' + data['fetched'] + '. Local time. Height above MLLW.</caption><thead><tr><th>Date</th><th>High and low tides</th><th>Range</th></tr></thead><tbody>' + table + '</tbody></table></div></section>'
                 '<section id="extremes"><h2>Highest and lowest tides at ' + E(short) + '</h2><div class="tide-cards"><article><h3>Five lowest tides</h3><p class="small">The most ground uncovers at these times. Check the height before you wade or launch.</p><ol class="tide-rank">' + extremes('L') + '</ol></article><article><h3>Five highest tides</h3><p class="small">The water reaches furthest up the shore at these times.</p><ol class="tide-rank">' + extremes('H') + '</ol></article></div>'
                 '<h3>Moon phases in this period</h3><ul class="tide-moons">' + moon_html + '</ul><p class="small">Moon dates are in Universal Time from the NASA table. NOAA explains that <a href="' + SPRING_URL + '">tidal ranges are slightly larger at new moon and full moon</a>. See the year in the <a href="/tools/fishing-calendar/">fishing calendar</a>.</p></section>'
                 + weather +
-                '<section id="station"><h2>About the ' + E(short) + ' tide station</h2><div class="field-table-scroll"><table class="tide-table tide-facts"><tbody>' + ''.join('<tr><th scope="row">' + k + '</th><td>' + v + '</td></tr>' for k, v in facts) + '<tr><th scope="row">Map</th><td><a href="' + osm + '">Open the station position on a map</a></td></tr></tbody></table></div>'
+                '<section id="station"><h2>How the tide runs at ' + E(short) + '</h2>' + X.station_text(s, short, stations, km, pr) + '<h3>Station facts</h3><div class="field-table-scroll"><table class="tide-table tide-facts"><tbody>' + ''.join('<tr><th scope="row">' + k + '</th><td>' + v + '</td></tr>' for k, v in facts) + '<tr><th scope="row">Map</th><td><a href="' + osm + '">Open the station position on a map</a></td></tr></tbody></table></div>'
                 '<p>A tide height is measured from MLLW, the average of the lower low water of each tidal day. A negative height is water below that level.</p></section>'
                 '<section id="fishing"><h2>Fishing near ' + E(short) + '</h2>' + ('<p>Castward trip guides near this station:</p><ul class="tide-links">' + trip_html + '</ul>' if trip_html else '')
                 + '<p>Before you fish, check the ' + ('<a href="' + lic + '">' + E(state) + ' fishing licence</a>' if lic in pages else '<a href="/fishing-licenses/">fishing licence for your destination</a>') + ', the <a href="/tools/weather/">fishing weather forecast</a> and the <a href="/tools/tides/">tide times for any other place</a>.</p>'
@@ -193,13 +201,15 @@ def install(pages, root, add, trips):
                 '<section id="questions"><h2>' + E(short) + ' tide questions</h2>' + ''.join('<details><summary>' + E(q) + '</summary><p>' + E(a) + '</p></details>' for q, a in faq) + '</section>'
                 '<p class="small tide-source">Source: <a href="' + noaa + '">NOAA tide predictions for station ' + s['id'] + '</a>, ' + E(data['sourceName']) + '. Predictions are not observations and are not for navigation.</p></div>'
                 '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@graph': [
-                    {'@type': 'Article', 'headline': 'Tide chart for ' + name + ', ' + state, 'mainEntityOfPage': 'https://castward.app' + s['path'], 'dateModified': today, 'author': {'@type': 'Organization', 'name': 'Castward', 'url': 'https://castward.app/about/'}, 'citation': [noaa, DATUM_URL, SPRING_URL], 'contentLocation': {'@type': 'Place', 'name': name + ', ' + state, 'geo': {'@type': 'GeoCoordinates', 'latitude': s['lat'], 'longitude': s['lon']}}},
+                    {'@type': 'Article', 'headline': 'Tide chart for ' + name + ', ' + state, 'mainEntityOfPage': 'https://castward.app' + s['path'], 'dateModified': today, 'author': {'@type': 'Organization', 'name': 'Castward', 'url': 'https://castward.app/about/'}, 'citation': [noaa, DATUM_URL, SPRING_URL], 'contentLocation': {'@id': 'https://castward.app' + s['path'] + '#place'}},
+                    {'@type': 'Place', '@id': 'https://castward.app' + s['path'] + '#place', 'name': name + ', ' + state, 'identifier': {'@type': 'PropertyValue', 'propertyID': 'NOAA station', 'value': s['id']}, 'geo': {'@type': 'GeoCoordinates', 'latitude': round(s['lat'], 4), 'longitude': round(s['lon'], 4)}},
+                    {'@type': 'Dataset', 'name': name + ', ' + state + ' tide predictions', 'description': 'Predicted high and low tide times and heights in feet above MLLW for NOAA station ' + s['id'] + ', ' + first_day + ' to ' + list(days)[-1] + '.', 'url': 'https://castward.app' + s['path'], 'temporalCoverage': first_day + '/' + list(days)[-1], 'variableMeasured': 'Predicted tide height, feet above MLLW', 'isBasedOn': noaa, 'isAccessibleForFree': True, 'creator': {'@type': 'Organization', 'name': 'Castward', 'url': 'https://castward.app/about/'}, 'spatialCoverage': {'@id': 'https://castward.app' + s['path'] + '#place'}},
                     {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}]}).replace('</', '<\\/') + '</script></div>')
-        title = short + ' tide chart: tide times today, ' + s['state']
-        if len(title) > 60:
-            title = short + ' tide chart, ' + s['state']
-        add(s['path'], title, 'Tide chart for ' + name + ', ' + state + ': high and low tide times today and for the next ' + str(len(days)) + ' days, from NOAA station ' + s['id'] + '.', body, 'tool')
+        place = short + ', ' + s['state']
+        title = next((x for x in (place + ' tide chart: tide times today and calendar', place + ' tide chart today and tide calendar', place + ' tide chart and tide calendar', place + ' tide chart and calendar') if len(x) <= 60), place + ' tide chart')
+        add(s['path'], title, short + ', ' + state + ' tides: high and low times today and for 7 days, a calendar to print and fishing times. NOAA station ' + s['id'] + '.', body, 'tool')
         pages[s['path']]['atlasAssets'] = assets
+        pages[s['path']]['placeName'] = short
         pages[s['path']]['modified'] = today
         for t, d in near_trips:
             path = t.get('canonicalPath', '/trips/' + t['id'] + '/')
@@ -302,7 +312,7 @@ def install(pages, root, add, trips):
         cmp_rows = ''.join('<tr><th scope="row"><span class="state-num">' + str(order[s['id']]) + '</span> <a href="' + s['path'] + '">' + E(s['name']) + '</a><small>NOAA ' + s['id'] + '</small></th><td class="pills">' + ''.join('<span class="pill pill-' + k + '"><b>' + ('High' if k == 'H' else 'Low') + '</b> ' + clock(t_) + ' <i>%.1f ft</i></span>' % v_ for t_, v_, k in [r for r in s['rows'] if r[0][:10] == s['rows'][0][0][:10]]) + '</td><td class="range">' + ('<span class="bar"><i style="width:%d%%"></i></span><em>%.2f ft</em>' % (round(100 * s['datums']['MN'] / max_mn), s['datums']['MN']) if s['datums'].get('MN') else '<em>no value</em>') + '</td></tr>' for s in sorted(group, key=lambda s: -(s['datums'].get('MN') or 0)))
         body = ('<div class="tide-page" data-tide-state><section class="tide-hero"><div class="wrap"><span class="eyebrow"><a href="/tides/">TIDE CHARTS</a> / ' + E(g.upper()) + '</span><h1>' + E(g) + ' tide charts</h1>'
                 '<p class="tide-lead">Tide times for ' + str(len(group)) + ' NOAA tide ' + many + ' in ' + E(g) + '. Each card gives the tides on ' + day_label(first_day) + ' and the mean tide range. Open a station for its 45-day tide chart.</p>'
-                '<div class="tide-stats">' + tiles + '</div></div></section>'
+                + X.state_text(g, group, pr).replace('<p>', '<p class="tide-lead">', 1) + '<div class="tide-stats">' + tiles + '</div></div></section>'
                 '<div class="wrap tide-body"><section class="state-top"><div><h2>' + E(g) + ' tide times by station</h2>'
                 + ('<div class="state-tools"><input type="search" placeholder="Filter stations" aria-label="Filter stations" data-state-filter><div class="seg" role="group" aria-label="Sort stations"><button type="button" data-sort="north" aria-pressed="true">North to south</button><button type="button" data-sort="name">A to Z</button><button type="button" data-sort="range">Largest range</button></div></div>' if len(group) > 3 else '')
                 + '<p class="small" data-state-note>Times are local time at each station. Heights are in feet above MLLW.</p><div class="state-soon" data-state-soon hidden><h3>Next tides in ' + E(g) + '</h3><ol></ol></div></div>' + (state_map() if len(group) > 1 else '') + '</section>'
