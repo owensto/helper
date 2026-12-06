@@ -84,7 +84,7 @@ def install(pages, root, origin, add, trips, destinations):
             status = {'detailed-guide':'Source-checked guide','trip-brief':'Source-linked brief','preparation-brief':'Research pending'}[r['tier']]
             body += '<li data-style-trip data-search="'+E(' '.join([r['name'],r['region'],*r['species']]),quote=True)+'"><a href="'+E(r['path'],quote=True)+'">'+E(r['name'])+'</a><span>'+E(r['region'])+' · '+status+'</span></li>'
         body += '</ul><p id="style-empty" hidden>No matching trip. Try another species or place.</p></section><script src="/assets/trip-types.js" defer></script>'
-        add(path(s),s['name']+' fishing trips | Castward',s['definition'],body,'trip-style')
+        add(path(s),s['name']+(' trips' if s['name'].lower().endswith('fishing') else ' fishing trips')+' | Castward',s['definition'],body,'trip-style')
         pages[path(s)]['modified']='2026-11-10'
         collection={'@context':'https://schema.org','@type':'CollectionPage','name':s['name'],'url':origin+path(s),'mainEntity':{'@type':'ItemList','numberOfItems':len(matches),'itemListElement':[{'@type':'ListItem','position':i,'url':origin+r['path'],'name':r['name']} for i,r in enumerate(matches,1)]}}
         pages[path(s)]['body'] += '<script type="application/ld+json">'+json.dumps(collection).replace('</','<\\/')+'</script>'

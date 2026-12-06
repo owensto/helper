@@ -2,17 +2,60 @@
 from photography import credits
 from legal_content import LEGAL, APP_PRIVACY, legal_body
 PAGES = {
-'about': ('About Castward', [
-('Find your water. Go prepared.', 'Castward brings fishing destinations, environment guides and preparation checklists into one atlas. Coverage includes source-linked research and editorial preparation frameworks. It is not a live conditions or regulations service. Check each guide’s source notes and confirm details locally.'),
-('Plans without an account', 'Create a fishing plan and save it in your browser. There is no central plan account. Export a copy before you clear browser data. Contact us about corrections, <a href="/for-guides/">guide listings</a>, partnerships or press requests.'),
-('Scenes, not evidence', 'Our images and videos include AI-generated scenery. They show representative fishing environments, not verified footage of the named destinations. Video scenes use AI animation from generated images. They do not document actual conditions, trips or catches. See the <a href="/videos/">video collection</a> for film descriptions. Photo and AI source notes appear below.'),
-('Independent decisions', 'Castward is the site operator. We do not claim local guide credentials or guarantee any third-party service. Future affiliate and booking links will carry relevant disclosures. Reach us at contact@castward.app.')])}
+}
+
+CORRECTIONS = [
+    ('December 5, 2026', 'Copper shark', 'Maximum length changed from 3.25 m to 2.95 m to match the cited fish reference.'),
+    ('December 5, 2026', 'Waubay Lake ice fishing', 'Fish list changed to the species South Dakota Game, Fish and Parks manages the lake for. Licence age changed from 16 to 18.'),
+    ('December 5, 2026', 'Pumpkinseed', 'A size range with no source was replaced by the FishBase and Ontario lengths.'),
+    ('December 5, 2026', 'Malta fishing licence', 'The law title was wrong. It now names Subsidiary Legislation 425.01, Fishery Regulations.'),
+    ('December 5, 2026', 'Tanzania fishing licence', 'The conserved-area rule is section 23 of the Fisheries Act, not section 22.'),
+    ('December 5, 2026', 'Namibia fishing permit', 'A dead source link was replaced by the current ministry document.'),
+]
+
+
+def about_sections():
+    import json
+    from pathlib import Path
+    from urllib.parse import urlsplit
+    root = Path(__file__).resolve().parents[1]
+    records = json.loads((root/'src/licenses.json').read_text())['jurisdictions']
+    hosts = set()
+    def walk(node):
+        if isinstance(node, dict):
+            for key, value in node.items():
+                if key in ('url', 'source') and isinstance(value, str) and value.startswith('http'):
+                    hosts.add(urlsplit(value).hostname)
+                else:
+                    walk(value)
+        elif isinstance(node, list):
+            for value in node:
+                walk(value)
+    walk(records)
+    stations = len(json.loads((root/'src/tide-stations.json').read_text())['stations'])
+    log = '<ul>' + ''.join('<li><strong>' + d + ', ' + page + '.</strong> ' + note + '</li>' for d, page, note in CORRECTIONS) + '</ul>'
+    return [
+        ('Find your water. Go prepared.', 'Castward is a fishing trip atlas. It has trip pages for named waters, fishing licence pages by state and country, fish pages with local names, tide charts, a moon and tide calendar, packing lists and gear guides. It does not report live conditions and it does not replace the rule book. Use it to plan, then confirm the rules with the agency we link.', ''),
+        ('How we check facts', 'Every licence fee, age rule, season date, size limit and bag limit on Castward comes from the page of the agency that sets it: the state or national fisheries department, the law text, or the official licence shop. The source link and the date we checked it sit next to the number. When an agency page does not give a fact, we leave the fact out. We do not write regulations, records, prices, guide names or catch reports that we cannot trace to a source.'
+            '</p><ul><li><strong>Licences:</strong> ' + str(len(records)) + ' states, provinces and countries, with links to ' + str(len(hosts)) + ' official and primary websites. Each record shows its last check date, and we re-check the oldest records first.</li>'
+            '<li><strong>Tides:</strong> high and low tide predictions for ' + str(stations) + ' stations come from NOAA CO-OPS. We do not type a tide time by hand.</li>'
+            '<li><strong>Moon phases:</strong> dates come from NASA. The spring and neap tide notes come from NOAA Ocean Service.</li>'
+            '<li><strong>Fish:</strong> names, sizes and ranges come from FishBase and fisheries agencies. Local names keep the region where they are used.</li>'
+            '<li><strong>Calendars and tools:</strong> we do not rate a day as good or bad for fishing.</li></ul><p>'
+            'The <a href="/research/">source register</a> lists the sources behind the trip pages.', 'how-we-check'),
+        ('Corrections', 'Tell us when a fee, date or rule on a page is out of date: email contact@castward.app or use the <a href="/contact/">contact page</a> and name the page. We check the agency page, fix the record, and change the check date. Recent corrections:</p>' + log + '<p>Rules change during a season. The agency page is the authority when it and Castward differ.', 'corrections'),
+        ('Who runs Castward', 'Castward is the site operator and publisher. We do not claim local guide credentials, and we do not sell or guarantee a third-party trip. Fish on your own judgment and follow local safety advice.', ''),
+        ('How Castward earns money', 'Gear lists link to Amazon. We earn a commission from qualifying purchases through these links, and the price you pay does not change. A link is a search or a product page; it does not change what a trip page says about a water. Read the <a href="/affiliate-disclosure/">affiliate disclosure</a>.', ''),
+        ('Pictures and video', 'Our pictures and videos include AI-generated scenes. They show the kind of water a trip has. They are not photos or film of the named place, a real trip or a real catch. See the <a href="/videos/">video collection</a> for film descriptions. Photo and image sources are listed below.', ''),
+        ('Plans without an account', 'Create a fishing plan and save it in your browser. There is no central plan account. Export a copy before you clear browser data. Contact us about <a href="/for-guides/">guide listings</a>, partnerships or press requests.', ''),
+    ]
 
 def install(pages, add, intro, footer):
-    for slug,(title,sections) in PAGES.items():
-        body=intro('CASTWARD / TRUST',title,'Last updated November 10, 2026')+'<article class="wrap prose trust-content">'+''.join('<section><h2>'+h+'</h2><p>'+p+'</p></section>' for h,p in sections)+'</article>'
-        if slug=='about': body+=credits().replace('<section class="section">','<section class="section" id="photo-credits">',1)
-        add('/'+slug+'/',title+' | Castward',title+' for the Castward fishing atlas, local plans and contact service.',body,'trust')
+    sections = about_sections()
+    body = intro('CASTWARD / ABOUT', 'About Castward', 'Last updated December 5, 2026') + '<article class="wrap prose trust-content">' + ''.join('<section' + (' id="' + anchor + '"' if anchor else '') + '><h2>' + h + '</h2><p>' + p + '</p></section>' for h, p, anchor in sections) + '</article>'
+    body += credits().replace('<section class="section">', '<section class="section" id="photo-credits">', 1)
+    add('/about/', 'About Castward: how we check fishing facts | Castward', 'What Castward is, how we check licence fees, seasons and limits against fisheries agency pages, how to send a correction, and how the site earns money.', body, 'trust')
+    pages['/about/']['modified'] = '2026-12-05'
     for slug, (title, sections) in LEGAL.items():
         add('/'+slug+'/', title+' | Castward', title+' for the Castward fishing atlas, planner and contact service.', legal_body(slug,title,sections,intro), 'trust')
         pages['/'+slug+'/']['modified']='2026-11-10'

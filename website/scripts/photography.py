@@ -28,7 +28,7 @@ def water_photo(t):
     if 'stream' in habitats or 'river' in habitats:return 'stream'
     return 'river'
 def credits():
-    return '<section class="section"><div class="wrap narrow prose"><h2>Scene images</h2><p>Our scene images are AI-generated illustrations created with GPT Image. They show representative water environments, not verified views of named destinations.</p><p><a href="/media/scenes/manifest.json">Environment scene sources</a> · <a href="/media/trips/manifest.json">Trip image sources</a> · <a href="/media/previews/manifest.json">Destination and collection image sources</a></p></div></section>'
+    return '<section class="section"><div class="wrap narrow prose"><h2>Scene images</h2><p>Our scene images are AI-generated illustrations created with GPT Image. They show the kind of water a page is about. They are not views of the named places.</p><p><a href="/media/scenes/manifest.json">Environment scene sources</a> · <a href="/media/trips/manifest.json">Trip image sources</a> · <a href="/media/previews/manifest.json">Destination and collection image sources</a></p></div></section>'
 
 TRIP_MANIFEST_PATH = ROOT / 'public/media/trips/manifest.json'
 TRIP_IMAGES = json.loads(TRIP_MANIFEST_PATH.read_text()) if TRIP_MANIFEST_PATH.exists() else {}

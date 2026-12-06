@@ -8,7 +8,9 @@ def metadata(path, page, origin):
     if not origin:
         return ''
     organization = {'@type':'Organization','@id':origin+'/#organization','name':'Castward','url':origin+'/',
-        'sameAs':['https://www.youtube.com/@castwardapp','https://www.instagram.com/castwardapp/','https://www.pinterest.com/castward/']}
+        'sameAs':['https://www.youtube.com/@castwardapp','https://www.instagram.com/castwardapp/','https://www.pinterest.com/castward/'],
+        'publishingPrinciples':origin+'/about/#how-we-check','correctionsPolicy':origin+'/about/#corrections',
+        'contactPoint':{'@type':'ContactPoint','contactType':'corrections and reader questions','email':'contact@castward.app','url':origin+'/contact/'}}
     website = {'@type':'WebSite','@id':origin+'/#website','name':'Castward','url':origin+'/',
         'publisher':{'@id':origin+'/#organization'},'potentialAction':{'@type':'SearchAction','target':{'@type':'EntryPoint','urlTemplate':origin+'/search/?q={search_term_string}'},'query-input':'required name=search_term_string'}}
     crumbs = [{'@type':'ListItem','position':1,'name':'Home','item':origin+'/'}]
@@ -20,6 +22,23 @@ def metadata(path, page, origin):
         crumbs.append({'@type':'ListItem','position':len(crumbs)+1,'name':page['title'].removesuffix(' | Castward'),'item':origin+path})
     graph=[organization,website,{'@type':'BreadcrumbList','itemListElement':crumbs}]
     return '<script type="application/ld+json">'+json.dumps({'@context':'https://schema.org','@graph':graph}).replace('</','<\\/')+'</script>'
+
+
+ANSWER_TRIPS = [
+    '/north-america/united-states/maine/kennebec-river-upper-reach-river-trout-and-grayling/',
+    '/north-america/united-states/michigan/manistee-river-tippy-dam-reach-steelhead-and-anadromous-trout/',
+    '/north-america/united-states/south-dakota/waubay-lake-ice-fishing/',
+    '/trips/eglinton-river/',
+]
+ANSWER_PAGES = [
+    '/fishing-licenses/non-resident-prices/', '/fishing-licenses/free-fishing-days/', '/fishing-licenses/ca-british-columbia/',
+    '/tools/fishing-calendar/', '/guides/minnesota-ice-fishing-packing-list/', '/guides/minnesota-fish-house-rental-checklist/',
+    '/trip-types/ice-fishing/', '/trip-types/sight-fishing/', '/trip-types/buoy-10-salmon/', '/guides/first-tarpon-fishing-trip/',
+    '/species/rainbow-trout/', '/species/largemouth-bass/', '/species/lake-trout/', '/species/atlantic-salmon/', '/species/little-tunny/',
+    '/fishing-licenses/us-new-hampshire/', '/fishing-licenses/us-south-carolina/', '/fishing-licenses/us-west-virginia/',
+    '/fishing-licenses/ca-manitoba/', '/fishing-licenses/au-victoria/', '/fishing-licenses/au-western-australia/',
+    '/fishing-licenses/us-california/', '/fishing-licenses/us-florida/', '/fishing-licenses/us-texas/',
+]
 
 
 def feeds(dist, pages, root, origin):
@@ -34,7 +53,11 @@ def feeds(dist, pages, root, origin):
         'Fish and local names': ['/species/', '/fishing-lingo/'] + ['/species/' + fish + '/' for fish in ('lake-trout', 'brook-trout', 'swordfish', 'sea-trout', 'lake-sturgeon', 'gummy-shark', 'black-drum', 'shoal-bass')],
         'Waters and trip guides': ['/', '/about/', '/guides/', '/environments/', '/trips/', '/atlas/'] + ['/trip-types/' + slug + '/' for slug in catalog.get('tripTypes', {})],
     }
-    lines=['# Castward','','> Fishing trip guides, water guides, gear comparisons, and planning tools.','','Castward publishes destination and preparation information. Confirm current rules with the cited fisheries authority.']
+    topics['Fishing licences'] += ['/fishing-licenses/' + j + '/' for j in ('ca-british-columbia', 'ca-ontario', 'ca-manitoba', 'us-new-hampshire', 'us-south-carolina', 'us-west-virginia', 'us-kansas', 'us-maine', 'us-maryland', 'us-new-york', 'us-ohio', 'us-louisiana', 'us-virginia', 'au-victoria', 'au-western-australia', 'nz-fish-and-game', 'ph', 'br-national')]
+    topics['Packing and trip preparation'] += ['/guides/first-tarpon-fishing-trip/']
+    topics['Fish and local names'] += ['/species/' + fish + '/' for fish in ('rainbow-trout', 'largemouth-bass', 'atlantic-salmon', 'little-tunny', 'copper-shark', 'pumpkinseed', 'bull-shark', 'atlantic-white-marlin')]
+    topics['Waters and trip guides'] += ANSWER_TRIPS
+    lines=['# Castward','','> Fishing trip guides, water guides, gear comparisons, and planning tools.','','Castward publishes destination and preparation information. Each fee, date and limit names the fisheries agency page it came from and the date we checked it. Confirm current rules with the cited fisheries authority.','','Full text answers and FAQs for the main pages: '+origin+'/llms-full.txt','How we check facts and correct errors: '+origin+'/about/']
     seen=set()
     for topic, paths in topics.items():
         lines += ['', '## ' + topic, '']
@@ -54,6 +77,28 @@ def feeds(dist, pages, root, origin):
     full += ['## Fish identification and first trips', '']
     for path in ['/species/tarakihi/', '/species/common-dace/', '/species/largemouth-bass/', '/species/cachama/', '/species/european-flounder/', '/species/pacific-herring/', '/species/shoal-bass/', '/species/mozambique-tilapia/', '/species/coarse-fish/', '/species/milkfish/', '/destinations/yakutat/', '/fishing-licenses/np/']:
         full += ['### '+pages[path]['title'], origin+path, 'Updated '+pages[path]['modified'], pages[path]['desc'], '']
+    full += ['## Direct answers and FAQs', '', 'Each block repeats the visible FAQ of the page. Sources and check dates are on the page.', '']
+    import re
+    from html import unescape
+    done=set()
+    for path in ANSWER_PAGES + ANSWER_TRIPS:
+        page=pages.get(path)
+        if path in done or not page or page.get('noindex') or page.get('redirectTo'):
+            continue
+        done.add(path)
+        pairs=[]
+        for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', page.get('body',''), re.S):
+            try:
+                data=json.loads(block.replace('<\\/','</'))
+            except ValueError:
+                continue
+            for node in data.get('@graph',[data]) if isinstance(data,dict) else []:
+                if node.get('@type')=='FAQPage':
+                    pairs += [(q['name'], q['acceptedAnswer']['text']) for q in node['mainEntity']]
+        full += ['### '+page['title'].removesuffix(' | Castward'), origin+path, 'Updated '+page.get('modified','2026-11-10'), page['desc']]
+        for q,a in pairs[:8]:
+            full += ['Q: '+unescape(re.sub(r'<[^>]+>','',q)), 'A: '+unescape(re.sub(r'<[^>]+>','',a))]
+        full.append('')
     (dist/'llms-full.txt').write_text('\n'.join(full)+'\n')
 
 

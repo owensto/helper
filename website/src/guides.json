@@ -1964,7 +1964,7 @@
       "url": "https://myfwc.com/fishing/saltwater/recreational/tarpon/",
       "publisher": "Florida FWC",
       "group": "Government/agency",
-      "checked": "2026-11-15",
+      "checked": "2026-12-05",
       "status": "text-inspected",
       "scopeNote": "Catch-and-release rule, record exception, 40-inch threshold, bait hooks, Boca Grande and release practices."
     },
@@ -1974,7 +1974,7 @@
       "url": "https://myfwc.com/fishing/saltwater/recreational/tarpon/faqs/",
       "publisher": "Florida FWC",
       "group": "Government/agency",
-      "checked": "2026-11-15",
+      "checked": "2026-12-05",
       "status": "text-inspected",
       "scopeNote": "Tag exception and temporary possession for photographs; large fish stay in water."
     },
@@ -2074,9 +2074,9 @@
       "title": "Red drum",
       "shortTitle": "Red drum",
       "group": "Government/agency",
-      "checked": "2026-11-17",
+      "checked": "2026-12-05",
       "status": "text-inspected",
-      "scopeNote": "Tailing definition, shallow vegetated habitat and fly presentations. No local tide or light threshold."
+      "scopeNote": "Tailing definition, 1-4 foot shallow vegetated habitat, wade and fly sight-casting. No local tide or light threshold."
     },
     "d17-loco": {
       "url": "https://www.locoflycharters.com/tailingredfish-howto.html",
@@ -2270,6 +2270,61 @@
       "checked": "2026-12-04",
       "status": "text-inspected",
       "scopeNote": "2026 Washington Columbia River salmon and steelhead endorsement fees: $8.75 adult resident/nonresident, $7.10 youth/senior."
+    },
+    "mn5-thick": {
+      "title": "General ice thickness guidelines",
+      "url": "https://www.dnr.state.mn.us/safety/ice/thickness.html",
+      "publisher": "Minnesota DNR",
+      "shortTitle": "General ice thickness guidelines",
+      "group": "Government/agency",
+      "type": "official-agency",
+      "checked": "2026-12-05",
+      "status": "text-inspected",
+      "scopeNote": "Thickness guidelines for new, clear ice by load; white ice is about half as strong, so the numbers double. DNR does not measure lake ice."
+    },
+    "mn5-shelter": {
+      "title": "Ice fishing shelters",
+      "url": "https://www.dnr.state.mn.us/fishing/shelter.html",
+      "publisher": "Minnesota DNR",
+      "shortTitle": "Ice fishing shelters",
+      "group": "Government/agency",
+      "type": "official-agency",
+      "checked": "2026-12-05",
+      "status": "text-inspected",
+      "scopeNote": "Shelter license rule and price for non-portable shelters, identification and removal dates. Not a personal fishing license."
+    },
+    "mn5-gear": {
+      "title": "Ice safety gear",
+      "url": "https://www.dnr.state.mn.us/safety/ice/ice-safety-gear.html",
+      "publisher": "Minnesota DNR",
+      "shortTitle": "Ice safety gear",
+      "group": "Government/agency",
+      "type": "official-agency",
+      "checked": "2026-12-05",
+      "status": "text-inspected",
+      "scopeNote": "Foam life jacket or flotation suit, ice picks, whistle, chisel and tape measure, ice cleats; inflatable life jackets not recommended for cold water."
+    },
+    "mn5-co": {
+      "title": "Carbon monoxide poisoning in ice shelters",
+      "url": "https://www.dnr.state.mn.us/safety/ice/carbon-monoxide-poisoning-ice-shelters.html",
+      "publisher": "Minnesota DNR",
+      "shortTitle": "Carbon monoxide poisoning in ice shelters",
+      "group": "Government/agency",
+      "type": "official-agency",
+      "checked": "2026-12-05",
+      "status": "text-inspected",
+      "scopeNote": "CO detector, vent and propane cylinder advice for heated shelters."
+    },
+    "nws5-cold": {
+      "title": "During extremely cold weather",
+      "url": "https://www.weather.gov/safety/cold-during",
+      "publisher": "National Weather Service",
+      "shortTitle": "During extremely cold weather",
+      "group": "Government/agency",
+      "type": "official-agency",
+      "checked": "2026-12-05",
+      "status": "text-inspected",
+      "scopeNote": "Layers, covered skin, mittens and a warm hat in extreme cold. General cold-weather advice, not ice-fishing rules."
     }
   },
   "trips": {
@@ -9972,15 +10027,16 @@
       "destination": "na-us-mn-001",
       "rich": true,
       "published": "2026-11-13",
-      "updated": "2026-12-02",
+      "updated": "2026-12-05",
       "new": true,
       "hero": {
         "name": "minnesota-rental-planner",
         "alt": "Two short ice rods beside fishing holes in a wooden rental house, with boots, a bag, and a checklist."
       },
-      "quickAnswer": "Choose guided ice fishing if your group needs tackle setup and instruction; choose a fish house rental if you can fish independently. Minnesota Guide Service lists a four-hour rental at $200 for up to three anglers, with tackle extra, and guided trips from $550. Confirm the exact duration, transport and supplies.",
+      "quickAnswer": "Choose a guided ice fishing trip if your group needs tackle, setup and teaching. Choose a rental fish house if you can rig lines and fish on your own. Compare written quotes for hours, transport, bait and rods. Minnesota DNR advises 4 inches of new, clear ice for travel on foot and requires a license on every non-portable shelter.",
       "quickSources": [
-        "daily-mn-service"
+        "mn5-thick",
+        "mn5-shelter"
       ],
       "facts": [
         {
@@ -10304,10 +10360,12 @@
           "title": "What happens if ice or weather changes the plan?",
           "paragraphs": [
             "Ask who decides whether the trip runs, when they contact you, and what happens to your payment. Separate the operator cancelling from your group choosing not to travel. Ask whether a different lake or date requires your agreement.",
-            "Minnesota DNR says there is no completely safe ice. A rental booking, visible tracks, or a thickness measurement does not guarantee a safe route. Check current local conditions and follow the operator’s access instructions; do not drive onto the lake from an old map pin."
+            "Minnesota DNR says there is no completely safe ice. A rental booking, visible tracks, or a thickness measurement does not guarantee a safe route. Check current local conditions and follow the operator’s access instructions; do not drive onto the lake from an old map pin.",
+            "DNR’s thickness guideline for travel on foot is 4 inches of new, clear ice, and 5 to 7 inches for a snowmobile or small ATV. It says to double those numbers on white ice. Ask the operator which vehicle takes you out and how the route was checked that day."
           ],
           "sources": [
             "daily-mn-ice",
+            "mn5-thick",
             "daily-mn-rental"
           ],
           "callouts": [
@@ -10323,7 +10381,8 @@
           "title": "Does a house rental cover your fishing license?",
           "paragraphs": [
             "Treat personal fishing permission and the house arrangements as separate checks. Use the Minnesota license reference, then open the DNR rules for your age, residency, dates, and exact water. Do not assume a rental payment buys a personal license.",
-            "Ask the operator about the house’s required identification and shelter license. Check current rules yourself before fishing. This worksheet does not calculate limits, seasons, or safe ice thickness."
+            "Ask the operator about the house’s required identification and shelter license. Check current rules yourself before fishing. This worksheet does not calculate limits, seasons, or safe ice thickness.",
+            "Minnesota DNR requires all non-portable ice shelters to be licensed, and it counts wheeled fish houses as non-portable. An annual shelter license costs $15 for residents and $37 for non-residents before issuing fees, and it is valid from March 1 through April 30 of the following year. That license belongs to the house. It is not a fishing license for the people inside."
           ],
           "cards": [
             {
@@ -10338,6 +10397,9 @@
               "url": "/environments/ice-fishing/",
               "label": "Plan an ice trip"
             }
+          ],
+          "sources": [
+            "mn5-shelter"
           ]
         },
         {
@@ -10406,6 +10468,10 @@
         {
           "q": "Is the cheapest listed rental the cheapest trip?",
           "a": "Not necessarily. Compare the same hours, guest count and included gear. In the worked day-house example, tackle and electronics add $135 to the $200 rental before unresolved charges."
+        },
+        {
+          "q": "Do I need a shelter license for a rental fish house?",
+          "a": "The shelter license belongs to the house, not to you. Minnesota DNR requires all non-portable ice shelters, wheeled houses included, to be licensed at $15 a year for residents and $37 for non-residents before issuing fees. Ask the operator to confirm it, and check your own fishing license separately."
         }
       ],
       "relatedGuides": [
@@ -10426,17 +10492,17 @@
       "rich": true,
       "answerFirst": true,
       "published": "2026-11-14",
-      "updated": "2026-11-15",
+      "updated": "2026-12-05",
       "new": true,
       "hero": {
         "name": "minnesota-sleeper-packing",
         "alt": "Winter boots, socks, mittens, bedding, food, water, and a short ice rod beside an open bag.",
         "fit": "contain"
       },
-      "quickAnswer": "For a Minnesota rental fish house, pack outdoor layers, waterproof winter boots, dry spares, food, water, and the license your trip requires. Add bedding and cookware for an overnight stay unless the operator supplies them. Confirm rods, bait, transport, and power separately; a heated house does not include every item.",
+      "quickAnswer": "For a Minnesota rental fish house, pack warm outdoor layers, waterproof boots, dry spare socks, food, water and your Minnesota fishing license. Add bedding and cookware for a sleeper unless the operator lists them in writing. Minnesota DNR advises at least 4 inches of new, clear ice for travel on foot, so confirm the transport and access route too.",
       "quickSources": [
         "mn14-dnr",
-        "mn14-jeff"
+        "mn5-thick"
       ],
       "facts": [
         {
@@ -10502,21 +10568,18 @@
             ]
           },
           "sources": [
-            "mn14-jeff",
-            "mn14-river"
+            "mn14-dnr"
           ]
         },
         {
           "id": "examples",
           "title": "Why should you check the exact package?",
           "paragraphs": [
-            "Jeff’s Ice-O-Miniums lists supplied minnows but asks guests to bring rods, tackle, bedding, and cooking equipment. Angle North lists bait and transport, with rods and reels available to rent. Neither example means your own operator offers the same package.",
-            "River Bend’s 2026–27 sleeper list includes a generator and its first fuel tank, while guests bring bedding, food, cookware, and tackle. A provision list can change between seasons. Save the current reply for your dates rather than rely on an old packing screenshot."
+            "Rental packages differ from one operator to the next. Minnesota DNR describes rental houses with pre-drilled holes, heaters and other amenities, but it does not say what any single operator supplies. One house can come with bait and no rods. Another can have beds and no bedding.",
+            "A provision list can also change between seasons. Save the current written reply for your dates rather than rely on an old packing screenshot."
           ],
           "sources": [
-            "mn14-jeff",
-            "mn14-angle",
-            "mn14-river"
+            "mn14-dnr"
           ],
           "table": {
             "heads": [
@@ -10548,7 +10611,7 @@
           "title": "How do you turn a rental package into your own packing list?",
           "paragraphs": [
             "Read the provision list for the house you booked, not just the resort homepage. Mark each item as supplied only after you have an answer for your dates. A mattress does not answer the bedding question, and a cooktop does not answer the cookware question.",
-            "For a concrete example, River Bend Resort’s 2026–27 sleeper list includes foam mattresses, water, live bait, a two-burner cooktop, and a generator with its first tank of gas. Guests bring bedding, food, cooking supplies, and fishing gear. Its day houses have no cooking setup. These are River Bend’s listed arrangements, not a standard Minnesota package."
+            "Read the list line by line. A sleeper list that names mattresses, water, a cooktop and a generator still leaves four questions open: bedding, drinking water, cookware and fuel. Ask whether a day house has any cooking setup at all."
           ],
           "table": {
             "heads": [
@@ -10586,20 +10649,19 @@
               "text": "Read the printed list aloud with your group. Give each shared item one person’s name. Keep personal warm clothes and dry spares on each guest’s list."
             }
           ],
-          "sources": [
-            "mn14-river"
-          ]
+          "sources": []
         },
         {
           "id": "clothes",
           "title": "What should you wear in a heated fish house?",
           "paragraphs": [
-            "Dress for the cold transfer, then remove layers inside as needed. Minnesota DNR recommends warm outdoor clothing and thinner layers for the heated shelter. Its boot advice stresses water protection because slush and spray can wet your feet.",
-            "Lay out one complete outfit before you travel. Sit and bend in it, then put the spare socks and dry clothes in a separate bag. Indoor shoes are a useful optional extra when the operator allows them; keep the outdoor boots ready for the return."
+            "Dress for the cold transfer, then remove layers inside as needed. Minnesota DNR recommends warm clothes for drilling holes and other outside work, and relatively thin layers inside a warm shelter. Its boot advice stresses waterproof boots because standing water, slush and spray from the drill can wet your feet.",
+            "Lay out one complete outfit before you travel. Sit and bend in it, then put the spare socks and dry clothes in a separate bag. Indoor shoes are a useful optional extra when the operator allows them; keep the outdoor boots ready for the return.",
+            "For time outside the house, Minnesota DNR lists a foam life jacket or flotation suit and a set of ice picks as the first two items of ice safety gear. It does not recommend inflatable life jackets for cold-water activities."
           ],
           "sources": [
             "mn14-dnr",
-            "mn14-jeff"
+            "mn5-gear"
           ],
           "cards": [
             {
@@ -10623,10 +10685,7 @@
             "Give every shared item an owner. One person can bring the cooking kit while another handles drinking water and waste bags. Personal medicines, clothing, and required licenses stay on each person’s list.",
             "Write a simple meal plan before shopping. Ask which appliances you may use and whether the listed water is drinking water. A cooktop does not tell you whether the house supplies pans, washing water, soap, or a place to store food."
           ],
-          "sources": [
-            "mn14-jeff",
-            "mn14-service"
-          ],
+          "sources": [],
           "table": {
             "heads": [
               "Shared item",
@@ -10672,8 +10731,7 @@
             "Do not add an auger, generator, or heater to your bag just because another packing list includes one. Ask the operator who provides and operates it. If you rent electronics, request a short lesson before the guide leaves."
           ],
           "sources": [
-            "mn14-dnr",
-            "mn14-service"
+            "mn14-dnr"
           ],
           "cards": [
             {
@@ -10688,6 +10746,72 @@
               "url": "/guides/fishing-gear-quality-tiers/",
               "label": "Compare gear choices"
             }
+          ]
+        },
+        {
+          "id": "ice-thickness",
+          "title": "How thick should the ice be before you travel to the house?",
+          "paragraphs": [
+            "Minnesota DNR publishes thickness guidelines for new, clear ice only. It says white ice, formed when snow melts and refreezes on the lake, is only about half as strong, so you double each number. The agency does not measure ice on Minnesota lakes, and it says there is no such thing as 100 percent safe ice.",
+            "Use the table to question a plan, not to approve one. Ice is seldom the same thickness across one lake, so ask your operator how the route was checked on the day you travel."
+          ],
+          "table": {
+            "caption": "Minnesota DNR guidelines for new, clear ice. DNR says to double each number on white ice.",
+            "heads": [
+              "Load",
+              "New, clear ice",
+              "White ice (doubled)"
+            ],
+            "rows": [
+              [
+                "Any travel",
+                "Under 4 inches: stay off",
+                "Under 8 inches: stay off"
+              ],
+              [
+                "Ice fishing or other activities on foot",
+                "4 inches",
+                "8 inches"
+              ],
+              [
+                "Snowmobile or small ATV",
+                "5 to 7 inches",
+                "10 to 14 inches"
+              ],
+              [
+                "Side-by-side ATV",
+                "7 to 8 inches",
+                "14 to 16 inches"
+              ],
+              [
+                "Small car or SUV",
+                "9 to 10 inches",
+                "18 to 20 inches"
+              ],
+              [
+                "Medium SUV or small truck",
+                "11 to 12 inches",
+                "22 to 24 inches"
+              ],
+              [
+                "Medium truck",
+                "13 inches",
+                "26 inches"
+              ],
+              [
+                "Heavy-duty truck",
+                "16 to 17 inches",
+                "32 to 34 inches"
+              ],
+              [
+                "Heavy-duty truck with wheelhouse shelter",
+                "20 inches or more",
+                "40 inches or more"
+              ]
+            ]
+          },
+          "sources": [
+            "mn5-thick"
           ]
         },
         {
@@ -10758,6 +10882,14 @@
         {
           "q": "Can I save my checklist?",
           "a": "Use Print packing list to print it or save a PDF. Your choices stay in this page and clear on reload."
+        },
+        {
+          "q": "How thick must the ice be to walk to a fish house?",
+          "a": "Minnesota DNR’s guideline for ice fishing or other activities on foot is 4 inches of new, clear ice, and it says to double that on white ice. DNR does not measure lake ice, so ask the operator how the route was checked."
+        },
+        {
+          "q": "Should I wear a life jacket on the ice?",
+          "a": "Minnesota DNR lists a foam life jacket or flotation suit as the first item of ice safety gear. It does not recommend inflatable life jackets for cold water, and it says never to wear a life jacket or flotation suit while driving inside an enclosed vehicle on the ice."
         }
       ],
       "relatedGuides": [
@@ -10774,7 +10906,7 @@
       "title": "First tarpon fishing trip: a Florida starter guide",
       "description": "Choose a Florida tarpon trip by region, season and method. Compare two realistic first-trip plans, pack a small bag and prepare for an in-water release.",
       "category": "FIRST TRIP / FLORIDA",
-      "updated": "2026-11-15",
+      "updated": "2026-12-05",
       "published": "2026-11-15",
       "new": true,
       "destination": "na-us-fl-001",
@@ -10783,7 +10915,7 @@
         "alt": "A silver tarpon swims beneath the surface beside a skiff near mangroves.",
         "fit": "contain"
       },
-      "quickAnswer": "For your first Florida tarpon trip, choose the region and fishing method before you choose a date. Ask the captain to match the tackle and boat to your experience. Plan for catch and release, keep large fish in the water, and agree on a weather alternative before you book.",
+      "quickAnswer": "Before your first Florida tarpon trip, settle the region, method and weather backup with the captain. Florida tarpon are catch and release only: a tarpon over 40 inches must stay in the water, gear is hook and line only, and a multiple hook with natural bait is prohibited. One tarpon tag per person a year covers only a record attempt.",
       "quickSources": [
         "d15-tarpon"
       ],
@@ -10936,7 +11068,44 @@
               "url": "/guides/florida-visitor-fishing-license-planner/",
               "text": "Check the actual outing before you buy a license."
             }
-          ]
+          ],
+          "table": {
+            "caption": "Florida tarpon rules, as listed by FWC (checked December 5, 2026)",
+            "heads": [
+              "Rule",
+              "What FWC lists"
+            ],
+            "rows": [
+              [
+                "Harvest",
+                "Catch and release only"
+              ],
+              [
+                "Fish over 40 inches",
+                "Must remain in the water unless in pursuit of a state or world record with a tarpon tag"
+              ],
+              [
+                "Fish under 40 inches",
+                "If removed from the water, handle with wet hands and support horizontally under the belly"
+              ],
+              [
+                "Gear",
+                "Hook and line only; no snagging, snatch hooking or spearing"
+              ],
+              [
+                "Natural bait",
+                "A multiple hook with live or dead natural bait is prohibited"
+              ],
+              [
+                "Tarpon tag",
+                "One per person per year, bought before fishing, for a Florida state or world record attempt"
+              ],
+              [
+                "Boca Grande Pass, April to June",
+                "No more than three fishing lines from a vessel; no breakaway gear"
+              ]
+            ]
+          }
         },
         {
           "id": "questions",
@@ -11996,9 +12165,9 @@
       "hero": {
         "route": "/trip-types/sight-fishing/"
       },
-      "updated": "2026-11-17",
+      "updated": "2026-12-05",
       "published": "2026-11-10",
-      "quickAnswer": "Sight fishing means finding the fish before you cast. A tailing redfish feeds head-down in shallow water, with its tail above the surface. Look for that feeding posture, then plan your approach. The useful tide depends on the flat: a South Carolina flood-tide rule does not transfer to a Texas bay.",
+      "quickAnswer": "Sight fishing means finding the fish before you cast. A tailing redfish feeds in shallow water with its head down in the grass and its tail exposed to the air, as Texas Parks and Wildlife describes. Red drum prefer water 1 to 4 feet deep along bay edges. The useful tide depends on the flat, so plan by place.",
       "quickSources": [
         "d17-tpwd-red",
         "d17-loco"
@@ -12035,6 +12204,39 @@
           ]
         },
         {
+          "id": "start",
+          "title": "What is sight fishing, and how do beginners start?",
+          "paragraphs": [
+            "Sight fishing is casting to a fish you have already found, instead of casting to water that might hold one. Texas Parks and Wildlife describes fly anglers who sight-cast to “cruising” or “tailing” red drum, and calls stalking the shallow grass flats the ultimate challenge for wade anglers.",
+            "For a first trip, go with someone who knows the flat. TPWD puts red drum in shallow water, 1 to 4 feet deep, along bay edges with submerged vegetation, and notes that they are often in water so shallow that their backs show. That is why a quiet approach and a short, accurate cast matter more than distance."
+          ],
+          "steps": [
+            {
+              "title": "Name the water",
+              "text": "Pick the flat, bay or bank first. Tide, light and access all depend on the place."
+            },
+            {
+              "title": "Agree the access",
+              "text": "Decide with the guide whether you stay in the boat or wade, and how you get back as the water changes."
+            },
+            {
+              "title": "Practise the cast",
+              "text": "Practise a short, quick cast on land or open water before you reach the fish."
+            },
+            {
+              "title": "Learn the signs",
+              "text": "Look for a tail above the surface, a back out of the water or a fish cruising the grass edge."
+            },
+            {
+              "title": "Move quietly, then cast",
+              "text": "Close the distance slowly and put the fly or lure where the guide tells you."
+            }
+          ],
+          "sources": [
+            "d17-tpwd-red"
+          ]
+        },
+        {
           "id": "conditions",
           "title": "When do redfish tail?",
           "paragraphs": [
@@ -12055,7 +12257,7 @@
               ],
               [
                 "Depth",
-                "Shallow water; no tailing-depth threshold stated.",
+                "Red drum prefer shallow water, 1 to 4 feet deep; no tailing-depth threshold stated.",
                 "About a foot of water over the flat is the guide’s starting point."
               ],
               [
@@ -12161,6 +12363,10 @@
       ],
       "faq": [
         {
+          "q": "What is sight fishing?",
+          "a": "Sight fishing means you find the fish first and then cast to it. On a redfish flat that fish is often tailing: feeding head-down in shallow grass with its tail in the air."
+        },
+        {
           "q": "Is a tailing redfish feeding?",
           "a": "The term describes a redfish feeding head-down with its tail exposed above shallow water."
         },
@@ -12183,6 +12389,10 @@
         {
           "q": "Should you wade through tall marsh grass?",
           "a": "LoCo Fly Charters advises against it in its local flats guidance because of soft mud, deeper water and oysters. Use an agreed access route."
+        },
+        {
+          "q": "How shallow is the water where redfish feed?",
+          "a": "Texas Parks and Wildlife says red drum prefer shallow water 1 to 4 feet deep along bay edges with submerged vegetation, and are often in water so shallow that their backs are exposed. It gives no set depth for tailing."
         }
       ]
     },
@@ -12499,6 +12709,324 @@
         {
           "q": "When do Ontario fly-in camps operate?",
           "a": "Castward has no confirmed operating dates for these camps. One published visit to Kaby Lodge took place in early June. Ask the operator for its dates, then check the open season for the zone."
+        }
+      ]
+    },
+    "ice-fishing": {
+      "rich": true,
+      "answerFirst": true,
+      "title": "Ice fishing: what to wear and how thick the ice must be",
+      "seoTitle": "Ice fishing trips: what to wear and ice thickness",
+      "description": "What to wear on a first ice fishing trip, the Minnesota DNR ice thickness numbers by load, heated-shelter safety and ice fishing trips to compare.",
+      "category": "TRIP STYLE / ICE FISHING",
+      "destination": "na-us-mn-001",
+      "hero": {
+        "route": "/trip-types/ice-fishing/"
+      },
+      "updated": "2026-12-05",
+      "published": "2026-11-10",
+      "quickAnswer": "For a first ice fishing trip, dress in layers: warm outdoor clothes for drilling holes and thinner layers for a heated shelter, as Minnesota DNR advises. Add waterproof boots, a warm hat and mittens. Carry a foam life jacket or flotation suit and ice picks, and stay off new, clear ice that is under 4 inches thick.",
+      "quickSources": [
+        "mn14-dnr",
+        "mn5-gear",
+        "mn5-thick"
+      ],
+      "facts": [
+        {
+          "label": "On foot",
+          "value": "4 in of new, clear ice"
+        },
+        {
+          "label": "White ice",
+          "value": "Double the number"
+        },
+        {
+          "label": "Wear first",
+          "value": "Foam flotation"
+        }
+      ],
+      "relatedGuides": [
+        "minnesota-ice-fishing-packing-list",
+        "minnesota-fish-house-rental-checklist",
+        "fishing-layering-system-guide"
+      ],
+      "sections": [
+        {
+          "id": "wear",
+          "title": "What should you wear for your first ice fishing trip?",
+          "paragraphs": [
+            "Ice fishing is short spells of cold and long spells of warmth. Minnesota DNR points out that more people now fish inside heated shelters, so you want warm clothes for drilling and scooping holes and relatively thin layers for the time inside.",
+            "Feet go first. DNR says boots often get wet from standing water, slush or the spray from drilling a hole, and tells new anglers to seriously consider waterproof boots. The National Weather Service adds that mittens are better than gloves in extreme cold and that you should cover exposed skin and keep it dry."
+          ],
+          "table": {
+            "caption": "First-trip clothing and safety gear, with the agency behind each line",
+            "heads": [
+              "Item",
+              "What the agency says",
+              "Agency"
+            ],
+            "rows": [
+              [
+                "Layers",
+                "Warm clothes for outside work; relatively thin layers inside a warm shelter",
+                "Minnesota DNR"
+              ],
+              [
+                "Boots",
+                "Waterproof boots; disposable toe warmers are an option",
+                "Minnesota DNR"
+              ],
+              [
+                "Hands and head",
+                "Mittens are better than gloves; wear a warm hat and cover exposed skin",
+                "National Weather Service"
+              ],
+              [
+                "Flotation",
+                "Foam life jacket or flotation suit; inflatable life jackets are not recommended for cold water",
+                "Minnesota DNR"
+              ],
+              [
+                "Ice picks",
+                "A sharp set gives you the best chance of pulling yourself out of the water",
+                "Minnesota DNR"
+              ],
+              [
+                "Ice cleats",
+                "Prevent slips and falls on slick, new ice",
+                "Minnesota DNR"
+              ],
+              [
+                "Whistle",
+                "Keep it around your neck and easy to reach",
+                "Minnesota DNR"
+              ]
+            ]
+          },
+          "sources": [
+            "mn14-dnr",
+            "mn5-gear",
+            "nws5-cold"
+          ],
+          "callouts": [
+            {
+              "kind": "warning",
+              "title": "Take flotation off in a vehicle",
+              "text": "Minnesota DNR says never to wear a life jacket or flotation suit while driving inside an enclosed vehicle on the ice. It can make it very difficult to climb out if the vehicle breaks through."
+            }
+          ]
+        },
+        {
+          "id": "ice-thickness",
+          "title": "How thick does ice need to be for ice fishing?",
+          "paragraphs": [
+            "Minnesota DNR publishes thickness guidelines for new, clear ice only. It says white ice, formed when snow melts and refreezes on the lake, is only about half as strong, so you double each number. The agency does not measure ice on Minnesota lakes, and it says there is no such thing as 100 percent safe ice.",
+            "Use the table to question a plan, not to approve one. Ice is seldom the same thickness across one lake, so ask your operator how the route was checked on the day you travel.",
+            "To measure, DNR says to make a hole with a chisel, drill or auger, hook a tape measure on the bottom edge of the ice and read it at the surface. Its page on shelters says to check thickness at least every 150 feet."
+          ],
+          "table": {
+            "caption": "Minnesota DNR guidelines for new, clear ice. DNR says to double each number on white ice.",
+            "heads": [
+              "Load",
+              "New, clear ice",
+              "White ice (doubled)"
+            ],
+            "rows": [
+              [
+                "Any travel",
+                "Under 4 inches: stay off",
+                "Under 8 inches: stay off"
+              ],
+              [
+                "Ice fishing or other activities on foot",
+                "4 inches",
+                "8 inches"
+              ],
+              [
+                "Snowmobile or small ATV",
+                "5 to 7 inches",
+                "10 to 14 inches"
+              ],
+              [
+                "Side-by-side ATV",
+                "7 to 8 inches",
+                "14 to 16 inches"
+              ],
+              [
+                "Small car or SUV",
+                "9 to 10 inches",
+                "18 to 20 inches"
+              ],
+              [
+                "Medium SUV or small truck",
+                "11 to 12 inches",
+                "22 to 24 inches"
+              ],
+              [
+                "Medium truck",
+                "13 inches",
+                "26 inches"
+              ],
+              [
+                "Heavy-duty truck",
+                "16 to 17 inches",
+                "32 to 34 inches"
+              ],
+              [
+                "Heavy-duty truck with wheelhouse shelter",
+                "20 inches or more",
+                "40 inches or more"
+              ]
+            ]
+          },
+          "sources": [
+            "mn5-thick",
+            "mn5-gear",
+            "mn5-shelter"
+          ]
+        },
+        {
+          "id": "shelter",
+          "title": "What should you check in a heated shelter?",
+          "paragraphs": [
+            "A propane heater uses oxygen and gives off carbon monoxide. Minnesota DNR says every ice shelter should have a carbon monoxide detector, and that a shelter heated with propane needs a vent near the top and another within one foot of the ground.",
+            "Snow can block those vents overnight, so keep them clear. DNR also says propane cylinders stay outside the shelter, apart from a small 1 lb cylinder on a portable heater, and that sunflower-type heaters never belong inside. In a rental, ask the operator to show you the detector and the vents before they leave."
+          ],
+          "checklist": [
+            "Find the carbon monoxide detector and test it.",
+            "Check the top vent and the low vent for snow.",
+            "Ask where the propane cylinder sits and who changes it.",
+            "Get fresh air at once if you feel a headache, nausea or dizziness."
+          ],
+          "sources": [
+            "mn5-co"
+          ]
+        },
+        {
+          "id": "first-trip",
+          "title": "Who does ice fishing suit, and how do you start?",
+          "paragraphs": [
+            "Ice fishing suits anglers who want a winter trip and can confirm local support. A winter date alone does not establish safe ice, and the trip depends on current local conditions.",
+            "Minnesota DNR says it is best to learn from an experienced ice angler. It also suggests renting a shelter from a resort on a popular lake before you buy an auger, shelter or sonar, because rental houses come with pre-drilled holes and heaters. You do not need much tackle: DNR notes that a small open-water reel on a short rod will do."
+          ],
+          "steps": [
+            {
+              "title": "Pick the support",
+              "text": "Choose an experienced companion, a guided session or a rental house, and get the supplied gear in writing."
+            },
+            {
+              "title": "Lay out the outfit",
+              "text": "Warm outer layers, thin inner layers, waterproof boots, mittens and a hat, plus dry spare socks."
+            },
+            {
+              "title": "Pack the safety gear",
+              "text": "Foam life jacket or flotation suit, ice picks, whistle and ice cleats."
+            },
+            {
+              "title": "Ask about the ice",
+              "text": "Ask how the route was checked that day and which vehicle, if any, takes you out."
+            },
+            {
+              "title": "Carry the rules",
+              "text": "Buy the license for your age and residency and save the current regulations to your phone."
+            }
+          ],
+          "sources": [
+            "mn14-dnr",
+            "mn5-gear"
+          ],
+          "cards": [
+            {
+              "title": "Ice fishing water guide",
+              "url": "/environments/ice-fishing/",
+              "text": "Guide or rental, the route check and a simple panfish setup."
+            },
+            {
+              "title": "Minnesota ice fishing packing list",
+              "url": "/guides/minnesota-ice-fishing-packing-list/",
+              "text": "A tick-off list for a day house or a sleeper."
+            },
+            {
+              "title": "Fish house rental checklist",
+              "url": "/guides/minnesota-fish-house-rental-checklist/",
+              "text": "Compare a guided trip with a rental quote."
+            },
+            {
+              "title": "Minnesota fishing license",
+              "url": "/fishing-licenses/us-minnesota/",
+              "text": "Check the option for your age, residency and dates."
+            }
+          ]
+        },
+        {
+          "id": "trips",
+          "title": "Which ice fishing trips can you compare?",
+          "paragraphs": [
+            "These trip pages cover named winter waters. Each one carries its own sources, license link and season notes. A place on this list does not confirm an operator, a date or safe ice."
+          ],
+          "cards": [
+            {
+              "title": "Upper Red Lake ice fishing",
+              "url": "/north-america/united-states/minnesota/upper-red-lake-ice-fishing/",
+              "text": "Minnesota walleye water with rental houses."
+            },
+            {
+              "title": "Lake of the Woods",
+              "url": "/north-america/united-states/minnesota/lake-of-the-woods-minnesota-base-walleye-and-reservoir-fishing/",
+              "text": "Sleeper-house country on the Minnesota side."
+            },
+            {
+              "title": "Waubay Lake ice fishing",
+              "url": "/north-america/united-states/south-dakota/waubay-lake-ice-fishing/",
+              "text": "South Dakota perch, walleye and smallmouth water."
+            },
+            {
+              "title": "Quartz Lake winter ice fishing",
+              "url": "/north-america/united-states/alaska/quartz-lake-ice-fishing/",
+              "text": "An Interior Alaska stocked lake."
+            },
+            {
+              "title": "Lake Simcoe ice fishing",
+              "url": "/north-america/canada/ontario/lake-simcoe-ice-fishing/",
+              "text": "Ontario hut fishing north of Toronto."
+            },
+            {
+              "title": "Lake Winnipeg greenbacks",
+              "url": "/trip-types/lake-winnipeg-greenbacks/",
+              "text": "The Manitoba walleye name to ask for."
+            },
+            {
+              "title": "Find ice fishing on the atlas",
+              "url": "/atlas/?style=ice-fishing",
+              "text": "See every matching destination on the map."
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What should I wear for my first ice fishing trip?",
+          "a": "Dress in layers: warm outdoor clothes for drilling holes and thinner layers for a heated shelter, as Minnesota DNR advises. Add waterproof boots, a warm hat and mittens, and wear a foam life jacket or flotation suit on the ice."
+        },
+        {
+          "q": "How thick should ice be for ice fishing?",
+          "a": "Minnesota DNR’s guideline is 4 inches of new, clear ice for ice fishing on foot and 5 to 7 inches for a snowmobile or small ATV. Double those numbers on white ice. DNR says no ice is 100 percent safe."
+        },
+        {
+          "q": "Can I wear an inflatable life jacket for ice fishing?",
+          "a": "Minnesota DNR does not recommend inflatable life jackets for cold-water activities because they may not inflate properly in low temperatures. It says to choose a foam life jacket or a flotation suit."
+        },
+        {
+          "q": "Are mittens or gloves better on the ice?",
+          "a": "The National Weather Service says mittens are better than gloves in extreme cold. It also says to cover exposed skin and keep it dry."
+        },
+        {
+          "q": "Do I need to buy an auger and a shelter for a first trip?",
+          "a": "No. Minnesota DNR suggests renting an ice fishing shelter from a resort first, because rental houses have pre-drilled holes and heaters. Buy the big items after you know you like it."
+        },
+        {
+          "q": "Does a heated fish house need a carbon monoxide detector?",
+          "a": "Minnesota DNR says every ice shelter should have a carbon monoxide detector, and that a propane-heated shelter needs a vent near the top and one within a foot of the ground. Keep both clear of snow."
         }
       ]
     }

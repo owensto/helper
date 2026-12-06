@@ -508,22 +508,43 @@
         "url": "https://www.gov.mb.ca/elicensing/fees.html"
       },
       "buyUrl": "https://www.manitobaelicensing.ca/",
-      "summary": "Visitors aged 16 and older generally need a Manitoba angling licence. A licence's expiry date does not determine when a fishing season is open.",
+      "summary": "Buy a Manitoba angling licence online at manitobaelicensing.ca, at a participating store or by phone. From April 1, 2026 the annual licence costs $29.40 for Manitoba residents, $45.15 for other Canadian residents and $72.45 for non-Canadian residents; a one-day licence costs $13.65, $18.90 or $27.30. Manitoba residents aged 65 or older need no licence.",
       "whoNeedsOne": [
-        "Canadian and foreign visitors aged 16 and older, unless exempt."
+        "Manitoba residents aged 16 to 64.",
+        "Canadian residents and non-Canadian residents aged 16 and older.",
+        "A visiting youth under 16 who wants their own limit of fish."
       ],
-      "exemptions": [],
+      "exemptions": [
+        "Manitoba residents aged 65 or older (carry proof of age and Manitoba residency).",
+        "Manitoba residents who are active military members or veterans of the Canadian Armed Forces (carry proof of residency and the service card).",
+        "Manitoba resident youth under 16 (carry proof of age).",
+        "Visiting youth under 16 who fish with a licence holder or an exempt angler; their catch counts toward that person's limit.",
+        "Status Indians.",
+        "Everyone on Family Fishing Weekends, except in federal parks."
+      ],
       "options": [
         {
-          "name": "Canadian visitor annual",
+          "name": "Non-Canadian resident one-day",
           "who": "non-resident",
-          "duration": "May 1, 2026 to April 30, 2027",
-          "price": 45.15,
+          "duration": "1 day",
+          "price": 27.3,
           "currency": "CAD",
-          "water": "freshwater"
+          "water": "freshwater",
+          "compare": "short",
+          "tripDays": 1
         },
         {
-          "name": "Canadian visitor 1-day",
+          "name": "Non-Canadian resident annual",
+          "who": "non-resident",
+          "duration": "May 1, 2026 to April 30, 2027",
+          "price": 72.45,
+          "currency": "CAD",
+          "water": "freshwater",
+          "compare": "annual",
+          "tripDays": 365
+        },
+        {
+          "name": "Canadian resident one-day",
           "who": "non-resident",
           "duration": "1 day",
           "price": 18.9,
@@ -531,18 +552,26 @@
           "water": "freshwater"
         },
         {
-          "name": "Foreign visitor annual",
+          "name": "Canadian resident annual",
           "who": "non-resident",
           "duration": "May 1, 2026 to April 30, 2027",
-          "price": 72.45,
+          "price": 45.15,
           "currency": "CAD",
           "water": "freshwater"
         },
         {
-          "name": "Foreign visitor 1-day",
-          "who": "non-resident",
+          "name": "Manitoba resident one-day",
+          "who": "resident",
           "duration": "1 day",
-          "price": 27.3,
+          "price": 13.65,
+          "currency": "CAD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Manitoba resident annual",
+          "who": "resident",
+          "duration": "May 1, 2026 to April 30, 2027",
+          "price": 29.4,
           "currency": "CAD",
           "water": "freshwater"
         }
@@ -551,28 +580,197 @@
       "saltwater": null,
       "guidedTrips": null,
       "keyRules": [
-        "Carry the licence on paper or an electronic device.",
-        "Follow the separate season dates for your water.",
-        "Family Fishing Weekends: June 12–14, 2026 and February 20–22, 2027. No angling licence is needed, except in federal parks. All other rules still apply."
+        "Carry the licence on paper or on an electronic device and show it to an Officer on request.",
+        "The time of licence validity has no impact on season dates.",
+        "A Manitoba angling licence is not valid in national parks.",
+        "Set fines in the 2026 guide: $298 for fishing without a licence and $174 for failure to carry it.",
+        "Family Fishing Weekends: June 12-14, 2026 and February 20-22, 2027, except in federal parks."
       ],
-      "howToBuy": "Buy online through Manitoba eLicensing, at a participating store, or by phone.",
+      "howToBuy": "Buy online at manitobaelicensing.ca (credit card), from a participating retailer or government office, or through the call centre at 1-877-880-1203 (credit card; allow ten business days for mail).",
       "sources": [
         {
-          "title": "Licence fees effective April 1, 2026",
+          "title": "Manitoba eLicensing: licence and permit fees effective April 1, 2026",
           "url": "https://www.gov.mb.ca/elicensing/fees.html"
         },
         {
-          "title": "Manitoba 2026 Angler's Guide",
+          "title": "Manitoba Anglers' Guide 2026 (licences, residency, exemptions, Family Fishing Weekends)",
           "url": "https://www.gov.mb.ca/nrnd/fish-wildlife/pubs/fish_wildlife/fish/angling-guide.pdf"
         },
         {
-          "title": "Manitoba eLicensing purchase methods",
+          "title": "Manitoba eLicensing: questions on purchases",
           "url": "https://payment.manitoba.ca/elicensing/faqs.html"
         }
       ],
-      "checked": "2026-11-27",
-      "checkOfficial": "Prices use the government's 2026 fee table. The guide lists base amounts before GST; confirm the final total and youth conditions.",
-      "contentModified": "2026-11-15"
+      "checked": "2026-12-05",
+      "checkOfficial": "Prices are from the government's fee page of April 1, 2026. Confirm the final total at checkout.",
+      "contentModified": "2026-12-05",
+      "title": "Manitoba Fishing License Online: 2026 Cost & Who Needs One",
+      "description": "Manitoba fishing licence 2026: residents $29.40, other Canadians $45.15, non-Canadians $72.45 a year; 1-day $13.65 to $27.30. Buy online. Seniors 65+ free.",
+      "feeTables": [
+        {
+          "title": "Manitoba angling licence fees from April 1, 2026",
+          "intro": "The Anglers' Guide prints the fee before tax with the note 'GST to be added at time of purchase'. The eLicensing fee page prints the amount you pay, which is the guide fee plus 5%.",
+          "columns": [
+            "Angler",
+            "One-day (guide fee)",
+            "One-day (fee page)",
+            "Annual (guide fee)",
+            "Annual (fee page)"
+          ],
+          "rows": [
+            [
+              "Manitoba resident, age 16 to 64",
+              "$13.00",
+              "$13.65",
+              "$28.00",
+              "$29.40"
+            ],
+            [
+              "Manitoba resident, age 65 and older",
+              "No licence required",
+              "No licence required",
+              "No licence required",
+              "No licence required"
+            ],
+            [
+              "Manitoba resident active military member or veteran",
+              "No licence required",
+              "No licence required",
+              "No licence required",
+              "No licence required"
+            ],
+            [
+              "Canadian resident, age 16 and older",
+              "$18.00",
+              "$18.90",
+              "$43.00",
+              "$45.15"
+            ],
+            [
+              "Non-Canadian resident, age 16 and older",
+              "$26.00",
+              "$27.30",
+              "$69.00",
+              "$72.45"
+            ]
+          ],
+          "note": "All amounts are Canadian dollars. The annual licence is valid from May 1, 2026 to April 30, 2027. Licences are not transferable or refundable.",
+          "sources": [
+            {
+              "title": "Manitoba eLicensing: licence and permit fees effective April 1, 2026",
+              "url": "https://www.gov.mb.ca/elicensing/fees.html"
+            },
+            {
+              "title": "Manitoba Anglers' Guide 2026 (licences, residency, exemptions, Family Fishing Weekends)",
+              "url": "https://www.gov.mb.ca/nrnd/fish-wildlife/pubs/fish_wildlife/fish/angling-guide.pdf"
+            }
+          ],
+          "checked": "2026-12-05"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "One day on the Red River or a lodge lake as a US visitor",
+            "permit": "Non-Canadian one-day licence: $27.30.",
+            "authority": "Manitoba eLicensing fee page",
+            "source": "https://www.gov.mb.ca/elicensing/fees.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Three or more fishing days as a US visitor",
+            "permit": "Non-Canadian annual licence: $72.45. Three one-day licences cost $81.90.",
+            "authority": "Manitoba eLicensing fee page",
+            "source": "https://www.gov.mb.ca/elicensing/fees.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Visitor from another province",
+            "permit": "Canadian resident one-day $18.90 or annual $45.15. Three one-day licences cost $56.70.",
+            "authority": "Manitoba eLicensing fee page",
+            "source": "https://www.gov.mb.ca/elicensing/fees.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Children under 16 from outside Manitoba",
+            "permit": "No licence if they fish with a licence holder and share that person's limit. Buy a licence for their own limit.",
+            "authority": "Manitoba Anglers' Guide 2026",
+            "source": "https://www.gov.mb.ca/nrnd/fish-wildlife/pubs/fish_wildlife/fish/angling-guide.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Riding Mountain or another national park",
+            "permit": "A Manitoba angling licence is not valid in national parks. Use the Parks Canada permit.",
+            "authority": "Manitoba Anglers' Guide 2026",
+            "source": "https://www.gov.mb.ca/nrnd/fish-wildlife/pubs/fish_wildlife/fish/angling-guide.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Ontario or Saskatchewan border lakes",
+            "permit": "Either province's licence is valid on the named border waters, for example Lake of the Prairies upstream from the Shellmouth Dam (Manitoba or Saskatchewan).",
+            "authority": "Manitoba Anglers' Guide 2026",
+            "source": "https://www.gov.mb.ca/nrnd/fish-wildlife/pubs/fish_wildlife/fish/angling-guide.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Family Fishing Weekend",
+            "permit": "No licence on June 12-14, 2026 and February 20-22, 2027, except in federal parks. All other rules apply.",
+            "authority": "Manitoba Anglers' Guide 2026",
+            "source": "https://www.gov.mb.ca/nrnd/fish-wildlife/pubs/fish_wildlife/fish/angling-guide.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Phone order before a trip",
+            "permit": "Licences ordered by phone come by mail: allow a minimum of ten business days. Buy online to get it at once.",
+            "authority": "Manitoba eLicensing questions",
+            "source": "https://payment.manitoba.ca/elicensing/faqs.html",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Pick your residency class: Manitoba, Canadian or non-Canadian.",
+          "Count the days: the annual licence is cheaper from the third one-day licence.",
+          "Buy online with an email address and a credit card, or at a participating store.",
+          "Check that your trip is inside May 1, 2026 to April 30, 2027 for the annual licence.",
+          "Read the season dates for your water: the licence dates do not set the season.",
+          "Carry the licence on paper or on your phone.",
+          "Buy a Parks Canada permit instead for a national park."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Can I buy a Manitoba fishing licence online?",
+          "a": "Yes. Buy at manitobaelicensing.ca with an email address and a credit card. You can also buy from a participating vendor or through the call centre at 1-877-880-1203."
+        },
+        {
+          "q": "How much is a Manitoba fishing licence in 2026?",
+          "a": "From April 1, 2026 the annual licence is $29.40 for Manitoba residents, $45.15 for Canadian residents and $72.45 for non-Canadian residents. One-day licences are $13.65, $18.90 and $27.30."
+        },
+        {
+          "q": "How much is a Manitoba fishing licence for Americans?",
+          "a": "A non-Canadian resident pays $27.30 for one day or $72.45 for the annual licence, in Canadian dollars."
+        },
+        {
+          "q": "Do seniors need a fishing licence in Manitoba?",
+          "a": "A Manitoba resident aged 65 or older needs no licence but must show proof of age and Manitoba residency. Seniors from outside Manitoba buy the Canadian resident or non-Canadian resident licence."
+        },
+        {
+          "q": "Do kids need a fishing licence in Manitoba?",
+          "a": "Manitoba resident youth under 16 do not. A visiting youth under 16 fishes with a licence holder and shares that person's limit, or buys a licence for their own limit."
+        },
+        {
+          "q": "When does a Manitoba fishing licence expire?",
+          "a": "The 2026 annual angling licence is valid from May 1, 2026 to April 30, 2027."
+        },
+        {
+          "q": "When are the free fishing weekends in Manitoba?",
+          "a": "Family Fishing Weekends are June 12-14, 2026 and February 20-22, 2027 across Manitoba, except in federal parks. All other rules apply."
+        },
+        {
+          "q": "Can I use my Manitoba licence in Riding Mountain National Park?",
+          "a": "No. The Anglers' Guide states that a Manitoba angling licence is not valid in national parks; contact Parks Canada."
+        }
+      ]
     },
     {
       "id": "ca-new-brunswick",
@@ -11085,12 +11283,17 @@
         "url": "https://www.wildlife.nh.gov/licenses-and-permits"
       },
       "buyUrl": "https://www.nhfishandgame.com/",
-      "summary": "Anglers aged 16 or older generally need freshwater or saltwater coverage. A short freshwater licence does not replace separate saltwater coverage.",
+      "summary": "A New Hampshire freshwater fishing license costs residents $45 a year and non-residents $63 a year, $35 for 7 days, $28 for 3 days or $15 for 1 day. Prices include the $1 fish habitat fee and $1 agent fee. Salt water needs the separate $11 saltwater license at 16 and older. Anglers under 16 need no license.",
       "whoNeedsOne": [
-        "Anglers aged 16 or older, unless exempt."
+        "Residents and non-residents aged 16 or older who fish fresh water.",
+        "Anglers aged 16 or older who take finfish from coastal and estuarine waters (recreational saltwater license)."
       ],
       "exemptions": [
-        "Children under 16."
+        "Anglers under 16 years of age (RSA 214:2).",
+        "Resident landowners while on their own land (RSA 214:2).",
+        "People on a licensed for-hire saltwater vessel do not need their own saltwater license (RSA 214:9, XVI).",
+        "Non-residents with a valid Maine or Massachusetts recreational saltwater license, where that state gives New Hampshire license holders the same privilege (RSA 214:9, XVI(c)).",
+        "Legally blind residents can get a fishing license without charge (RSA 214:2, II)."
       ],
       "options": [
         {
@@ -11106,7 +11309,7 @@
         {
           "name": "Non-resident freshwater 3-day",
           "who": "non-resident",
-          "duration": "3 days",
+          "duration": "3 consecutive days",
           "price": 28,
           "currency": "USD",
           "water": "freshwater",
@@ -11115,7 +11318,7 @@
         {
           "name": "Non-resident freshwater 7-day",
           "who": "non-resident",
-          "duration": "7 days",
+          "duration": "7 consecutive days",
           "price": 35,
           "currency": "USD",
           "water": "freshwater",
@@ -11132,6 +11335,22 @@
           "tripDays": 365
         },
         {
+          "name": "Resident freshwater annual",
+          "who": "resident",
+          "duration": "Annual",
+          "price": 45,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident freshwater 1-day",
+          "who": "resident",
+          "duration": "1 day",
+          "price": 10,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
           "name": "Recreational saltwater",
           "who": "any",
           "duration": "Annual",
@@ -11141,26 +11360,48 @@
         }
       ],
       "extras": [],
-      "saltwater": "The department offers a separate Recreational Saltwater Fishing licence.",
-      "guidedTrips": null,
+      "saltwater": "A separate recreational saltwater license ($10 plus the $1 agent fee) is required at age 16 and older to take finfish from coastal and estuarine waters. Passengers on a licensed for-hire vessel are exempt, and New Hampshire honours Maine and Massachusetts saltwater licenses on a reciprocal basis (RSA 214:9, XVI).",
+      "guidedTrips": "On salt water, a person on a for-hire vessel that holds the state for-hire license needs no personal saltwater license (RSA 214:9, XVI). The law gives no such exemption for freshwater guide trips, so each angler aged 16 or older needs a freshwater license.",
       "keyRules": [
-        "The mail application requires a copy of a current driving licence or non-driver photo ID.",
-        "Select the start time and date for a short-term freshwater licence."
+        "Freshwater and saltwater licenses are separate.",
+        "Short-term non-resident licenses run for 1 day, 3 consecutive days or 7 consecutive days.",
+        "Free fishing days do not cover anglers in a fishing tournament (RSA 214:1-e).",
+        "Season dates and bag limits still apply on free fishing days."
       ],
-      "howToBuy": "Use the official licensing service or mail the department's application with payment.",
+      "howToBuy": "Buy through the New Hampshire Fish and Game licensing service online or from a license agent. The $1 agent fee applies to each license type.",
       "sources": [
         {
-          "title": "Official licence application and prices",
-          "url": "https://www.wildlife.nh.gov/sites/g/files/ehbemt746/files/documents/printable-license-app.pdf"
+          "title": "NH Fish and Game rules, Part Fis 1110: License and Permit Fees",
+          "url": "https://gc.nh.gov/rules/state_agencies/fis1100.html"
         },
         {
-          "title": "Fishing licence exemptions",
+          "title": "RSA 214:9: licence types, saltwater licence and Maine/Massachusetts reciprocity",
+          "url": "https://gc.nh.gov/rsa/html/XVIII/214/214-9.htm"
+        },
+        {
+          "title": "RSA 214:2: who needs no licence",
           "url": "https://gc.nh.gov/rsa/html/XVIII/214/214-2.htm"
+        },
+        {
+          "title": "RSA 214:7-a: residents 68 and over",
+          "url": "https://gc.nh.gov/rsa/html/XVIII/214/214-7-a.htm"
+        },
+        {
+          "title": "RSA 214:1-e: fishing without a licence (free days)",
+          "url": "https://gc.nh.gov/rsa/html/XVIII/214/214-1-e.htm"
+        },
+        {
+          "title": "RSA 214-A:4: $1 agent fee",
+          "url": "https://gc.nh.gov/rsa/html/XVIII/214-A/214-A-4.htm"
+        },
+        {
+          "title": "NH Fish and Game: Free Fishing Day, June 6, 2026",
+          "url": "https://nhfishgame.com/2026/05/22/free-fishing-day-in-new-hampshire-is-saturday-june-6/"
         }
       ],
-      "checked": "2026-11-24",
-      "checkOfficial": "Confirm current fees, reciprocity, and charter coverage. The available official application is dated October 2023. Use the authority page to confirm the current online purchase link.",
-      "contentModified": "2026-11-19",
+      "checked": "2026-12-05",
+      "checkOfficial": "Fees are from the department's fee rule (Part Fis 1110). Confirm the checkout total and the current free fishing dates with New Hampshire Fish and Game.",
+      "contentModified": "2026-12-05",
       "freeDays": {
         "has": "yes",
         "rule": "The third Saturday in January and the first Saturday in June each year.",
@@ -11170,7 +11411,194 @@
         "notes": "Season dates, bag limits and all other regulations apply. Fishing tournament participants must still hold a licence.",
         "source": "https://nhfishgame.com/2026/05/22/free-fishing-day-in-new-hampshire-is-saturday-june-6/",
         "checked": "2026-11-24"
-      }
+      },
+      "title": "New Hampshire Fishing License Cost: Resident & Visitor",
+      "description": "New Hampshire fishing license fees: resident $45, non-resident $15 (1 day), $28 (3 days), $35 (7 days), $63 (year). Saltwater $11. Under 16 fish free.",
+      "feeTables": [
+        {
+          "title": "New Hampshire fishing license fees: resident, non-resident and saltwater",
+          "intro": "The fee rule (Fis 1110) sets each license fee. A freshwater license also carries the $1 fish habitat fee (RSA 214:1-g) and the $1 agent fee (RSA 214-A:4). The saltwater license carries the $1 agent fee only.",
+          "columns": [
+            "License",
+            "Rule fee",
+            "With habitat and agent fees",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Resident freshwater fishing (annual)",
+              "$43",
+              "$45",
+              "Fis 1110.01(b)"
+            ],
+            [
+              "Resident freshwater fishing, 1 day",
+              "$8",
+              "$10",
+              "Fis 1110.01(c)"
+            ],
+            [
+              "Resident 68 and over, freshwater (annual)",
+              "$5",
+              "$7, before any transaction fee",
+              "Fis 1110.07(c)"
+            ],
+            [
+              "Non-resident freshwater fishing (annual)",
+              "$61",
+              "$63",
+              "Fis 1110.02(b)"
+            ],
+            [
+              "Non-resident freshwater, 7 days",
+              "$33",
+              "$35",
+              "Fis 1110.02(f)"
+            ],
+            [
+              "Non-resident freshwater, 3 days",
+              "$26",
+              "$28",
+              "Fis 1110.02(g)"
+            ],
+            [
+              "Non-resident freshwater, 1 day",
+              "$13",
+              "$15",
+              "Fis 1110.02(h)"
+            ],
+            [
+              "Recreational saltwater, resident or non-resident",
+              "$10",
+              "$11 (agent fee only)",
+              "Fis 1110.09(m), (n)"
+            ]
+          ],
+          "note": "The senior rule adds 'the applicable habitat fee, agent fee, and transaction fee' to the $5 fee and does not state the transaction fee amount. Residents who held the special over-68 license on June 30, 2015 keep it for life (RSA 214:7-a, II).",
+          "sources": [
+            {
+              "title": "NH Fish and Game rules, Part Fis 1110: License and Permit Fees",
+              "url": "https://gc.nh.gov/rules/state_agencies/fis1100.html"
+            },
+            {
+              "title": "RSA 214:9: licence types, saltwater licence and Maine/Massachusetts reciprocity",
+              "url": "https://gc.nh.gov/rsa/html/XVIII/214/214-9.htm"
+            },
+            {
+              "title": "RSA 214:7-a: residents 68 and over",
+              "url": "https://gc.nh.gov/rsa/html/XVIII/214/214-7-a.htm"
+            },
+            {
+              "title": "RSA 214-A:4: $1 agent fee",
+              "url": "https://gc.nh.gov/rsa/html/XVIII/214-A/214-A-4.htm"
+            }
+          ],
+          "checked": "2026-12-05"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "One day on a lake or river as a visitor",
+            "permit": "Non-resident 1-day freshwater license: $15 ($13 fee + $1 fish habitat + $1 agent).",
+            "authority": "NH Fish and Game rule Fis 1110.02(h)",
+            "source": "https://gc.nh.gov/rules/state_agencies/fis1100.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Long weekend",
+            "permit": "Non-resident 3-day license: $28. Two 1-day licenses cost $30, so the 3-day license is cheaper from day 2.",
+            "authority": "NH Fish and Game rule Fis 1110.02(g)",
+            "source": "https://gc.nh.gov/rules/state_agencies/fis1100.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "A week in the Lakes Region or the White Mountains",
+            "permit": "Non-resident 7-day license: $35 for 7 consecutive days. It costs $7 more than the 3-day license.",
+            "authority": "NH Fish and Game rule Fis 1110.02(f)",
+            "source": "https://gc.nh.gov/rules/state_agencies/fis1100.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Two or more week-long trips in one year",
+            "permit": "Non-resident annual license: $63. Two 7-day licenses cost $70.",
+            "authority": "NH Fish and Game rule Fis 1110.02(b)",
+            "source": "https://gc.nh.gov/rules/state_agencies/fis1100.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Striped bass or other finfish from the coast or Great Bay",
+            "permit": "Recreational saltwater license: $11 for residents and non-residents aged 16 or older. A freshwater license does not cover tidal water.",
+            "authority": "RSA 214:9, XVI; Fis 1110.09",
+            "source": "https://gc.nh.gov/rsa/html/XVIII/214/214-9.htm",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Party boat or charter trip from the coast",
+            "permit": "No personal saltwater license when the for-hire vessel holds the state for-hire license. Ask the captain to confirm the vessel license.",
+            "authority": "RSA 214:9, XVI(a)",
+            "source": "https://gc.nh.gov/rsa/html/XVIII/214/214-9.htm",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "You already hold a Maine or Massachusetts saltwater license",
+            "permit": "New Hampshire accepts it for coastal and estuarine waters where that state gives the same privilege to New Hampshire license holders.",
+            "authority": "RSA 214:9, XVI(c)",
+            "source": "https://gc.nh.gov/rsa/html/XVIII/214/214-9.htm",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Children on the trip",
+            "permit": "No license for anglers under 16.",
+            "authority": "RSA 214:2",
+            "source": "https://gc.nh.gov/rsa/html/XVIII/214/214-2.htm",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Decide fresh water, salt water or both: they are two separate licenses.",
+          "Count your fishing days: 1-day $15, 3-day $28, 7-day $35, annual $63 for visitors.",
+          "Add the $11 saltwater license for any tidal water unless you fish from a licensed for-hire vessel.",
+          "Check if your Maine or Massachusetts saltwater license already covers you.",
+          "Anglers under 16 need no license; residents 68 and over ask for the senior license.",
+          "Read the season dates and bag limits for your water in the current freshwater or saltwater digest.",
+          "Carry the license while you fish."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a New Hampshire fishing license?",
+          "a": "A resident freshwater license is $45 for the year ($43 fee plus the $1 fish habitat fee and the $1 agent fee). A non-resident pays $63 for the year, $35 for 7 days, $28 for 3 days or $15 for 1 day."
+        },
+        {
+          "q": "How much is a non-resident fishing license in New Hampshire?",
+          "a": "The fee rule sets $61 for the annual license, $33 for 7 days, $26 for 3 days and $13 for 1 day. With the $1 fish habitat fee and the $1 agent fee the totals are $63, $35, $28 and $15."
+        },
+        {
+          "q": "Can I get a 1-day fishing license in New Hampshire?",
+          "a": "Yes. The 1-day freshwater license is $10 for residents and $15 for non-residents, with the habitat and agent fees included."
+        },
+        {
+          "q": "At what age do you need a fishing license in New Hampshire?",
+          "a": "At 16. RSA 214:2 exempts persons under 16 years of age while fishing. The saltwater license also starts at 16."
+        },
+        {
+          "q": "Do seniors need a fishing license in New Hampshire?",
+          "a": "Yes. A resident aged 68 or over applies each year for the special senior license. The fee is $5 plus the habitat, agent and transaction fees. Residents who held the special license on June 30, 2015 keep it for life."
+        },
+        {
+          "q": "Do I need a saltwater fishing license in New Hampshire?",
+          "a": "Yes, at age 16 or older, to take finfish from coastal and estuarine waters. It costs $11 ($10 fee plus the $1 agent fee) for residents and non-residents. You do not need it on a licensed for-hire vessel."
+        },
+        {
+          "q": "Does New Hampshire accept a Maine or Massachusetts saltwater license?",
+          "a": "Yes, for non-residents, where that state gives New Hampshire license holders the same privilege. The rule is RSA 214:9, XVI(c)."
+        },
+        {
+          "q": "When is free fishing day in New Hampshire?",
+          "a": "State law lets the department set 2 days a year when no license is required. The department's 2026 summer Free Fishing Day was Saturday, June 6, for residents and non-residents. Tournament anglers still need a license."
+        }
+      ]
     },
     {
       "id": "us-new-jersey",
@@ -12644,13 +13072,17 @@
         "url": "https://www.dnr.sc.gov/licenses/pricingnonresident.html"
       },
       "buyUrl": "https://www.gooutdoorssouthcarolina.com/",
-      "summary": "Anglers aged 16 or older generally need freshwater or saltwater coverage. A licence is required from the beach unless an exemption applies.",
+      "summary": "An out-of-state angler pays $11 for a 14-day South Carolina freshwater license or $35 for a year. Saltwater is a separate license: $10 for 1 day, $35 for 7 days or $75 for a year. Residents pay $10 a year for fresh water and $15 for salt water. Everyone aged 16 or older needs a license.",
       "whoNeedsOne": [
-        "Recreational anglers aged 16 or older, unless exempt."
+        "Residents and non-residents aged 16 or older who fish fresh water.",
+        "Anyone aged 16 or older who fishes salt water, including from the shore, or gathers oysters, clams, shrimp or crabs.",
+        "Everyone aged 16 or older in a boat that is fishing."
       ],
       "exemptions": [
-        "Children under 16 for ordinary recreational angling.",
-        "Saltwater anglers on licensed public piers or hired licensed charter vessels."
+        "Anglers under 16.",
+        "Saltwater anglers on an SCDNR-licensed charter vessel or an SCDNR-licensed pier.",
+        "South Carolina residents stationed out of state with the military, home on leave, with their official leave papers.",
+        "Residents only: fresh water on July 4 and on the day the state observes National Memorial Day (S.C. Code 50-9-730)."
       ],
       "options": [
         {
@@ -12666,12 +13098,20 @@
         {
           "name": "Non-resident freshwater annual",
           "who": "non-resident",
-          "duration": "1 year",
+          "duration": "1 year from purchase",
           "price": 35,
           "currency": "USD",
           "water": "freshwater",
           "compare": "annual",
           "tripDays": 365
+        },
+        {
+          "name": "Non-resident freshwater 3-year",
+          "who": "non-resident",
+          "duration": "3 years from purchase",
+          "price": 105,
+          "currency": "USD",
+          "water": "freshwater"
         },
         {
           "name": "Non-resident saltwater 1-day",
@@ -12692,8 +13132,40 @@
         {
           "name": "Non-resident saltwater annual",
           "who": "non-resident",
-          "duration": "1 year",
+          "duration": "1 year from purchase",
           "price": 75,
+          "currency": "USD",
+          "water": "saltwater"
+        },
+        {
+          "name": "Resident freshwater 14-day",
+          "who": "resident",
+          "duration": "14 consecutive days",
+          "price": 5,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident freshwater annual",
+          "who": "resident",
+          "duration": "1 year from purchase",
+          "price": 10,
+          "currency": "USD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident saltwater 14-day",
+          "who": "resident",
+          "duration": "14 consecutive days",
+          "price": 10,
+          "currency": "USD",
+          "water": "saltwater"
+        },
+        {
+          "name": "Resident saltwater annual",
+          "who": "resident",
+          "duration": "1 year from purchase",
+          "price": 15,
           "currency": "USD",
           "water": "saltwater"
         }
@@ -12706,30 +13178,40 @@
           "currency": "USD"
         }
       ],
-      "saltwater": "Separate coverage applies. The boundary is usually US 17, but named exceptions change it.",
-      "guidedTrips": "A hired SCDNR-licensed saltwater charter vessel covers clients' individual saltwater licence requirement.",
+      "saltwater": "A separate saltwater license applies, from the shore too. The freshwater/saltwater dividing line on coastal creeks and rivers is typically U.S. Highway 17, with ten exceptions.",
+      "guidedTrips": "You do not need a saltwater license to fish from an SCDNR-licensed charter vessel or an SCDNR-licensed pier.",
       "keyRules": [
-        "Carry the required licence while you fish.",
-        "Nongame fishing devices can require extra permits, including for children."
+        "Licenses, permits and tags must be in your possession while you fish, with ID that shows your name and address.",
+        "Annual licenses are valid for 1 year from the date of purchase.",
+        "A person licensed by another state as a resident cannot hold a South Carolina resident license.",
+        "A freshwater license is required to use nongame devices; tags and permits for those are extra."
       ],
-      "howToBuy": "Use the SCDNR online licence service or a licence agent.",
+      "howToBuy": "Buy on the SCDNR website or at an SCDNR office. Bring a state-issued ID (visitors from other countries can use a passport).",
       "sources": [
         {
-          "title": "Non-resident prices",
+          "title": "SCDNR: non-resident license prices",
           "url": "https://www.dnr.sc.gov/licenses/pricingnonresident.html"
         },
         {
-          "title": "Licence questions",
+          "title": "SCDNR: resident license prices",
+          "url": "https://www.dnr.sc.gov/licenses/pricingresident.html"
+        },
+        {
+          "title": "SCDNR: license questions",
           "url": "https://www.dnr.sc.gov/licenses/faqs.html"
         },
         {
-          "title": "General licence requirements",
+          "title": "SCDNR: general license requirements",
           "url": "https://www.dnr.sc.gov/licenses/genlicense.html"
+        },
+        {
+          "title": "S.C. Code Title 50, Chapter 9 (Section 50-9-730, free fishing days)",
+          "url": "https://www.scstatehouse.gov/code/t50c009.php"
         }
       ],
-      "checked": "2026-11-25",
+      "checked": "2026-12-05",
       "checkOfficial": "Use the authority page to confirm the current online purchase link.",
-      "contentModified": "2026-11-19",
+      "contentModified": "2026-12-05",
       "freeDays": {
         "has": "yes",
         "rule": "July Fourth and the day the state observes National Memorial Day each year (S.C. Code 50-9-730).",
@@ -12739,7 +13221,186 @@
         "notes": "Residents only, freshwater recreational fishing only. Commercial fishing not included.",
         "source": "https://www.scstatehouse.gov/code/t50c009.php",
         "checked": "2026-11-22"
-      }
+      },
+      "title": "South Carolina Fishing License Cost: Out-of-State Fees",
+      "description": "South Carolina out-of-state fishing license: freshwater $11 (14 days) or $35 a year; saltwater $10 (1 day), $35 (7 days) or $75 a year. Resident fees too.",
+      "feeTables": [
+        {
+          "title": "South Carolina fishing license fees: freshwater and saltwater, resident and non-resident",
+          "intro": "SCDNR sells freshwater and saltwater licenses separately. Annual and 3-year licenses run from the date of purchase.",
+          "columns": [
+            "License",
+            "Resident",
+            "Non-resident"
+          ],
+          "rows": [
+            [
+              "Freshwater, 14 consecutive days",
+              "$5",
+              "$11"
+            ],
+            [
+              "Freshwater, annual",
+              "$10",
+              "$35"
+            ],
+            [
+              "Freshwater, 3 years",
+              "$30",
+              "$105"
+            ],
+            [
+              "Saltwater, 1 day",
+              "Not listed",
+              "$10"
+            ],
+            [
+              "Saltwater, 7 consecutive days",
+              "Not listed",
+              "$35"
+            ],
+            [
+              "Saltwater, 14 consecutive days",
+              "$10",
+              "Not listed"
+            ],
+            [
+              "Saltwater, annual",
+              "$15",
+              "$75"
+            ],
+            [
+              "Saltwater, 3 years",
+              "$45",
+              "Not listed"
+            ],
+            [
+              "Shrimp baiting license and tags (season)",
+              "$25",
+              "$500"
+            ]
+          ],
+          "note": "The coastal dividing line between fresh and salt water is typically U.S. Highway 17, with ten exceptions that SCDNR lists.",
+          "sources": [
+            {
+              "title": "SCDNR: non-resident license prices",
+              "url": "https://www.dnr.sc.gov/licenses/pricingnonresident.html"
+            },
+            {
+              "title": "SCDNR: resident license prices",
+              "url": "https://www.dnr.sc.gov/licenses/pricingresident.html"
+            },
+            {
+              "title": "SCDNR: license questions",
+              "url": "https://www.dnr.sc.gov/licenses/faqs.html"
+            }
+          ],
+          "checked": "2026-12-05"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Lake weekend as a visitor (Murray, Hartwell, Santee Cooper)",
+            "permit": "Non-resident 14-day freshwater license: $11. There is no shorter freshwater license.",
+            "authority": "SCDNR non-resident prices",
+            "source": "https://www.dnr.sc.gov/licenses/pricingnonresident.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Two or more freshwater trips more than 14 days apart",
+            "permit": "Non-resident annual freshwater license: $35, valid 1 year from purchase. Four 14-day licenses cost $44.",
+            "authority": "SCDNR non-resident prices",
+            "source": "https://www.dnr.sc.gov/licenses/pricingnonresident.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "One day of surf or inshore fishing",
+            "permit": "Non-resident 1-day saltwater license: $10. You need it from the beach too.",
+            "authority": "SCDNR non-resident prices; license questions",
+            "source": "https://www.dnr.sc.gov/licenses/faqs.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "A week at the coast",
+            "permit": "Non-resident 7-day saltwater license: $35. Four 1-day licenses cost $40.",
+            "authority": "SCDNR non-resident prices",
+            "source": "https://www.dnr.sc.gov/licenses/pricingnonresident.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Fresh and salt water on one trip",
+            "permit": "Buy both: for example $11 (14-day freshwater) + $35 (7-day saltwater) = $46.",
+            "authority": "SCDNR non-resident prices",
+            "source": "https://www.dnr.sc.gov/licenses/pricingnonresident.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Charter boat or fishing pier",
+            "permit": "No personal saltwater license on an SCDNR-licensed charter vessel or SCDNR-licensed pier.",
+            "authority": "SCDNR license questions",
+            "source": "https://www.dnr.sc.gov/licenses/faqs.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Tidal creek or river near the coast",
+            "permit": "The dividing line is typically U.S. Highway 17, with ten exceptions. Check which side your ramp or bank is on.",
+            "authority": "SCDNR license questions",
+            "source": "https://www.dnr.sc.gov/licenses/faqs.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Memorial Day or July 4",
+            "permit": "The two free days are for residents only and for fresh water only. Visitors still need a license.",
+            "authority": "S.C. Code 50-9-730",
+            "source": "https://www.scstatehouse.gov/code/t50c009.php",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Decide fresh water, salt water or both: they are separate licenses.",
+          "Check which side of U.S. Highway 17 your water is on.",
+          "Visitors: 14-day freshwater $11; saltwater 1-day $10 or 7-day $35.",
+          "Skip the saltwater license only on an SCDNR-licensed charter or pier.",
+          "Bring a state-issued ID or passport for the purchase; a first purchase also asks for a Social Security number.",
+          "Everyone 16 or older in the boat needs a license.",
+          "Carry the license and your ID while you fish."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is an out-of-state fishing license in South Carolina?",
+          "a": "Freshwater: $11 for 14 consecutive days, $35 for a year or $105 for 3 years. Saltwater: $10 for 1 day, $35 for 7 consecutive days or $75 for a year."
+        },
+        {
+          "q": "How much is a South Carolina fishing license for residents?",
+          "a": "Freshwater is $5 for 14 days, $10 for a year or $30 for 3 years. Saltwater is $10 for 14 days, $15 for a year or $45 for 3 years."
+        },
+        {
+          "q": "Can I buy a 1-day fishing license in South Carolina?",
+          "a": "For salt water, yes: the non-resident 1-day saltwater license is $10. For fresh water the shortest license is 14 days ($11 non-resident, $5 resident)."
+        },
+        {
+          "q": "At what age do you need a fishing license in South Carolina?",
+          "a": "SCDNR requires a license from individuals 16 years old and older."
+        },
+        {
+          "q": "Do I need a license to fish from the beach in South Carolina?",
+          "a": "Yes. SCDNR requires a recreational saltwater license in salt water, even from the shore. You do not need one on an SCDNR-licensed charter vessel or pier."
+        },
+        {
+          "q": "Where does freshwater end and saltwater begin in South Carolina?",
+          "a": "On coastal creeks and rivers the dividing line is typically U.S. Highway 17. SCDNR lists ten exceptions."
+        },
+        {
+          "q": "Can visitors use South Carolina's free fishing days?",
+          "a": "No. Section 50-9-730 exempts residents only, in fresh water only, on July 4 and on the day the state observes National Memorial Day."
+        },
+        {
+          "q": "Who counts as a South Carolina resident for a fishing license?",
+          "a": "You need a South Carolina driver's license or state ID. Temporary, annual and 3-year licenses need 30 days of residency. If you hold another state's driver's license you buy non-resident licenses."
+        }
+      ]
     },
     {
       "id": "us-south-dakota",
@@ -13835,7 +14496,7 @@
         "url": "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf"
       },
       "buyUrl": "https://www.wvhunt.com/login",
-      "summary": "Anglers aged 15 or older need a West Virginia fishing licence for the calendar year (January 1 to December 31): residents pay $19 annual (Class B) or $8 for 5 days (Class L) plus the mandatory $5 Conservation Stamp (Class CS), while visitors pay $3 for 1 day (Class LL) or $37 annual (Class F) plus the mandatory $13 Conservation/Law Enforcement Stamp (Class CS/LE). Domiciled West Virginia seniors aged 65+ pay $25 once for the Class XS Senior Lifetime Licence (trout stamp included); residents born before January 1, 1947 and all youth under 15 fish free.",
+      "summary": "An out-of-state angler aged 15 or older pays $16 for one day in West Virginia in 2026 ($3 Class LL license plus the required $13 Conservation/Law Enforcement stamp) or $50 for the year ($37 Class F plus the stamp). Trout fishing adds the $16 Class OO stamp. Residents pay $19 plus a $5 stamp. Licenses run for the calendar year.",
       "whoNeedsOne": [
         "West Virginia residents aged 15 to 64 (domiciled continuously in WV for 30 consecutive days, plus qualifying military and full-time WV college students).",
         "West Virginia residents aged 65 or older who turned 65 on or after January 1, 2012 (one-time $25 Class XS Senior Lifetime Licence, unless holding a Class A-L or AB-L lifetime licence).",
@@ -14008,13 +14669,17 @@
       "howToBuy": "Buy online through WVDNR or through a licence agent or DNR office.",
       "sources": [
         {
-          "title": "2026 fishing regulations and licensing",
+          "title": "WVDNR: 2026 Fishing Regulations Summary (licensing requirements, pages 27-28)",
           "url": "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf"
+        },
+        {
+          "title": "WVDNR: Free Fishing Days",
+          "url": "https://wvdnr.gov/free-fishing-days/"
         }
       ],
-      "checked": "2026-11-27",
+      "checked": "2026-12-05",
       "checkOfficial": "Use the authority page to confirm the current online purchase link. Confirm whether a guided trip covers the client's licence.",
-      "contentModified": "2026-11-27",
+      "contentModified": "2026-12-05",
       "freeDays": {
         "has": "yes",
         "rule": "",
@@ -14025,41 +14690,176 @@
         "source": "https://wvdnr.gov/free-fishing-days/",
         "checked": "2026-11-22"
       },
-      "description": "West Virginia fishing license 2026 fees: residents $19/yr (+$5 CS stamp), visitors $3/day or $37/yr (+$13 CS/LE stamp), senior lifetime Class XS $25 (trout stamp included). Age 15+, lifetime tiers, free days.",
+      "description": "West Virginia out-of-state fishing license 2026: $3 for 1 day or $37 a year, plus the $13 stamp ($16 / $50 total). Trout stamp $16. Residents $19 + $5.",
       "faq": [
         {
-          "q": "How much is a West Virginia lifetime fishing license for seniors?",
-          "a": "The West Virginia Resident Senior Lifetime Hunting, Trapping, and Fishing License (Class XS) costs $25 for domiciled residents aged 65 or older who turned 65 on or after January 1, 2012, per the 2026 WVDNR Fishing Regulations Summary. Class XS includes both the trout stamp and bear damage stamp. Residents born before January 1, 1947 (who turned 65 before January 1, 2012) fish free with a West Virginia driver's license or DMV photo ID and need no trout stamp."
+          "q": "How much is an out-of-state fishing license in West Virginia?",
+          "a": "In 2026 a non-resident pays $3 for a 1-day license (Class LL) or $37 for the calendar year (Class F), plus the required $13 Conservation/Law Enforcement stamp (Class CS/LE). The totals are $16 and $50."
         },
         {
           "q": "How much is a West Virginia fishing license in 2026?",
-          "a": "Residents pay $19 for an annual Class B fishing license or $8 for a 5-day Class L license, plus the mandatory $5 Class CS Conservation Stamp ($24 annual or $13 for 5 days). Non-residents pay $3 for a 1-day Class LL license or $37 for an annual Class F license, plus the mandatory $13 Class CS/LE Conservation/Law Enforcement Stamp ($16 for 1 day or $50 annual). Trout stamps add $10 for residents (Class O) or $16 for non-residents (Class OO)."
+          "a": "Residents pay $19 for the year (Class B) or $8 for 5 days (Class L), plus the $5 Conservation Stamp: $24 or $13. Non-residents pay $16 for 1 day or $50 for the year with the $13 stamp. Trout stamps add $10 (resident) or $16 (non-resident)."
+        },
+        {
+          "q": "Why does a $3 West Virginia 1-day license cost $16?",
+          "a": "Non-resident Class LL, F and XXJ licenses require the $13 Class CS/LE Conservation/Law Enforcement stamp. $3 plus $13 is $16, before any trout stamp ($16) or National Forest stamp ($2)."
         },
         {
           "q": "What age do you need a fishing license in West Virginia?",
-          "a": "Both residents and non-residents need a West Virginia fishing license starting at age 15. Youth under age 15 do not need a general fishing license or a trout stamp. Anglers aged 15 through 17 can buy a Junior Sportsman license for $16 (resident Class XJ, or non-resident Class XXJ plus the $13 Class CS/LE stamp)."
-        },
-        {
-          "q": "How much is a West Virginia lifetime fishing license for adults and children?",
-          "a": "In the 2026 WVDNR schedule, a resident adult Lifetime Fishing License (Class B-L) costs $552 (no Conservation Stamp required). Resident child Class B-L fees are $220.80 under age 1, $303.60 for ages 1 to under 5, $414.00 for ages 5 to under 10, and $496.80 for ages 10 to under 15. A resident Lifetime Trout Stamp (Class O-L) is $230 ($92 to $207 for children). Non-resident Lifetime Fishing (Class F-L) is $1,150 ($460 to $1,035 for children) and Lifetime Trout (Class OO-L) is $368."
+          "a": "15. WVDNR lists no license requirement for non-residents or residents under 15 years of age, and no trout stamp for youth under 15."
         },
         {
           "q": "Do I need a trout stamp in West Virginia?",
-          "a": "Yes, licensed anglers fishing for trout need a Class O resident trout stamp ($10) or Class OO non-resident trout stamp ($16). Exempt groups include youth under 15, resident Class XS senior lifetime holders, resident Class XP ($45) and XP3 ($135) Sportsman Plus holders, residents born before January 1, 1947, resident 100% disabled veterans and former POWs, resident active-duty military on leave, totally blind residents, and developmentally disabled residents with a DNR DDFL card."
+          "a": "Yes, licensed anglers who fish for trout need the Class O stamp ($10, resident) or the Class OO stamp ($16, non-resident). Class XS, XP and XP3 holders and youth under 15 do not."
         },
         {
-          "q": "Why does a $3 West Virginia 1-day non-resident license cost $16 at checkout?",
-          "a": "Every non-resident fishing license in West Virginia—including the $3 one-day Class LL, the $37 annual Class F, and the $16 junior Class XXJ—requires the $13 Class CS/LE Conservation/Law Enforcement Stamp. Buying both brings a 1-day visitor total to $16 before any trout stamp ($16 Class OO) or National Forest stamp ($2 Class I)."
+          "q": "How much is a senior fishing license in West Virginia?",
+          "a": "The Class XS senior license is $25 for residents who reached 65 on or after January 1, 2012. It includes the trout stamp. Residents who turned 65 before January 1, 2012 need no license and carry a West Virginia driver's license or photo ID."
         },
         {
-          "q": "When are West Virginia Free Fishing Days in 2026?",
-          "a": "West Virginia's 2026 Free Fishing Days are June 13–14, 2026, per the 2026 WVDNR Fishing Regulations Summary. Both residents and non-residents may fish public waters without a fishing license on those two days while following all size, creel, and catch-and-release rules."
+          "q": "Does a West Virginia fishing license last 12 months?",
+          "a": "No. WVDNR states that fishing licenses are good for the calendar year, and you buy new licenses at the beginning of each year."
         },
         {
-          "q": "How do you qualify as a West Virginia resident for a fishing license?",
-          "a": "WVDNR defines a resident as a person domiciled continuously in West Virginia for 30 consecutive days immediately prior to applying. The rule also includes U.S. armed forces members stationed out of state who were WV residents upon entry and full-time students of any West Virginia college or university. Non-resident full-time students at WV colleges are also eligible to purchase lifetime licenses."
+          "q": "When are West Virginia Free Fishing Days?",
+          "a": "The 2026 Free Fishing Days were June 13-14, 2026. Residents and non-residents fished public waters without a license."
         }
-      ]
+      ],
+      "title": "West Virginia Fishing License Cost: Out-of-State Fees",
+      "feeTables": [
+        {
+          "title": "West Virginia 2026 fishing license totals: license plus required stamps",
+          "intro": "WVDNR lists the license and the stamps as separate items. This table adds them for the common trips. All amounts are from the 2026 Fishing Regulations Summary.",
+          "columns": [
+            "Angler and trip",
+            "License",
+            "Required stamp",
+            "Total",
+            "With trout stamp"
+          ],
+          "rows": [
+            [
+              "Non-resident, 1 day",
+              "$3 (Class LL)",
+              "$13 (Class CS/LE)",
+              "$16",
+              "$32 (+$16 Class OO)"
+            ],
+            [
+              "Non-resident, calendar year",
+              "$37 (Class F)",
+              "$13 (Class CS/LE)",
+              "$50",
+              "$66 (+$16 Class OO)"
+            ],
+            [
+              "Non-resident, ages 15-17 (Junior Sportsman)",
+              "$16 (Class XXJ)",
+              "$13 (Class CS/LE)",
+              "$29",
+              "$45 (+$16 Class OO)"
+            ],
+            [
+              "Resident, 5 days",
+              "$8 (Class L)",
+              "$5 (Class CS)",
+              "$13",
+              "$23 (+$10 Class O)"
+            ],
+            [
+              "Resident, calendar year",
+              "$19 (Class B)",
+              "$5 (Class CS)",
+              "$24",
+              "$34 (+$10 Class O)"
+            ],
+            [
+              "Resident Sportsman Plus, ages 18-64 (hunt, fish, trap)",
+              "$45 (Class XP)",
+              "Not listed for Class XP",
+              "$45",
+              "Trout stamp included"
+            ],
+            [
+              "Resident senior, 65 on or after January 1, 2012",
+              "$25 (Class XS, lifetime)",
+              "Included",
+              "$25",
+              "Trout stamp included"
+            ]
+          ],
+          "note": "Non-residents add the $2 National Forest stamp (Class I) to fish on National Forest land. Anglers under 15 need no license and no trout stamp.",
+          "sources": [
+            {
+              "title": "WVDNR: 2026 Fishing Regulations Summary (licensing requirements, pages 27-28)",
+              "url": "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf"
+            }
+          ],
+          "checked": "2026-12-05"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "One day on a river as a visitor",
+            "permit": "$3 Class LL + $13 Class CS/LE stamp = $16.",
+            "authority": "WVDNR 2026 Fishing Regulations Summary",
+            "source": "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Visitor weekend, 2 or 3 days",
+            "permit": "Two 1-day licenses plus one stamp cost $19; three cost $22. WVDNR lists no multi-day non-resident license. The stamp list does not say if one stamp covers several 1-day licenses, so confirm at checkout.",
+            "authority": "WVDNR 2026 Fishing Regulations Summary",
+            "source": "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Several visitor trips in one calendar year",
+            "permit": "$37 Class F + $13 stamp = $50. It ends December 31, not 12 months after purchase.",
+            "authority": "WVDNR 2026 Fishing Regulations Summary",
+            "source": "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Stocked trout water as a visitor",
+            "permit": "Add the $16 Class OO trout stamp: $32 for one day or $66 for the year.",
+            "authority": "WVDNR 2026 Fishing Regulations Summary",
+            "source": "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "National Forest water as a visitor (Monongahela)",
+            "permit": "Add the $2 Class I National Forest stamp to Class F or LL.",
+            "authority": "WVDNR 2026 Fishing Regulations Summary",
+            "source": "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Teenager aged 15 to 17 from another state",
+            "permit": "$16 Class XXJ + $13 stamp = $29. Under 15 needs no license.",
+            "authority": "WVDNR 2026 Fishing Regulations Summary",
+            "source": "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Second weekend of June",
+            "permit": "Free Fishing Days were June 13-14, 2026: residents and non-residents fish public waters without a license.",
+            "authority": "WVDNR Free Fishing Days",
+            "source": "https://wvdnr.gov/free-fishing-days/",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Check the angler's age: under 15 needs no license or trout stamp.",
+          "Visitors: add the $13 Class CS/LE stamp to every Class LL or F license.",
+          "Add the trout stamp ($16 visitor, $10 resident) if you fish for trout.",
+          "Add the $2 National Forest stamp for National Forest land if you are a non-resident.",
+          "Remember that licenses end on December 31.",
+          "Carry valid identification with the license.",
+          "Read the water's own rules in the 2026 Fishing Regulations Summary."
+        ]
+      }
     },
     {
       "id": "us-wisconsin",
@@ -14943,14 +15743,18 @@
           "url": "https://vfa.vic.gov.au/recreational-fishing/fishing-licence/your-fishing-licence-fees-at-work/reciprocal-licences-for-lake-hume"
         }
       ],
-      "checked": "2026-11-26",
-      "contentModified": "2026-11-26",
+      "checked": "2026-12-05",
+      "contentModified": "2026-12-05",
       "checkOfficial": "Listed fees are the official 2026–27 GST-exempt VFA prices effective from 1 July 2026. Check current size limits, bag limits and closures in the Victorian Recreational Fishing Guide before fishing.",
-      "description": "Victoria fishing licence fees 2026–27: $10 (3-day), $24.70 (28-day), $40.80/yr online. Age 18–69, Seniors Card and Pensioner exemptions, digital RFL.",
+      "description": "Fishing licence Victoria cost: $10 for 3 days, $24.70 for 28 days, $40.80 a year online ($43.30 from an agent). Who is exempt and how to buy online.",
       "faq": [
         {
           "q": "How much is a fishing licence in Victoria in 2026–27?",
           "a": "From 1 July 2026 (GST-exempt), a 3-day licence costs $10.00 AUD and a 28-day licence costs $24.70 online or through an agent. Buying online via Service Victoria costs $40.80 for 1 year or $111.20 for 3 years, compared with full agent prices of $43.30 (1 year) and $117.40 (3 years)."
+        },
+        {
+          "q": "Is a Victorian fishing licence cheaper online?",
+          "a": "Yes, for the two long licences. Service Victoria lists the 1-year licence at $43.30 with a $2.50 saving when bought online ($40.80), and the 3-year licence at $117.40 with a $6.20 saving online ($111.20). The 3-day ($10.00) and 28-day ($24.70) licences cost the same either way."
         },
         {
           "q": "What age do you need a fishing licence in Victoria?",
@@ -14975,8 +15779,182 @@
         {
           "q": "How do I show proof of a digital Victorian fishing licence?",
           "a": "Fisheries Officers accept a digital RFL in the Service Victoria app's My wallet section (available offline), your Service Victoria confirmation email, a plastic RFL card, or a hand-written licence from an authorised agent. You can also pre-date a licence up to 3 months ahead."
+        },
+        {
+          "q": "Can I buy a Victorian fishing licence online for a later date?",
+          "a": "Yes. Service Victoria sells the licence online and lets you buy it for a date up to 3 months ahead. A licence bought online is available as a digital licence immediately. An authorised agent also sells the licence in person, but a digital licence must be bought online."
+        },
+        {
+          "q": "What is a Victorian fisher card?",
+          "a": "A free plastic card for people who need no licence because of age: the junior fisher card for under 18 years and the senior fisher card for 70 years and over. Service Victoria says both cards are optional. You do not need one to go fishing."
         }
-      ]
+      ],
+      "title": "Fishing Licence Victoria: Cost, Online Price & Exemptions",
+      "feeTables": [
+        {
+          "title": "Victorian fishing licence cost: online and agent prices",
+          "intro": "Service Victoria lists four Recreational Fishing Licences, with a saving on the 1-year and 3-year licences when you buy online. Residents and visitors pay the same price. Never pay more than these prices; if a seller asks a different price, Service Victoria says to contact the VFA.",
+          "columns": [
+            "Licence",
+            "Bought online (Service Victoria)",
+            "Listed price (authorised agent)",
+            "Format"
+          ],
+          "rows": [
+            [
+              "3-day",
+              "$10.00",
+              "$10.00",
+              "Digital in the Service Victoria app, or by email"
+            ],
+            [
+              "28-day",
+              "$24.70",
+              "$24.70",
+              "Digital in the Service Victoria app, or by email"
+            ],
+            [
+              "1-year",
+              "$40.80 ($2.50 saving)",
+              "$43.30",
+              "Digital licence or plastic card"
+            ],
+            [
+              "3-year",
+              "$111.20 ($6.20 saving)",
+              "$117.40",
+              "Digital licence or plastic card"
+            ],
+            [
+              "Junior fisher card (under 18 years)",
+              "Free",
+              "—",
+              "Optional plastic card; no licence needed"
+            ],
+            [
+              "Senior fisher card (70 years and over)",
+              "Free",
+              "—",
+              "Optional plastic card; no licence needed"
+            ]
+          ],
+          "note": "A digital licence must be bought online. You can buy a licence for a date up to 3 months ahead. The licence is for the named person only and is valid only in Victorian waters.",
+          "sources": [
+            {
+              "title": "Service Victoria: Get a Victorian fishing licence and fisher cards (costs table)",
+              "url": "https://service.vic.gov.au/find-services/outdoor-and-recreation/buy-a-victorian-recreational-fishing-licence/"
+            }
+          ],
+          "checked": "2026-12-05"
+        },
+        {
+          "title": "Who needs no Victorian fishing licence",
+          "intro": "Service Victoria lists these groups as not needing a licence. Carry the card that gives you the exemption.",
+          "columns": [
+            "Group",
+            "Licence needed?"
+          ],
+          "rows": [
+            [
+              "Under 18 years, or 70 years and over",
+              "No (free fisher card is optional)"
+            ],
+            [
+              "A person identifying as Aboriginal or Torres Strait Islander",
+              "No"
+            ],
+            [
+              "Victorian Seniors Card holder, or interstate equivalent",
+              "No"
+            ],
+            [
+              "Veterans Card — Victoria holder",
+              "No"
+            ],
+            [
+              "Veterans' Affairs Pensioner or TPI-coded Repatriation Health Card holder",
+              "No"
+            ],
+            [
+              "Commonwealth Pensioner Concession Card coded DSP, DSP Blind, AGE, AGE Blind or CAR",
+              "No"
+            ],
+            [
+              "Everyone else aged 18 to 69, residents and visitors",
+              "Yes"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Service Victoria: Get a Victorian fishing licence and fisher cards (costs table)",
+              "url": "https://service.vic.gov.au/find-services/outdoor-and-recreation/buy-a-victorian-recreational-fishing-licence/"
+            }
+          ],
+          "checked": "2026-12-05"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Weekend visit (up to 3 days)",
+            "permit": "3-day licence, $10.00.",
+            "authority": "Service Victoria",
+            "source": "https://service.vic.gov.au/find-services/outdoor-and-recreation/buy-a-victorian-recreational-fishing-licence/",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Two separate weekends in one year",
+            "permit": "Two 3-day licences cost $20.00; one 28-day licence ($24.70) only pays when both trips fall inside the same 28 days.",
+            "authority": "Service Victoria",
+            "source": "https://service.vic.gov.au/find-services/outdoor-and-recreation/buy-a-victorian-recreational-fishing-licence/",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Holiday of up to four weeks",
+            "permit": "28-day licence, $24.70.",
+            "authority": "Service Victoria",
+            "source": "https://service.vic.gov.au/find-services/outdoor-and-recreation/buy-a-victorian-recreational-fishing-licence/",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Five or more short trips in a year",
+            "permit": "Five 3-day licences cost $50.00, more than the 1-year licence at $40.80 online.",
+            "authority": "Service Victoria",
+            "source": "https://service.vic.gov.au/find-services/outdoor-and-recreation/buy-a-victorian-recreational-fishing-licence/",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Regular Victorian angler",
+            "permit": "3-year licence, $111.20 online: less than three 1-year licences bought online ($122.40).",
+            "authority": "Service Victoria",
+            "source": "https://service.vic.gov.au/find-services/outdoor-and-recreation/buy-a-victorian-recreational-fishing-licence/",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Family with children under 18",
+            "permit": "Children need no licence. Each adult from 18 years needs their own, unless exempt.",
+            "authority": "Service Victoria",
+            "source": "https://service.vic.gov.au/find-services/outdoor-and-recreation/buy-a-victorian-recreational-fishing-licence/",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Lakes, rivers and the sea on one trip",
+            "permit": "One licence covers all forms of recreational fishing in Victorian waters, including lakes, rivers and marine waters.",
+            "authority": "Service Victoria",
+            "source": "https://service.vic.gov.au/find-services/outdoor-and-recreation/buy-a-victorian-recreational-fishing-licence/",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Check your age and cards against the exemption list before you pay.",
+          "Count your fishing days: 3-day, 28-day, 1-year or 3-year.",
+          "Buy the 1-year or 3-year licence online to get the saving.",
+          "Set the start date; you can buy up to 3 months ahead.",
+          "Save the digital licence in the Service Victoria app, or keep the email for a 3-day or 28-day licence.",
+          "Carry the concession or Seniors card that exempts you.",
+          "Read the Victorian Recreational Fishing Guide for size and catch limits."
+        ]
+      }
     },
     {
       "id": "au-western-australia",
@@ -14988,7 +15966,7 @@
         "url": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/get-a-recreational-fishing-licence/"
       },
       "buyUrl": "https://online.transport.wa.gov.au/tso/selfservice/public/rec_fishing_lic_apply_entry.jsf",
-      "summary": "Western Australia has no general fishing licence. Line fishing from the shore, a jetty or a boat without a motor needs no licence. You need a licence for six activities: fishing from a powered boat ($40 a year), and south-west freshwater angling, rock lobster, abalone, marron and net fishing ($50 a year each). The department lists one fee for each licence. There is no separate visitor price.",
+      "summary": "Western Australia has no general fishing licence. Line fishing from the shore, a jetty or a boat without a motor needs no licence. You need a 12-month licence for six activities: fishing from a powered boat ($40), and south-west freshwater angling, rock lobster, abalone, marron and net fishing ($50 each). Concession holders pay half. There is no separate visitor price.",
       "whoNeedsOne": [
         "Anyone who fishes from a powered boat: line fishing, squid jigging, crabbing, spearfishing, catching octopus and dip netting for prawns. Catch and release also needs the licence.",
         "Anyone who uses a powered boat to carry their catch or fishing gear from a land-based spot, including an island or a sandbar.",
@@ -15099,9 +16077,9 @@
           "url": "https://www.dpird.wa.gov.au/siteassets/documents/fisheries/recreational/guides-and-infographics/rec-licence-netting.pdf"
         }
       ],
-      "checked": "2026-11-27",
-      "contentModified": "2026-11-27",
-      "description": "Western Australia fishing licence fees for 2026: boat licence $40, freshwater, rock lobster, abalone, marron and net $50 each. Who needs one, half-fee concessions.",
+      "checked": "2026-12-05",
+      "contentModified": "2026-12-05",
+      "description": "Fishing licence Western Australia: boat licence $40, rock lobster, abalone, marron, freshwater and net $50 each. Half-fee concessions and how to apply online.",
       "checkOfficial": "Fees and rules are from the department's licence page and its 2026 guides. Abalone seasons, zones and bag limits change each year; read the current guide before you fish.",
       "faq": [
         {
@@ -15111,6 +16089,10 @@
         {
           "q": "How much is a fishing licence in WA?",
           "a": "The Recreational Fishing from Boat Licence costs $40 for 12 months. The south-west freshwater angling, rock lobster, abalone, marron and net fishing licences cost $50 each for 12 months. A single application for more than one licence type gets a 10% discount."
+        },
+        {
+          "q": "How much is a concession fishing licence in WA?",
+          "a": "Half the listed fee: $20 for the boat licence and $25 for each of the other five licences. The department gives the half fee to people under 16, holders of a Seniors Card issued by the Department of Communities, and people on the listed age, disability support, widow's or veterans' pensions, and their spouse or de facto partner."
         },
         {
           "q": "Do I need a licence to fish from the shore or a jetty in WA?",
@@ -15139,8 +16121,143 @@
         {
           "q": "How long does a WA fishing licence last?",
           "a": "12 months from the date of payment. The department sends the plastic licence card within 30 days. You can fish from the time you receive the receipt for your licence."
+        },
+        {
+          "q": "Can I buy a WA fishing licence online?",
+          "a": "Yes. The department takes applications and renewal payments online through the Department of Transport's DoTDirect website. You can also post the application form with payment or pay at a department office. You are not entitled to fish until you receive a receipt for your licence."
         }
-      ]
+      ],
+      "title": "Fishing Licence Western Australia: WA Fees & Who Needs One",
+      "feeTables": [
+        {
+          "title": "Western Australia fishing licence fees: full fee and concession",
+          "intro": "The department lists one fee for each of the six licences and no separate visitor price. Each licence is valid for 12 months from the date the department receives your payment. Concession holders pay half the fee. One application for more than one licence type gets a 10% discount.",
+          "columns": [
+            "Licence",
+            "Full fee (12 months)",
+            "Concession (half fee)",
+            "When you need it"
+          ],
+          "rows": [
+            [
+              "Recreational fishing from a boat (statewide)",
+              "$40",
+              "$20",
+              "Any fishing from a powered boat: line fishing, squid jigging, crabbing, spearfishing, catching octopus, dip netting for prawns, and catch and release"
+            ],
+            [
+              "South-west freshwater angling",
+              "$50",
+              "$25 (under 16: no licence needed)",
+              "Listed by the department as its own licence; anglers under 16 do not need it"
+            ],
+            [
+              "Rock lobster",
+              "$50",
+              "$25",
+              "Fishing for rock lobster; pot floats must show your gear identification number"
+            ],
+            [
+              "Abalone",
+              "$50",
+              "$25",
+              "Fishing for abalone"
+            ],
+            [
+              "Marron",
+              "$50",
+              "$25",
+              "Fishing for marron"
+            ],
+            [
+              "Net fishing (haul, set and throw)",
+              "$50",
+              "$25",
+              "Haul, set and throw nets; net floats must show your gear identification number"
+            ],
+            [
+              "Shore, jetty or unpowered-boat line fishing",
+              "No licence",
+              "No licence",
+              "A boat without a motor, such as a rowboat, needs no boat licence"
+            ]
+          ],
+          "note": "Half fee applies when you are under 16, hold a Seniors Card issued by the Department of Communities, receive an age, disability support or widow's pension or allowance, a Coal Industry Superannuation Act pension or a listed veterans' pension, or are the spouse, de facto partner, widow or widower of such a pensioner. Concession amounts in this table are half of the listed fee.",
+          "sources": [
+            {
+              "title": "DPIRD: Get a recreational fishing licence",
+              "url": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/get-a-recreational-fishing-licence/"
+            },
+            {
+              "title": "DPIRD: Recreational fishing from a boat",
+              "url": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/get-a-recreational-fishing-licence/recreational-fishing-from-a-boat/"
+            }
+          ],
+          "checked": "2026-12-05"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Beach, rock or jetty line fishing",
+            "permit": "No licence. This applies to residents and visitors alike.",
+            "authority": "DPIRD",
+            "source": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/get-a-recreational-fishing-licence/recreational-fishing-from-a-boat/",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Day on a licensed fishing charter or tour boat",
+            "permit": "No boat licence for clients on a licensed fishing tour operator's vessel or fishing charter boat.",
+            "authority": "DPIRD",
+            "source": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/get-a-recreational-fishing-licence/recreational-fishing-from-a-boat/",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Friend's powered boat, line fishing or crabbing",
+            "permit": "One or more people on board must hold the $40 boat licence. Unlicensed people can fish, and the total catch must stay within the bag limit of the licence holders. To take a boat limit, two or more licence holders must be on board.",
+            "authority": "DPIRD",
+            "source": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/get-a-recreational-fishing-licence/recreational-fishing-from-a-boat/",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Rowboat or other boat without a motor",
+            "permit": "No boat licence for fishing from a boat without a motor.",
+            "authority": "DPIRD",
+            "source": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/get-a-recreational-fishing-licence/recreational-fishing-from-a-boat/",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Shore fishing where a powered boat carries your gear or catch",
+            "permit": "The $40 boat licence applies when a powered boat transports your catch or fishing gear from a land-based location, including an island or sandbar.",
+            "authority": "DPIRD",
+            "source": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/get-a-recreational-fishing-licence/recreational-fishing-from-a-boat/",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Rock lobster only, from a powered boat",
+            "permit": "The $50 rock lobster licence. You need no boat licence when rock lobster fishing is the only fishing activity on the boat.",
+            "authority": "DPIRD",
+            "source": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/get-a-recreational-fishing-licence/recreational-fishing-from-a-boat/",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Boat fishing plus rock lobster in one season",
+            "permit": "$40 + $50 = $90 before the 10% discount for more than one licence type in a single transaction ($81 with the discount).",
+            "authority": "DPIRD",
+            "source": "https://www.dpird.wa.gov.au/individuals/recreational-fishing/get-a-recreational-fishing-licence/",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Decide if your fishing is one of the six licensed activities. Shore and jetty line fishing is not.",
+          "Apply online through DoTDirect, by post, or at a department office, and wait for the receipt before you fish.",
+          "Put every licence type you need in one application to get the 10% discount.",
+          "Claim the half fee if you are under 16, hold a WA Seniors Card or receive a listed pension.",
+          "Carry the licence when you fish and produce it when a Fisheries and Marine Officer asks.",
+          "Mark rock lobster pot and net floats with your gear identification number.",
+          "Read the current recreational fishing guide for bag, boat and size limits and for season dates."
+        ]
+      }
     },
     {
       "id": "bt",

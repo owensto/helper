@@ -190,6 +190,8 @@ def doc(path,p,preview=False):
     guide_css = '<link rel="stylesheet" href="/assets/guides.css"><script src="/assets/guide-references.js" defer></script>' if p.get('guideStyle') else ''
     if p.get('richGuide') or 'class="ice-packing"' in body_html:
         guide_css += '<link rel="stylesheet" href="/assets/guide-rich.css?v='+ASSET_VERSIONS['guide-rich.css']+'">'
+    if '<table' in body_html and path.startswith(('/fishing-licenses/', '/species/', '/guides/', '/trip-types/', '/tools/fishing-calendar/', '/north-america/', '/trips/', '/tides/')):
+        guide_css += '<script src="/assets/table-tools.js" defer></script>'
     canonical_path=p.get('redirectTo',path)
     canonical=f'<link rel="canonical" href="{E(CONFIG["siteUrl"]+canonical_path)}">' if CONFIG['siteUrl'] else ''
     if p.get('redirectTo'):canonical+=f'<meta http-equiv="refresh" content="0;url={E(p["redirectTo"],quote=True)}">'

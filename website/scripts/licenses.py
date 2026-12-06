@@ -490,6 +490,8 @@ def compare_page(recs):
             f'<li>Seasons and closures change by water and by month. See the <a class="link" href="/seasons/">season notes</a> and the <a class="link" href="/trips/">trips</a> for each state.</li></ul></div></section>')
     body += hol
     low7 = [f'{n} ({usd(p)})' for p, n in d7[:5]]
+    low3 = min((x for x in rows if x['d3']), key=lambda x: (x['d3'][0], x['r']['name']))
+    high3 = max((x for x in rows if x['d3']), key=lambda x: (x['d3'][0], x['r']['name']))
     faq = [
         ('How much is a fishing license for an out-of-state trip?',
          f'For a 3-day trip the licence costs from {usd(d3[0][0])} ({d3[0][1]}) to {usd(d3[-1][0])} ({d3[-1][1]}), with a median of {usd(med(d3))}. For a 7-day trip it costs from {usd(d7[0][0])} to {usd(d7[-1][0])}, with a median of {usd(med(d7))}.'),
@@ -497,6 +499,8 @@ def compare_page(recs):
          f'The five lowest prices for a 7-day trip in this table are: {", ".join(low7)}.'),
         ('Which state has the most expensive non-resident annual fishing license?',
          f'{yr[-1][1]} has the highest full-year price in this table: {usd(yr[-1][0])}. {yr[0][1]} has the lowest: {usd(yr[0][0])}.'),
+        ('Which state has the lowest non-resident fishing licence price for a 3-day trip?',
+         f'{low3["r"]["name"]} has the lowest price in this table: {usd(low3["d3"][0])} for the {low3["d3"][1]} licence, which is the lowest-priced licence there that covers 3 days. {high3["r"]["name"]} has the highest: {usd(high3["d3"][0])} for the {high3["d3"][1]} licence. Trout, salmon and saltwater stamps are not in these prices.'),
         ('Do I need a licence for each state I fish in?',
          'Yes. Each state sells its own licence. A licence from one state is not valid in another state, except on some shared border waters. The state page shows the rule for each place.'),
     ]
@@ -530,6 +534,7 @@ def free_page(recs):
     newest = max(r['freeDays']['checked'] for r in rows)
     answer = (f'{len(rows)} US states have free fishing days: days when you can fish in public waters without a fishing licence. '
               f'{len(with27)} states have published their 2027 dates. For the other states, this table gives the state rule and the 2026 dates. '
+              f'{len(open_v)} states open the days to visitors and {len(res_only)} limit them to residents. '
               f'Bag limits, size limits and seasons still apply on a free day.')
     body = STYLE + COMPARE_STYLE + (f'<div class="wrap lic-page lic2 lic-cmp"><nav class="breadcrumbs"><a href="/">Home</a> / <a href="{HUB}">Fishing licenses</a> / Free fishing days</nav>'
             f'<header><span class="eyebrow">FISHING TRIPS · UNITED STATES</span><h1>Free fishing days 2027 by state</h1><p class="lic-answer">{E(answer)}</p></header>')

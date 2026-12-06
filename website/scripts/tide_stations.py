@@ -86,8 +86,12 @@ def chart(rows, name):
 def install(pages, root, add, trips):
     data = json.loads((root/'src/tide-stations.json').read_text())
     moon = json.loads((root/'src/moon-phases.json').read_text())['phases']
-    today = date.today().isoformat()
-    last = (date.today() + timedelta(days=DAYS)).isoformat()
+    # US Central date: the Vercel build clock is UTC and gave tomorrow's date (a future sitemap lastmod) on evening deploys.
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    day0 = datetime.now(ZoneInfo('America/Chicago')).date()
+    today = day0.isoformat()
+    last = (day0 + timedelta(days=DAYS)).isoformat()
     trip_by = {t['id']: t for t in trips}
     css = '/assets/tide-stations.css?v=' + hashlib.sha256((root/'public/assets/tide-stations.css').read_bytes()).hexdigest()[:12]
     assets = '<link rel="stylesheet" href="/assets/field-reference.css"><link rel="stylesheet" href="' + css + '">'
