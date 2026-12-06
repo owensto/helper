@@ -38,7 +38,16 @@ ANSWER_PAGES = [
     '/fishing-licenses/us-new-hampshire/', '/fishing-licenses/us-south-carolina/', '/fishing-licenses/us-west-virginia/',
     '/fishing-licenses/ca-manitoba/', '/fishing-licenses/au-victoria/', '/fishing-licenses/au-western-australia/',
     '/fishing-licenses/us-california/', '/fishing-licenses/us-florida/', '/fishing-licenses/us-texas/',
+    # MAX cycle 2 (2026-12-05): pages with a direct answer block and a sourced table.
+    '/guides/alaska-fishing-packing-list/', '/guides/florida-visitor-fishing-license-planner/', '/guides/best-time-to-fish-florida-keys/',
+    '/guides/fishing-layering-system-guide/', '/guides/fishing-waders-buying-guide/', '/guides/inshore-vs-offshore-fishing-charter/',
+    '/guides/guided-fishing-trip-questions/', '/guides/first-five-flies-to-tie/', '/trip-types/gulf-red-snapper-season/',
+    '/trip-types/north-carolina-delayed-harvest-trout/', '/species/mahi-mahi/', '/species/barramundi/', '/species/northern-pike/',
+    '/species/cisco/', '/species/pacific-chub-mackerel/', '/species/haddock/', '/tools/weather/', '/tools/tides/',
+    '/fishing-licenses/gb-england-and-wales/', '/fishing-licenses/ar-national/', '/fishing-licenses/ca-new-brunswick/',
+    '/fishing-licenses/ca-newfoundland-and-labrador/', '/continents/south-america/', '/destinations/bozeman/',
 ]
+ANSWER_TRIPS.append('/north-america/united-states/alaska/nushagak-river-remote-lodge-and-expedition/')
 
 
 def feeds(dist, pages, root, origin):
@@ -57,6 +66,10 @@ def feeds(dist, pages, root, origin):
     topics['Packing and trip preparation'] += ['/guides/first-tarpon-fishing-trip/']
     topics['Fish and local names'] += ['/species/' + fish + '/' for fish in ('rainbow-trout', 'largemouth-bass', 'atlantic-salmon', 'little-tunny', 'copper-shark', 'pumpkinseed', 'bull-shark', 'atlantic-white-marlin')]
     topics['Waters and trip guides'] += ANSWER_TRIPS
+    topics['Fishing licences'] += ['/fishing-licenses/' + j + '/' for j in ('gb-england-and-wales', 'ar-national', 'ca-new-brunswick', 'ca-newfoundland-and-labrador')]
+    topics['Packing and trip preparation'] += ['/guides/' + g + '/' for g in ('florida-visitor-fishing-license-planner', 'best-time-to-fish-florida-keys', 'fishing-layering-system-guide', 'fishing-waders-buying-guide', 'inshore-vs-offshore-fishing-charter', 'guided-fishing-trip-questions', 'first-five-flies-to-tie')]
+    topics['Fish and local names'] += ['/species/' + fish + '/' for fish in ('mahi-mahi', 'barramundi', 'northern-pike', 'cisco', 'pacific-chub-mackerel', 'haddock')]
+    topics['Waters and trip guides'] += ['/trip-types/gulf-red-snapper-season/', '/trip-types/north-carolina-delayed-harvest-trout/', '/continents/south-america/', '/destinations/bozeman/']
     lines=['# Castward','','> Fishing trip guides, water guides, gear comparisons, and planning tools.','','Castward publishes destination and preparation information. Each fee, date and limit names the fisheries agency page it came from and the date we checked it. Confirm current rules with the cited fisheries authority.','','Full text answers and FAQs for the main pages: '+origin+'/llms-full.txt','How we check facts and correct errors: '+origin+'/about/']
     seen=set()
     for topic, paths in topics.items():

@@ -1,0 +1,647 @@
+{
+  "/tools/weather/": {
+    "answer": {
+      "q": "How do wind and air pressure affect fishing trip safety?",
+      "a": "Wind sets the limit for a small boat. The National Weather Service issues a Small Craft Advisory at wind and sea thresholds that change by region, for example sustained winds of 20 to 33 knots in the NWS Southern Region. A Gale Warning starts at 34 knots. NOAA says low pressure can also lift the water above the predicted tide."
+    },
+    "paragraphs": [
+      "Read the wind in knots first, then the seas. The National Weather Service (NWS) gives a wave forecast as the significant wave height, the average of the highest one third of the waves. NWS says some single waves can be as much as two times higher, and that for a small vessel the danger grows when the wave period gets shorter at the same wave height.",
+      "NWS has no boat length for a small craft. It says any vessel that the advisory conditions can harm is a small craft, and that the skill of the operator and the type, size and seaworthiness of the boat count too. Ask your captain which marine zone the trip is in, and use our [questions to ask before you book a guide](/guides/guided-fishing-trip-questions/) for the cancellation rule.",
+      "Air pressure matters for the water level, not only for the sky. NOAA's Ocean Service says high-pressure systems can depress sea levels and give exceptionally low tides, while low-pressure systems are typically linked to tides much higher than predicted. On the coast, read the [tide times for the same place](/tools/tides/) next to the wind, and know if your day is [inshore or offshore](/guides/inshore-vs-offshore-fishing-charter/) before you judge the forecast.",
+      "Cold water is the second check. NWS says to dress for the water temperature, not the air temperature, and to wear a life jacket in and around the water. Our [fishing layering guide](/guides/fishing-layering-system-guide/) covers the clothes."
+    ],
+    "tables": [
+      {
+        "title": "Small Craft Advisory thresholds by NWS region",
+        "headers": [
+          "NWS region",
+          "Wind",
+          "Seas or waves"
+        ],
+        "rows": [
+          [
+            "Eastern (Maine to South Carolina, Lake Erie, Lake Ontario)",
+            "Sustained winds or frequent gusts of 25 to 33 knots; a lower start of 20 to 25 knots in some lakes, harbours and bays",
+            "4 to 7 feet and greater, by area (4 feet on Chesapeake Bay)"
+          ],
+          [
+            "Central (Great Lakes, Minnesota to Ohio)",
+            "Sustained winds or frequent gusts of 22 to 33 knots",
+            "Greater than 4 feet"
+          ],
+          [
+            "Southern (Georgia to Texas and the Caribbean)",
+            "Sustained winds of 20 to 33 knots",
+            "Forecast seas of 7 feet or greater for more than 2 hours"
+          ],
+          [
+            "Western (Washington to California)",
+            "Sustained winds of 21 to 33 knots, or frequent gusts",
+            "Wave heights over 10 feet, or wave steepness over local thresholds"
+          ],
+          [
+            "Alaska",
+            "Sustained winds or frequent gusts of 23 to 33 knots",
+            "Rough-seas advisory by local need, no lower than 8 feet"
+          ],
+          [
+            "Pacific (Hawaii)",
+            "Sustained winds of 25 to 33 knots",
+            "10 feet or greater"
+          ],
+          [
+            "Guam and Northern Mariana Islands",
+            "Sustained winds or frequent gusts of 22 to 33 knots",
+            "10 feet or greater"
+          ],
+          [
+            "American Samoa",
+            "Sustained winds of 20 to 33 knots",
+            "8 feet or greater"
+          ]
+        ],
+        "sourceLabel": "NWS Instruction 10-303, Marine and Coastal Services Standards and Guidelines (region states from the NWS marine FAQ)",
+        "sourceUrl": "https://www.weather.gov/media/directives/010_pdfs/pd01003003curr.pdf"
+      },
+      {
+        "title": "NWS marine wind warnings above a Small Craft Advisory",
+        "headers": [
+          "Warning",
+          "Wind (sustained or frequent gusts)",
+          "Note from NWS"
+        ],
+        "rows": [
+          [
+            "Gale Warning",
+            "34 to 47 knots (39 to 54 mph)",
+            "Not directly linked to a tropical cyclone"
+          ],
+          [
+            "Storm Warning",
+            "48 to 63 knots (55 to 73 mph)",
+            "Not directly linked to a tropical cyclone"
+          ],
+          [
+            "Hurricane Force Wind Warning",
+            "64 knots (74 mph) or greater",
+            "Not directly linked to a tropical cyclone"
+          ],
+          [
+            "Special Marine Warning",
+            "Thunderstorm winds or gusts of 34 knots or greater, hail of 3/4 inch or more, or waterspouts",
+            "Short events, usually up to 2 hours"
+          ]
+        ],
+        "sourceLabel": "NWS Coastal Warning Display Program, Explanation of Warnings",
+        "sourceUrl": "https://www.weather.gov/marine/cwd"
+      },
+      {
+        "title": "Cold water numbers from the National Weather Service",
+        "headers": [
+          "Number",
+          "What NWS says"
+        ],
+        "rows": [
+          [
+            "77°F (25°C)",
+            "Gasping or rapid breathing from sudden immersion can start in water this warm"
+          ],
+          [
+            "50 to 60°F (10 to 15°C)",
+            "Cold shock can be as severe and dangerous as in water at 35°F (2°C)"
+          ],
+          [
+            "First 2 to 3 minutes or more",
+            "Gasping and rapid breathing after you go in"
+          ],
+          [
+            "95°F (35°C) core body temperature",
+            "Hypothermia begins"
+          ]
+        ],
+        "sourceLabel": "NWS Cold Water Hazards and Safety",
+        "sourceUrl": "https://www.weather.gov/safety/coldwater"
+      }
+    ],
+    "faq": [
+      {
+        "q": "What wind speed is a Small Craft Advisory?",
+        "a": "It depends on the region. NWS thresholds start at sustained winds of 20 knots in the Southern region, 21 knots on the West Coast, 22 knots on the Great Lakes in the Central region, 23 knots in Alaska and 25 knots on the open Atlantic coast and in Hawaii. In each region the advisory wind range ends at 33 knots."
+      },
+      {
+        "q": "Does a Small Craft Advisory apply to a boat of a set length?",
+        "a": "No. NWS states there is no precise definition of a small craft. Any vessel that the advisory conditions can harm is a small craft. NWS adds the experience of the operator and the type, size and seaworthiness of the vessel."
+      },
+      {
+        "q": "What comes after a Small Craft Advisory?",
+        "a": "A Gale Warning. NWS defines it as sustained winds or frequent gusts of 34 to 47 knots (39 to 54 mph). A Storm Warning is 48 to 63 knots, and a Hurricane Force Wind Warning is 64 knots or greater."
+      },
+      {
+        "q": "What does \"seas 3 to 5 feet\" mean in a marine forecast?",
+        "a": "NWS gives seas as the significant wave height: the average height of the highest one third of the waves. The range shows that the forecast is not certain or that conditions change. It does not mean each wave is 3 to 5 feet. NWS says some single waves can be as much as two times higher."
+      },
+      {
+        "q": "How does air pressure change the tide?",
+        "a": "NOAA's Ocean Service says high-pressure systems can depress sea levels and give exceptionally low tides. Low-pressure systems are typically linked to tides much higher than predicted. Strong offshore wind can move water away from the coast, and onshore wind can pile it up."
+      },
+      {
+        "q": "How cold does the water need to be for cold shock?",
+        "a": "Warmer than most people think. NWS says gasping or rapid breathing from sudden immersion can start in water as warm as 77°F (25°C), and cold shock in water of 50 to 60°F can be as dangerous as in water at 35°F. NWS says to dress for the water temperature and wear a life jacket."
+      }
+    ],
+    "sources": [
+      {
+        "label": "National Weather Service: Instruction 10-303, Marine and Coastal Services Standards and Guidelines",
+        "url": "https://www.weather.gov/media/directives/010_pdfs/pd01003003curr.pdf"
+      },
+      {
+        "label": "National Weather Service: Coastal Warning Display Program, Explanation of Warnings",
+        "url": "https://www.weather.gov/marine/cwd"
+      },
+      {
+        "label": "National Weather Service: Marine forecasts FAQ (seas, wave period, small craft)",
+        "url": "https://www.weather.gov/marine/faq"
+      },
+      {
+        "label": "National Weather Service: Glossary, Small Craft Advisory",
+        "url": "https://forecast.weather.gov/glossary.php?word=small%20craft%20advisory"
+      },
+      {
+        "label": "National Weather Service: Cold Water Hazards and Safety",
+        "url": "https://www.weather.gov/safety/coldwater"
+      },
+      {
+        "label": "NOAA National Ocean Service: Tides and Water Levels, other effects on tides",
+        "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides08_othereffects.html"
+      }
+    ],
+    "tool": "weather-checker"
+  },
+  "/tools/tides/": {
+    "answer": {
+      "q": "How do you read a NOAA tide chart for fishing?",
+      "a": "Read the time and the height of each high and low water. NOAA measures the height from Mean Lower Low Water (MLLW), the average of the lower low water of each tidal day over a 19-year epoch. A negative height is water below that level. The table predicts the water level, not the current."
+    },
+    "paragraphs": [
+      "A tide table gives the vertical move of the water. The current is the horizontal move. NOAA calls the current that runs in from the sea as the tide rises the flood, the current that runs out as the tide falls the ebb, and the pause with little or no flow slack water.",
+      "Do not assume slack water comes at the time of high or low tide. NOAA's tide and current office says this rule of thumb does not hold for most locations, and that the link between the two times is unique to each place. For a pass, an inlet or a river mouth, open the NOAA current predictions for that spot as well as the tide table.",
+      "The table is a prediction of the astronomical tide. NOAA says it cannot predict the effect of wind, rain, river runoff and other short weather events, and that stations along the outer coast are more accurate than stations far up a bay or river. Check the [fishing weather forecast](/tools/weather/) for wind and pressure on the same day.",
+      "Planning a flats or wade day? A low or negative height is the number to read first: see our [sight-fishing guide](/trip-types/sight-fishing/) for how that kind of trip works, and the [inshore against offshore charter guide](/guides/inshore-vs-offshore-fishing-charter/) for which trips depend on the tide at all."
+    ],
+    "tables": [
+      {
+        "title": "Tide and current words on NOAA pages",
+        "headers": [
+          "Word",
+          "NOAA meaning",
+          "Where you see it"
+        ],
+        "rows": [
+          [
+            "Flood current",
+            "The current that flows from the ocean into bays, harbours and estuaries as the tide rises",
+            "NOAA current predictions"
+          ],
+          [
+            "Ebb current",
+            "The current that flows toward the ocean as the tide falls",
+            "NOAA current predictions"
+          ],
+          [
+            "Slack water",
+            "A period of little or no horizontal motion of the water",
+            "NOAA current predictions, with the time of each slack"
+          ],
+          [
+            "Negative height",
+            "Water below Mean Lower Low Water, the chart datum for United States marine waters since 1980",
+            "Tide table, with a minus sign"
+          ],
+          [
+            "Predicted and observed",
+            "The predicted line is the astronomical tide only; wind, rain and river runoff move the observed water level",
+            "Station water level page"
+          ]
+        ],
+        "sourceLabel": "NOAA CO-OPS frequently asked questions and glossary",
+        "sourceUrl": "https://tidesandcurrents.noaa.gov/faq.html"
+      },
+      {
+        "title": "Three tide patterns and where NOAA says they occur",
+        "headers": [
+          "Pattern",
+          "Highs and lows in a lunar day",
+          "Where it is common"
+        ],
+        "rows": [
+          [
+            "Semidiurnal",
+            "Two highs and two lows of about the same size",
+            "Many areas on the eastern coast of North America"
+          ],
+          [
+            "Mixed semidiurnal",
+            "Two highs and two lows of different size",
+            "Many areas on the western coast of North America"
+          ],
+          [
+            "Diurnal",
+            "One high and one low",
+            "Many areas in the Gulf of Mexico"
+          ]
+        ],
+        "sourceLabel": "NOAA National Ocean Service, Tides and Water Levels: Types and Causes of Tidal Cycles",
+        "sourceUrl": "https://oceanservice.noaa.gov/education/tutorial_tides/tides07_cycles.html"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is slack water at the same time as high or low tide?",
+        "a": "Not at most places. NOAA says the rule of thumb that slack water comes at high and low tide does not hold for most locations. At the ocean entrance to many bays the strongest current can come near high and low tide. Use the NOAA current predictions for your pass or inlet."
+      },
+      {
+        "q": "Why is the real water level different from the tide table?",
+        "a": "NOAA predicts only the astronomical tide. It states that it cannot predict the effect of wind, rain, freshwater runoff and other short weather events. Stations far up a bay or river differ most: NOAA gives Baltimore as an example, where wind along Chesapeake Bay has moved the water 1 to 2 feet above or below the prediction."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NOAA CO-OPS: Tidal datums (MLLW, National Tidal Datum Epoch)",
+        "url": "https://tidesandcurrents.noaa.gov/datum_options.html"
+      },
+      {
+        "label": "NOAA CO-OPS: Frequently asked questions (tide and current timing, prediction accuracy)",
+        "url": "https://tidesandcurrents.noaa.gov/faq.html"
+      },
+      {
+        "label": "NOAA CO-OPS: Tide and current glossary (chart datum)",
+        "url": "https://tidesandcurrents.noaa.gov/glossary.html"
+      },
+      {
+        "label": "NOAA National Ocean Service: Currents tutorial, tidal currents",
+        "url": "https://oceanservice.noaa.gov/education/tutorial_currents/02tidal1.html"
+      },
+      {
+        "label": "NOAA National Ocean Service: Types and causes of tidal cycles",
+        "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides07_cycles.html"
+      }
+    ]
+  },
+  "/continents/south-america/": {
+    "title": "Fishing in South America: Regions, Seasons, Licences",
+    "description": "Fishing in South America by region: Patagonia trout seasons and permit prices, the Brazil licence, the Guianas, and who sets the rules.",
+    "answer": {
+      "q": "Where and when can you fish in South America?",
+      "a": "Fishing in South America splits into four regions: Patagonia and the Southern Cone, Brazil and its Atlantic coast, the Andes and upper Amazon, and the Guianas. There is no continent-wide licence or season. In Argentina each province sets its own dates; Tierra del Fuego's 2026-27 season runs from October 30 to May 2."
+    },
+    "paragraphs": [
+      "Start with the country and the province, because that is where the permit comes from. Argentina has no single national permit: each province sells its own, and the [Argentina fishing licence page](/fishing-licenses/ar-national/) lists the prices that the provinces publish. One permit covers Río Negro, Neuquén, Chubut and the national parks. Tierra del Fuego and Santa Cruz each sell their own.",
+      "Brazil is the opposite: one federal amateur licence is valid for a year in the whole country, and the states add their own rules and closures. The [Brazil fishing licence page](/fishing-licenses/br-national/) has the steps for a visitor. In the Guianas, the [Suriname page](/fishing-licenses/sr-national/) shows the sport-fishing permit form that the government publishes.",
+      "The southern season is the reverse of the north. Argentina's national parks in Patagonia give their season as November to May, so a trout trip there falls in the northern winter. The [Northern Patagonia trout guide](/trips/northern-patagonia-trout/) shows how to choose between river, creek and lake water. Dates change each year: read the province's rule book for the water you book."
+    ],
+    "tables": [
+      {
+        "title": "South America fishing regions: season, permit and rule source",
+        "headers": [
+          "Region or jurisdiction",
+          "Season the agency publishes",
+          "Visitor permit",
+          "Rule to know",
+          "Licence page"
+        ],
+        "rows": [
+          [
+            "Tierra del Fuego, Argentina",
+            "October 30, 2026 to May 2, 2027",
+            "Foreign visitor: ARS 78,000 for 1 day; 117,000 for 3 days; 195,000 for 7 days; 260,000 for the season",
+            "All fish go back in provincial waters from March 1, 2027 to the close",
+            "[Argentina](/fishing-licenses/ar-national/)"
+          ],
+          [
+            "Santa Cruz, Argentina",
+            "Opened October 1, 2026 (2026-27 season)",
+            "Non-resident: ARS 90,000 for 1 day; 300,000 for 1 week; 450,000 for the season",
+            "New general rule book, Disposición 241/26",
+            "[Argentina](/fishing-licenses/ar-national/)"
+          ],
+          [
+            "Río Negro, Neuquén, Chubut and national parks, Argentina",
+            "Río Negro: to October 31, 2027, by the period set for each water. National parks: November to May",
+            "One permit is valid in Río Negro, Neuquén, Chubut and the national parks",
+            "Each jurisdiction has its own rules for open waters, methods and limits",
+            "[Argentina](/fishing-licenses/ar-national/)"
+          ],
+          [
+            "Brazil (federal licence)",
+            "Licence valid 1 year in the whole country",
+            "R$ 20 from shore; R$ 60 from a boat",
+            "States add their own permits and closures",
+            "[Brazil](/fishing-licenses/br-national/)"
+          ],
+          [
+            "Chile",
+            "Ask SERNAPESCA for the water",
+            "Recreational licence sold online by SERNAPESCA",
+            "Buy the licence in advance; payment can take up to 48 hours to confirm",
+            "—"
+          ],
+          [
+            "Suriname",
+            "Not published",
+            "Government sport-fishing permit application",
+            "The form asks for the area, the equipment and the vessel",
+            "[Suriname](/fishing-licenses/sr-national/)"
+          ]
+        ],
+        "sourceLabel": "Tierra del Fuego Secretaría de Ambiente; Santa Cruz Ministerio de la Producción; Gobierno de Río Negro; Argentina national parks; gov.br; SERNAPESCA (checked 2026-12-05)",
+        "sourceUrl": "https://prodyambiente.tierradelfuego.gob.ar/pesca-deportiva-tdf/"
+      }
+    ],
+    "faq": [
+      {
+        "q": "When is the fishing season in Patagonia, Argentina?",
+        "a": "It depends on the province. Tierra del Fuego's 2026-27 season runs from October 30, 2026 to May 2, 2027. Santa Cruz opened on October 1, 2026. Argentina's national parks in Patagonia give their season as November to May."
+      },
+      {
+        "q": "Do you need a fishing licence in Argentina?",
+        "a": "Yes, and it is a provincial permit, not a national one. The Río Negro government states that its permit is valid in Río Negro, Neuquén, Chubut and the national parks. Tierra del Fuego and Santa Cruz sell their own permits."
+      },
+      {
+        "q": "How much is a fishing permit in Tierra del Fuego for a foreign visitor?",
+        "a": "For the 2026-27 season the Tierra del Fuego government lists ARS 78,000 for 1 day, ARS 117,000 for 3 days, ARS 195,000 for 7 days and ARS 260,000 for the full season."
+      },
+      {
+        "q": "How much is a fishing licence in Brazil?",
+        "a": "The federal amateur licence costs R$ 20 for shore fishing and R$ 60 for boat fishing, and it is valid for 1 year in the whole country. States can add their own permits and closed seasons."
+      },
+      {
+        "q": "Is there one fishing licence for all of South America?",
+        "a": "No. Each country, and in Argentina each province, sets its own permit, price and season. Buy the permit for the exact water you plan to fish."
+      },
+      {
+        "q": "Is fishing in Tierra del Fuego catch and release?",
+        "a": "From March 1, 2027 to the close of the season on May 2, 2027, the province requires the release of all fish in provincial waters. Some rivers have a release rule for the whole season. Read the provincial rule for your river."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tierra del Fuego: 2026-27 sport fishing season and permits",
+        "url": "https://prodyambiente.tierradelfuego.gob.ar/pesca-deportiva-tdf/"
+      },
+      {
+        "label": "Santa Cruz: 2026-27 season opening and permit prices",
+        "url": "https://minpro.santacruz.gob.ar/2026/10/01/santa-cruz-abrio-la-temporada-de-pesca-deportiva-2026-2027/"
+      },
+      {
+        "label": "Gobierno de Río Negro: 2026-27 season and permit",
+        "url": "https://rionegro.gov.ar/articulo/62581/rio-negro-inicio-una-nueva-temporada-de-pesca-deportiva"
+      },
+      {
+        "label": "Argentina national parks: fishing and permits",
+        "url": "https://www.argentina.gob.ar/node/439151"
+      },
+      {
+        "label": "gov.br: amateur or sport angler licence",
+        "url": "https://www.gov.br/pt-br/servicos/solicitar-licenca-de-pescador-amador-ou-esportivoo"
+      },
+      {
+        "label": "SERNAPESCA: recreational fishing licences",
+        "url": "https://pescarecreativa.sernapesca.cl/"
+      }
+    ],
+    "regex": [
+      [
+        "<span class=\"eyebrow\">CONTINENT → EDITORIAL REGION → COUNTRY</span><h1>South America</h1><p>(\\d+) existing trip profiles across (\\d+) country and jurisdiction collections\\.[^<]*</p>",
+        "<span class=\"eyebrow\">SOUTH AMERICA</span><h1>Fishing in South America</h1><p>\\1 trip pages in \\2 countries, with the season and the permit that each fisheries agency publishes.</p>"
+      ],
+      [
+        "<div class=\"readiness-bar\">[^<]*</div>",
+        ""
+      ],
+      [
+        "EDITORIAL REGION · (\\d+) PROFILES",
+        "REGION · \\1 TRIPS"
+      ],
+      [
+        "<div class=\"spaced\"><a class=\"btn outline\" href=\"/production/south-america/\">[^<]*</a></div>",
+        ""
+      ],
+      [
+        "<h2>Source-checked places to start\\.</h2>",
+        "<h2>Trips to start with.</h2>"
+      ]
+    ]
+  },
+  "/destinations/bozeman/": {
+    "title": "Bozeman & Big Sky Fishing Trips: Rivers, Licence, Rules",
+    "description": "Plan a Bozeman or Big Sky fishing trip: Gallatin, Madison and Yellowstone river rules, Montana visitor licence costs, hoot owl hours, park permit.",
+    "answer": {
+      "q": "Where do you fish on a Bozeman or Big Sky, Montana trip?",
+      "a": "Fishing trips from Bozeman and Big Sky, Montana, use three rivers: the Gallatin, the Madison and the Yellowstone. A visitor needs a Montana Fish, Wildlife & Parks licence, which costs $31.50 for 1 day or $73.50 for 5 days with the Conservation licence and invasive species pass. Yellowstone National Park waters need a separate park permit."
+    },
+    "tables": [
+      {
+        "title": "Montana non-resident fishing licence cost, 2026 licence year",
+        "headers": [
+          "Licence",
+          "Base licence",
+          "Conservation licence",
+          "AIS Prevention Pass",
+          "Total"
+        ],
+        "rows": [
+          [
+            "1 day",
+            "$14",
+            "$10",
+            "$7.50",
+            "$31.50"
+          ],
+          [
+            "5 consecutive days",
+            "$56",
+            "$10",
+            "$7.50",
+            "$73.50"
+          ],
+          [
+            "Full season (March 1 to end of February)",
+            "$100",
+            "$10",
+            "$7.50",
+            "$117.50"
+          ]
+        ],
+        "sourceLabel": "Montana Fish, Wildlife & Parks, Fishing Licenses (totals added by Castward; checked 2026-12-05)",
+        "sourceUrl": "https://fwp.mt.gov/buyandapply/fishinglicenses"
+      },
+      {
+        "title": "Gallatin, Madison and Yellowstone river rules near Bozeman and Big Sky",
+        "headers": [
+          "River and reach",
+          "Exception to the standard Central District rules"
+        ],
+        "rows": [
+          [
+            "Gallatin River, Yellowstone National Park to East Gallatin River",
+            "Closed to fishing from boats and vessels"
+          ],
+          [
+            "Gallatin River, Porcupine Creek Road to West Fork Gallatin River",
+            "Open third Saturday in May through November 30"
+          ],
+          [
+            "Madison River, park boundary to Hebgen Reservoir",
+            "Catch-and-release for rainbow trout (anglers 14 or younger may take 1)"
+          ],
+          [
+            "Madison River, Quake Lake outlet to Lyons Bridge",
+            "Catch-and-release for trout; artificial lures only; closed to fishing from boats"
+          ],
+          [
+            "Madison River, Lyons Bridge to Varney Bridge",
+            "Catch-and-release for trout; artificial lures only"
+          ],
+          [
+            "Madison River, Varney Bridge to Ennis Bridge",
+            "Catch-and-release for rainbow trout; artificial lures only with barbless, single-pointed hooks"
+          ],
+          [
+            "Madison River, Ennis Bridge to Ennis Lake",
+            "Same tackle rule as above; closed to fishing from boats"
+          ],
+          [
+            "Yellowstone River, park boundary to Pine Creek Bridge",
+            "Catch-and-release for cutthroat trout"
+          ],
+          [
+            "Yellowstone River, park boundary to Springdale Bridge",
+            "Every smallmouth bass caught must be killed, kept and reported to FWP within 24 hours"
+          ]
+        ],
+        "sourceLabel": "Montana FWP, 2026 Fishing Regulations, Central Fishing District exceptions (checked 2026-12-05)",
+        "sourceUrl": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/regulations/2026-fishing-regulations-final-for-web.pdf"
+      },
+      {
+        "title": "Hoot owl hours and Yellowstone National Park permit",
+        "headers": [
+          "Rule",
+          "What it says",
+          "Agency"
+        ],
+        "rows": [
+          [
+            "Hoot owl restriction",
+            "Prohibits fishing each day between 2 p.m. and midnight on the named water; used in drought conditions",
+            "Montana FWP"
+          ],
+          [
+            "Park fishing permit",
+            "Anglers 16 or older need a Yellowstone National Park fishing permit; state licences are not valid in the park",
+            "National Park Service"
+          ],
+          [
+            "Park permit prices",
+            "3 days $40; 7 days $55; season $75",
+            "National Park Service"
+          ],
+          [
+            "Park season",
+            "Saturday of Memorial Day weekend through October 31 in most park waters; hours sunrise to sunset",
+            "National Park Service"
+          ],
+          [
+            "Madison River in the park",
+            "State line up to Madison Junction: May 1 to October 31. State line down to the boundary near West Yellowstone: all year",
+            "National Park Service"
+          ],
+          [
+            "Felt soles",
+            "Felt-soled footwear is prohibited while fishing in the park",
+            "National Park Service"
+          ]
+        ],
+        "sourceLabel": "Montana FWP drought page and National Park Service, Fishing in Yellowstone (checked 2026-12-05)",
+        "sourceUrl": "https://www.nps.gov/yell/planyourvisit/fishing.htm"
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much is a Montana fishing licence for a visitor?",
+        "a": "Montana FWP lists a non-resident 1-day licence at $14, a 5-day licence at $56 and a full season licence at $100. Each visitor also needs the $10 Conservation licence and the $7.50 invasive species pass, so the totals are $31.50, $73.50 and $117.50."
+      },
+      {
+        "q": "Can you float the Gallatin River near Big Sky?",
+        "a": "Not to fish. The 2026 Montana fishing regulations close the Gallatin River to fishing from boats and vessels from Yellowstone National Park to the East Gallatin River. Trips on this reach are wade trips."
+      },
+      {
+        "q": "What are hoot owl restrictions in Montana?",
+        "a": "Montana FWP defines hoot owl restrictions as a time of day closure for angling due to drought conditions. Fishing is prohibited between 2 p.m. and midnight on the named water until FWP lifts the restriction."
+      },
+      {
+        "q": "Do I need a Montana licence to fish in Yellowstone National Park?",
+        "a": "No. The National Park Service says state fishing licences are not valid and are not required in the park. Anglers 16 or older need a park fishing permit: $40 for 3 days, $55 for 7 days or $75 for the season."
+      },
+      {
+        "q": "Is the Madison River catch and release?",
+        "a": "On several reaches, yes. The 2026 FWP regulations make the Madison catch-and-release for trout from the Quake Lake outlet to Varney Bridge, and catch-and-release for rainbow trout from Varney Bridge to Ennis Lake, with an exception for anglers 14 or younger."
+      },
+      {
+        "q": "Do children need a fishing licence in Montana?",
+        "a": "Montana FWP requires a fishing licence for anyone 12 or older. Anglers 11 or younger do not need a licence, a Conservation licence or the invasive species pass, but they must follow all limits and rules."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Montana FWP: Fishing Licenses (fees)",
+        "url": "https://fwp.mt.gov/buyandapply/fishinglicenses"
+      },
+      {
+        "label": "Montana FWP: 2026 Fishing Regulations (PDF)",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/fish/regulations/2026-fishing-regulations-final-for-web.pdf"
+      },
+      {
+        "label": "Montana FWP: Drought and hoot owl restrictions",
+        "url": "https://fwp.mt.gov/conservation/fisheries-management/water-management/drought"
+      },
+      {
+        "label": "Montana FWP: Waterbody restrictions and closures",
+        "url": "https://fwp.mt.gov/news/current-closures-restrictions/waterbody-closures"
+      },
+      {
+        "label": "National Park Service: Fishing in Yellowstone",
+        "url": "https://www.nps.gov/yell/planyourvisit/fishing.htm"
+      }
+    ],
+    "regex": [
+      [
+        "<article class=\"prose\">.*?</article>",
+        "<article class=\"prose\"><section><h2>Start with the river.</h2><p>Pick the river before the guide. Montana Fish, Wildlife &amp; Parks (FWP) does not allow fishing from boats on the Gallatin River from Yellowstone National Park down to the East Gallatin River, so the Gallatin near Big Sky is a wade trip. Float trips from Bozeman go to the Madison or the Yellowstone, and each Madison reach has its own boat and tackle rule.</p><p>A Montana visitor buys three items: the Conservation licence, the Angler Aquatic Invasive Species Prevention Pass and a base fishing licence. The <a href=\"/fishing-licenses/us-montana/\">Montana fishing licence page</a> has the full list. Anglers 11 or younger do not need a licence. A Montana licence does not cover Yellowstone National Park, and the park does not accept it.</p></section><section><h2>Plan for hot water and the park line.</h2><p>In a hot, dry summer FWP can put a river under hoot owl restrictions, which prohibit fishing each day between 2 p.m. and midnight. Ask the provider what the plan is if your river goes under a restriction or a full closure, and read the FWP restrictions page on the morning of the trip.</p><p>New to this water? Read <a href=\"/guides/montana-first-fly-fishing-trip/\">your first Montana fly-fishing trip</a> for the questions to ask, and the <a href=\"/species/rainbow-trout/\">rainbow trout</a> and <a href=\"/species/cutthroat-trout/\">cutthroat trout</a> pages for the fish. A trip that crosses into the Wyoming part of the park still uses the park permit, not a <a href=\"/fishing-licenses/us-wyoming/\">Wyoming licence</a>.</p></section></article>"
+      ],
+      [
+        "<h1>Bozeman (&amp;|&) Big Sky</h1><p>[^<]*</p>",
+        "<h1>Bozeman \\1 Big Sky fishing trips</h1><p>Three rivers, one Montana licence and a separate park permit. Pick the river first, then the guide.</p>"
+      ],
+      [
+        "<div class=\"fact\"><span>Coverage</span><b>[^<]*</b></div>",
+        "<div class=\"fact\"><span>Rules checked</span><b>5 Dec 2026</b></div>"
+      ],
+      [
+        "<div class=\"note\">No catch forecasts[^<]*</div>",
+        ""
+      ],
+      [
+        "<section class=\"section\"><div class=\"wrap\"><div class=\"section-head\"><div><span class=\"eyebrow\">TAKE THE NEXT STEP</span><h2>Find local help\\.</h2>.*?</section>",
+        ""
+      ],
+      [
+        " / STARTER GUIDE</span>",
+        " / TRIP GUIDE</span>"
+      ],
+      [
+        "<a href=\"https://www\\.montanaflyfishing\\.com/\">Fishery source</a>",
+        "<a href=\"https://fwp.mt.gov/binaries/content/assets/fwp/fish/regulations/2026-fishing-regulations-final-for-web.pdf\">Montana FWP fishing regulations</a>"
+      ]
+    ]
+  }
+}

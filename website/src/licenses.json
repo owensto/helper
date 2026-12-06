@@ -605,7 +605,7 @@
       "checkOfficial": "Prices are from the government's fee page of April 1, 2026. Confirm the final total at checkout.",
       "contentModified": "2026-12-05",
       "title": "Manitoba Fishing License Online: 2026 Cost & Who Needs One",
-      "description": "Manitoba fishing licence 2026: residents $29.40, other Canadians $45.15, non-Canadians $72.45 a year; 1-day $13.65 to $27.30. Buy online. Seniors 65+ free.",
+      "description": "Manitoba fishing licence 2026: residents $29.40, other Canadians $45.15, non-Canadians $72.45 a year; 1-day from $13.65. Manitoba residents 65+ free.",
       "feeTables": [
         {
           "title": "Manitoba angling licence fees from April 1, 2026",
@@ -782,26 +782,31 @@
         "url": "https://www2.gnb.ca/content/gnb/en/departments/erd/fish-and-wildlife/content/go-fishing/content/non-res-angling-licences.html"
       },
       "buyUrl": "https://pxw5.snb.ca/dnred-mrnde/app/",
-      "summary": "Visitors aged 16 and older generally need an angling licence. A salmon licence and a guide can be necessary even when a basic angling licence seems sufficient.",
+      "summary": "A visitor aged 16 or older pays $30 for 3 days, $41 for 7 days or $64 for the season to fish in New Brunswick, before tax. Sea-run Atlantic salmon needs a salmon licence: $53, $100 or $173. Residents pay $23, or $36 with salmon. You need a free Outdoors Card number first, and a licensed guide on Guide Required Waters.",
       "whoNeedsOne": [
-        "Visiting anglers aged 16 and older.",
-        "Visitors targeting sea-run Atlantic salmon need the salmon licence category."
+        "Visiting anglers aged 16 and older on inland waters.",
+        "Any visitor who fishes for sea-run Atlantic salmon and wants a personal catch-and-release limit, from age 10.",
+        "New Brunswick residents who fish inland waters: the province sells resident angling and resident salmon licences."
       ],
       "exemptions": [
-        "Visitors under 16 need no licence for fish other than Atlantic salmon.",
-        "An unlicensed visitor under 16 can share an accompanying salmon licence holder's catch-and-release limit."
+        "Visitors under 16 need no licence for fish other than Atlantic salmon, and have their own daily bag limit.",
+        "A visitor under 16 can fish for Atlantic salmon without a licence beside an angler who holds a salmon licence. The catch counts in the licence holder's catch-and-release limit.",
+        "Tidal waters: the province states that you do not need a fishing licence on tidal waters, downstream of the inland water boundary (head of tide).",
+        "Fish NB Days: no angling licence is necessary for residents or non-residents. The next dates are February 13-15, 2027 and June 5-6, 2027."
       ],
       "options": [
         {
-          "name": "Non-resident general season, except sea-run Atlantic salmon",
+          "name": "Non-resident angling, 3-day (Class 6), except sea-run Atlantic salmon",
           "who": "non-resident",
-          "duration": "Season",
-          "price": 64,
+          "duration": "3 consecutive days",
+          "price": 30,
           "currency": "CAD",
-          "water": "freshwater"
+          "water": "freshwater",
+          "compare": "short",
+          "tripDays": 3
         },
         {
-          "name": "Non-resident general 7-day, except sea-run Atlantic salmon",
+          "name": "Non-resident angling, 7-day (Class 5), except sea-run Atlantic salmon",
           "who": "non-resident",
           "duration": "7 consecutive days",
           "price": 41,
@@ -809,23 +814,25 @@
           "water": "freshwater"
         },
         {
-          "name": "Non-resident general 3-day, except sea-run Atlantic salmon",
-          "who": "non-resident",
-          "duration": "3 consecutive days",
-          "price": 30,
-          "currency": "CAD",
-          "water": "freshwater"
-        },
-        {
-          "name": "Non-resident salmon season",
+          "name": "Non-resident angling, season (Class 4), except sea-run Atlantic salmon",
           "who": "non-resident",
           "duration": "Season",
-          "price": 173,
+          "price": 64,
+          "currency": "CAD",
+          "water": "freshwater",
+          "compare": "annual",
+          "tripDays": 365
+        },
+        {
+          "name": "Non-resident salmon, 3-day (Class 3), includes all other fish",
+          "who": "non-resident",
+          "duration": "3 consecutive days",
+          "price": 53,
           "currency": "CAD",
           "water": "freshwater"
         },
         {
-          "name": "Non-resident salmon 7-day",
+          "name": "Non-resident salmon, 7-day (Class 2), includes all other fish",
           "who": "non-resident",
           "duration": "7 consecutive days",
           "price": 100,
@@ -833,40 +840,325 @@
           "water": "freshwater"
         },
         {
-          "name": "Non-resident salmon 3-day",
+          "name": "Non-resident salmon, season (Class 1), includes all other fish",
           "who": "non-resident",
-          "duration": "3 consecutive days",
-          "price": 53,
+          "duration": "Season",
+          "price": 173,
+          "currency": "CAD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident angling, except salmon (Class 9)",
+          "who": "resident",
+          "duration": "Season",
+          "price": 23,
+          "currency": "CAD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident angling, except salmon, age 65 and over (Class 10)",
+          "who": "resident",
+          "duration": "Season",
+          "price": 15,
+          "currency": "CAD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident salmon (Class 7)",
+          "who": "resident",
+          "duration": "Season",
+          "price": 36,
+          "currency": "CAD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident salmon, age 10-15 or 65 and over (Class 8)",
+          "who": "resident",
+          "duration": "Season",
+          "price": 20,
           "currency": "CAD",
           "water": "freshwater"
         }
       ],
       "extras": [],
-      "saltwater": null,
-      "guidedTrips": "Visitors need their own appropriate licence. A licensed guide is required on Guide Required Waters after the designated date, unless an exemption applies.",
+      "saltwater": "The Government of New Brunswick states: \"You do not need a fishing licence on tidal waters.\" Tidal waters are all waters downstream from an inland water boundary, often called head of tide. The province lists the boundary for each main waterway and has an interactive tidal waters map. Seasons and limits still apply.",
+      "guidedTrips": "Visitors must be with a licensed guide when they fish for sea-run Atlantic salmon, or other fish, on Guide Required Waters after the designated date. These are rivers fished mainly for Atlantic salmon, and the Fish Book lists them with their dates. A Guide I (professional) can take up to three anglers who wade or fish from shore, or one angler in a boat. A Guide II is a resident who takes one visiting friend or relative at no charge. No guide is necessary on other inland waters, on tidal waters or on Fish NB Days. Each visitor still needs a personal licence.",
       "keyRules": [
-        "Obtain a New Brunswick Outdoors Card number before purchase.",
-        "Short licences cover consecutive calendar days.",
-        "Check the guide requirement for the exact water and date."
+        "Get a New Brunswick Outdoors Card number before you buy. Registration is free and you do it one time. The card is not a licence and you do not need to carry it.",
+        "3-day and 7-day licences run for consecutive calendar days, for example June 30, July 1 and July 2.",
+        "A visitor can buy any number or combination of 7-day and 3-day salmon licences.",
+        "You do not need a salmon licence to fish for or keep landlocked salmon.",
+        "All sea-run Atlantic salmon must be released alive.",
+        "Licence prices include a fish stocking fee and conservation fees for the New Brunswick Wildlife Trust Fund. Tax is not included."
       ],
-      "howToBuy": "Use the Fish and Wildlife Licensing System, an authorized vendor, or Service New Brunswick.",
+      "howToBuy": "Buy online in the Fish and Wildlife Licensing System, at an authorized vendor or at a Service New Brunswick location. Register for the free Outdoors Card number at the same place. Season licences go on sale April 1; 3-day and 7-day visitor licences are available from January 1.",
       "sources": [
         {
-          "title": "Non-resident licences and fees",
+          "title": "Government of New Brunswick: Non-Resident Angling Licences",
           "url": "https://www2.gnb.ca/content/gnb/en/departments/erd/fish-and-wildlife/content/go-fishing/content/non-res-angling-licences.html"
         },
         {
-          "title": "Non-resident guide and licence requirements",
+          "title": "Government of New Brunswick: Non-Resident Requirements",
           "url": "https://www2.gnb.ca/content/gnb/en/departments/erd/fish-and-wildlife/content/go-fishing/content/definition-requirements-non-res-angler.html"
         },
         {
-          "title": "Available angling licences",
+          "title": "Government of New Brunswick: Available Licences and Draws",
           "url": "https://www2.gnb.ca/content/gnb/en/departments/erd/fish-and-wildlife/content/e-Licensing/available_licences.html"
+        },
+        {
+          "title": "Government of New Brunswick: Guides",
+          "url": "https://www2.gnb.ca/content/gnb/en/departments/erd/fish-and-wildlife/content/go-fishing/content/guide-requirements.html"
+        },
+        {
+          "title": "Government of New Brunswick: Outdoors Card",
+          "url": "https://www2.gnb.ca/content/gnb/en/departments/erd/fish-and-wildlife/content/e-Licensing/OutdoorsCard.html"
+        },
+        {
+          "title": "Government of New Brunswick: Tidal Waters",
+          "url": "https://www2.gnb.ca/content/gnb/en/departments/erd/fish-and-wildlife/content/go-fishing/content/TidalWaters.html"
+        },
+        {
+          "title": "Government of New Brunswick: Fish NB Days",
+          "url": "https://www.gnb.ca/en/campaign/fish-nb-days.html"
         }
       ],
-      "checked": "2026-11-27",
-      "checkOfficial": "Prices exclude tax. Confirm the tidal-water boundary and applicable federal rules; no general saltwater exemption is asserted here.",
-      "contentModified": "2026-11-19"
+      "checked": "2026-12-05",
+      "checkOfficial": "Add HST to each price. Confirm in the Fish Book if your river is Guide Required Water on your date, and where its tidal boundary is.",
+      "contentModified": "2026-12-05",
+      "title": "New Brunswick Fishing Licence Cost: Fees and Buy Online",
+      "description": "New Brunswick fishing licence fees: visitors pay $30 for 3 days, $41 for 7 days or $64 a season; salmon $53 to $173. Residents $23. Tax is extra.",
+      "freeDays": {
+        "has": "yes",
+        "rule": "Family Day long weekend in February and the first full weekend of June.",
+        "dates2027": "February 13-15, 2027 and June 5-6, 2027",
+        "dates2026": "",
+        "nonResidents": "yes",
+        "notes": "Catch limits, closures and access rules for Crown Reserve waters, Crown Angling Leases and private waters stay in effect. In winter, only waters open for winter fishing are included.",
+        "source": "https://www.gnb.ca/en/campaign/fish-nb-days.html",
+        "checked": "2026-12-05"
+      },
+      "feeTables": [
+        {
+          "title": "New Brunswick non-resident fishing licence fees",
+          "intro": "The province sells six visitor licences. Classes 1 to 3 cover sea-run Atlantic salmon and all other fish. Classes 4 to 6 cover everything except sea-run Atlantic salmon. Prices are in Canadian dollars before tax.",
+          "columns": [
+            "Licence",
+            "Age",
+            "3 days",
+            "7 days",
+            "Season"
+          ],
+          "rows": [
+            [
+              "Salmon (includes all other fish)",
+              "10 and over",
+              "$53 (Class 3)",
+              "$100 (Class 2)",
+              "$173 (Class 1)"
+            ],
+            [
+              "Angling (except sea-run Atlantic salmon)",
+              "16 and over",
+              "$30 (Class 6)",
+              "$41 (Class 5)",
+              "$64 (Class 4)"
+            ],
+            [
+              "Angling (except sea-run Atlantic salmon)",
+              "0 to 15",
+              "No licence required",
+              "No licence required",
+              "No licence required"
+            ]
+          ],
+          "note": "Day licences run on consecutive calendar days. The cost includes a fish stocking fee and Wildlife Trust Fund conservation fees; tax is not included.",
+          "sources": [
+            {
+              "title": "Government of New Brunswick: Non-Resident Angling Licences",
+              "url": "https://www2.gnb.ca/content/gnb/en/departments/erd/fish-and-wildlife/content/go-fishing/content/non-res-angling-licences.html"
+            }
+          ],
+          "checked": "2026-12-05"
+        },
+        {
+          "title": "New Brunswick resident fishing licence fees",
+          "intro": "Resident licences are season licences. The province lists these four classes with its other licences, on sale from April 1. Add HST.",
+          "columns": [
+            "Licence",
+            "Class",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Resident angling (except salmon)",
+              "Class 9",
+              "$23"
+            ],
+            [
+              "Resident angling (except salmon), age 65 and over",
+              "Class 10",
+              "$15"
+            ],
+            [
+              "Resident salmon",
+              "Class 7",
+              "$36"
+            ],
+            [
+              "Resident salmon, age 10-15 or 65 and over",
+              "Class 8",
+              "$20"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Government of New Brunswick: Available Licences and Draws",
+              "url": "https://www2.gnb.ca/content/gnb/en/departments/erd/fish-and-wildlife/content/e-Licensing/available_licences.html"
+            }
+          ],
+          "checked": "2026-12-05"
+        },
+        {
+          "title": "When does a visitor need a guide in New Brunswick?",
+          "intro": "The guide rule depends on the water and the date, not on the licence you hold.",
+          "columns": [
+            "Where and when",
+            "Guide necessary?",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Guide Required Waters after the designated date",
+              "Yes",
+              "Applies to sea-run Atlantic salmon and to other fish. The Fish Book lists the rivers and dates."
+            ],
+            [
+              "Other inland lakes, streams and rivers",
+              "No",
+              "Waters not identified as guide required in the Fish Book."
+            ],
+            [
+              "Tidal waters",
+              "No",
+              "Waters downstream of the inland water boundary (head of tide)."
+            ],
+            [
+              "Fish NB Days",
+              "No",
+              "Residents and non-residents fish without a licence or guide."
+            ],
+            [
+              "Visitor with a non-resident guide exemption",
+              "No, on the named stretch",
+              "For owners of taxed real property with buildings or improvements assessed at $25,000 or more. The exemption is annual and names a river stretch."
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Government of New Brunswick: Guides",
+              "url": "https://www2.gnb.ca/content/gnb/en/departments/erd/fish-and-wildlife/content/go-fishing/content/guide-requirements.html"
+            }
+          ],
+          "checked": "2026-12-05"
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much is a New Brunswick fishing licence for non-residents?",
+          "a": "A visitor aged 16 or older pays $30 for 3 days, $41 for 7 days or $64 for the season. These licences cover all fish except sea-run Atlantic salmon. The salmon licence is $53, $100 or $173. Tax is not included."
+        },
+        {
+          "q": "Can I buy a New Brunswick fishing licence online?",
+          "a": "Yes. The province sells licences in its online Fish and Wildlife Licensing System, at authorized vendors and at Service New Brunswick locations. You need an Outdoors Card number first. Registration is free and the number is issued as soon as you complete it."
+        },
+        {
+          "q": "How much is a resident fishing licence in New Brunswick?",
+          "a": "The province lists $23 for resident angling (except salmon) and $15 for age 65 and over. Resident salmon is $36, or $20 for ages 10 to 15 and 65 and over. Add HST."
+        },
+        {
+          "q": "Do non-residents need a guide to fish in New Brunswick?",
+          "a": "Only on Guide Required Waters after the designated date. These are rivers fished mainly for Atlantic salmon, and the Fish Book lists them. On other inland waters, on tidal waters and on Fish NB Days a visitor does not need a guide."
+        },
+        {
+          "q": "Do you need a licence to fish tidal water in New Brunswick?",
+          "a": "No. The Government of New Brunswick states that you do not need a fishing licence on tidal waters. Tidal waters start at the inland water boundary of each waterway, often called head of tide. Check the boundary for your river before you fish."
+        },
+        {
+          "q": "Do children need a fishing licence in New Brunswick?",
+          "a": "Visitors under 16 need no licence for fish other than Atlantic salmon. A visitor aged 10 to 15 who wants a personal catch-and-release limit for Atlantic salmon must buy a salmon licence and follow the guide rule."
+        },
+        {
+          "q": "When are the free fishing days in New Brunswick?",
+          "a": "Fish NB Days are the Family Day long weekend in February and the first full weekend of June. The next dates are February 13-15, 2027 and June 5-6, 2027. Residents and non-residents fish without a licence; catch limits and closures still apply."
+        },
+        {
+          "q": "Can I keep an Atlantic salmon in New Brunswick?",
+          "a": "No. The province states that all sea-run Atlantic salmon must be live released. You do not need a salmon licence to fish for or keep landlocked salmon."
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Long weekend for trout or smallmouth bass",
+            "permit": "3-day angling licence (Class 6): $30 plus tax. The three days must be consecutive.",
+            "authority": "GNB Non-Resident Angling Licences",
+            "source": "https://www2.gnb.ca/content/gnb/en/departments/erd/fish-and-wildlife/content/go-fishing/content/non-res-angling-licences.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "One week in the province, no salmon",
+            "permit": "7-day angling licence (Class 5): $41 plus tax.",
+            "authority": "GNB Non-Resident Angling Licences",
+            "source": "https://www2.gnb.ca/content/gnb/en/departments/erd/fish-and-wildlife/content/go-fishing/content/non-res-angling-licences.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Several trips in one season",
+            "permit": "Season angling licence (Class 4): $64 plus tax.",
+            "authority": "GNB Non-Resident Angling Licences",
+            "source": "https://www2.gnb.ca/content/gnb/en/departments/erd/fish-and-wildlife/content/go-fishing/content/non-res-angling-licences.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Atlantic salmon on the Miramichi or Restigouche",
+            "permit": "Salmon licence: $53 for 3 days, $100 for 7 days or $173 for the season. On Guide Required Waters you also need a licensed guide after the designated date. All sea-run salmon go back alive.",
+            "authority": "GNB Guides",
+            "source": "https://www2.gnb.ca/content/gnb/en/departments/erd/fish-and-wildlife/content/go-fishing/content/guide-requirements.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Child under 16 with the family",
+            "permit": "No licence for fish other than Atlantic salmon. For salmon, the child fishes beside a salmon licence holder and shares that limit.",
+            "authority": "GNB Non-Resident Angling Licences",
+            "source": "https://www2.gnb.ca/content/gnb/en/departments/erd/fish-and-wildlife/content/go-fishing/content/non-res-angling-licences.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Striped bass or mackerel in tidal water",
+            "permit": "No fishing licence on tidal waters. Find the inland water boundary for your river first.",
+            "authority": "GNB Tidal Waters",
+            "source": "https://www2.gnb.ca/content/gnb/en/departments/erd/fish-and-wildlife/content/go-fishing/content/TidalWaters.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "First full weekend of June",
+            "permit": "Fish NB Days: no licence and no guide for residents or visitors (June 5-6, 2027).",
+            "authority": "GNB Fish NB Days",
+            "source": "https://www.gnb.ca/en/campaign/fish-nb-days.html",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Register for the free Outdoors Card number.",
+          "Choose salmon or angling (except sea-run Atlantic salmon).",
+          "Count your days: 3-day and 7-day licences run on consecutive calendar days.",
+          "Add HST to the listed price.",
+          "Look up your river in the Fish Book: is it Guide Required Water on your date?",
+          "Book a licensed guide if it is.",
+          "Check where tidal water starts on your river.",
+          "Read the season and bag limit for your water in the Fish Book."
+        ]
+      }
     },
     {
       "id": "ca-newfoundland-and-labrador",
@@ -878,18 +1170,20 @@
         "url": "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-annexes-annex-2-licence-information"
       },
       "buyUrl": null,
-      "summary": "Visitors need a trout licence in non-scheduled inland waters and a salmon licence in scheduled inland waters. A visitor who keeps trout in scheduled waters also needs a trout licence.",
+      "summary": "For 2026-27 a visitor pays $12 for a trout licence and $80 for a salmon licence in Newfoundland and Labrador. A resident pays $23 for salmon ($14.95 for seniors) and needs no trout licence. Each licence adds a $3 vendor fee and HST. Vendors and Government Service Centres sell the licences. Visitors need a guide on scheduled salmon rivers.",
       "whoNeedsOne": [
-        "Non-residents fishing for trout in non-scheduled inland waters.",
-        "Non-residents fishing in scheduled inland waters need a salmon licence."
+        "Non-residents who fish for trout in non-scheduled inland waters: trout licence.",
+        "Non-residents who fish in scheduled inland waters: salmon licence. To keep trout there, a visitor also needs the trout licence.",
+        "Residents who fish in scheduled inland waters: salmon licence. It lets a resident keep salmon and trout there."
       ],
       "exemptions": [
-        "Provincial residents need no inland trout licence.",
-        "No salmon or trout licence is required in coastal waters."
+        "A resident of the province does not need an inland fishery licence to fish for trout.",
+        "No licence is necessary to fish for salmon and trout in coastal waters.",
+        "The Anglers' Guide sets no age limit for a licence. Children up to and including 17 can fish on a parent's, grandparent's or guardian's family licence."
       ],
       "options": [
         {
-          "name": "Non-resident individual trout",
+          "name": "Non-resident trout, individual",
           "who": "non-resident",
           "duration": "Season",
           "price": 12,
@@ -897,10 +1191,50 @@
           "water": "freshwater"
         },
         {
-          "name": "Non-resident individual salmon",
+          "name": "Non-resident trout, family",
+          "who": "non-resident",
+          "duration": "Season",
+          "price": 12,
+          "currency": "CAD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Non-resident salmon, individual",
           "who": "non-resident",
           "duration": "Season",
           "price": 80,
+          "currency": "CAD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Non-resident salmon, family",
+          "who": "non-resident",
+          "duration": "Season",
+          "price": 80,
+          "currency": "CAD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident salmon, individual",
+          "who": "resident",
+          "duration": "Season",
+          "price": 23,
+          "currency": "CAD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident salmon, family",
+          "who": "resident",
+          "duration": "Season",
+          "price": 23,
+          "currency": "CAD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident salmon, senior",
+          "who": "resident",
+          "duration": "Season",
+          "price": 14.95,
           "currency": "CAD",
           "water": "freshwater"
         }
@@ -908,53 +1242,313 @@
       "extras": [
         {
           "name": "Vendor processing fee",
-          "when": "Added per inland licence, plus applicable HST.",
+          "when": "Added to each inland fishing licence. HST is added also.",
           "price": 3,
           "currency": "CAD"
         }
       ],
-      "saltwater": "The coastal salmon and trout fishery does not require these licences. Coastal seasons and limits still apply.",
-      "guidedTrips": "On Newfoundland and south of 52°N in Labrador, visitors need a guide or eligible direct relative on scheduled rivers or beyond 800 metres from a provincial highway. Northern Labrador has additional outfitter requirements.",
+      "saltwater": "No salmon or trout licence is necessary in coastal waters, and anglers can fish for trout there all year. Coastal waters are marine waters outside the spring tide low water mark. Salt water inside the DFO caution signs at a river mouth is inland water, and the inland seasons apply there.",
+      "guidedTrips": "On the island of Newfoundland and in Labrador south of 52°N, a visitor must be with a licensed guide or a direct relative who is a resident on scheduled salmon waters. On non-scheduled waters a visitor can fish alone within 800 metres of a provincial highway; beyond that, a licensed guide or resident direct relative is necessary. North of 52°N in Labrador a visitor must use an outfitter, with exceptions for co-operative camps, resident direct relatives and water within 800 metres of a provincial highway.",
       "keyRules": [
-        "Carry the inland licence.",
-        "Check current river closures.",
-        "A family licence shares one catch limit.",
-        "Visitors who retain trout in scheduled inland waters need a trout licence as well as the required salmon licence."
+        "Carry the inland fishery licence at all times while you fish.",
+        "One person can hold only one licence for salmon and one for trout: individual or family, not both.",
+        "A family licence has the same bag limit as an individual licence. All fish count as the catch of the licence holder.",
+        "Children under 14 must be with a person aged 17 or older on a scheduled river.",
+        "Fishing on scheduled salmon rivers is permitted from one hour before sunrise to one hour after sunset.",
+        "A Parks Canada fishing permit is necessary to catch and keep trout in a national park.",
+        "Check the season and river status before each day. Some rivers have their own dates."
       ],
-      "howToBuy": "Buy in person from a commercial licence vendor (sporting goods shops, service stations) or a provincial Government Service Centre. A $3 vendor fee and HST are added to the licence fee.",
+      "howToBuy": "The Wildlife Division of the provincial government issues the licences. Buy from a commercial vendor, such as a sporting goods shop or a service station, or from a provincial Government Service Centre. A $3 vendor processing fee and HST are added to each licence. The province's angling page names these places only; it lists no online sale.",
       "sources": [
         {
-          "title": "2026/27 licence requirements",
+          "title": "DFO Anglers' Guide 2026-2027: Annex 2, Licence Information",
           "url": "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-annexes-annex-2-licence-information"
         },
         {
-          "title": "2026/27 trout fees",
+          "title": "DFO Anglers' Guide 2026-2027: Trout Licence Fees",
           "url": "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-trout-trout-licence-fees"
         },
         {
-          "title": "2026/27 salmon fees",
+          "title": "DFO Anglers' Guide 2026-2027: Salmon Licence Fees",
           "url": "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-salmon-licence-fees"
         },
         {
-          "title": "Non-resident guide requirements",
+          "title": "DFO Anglers' Guide 2026-2027: Annex 4, Guide Requirements",
+          "url": "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-annexes-annex-4-newfoundland-and-labrador-wildlife-regulations-guide"
+        },
+        {
+          "title": "DFO Anglers' Guide 2026-2027: Annex 6, Coastal Waters and Inland Waters",
+          "url": "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-annexes-annex-6-coastal-waters-and-inland-waters"
+        },
+        {
+          "title": "DFO Anglers' Guide 2026-2027: Salmon season dates",
+          "url": "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-salmon"
+        },
+        {
+          "title": "DFO Anglers' Guide 2026-2027: Trout season dates",
+          "url": "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-trout"
+        },
+        {
+          "title": "Government of Newfoundland and Labrador: Angling",
+          "url": "https://www.gov.nl.ca/fal/public-education/wildlife/angling/"
+        },
+        {
+          "title": "Government of Newfoundland and Labrador: Information for Non-Resident Hunters and Anglers",
           "url": "https://www.gov.nl.ca/fal/public-education/wildlife/hunting/nonres/"
         },
         {
-          "title": "2026/27 Anglers' Guide and river status",
+          "title": "DFO Anglers' Guide 2026-2027 and river status",
           "url": "https://www.nfl.dfo-mpo.gc.ca/en/NL/AG/anglersguide"
-        },
-        {
-          "title": "NL Government angling page: where licences are sold",
-          "url": "https://www.gov.nl.ca/fal/public-education/wildlife/angling/"
         },
         {
           "title": "Government Service Centre locations",
           "url": "https://www.gov.nl.ca/gs/department/contact/"
         }
       ],
-      "checked": "2026-11-30",
-      "checkOfficial": "Confirm northern Labrador outfitter exceptions and family-licence eligibility for your party.",
-      "contentModified": "2026-11-20"
+      "checked": "2026-12-05",
+      "checkOfficial": "Confirm if your river is a scheduled salmon river, its class and its dates in the current Anglers' Guide. Confirm the outfitter rule for Labrador north of 52°N.",
+      "contentModified": "2026-12-05",
+      "title": "Newfoundland Fishing Licence: Fees, Guides, Where to Buy",
+      "description": "Newfoundland and Labrador fishing licence fees for 2026-27: visitor trout $12, visitor salmon $80, resident salmon $23, plus a $3 vendor fee and HST.",
+      "feeTables": [
+        {
+          "title": "Newfoundland and Labrador fishing licence fees 2026-27",
+          "intro": "These are the fees in the Fisheries and Oceans Canada Anglers' Guide 2026-2027. Prices are in Canadian dollars. Each licence adds the $3 vendor processing fee and HST.",
+          "columns": [
+            "Licence",
+            "Resident",
+            "Non-resident"
+          ],
+          "rows": [
+            [
+              "Salmon, individual",
+              "$23.00",
+              "$80.00"
+            ],
+            [
+              "Salmon, senior",
+              "$14.95",
+              "Not listed"
+            ],
+            [
+              "Salmon, family",
+              "$23.00",
+              "$80.00"
+            ],
+            [
+              "Trout, individual",
+              "No licence required",
+              "$12.00"
+            ],
+            [
+              "Trout, family",
+              "No licence required",
+              "$12.00"
+            ]
+          ],
+          "note": "A person can hold one salmon licence for a season: individual or family, not both.",
+          "sources": [
+            {
+              "title": "DFO Anglers' Guide 2026-2027: Salmon Licence Fees",
+              "url": "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-salmon-licence-fees"
+            },
+            {
+              "title": "DFO Anglers' Guide 2026-2027: Trout Licence Fees",
+              "url": "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-trout-trout-licence-fees"
+            },
+            {
+              "title": "DFO Anglers' Guide 2026-2027: Annex 2, Licence Information",
+              "url": "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-annexes-annex-2-licence-information"
+            }
+          ],
+          "checked": "2026-12-05"
+        },
+        {
+          "title": "Which licence and guide does a visitor need on each water?",
+          "intro": "The province sorts its waters into coastal waters, scheduled salmon rivers and non-scheduled inland waters. The licence and the guide rule change with the water. The guide column is for the island of Newfoundland and Labrador south of 52°N.",
+          "columns": [
+            "Water",
+            "Visitor licence",
+            "Guide rule for visitors"
+          ],
+          "rows": [
+            [
+              "Scheduled salmon river",
+              "Salmon licence. Add the trout licence to keep trout.",
+              "Licensed guide or a direct relative who is a resident."
+            ],
+            [
+              "Non-scheduled inland water within 800 metres of a provincial highway",
+              "Trout licence",
+              "A visitor can fish unaccompanied."
+            ],
+            [
+              "Non-scheduled inland water beyond 800 metres of a provincial highway",
+              "Trout licence",
+              "Licensed guide or a direct relative who is a resident."
+            ],
+            [
+              "Coastal waters",
+              "No salmon or trout licence",
+              "The guide rules are for inland waters."
+            ],
+            [
+              "Labrador north of 52°N, inland waters",
+              "Licence for the water as above",
+              "Services of an outfitter, with listed exceptions."
+            ]
+          ],
+          "note": "A scheduled salmon river includes the main stem, tidal water at the mouth inside the DFO signs and connected ponds within 90 metres of the river's entrance and outlet.",
+          "sources": [
+            {
+              "title": "DFO Anglers' Guide 2026-2027: Annex 2, Licence Information",
+              "url": "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-annexes-annex-2-licence-information"
+            },
+            {
+              "title": "DFO Anglers' Guide 2026-2027: Annex 4, Guide Requirements",
+              "url": "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-annexes-annex-4-newfoundland-and-labrador-wildlife-regulations-guide"
+            },
+            {
+              "title": "DFO Anglers' Guide 2026-2027: Annex 6, Coastal Waters and Inland Waters",
+              "url": "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-annexes-annex-6-coastal-waters-and-inland-waters"
+            }
+          ],
+          "checked": "2026-12-05"
+        },
+        {
+          "title": "Newfoundland and Labrador salmon season dates 2026",
+          "intro": "Summer angling dates for scheduled salmon rivers. Some rivers have different dates in their watershed management plan.",
+          "columns": [
+            "Area",
+            "Salmon Fishing Areas",
+            "Opens",
+            "Closes"
+          ],
+          "rows": [
+            [
+              "Insular Newfoundland",
+              "SFA 3 to 14A",
+              "June 1",
+              "September 7"
+            ],
+            [
+              "Labrador",
+              "SFA 1, 2 and 14B",
+              "June 15",
+              "September 15"
+            ],
+            [
+              "Fall catch-and-release: main stems of the lower Exploits, lower Humber and Gander rivers",
+              "Subject to the in-season review",
+              "September 8",
+              "October 7"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "DFO Anglers' Guide 2026-2027: Salmon",
+              "url": "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-salmon"
+            }
+          ],
+          "checked": "2026-12-05"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I buy a Newfoundland fishing licence online?",
+          "a": "The official pages do not list an online sale. The province states that licences are available from commercial vendors, such as sporting goods shops and service stations, and from provincial Government Service Centres. Plan to buy the licence when you arrive."
+        },
+        {
+          "q": "How much is a non-resident fishing licence in Newfoundland?",
+          "a": "The 2026-2027 Anglers' Guide lists $12 for a non-resident trout licence and $80 for a non-resident salmon licence, individual or family. Each licence adds a $3 vendor processing fee and HST."
+        },
+        {
+          "q": "Do residents need a trout licence in Newfoundland and Labrador?",
+          "a": "No. A resident of the province does not need an inland fishery licence to fish for trout. A resident needs a salmon licence ($23, or $14.95 for seniors) to fish in scheduled inland waters."
+        },
+        {
+          "q": "Do non-residents need a guide to fish in Newfoundland?",
+          "a": "On scheduled salmon waters, yes: a licensed guide or a direct relative who is a resident. On non-scheduled waters a visitor can fish alone within 800 metres of a provincial highway. Beyond 800 metres a guide or resident direct relative is necessary."
+        },
+        {
+          "q": "What is a scheduled salmon river?",
+          "a": "It is a river named in the regulations. It includes the main stem, the tidal water at the mouth inside the DFO signs, connected ponds within 90 metres of the entrance and outlet, and in many cases tributary streams. Fisheries and Oceans Canada lists them in its Scheduled Salmon Rivers guide."
+        },
+        {
+          "q": "Do I need a licence to fish in the sea in Newfoundland?",
+          "a": "No salmon or trout licence is necessary in coastal waters. Salt water inside the DFO caution signs at a river mouth is inland water, so the inland licence and season rules apply there."
+        },
+        {
+          "q": "When is salmon season in Newfoundland and Labrador?",
+          "a": "In 2026 the summer season on the island was June 1 to September 7. In Labrador it was June 15 to September 15. Some rivers have their own dates, so check the watershed plan for your river."
+        },
+        {
+          "q": "Who counts as a resident in Newfoundland and Labrador?",
+          "a": "For the guide rules, a resident is a Canadian citizen who lived in the province for six consecutive months or more, or any person who lived there for 12 consecutive months or more. RCMP and Canadian Armed Forces members stationed in the province are residents also."
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Roadside trout pond on the island",
+            "permit": "$12 non-resident trout licence, plus the $3 vendor fee and HST. No guide within 800 metres of a provincial highway.",
+            "authority": "DFO Anglers' Guide, Annex 4",
+            "source": "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-annexes-annex-4-newfoundland-and-labrador-wildlife-regulations-guide",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Back-country trout beyond 800 metres of a highway",
+            "permit": "Trout licence and a licensed guide or a resident direct relative.",
+            "authority": "DFO Anglers' Guide, Annex 4",
+            "source": "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-annexes-annex-4-newfoundland-and-labrador-wildlife-regulations-guide",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Atlantic salmon on the Humber, Exploits or Gander",
+            "permit": "$80 non-resident salmon licence, plus the $3 vendor fee and HST, and a licensed guide or resident direct relative.",
+            "authority": "DFO Anglers' Guide, Salmon Licence Fees",
+            "source": "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-salmon-licence-fees",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Salmon river, and you want to keep trout",
+            "permit": "Salmon licence and trout licence: $92 before the two vendor fees and HST.",
+            "authority": "DFO Anglers' Guide, Annex 2",
+            "source": "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-annexes-annex-2-licence-information",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Sea-run trout from the open coast",
+            "permit": "No salmon or trout licence in coastal waters. Check where the DFO caution signs put the inland boundary.",
+            "authority": "DFO Anglers' Guide, Annex 6",
+            "source": "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-annexes-annex-6-coastal-waters-and-inland-waters",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Lodge trip in Labrador north of 52°N",
+            "permit": "Licence for the water, and the services of an outfitter.",
+            "authority": "DFO Anglers' Guide, Annex 4",
+            "source": "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-annexes-annex-4-newfoundland-and-labrador-wildlife-regulations-guide",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Family with children up to 17",
+            "permit": "A family licence costs the same as an individual licence and has one shared bag limit.",
+            "authority": "DFO Anglers' Guide, Annex 2",
+            "source": "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-annexes-annex-2-licence-information",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Find out if your water is a scheduled salmon river, non-scheduled inland water or coastal water.",
+          "Buy the salmon licence, the trout licence or both from a vendor or Government Service Centre.",
+          "Budget the $3 vendor fee and HST for each licence.",
+          "Book a licensed guide for a scheduled salmon river, unless a resident direct relative fishes with you.",
+          "Stay within 800 metres of a provincial highway if you fish non-scheduled water alone.",
+          "Check the season dates and river status for your river.",
+          "Carry the licence each time you fish."
+        ]
+      }
     },
     {
       "id": "ca-northwest-territories",
@@ -2284,13 +2878,48 @@
         "url": "https://www.argentina.gob.ar/node/439151"
       },
       "buyUrl": "https://www.permisosdepesca.com.ar/",
-      "summary": "Fishing permits depend on the province and water. Castward trips include Tierra del Fuego, Santa Cruz and Corrientes; do not treat one provincial permit as nationwide permission.",
+      "summary": "Argentina has no national fishing licence. Each province sells its own permit, and one joint permit covers Río Negro, Neuquén, Chubut and the Patagonian national parks. In the 2026/27 season a visitor from abroad pays ARS 50,000 a day for that permit, ARS 78,000 in Tierra del Fuego and ARS 90,000 in Santa Cruz.",
       "whoNeedsOne": [
-        "Visitors fishing in provincial waters that require a permit.",
-        "Anglers in national parks must obtain the permit for the chosen park and water."
+        "Every angler in Río Negro: the province states that a fishing permit is obligatory, and you show it with your identity document at any check.",
+        "Visitors who fish provincial waters in Neuquén, Chubut, Santa Cruz, Tierra del Fuego and Corrientes.",
+        "Anglers in the national parks: ask the park about waters and season, then get the permit for that park."
       ],
-      "exemptions": [],
+      "exemptions": [
+        "No free permit for visitors from abroad is listed. The no-cost permits in Santa Cruz, Tierra del Fuego and Andean Patagonia (children up to 12, retirees and pensioners, people with disabilities, and in Santa Cruz and Andean Patagonia residents over 65) are for residents of Argentina, and the permit must still be issued."
+      ],
       "options": [
+        {
+          "name": "Andean Patagonia (Río Negro, Neuquén, Chubut, national parks) non-resident daily, E-D",
+          "who": "non-resident",
+          "duration": "1 day",
+          "price": 50000,
+          "currency": "ARS",
+          "water": "freshwater"
+        },
+        {
+          "name": "Andean Patagonia non-resident 10-day, E-10",
+          "who": "non-resident",
+          "duration": "10 days",
+          "price": 140000,
+          "currency": "ARS",
+          "water": "freshwater"
+        },
+        {
+          "name": "Andean Patagonia non-resident season, E-T",
+          "who": "non-resident",
+          "duration": "2026/27 season",
+          "price": 280000,
+          "currency": "ARS",
+          "water": "freshwater"
+        },
+        {
+          "name": "Andean Patagonia non-resident from a bordering country, E-L10",
+          "who": "non-resident",
+          "duration": "10 days (bordering countries)",
+          "price": 50000,
+          "currency": "ARS",
+          "water": "freshwater"
+        },
         {
           "name": "Tierra del Fuego foreign visitor daily",
           "who": "non-resident",
@@ -2350,56 +2979,325 @@
       ],
       "extras": [
         {
-          "name": "Santa Cruz trolling permit",
-          "when": "Required in addition to the ordinary permit; daily amount shown.",
+          "name": "Santa Cruz trolling permit (weekly ARS 30,000, season ARS 40,000)",
+          "when": "Required in addition to the ordinary permit for trolling; daily amount shown.",
           "price": 20000,
+          "currency": "ARS"
+        },
+        {
+          "name": "Andean Patagonia trolling permit",
+          "when": "An additional permit on top of the resident or non-resident permit. See the permit portal for the amount.",
+          "price": null,
           "currency": "ARS"
         }
       ],
       "saltwater": null,
       "guidedTrips": null,
       "keyRules": [
-        "Carry the provincial permit and required identity documents.",
-        "Iberá in Corrientes permits artificial lures only.",
-        "Check water-specific catch-and-release rules.",
-        "Río Negro states that its permit also covers Neuquén, Chubut and national parks, subject to each water's rules.",
-        "Tierra del Fuego requires catch and release in provincial waters from March 1, 2027 until the season closes on May 2, 2027."
+        "Carry the permit and your passport or identity document; inspectors can ask for both.",
+        "The Río Negro government states that its permit is valid in Río Negro, Neuquén, Chubut and the national parks, and that each jurisdiction has its own rules to read first.",
+        "Tierra del Fuego allows only spinning and fly fishing, and requires catch and release in provincial waters from 1 March 2027 until the season closes on 2 May 2027.",
+        "Santa Cruz permits are personal and cannot be transferred. Fishing is in daylight hours only.",
+        "Iberá in Corrientes permits artificial lures only."
       ],
-      "howToBuy": "Permits are provincial. Buy the Patagonia permit (Río Negro, Neuquén, Chubut, national parks) online at permisosdepesca.com.ar; Santa Cruz at pesca.santacruz.gob.ar; Tierra del Fuego via its listed vendors and siped.ar. Carry it with your passport.",
+      "howToBuy": "Buy the Andean Patagonia permit (Río Negro, Neuquén, Chubut, national parks) online at permisosdepesca.com.ar; it arrives by email. Apply for the Santa Cruz permit at pesca.santacruz.gob.ar and pay by bank transfer. For Tierra del Fuego, register at siped.ar. Carry the permit with your passport.",
       "sources": [
         {
-          "title": "National parks fishing and permits",
+          "title": "Argentina.gob.ar: sport fishing in the national parks",
           "url": "https://www.argentina.gob.ar/node/439151"
         },
         {
-          "title": "Tierra del Fuego 2026/27 permits",
-          "url": "https://prodyambiente.tierradelfuego.gob.ar/pesca-deportiva-tdf/"
+          "title": "Andean Patagonia permit portal (Río Negro, Neuquén, Chubut, national parks): 2026/27 permits and prices",
+          "url": "https://www.permisosdepesca.com.ar/"
         },
         {
-          "title": "Santa Cruz 2026/27 permits and trolling supplement",
-          "url": "https://minpro.santacruz.gob.ar/2026/10/01/santa-cruz-abrio-la-temporada-de-pesca-deportiva-2026-2027/"
-        },
-        {
-          "title": "Santa Cruz official permit portal",
-          "url": "https://pesca.santacruz.gob.ar/"
-        },
-        {
-          "title": "Corrientes licence and Iberá rules",
-          "url": "https://corrientes.tur.ar/tour/pesca-slide/"
-        },
-        {
-          "title": "Río Negro 2026/27 season and reciprocal permit",
+          "title": "Government of Río Negro: 2026/27 season and where the permit is valid",
           "url": "https://rionegro.gov.ar/articulo/62581/rio-negro-inicio-una-nueva-temporada-de-pesca-deportiva"
         },
         {
-          "title": "Patagonia continental permit portal and prices",
-          "url": "https://www.permisosdepesca.com.ar/"
+          "title": "Government of Tierra del Fuego: 2026/27 sport fishing season, permit prices and water rules",
+          "url": "https://prodyambiente.tierradelfuego.gob.ar/pesca-deportiva-tdf/"
+        },
+        {
+          "title": "Government of Santa Cruz: 2026/27 permit categories and prices (Disposición 242/2026)",
+          "url": "https://pesca.santacruz.gob.ar/valores/"
+        },
+        {
+          "title": "Government of Santa Cruz: 2026/27 season opening and rules",
+          "url": "https://minpro.santacruz.gob.ar/2026/10/01/santa-cruz-abrio-la-temporada-de-pesca-deportiva-2026-2027/"
+        },
+        {
+          "title": "Government of Santa Cruz: official permit portal",
+          "url": "https://pesca.santacruz.gob.ar/"
+        },
+        {
+          "title": "Corrientes Ministry of Tourism: sport fishing licence and Iberá rules",
+          "url": "https://corrientes.tur.ar/tour/pesca-slide/"
         }
       ],
-      "checked": "2026-12-01",
+      "checked": "2026-12-05",
       "checkOfficial": "Confirm each Paraná River reach, northern Patagonia trip location and private-water access before purchase. No guide-client exemption was confirmed.",
-      "contentModified": "2026-11-20",
-      "licenceNeeded": "local"
+      "contentModified": "2026-12-05",
+      "licenceNeeded": "local",
+      "title": "Argentina Fishing License: Patagonia Permits and Cost",
+      "description": "Argentina fishing permits 2026/27: visitors pay ARS 50,000 a day in Andean Patagonia, 78,000 in Tierra del Fuego, 90,000 in Santa Cruz. Where to buy.",
+      "feeTables": [
+        {
+          "title": "Argentina fishing permit prices for visitors from abroad, 2026/27",
+          "intro": "Prices in Argentine pesos from each government or its permit portal. A permit is valid only in the jurisdiction that issues it.",
+          "columns": [
+            "Where it is valid",
+            "1 day",
+            "Several days",
+            "Full season",
+            "Where to get it"
+          ],
+          "rows": [
+            [
+              "Río Negro, Neuquén, Chubut and national parks",
+              "ARS 50,000",
+              "ARS 140,000 (10 days)",
+              "ARS 280,000",
+              "permisosdepesca.com.ar; the permit arrives by email"
+            ],
+            [
+              "Tierra del Fuego",
+              "ARS 78,000",
+              "ARS 117,000 (3 days); ARS 195,000 (7 days)",
+              "ARS 260,000",
+              "Register as an angler at siped.ar"
+            ],
+            [
+              "Santa Cruz",
+              "ARS 90,000",
+              "ARS 300,000 (1 week)",
+              "ARS 450,000",
+              "pesca.santacruz.gob.ar; paid by bank transfer"
+            ]
+          ],
+          "note": "The Andean Patagonia portal also lists a 10-day permit for non-residents from bordering countries at ARS 50,000, and says its published prices include IVA. Santa Cruz does not accept transfers in foreign currency.",
+          "sources": [
+            {
+              "title": "Andean Patagonia permit portal (Río Negro, Neuquén, Chubut, national parks): 2026/27 permits and prices",
+              "url": "https://www.permisosdepesca.com.ar/"
+            },
+            {
+              "title": "Government of Río Negro: 2026/27 season and where the permit is valid",
+              "url": "https://rionegro.gov.ar/articulo/62581/rio-negro-inicio-una-nueva-temporada-de-pesca-deportiva"
+            },
+            {
+              "title": "Government of Tierra del Fuego: 2026/27 sport fishing season, permit prices and water rules",
+              "url": "https://prodyambiente.tierradelfuego.gob.ar/pesca-deportiva-tdf/"
+            },
+            {
+              "title": "Government of Santa Cruz: 2026/27 permit categories and prices (Disposición 242/2026)",
+              "url": "https://pesca.santacruz.gob.ar/valores/"
+            }
+          ],
+          "checked": "2026-12-05"
+        },
+        {
+          "title": "Argentina fishing permit prices for residents of Argentina, 2026/27",
+          "columns": [
+            "Where it is valid",
+            "1 day",
+            "Several days",
+            "Full season",
+            "Ages 13 to 17 (season)"
+          ],
+          "rows": [
+            [
+              "Río Negro, Neuquén, Chubut and national parks",
+              "ARS 12,500",
+              "ARS 25,000 (10 days)",
+              "ARS 50,000",
+              "ARS 25,000"
+            ],
+            [
+              "Tierra del Fuego",
+              "ARS 26,000",
+              "ARS 39,000 (3 days)",
+              "ARS 90,000",
+              "ARS 20,000"
+            ],
+            [
+              "Santa Cruz",
+              "ARS 15,000",
+              "ARS 20,000 (Saturday and Sunday); ARS 25,000 (1 week)",
+              "ARS 40,000",
+              "ARS 15,000"
+            ]
+          ],
+          "note": "Santa Cruz also lists a season permit for fishing club members at ARS 20,000.",
+          "sources": [
+            {
+              "title": "Andean Patagonia permit portal (Río Negro, Neuquén, Chubut, national parks): 2026/27 permits and prices",
+              "url": "https://www.permisosdepesca.com.ar/"
+            },
+            {
+              "title": "Government of Tierra del Fuego: 2026/27 sport fishing season, permit prices and water rules",
+              "url": "https://prodyambiente.tierradelfuego.gob.ar/pesca-deportiva-tdf/"
+            },
+            {
+              "title": "Government of Santa Cruz: 2026/27 permit categories and prices (Disposición 242/2026)",
+              "url": "https://pesca.santacruz.gob.ar/valores/"
+            }
+          ],
+          "checked": "2026-12-05"
+        },
+        {
+          "title": "Argentina fishing seasons and main rules by jurisdiction",
+          "intro": "Each water can have its own dates, methods and limits. These are the general points each authority publishes for 2026/27.",
+          "columns": [
+            "Jurisdiction",
+            "Season",
+            "Rules to know"
+          ],
+          "rows": [
+            [
+              "Tierra del Fuego",
+              "30 October 2026 to 2 May 2027",
+              "Only spinning and fly fishing are allowed. All fish must be released in provincial waters from 1 March 2027 to the close. On the Río Grande and its tributaries, all salmonids must be released until 13 April 2027."
+            ],
+            [
+              "Santa Cruz",
+              "Opened 1 October 2026; permits are valid to 30 September 2027",
+              "Fishing is in daylight hours only; night fishing is prohibited. Trolling needs the additional trolling permit. Clean, disinfect and dry gear to stop the spread of didymo."
+            ],
+            [
+              "Río Negro",
+              "Runs to 31 October 2027, by the dates set for each water",
+              "The permit comes with the rule book: open waters, methods, species and the number of fish you may keep."
+            ],
+            [
+              "National parks of Patagonia",
+              "November to May each year",
+              "Ask the park about waters and season before you buy the permit."
+            ],
+            [
+              "Corrientes and Iberá",
+              "See the provincial licence site",
+              "Inside the Iberá wetlands only artificial lures are allowed, with catch and release, from the two authorised gateways."
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Government of Tierra del Fuego: 2026/27 sport fishing season, permit prices and water rules",
+              "url": "https://prodyambiente.tierradelfuego.gob.ar/pesca-deportiva-tdf/"
+            },
+            {
+              "title": "Government of Santa Cruz: 2026/27 season opening and rules",
+              "url": "https://minpro.santacruz.gob.ar/2026/10/01/santa-cruz-abrio-la-temporada-de-pesca-deportiva-2026-2027/"
+            },
+            {
+              "title": "Government of Santa Cruz: official permit portal",
+              "url": "https://pesca.santacruz.gob.ar/"
+            },
+            {
+              "title": "Government of Río Negro: 2026/27 season and where the permit is valid",
+              "url": "https://rionegro.gov.ar/articulo/62581/rio-negro-inicio-una-nueva-temporada-de-pesca-deportiva"
+            },
+            {
+              "title": "Argentina.gob.ar: sport fishing in the national parks",
+              "url": "https://www.argentina.gob.ar/node/439151"
+            },
+            {
+              "title": "Corrientes Ministry of Tourism: sport fishing licence and Iberá rules",
+              "url": "https://corrientes.tur.ar/tour/pesca-slide/"
+            }
+          ],
+          "checked": "2026-12-05"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Trout around Bariloche, San Martín de los Andes or Esquel",
+            "permit": "Andean Patagonia non-resident permit: ARS 50,000 for 1 day, ARS 140,000 for 10 days or ARS 280,000 for the season. Valid in Río Negro, Neuquén, Chubut and the national parks.",
+            "authority": "Andean Patagonia permit portal",
+            "source": "https://www.permisosdepesca.com.ar/",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Sea-run brown trout on the Río Grande, Tierra del Fuego",
+            "permit": "Tierra del Fuego foreign angler permit: ARS 78,000 a day, ARS 195,000 for 7 days. All salmonids must be released on the Río Grande until 13 April 2027.",
+            "authority": "Government of Tierra del Fuego",
+            "source": "https://prodyambiente.tierradelfuego.gob.ar/pesca-deportiva-tdf/",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "A week in Santa Cruz",
+            "permit": "Santa Cruz non-resident weekly permit, ARS 300,000. Add the trolling permit (ARS 30,000 a week) if you troll.",
+            "authority": "Government of Santa Cruz",
+            "source": "https://pesca.santacruz.gob.ar/valores/",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "One trip across two provinces, for example Chubut and Santa Cruz",
+            "permit": "Two permits. The Andean Patagonia permit does not list Santa Cruz or Tierra del Fuego.",
+            "authority": "Government of Río Negro",
+            "source": "https://rionegro.gov.ar/articulo/62581/rio-negro-inicio-una-nueva-temporada-de-pesca-deportiva",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "A national park lake or river",
+            "permit": "The Andean Patagonia permit is valid in the national parks. The park season runs from November to May; ask the park about your water.",
+            "authority": "Argentina.gob.ar, national parks",
+            "source": "https://www.argentina.gob.ar/node/439151",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Golden dorado in Corrientes or the Iberá wetlands",
+            "permit": "Provincial sport fishing licence from the Corrientes natural resources site. In Iberá: artificial lures only, catch and release.",
+            "authority": "Corrientes Ministry of Tourism",
+            "source": "https://corrientes.tur.ar/tour/pesca-slide/",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Name the province and the water before you buy: permits do not cross jurisdictions.",
+          "Buy the permit for each jurisdiction on your route.",
+          "Read the rule book for that water: dates, methods and release rules change by river and lake.",
+          "Add the trolling permit if you plan to troll.",
+          "Carry the permit and your passport.",
+          "Clean, disinfect and dry waders and gear between waters.",
+          "Ask your lodge or guide in writing if the permit is in the trip price."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do you need a fishing license in Argentina?",
+          "a": "Yes, in the provinces covered here. Argentina has no single national licence. Each province issues its own permit, and Río Negro states that a permit is obligatory and must be shown with your identity document. One joint permit covers Río Negro, Neuquén, Chubut and the national parks."
+        },
+        {
+          "q": "How much is a fishing license in Argentina for foreigners?",
+          "a": "For the 2026/27 season a non-resident pays ARS 50,000 a day, ARS 140,000 for 10 days or ARS 280,000 for the season in Andean Patagonia. Tierra del Fuego charges ARS 78,000 a day and ARS 260,000 for the season. Santa Cruz charges ARS 90,000 a day and ARS 450,000 for the season."
+        },
+        {
+          "q": "Where can I buy an Argentina fishing permit online?",
+          "a": "The Andean Patagonia permit is sold at permisosdepesca.com.ar and arrives by email. Santa Cruz issues its permit through pesca.santacruz.gob.ar, paid by bank transfer. Tierra del Fuego registers anglers at siped.ar."
+        },
+        {
+          "q": "Is one fishing permit valid in all of Patagonia?",
+          "a": "No. The Río Negro government states that its permit is valid in Río Negro, Neuquén, Chubut and the national parks. Santa Cruz and Tierra del Fuego sell their own permits at their own prices."
+        },
+        {
+          "q": "When is the fishing season in Tierra del Fuego?",
+          "a": "The 2026/27 season runs from 30 October 2026 to 2 May 2027. From 1 March 2027 to the close, all fish must be released in provincial waters. Only spinning and fly fishing are allowed."
+        },
+        {
+          "q": "When is the fishing season in the national parks of Patagonia?",
+          "a": "The national parks administration states that the fishing season in the Patagonian national parks runs from November to May each year. Ask the park about the water and season before you get the permit."
+        },
+        {
+          "q": "Do you need an extra permit for trolling in Argentina?",
+          "a": "In Santa Cruz, yes: the trolling permit costs ARS 20,000 a day, ARS 30,000 a week or ARS 40,000 for the season and is added to an ordinary permit. The Andean Patagonia portal also lists an additional trolling permit that needs a resident or non-resident permit."
+        },
+        {
+          "q": "Can you fish with bait in the Iberá wetlands?",
+          "a": "No. The Corrientes Ministry of Tourism states that fishing inside the Iberá wetlands is with artificial lures only and with catch and release, from two authorised gateways."
+        }
+      ]
     },
     {
       "id": "bs-national",
@@ -6678,7 +7576,7 @@
         "url": "https://www.gov.uk/fishing-licences"
       },
       "buyUrl": "https://get-fishing-licence.service.gov.uk/",
-      "summary": "Anglers aged 13 and older need an England and Wales rod fishing licence for salmon, trout, freshwater fish, smelt or eel, plus landowner or fishery permission. Children under 13 need no licence, ages 13–16 get a free junior licence, and 12-month concessions apply at 66+ or with qualifying disability benefits.",
+      "summary": "A rod fishing licence for England and Wales costs £7.30 for 1 day, £14.70 for 8 days or £36.80 for 12 months for trout and coarse fish, and £13.50, £30.50 or £93.10 for salmon and sea trout, on GOV.UK. Anglers aged 13 and older need one, plus the fishery owner's permission. Junior licences (ages 13 to 16) are free.",
       "whoNeedsOne": [
         "Anglers aged 13 and older fishing with rod and line for salmon, trout, freshwater fish, smelt or eel in England (except the River Tweed), Wales, and the Border Esk region (including parts in Scotland).",
         "Applies on private land too, including angling club waters and private fishing lakes.",
@@ -6794,35 +7692,47 @@
         "Fishing without a valid rod licence carries a fine of up to £2,500.",
         "Show your rod licence when requested; you can buy up to 30 days before your start date (email/text usually arrives within 1 hour, post within 10 working days).",
         "Rod limits: 2-rod trout/coarse allows 1 rod for non-migratory trout in rivers/streams/drains/canals, up to 2 in lakes/reservoirs/ponds, and up to 2 for other freshwater fish; 3-rod 12-month covers up to 3 rods for non-trout freshwater fish. Spod and marker rods without hooks are excluded.",
-        "Salmon and sea trout holders must submit an annual catch return even if they did not fish.",
-        "Follow national and regional Environment Agency and Natural Resources Wales byelaws, including closed seasons and landowner rules."
+        "Salmon and sea trout licence holders must report a catch return every year, even if they did not fish. The report should be in by 31 December.",
+        "Rivers, streams and drains are closed to coarse fishing from 15 March to 15 June. Regional Environment Agency byelaws and the separate byelaws for Wales set the other close seasons, tackle rules and size limits."
       ],
       "howToBuy": "Buy online on GOV.UK (English or Welsh) up to 30 days before your start date, or call the Environment Agency fishing licence service on 0344 800 5386 (Monday to Friday, 8am to 6pm). Concession applicants on PIP or DLA need their National Insurance number.",
       "sources": [
         {
-          "title": "GOV.UK — When you need a rod fishing licence",
+          "title": "GOV.UK: When you need a rod fishing licence",
           "url": "https://www.gov.uk/fishing-licences/when-you-need-a-licence"
         },
         {
-          "title": "GOV.UK — Buy a rod fishing licence (prices and concessions)",
+          "title": "GOV.UK: Buy a rod fishing licence for England and Wales (prices)",
           "url": "https://www.gov.uk/fishing-licences/buy-a-fishing-licence"
         },
         {
-          "title": "GOV.UK — Types of licences and rod limits",
+          "title": "GOV.UK: Types of licences and rod limits",
           "url": "https://www.gov.uk/fishing-licences/types-of-licences-and-rod-limits"
         },
         {
-          "title": "GOV.UK — Fishing in Scotland and Northern Ireland",
+          "title": "GOV.UK: Fishing in Scotland and Northern Ireland",
           "url": "https://www.gov.uk/fishing-licences/fishing-in-scotland-and-northern-ireland"
         },
         {
-          "title": "GOV.UK — Freshwater rod fishing rules",
+          "title": "GOV.UK: Freshwater rod fishing rules",
           "url": "https://www.gov.uk/freshwater-rod-fishing-rules"
+        },
+        {
+          "title": "GOV.UK: Freshwater rod fishing rules, when and where you can fish",
+          "url": "https://www.gov.uk/freshwater-rod-fishing-rules/when-and-where-you-can-fish"
+        },
+        {
+          "title": "GOV.UK: Freshwater rod fishing rules, fish size and catch limits",
+          "url": "https://www.gov.uk/freshwater-rod-fishing-rules/fish-size-and-catch-limits"
+        },
+        {
+          "title": "GOV.UK: Report your fishing activity in England and Wales (catch return)",
+          "url": "https://www.gov.uk/catch-return"
         }
       ],
-      "checked": "2026-11-25",
+      "checked": "2026-12-05",
       "checkOfficial": "Confirm the fishery ticket, local season and any guided-trip package.",
-      "contentModified": "2026-11-25",
+      "contentModified": "2026-12-05",
       "faq": [
         {
           "q": "How much is a fishing licence in England and Wales?",
@@ -6851,8 +7761,226 @@
         {
           "q": "Do you need a rod licence on private fishing lakes, and what is the fine?",
           "a": "Yes. You need both a valid rod fishing licence and the landowner's or fishery owner's permission (such as a day ticket or club membership) even on private lakes. Fishing without a valid rod licence can result in a fine of up to £2,500."
+        },
+        {
+          "q": "When is the coarse fishing close season in England and Wales?",
+          "a": "You cannot fish for coarse fish and eels on rivers, streams and drains from 15 March to 15 June. Most enclosed stillwaters and canals stay open all year. Close seasons for salmon and trout on rivers are set by the local byelaws for each region, and private waters can set their own."
         }
-      ]
+      ],
+      "title": "Fishing Licence England & Wales: Cost, Types and Rules",
+      "description": "Rod fishing licence cost in England and Wales: £7.30 for 1 day, £14.70 for 8 days, £36.80 for 12 months. Salmon from £13.50. Free for ages 13 to 16.",
+      "feeTables": [
+        {
+          "title": "England and Wales rod fishing licence prices by licence type",
+          "intro": "GOV.UK sells three licence types in three lengths. There is no discount on a 1-day or 8-day licence, and the 3-rod licence is sold for 12 months only.",
+          "columns": [
+            "Licence length",
+            "Trout and coarse (up to 2 rods)",
+            "Trout and coarse (up to 3 rods)",
+            "Salmon and sea trout"
+          ],
+          "rows": [
+            [
+              "1 day",
+              "£7.30",
+              "Not available",
+              "£13.50"
+            ],
+            [
+              "8 days",
+              "£14.70",
+              "Not available",
+              "£30.50"
+            ],
+            [
+              "12 months",
+              "£36.80",
+              "£55.30",
+              "£93.10"
+            ],
+            [
+              "12 months, aged 66 or over or disabled",
+              "£24.50",
+              "£36.80",
+              "£62.00"
+            ],
+            [
+              "12 months, junior (ages 13 to 16)",
+              "Free",
+              "Free",
+              "Free"
+            ]
+          ],
+          "note": "You can buy a licence up to 30 days before you want it to start. The salmon and sea trout licence also covers non-migratory trout and all freshwater fish.",
+          "sources": [
+            {
+              "title": "GOV.UK: Buy a rod fishing licence for England and Wales (prices)",
+              "url": "https://www.gov.uk/fishing-licences/buy-a-fishing-licence"
+            },
+            {
+              "title": "GOV.UK: Types of licences and rod limits",
+              "url": "https://www.gov.uk/fishing-licences/types-of-licences-and-rod-limits"
+            }
+          ],
+          "checked": "2026-12-05"
+        },
+        {
+          "title": "England and Wales rod fishing rules to check before you fish",
+          "intro": "These are the national rules on GOV.UK. Each region also has local byelaws, and Wales has its own set, so read the byelaws for your water.",
+          "columns": [
+            "Topic",
+            "National rule",
+            "Where the rule is"
+          ],
+          "rows": [
+            [
+              "Where the licence applies",
+              "England (except the River Tweed), Wales and the Border Esk region, including the parts of the river in Scotland. Private lakes and club waters are included.",
+              "When you need a licence"
+            ],
+            [
+              "Permission",
+              "You need permission from the land or fishery owner as well as the rod licence. It is usually a fishing permit.",
+              "When you need a licence"
+            ],
+            [
+              "Rods on a trout and coarse licence",
+              "1 rod for non-migratory trout in rivers, streams, drains and canals; up to 2 rods for non-migratory trout in reservoirs, lakes and ponds; up to 2 rods for other freshwater fish.",
+              "Types of licences and rod limits"
+            ],
+            [
+              "Rods on a salmon and sea trout licence",
+              "1 rod for salmon, sea trout and non-migratory trout in rivers, streams and canals; up to 2 rods in reservoirs, lakes and ponds; up to 3 rods for other freshwater fish.",
+              "Types of licences and rod limits"
+            ],
+            [
+              "Coarse fish close season on rivers",
+              "No fishing for coarse fish and eels on rivers, streams and drains from 15 March to 15 June. Some areas allow eel fishing; read the local byelaws.",
+              "When and where you can fish"
+            ],
+            [
+              "Stillwaters and canals",
+              "Coarse fish, eels, rainbow trout and brown trout can be fished on most enclosed stillwaters and canals all year. Check the local byelaws.",
+              "When and where you can fish"
+            ],
+            [
+              "Salmon and trout close seasons",
+              "Set by local byelaws for each region. Private waters can also have their own close seasons.",
+              "When and where you can fish"
+            ],
+            [
+              "Coarse fish you may take from rivers each day",
+              "1 pike (up to 65cm), 2 grayling (30cm to 38cm) and 15 small fish (up to 20cm) of the listed species. Fish are measured from the tip of the snout to the fork of the tail.",
+              "Fish size and catch limits"
+            ],
+            [
+              "Eels",
+              "Any eels you catch (except conger eels) must be released alive.",
+              "Fish size and catch limits"
+            ],
+            [
+              "Catch return",
+              "Holders of a salmon and sea trout licence must report their fishing activity every year, even if they caught nothing or did not fish. The report should be in by 31 December.",
+              "Report your fishing activity"
+            ],
+            [
+              "River Thames locks and weirs",
+              "An additional lock and weir fishing permit is needed.",
+              "When and where you can fish"
+            ],
+            [
+              "Fine",
+              "Up to £2,500 if you cannot show a valid rod fishing licence when asked.",
+              "When you need a licence"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "GOV.UK: When you need a rod fishing licence",
+              "url": "https://www.gov.uk/fishing-licences/when-you-need-a-licence"
+            },
+            {
+              "title": "GOV.UK: Types of licences and rod limits",
+              "url": "https://www.gov.uk/fishing-licences/types-of-licences-and-rod-limits"
+            },
+            {
+              "title": "GOV.UK: Freshwater rod fishing rules, when and where you can fish",
+              "url": "https://www.gov.uk/freshwater-rod-fishing-rules/when-and-where-you-can-fish"
+            },
+            {
+              "title": "GOV.UK: Freshwater rod fishing rules, fish size and catch limits",
+              "url": "https://www.gov.uk/freshwater-rod-fishing-rules/fish-size-and-catch-limits"
+            },
+            {
+              "title": "GOV.UK: Report your fishing activity in England and Wales (catch return)",
+              "url": "https://www.gov.uk/catch-return"
+            }
+          ],
+          "checked": "2026-12-05"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "One day on a coarse lake or a trout reservoir",
+            "permit": "1-day trout and coarse licence, £7.30, plus the day ticket from the fishery. Up to 2 rods on a lake, reservoir or pond.",
+            "authority": "GOV.UK rod licence prices",
+            "source": "https://www.gov.uk/fishing-licences/buy-a-fishing-licence",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "A week of coarse or trout fishing",
+            "permit": "8-day trout and coarse licence, £14.70. It costs less than three 1-day licences.",
+            "authority": "GOV.UK rod licence prices",
+            "source": "https://www.gov.uk/fishing-licences/buy-a-fishing-licence",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Carp fishing with three rods",
+            "permit": "12-month 3-rod trout and coarse licence, £55.30. It is not sold for 1 day or 8 days and does not cover a third rod for non-migratory trout.",
+            "authority": "GOV.UK types of licences and rod limits",
+            "source": "https://www.gov.uk/fishing-licences/types-of-licences-and-rod-limits",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "A day on a salmon or sea trout river",
+            "permit": "1-day salmon and sea trout licence, £13.50, plus the beat or club permit. Report a catch return for the year, even with no fish.",
+            "authority": "GOV.UK types of licences and rod limits",
+            "source": "https://www.gov.uk/fishing-licences/types-of-licences-and-rod-limits",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "A teenager aged 13 to 16",
+            "permit": "Free 12-month junior licence. It must still be obtained. Under 13 needs no licence.",
+            "authority": "GOV.UK when you need a licence",
+            "source": "https://www.gov.uk/fishing-licences/when-you-need-a-licence",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "A coarse river between 15 March and 15 June",
+            "permit": "No licence makes this legal: rivers are closed to coarse fishing in the close season. Most stillwaters and canals stay open.",
+            "authority": "GOV.UK when and where you can fish",
+            "source": "https://www.gov.uk/freshwater-rod-fishing-rules/when-and-where-you-can-fish",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "The River Tweed or the rest of Scotland",
+            "permit": "The England and Wales licence does not apply. Scotland and Northern Ireland have different permissions.",
+            "authority": "GOV.UK fishing in Scotland and Northern Ireland",
+            "source": "https://www.gov.uk/fishing-licences/fishing-in-scotland-and-northern-ireland",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Pick the licence type: trout and coarse, or salmon and sea trout.",
+          "Pick the length: 1 day, 8 days or 12 months.",
+          "Get the day ticket or club permit for the water.",
+          "Read the local byelaws for close seasons, tackle and size limits.",
+          "Count your rods against the licence limit and the fishery rule.",
+          "Carry the licence: you must show it when asked.",
+          "With a salmon and sea trout licence, report your catch return by 31 December."
+        ]
+      }
     },
     {
       "id": "gb-scotland",
@@ -14523,7 +15651,7 @@
         {
           "name": "Resident annual fishing, Class B (+$5 CS stamp required)",
           "who": "resident",
-          "duration": "Annual",
+          "duration": "Calendar year (ends December 31)",
           "price": 19,
           "currency": "USD",
           "water": "freshwater"
@@ -14585,32 +15713,35 @@
           "water": "freshwater"
         },
         {
-          "name": "Non-resident 1-day, Class LL",
+          "name": "Non-resident 1-day, Class LL (+$13 CS/LE stamp required, $16 total)",
           "who": "non-resident",
           "duration": "1 day",
           "price": 3,
           "currency": "USD",
           "water": "freshwater",
           "compare": "short",
-          "tripDays": 1
+          "tripDays": 1,
+          "badgePrice": 16
         },
         {
-          "name": "Non-resident annual, Class F",
+          "name": "Non-resident annual, Class F (+$13 CS/LE stamp required, $50 total)",
           "who": "non-resident",
-          "duration": "Annual",
+          "duration": "Calendar year (ends December 31)",
           "price": 37,
           "currency": "USD",
           "water": "freshwater",
           "compare": "annual",
-          "tripDays": 365
+          "tripDays": 365,
+          "badgePrice": 50
         },
         {
-          "name": "Non-resident junior sportsman, ages 15–17, Class XXJ",
+          "name": "Non-resident junior sportsman, ages 15–17, Class XXJ (+$13 CS/LE stamp required, $29 total)",
           "who": "non-resident",
           "duration": "Annual",
           "price": 16,
           "currency": "USD",
-          "water": "freshwater"
+          "water": "freshwater",
+          "badgePrice": 29
         },
         {
           "name": "Non-resident lifetime fishing, adult, Class F-L (child tiers $460–$1,035)",

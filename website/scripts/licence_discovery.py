@@ -16,6 +16,10 @@ UNDISCOVERED = set(('alabama alaska arizona california colorado connecticut fede
                    'washington wisconsin').split())
 
 
+# 'Alaska pollock' or 'Florida pompano' is a fish name, not a place where this fish lives.
+NOT_A_FISH_NAME = r'(?! (?:River|river|Rivers|basin|Basin|drainage|Valley|pollock|pompano|gar|bass|largemouth|cichlid|blackfish|plaice|skate|whitefish|rig|strain|stone crab|snook)\b)'
+
+
 def first_paragraph(body, links):
     pattern = r'(<h1\b[^>]*>.*?</h1>.*?<p\b[^>]*>)(.*?)(</p>)'
     result, count = re.subn(pattern, lambda m: m[1] + m[2] + ' Check ' + links +
@@ -58,6 +62,6 @@ def install(pages, root, trips):
         # Match complete state names in visible copy, never URL or citation attributes.
         text = unescape(re.sub('<[^>]+>', ' ', page['body']))
         matches = [r for r in us.values() if r['id'] != 'us-federal' and
-                   re.search(r'\b' + re.escape(r['name']) + r'\b', text)]
+                   re.search(r'\b' + re.escape(r['name']) + r'\b' + NOT_A_FISH_NAME, text)]
         if matches:
             page['body'] = first_paragraph(page['body'], 'fishing licences for ' + ', '.join(anchor(r, short=True) for r in matches))

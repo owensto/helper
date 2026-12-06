@@ -1,0 +1,132 @@
+{
+ "traits": [
+  {
+   "id": "pores",
+   "question": "How many pores are on one side of the underside of the jaw?",
+   "options": [
+    {
+     "label": "Five or fewer",
+     "points": {
+      "pike": 3,
+      "muskie": 0,
+      "tiger": 0
+     }
+    },
+    {
+     "label": "Six or more",
+     "points": {
+      "pike": 0,
+      "muskie": 3,
+      "tiger": 0
+     }
+    },
+    {
+     "label": "I cannot count them",
+     "points": {
+      "pike": 0,
+      "muskie": 0,
+      "tiger": 0
+     }
+    }
+   ],
+   "sourceLabel": "Minnesota DNR: muskellunge",
+   "sourceUrl": "https://www.dnr.state.mn.us/fish/muskellunge/index.html"
+  },
+  {
+   "id": "marks",
+   "question": "What marks are on the body?",
+   "options": [
+    {
+     "label": "Light spots on a dark background",
+     "points": {
+      "pike": 2,
+      "muskie": 0,
+      "tiger": 0
+     }
+    },
+    {
+     "label": "Dark spots or bars on a light background, or no clear marks",
+     "points": {
+      "pike": 0,
+      "muskie": 2,
+      "tiger": 0
+     }
+    },
+    {
+     "label": "Narrow dark vertical marks on a light background that merge onto the back",
+     "points": {
+      "pike": 0,
+      "muskie": 0,
+      "tiger": 2
+     }
+    }
+   ],
+   "sourceLabel": "Minnesota DNR: fishing regulations, fish identification",
+   "sourceUrl": "https://files.dnr.state.mn.us/rlp/regulations/fishing/fishing_regs.pdf"
+  },
+  {
+   "id": "tail",
+   "question": "What shape are the tips of the tail?",
+   "options": [
+    {
+     "label": "Pointed",
+     "points": {
+      "pike": 0,
+      "muskie": 1,
+      "tiger": 0
+     }
+    },
+    {
+     "label": "Rounded",
+     "points": {
+      "pike": 1,
+      "muskie": 0,
+      "tiger": 1
+     }
+    }
+   ],
+   "sourceLabel": "Minnesota DNR: fishing regulations, fish identification",
+   "sourceUrl": "https://files.dnr.state.mn.us/rlp/regulations/fishing/fishing_regs.pdf"
+  },
+  {
+   "id": "cheek",
+   "question": "Are there scales on the cheek?",
+   "options": [
+    {
+     "label": "The full cheek has scales",
+     "points": {
+      "pike": 1,
+      "muskie": 0,
+      "tiger": 1
+     }
+    },
+    {
+     "label": "Only the upper half has scales",
+     "points": {
+      "pike": 0,
+      "muskie": 1,
+      "tiger": 0
+     }
+    },
+    {
+     "label": "About two-thirds has scales",
+     "points": {
+      "pike": 0,
+      "muskie": 0,
+      "tiger": 1
+     }
+    }
+   ],
+   "sourceLabel": "Wisconsin DNR: muskellunge fact sheet",
+   "sourceUrl": "https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/Musky_MuskellungeFactSheet2012.pdf"
+  }
+ ],
+ "note": "The key shows which fish the traits match. It is not a legal identification. Release a fish that you cannot name.",
+ "title": "Northern pike or muskie? Field ID key",
+ "intro": "Choose what you see on the fish. The key uses the marks that the state fisheries agencies publish. The pore count under the jaw is the firm check.",
+ "names": {
+  "pike": "northern pike",
+  "muskie": "muskellunge",
+  "tiger": "tiger muskellunge (pike and muskie hybrid)"
+ }
+}

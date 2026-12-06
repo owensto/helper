@@ -5,6 +5,15 @@ PAGES = {
 }
 
 CORRECTIONS = [
+    ('December 5, 2026', 'New Brunswick fishing licence', 'The page said it knew of no saltwater exemption. The province states that tidal waters need no fishing licence. The page now says so.'),
+    ('December 5, 2026', 'West Virginia fishing licence', 'The lowest visitor price showed $3 without the required $13 stamp. It now shows the $16 total, and the annual licences show the calendar-year end date.'),
+    ('December 5, 2026', 'Brown trout on 42 inland trip pages', 'Trips such as the upper Kennebec and the Manistee below Tippy Dam named the fish "Sea trout". The source for each water records brown trout, and the pages now say brown trout.'),
+    ('December 5, 2026', 'Little tunny', 'The opening paragraph linked the Alaska licence. This Atlantic fish does not live in Alaska; the link is gone.'),
+    ('December 5, 2026', 'Alaska fishing packing list', 'The air travel row said all sharp hooks and pliers go in checked bags. TSA names only large fish hooks; the row now uses the TSA wording.'),
+    ('December 5, 2026', 'Gulf red snapper season', 'A tourism page was the source for the season. The page now uses the federal rule (50 CFR 622) and the five Gulf state agencies.'),
+    ('December 5, 2026', 'Waders, layering, first flies, sight fishing and fish house guides', 'Credits to shops, outfitters and charter pages were removed. Each claim now has an agency source or is deleted. The operator rate table on the fish house page is gone.'),
+    ('December 5, 2026', 'Bozeman and Big Sky', 'The page named one local operator as its source. It now uses Montana Fish, Wildlife & Parks and the National Park Service.'),
+    ('December 5, 2026', 'Fishing weather tool', 'A Small Craft Advisory does not start at one wind speed. The page now shows the threshold for each National Weather Service region.'),
     ('December 5, 2026', 'Copper shark', 'Maximum length changed from 3.25 m to 2.95 m to match the cited fish reference.'),
     ('December 5, 2026', 'Waubay Lake ice fishing', 'Fish list changed to the species South Dakota Game, Fish and Parks manages the lake for. Licence age changed from 16 to 18.'),
     ('December 5, 2026', 'Pumpkinseed', 'A size range with no source was replaced by the FishBase and Ontario lengths.'),

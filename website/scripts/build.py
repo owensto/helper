@@ -190,7 +190,7 @@ def doc(path,p,preview=False):
     guide_css = '<link rel="stylesheet" href="/assets/guides.css"><script src="/assets/guide-references.js" defer></script>' if p.get('guideStyle') else ''
     if p.get('richGuide') or 'class="ice-packing"' in body_html:
         guide_css += '<link rel="stylesheet" href="/assets/guide-rich.css?v='+ASSET_VERSIONS['guide-rich.css']+'">'
-    if '<table' in body_html and path.startswith(('/fishing-licenses/', '/species/', '/guides/', '/trip-types/', '/tools/fishing-calendar/', '/north-america/', '/trips/', '/tides/')):
+    if '<table' in body_html and path.startswith(('/fishing-licenses/', '/species/', '/guides/', '/trip-types/', '/tools/fishing-calendar/', '/north-america/', '/trips/', '/tides/', '/continents/', '/destinations/', '/tools/')):
         guide_css += '<script src="/assets/table-tools.js" defer></script>'
     canonical_path=p.get('redirectTo',path)
     canonical=f'<link rel="canonical" href="{E(CONFIG["siteUrl"]+canonical_path)}">' if CONFIG['siteUrl'] else ''
@@ -303,12 +303,14 @@ from search_discovery import recovery_links
 recovery_links(pages)
 from index_recovery_links import install as install_index_recovery_links
 print('index recovery links (hub_children, in_text, pages)', install_index_recovery_links(pages, _holds, CONFIG['siteUrl']))
+from max_extras import install as install_max_extras, dedupe_schema
+print('max extras', install_max_extras(pages, ROOT, lambda name: '<script src="/assets/'+name+'" defer></script>'))
 
 for path,p in pages.items():
     p['body']=p['body'].replace('/assets/ice-packing.js"', '/assets/ice-packing.js?v='+ASSET_VERSIONS['ice-packing.js']+'"')
     p['body']=p['body'].replace('/assets/trip-types.js\"', '/assets/trip-types.js?v='+ASSET_VERSIONS['trip-types.js']+'\"')
     target=DIST/(path.strip('/')+'/index.html' if path!='/' else 'index.html')
-    target.parent.mkdir(parents=True,exist_ok=True);target.write_text(doc(path,p))
+    target.parent.mkdir(parents=True,exist_ok=True);target.write_text(dedupe_schema(doc(path,p)))
 shutil.copyfile(DIST/'404/index.html',DIST/'404.html')
 (DIST/'assets/favicon.svg').write_text(LOGO.replace('currentColor','#193a2c'))
 # Metadata becomes indexable only after a real canonical origin is supplied.

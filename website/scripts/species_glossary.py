@@ -162,6 +162,14 @@ def install(pages, root, add, trips, data):
             body = heading('Species / ' + s['name'], answer['title'], answer['answer'])
             if s['id'] in ('walleye', 'northern-pike'):
                 body += '<p class="wrap">For a remote lake trip, compare ' + link('/trip-types/ontario-fly-in-fishing/', 'Ontario fly-in lodges and outposts') + ' and use the baggage checklist before you pack.</p>'
+            if s['id'] == 'cisco':
+                body += '<p class="wrap">Read the ' + link('/trip-types/ice-fishing/', 'ice fishing guide') + ', then check the ' + link('/fishing-licenses/us-minnesota/', 'Minnesota fishing licence') + ' before a tullibee trip.</p>'
+            if s['id'] == 'pacific-chub-mackerel':
+                body += '<p class="wrap">Check the ' + link('/fishing-licenses/us-california/', 'California fishing licence') + ', then compare ' + link('/species/pacific-sardine/', 'Pacific sardine') + ' and ' + link('/species/pacific-bonito/', 'Pacific bonito') + '.</p>'
+            if s['id'] == 'haddock':
+                body += '<p class="wrap">Check the ' + link('/fishing-licenses/us-massachusetts/', 'Massachusetts') + ', ' + link('/fishing-licenses/us-maine/', 'Maine') + ' or ' + link('/fishing-licenses/us-new-hampshire/', 'New Hampshire fishing licence') + ', then compare ' + link('/species/atlantic-halibut/', 'Atlantic halibut') + '.</p>'
+            if s['id'] == 'northern-pike':
+                body += '<p class="wrap">Compare the ' + link('/species/muskellunge/', 'muskellunge') + ' page, then check the ' + link('/fishing-licenses/us-minnesota/', 'Minnesota fishing licence') + ' or the ' + link('/fishing-licenses/us-wisconsin/', 'Wisconsin fishing licence') + ' for the water you fish.</p>'
             if s['id'] in ('sea-trout-group', 'spotted-seatrout', 'silver-seatrout'):
                 body += '<p class="wrap">Compare ' + link('/species/sea-trout/', 'sea-run brown trout and US seatrout') + ' before you use a local fishing name.</p>'
             if s['id'] == 'sea-trout':
@@ -169,7 +177,7 @@ def install(pages, root, add, trips, data):
             if s['id'] == 'giant-trevally':
                 body += '<p class="wrap">Check ' + link('/fishing-licenses/us-hawaii/', 'Hawaii fishing licences') + ', compare ' + link('/species/giant-trevally-group/', 'trevally name records') + ', then explore ' + link('/environments/reef-bottom/', 'reef and bottom trips') + '.</p>'
             if s['id'] == 'barramundi':
-                body += '<p class="wrap">Check ' + link('/fishing-licenses/au-northern-territory/', 'Northern Territory fishing access') + ' and ' + link('/fishing-licenses/au-queensland/', 'Queensland permits') + ', then compare ' + link('/environments/estuaries-mangroves/', 'estuary trips') + '.</p>'
+                body += '<p class="wrap">Check ' + link('/fishing-licenses/au-northern-territory/', 'Northern Territory fishing access') + ' before you travel, then compare ' + link('/environments/estuaries-mangroves/', 'estuary trips') + '.</p>'
             if s['id'] == 'mahi-mahi':
                 body += '<p class="wrap">Plan the next step: ' + link('/fishing-licenses/us-florida/', 'Florida fishing licences') + ' · ' + link('/guides/best-time-to-fish-florida-keys/', 'Florida Keys trip timing') + ' · ' + link('/species/mahi-mahi-group/', 'Other mahi-mahi name records') + '.</p>'
             if s['id'] == 'rainbow-bass':
@@ -210,7 +218,7 @@ def install(pages, root, add, trips, data):
         if s['id'] == 'cachama':
             body = heading('Species / Cachama', 'Cachama fish (Colossoma macropomum): tambaqui', 'Cachama is Colossoma macropomum, also known as tambaqui, black pacu and gamitana. This freshwater fish comes from the Amazon and Orinoco river basins in South America. Use its scientific name when you compare regional names: a shared common name does not mean every fish or fishing destination is the same.')
             body += '<div class="wrap"><p class="small">Updated November 18, 2026 · ' + link('https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Tambaqui.pdf', 'U.S. Fish and Wildlife Service: tambaqui') + '</p></div>'
-        if s['id'] == 'cisco':
+        if s['id'] == 'cisco' and not answer:
             body = heading('Species / Cisco', 'Cisco (Coregonus artedi): lake herring', 'Coregonus artedi is the cisco, also called lake herring or tullibee. Look at the snout when comparing it with lake whitefish: the cisco’s lower jaw reaches the snout tip or extends beyond it. Confirm the fish and local rules before planning a catch. Regional names alone are not enough.')
             body += '<div class="wrap"><p class="small">Updated November 16, 2026 · ' + link('https://www.dnr.state.mn.us/areas/fisheries/baudette/whitefish.html', 'Minnesota DNR: cisco and whitefish identification') + '</p></div>'
         if s['id'] == 'sand-steenbras':
@@ -337,7 +345,7 @@ def install(pages, root, add, trips, data):
             pages[species_url(s['id'])].update(title='Common dace (Leuciscus leuciscus): names and ID', desc='Identify common dace, Leuciscus leuciscus, by its slender silver body, forked tail and small mouth. Check river habitat, local names and destinations.', modified='2026-11-17')
         if s['id'] == 'sand-steenbras':
             pages[species_url(s['id'])].update(title='Sand steenbras (Lithognathus mormyrus): names and ID', desc='Identify sand steenbras, Lithognathus mormyrus, also called striped seabream. Check its dark bands, local names and source-linked fishing destinations.', modified='2026-11-17')
-        if s['id'] == 'cisco':
+        if s['id'] == 'cisco' and not s.get('searchAnswer'):
             pages[species_url(s['id'])].update(title='Cisco (Coregonus artedi): lake herring and local names', desc='Identify cisco, also called lake herring or tullibee. Compare its snout with lake whitefish and check local names, destinations and official rules.', modified='2026-11-16')
 
     region_map = {d['country']: d['region'] for d in destinations}

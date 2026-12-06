@@ -638,6 +638,12 @@ GRID_STYLE = (
 )
 
 
+# MAX cycle 2 (2026-12-05): links between the rebuilt pages and the kept pages that name the same water, fish or rule.
+import json as _json
+from pathlib import Path as _Path
+CRAWL_LINKS += [tuple(row) for row in _json.loads((_Path(__file__).resolve().parents[1] / 'src/max-links.json').read_text())]
+
+
 def _existing_hrefs(body):
     return set(re.findall(r'href="(/[^"#?]*)"', body))
 

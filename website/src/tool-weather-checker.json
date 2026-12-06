@@ -1,0 +1,60 @@
+{
+  "note": "Wind bands are NWS national warning ranges; the Small Craft Advisory start differs by region (table on the page), so the 20-33 kt band says 'in one or more NWS regions'. Water bands are the only numbers on the NWS cold water page; NWS gives no 'safe' temperature, so above 77°F the checker must show no 'safe' label, only the life jacket line.",
+  "wind": [
+    {
+      "minKt": 0,
+      "maxKt": 19,
+      "label": "Below Small Craft Advisory wind thresholds",
+      "text": "Below the wind threshold for a Small Craft Advisory in every NWS region. Seas alone can still bring an advisory. Read the marine forecast for your zone.",
+      "sourceUrl": "https://www.weather.gov/media/directives/010_pdfs/pd01003003curr.pdf"
+    },
+    {
+      "minKt": 20,
+      "maxKt": 33,
+      "label": "Small Craft Advisory range",
+      "text": "Inside the Small Craft Advisory wind range for one or more NWS regions. The start is 20 knots (Southern, American Samoa), 21 (Western), 22 (Central, Guam), 23 (Alaska) or 25 knots (Eastern open coast, Hawaii).",
+      "sourceUrl": "https://www.weather.gov/media/directives/010_pdfs/pd01003003curr.pdf"
+    },
+    {
+      "minKt": 34,
+      "maxKt": 47,
+      "label": "Gale Warning range",
+      "text": "NWS Gale Warning: sustained winds or frequent gusts of 34 to 47 knots (39 to 54 mph).",
+      "sourceUrl": "https://www.weather.gov/marine/cwd"
+    },
+    {
+      "minKt": 48,
+      "maxKt": 63,
+      "label": "Storm Warning range",
+      "text": "NWS Storm Warning: sustained winds or frequent gusts of 48 to 63 knots (55 to 73 mph).",
+      "sourceUrl": "https://www.weather.gov/marine/cwd"
+    },
+    {
+      "minKt": 64,
+      "maxKt": null,
+      "label": "Hurricane Force Wind Warning range",
+      "text": "NWS Hurricane Force Wind Warning: sustained winds or frequent gusts of 64 knots (74 mph) or greater.",
+      "sourceUrl": "https://www.weather.gov/marine/cwd"
+    }
+  ],
+  "water": [
+    {
+      "maxF": 60,
+      "label": "Cold shock water",
+      "text": "NWS: cold shock can be as severe and dangerous in water of 50 to 60°F as in water at 35°F. Dress for the water temperature and wear a life jacket.",
+      "sourceUrl": "https://www.weather.gov/safety/coldwater"
+    },
+    {
+      "maxF": 77,
+      "label": "Gasp reflex possible",
+      "text": "NWS: gasping or rapid breathing from sudden immersion can be triggered by water as warm as 77°F. Wear a life jacket.",
+      "sourceUrl": "https://www.weather.gov/safety/coldwater"
+    },
+    {
+      "maxF": null,
+      "label": "Above the NWS cold water numbers",
+      "text": "Above the water temperatures NWS names for cold shock. NWS still says: always wear a life jacket in and around the water.",
+      "sourceUrl": "https://www.weather.gov/safety/coldwater"
+    }
+  ]
+}
