@@ -8792,21 +8792,28 @@
       "country": "United States",
       "region": "Kansas",
       "authority": {
-        "name": "Kansas Department of Wildlife and Parks",
-        "url": "https://ksoutdoors.com/Fishing/Fishing-Application-and-Fees"
+        "name": "Kansas Department of Wildlife and Parks (KDWP)",
+        "url": "https://www.ksoutdoors.gov/licenses-permits-fees/fishing-licenses-permit-fees"
       },
       "buyUrl": "https://license.gooutdoorskansas.gov/Licensing/CustomerLookup.aspx",
-      "summary": "Non-residents aged 16 or older need a fishing licence, including visiting seniors. During trout season, some waters require a trout permit for every angler.",
+      "description": "2026 Kansas fishing license fees: resident $25/yr ($27.50 w/ fees), visitor $10/day ($12.50), $25/5-day ($27.50), $75/yr ($77.50), trout permits & free days.",
+      "summary": "Kansas residents aged 16 to 74 need a fishing license ($3.50 base 1-day, $25 annual, or $12.50 senior 65-74; residents 75+ are exempt), and all non-residents aged 16 or older need a license ($10 base 1-day, $25 for 5 days, or $75 annual). Every Kansas item adds $2.50 in mandatory agent ($1.00) and transaction ($1.50) fees, plus 2.95% on card payments online, and winter trout waters require a separate trout permit from December 1 through March 31.",
       "whoNeedsOne": [
-        "All non-residents aged 16 or older, unless exempt."
+        "Kansas residents aged 16 through 74 fishing public waters or taking bullfrogs (unless exempt by statute).",
+        "All non-residents aged 16 or older, including visiting seniors aged 65 and older.",
+        "Anglers of all ages (including youth 15 and under) fishing Type 1 stocked trout waters or fishing for/possessing trout on Type 2 waters from December 1 through March 31 need a trout permit.",
+        "Anglers of all ages handfishing for flathead catfish during the June 15 to August 31 season need a Handfishing Permit in addition to any required fishing license."
       ],
       "exemptions": [
-        "Children under 16 need no base licence.",
-        "Private ponds not leased for public fishing."
+        "Youth aged 15 and younger need no base fishing license (trout and handfishing permits still apply where required).",
+        "Kansas residents aged 75 and older need no base fishing license under K.S.A. 32-906(b)(3).",
+        "Landowners and immediate family domiciled with them fishing land owned or leased for agricultural purposes, and anglers fishing isolated private water fishing impoundments not leased for public fishing.",
+        "Anyone fishing public waters by legal means on Kansas Free Fishing Days (June 6-7, 2026); other special permits, length limits, and creel limits still apply.",
+        "Licensed adult care home residents, participants during a KDWP-sponsored fishing clinic, and anglers covered by an institutional or nonprofit disability group license."
       ],
       "options": [
         {
-          "name": "Non-resident 1-day",
+          "name": "Non-resident 1-day (incl. $2.50 fees)",
           "who": "non-resident",
           "duration": "1 day",
           "price": 12.5,
@@ -8816,7 +8823,7 @@
           "tripDays": 1
         },
         {
-          "name": "Non-resident 5-day",
+          "name": "Non-resident 5-day (incl. $2.50 fees)",
           "who": "non-resident",
           "duration": "5 days",
           "price": 27.5,
@@ -8825,7 +8832,7 @@
           "tripDays": 5
         },
         {
-          "name": "Non-resident annual",
+          "name": "Non-resident annual (incl. $2.50 fees)",
           "who": "non-resident",
           "duration": "365 days",
           "price": 77.5,
@@ -8835,61 +8842,305 @@
           "tripDays": 365
         }
       ],
+      "feeTables": [
+        {
+          "title": "Kansas fishing license fees: resident, youth, senior, lifetime and non-resident",
+          "intro": "KDWP lists base license prices and adds a $1.00 agent fee plus a $1.50 transaction fee ($2.50 total) to every item bought online, in-app, or in person. Online and app orders also add a 2.95% credit card fee, while phone orders (1-833-587-2164) replace the $1.00 agent fee with a $4.25 flat fee plus $1.50 transaction and 2.95% card fees.",
+          "columns": [
+            "License or permit",
+            "Resident base (w/ $2.50 fees)",
+            "Non-resident base (w/ $2.50 fees)",
+            "Term and key rule"
+          ],
+          "rows": [
+            [
+              "1-Day Fishing (ages 16-64 res / 16+ non-res)",
+              "$3.50 ($6.00)",
+              "$10.00 ($12.50)",
+              "Expires same day purchased (24-hour / single-day option)"
+            ],
+            [
+              "5-Day Fishing (non-resident ages 16+)",
+              "Not sold",
+              "$25.00 ($27.50)",
+              "Beats three 1-day visitor permits ($37.50 w/ fees) by $10"
+            ],
+            [
+              "1-Year Fishing (ages 16-64 res / 16+ non-res)",
+              "$25.00 ($27.50)",
+              "$75.00 ($77.50)",
+              "365 days from purchase; eligible for Auto Renew"
+            ],
+            [
+              "1-Year Combo Hunting & Fishing",
+              "$45.00 ($47.50)",
+              "$190.00 ($192.50)",
+              "365 days from purchase; eligible for Auto Renew"
+            ],
+            [
+              "5-Year Fishing / 5-Year Combo",
+              "$100.00 ($102.50) / $180.00 ($182.50)",
+              "Not sold",
+              "Expires 1,825 days from purchase date"
+            ],
+            [
+              "Youth Multi-Year Fishing / Combo (ages 16-20)",
+              "$40.00 ($42.50) / $70.00 ($72.50)",
+              "Not sold",
+              "Valid through Dec 31 of the year holder turns 21"
+            ],
+            [
+              "Senior 1-Year Fishing / Combo (ages 65-74)",
+              "$12.50 ($15.00) / $22.50 ($25.00)",
+              "Pays standard non-res rate",
+              "365 days; Kansas residents 75+ are license-exempt"
+            ],
+            [
+              "Senior 5-Year Fishing / Combo (ages 65-74)",
+              "$50.00 ($52.50) / $90.00 ($92.50)",
+              "Not sold",
+              "Expires 1,825 days from purchase date"
+            ],
+            [
+              "Lifetime Fishing / Lifetime Combo (adult)",
+              "$500.00 (or 8 x $69) / $960.00 (or 8 x $131.50)",
+              "Not sold",
+              "Kansas residents only; mailed notarized application"
+            ],
+            [
+              "Children's Lifetime Combo (ages 0-5 / 6-15)",
+              "$300.00 (<=5) / $400.00 (6-15)",
+              "Not sold",
+              "Kansas residents only; mailed notarized application (SB 364)"
+            ],
+            [
+              "Trout Permit (age 16+ / youth <=15)",
+              "$17.50 ($20.00) / $4.50 ($7.00)",
+              "$17.50 ($20.00) / $4.50 ($7.00)",
+              "365 days; required Dec 1-Mar 31 on Type 1 & Type 2 trout waters"
+            ],
+            [
+              "Three-Pole / Paddlefish / Handfishing / Bass Pass",
+              "$6 ($8.50) / $10 ($12.50) / $25 ($27.50) / $12 ($14.50)",
+              "Same as resident",
+              "Add-on permits required in addition to a valid fishing license"
+            ]
+          ],
+          "note": "Active-duty US military stationed in Kansas, non-resident students attending a Kansas school, and Kansas residents on active military duty elsewhere qualify for resident license prices with proof. Free annual licenses (mail/application, subject to funding for Guard and disabled veterans) exist for active Kansas National Guard members, Kansas resident honorably discharged veterans with 30%+ disability, and Kansas resident enrolled American Indians.",
+          "sources": [
+            {
+              "title": "KDWP: Fishing Licenses & Permit Fees",
+              "url": "https://www.ksoutdoors.gov/licenses-permits-fees/fishing-licenses-permit-fees"
+            },
+            {
+              "title": "KDWP: Kansas Fishing Regulations",
+              "url": "https://www.ksoutdoors.gov/programs-services/law-enforcement/regulations-statutes/fishing-regulations"
+            },
+            {
+              "title": "Kansas Statutes: K.S.A. 32-906 (Fishing Licenses & Exceptions)",
+              "url": "https://ksrevisor.gov/statutes/chapters/ch32/032_009_0006.html"
+            }
+          ],
+          "checked": "2026-12-05"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Short visitor trip (1-2 days)",
+            "permit": "Buy 1-day non-resident licenses ($10 base / $12.50 each with mandatory $2.50 agent+transaction fees; $25 for 2 days). On day 3, three 1-day permits ($37.50) cost $10 more than the 5-day license ($27.50).",
+            "authority": "KDWP License Fees",
+            "source": "https://www.ksoutdoors.gov/licenses-permits-fees/fishing-licenses-permit-fees",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Weeklong or repeat visitor trips",
+            "permit": "Non-resident 5-day is $25 base ($27.50 w/ fees). Two 5-day trips cost $55, while three 5-day trips ($82.50) exceed the 365-day non-resident annual license ($75 base / $77.50 w/ fees).",
+            "authority": "KDWP License Fees",
+            "source": "https://www.ksoutdoors.gov/licenses-permits-fees/fishing-licenses-permit-fees",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Winter trout stocking waters (Dec 1-Mar 31)",
+            "permit": "Add a Trout Permit ($17.50 base / $20.00 w/ fees for age 16+; $4.50 base / $7.00 w/ fees for youth 15 and under). Required for ALL anglers on Type 1 trout waters, and for anglers fishing for or keeping trout on Type 2 waters.",
+            "authority": "KDWP Fishing Regulations",
+            "source": "https://www.ksoutdoors.gov/programs-services/law-enforcement/regulations-statutes/fishing-regulations",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Fishing with three rods (catfish, carp, crappie)",
+            "permit": "Standard Kansas limit is 2 rods per angler (2 baited hooks or lures per line). Add the Three-Pole Permit ($6.00 base / $8.50 w/ fees, valid 365 days) to fish a third rod.",
+            "authority": "KDWP Fishing Regulations",
+            "source": "https://www.ksoutdoors.gov/programs-services/law-enforcement/regulations-statutes/fishing-regulations",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Missouri River boundary waters (KS-MO border)",
+            "permit": "Either a valid Kansas or Missouri fishing license covers flowing portions, backwaters, and oxbow lakes through which the river flows, plus adjoining banks. Tributaries require the license of the state they flow through; the stricter state rule applies.",
+            "authority": "KDWP Missouri River Boundary Rules",
+            "source": "https://www.ksoutdoors.gov/programs-services/law-enforcement/regulations-statutes/fishing-regulations",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Spring paddlefish snagging (Mar 15-May 15)",
+            "permit": "Requires a valid fishing license plus a Paddlefish Permit ($10.00 base / $12.50 w/ fees), which includes 6 carcass tags. Check designated snagging waters and minimum length limits first.",
+            "authority": "KDWP Seasons & Fees",
+            "source": "https://www.ksoutdoors.gov/outdoor-activities/fishing-in-kansas/when-to-fish",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Summer flathead catfish handfishing (Jun 15-Aug 31)",
+            "permit": "Handfishing is legal sunrise to sunset on the Arkansas River, federal reservoirs >150 yards below dams, and the Kansas River. Requires a Handfishing Permit ($25.00 base / $27.50 w/ fees) for ALL ages, plus a fishing license if 16+.",
+            "authority": "KDWP Hand Fishing Rules",
+            "source": "https://www.ksoutdoors.gov/programs-services/law-enforcement/regulations-statutes/fishing-regulations",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Bullfrog gigging or angling (Jul 1-Oct 31)",
+            "permit": "Under K.S.A. 32-906(a), taking bullfrogs requires a valid Kansas fishing license unless exempt. Daily creel limit is 8 (possession 24 after day 3).",
+            "authority": "K.S.A. 32-906 & KDWP Regulations",
+            "source": "https://ksrevisor.gov/statutes/chapters/ch32/032_009_0006.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Kansas Free Fishing Days (June 6-7, 2026)",
+            "permit": "Anyone (residents and visitors) can fish public waters by legal means without a Kansas fishing license on June 6 and 7, 2026. Special permits, local city/county fees, length limits, and creel limits still apply.",
+            "authority": "KDWP When to Fish",
+            "source": "https://www.ksoutdoors.gov/outdoor-activities/fishing-in-kansas/when-to-fish",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Confirm your license category: Kansas residents 75+ are exempt, but non-residents 16 and older (including visiting seniors) need a license.",
+          "Budget $2.50 per item ($1.00 agent + $1.50 transaction) plus 2.95% card processing online, or $5.75 + 2.95% by phone.",
+          "Compare 1-day ($12.50 w/ fees) vs 5-day ($27.50) vs 365-day ($77.50) non-resident totals before checking out.",
+          "Between December 1 and March 31, check whether your lake is a Type 1 or Type 2 trout water and add an adult ($20 w/ fees) or youth ($7 w/ fees) trout permit if needed.",
+          "Add a Three-Pole Permit ($8.50 w/ fees) if you plan to run three rods instead of the standard two.",
+          "Check municipal or county fishing permit rules if you are fishing a city lake or community pond outside KDWP state waters.",
+          "Carry your printed or GoOutdoorsKansas digital license plus active-duty military or Kansas student ID if using a resident rate."
+        ]
+      },
       "extras": [
         {
-          "name": "Adult trout permit",
-          "when": "December 1–March 31: required in listed trout waters, either for all fishing or when targeting trout.",
-          "price": 14.5,
+          "name": "Adult trout permit (age 16+)",
+          "when": "Dec 1-Mar 31: required on Type 1 trout waters for all anglers, and on Type 2 waters when fishing for or possessing trout ($17.50 base + $2.50 mandatory agent/transaction fees).",
+          "price": 20,
           "currency": "USD"
         },
         {
-          "name": "Youth trout permit",
-          "when": "For anglers aged 15 or younger where a trout permit is required.",
+          "name": "Youth trout permit (age 15 and under)",
+          "when": "Dec 1-Mar 31: required for youth 15 and under on Type 1 trout waters or when targeting/keeping trout on Type 2 waters ($4.50 base + $2.50 fees).",
           "price": 7,
+          "currency": "USD"
+        },
+        {
+          "name": "Three-Pole Permit",
+          "when": "Optional 365-day add-on allowing 3 fishing rods instead of the standard 2 ($6.00 base + $2.50 fees).",
+          "price": 8.5,
+          "currency": "USD"
+        },
+        {
+          "name": "Paddlefish Permit",
+          "when": "Required for March 15-May 15 paddlefish snagging; includes 6 carcass tags ($10.00 base + $2.50 fees).",
+          "price": 12.5,
+          "currency": "USD"
+        },
+        {
+          "name": "Handfishing Permit",
+          "when": "Required for all ages to handfish flathead catfish June 15-August 31 ($25.00 base + $2.50 fees; expires Dec 31).",
+          "price": 27.5,
+          "currency": "USD"
+        },
+        {
+          "name": "Black Bass Tournament Pass",
+          "when": "365-day pass for qualifying weigh-in bass tournaments ($12.00 base + $2.50 fees).",
+          "price": 14.5,
           "currency": "USD"
         }
       ],
       "saltwater": null,
-      "guidedTrips": null,
+      "guidedTrips": "Kansas has no blanket charter or guide license exemption. Each angler aged 16 or older (resident 16-74 or non-resident 16+) fishing public waters with a guide needs an individual Kansas fishing license and any required trout, three-pole, or paddlefish permit.",
+      "freeFishingDays": "Kansas Free Fishing Days in 2026 are June 6 and 7, 2026 (authorized under K.S.A. 32-906(f), which lets the KDWP secretary designate two days each calendar year). Anyone — residents and visitors — may fish public waters by legal means without a Kansas fishing license on those two days, but all special permits, city/county access fees, length limits, and creel limits still apply.",
       "keyRules": [
-        "Most annual licences last 365 days.",
-        "Local trout programmes can charge separate access fees."
+        "Annual fishing licenses and most add-on permits run 365 days from purchase, while Handfishing Permits expire December 31.",
+        "Every item carries a mandatory $1.00 agent fee and $1.50 transaction fee ($2.50 total), plus 2.95% on online/app card payments.",
+        "Anglers are limited to 2 rods (or 3 with a Three-Pole Permit) with up to 2 baited hooks or artificial lures per line; ice anglers may also run 8 tip-ups.",
+        "A Kansas fishing license is also required to take bullfrogs (July 1-October 31, limit 8/day) unless exempt by law.",
+        "City and county lakes can require separate local fishing permits or state park vehicle permits in addition to a KDWP license."
       ],
-      "howToBuy": "Buy online at Go Outdoors Kansas, at a licence agent, or by phone at 1-833-587-2164. Non-residents aged 16 or older need a licence.",
+      "howToBuy": "Buy online at Go Outdoors Kansas (license.gooutdoorskansas.gov), in the Go Outdoors Kansas mobile app, at local Kansas license vendors, or by phone at 1-833-587-2164 (phone adds a $4.25 flat fee instead of the $1.00 agent fee, plus $1.50 transaction and 2.95% card fees). Lifetime and free military/veteran applications are submitted by mail.",
+      "faq": [
+        {
+          "q": "How much is a Kansas fishing license in 2026?",
+          "a": "Base prices for Kansas residents (ages 16-64) are $3.50 for 1 day, $25.00 for 365 days, and $100.00 for 5 years; resident seniors (65-74) pay $12.50/year or $50.00/5 years. Non-residents (16+) pay $10.00 for 1 day, $25.00 for 5 days, or $75.00 for 365 days. Every item adds $1.00 agent and $1.50 transaction fees ($2.50 total), making non-resident totals $12.50, $27.50, and $77.50 before the 2.95% online card fee."
+        },
+        {
+          "q": "Do seniors need a fishing license in Kansas?",
+          "a": "Kansas residents aged 65 to 74 pay half price ($12.50 base / $15.00 with fees for 1 year, or $50.00 base for 5 years), and Kansas residents aged 75 and older are completely exempt from needing a base fishing license. Non-resident seniors aged 65 and older are not exempt and must buy a standard non-resident license."
+        },
+        {
+          "q": "When is a Kansas trout permit required and how much does it cost?",
+          "a": "From December 1 through March 31, a trout permit ($17.50 base / $20.00 with fees for ages 16+; $4.50 base / $7.00 with fees for youth 15 and under) is required for ALL anglers fishing Type 1 stocked trout waters and for anyone fishing for or possessing trout on Type 2 waters. Youth under 16 still need the youth trout permit even though they do not need a base license."
+        },
+        {
+          "q": "How much is a Kansas lifetime fishing license?",
+          "a": "A Kansas Resident Lifetime Fishing License costs $500.00 (or eight quarterly payments of $69.00), and a Lifetime Hunting & Fishing Combination License costs $960.00 (or eight payments of $131.50). A Children's Lifetime Combo costs $300.00 for ages 5 and under or $400.00 for ages 6 to 15. All lifetime licenses are for Kansas residents only and require a mailed notarized application."
+        },
+        {
+          "q": "Can I fish the Missouri River with a Kansas or Missouri license?",
+          "a": "Yes. Under the KDWP and Missouri Department of Conservation boundary agreement, either a valid Kansas or Missouri fishing license lets you fish flowing portions, backwaters, and oxbow lakes through which the Missouri River flows, plus adjoining banks. Tributaries require the license of the state they flow through, and the stricter state regulation applies."
+        },
+        {
+          "q": "How many poles can you use in Kansas?",
+          "a": "A standard Kansas fishing license allows 2 rods with up to 2 baited hooks or artificial lures per line. Buying a Three-Pole Permit ($6.00 base / $8.50 with fees, valid 365 days) lets you fish 3 rods. Ice anglers may also use up to 8 tip-ups in addition to 2 rods unless posted otherwise."
+        },
+        {
+          "q": "When are Kansas Free Fishing Days in 2026?",
+          "a": "Kansas Free Fishing Days are June 6 and 7, 2026. Anyone — residents and non-residents — may fish public Kansas waters by legal means without a state fishing license on those two days, while all length limits, creel limits, and other special permits remain in effect."
+        },
+        {
+          "q": "Do out-of-state college students or military stationed in Kansas get resident rates?",
+          "a": "Yes. Non-residents on active military duty stationed in Kansas and non-resident students attending school in Kansas qualify for resident fishing license prices, provided they carry proof of active duty or enrollment while fishing."
+        }
+      ],
       "sources": [
         {
-          "title": "Fishing applications and fees",
-          "url": "https://ksoutdoors.com/Fishing/Fishing-Application-and-Fees"
-        },
-        {
-          "title": "Trout programme",
-          "url": "https://ksoutdoors.com/Fishing/Special-Fishing-Programs-for-You/Trout-Fishing-Program"
-        },
-        {
-          "title": "KDWP fishing licences and permit fees",
+          "title": "KDWP: Fishing Licenses & Permit Fees",
           "url": "https://www.ksoutdoors.gov/licenses-permits-fees/fishing-licenses-permit-fees"
         },
         {
-          "title": "KDWP where to buy a licence",
+          "title": "KDWP: Kansas Fishing Regulations (Trout, Missouri River, Equipment, Handfishing)",
+          "url": "https://www.ksoutdoors.gov/programs-services/law-enforcement/regulations-statutes/fishing-regulations"
+        },
+        {
+          "title": "KDWP: When to Fish (2026 Free Fishing Days & Regulated Seasons)",
+          "url": "https://www.ksoutdoors.gov/outdoor-activities/fishing-in-kansas/when-to-fish"
+        },
+        {
+          "title": "KDWP: Where to Buy a License",
           "url": "https://www.ksoutdoors.gov/licenses-permits-fees/where-to-buy-a-license"
         },
         {
-          "title": "Go Outdoors Kansas licence portal",
+          "title": "Kansas Statutes: K.S.A. 32-906 (Fishing Licenses Required & Exceptions)",
+          "url": "https://ksrevisor.gov/statutes/chapters/ch32/032_009_0006.html"
+        },
+        {
+          "title": "Go Outdoors Kansas Official License Portal",
           "url": "https://license.gooutdoorskansas.gov/Licensing/CustomerLookup.aspx"
         }
       ],
-      "checked": "2026-11-20",
-      "checkOfficial": "Use the authority page to confirm the current online purchase link. Confirm whether a guided trip covers the client's licence.",
-      "contentModified": "2026-11-20",
+      "checked": "2026-12-05",
+      "checkOfficial": "Confirm county/city lake permits, current Type 1 vs Type 2 trout water lists, and state park vehicle permit requirements on ksoutdoors.gov before fishing.",
+      "contentModified": "2026-12-05",
       "freeDays": {
         "has": "yes",
-        "rule": "The secretary may designate by resolution two days each calendar year (K.S.A. 32-906(f))",
+        "rule": "Two days designated each calendar year by the KDWP secretary (K.S.A. 32-906(f))",
         "dates2027": "",
-        "dates2026": "",
-        "nonResidents": "unknown",
-        "notes": "",
-        "source": "https://ksrevisor.gov/statutes/chapters/ch32/032_009_0006.html",
-        "checked": "2026-11-22"
+        "dates2026": "June 6-7, 2026",
+        "nonResidents": "yes",
+        "notes": "Anyone can fish public waters by legal means without a Kansas fishing license. Other permits, fees, length limits and creel limits still apply.",
+        "source": "https://www.ksoutdoors.gov/outdoor-activities/fishing-in-kansas/when-to-fish",
+        "checked": "2026-12-05"
       }
     },
     {
@@ -9346,18 +9597,22 @@
       "country": "United States",
       "region": "Maine",
       "authority": {
-        "name": "Maine Department of Inland Fisheries and Wildlife; Department of Marine Resources",
+        "name": "Maine Department of Inland Fisheries and Wildlife (MDIFW); Maine Department of Marine Resources (DMR)",
         "url": "https://www.maine.gov/ifw/fishing-boating/fishing/laws-rules/license-requirements.html"
       },
       "buyUrl": "https://apps1.web.maine.gov/cgi-bin/online/moses_v3/index",
-      "summary": "Anglers aged 16 or older need a licence for inland fishing. Saltwater uses a separate registry, with exemptions for many licence holders and charter clients.",
+      "description": "2026 Maine fishing license fees: resident $30 season, visitor $18/1-day, $30/3-day, $62/7-day, $66/15-day, $83/season, lifetime & $1 saltwater registry.",
+      "summary": "Anyone aged 16 or older needs a Maine inland fishing license to fish fresh water or transport inland-caught fish ($30 season or $18 1-day for residents; $18 1-day, $30 3-day, $62 7-day, $66 15-day, or $83 season for non-residents, plus agent fees). Saltwater anglers 16+ need Maine's separate annual Saltwater Recreational Fishing Registry ($1 online via DMR LEEDS or $2 at an agent) unless exempt via a non-lifetime Maine freshwater license, another state's saltwater registration, or a licensed charter boat.",
       "whoNeedsOne": [
-        "Anglers aged 16 or older who fish inland or transport inland-caught fish.",
-        "Saltwater anglers who do not qualify for a registry exemption."
+        "Residents and non-residents aged 16 or older fishing Maine inland waters or transporting fish taken from inland waters.",
+        "Anglers aged 16 or older fishing Maine saltwater who do not hold a valid exemption — including holders of a Maine freshwater Lifetime License, which does NOT cover saltwater registration.",
+        "Possessing fishing tackle on Maine waters, ice, fields, or forests without a license is prima facie evidence of fishing under Maine law."
       ],
       "exemptions": [
-        "Children under 16.",
-        "Saltwater registry exemptions include valid non-lifetime Maine freshwater licences and recognised other-state registrations."
+        "Children under 16 need neither an inland fishing license nor a Maine saltwater recreational fishing registration.",
+        "Maine residents (and immediate family, if not suspended/revoked) fishing open inland waters from land they legally possess, are domiciled on, and that covers 10 or more contiguous acres (Title 12 §12501).",
+        "Anyone without a suspended or revoked license fishing inland waters on Maine Free Fishing Days (Feb 14-15 and May 30-31, 2026; Feb 13-14 and June 5-6, 2027).",
+        "Saltwater registry exemptions: holders of a valid non-lifetime Maine freshwater license, valid other-state saltwater license/registration or National Registry, passengers on a licensed for-hire charter/head boat, anglers on licensed smelt-wharf piers/camps, and Maine residents saltwater fishing only on Memorial Day weekend, July 4th, or Labor Day weekend."
       ],
       "options": [
         {
@@ -9389,6 +9644,15 @@
           "tripDays": 7
         },
         {
+          "name": "Non-resident 15-day",
+          "who": "non-resident",
+          "duration": "15 days",
+          "price": 66,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 15
+        },
+        {
           "name": "Non-resident season",
           "who": "non-resident",
           "duration": "Fishing season",
@@ -9399,34 +9663,259 @@
           "tripDays": 365
         }
       ],
+      "feeTables": [
+        {
+          "title": "Maine fishing license fees: 2026 inland, lifetime and saltwater registry",
+          "intro": "MDIFW base fees below do not include the online or local license-agent fee. Electronic copies displayed on a phone are valid alongside paper licenses. Non-resident college students ages 18-23 enrolled full-time in Maine (apply at Augusta main office), active-duty military stationed in Maine with resident dependents, and foreign exchange students under 21 living with a Maine family qualify for resident rates.",
+          "columns": [
+            "License or registration",
+            "Resident",
+            "Non-resident",
+            "Notes and upgrade rules"
+          ],
+          "rows": [
+            [
+              "Season Fishing (ages 16+)",
+              "$30.00",
+              "$83.00",
+              "Inland waters; valid non-lifetime license also exempts Maine saltwater registry"
+            ],
+            [
+              "Combination Fishing & Hunting",
+              "$48.00",
+              "$169.00",
+              "Inland fishing plus hunting privileges"
+            ],
+            [
+              "Combination Fishing & Archery",
+              "$48.00",
+              "Not sold",
+              "Maine residents only"
+            ],
+            [
+              "15-Day Fishing",
+              "Not sold",
+              "$66.00",
+              "Only $4 more than 7-day; upgrade to Season for $17 + agent fee"
+            ],
+            [
+              "7-Day Fishing",
+              "Not sold",
+              "$62.00",
+              "Non-residents 16+"
+            ],
+            [
+              "3-Day Fishing",
+              "Not sold",
+              "$30.00",
+              "Saves $6 over two 1-day visitor licenses ($36)"
+            ],
+            [
+              "1-Day Fishing",
+              "$18.00",
+              "$18.00",
+              "Residents may apply fee toward Season or Combo (+ difference and agent fee)"
+            ],
+            [
+              "Super Pack (Hunting, Fishing, Archery + permits)",
+              "$212.00",
+              "Not sold",
+              "Maine residents only; includes moose & antlerless deer lottery entries"
+            ],
+            [
+              "Serviceman Resident Stationed Outside Maine",
+              "$3.00 combo ($10 dep. fish / $20 dep. combo)",
+              "Not applicable",
+              "Maine home-of-record active duty permanently stationed out of state"
+            ],
+            [
+              "Lifetime Fishing (ages 0-5 / ages 6-15)",
+              "$150.00 / $300.00",
+              "$450.00 / $900.00",
+              "Valid for life even if you move; does NOT cover saltwater registry"
+            ],
+            [
+              "Senior Lifetime Fishing (ages 65 / 66 / 67 / 68 / 69)",
+              "$50 / $40 / $30 / $20 / $10",
+              "Not sold",
+              "Maine residents only; slides down $10 per year until age 70"
+            ],
+            [
+              "Senior Lifetime All-Inclusive (age 70+)",
+              "$8.00 (one-time)",
+              "Not sold",
+              "Covers fishing, hunting, trapping, archery and listed permits; no saltwater registry"
+            ],
+            [
+              "Saltwater Recreational Fishing Registry (DMR)",
+              "$1 online / mail / DMR ($2 agent)",
+              "$1 online / mail / DMR ($2 agent)",
+              "Annual; exempt if holding non-lifetime ME freshwater or other-state saltwater license"
+            ],
+            [
+              "Duplicate Inland License",
+              "$2.00",
+              "$2.00",
+              "Obtained from the agent who issued the original"
+            ]
+          ],
+          "note": "Complimentary inland licenses (apply at Augusta or Maine Bureau of Veterans Services) cover blind Maine residents, honorably discharged 50%+ disabled veterans (residents, plus non-residents whose home state reciprocates), enrolled members of Maine's four federally recognized tribes (lifetime), and qualifying residents with developmental disabilities, head injuries, loss of lower extremities, or youth 16-17 in DHHS custody.",
+          "sources": [
+            {
+              "title": "MDIFW: License Requirements and 2026 Fees",
+              "url": "https://www.maine.gov/ifw/fishing-boating/fishing/laws-rules/license-requirements.html"
+            },
+            {
+              "title": "Maine DMR: Saltwater Recreational Fishing Registry",
+              "url": "https://www.maine.gov/dmr/fisheries/recreational/licenses-registry/saltwater-recreational-fishing-registry-license"
+            }
+          ],
+          "checked": "2026-12-05"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Weekend visitor freshwater trip (1-3 days)",
+            "permit": "One day is $18. Two 1-day licenses cost $36, so for 2 or 3 days buy the Non-Resident 3-Day license ($30) and save $6.",
+            "authority": "MDIFW License Fees",
+            "source": "https://www.maine.gov/ifw/fishing-boating/fishing/laws-rules/license-requirements.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Weeklong or two-week visitor freshwater trip",
+            "permit": "Non-resident 7-day is $62, while 15-day is $66 (just $4 more for 8 extra days). If you return later in the year, a 15-day license upgrades to a full Season license ($83) for $17 plus the agent fee.",
+            "authority": "MDIFW License Fees",
+            "source": "https://www.maine.gov/ifw/fishing-boating/fishing/laws-rules/license-requirements.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Coastal striped bass, mackerel, or shore saltwater",
+            "permit": "Register annually for $1 online via Maine DMR LEEDS (or $2 at an inland license agent) unless you already hold a non-lifetime Maine freshwater license, another state's saltwater license/registration, or National Registry enrollment.",
+            "authority": "Maine DMR Saltwater Registry",
+            "source": "https://www.maine.gov/dmr/fisheries/recreational/licenses-registry/saltwater-recreational-fishing-registry-license",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Maine Lifetime License holder fishing saltwater",
+            "permit": "A Maine freshwater Lifetime License does NOT exempt you from saltwater registration. Register annually for $1 online via DMR LEEDS (or $2 at an agent) unless another exemption applies.",
+            "authority": "Maine DMR Saltwater Registry",
+            "source": "https://www.maine.gov/dmr/fisheries/recreational/licenses-registry/saltwater-recreational-fishing-registry-license",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Saltwater charter or head boat / licensed smelt camp",
+            "permit": "Passengers aboard a boat captained by a licensed For-Hire Charter Boat Operator, or anglers at a licensed Smelt-Wharf Operator's pier or rented smelt camp, are exempt from the saltwater registry.",
+            "authority": "Maine DMR Saltwater Registry",
+            "source": "https://www.maine.gov/dmr/fisheries/recreational/licenses-registry/saltwater-recreational-fishing-registry-license",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Maine-New Brunswick international border waters",
+            "permit": "Either a Maine or New Brunswick license is honored on the main body of listed boundary waters (East Grand Lake, Spednic Lake, St. Croix River, St. John River to Hamlin, North Lake, Grand Falls Flowage, and others). Fishing from shore, tied to shore, or inside coves requires that jurisdiction's license.",
+            "authority": "MDIFW International Border Waters",
+            "source": "https://www.maine.gov/ifw/fishing-boating/fishing/laws-rules/border-waters.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Launching a non-resident motorized boat on inland lakes",
+            "permit": "Non-residents operating any motorized watercraft or pontoon aircraft on Maine inland waters must display a Lake & River Protection Sticker in addition to current boat registration.",
+            "authority": "MDIFW License Requirements",
+            "source": "https://www.maine.gov/ifw/fishing-boating/fishing/laws-rules/license-requirements.html",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Free Fishing Days (inland vs resident saltwater weekends)",
+            "permit": "Inland Free Fishing Days are Feb 14-15 and May 30-31, 2026 (Feb 13-14 and June 5-6, 2027) for anyone not under suspension/revocation. Separately, Maine residents are exempt from saltwater registration on Memorial Day weekend, July 4th, and Labor Day weekend.",
+            "authority": "MDIFW General Laws & DMR Registry",
+            "source": "https://www.maine.gov/ifw/fishing-boating/fishing/laws-rules/laws-definitions.html",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Pick the right visitor duration: 3-day ($30) beats two 1-day permits ($36), and 15-day ($66) beats 7-day ($62) for just $4 more with a $17 Season upgrade option.",
+          "If fishing saltwater, confirm whether your valid non-lifetime Maine freshwater license or home-state saltwater registration already exempts you; otherwise register for $1 on DMR LEEDS.",
+          "If you hold a Maine freshwater Lifetime License, remember to register separately for saltwater each year.",
+          "Carry your paper or electronic license (or saltwater exemption proof) at all times while fishing or transporting fish.",
+          "If launching an out-of-state motorized boat on Maine inland waters, buy and affix a Lake & River Protection Sticker.",
+          "On Maine-New Brunswick international waters, stay in the main body or hold the shore-side license before fishing from banks or coves.",
+          "Note that not all Maine town clerks issue non-resident licenses — buy online via MOSES before arriving."
+        ]
+      },
       "extras": [
         {
-          "name": "Saltwater registration",
-          "when": "Annual registration if no exemption applies; online price.",
+          "name": "Saltwater Recreational Fishing Registry (DMR)",
+          "when": "Annual saltwater registration if no exemption applies: $1 online via Maine DMR LEEDS, by mail, or at DMR Augusta ($2 at an MDIFW license agent). Required even for Maine freshwater Lifetime License holders.",
           "price": 1,
           "currency": "USD"
         }
       ],
-      "saltwater": "Register with DMR unless exempt. A Maine lifetime freshwater licence alone does not provide the registry exemption.",
-      "guidedTrips": "Passengers with a captain who holds a valid For-Hire Charter Boat Operator's Licence are exempt from saltwater registration.",
+      "saltwater": "Anglers aged 16 or older fishing Maine saltwater must register annually with the Maine DMR Saltwater Recreational Fishing Registry ($1 online through DMR LEEDS, by mail, or at DMR Augusta; $2 at a Maine DIF&W license agent) unless exempt. Exemptions include holding a valid non-lifetime Maine freshwater license, holding a saltwater license/registration from another state or the National Registry, fishing on a licensed charter/head boat, fishing at a licensed smelt-wharf pier/camp, or Maine residents saltwater fishing only on Memorial Day weekend, July 4th, or Labor Day weekend. A Maine freshwater Lifetime License does NOT cover saltwater registration.",
+      "guidedTrips": "On saltwater for-hire charter or head boats captained by a licensed Maine For-Hire Charter Boat Operator, passengers are exempt from the Maine Saltwater Recreational Fishing Registry. On inland guided trips, every client aged 16 or older still needs an individual Maine inland fishing license.",
+      "freeFishingDays": "Maine inland Free Fishing Days fall on the Saturday and Sunday before Presidents' Day and the Saturday and Sunday after Memorial Day each year (February 14-15 and May 30-31, 2026; February 13-14 and June 5-6, 2027) under Title 12 §12503-3. Any person whose license is not suspended or revoked may fish inland waters without a license; all other laws apply. For saltwater, Maine residents are exempt from the saltwater registry on Memorial Day weekend, July 4th, and Labor Day weekend.",
       "keyRules": [
-        "Carry proof of saltwater registration or an exemption.",
-        "A Maine freshwater lifetime licence does not automatically cover saltwater registration."
+        "Carry a paper or electronic copy of your inland license or saltwater registration/exemption proof whenever fishing or transporting fish.",
+        "A Maine freshwater Lifetime License does NOT include Maine saltwater recreational fishing registration.",
+        "Possessing fishing tackle on waters, ice, fields, or forests without a license is prima facie evidence of fishing under Maine law.",
+        "Non-residents operating motorized watercraft or pontoon aircraft on Maine inland waters must display a Lake & River Protection Sticker.",
+        "Not all Maine town clerks issue non-resident licenses; online purchase via MOSES is the fastest option for visitors."
       ],
-      "howToBuy": "Use the inland licence service or a licence agent. Saltwater registration uses DMR LEEDS, mail, or participating offices.",
+      "howToBuy": "Buy inland fishing licenses online 24/7 through Maine's MOSES system (apps1.web.maine.gov/cgi-bin/online/moses_v3/index), at participating sporting goods stores, turnpike service centers, or town clerks (not all town clerks sell non-resident licenses), or at MDIFW in Augusta. Register for saltwater ($1) via Maine DMR LEEDS, mail, or DMR Augusta ($2 at MDIFW agents).",
+      "faq": [
+        {
+          "q": "How much is a Maine fishing license in 2026?",
+          "a": "Maine resident inland fees are $30 for a season license, $18 for 1 day, and $48 for a hunting/fishing or archery/fishing combo (before agent fees). Non-residents pay $18 for 1 day, $30 for 3 days, $62 for 7 days, $66 for 15 days, or $83 for a full season (plus agent fees)."
+        },
+        {
+          "q": "Do I need a saltwater fishing license in Maine?",
+          "a": "Maine does not sell a traditional saltwater fishing license, but anglers 16+ must complete the annual DMR Saltwater Recreational Fishing Registry ($1 online via DMR LEEDS, mail, or Augusta office; $2 at a license agent) unless exempt. You are exempt if you hold a valid non-lifetime Maine freshwater license, another state's saltwater license/registration, National Registry enrollment, or fish aboard a licensed charter boat."
+        },
+        {
+          "q": "How much is a Maine lifetime fishing license?",
+          "a": "Resident lifetime fishing licenses cost $150 (age 5 and under), $300 (ages 6-15), $50 at age 65 scaling down by $10 per year to $10 at age 69, and $8.00 one-time at age 70+ (covering fishing, hunting, trapping, archery, and listed permits). Non-resident lifetime fishing licenses are sold for youth only: $450 (age 5 and under) or $900 (ages 6-15). Lifetime licenses do NOT cover Maine saltwater registration."
+        },
+        {
+          "q": "Can I upgrade a Maine 1-day or 15-day license to a season license?",
+          "a": "Yes. Maine residents can exchange a 1-day fishing license for a season fishing or combination license by paying the price difference plus the agent fee. Non-residents can exchange a 15-day fishing license ($66) for a full season license ($83) by paying $17 plus the agent fee."
+        },
+        {
+          "q": "Does a Maine fishing license work on digital phone screens?",
+          "a": "Yes. MDIFW explicitly allows an electronic license or permit displayed on a phone in lieu of a physical paper copy, provided you can present it to a warden, department employee, guide, or landowner upon request."
+        },
+        {
+          "q": "When are Maine Free Fishing Days in 2026 and 2027?",
+          "a": "Inland Free Fishing Days are February 14-15 and May 30-31, 2026, and February 13-14 and June 5-6, 2027. Both residents and non-residents (unless suspended or revoked) may fish inland waters without a license on those weekends, while all seasons and bag limits still apply."
+        },
+        {
+          "q": "Which license works on Maine-New Brunswick border waters?",
+          "a": "On listed international waters such as East Grand Lake, Spednic Lake, and the St. Croix River, either a Maine or New Brunswick license is honored on the main body of the water. Fishing from shore, tied to shore, or inside coves requires the specific license for that side of the border."
+        },
+        {
+          "q": "Are out-of-state college students or military eligible for Maine resident license rates?",
+          "a": "Yes. Non-resident full-time students ages 18 to 23 at a Maine college (issued at the Augusta main office), active-duty US military stationed in Maine with resident dependents, and foreign exchange students under 21 living with a Maine family qualify for Maine resident fishing license rates."
+        }
+      ],
       "sources": [
         {
-          "title": "Inland licence requirements and fees",
+          "title": "MDIFW: Inland Fishing License Requirements, 2026 Fees & Lifetime Tables",
           "url": "https://www.maine.gov/ifw/fishing-boating/fishing/laws-rules/license-requirements.html"
         },
         {
-          "title": "Saltwater registry",
-          "url": "https://www1.maine.gov/dmr/fisheries/recreational/licenses-registry/saltwater-recreational-fishing-registry-license"
+          "title": "Maine DMR: Saltwater Recreational Fishing Registry Requirements & Fees",
+          "url": "https://www.maine.gov/dmr/fisheries/recreational/licenses-registry/saltwater-recreational-fishing-registry-license"
+        },
+        {
+          "title": "MDIFW: General Fishing Laws, Definitions & Free Fishing Days (Title 12 §12503-3)",
+          "url": "https://www.maine.gov/ifw/fishing-boating/fishing/laws-rules/laws-definitions.html"
+        },
+        {
+          "title": "MDIFW: International Waters Between Maine and New Brunswick",
+          "url": "https://www.maine.gov/ifw/fishing-boating/fishing/laws-rules/border-waters.html"
         }
       ],
-      "checked": "2026-11-23",
-      "checkOfficial": "Use the authority page to confirm the current online purchase link.",
-      "contentModified": "2026-11-19",
+      "checked": "2026-12-05",
+      "checkOfficial": "Check the MDIFW website for current agent fees and water-specific general or special inland regulations before fishing.",
+      "contentModified": "2026-12-05",
       "freeDays": {
         "has": "yes",
         "rule": "The Saturday and Sunday before Presidents' Day, and the Saturday and Sunday after Memorial Day (Family Fishing Days), each year",
@@ -9434,8 +9923,8 @@
         "dates2026": "February 14-15, 2026 and May 30-31, 2026",
         "nonResidents": "yes",
         "notes": "Any person may fish without a license, except a person with a suspended or revoked license. Inland waters. All other laws apply.",
-        "source": "https://www1.maine.gov/ifw/fishing-boating/fishing/laws-rules/laws-definitions.html",
-        "checked": "2026-11-23"
+        "source": "https://www.maine.gov/ifw/fishing-boating/fishing/laws-rules/laws-definitions.html",
+        "checked": "2026-12-05"
       }
     },
     {
@@ -9444,20 +9933,28 @@
       "country": "United States",
       "region": "Maryland",
       "authority": {
-        "name": "Maryland Department of Natural Resources",
+        "name": "Maryland Department of Natural Resources (DNR)",
         "url": "https://dnr.maryland.gov/Pages/service_fishing_license.aspx"
       },
       "buyUrl": "https://mdoutdoors.maryland.gov/",
-      "summary": "Anglers aged 16 or older generally need freshwater or Bay and Coastal coverage. Non-resident freshwater fees depend on the visitor's home state.",
+      "description": "2026 Maryland fishing license fees: freshwater $32 res / $55+ non-res, Bay saltwater $15 / $22.50, trout stamp $20 / $30, senior $12, crabbing & reciprocity.",
+      "summary": "Anyone aged 16 or older fishing Maryland needs either a Non-Tidal freshwater license ($32 resident annual, $16 7-day; non-resident $55 annual, $45 7-day, or $35 3-day minimum or home-state reciprocal fee) or a Chesapeake Bay & Coastal tidal license ($15 resident annual / $6 7-day; $22.50 non-resident annual / $12 7-day), all valid 365 days. Trout in non-tidal waters require a separate Trout Stamp ($20 resident, $30 non-resident), and certain licence-exempt saltwater anglers must still enroll in the free Maryland Saltwater Angler Registration.",
       "whoNeedsOne": [
-        "Anglers aged 16 or older, unless exempt."
+        "Anglers aged 16 or older fishing non-tidal freshwater need a Non-Tidal Sport Fishing License (plus a Trout Stamp to catch, attempt to catch, or possess trout in non-tidal waters).",
+        "Anglers aged 16 or older fishing Chesapeake Bay, tidal tributaries, Atlantic Ocean, or coastal bays need a Chesapeake Bay & Coastal Sport Fishing License unless exempt.",
+        "Licence-exempt saltwater anglers 16+ fishing from a boat-decal vessel (MD, VA, or PRFC), in a designated tidal License-Free Fishing Area, from private waterfront property, or under a Virginia saltwater license must complete the free annual Maryland Saltwater Angler Registration.",
+        "Crabbers in Chesapeake Bay and tidal tributaries using trotlines, collapsible traps, net rings, seines, or eel pots for own bait (or harvesting >2 dozen male hard crabs up to 1 bushel) need a Recreational Crabbing License."
       ],
       "exemptions": [
-        "Children under 16 need no recreational fishing licence."
+        "Children under 16 need no recreational finfishing license or Saltwater Angler Registration (and no crabbing license when using only handlines or dip nets up to 2 dozen male hard crabs per day).",
+        "Passengers fishing aboard a Maryland-licensed charter boat or from a licensed commercial fishing pier need neither a Bay & Coastal license nor Saltwater Angler Registration.",
+        "Residents and visitors fishing finfish in tidal or non-tidal waters on Maryland Free Fishing Days (first two Saturdays in June and July 4: June 6, June 13, and July 4, 2026) need no license, trout stamp, or registration.",
+        "Maryland residents on active military duty on leave with official leave orders, and qualifying riparian property owners/tenants and immediate family residing on the property (non-tidal and tidal shoreline; free saltwater registration still required in tidal waters).",
+        "Recreational crabbing with handlines or dip nets up to 2 dozen male hard crabs and 1 dozen soft/male peelers per day requires no crabbing license (and no crabbing license is needed in the Atlantic Ocean, coastal bays, and their tributaries)."
       ],
       "options": [
         {
-          "name": "Non-resident freshwater annual",
+          "name": "Non-resident freshwater annual ($55 min or reciprocal)",
           "who": "non-resident",
           "duration": "365 days",
           "price": null,
@@ -9465,7 +9962,7 @@
           "water": "freshwater"
         },
         {
-          "name": "Non-resident freshwater 3-day",
+          "name": "Non-resident freshwater 3-day ($35 min or reciprocal)",
           "who": "non-resident",
           "duration": "3 consecutive days",
           "price": null,
@@ -9493,40 +9990,286 @@
           "tripDays": 365
         }
       ],
+      "feeTables": [
+        {
+          "title": "Maryland 2026 fishing, trout, senior, boat and crabbing license fees",
+          "intro": "Maryland updated non-tidal fishing, trout stamp, and senior consolidated fees for 2026 and moved online sales to MD Outdoors (mdoutdoors.maryland.gov). All annual licenses, stamps, crabbing licenses, and registrations are valid 365 days from purchase.",
+          "columns": [
+            "License, stamp or registration",
+            "Resident",
+            "Non-resident",
+            "Coverage and 2026 rules"
+          ],
+          "rows": [
+            [
+              "Non-Tidal (Freshwater) Annual (age 16+)",
+              "$32.00",
+              "$55.00 min*",
+              "365 days; *or home-state reciprocal fee if higher"
+            ],
+            [
+              "Non-Tidal (Freshwater) 7-Day",
+              "$16.00",
+              "$45.00 min*",
+              "7 consecutive days; *or home-state reciprocal fee if higher"
+            ],
+            [
+              "Non-Tidal (Freshwater) 3-Day",
+              "Not sold",
+              "$35.00 min*",
+              "3 consecutive days; *or home-state reciprocal fee if higher"
+            ],
+            [
+              "Trout Stamp (age 16+, non-tidal waters)",
+              "$20.00",
+              "$30.00",
+              "365 days; required for all ages 16+ including MD Senior Consolidated & visiting seniors"
+            ],
+            [
+              "Chesapeake Bay & Coastal Annual (Tidal)",
+              "$15.00",
+              "$22.50",
+              "365 days; covers Bay, tidal tributaries, Atlantic Ocean & coastal bays"
+            ],
+            [
+              "Chesapeake Bay & Coastal 7-Day (Tidal)",
+              "$6.00",
+              "$12.00",
+              "7 consecutive days; two 7-day visitor trips ($24) exceed the $22.50 annual"
+            ],
+            [
+              "Resident Senior Consolidated (age 65+)",
+              "$12.00",
+              "Not sold",
+              "MD residents 65+ (or turning 65 that calendar year); fresh + tidal; trout stamp NOT included"
+            ],
+            [
+              "Bay & Coastal Sport Boat License (Decal)",
+              "$50.00",
+              "$100.00",
+              "Covers finfishing for all aboard (passengers need free MD registration); NOT a crabbing boat license"
+            ],
+            [
+              "Maryland Saltwater Angler Registration",
+              "Free",
+              "Free",
+              "365 days; required for boat-decal guests, free-area anglers, waterfront owners & VA saltwater holders"
+            ],
+            [
+              "Recreational Individual Crabbing License",
+              "$5.00 ($2 w/ Bay or Senior lic.)",
+              "$10.00",
+              "365 days; trotlines, traps, rings, seines, eel pots or >2 doz hard crabs (up to 1 bushel); closed Wednesdays*"
+            ],
+            [
+              "Recreational Crabbing Boat License",
+              "$15.00",
+              "$15.00",
+              "365 days; covers boat gear & 1 bushel male hard crabs / 2 doz soft or male peelers"
+            ],
+            [
+              "Waterfront Property Crab Pot Registration / Oyster License",
+              "Free (pots) / $10.00 (oyster)",
+              "Free (MD waterfront) / Not sold (oyster)",
+              "Up to 2 crab pots off private property (marked w/ DNRid); oyster license is MD residents only"
+            ]
+          ],
+          "note": "Discounts and complimentary licenses: Maryland veterans with a Purple Heart get 50% off fishing licenses. Maryland residents who are 100% service-connected disabled veterans, former POWs, or VA-unemployable receive a complimentary lifetime license (non-tidal, trout stamp, Bay sport, oyster) at DNR Service Centers. Blind residents and non-residents qualify for complimentary annual tidal and non-tidal licenses. Reprints are free on MD Outdoors ($5 replacement for a Bay Sport Boat decal).",
+          "sources": [
+            {
+              "title": "Maryland DNR: Sport Fishing & Crabbing Licenses",
+              "url": "https://dnr.maryland.gov/Pages/service_fishing_license.aspx"
+            },
+            {
+              "title": "Maryland DNR 2026 Official Fishing Guide: Licenses & Fees",
+              "url": "https://www.eregulations.com/maryland/fishing/licenses-fees"
+            }
+          ],
+          "checked": "2026-12-05"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Chesapeake Bay or Atlantic coast visitor (1 trip vs 2+ trips)",
+            "permit": "Non-resident 7-day Bay & Coastal is $12.00; annual (365 days) is $22.50. Two weeklong coastal trips ($24) cost more than a full year.",
+            "authority": "Maryland DNR Fishing Licenses",
+            "source": "https://dnr.maryland.gov/Pages/service_fishing_license.aspx",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Private pleasure boat with a MD, VA, or PRFC Boat Decal",
+            "permit": "The $50 resident / $100 non-resident Bay & Coastal Boat License covers finfishing for everyone aboard, but passengers 16+ without an individual license MUST enroll in the free Maryland Saltwater Angler Registration first. The purchaser also gets one complimentary individual Bay & Coastal + crabbing license.",
+            "authority": "Maryland DNR Fishing Licenses",
+            "source": "https://dnr.maryland.gov/Pages/service_fishing_license.aspx",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Maryland charter boat or commercial fishing pier",
+            "permit": "Passengers fishing aboard a Maryland-licensed charter vessel or from a licensed commercial fishing pier do NOT need an individual Bay & Coastal license or Saltwater Angler Registration.",
+            "authority": "Maryland DNR Eligibility Chart",
+            "source": "https://dnr.maryland.gov/Pages/service_fishing_license.aspx",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Non-tidal trout rivers (Gunpowder, Savage, North Branch)",
+            "permit": "Requires a Non-Tidal license ($32 res; $55 annual / $45 7-day / $35 3-day non-res minimum or reciprocal) PLUS a Trout Stamp ($20 res / $30 non-res). Starting in 2026, MD Senior Consolidated ($12) holders must also buy the $20 Trout Stamp.",
+            "authority": "Maryland 2026 Fishing Guide",
+            "source": "https://www.eregulations.com/maryland/fishing/licenses-fees",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Chesapeake Bay recreational blue crabbing (Apr 1-Dec 15)",
+            "permit": "No license needed for handlines or dip nets up to 2 dozen male hard crabs + 1 dozen soft/peelers. For trotlines, traps, rings, seines, or up to 1 bushel, buy the Individual Crabbing License ($5 res / $2 w/ Bay or Senior lic. / $10 non-res) or Crabbing Boat License ($15). Closed Wednesdays except handlines/dip nets, private crab pots, or Wed/Thu holiday weeks.",
+            "authority": "Maryland DNR Crabbing Licenses",
+            "source": "https://dnr.maryland.gov/Pages/service_fishing_license.aspx",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Potomac River & Virginia reciprocity",
+            "permit": "PRFC recreational holders may fish MD tidal waters; MD Bay & Coastal holders may fish Potomac mainstem below the Woodrow Wilson Bridge. Any VA saltwater license holder may fish MD tidal waters after obtaining a free MD Saltwater Angler Registration. VA and MD residents share non-tidal Potomac mainstem reciprocity opposite VA.",
+            "authority": "Maryland 2026 Fishing Guide: Reciprocity",
+            "source": "https://www.eregulations.com/maryland/fishing/licenses-fees",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "West Virginia & Pennsylvania border waters",
+            "permit": "WV and MD residents share non-tidal Potomac mainstem reciprocity opposite WV (including North Branch and Jennings Randolph Reservoir). PA and MD residents share water's-edge-to-water's-edge boat reciprocity on Conowingo and Youghiogheny reservoirs (excludes tributaries and shore fishing).",
+            "authority": "Maryland 2026 Fishing Guide: Reciprocity",
+            "source": "https://www.eregulations.com/maryland/fishing/licenses-fees",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Designated License-Free Fishing Areas",
+            "permit": "Maryland designates tidal Chesapeake Bay License-Free Fishing Areas and one non-tidal area where no fishing license is needed, but anglers 16+ in tidal license-free areas must still obtain the free MD/PRFC Saltwater Angler Registration.",
+            "authority": "Maryland DNR Free Fishing",
+            "source": "https://dnr.maryland.gov/Fisheries/Pages/free-fishing.aspx",
+            "checked": "2026-12-05"
+          },
+          {
+            "trip": "Maryland Free Fishing Days (June 6, June 13 & July 4, 2026)",
+            "permit": "Residents and visitors may fish finfish in tidal and non-tidal waters without a fishing license, trout stamp, or saltwater registration on the first two Saturdays in June and July 4. All size and catch limits apply.",
+            "authority": "Maryland DNR Free Fishing News",
+            "source": "https://news.maryland.gov/dnr/2026/05/27/anglers-can-explore-marylands-diverse-waters-during-license-free-fishing-days/",
+            "checked": "2026-12-05"
+          }
+        ],
+        "checklist": [
+          "Check the Tidal/Nontidal Dividing Lines before buying so you pick Non-Tidal freshwater vs Chesapeake Bay & Coastal tidal coverage (or both).",
+          "If you are a non-resident fishing non-tidal freshwater, check MD Outdoors for your exact state's reciprocal rate ($55 annual / $45 7-day / $35 3-day minimums).",
+          "Add a Trout Stamp ($20 resident / $30 non-resident) for any non-tidal trout fishing — including Maryland residents holding the $12 Senior Consolidated license.",
+          "If fishing saltwater from a boat-decal vessel, a tidal license-free area, or with a Virginia saltwater license, complete the free Maryland Saltwater Angler Registration first.",
+          "For Chesapeake Bay crabbing with traps, rings, or trotlines, get a Crabbing License ($5 res / $2 w/ Bay lic. / $10 non-res / $15 boat) and avoid Wednesdays unless an exception applies.",
+          "Have your Social Security Number ready when creating a new MD Outdoors profile (mandated by Maryland Natural Resources Article §4-205(l)(1)).",
+          "Save or print your license from MD Outdoors — reprints are free anytime from your online account."
+        ]
+      },
       "extras": [
         {
-          "name": "Non-resident trout stamp",
-          "when": "Required from age 16 to catch, attempt to catch, or possess trout from non-tidal waters.",
+          "name": "Resident / Non-resident Trout Stamp",
+          "when": "Required age 16+ to catch, attempt to catch, or possess trout in non-tidal waters ($20 resident / $30 non-resident; no longer included with MD Senior Consolidated).",
           "price": 30,
           "currency": "USD"
         },
         {
-          "name": "Saltwater Angler Registration",
-          "when": "Required for certain licence-exempt anglers in Chesapeake Bay and the tidal Potomac.",
+          "name": "Maryland Saltwater Angler Registration",
+          "when": "Free 365-day registration required for exempt tidal anglers 16+ (boat-decal passengers, tidal license-free area anglers, waterfront owners/family, and VA saltwater license holders).",
           "price": 0,
+          "currency": "USD"
+        },
+        {
+          "name": "Recreational Individual Crabbing License",
+          "when": "Chesapeake Bay & tidal tributaries using trotlines, collapsible traps, net rings, seines, eel pots, or >2 doz hard crabs up to 1 bushel ($5 res / $2 w/ res Bay or Senior lic. / $10 non-res).",
+          "price": 10,
+          "currency": "USD"
+        },
+        {
+          "name": "Chesapeake Bay & Coastal Sport Boat License (Decal)",
+          "when": "Covers finfishing for all aboard a pleasure boat ($50 resident / $100 non-resident); passengers still need free Saltwater Angler Registration. Not a crabbing boat license.",
+          "price": 100,
+          "currency": "USD"
+        },
+        {
+          "name": "Recreational Crabbing Boat License",
+          "when": "Covers boat crabbing gear and 1-bushel limit on Chesapeake Bay and tidal tributaries ($15 resident or non-resident).",
+          "price": 15,
           "currency": "USD"
         }
       ],
-      "saltwater": "The Bay and Coastal licence is separate from the non-tidal freshwater licence.",
-      "guidedTrips": null,
+      "saltwater": "Maryland separates tidal saltwater (Chesapeake Bay, tidal tributaries, Atlantic Ocean, and coastal bays) from non-tidal freshwater. Bay & Coastal licenses cost $15 annual / $6 7-day for residents and $22.50 annual / $12 7-day for non-residents (valid 365 days). Passengers on licensed MD charter boats and commercial fishing piers are exempt from both the license and registration, while passengers on pleasure boats with a MD/VA/PRFC boat decal, tidal license-free area anglers, waterfront owners, and VA saltwater license holders must enroll in the free annual Maryland Saltwater Angler Registration.",
+      "guidedTrips": "Passengers aboard a chartered vessel operated by a Maryland-licensed fishing guide in tidal waters do NOT need an individual Chesapeake Bay & Coastal license or a Maryland Saltwater Angler Registration (covered by the charter boat license). On non-tidal freshwater guided trips, each angler 16 or older still needs an individual Non-Tidal license (and Trout Stamp if targeting trout).",
+      "freeFishingDays": "Maryland holds three annual Free Fishing Days on the first two Saturdays of June and Independence Day (June 6, June 13, and July 4, 2026). Residents and visitors may catch and possess finfish in both tidal and non-tidal waters without a fishing license, trout stamp, or saltwater registration; all size and catch limits still apply.",
       "keyRules": [
-        "The non-resident annual freshwater fee is at least USD 55 and can be higher under reciprocal pricing.",
-        "Visiting seniors still need the applicable non-resident trout stamp."
+        "All annual Maryland licenses, trout stamps, crabbing licenses, and saltwater registrations run 365 days from purchase.",
+        "Non-resident non-tidal freshwater prices are $55 annual / $45 7-day / $35 3-day minimum, or the visitor's home-state reciprocal rate if higher.",
+        "Starting in 2026, the $12 Resident Senior Consolidated License (age 65+) covers fresh and tidal waters but no longer includes the Trout Stamp ($20 extra).",
+        "Recreational crabbing in Chesapeake Bay and tidal tributaries is prohibited on Wednesdays (except handlines/dip nets, private-property crab pots, or Wed/Thu holiday weeks).",
+        "Maryland law (Natural Resources Article §4-205(l)(1)) requires applicants to provide a Social Security Number when purchasing a recreational fishing license."
       ],
-      "howToBuy": "Use MD Outdoors or a DNR licence service centre.",
+      "howToBuy": "Buy online through MD Outdoors (mdoutdoors.maryland.gov — replacing the legacy COMPASS portal), by phone at 866-344-8889, at one of seven DNR Regional Service Centers, or through participating Maryland sport license agents. Complimentary disabled-veteran/POW licenses must be issued through a DNR Service Center.",
+      "faq": [
+        {
+          "q": "How much is a Maryland fishing license in 2026?",
+          "a": "Maryland raised non-tidal fees in 2026: Resident Non-Tidal is $32 annual ($16 for 7 days) and Non-Resident Non-Tidal starts at $55 annual, $45 for 7 days, or $35 for 3 days (or the visitor's home-state reciprocal fee if higher). Chesapeake Bay & Coastal tidal licenses are $15 annual / $6 7-day for residents and $22.50 annual / $12 7-day for non-residents."
+        },
+        {
+          "q": "Do I need a separate license for freshwater and saltwater in Maryland?",
+          "a": "Yes, unless you hold a Maryland Resident Senior Consolidated License ($12, ages 65+). Non-tidal freshwater rivers, lakes, and ponds require a Non-Tidal license, while Chesapeake Bay, tidal tributaries, and Atlantic coastal waters require a Chesapeake Bay & Coastal license."
+        },
+        {
+          "q": "Does Maryland have a senior or lifetime fishing license?",
+          "a": "Maryland residents aged 65 or older (or turning 65 during the calendar year) can buy the $12 Resident Senior Consolidated License covering both freshwater and tidal waters for 365 days (trout stamp is $20 extra starting in 2026). Complimentary lifetime licenses are issued at DNR Service Centers only to Maryland residents who are 100% service-connected disabled veterans, former POWs, or VA-unemployable."
+        },
+        {
+          "q": "Who needs the free Maryland Saltwater Angler Registration?",
+          "a": "Licence-exempt saltwater anglers aged 16+ must register free annually if fishing from a boat with a MD/VA/PRFC boat decal, in a designated tidal License-Free Fishing Area, from private waterfront property, or using a Virginia saltwater license in Maryland tidal waters. Anglers under 16, individual Bay & Coastal license holders, PRFC holders, and licensed charter boat or commercial pier anglers do not need to register."
+        },
+        {
+          "q": "Do I need a license to crab in Maryland?",
+          "a": "No license is needed to crab with handlines or dip nets up to 2 dozen male hard crabs and 1 dozen soft/male peelers per day (or anywhere in the Atlantic Ocean and coastal bays). In Chesapeake Bay and tidal tributaries, using trotlines, collapsible traps, net rings, seines, or keeping up to 1 bushel requires an Individual Crabbing License ($5 resident, $2 with a resident Bay or Senior license, $10 non-resident) or a $15 Crabbing Boat License. Recreational crabbing is closed on Wednesdays with narrow exceptions."
+        },
+        {
+          "q": "Does a Maryland Bay & Coastal Sport Boat Decal cover crabbing?",
+          "a": "No. The $50 resident / $100 non-resident Bay & Coastal Sport Boat License covers finfishing for everyone aboard (passengers still need free Saltwater Angler Registration) and gives the purchaser one complimentary individual Bay & Coastal license that includes individual crabbing, but the boat decal itself is NOT a recreational crabbing boat license."
+        },
+        {
+          "q": "How does Maryland fishing license reciprocity work with Virginia, West Virginia, Pennsylvania, and PRFC?",
+          "a": "PRFC license holders can fish MD tidal waters, and MD Bay & Coastal holders can fish the Potomac mainstem below the Woodrow Wilson Bridge. VA saltwater holders can fish MD tidal waters with a free MD Saltwater Angler Registration. VA and WV residents share non-tidal Potomac mainstem reciprocity opposite their states, and PA/MD residents share boat reciprocity on Conowingo and Youghiogheny reservoirs (no shore or tributary fishing)."
+        },
+        {
+          "q": "When are Maryland Free Fishing Days in 2026?",
+          "a": "Maryland's license-free fishing days are the first two Saturdays in June and July 4 — June 6, June 13, and July 4, 2026. Residents and non-residents may fish tidal and non-tidal waters for finfish without a license, trout stamp, or saltwater registration, while all size and catch limits apply."
+        }
+      ],
       "sources": [
         {
-          "title": "Sport fishing and crabbing licences",
+          "title": "Maryland DNR: Sport Fishing & Crabbing Licenses, Fees & Saltwater Registry Chart",
           "url": "https://dnr.maryland.gov/Pages/service_fishing_license.aspx"
         },
         {
-          "title": "DNR licence services",
+          "title": "Maryland DNR 2026 Official Fishing Guide: Licenses, Fees & Reciprocity",
+          "url": "https://www.eregulations.com/maryland/fishing/licenses-fees"
+        },
+        {
+          "title": "Maryland DNR: Free Fishing Days & License-Free Options",
+          "url": "https://dnr.maryland.gov/Fisheries/Pages/free-fishing.aspx"
+        },
+        {
+          "title": "Maryland DNR: License-Free Fishing Areas",
+          "url": "https://dnr.maryland.gov/fisheries/Pages/license-free.aspx"
+        },
+        {
+          "title": "Maryland DNR News: 2026 License-Free Fishing Days (June 6, June 13, July 4)",
+          "url": "https://news.maryland.gov/dnr/2026/05/27/anglers-can-explore-marylands-diverse-waters-during-license-free-fishing-days/"
+        },
+        {
+          "title": "Maryland DNR: List of Licenses and Permits",
           "url": "https://dnr.maryland.gov/Pages/List-of-DNR-Licenses-and-Permits.aspx"
         }
       ],
-      "checked": "2026-11-23",
-      "checkOfficial": "Check residence-based freshwater prices, charter coverage, and any registration exemption.",
-      "contentModified": "2026-11-15",
+      "checked": "2026-12-05",
+      "checkOfficial": "Check MD Outdoors for your exact state's non-tidal reciprocal fee and confirm the Tidal/Nontidal Dividing Line for your river before fishing.",
+      "contentModified": "2026-12-05",
       "freeDays": {
         "has": "yes",
         "rule": "The first two Saturdays of June and Independence Day (July 4) each year",
@@ -9535,7 +10278,7 @@
         "nonResidents": "yes",
         "notes": "Residents and visitors need no fishing license, trout stamp or registration. Size and catch limits apply.",
         "source": "https://news.maryland.gov/dnr/2026/05/27/anglers-can-explore-marylands-diverse-waters-during-license-free-fishing-days/",
-        "checked": "2026-11-23"
+        "checked": "2026-12-05"
       }
     },
     {
