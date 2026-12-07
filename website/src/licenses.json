@@ -2117,8 +2117,8 @@
         ],
         "checklist": [
           "Pinch all hook barbs flat — barbless hooks are mandatory for all sport fishing in the Northwest Territories.",
-          "If visiting from outside Canada for 4+ days, buy the .73 seasonal F3 licence instead of stacking 1-day or 3-day passes.",
-          "Add the mandatory Class M1 authorization (.93) for Great Bear Lake or free Class I1 for the Inuvialuit Settlement Region (required for all ages).",
+          "If visiting from outside Canada for 4+ days, buy the $51.73 seasonal F3 licence instead of stacking 1-day or 3-day passes.",
+          "Add the mandatory Class M1 authorization ($12.93) for Great Bear Lake or free Class I1 for the Inuvialuit Settlement Region (required for all ages).",
           "Carry your NWT Sport Fishing Licence at all times; all seasonal licences expire on March 31.",
           "Confirm whether your trip enters a federal National Park or Edéhzhíe National Wildlife Area, which require separate permits.",
           "Check daily catch and possession limits in the current GNWT Sport Fishing Guide before heading into remote waters."
@@ -2478,7 +2478,7 @@
         "checklist": [
           "Confirm whether you are fishing fresh water (licence required age 16+) or tidal/salt water (no provincial licence needed).",
           "For Atlantic salmon in fresh water, buy the separate Salmon Fishing Licence — a General licence does not cover salmon.",
-          "If fishing 3 or more freshwater days as a visitor, choose the .55 seasonal General licence over .04 daily passes.",
+          "If fishing 3 or more freshwater days as a visitor, choose the $34.55 seasonal General licence over $13.04 daily passes.",
           "Register youth ages 16–17 online for their no-cost General or Salmon licence before heading to the river.",
           "Keep a printed copy or phone copy of your licence with you while fishing; national parks require a separate Parks Canada permit.",
           "Submit your General or Salmon Fishing Licence Report Card within 7 days of the season end, even if you caught no fish."
@@ -4912,7 +4912,7 @@
         "url": "https://www.incopesca.go.cr/acerca_incopesca/transparencia_institucional/servicios_tramites/carnes.aspx"
       },
       "buyUrl": "https://www.incopesca.go.cr/carnets/tramites/solicitud.aspx",
-      "summary": "Visitors need an INCOPESCA sport fishing card for boat fishing. The captain's or boat's licence does not replace each angler's card.",
+      "summary": "Every angler fishing from a boat in Costa Rica needs a personal INCOPESCA sport fishing card (carné de pesca deportiva): $16.95 USD for 8 days, $28.25 for 30 days, or $56.50 for 1 year (VAT included). The captain's or vessel's permit does not replace each angler's card, and marlin and sailfish must be released in the water.",
       "whoNeedsOne": [
         "Domestic and foreign anglers fishing from a boat.",
         "Underwater anglers need the applicable card.",
@@ -4921,15 +4921,17 @@
       "exemptions": [],
       "options": [
         {
-          "name": "Boat fishing card",
+          "name": "Boat sport fishing card (8 days)",
           "who": "any",
           "duration": "8 days",
           "price": 16.95,
           "currency": "USD",
-          "water": "both"
+          "water": "both",
+          "compare": "short",
+          "tripDays": 8
         },
         {
-          "name": "Boat fishing card",
+          "name": "Boat sport fishing card (30 days)",
           "who": "any",
           "duration": "30 days",
           "price": 28.25,
@@ -4937,11 +4939,29 @@
           "water": "both"
         },
         {
-          "name": "Boat fishing card",
+          "name": "Boat sport fishing card (1 year)",
           "who": "any",
           "duration": "1 year",
           "price": 56.5,
           "currency": "USD",
+          "water": "both",
+          "compare": "annual",
+          "tripDays": 365
+        },
+        {
+          "name": "Underwater sport fishing card (1 year)",
+          "who": "any",
+          "duration": "1 year",
+          "price": 56.5,
+          "currency": "USD",
+          "water": "saltwater"
+        },
+        {
+          "name": "Shore or kayak sport fishing card (1 year)",
+          "who": "any",
+          "duration": "1 year",
+          "price": 6215,
+          "currency": "CRC",
           "water": "both"
         }
       ],
@@ -4971,9 +4991,183 @@
           "url": "https://www.incopesca.go.cr/tramites_servicios/carne%20requisitos.aspx"
         }
       ],
-      "checked": "2026-11-29",
+      "checked": "2026-12-07",
       "checkOfficial": "Prices include VAT. Confirm shore and kayak eligibility and fees for foreign visitors: official pages describe that category differently. Age exemptions were not confirmed. Check with the authority before relying on a free-fishing day or an additional local stamp.",
-      "contentModified": "2026-11-15"
+      "contentModified": "2026-12-07",
+      "title": "Costa Rica Fishing License: 2026 INCOPESCA Fees",
+      "description": "2026 Costa Rica INCOPESCA sportfishing license fees (VAT included): $16.95 8-day, $28.25 30-day, $56.50 1-year boat card; shore/kayak ₡6,215; billfish catch-and-release.",
+      "feeTables": [
+        {
+          "title": "2026 Costa Rica INCOPESCA sport fishing card fees (VAT included)",
+          "intro": "Official fees listed on the INCOPESCA online application portal (solicitud.aspx). All prices include Costa Rican VAT (I.V.A.) and apply equally to nationals, residents, and foreign visitors.",
+          "columns": [
+            "Card category",
+            "Coverage",
+            "Fee (VAT incl.)",
+            "Validity"
+          ],
+          "rows": [
+            [
+              "Boat sport fishing — 8 days",
+              "Inland and marine fishing from a boat",
+              "$16.95 USD",
+              "8 consecutive days"
+            ],
+            [
+              "Boat sport fishing — 30 days",
+              "Inland and marine fishing from a boat",
+              "$28.25 USD",
+              "30 consecutive days"
+            ],
+            [
+              "Boat sport fishing — 1 year",
+              "Inland and marine fishing from a boat",
+              "$56.50 USD",
+              "1 year"
+            ],
+            [
+              "Underwater sport fishing (spearfishing)",
+              "Underwater sport fishing (no scuba)",
+              "$56.50 USD",
+              "1 year"
+            ],
+            [
+              "Shore or kayak sport fishing",
+              "Sport fishing from land or kayak",
+              "₡6,215 CRC",
+              "1 year"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "INCOPESCA Online Card Application Portal",
+              "url": "https://www.incopesca.go.cr/carnets/tramites/solicitud.aspx"
+            }
+          ],
+          "checked": "2026-12-07"
+        },
+        {
+          "title": "Mandatory Costa Rica sportfishing and billfish rules",
+          "intro": "INCOPESCA regulates both marine and continental (freshwater) sport fishing nationwide and enforces strict billfish release rules.",
+          "columns": [
+            "Rule area",
+            "Official requirement",
+            "Key compliance check"
+          ],
+          "rows": [
+            [
+              "Individual card rule",
+              "Every person who fishes must carry an individual INCOPESCA card",
+              "A charter boat or captain permit does not cover visiting passengers"
+            ],
+            [
+              "Marlin and sailfish release",
+              "Mandatory catch-and-release in the water for marlin and sailfish (picudos)",
+              "Do not boat billfish for dock photos; release alive in the water"
+            ],
+            [
+              "Where to apply",
+              "Online through INCOPESCA card portal with passport or ID details",
+              "Tourist groups can submit group applications before departure"
+            ],
+            [
+              "Waters covered",
+              "Applies to both marine (Pacific and Caribbean) and inland waters",
+              "Check national park boundaries separately where fishing is prohibited"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "INCOPESCA Sport Fishing Guidance & Card Rules",
+              "url": "https://www.incopesca.go.cr/pesca/pesca_deportiva.aspx"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which Costa Rica fishing license fits your trip?",
+        "intro": "An 8-day boat card ($16.95) covers a standard one-week offshore or inshore trip. Buying two 8-day cards ($33.90) costs more than the 30-day card ($28.25), so trips longer than 8 days save money with the 30-day option.",
+        "rows": [
+          {
+            "trip": "1- to 8-day Pacific or Caribbean boat charter",
+            "permit": "Boat sport fishing card — 8 days ($16.95 USD, VAT included). Confirm with your captain whether it is already included or must be bought online beforehand.",
+            "authority": "INCOPESCA",
+            "source": "https://www.incopesca.go.cr/carnets/tramites/solicitud.aspx",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "9- to 30-day multi-port or extended boat trip",
+            "permit": "Boat sport fishing card — 30 days ($28.25 USD): cheaper than two 8-day cards ($33.90).",
+            "authority": "INCOPESCA",
+            "source": "https://www.incopesca.go.cr/carnets/tramites/solicitud.aspx",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Multiple Costa Rica trips in 12 months",
+            "permit": "Boat sport fishing card — 1 year ($56.50 USD): equals the cost of two 30-day cards.",
+            "authority": "INCOPESCA",
+            "source": "https://www.incopesca.go.cr/carnets/tramites/solicitud.aspx",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Shore casting or kayak fishing only",
+            "permit": "Shore or kayak sport fishing card — 1 year (₡6,215 CRC, VAT included).",
+            "authority": "INCOPESCA",
+            "source": "https://www.incopesca.go.cr/carnets/tramites/solicitud.aspx",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Offshore sailfish and marlin charters",
+            "permit": "Valid boat card plus strict in-water catch-and-release for all marlin and sailfish species (picudos).",
+            "authority": "INCOPESCA",
+            "source": "https://www.incopesca.go.cr/pesca/pesca_deportiva.aspx",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Confirm before boarding whether your charter includes the INCOPESCA card or expects you to purchase it online.",
+          "Have your passport number ready when applying on the INCOPESCA portal; choose 8 days ($16.95), 30 days ($28.25), or 1 year ($56.50).",
+          "Carry a digital copy or printout of your INCOPESCA card and passport ID on the boat for Coast Guard inspection.",
+          "If fishing only from the beach, riverbank, or kayak, select the annual shore/kayak card (₡6,215 CRC).",
+          "Keep all marlin and sailfish in the water for live catch-and-release as required by INCOPESCA.",
+          "Check protected marine park boundaries (such as Cocos Island or coastal national parks) before casting."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Costa Rica fishing license in 2026?",
+          "a": "On the official INCOPESCA portal (VAT included), a boat sport fishing card costs $16.95 USD for 8 days, $28.25 USD for 30 days, or $56.50 USD for 1 year. An annual underwater fishing card is $56.50 USD, and an annual shore or kayak card is ₡6,215 CRC."
+        },
+        {
+          "q": "Do I need a fishing license on a Costa Rica charter boat?",
+          "a": "Yes. INCOPESCA requires every individual who fishes aboard a boat to carry a personal sport fishing card. The captain's licence and boat permit do not cover passengers, though some operators purchase cards for guests or submit group applications."
+        },
+        {
+          "q": "Does Costa Rica's INCOPESCA card cover both saltwater and freshwater?",
+          "a": "Yes. INCOPESCA states that anyone exercising sport fishing in marine or continental (inland) waters must carry the corresponding sport fishing card."
+        },
+        {
+          "q": "Do shore and kayak anglers need a fishing license in Costa Rica?",
+          "a": "Yes. INCOPESCA sells a separate annual card for sport fishing from land or kayak priced at ₡6,215 CRC (VAT included)."
+        },
+        {
+          "q": "Is there a catch-and-release rule for sailfish and marlin in Costa Rica?",
+          "a": "Yes. INCOPESCA mandates catch-and-release in the water for billfish (picudos), including sailfish and all marlin species."
+        },
+        {
+          "q": "When is the 30-day Costa Rica fishing license cheaper than the 8-day card?",
+          "a": "On day 9. Two 8-day boat cards cost $33.90 USD, whereas a single 30-day boat card costs $28.25 USD."
+        },
+        {
+          "q": "Where do I buy an official Costa Rica fishing license online?",
+          "a": "Apply directly on INCOPESCA's official card portal (incopesca.go.cr/carnets/tramites/solicitud.aspx) using your passport or identification details."
+        },
+        {
+          "q": "Are Costa Rica INCOPESCA license prices different for foreigners and residents?",
+          "a": "No. The official INCOPESCA card schedule lists the same VAT-inclusive fees for nationals, residents, and foreign visitors."
+        }
+      ]
     },
     {
       "id": "cu-national",
@@ -6087,7 +6281,7 @@
         "url": "https://www.gov.hr/hr/sportski-ribolov-na-slatkim-vodama/1552"
       },
       "buyUrl": "https://ribarstvo.mps.hr/?id=5010",
-      "summary": "Visitors need the appropriate freshwater or sea fishing licence. Freshwater licences cover named fishing zones, and the local rights holder adds its own management charges.",
+      "summary": "Under Croatia's May 2026 marine ordinance (NN 48/2026), Adriatic recreational sea fishing licences cost €10 for 1 day, €25 for 3 days, or €45 for 7 days online through the Ministry of Agriculture portal (annual sea licences cost €75 for ages 18–65, €15 under 18, and €18 for 65+). Freshwater sport fishing uses a separate system sold by local fishing-right holders, combining state fees (€2.65 1-day, €6.64 3-day, €9.29 7-day) with the local management charge.",
       "whoNeedsOne": [
         "Freshwater sport anglers need the licence sold by the fishing-right holder.",
         "Sea anglers need the applicable marine recreational or sport licence."
@@ -6173,9 +6367,206 @@
           "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_05_48_592.html"
         }
       ],
-      "checked": "2026-11-29",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm current marine exemptions, catch-report duties, special-species permits and charter coverage. Freshwater prices exclude local charges.",
-      "contentModified": "2026-11-15"
+      "contentModified": "2026-12-07",
+      "title": "Croatia Fishing License: 2026 Adriatic Sea & River Fees",
+      "description": "2026 Croatia sea recreational fishing license fees (NN 48/2026): €10 1-day, €25 3-day, €45 7-day; annual €75 (18–65); freshwater permits sold by local rights holders.",
+      "feeTables": [
+        {
+          "title": "2026–2027 Croatia Adriatic recreational sea fishing fees (NN 48/2026)",
+          "intro": "Official fees published on the Ministry of Agriculture Directorate of Fisheries web shop (ribarstvo.mps.hr) and Official Gazette NN 48/2026 (May 8, 2026). Recreational sea licences do not permit underwater spearfishing.",
+          "columns": [
+            "Sea licence / add-on",
+            "Eligibility",
+            "Fee (EUR)",
+            "Validity / notes"
+          ],
+          "rows": [
+            [
+              "Recreational sea — 1 day",
+              "Domestic and foreign anglers",
+              "€10.00",
+              "1 day"
+            ],
+            [
+              "Recreational sea — 3 days",
+              "Domestic and foreign anglers",
+              "€25.00",
+              "3 consecutive days"
+            ],
+            [
+              "Recreational sea — 7 days",
+              "Domestic and foreign anglers",
+              "€45.00",
+              "7 consecutive days"
+            ],
+            [
+              "Annual recreational sea — youth",
+              "Under age 18",
+              "€15.00",
+              "Calendar year (2027 schedule)"
+            ],
+            [
+              "Annual recreational sea — adult",
+              "Ages 18 to 65",
+              "€75.00",
+              "Calendar year (2027 schedule)"
+            ],
+            [
+              "Annual recreational sea — senior",
+              "Age 65 and older",
+              "€18.00",
+              "Calendar year (2027 schedule)"
+            ],
+            [
+              "Special gear: bottom-set longlines or fish traps",
+              "Annual licence holders",
+              "€30.00 each",
+              "Add-on to annual sea licence"
+            ],
+            [
+              "Special gear: harpoons or artificial lights",
+              "Annual licence holders",
+              "€15.00 each",
+              "Add-on to annual sea licence"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Croatia Ministry of Agriculture — Directorate of Fisheries",
+              "url": "https://ribarstvo.mps.hr/?id=5010"
+            }
+          ],
+          "checked": "2026-12-07"
+        },
+        {
+          "title": "Croatia freshwater sport fishing licence structure (NN 63/19)",
+          "intro": "Freshwater permits are sold by authorized local fishing-right holders (associations). Total visitor cost equals the state fee below plus the local holder's management charge.",
+          "columns": [
+            "Freshwater licence",
+            "State fee component (EUR)",
+            "Additional local charge",
+            "Where to buy"
+          ],
+          "rows": [
+            [
+              "1-day freshwater licence",
+              "€2.65",
+              "Plus local rights-holder management fee",
+              "Authorized local fishing-right holder for that water"
+            ],
+            [
+              "3-day freshwater licence",
+              "€6.64",
+              "Plus local rights-holder management fee",
+              "Authorized local fishing-right holder for that water"
+            ],
+            [
+              "7-day freshwater licence",
+              "€9.29",
+              "Plus local rights-holder management fee",
+              "Authorized local fishing-right holder for that water"
+            ],
+            [
+              "Annual freshwater licence",
+              "Varies by category",
+              "Set by local association + fishing exam rules",
+              "Authorized local fishing-right holder"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "gov.hr — Freshwater Sport Fishing Regulations",
+              "url": "https://www.gov.hr/hr/sportski-ribolov-na-slatkim-vodama/1552"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which Croatia fishing license fits your trip?",
+        "intro": "Sea and freshwater licences are completely separate in Croatia. For Adriatic shore or boat angling, two 1-day permits (€20) stay under the 3-day permit (€25), while 3 days (€25) saves €5 over three single days (€30).",
+        "rows": [
+          {
+            "trip": "1- or 2-day Adriatic coast or island fishing",
+            "permit": "Recreational sea 1-day licence (€10/day; €20 for two days): beats the €25 3-day licence.",
+            "authority": "Directorate of Fisheries (MPS)",
+            "source": "https://ribarstvo.mps.hr/?id=5010",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "3-day Adriatic trip",
+            "permit": "Recreational sea 3-day licence (€25): saves €5 vs three 1-day licences (€30).",
+            "authority": "Directorate of Fisheries (MPS)",
+            "source": "https://ribarstvo.mps.hr/?id=5010",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "5- to 7-day Adriatic holiday",
+            "permit": "Recreational sea 7-day licence (€45): beats stacking 3-day passes (€50 for 6 days).",
+            "authority": "Directorate of Fisheries (MPS)",
+            "source": "https://ribarstvo.mps.hr/?id=5010",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Underwater spearfishing in the Adriatic",
+            "permit": "Requires a Sport Sea Fishing Licence (not the Recreational Sea Licence) with sport-fishing association membership.",
+            "authority": "Official Gazette NN 48/2026",
+            "source": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_05_48_592.html",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Inland trout, carp, or river fishing (e.g., Gacka, Kupa, Danube)",
+            "permit": "Freshwater 1-, 3-, or 7-day licence bought directly from the local fishing-right holder (state fee €2.65 / €6.64 / €9.29 + local management fee).",
+            "authority": "gov.hr",
+            "source": "https://www.gov.hr/hr/sportski-ribolov-na-slatkim-vodama/1552",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Buy your Adriatic sea licence online at ribarstvo.mps.hr before casting; choose 1-day (€10), 3-day (€25), or 7-day (€45).",
+          "Do not use a Recreational Sea Licence for spearfishing — spearfishing requires the Sport Sea Fishing Licence.",
+          "Check special big-game rules separately before targeting bluefin tuna, swordfish, or Mediterranean spearfish.",
+          "For rivers and lakes, locate the exact local fishing-right holder for that waterbody; a sea licence is invalid in freshwater.",
+          "Confirm whether marine national parks (such as Kornati or Mljet) restrict or prohibit recreational angling.",
+          "Carry your electronic licence confirmation and ID on the water."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Croatia sea fishing license in 2026?",
+          "a": "Under Croatia's May 2026 marine regulation (NN 48/2026), recreational Adriatic sea fishing licences cost €10 for 1 day, €25 for 3 days, and €45 for 7 days. Annual recreational sea licences (2027 schedule) cost €75 for ages 18–65, €15 for under 18, and €18 for age 65+."
+        },
+        {
+          "q": "Can foreigners buy a Croatian sea fishing license online?",
+          "a": "Yes. Domestic and foreign visitors can buy 1-day, 3-day, and 7-day recreational sea licences directly on the Ministry of Agriculture's official portal (ribarstvo.mps.hr/?id=5010)."
+        },
+        {
+          "q": "Does a Croatian sea fishing license cover freshwater rivers and lakes?",
+          "a": "No. Freshwater sport fishing is regulated separately under the Freshwater Fisheries Act (NN 63/19) and requires a permit sold by the local fishing-right holder for the specific waterbody."
+        },
+        {
+          "q": "Can I spearfish with a Croatian recreational sea fishing license?",
+          "a": "No. Recreational sea licences do not allow underwater spearfishing; spearfishing requires a Sport Sea Fishing Licence."
+        },
+        {
+          "q": "How much does a Croatia freshwater fishing license cost?",
+          "a": "Freshwater permits combine a statutory state fee (€2.65 for 1 day, €6.64 for 3 days, €9.29 for 7 days) plus the management fee set by the local fishing-right holder for that river or lake."
+        },
+        {
+          "q": "Do I need a special permit for bottom longlines or fish traps in Croatia?",
+          "a": "Yes. Annual sea licence holders must purchase separate special gear permits: €30 each for bottom-set longlines or fish traps, and €15 each for harpoons or artificial lights."
+        },
+        {
+          "q": "Are big-game species like bluefin tuna covered by a standard Croatian day permit?",
+          "a": "No. Recreational fisheries for bluefin tuna, swordfish, and Mediterranean spearfish have dedicated rules and permits listed separately on ribarstvo.mps.hr."
+        },
+        {
+          "q": "Why do older websites show €7.96 or €19.91 for Croatian sea permits?",
+          "a": "Those were legacy Croatian kuna conversions (60/150/300 HRK) from before Croatia adopted the updated €10 / €25 / €45 euro fee schedule in NN 48/2026 (May 2026)."
+        }
+      ]
     },
     {
       "id": "cy-cyprus",
@@ -6486,7 +6877,7 @@
         "url": "https://www.eraluvat.fi/en/fishing/fisheries-management-fee"
       },
       "buyUrl": "https://www.eraluvat.fi/en/areas/fisheries-management-fee-88",
-      "summary": "Anglers aged 18–69 normally pay the fisheries management fee for lure fishing. It permits one rod in most mainland waters, but special waters and multiple rods require the water owner's permit too.",
+      "summary": "Anglers aged 18 to 69 fishing in mainland Finland with a lure, trap, or crayfish gear must pay the national fisheries management fee (kalastonhoitomaksu): €6 per day, €16 for 7 days, or €47 for the calendar year online at Eräluvat.fi. Anglers under 18, aged 70+, or born in 1958 or earlier (65+ by Dec 31, 2023) are exempt, and simple single-rod hook-and-line and ice fishing are free outside restricted waters.",
       "whoNeedsOne": [
         "Anglers aged 18–69 who use lures or traps, or catch crayfish, subject to the age exemption."
       ],
@@ -6555,9 +6946,194 @@
           "url": "https://www.suomi.fi/services/fisheries-management-fee-metsahallitus/5d874575-c6ab-4a35-a041-d5e4bb65530e"
         }
       ],
-      "checked": "2026-11-29",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm special-water access, required catch reports and guide arrangements. Check Åland rules separately.",
-      "contentModified": "2026-11-15"
+      "contentModified": "2026-12-07",
+      "title": "Finland Fishing License: 2026 Fees & Age Exemptions",
+      "description": "2026 Finland fisheries management fee (kalastonhoitomaksu): €6/day, €16/week, €47/year for ages 18–69. Free single-rod angling/ice fishing; separate Åland rules.",
+      "feeTables": [
+        {
+          "title": "2026 Finland fisheries management fee (kalastonhoitomaksu)",
+          "intro": "Official Metsähallitus (Eräluvat.fi) fees for mainland Finland. Online and telephone purchases carry €0 service fee; in-person sales points add a €3 service fee (except Metsähallitus visitor centres, excluding Koli Nature Centre Ukko).",
+          "columns": [
+            "Permit period",
+            "Online / phone fee",
+            "Sales-point fee",
+            "Validity window"
+          ],
+          "rows": [
+            [
+              "Daily fee (1 calendar day)",
+              "€6.00",
+              "€9.00 (€6 + €3 service fee)",
+              "Selected day, midnight to midnight"
+            ],
+            [
+              "Weekly fee (7 calendar days)",
+              "€16.00",
+              "€19.00 (€16 + €3 service fee)",
+              "7 consecutive days, midnight to midnight"
+            ],
+            [
+              "Annual fee (calendar year)",
+              "€47.00",
+              "€50.00 (€47 + €3 service fee)",
+              "January 1 – December 31"
+            ],
+            [
+              "Under 18, age 70+, or age 65+ by Dec 31, 2023",
+              "Free (exempt)",
+              "Free (exempt)",
+              "Water-owner permits still apply where required"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Metsähallitus — Eräluvat Fisheries Management Fee",
+              "url": "https://www.eraluvat.fi/en/fishing/fisheries-management-fee"
+            }
+          ],
+          "checked": "2026-12-07"
+        },
+        {
+          "title": "Finland fishing method, age, and water-owner permit matrix",
+          "intro": "Per Metsähallitus and Suomi.fi, the required permits depend on both your age and your fishing method. Failing to pay a required fisheries management fee carries a fixed €100 fine.",
+          "columns": [
+            "Fishing method",
+            "Ages 18–69 (non-exempt)",
+            "Under 18, 70+, or 65+ by Dec 31, 2023"
+          ],
+          "rows": [
+            [
+              "Hook-and-line, ice fishing, or simple herring rig (1 rod)",
+              "Free outside restricted waters",
+              "Free outside restricted waters"
+            ],
+            [
+              "Lure fishing with 1 rod (most lakes and coastal waters)",
+              "Fisheries management fee only",
+              "Free outside restricted waters"
+            ],
+            [
+              "Lure, ice, or hook-and-line fishing with 2+ rods",
+              "Fisheries management fee + water-owner permit",
+              "Water-owner permit only"
+            ],
+            [
+              "Rapids and currents with migratory fish (salmon/trout)",
+              "Fisheries management fee + water-owner permit",
+              "Water-owner permit only"
+            ],
+            [
+              "Trap fishing or crayfishing",
+              "Fisheries management fee + water-owner permit",
+              "Water-owner permit only"
+            ],
+            [
+              "Åland Islands",
+              "Separate Åland permit system (national fee not valid)",
+              "Separate Åland permit system"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Metsähallitus — Eräluvat & Suomi.fi Permit Rules",
+              "url": "https://www.suomi.fi/services/fisheries-management-fee-metsahallitus/5d874575-c6ab-4a35-a041-d5e4bb65530e"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which Finland fishing permit fits your trip?",
+        "intro": "Three daily fees (€18) already exceed the 7-day weekly fee (€16), and three weekly fees (€48) exceed the €47 annual calendar-year fee.",
+        "rows": [
+          {
+            "trip": "1- or 2-day single-rod lure trip (ages 18–69)",
+            "permit": "Daily fisheries management fee (€6/day online; €12 for two days) beats the €16 weekly fee.",
+            "authority": "Metsähallitus",
+            "source": "https://www.eraluvat.fi/en/fishing/fisheries-management-fee",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "3- to 7-day single-rod lure trip (ages 18–69)",
+            "permit": "Weekly fisheries management fee (€16 online): cheaper than buying 3 daily permits (€18).",
+            "authority": "Metsähallitus",
+            "source": "https://www.eraluvat.fi/en/fishing/fisheries-management-fee",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Multiple trips or 15+ days in one calendar year",
+            "permit": "Annual fisheries management fee (€47 online): cheaper than three weekly permits (€48).",
+            "authority": "Metsähallitus",
+            "source": "https://www.eraluvat.fi/en/fishing/fisheries-management-fee",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Single-rod ice fishing or simple worm/float angling",
+            "permit": "No fee required for any age outside restricted waters and migratory-fish rapids.",
+            "authority": "Metsähallitus",
+            "source": "https://www.eraluvat.fi/en/fishing/fisheries-management-fee",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Trolling with 2+ rods or fishing salmon/trout rapids",
+            "permit": "National fisheries management fee (if 18–69 and non-exempt) PLUS the local water-owner or Metsähallitus area permit.",
+            "authority": "Metsähallitus",
+            "source": "https://www.eraluvat.fi/en/fishing/fisheries-management-fee",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Fishing in the Åland Islands",
+            "permit": "Buy an Åland provincial fishing card; Finland's national fisheries management fee does not cover Åland.",
+            "authority": "Metsähallitus",
+            "source": "https://www.eraluvat.fi/en/fishing/fisheries-management-fee",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Check your age exemption first: under 18, age 70+, or anyone who turned 65 by December 31, 2023 skips the national fee.",
+          "Buy online at Eräluvat.fi or by phone (+358 20 69 2424) to avoid the €3 in-person sales-point surcharge.",
+          "Note that daily and weekly permits run midnight to midnight by calendar day, not 24 hours from purchase.",
+          "Add the local water-owner permit whenever you troll multiple rods, set traps, catch crayfish, or fish migratory-fish rapids.",
+          "Verify Kalastusrajoitus.fi / local restrictions before casting in rapids or protected areas.",
+          "Keep your payment receipt accessible on the water; fishing without a required fee carries a fixed €100 fine."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Finland fishing license in 2026?",
+          "a": "Finland's national fisheries management fee (kalastonhoitomaksu) costs €6 per calendar day, €16 for 7 calendar days, or €47 for the calendar year when purchased online at Eräluvat.fi or by phone. In-person sales points add a €3 service fee (except most visitor centres)."
+        },
+        {
+          "q": "Who is exempt from Finland's fisheries management fee?",
+          "a": "Anglers under age 18, anglers aged 70 or older, and anyone who reached age 65 by December 31, 2023 (born in 1958 or earlier) are exempt from the national fee. Simple single-rod hook-and-line angling, ice fishing, and simple herring-rig fishing are also free outside restricted waters."
+        },
+        {
+          "q": "Does Finland's fisheries management fee cover trolling with multiple rods?",
+          "a": "No. The national fee covers lure fishing with one rod. Using more than one rod requires permission from the water area owner in addition to the national fee (or water-owner permission alone if you are age-exempt)."
+        },
+        {
+          "q": "Can I fish salmon and trout rapids with only the national fee?",
+          "a": "No. Rapids and currents of waters containing migratory fish are excluded from general single-rod lure fishing rights and require a separate local or Metsähallitus water-owner permit."
+        },
+        {
+          "q": "Is the Finnish fisheries management fee valid in the Åland Islands?",
+          "a": "No. Åland has its own autonomous fishing permit system, and the mainland fisheries management fee does not grant fishing rights there."
+        },
+        {
+          "q": "Does the 1-day Finland fishing fee last 24 hours from purchase?",
+          "a": "No. Metsähallitus specifies that both daily and weekly fee periods begin and end at midnight by calendar day."
+        },
+        {
+          "q": "What is the fine for fishing without paying Finland's fisheries management fee?",
+          "a": "Metsähallitus states that failing to pay a required fisheries management fee carries a fixed fine of €100."
+        },
+        {
+          "q": "Does the fisheries management fee cover coastal saltwater fishing in Finland?",
+          "a": "Yes. The mainland fisheries management fee applies to both inland fresh waters and mainland coastal waters outside restricted areas and Åland."
+        }
+      ]
     },
     {
       "id": "fr-france",
@@ -7113,7 +7689,7 @@
         "url": "https://www.ust.is/english/visiting-iceland/travel-information/access-rights/"
       },
       "buyUrl": null,
-      "summary": "For rivers and lakes, obtain permission from the fishing-right holder before you fish. A permit covers the agreed water, while personal sea angling uses a different licence exemption.",
+      "summary": "Iceland has no single national freshwater fishing licence: fishing rights belong to landowners and angling associations, so every river or lake requires a permit from the rights holder before you cast. Personal-consumption sea angling with a rod or hand line (no automatic jigger) needs no permit, while MAST strictly requires all used foreign fishing gear to be disinfected before entering Icelandic waters.",
       "whoNeedsOne": [
         "Freshwater anglers need permission from the landowner, fishing club or other rights holder."
       ],
@@ -7151,10 +7727,178 @@
           "url": "https://www.mast.is/en/import-export/import-of-fishing-equipment"
         }
       ],
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm local prices, seasons, child rules and any documents clients need on a guided freshwater trip.",
-      "contentModified": "2026-11-20",
-      "licenceNeeded": "local"
+      "contentModified": "2026-12-07",
+      "licenceNeeded": "local",
+      "title": "Iceland Fishing Permits & MAST Gear Disinfection",
+      "description": "Iceland freshwater rivers and lakes require landowner permits; personal hand-rod sea angling is permit-free; MAST Act 60/2006 mandates foreign gear disinfection.",
+      "feeTables": [
+        {
+          "title": "Iceland fishing permit requirements by water type",
+          "intro": "Freshwater fishing rights are privately held in Iceland, whereas marine recreational permits are regulated by the Directorate of Fisheries (Fiskistofa).",
+          "columns": [
+            "Fishing category",
+            "Permit requirement",
+            "Fee / issuer",
+            "Key statutory rule"
+          ],
+          "rows": [
+            [
+              "Freshwater rivers and lakes (salmon, char, trout)",
+              "Mandatory local permit before fishing",
+              "Set by landowner, angling club, or rights holder",
+              "Permission must be secured in advance; rules and rod counts vary by beat"
+            ],
+            [
+              "Personal-consumption sea angling (shore or private boat)",
+              "No fishing permit required",
+              "Free",
+              "Rod or hand line without automatic jigger; catch cannot be sold"
+            ],
+            [
+              "Commercial recreational sea-angling tour vessel",
+              "Directorate of Fisheries vessel permit",
+              "22,000 ISK per vessel per fishing year",
+              "Vessel must be Icelandic-owned with seaworthiness and Tourist Board permits"
+            ],
+            [
+              "Imported used fishing gear (all waters)",
+              "Mandatory disinfection certificate or treatment",
+              "Fee at Keflavík Airport or pre-trip vet",
+              "Required under Act no. 60/2006 before any foreign-used gear touches water"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Ísland.is — Directorate of Fisheries & Environment Agency",
+              "url": "https://island.is/en/recreational-fishing-permit"
+            }
+          ],
+          "checked": "2026-12-07"
+        },
+        {
+          "title": "MAST mandatory disinfection rules for foreign fishing gear (Act no. 60/2006)",
+          "intro": "Since 1971, the Icelandic Food and Veterinary Authority (MAST) has prohibited using angling tackle previously used abroad unless disinfected before use in Iceland.",
+          "columns": [
+            "Disinfection rule",
+            "Official MAST requirement",
+            "Approved details / exemptions"
+          ],
+          "rows": [
+            [
+              "Covered gear",
+              "All angling tackle previously used outside Iceland",
+              "Rods, reels, lines, hooks, used flies/lures, nets, waders, and wading boots"
+            ],
+            [
+              "Approved disinfectants",
+              "Virkon-S or disinfectant alcohol",
+              "Virkon-S 1% solution (10 g / 2 tablets per litre) or 70–85% alcohol; minimum 10 min contact"
+            ],
+            [
+              "Where to disinfect",
+              "Home veterinarian (preferred), Keflavík Airport, or approved Icelandic bodies",
+              "Carry the signed certificate of disinfection from a vet/recognized body or airport receipt"
+            ],
+            [
+              "Exempt items",
+              "Items excluded under MAST risk assessment",
+              "Brand-new unused gear/flies, gear used only in Greenland, kayaks/small boats, wet/dry diving suits"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "MAST — Import of Fishing Equipment",
+              "url": "https://www.mast.is/en/import-export/import-of-fishing-equipment"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "How to plan permits and biosecurity for an Iceland fishing trip",
+        "intro": "Unlike North American states, you do not buy a single government angling licence in Iceland. Plan your local beat or multi-lake permit alongside MAST gear disinfection before arrival.",
+        "rows": [
+          {
+            "trip": "Atlantic salmon or sea-trout river beat",
+            "permit": "Book the specific river beat permit in advance directly through the river association or fishing-right holder.",
+            "authority": "Environment Agency of Iceland (UST)",
+            "source": "https://www.ust.is/english/visiting-iceland/travel-information/access-rights/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Trout and Arctic char lakes",
+            "permit": "Obtain the landowner permit or local lake access card before fishing; confirm rod and season rules for each water.",
+            "authority": "Environment Agency of Iceland (UST)",
+            "source": "https://www.ust.is/english/visiting-iceland/travel-information/access-rights/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Personal sea angling from a harbour or shore",
+            "permit": "No permit required when using a hand rod or hand line without an automatic jigger for personal consumption (no sale of catch).",
+            "authority": "Directorate of Fisheries (Ísland.is)",
+            "source": "https://island.is/en/recreational-fishing-permit",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Guided sea-angling boat tour",
+            "permit": "The tourism operator holds the Directorate of Fisheries vessel permit (22,000 ISK/year, with or without catch quota); confirm catch rules with the operator.",
+            "authority": "Directorate of Fisheries (Ísland.is)",
+            "source": "https://island.is/en/recreational-fishing-permit",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Bringing rods, waders, or boots used abroad",
+            "permit": "Disinfect before departure with a veterinarian certificate, or use Keflavík Airport / recognized Icelandic disinfection before entering any water.",
+            "authority": "MAST",
+            "source": "https://www.mast.is/en/import-export/import-of-fishing-equipment",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Secure written permission or a beat permit from the landowner or angling association before fishing any Icelandic river or lake.",
+          "Clean all dirt and moisture off used rods, reels, waders, boots, and nets before disinfection.",
+          "Have used tackle disinfected by a veterinarian before travel (with a signed certificate) or at Keflavík Airport on arrival.",
+          "If bringing brand-new unused flies or tackle, keep them sealed/unused so they remain exempt under MAST rules.",
+          "Never bring foreign live or organic bait into Iceland, and never use an automatic jigger under the personal sea-angling exemption.",
+          "Keep your disinfection certificate and local beat permit handy for river wardens and customs inspection."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do you need a national fishing license in Iceland?",
+          "a": "No. Iceland does not sell a single national freshwater fishing licence. Fishing rights in rivers and lakes belong to landowners and fishing associations, so you must obtain a permit from the rights holder for each water you fish."
+        },
+        {
+          "q": "Do I have to disinfect my fishing gear before fishing in Iceland?",
+          "a": "Yes. Under Act no. 60/2006, MAST prohibits using any angling tackle previously used abroad—including rods, reels, hooks, lures, and waders—unless it is disinfected before use in Iceland."
+        },
+        {
+          "q": "What disinfectants does Iceland's MAST approve for fishing gear?",
+          "a": "MAST approves a 1% Virkon-S solution (10 grams or 2 tablets per litre of water) or 70–85% disinfectant alcohol, applied thoroughly after cleaning dirt/moisture with at least 10 minutes of contact time."
+        },
+        {
+          "q": "Can I get fishing gear disinfected at Keflavík Airport?",
+          "a": "Yes. MAST states that disinfection services are offered at Keflavík Airport, as well as by veterinarians and recognized angling associations/fishing-ground owners in Iceland, though pre-arrival veterinary certification is preferred."
+        },
+        {
+          "q": "What fishing equipment is exempt from Iceland's disinfection rule?",
+          "a": "Under MAST's risk assessment, truly new and unused sport fishing equipment (including unused flies), gear used solely in Greenland, kayaks and small boats, and wet or dry diving suits are exempt."
+        },
+        {
+          "q": "Do you need a permit to sea fish from shore in Iceland?",
+          "a": "No. Personal-consumption sea fishing with a rod or hand line without an automatic jigger requires no permit, provided you respect land access and do not sell the catch."
+        },
+        {
+          "q": "How are guided sea-angling boats licensed in Iceland?",
+          "a": "Tourism operators must apply to the Directorate of Fisheries for a vessel recreational fishing permit (22,000 ISK per vessel per fishing year), issued either with a catch quota or without a catch quota."
+        },
+        {
+          "q": "What happens if I mail used fishing gear to Iceland?",
+          "a": "MAST notes that used fishing gear imported by mail is delivered with a notice requiring disinfection before it may be used in Icelandic waters."
+        }
+      ]
     },
     {
       "id": "ie-ireland",
@@ -27401,7 +28145,7 @@
         "url": "https://www.act.gov.au/environment/animals-and-plants/animals/wildlife-management/fish/recreational-fishing-in-the-act"
       },
       "buyUrl": null,
-      "summary": "No recreational fishing licence is required in public ACT waters. Googong Reservoir is in New South Wales, so the NSW fishing fee applies despite ACT management.",
+      "summary": "No recreational fishing licence is required to fish in public waters inside the Australian Capital Territory (such as Lake Burley Griffin, Lake Ginninderra, Lake Tuggeranong, and the Murrumbidgee River). However, Googong Reservoir sits across the border in New South Wales, so fishing Googong requires a valid NSW Recreational Fishing Fee receipt and follows NSW rules.",
       "whoNeedsOne": [],
       "exemptions": [],
       "options": [],
@@ -27424,13 +28168,178 @@
       "howToBuy": "No licence is needed in public ACT waters. Googong Reservoir is under NSW rules: get a NSW recreational fishing licence through Service NSW or by phone at 1300 369 365.",
       "sources": [
         {
-          "title": "ACT Government",
+          "title": "ACT Government — Recreational fishing in the ACT",
           "url": "https://www.act.gov.au/environment/animals-and-plants/animals/wildlife-management/fish/recreational-fishing-in-the-act"
+        },
+        {
+          "title": "ACT Legislation Register — Fisheries Act 2000",
+          "url": "https://www.legislation.act.gov.au/a/2000-38"
         }
       ],
-      "checked": "2026-11-20",
-      "contentModified": "2026-11-20",
-      "licenceNeeded": "no"
+      "checked": "2026-12-07",
+      "contentModified": "2026-12-07",
+      "licenceNeeded": "no",
+      "title": "ACT Fishing License: Canberra Rules & Googong Exception",
+      "description": "No fishing licence is needed in public ACT waters under the Fisheries Act 2000 (2 rods max, stay within 10 m). Googong Reservoir requires a NSW fishing fee.",
+      "feeTables": [
+        {
+          "title": "ACT vs Googong Reservoir fishing licence requirements",
+          "intro": "Public ACT waters are licence-free under the ACT Fisheries Act 2000, but anglers crossing to Googong Reservoir enter New South Wales jurisdiction.",
+          "columns": [
+            "Water jurisdiction",
+            "Licence needed?",
+            "Governing authority",
+            "Key access rule"
+          ],
+          "rows": [
+            [
+              "Public ACT Open Waters (urban lakes, Murrumbidgee River)",
+              "No licence required",
+              "ACT Government (Fisheries Act 2000)",
+              "Max 2 rods in use; stay within 10 m and in sight"
+            ],
+            [
+              "ACT Trout Waters (designated upland streams)",
+              "No licence required",
+              "ACT Government (Fisheries Act 2000)",
+              "Seasonal trout openings and stricter tackle rules apply"
+            ],
+            [
+              "ACT Prohibited Waters (conservation reserves)",
+              "Fishing prohibited",
+              "ACT Government (Fisheries Act 2000)",
+              "Closed to all angling year-round"
+            ],
+            [
+              "Googong Reservoir (ACT-managed water in NSW)",
+              "Yes — NSW Recreational Fishing Fee",
+              "NSW DPIRD / Service NSW",
+              "NSW fishing fee and NSW bag/size limits apply (unless NSW-exempt)"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "ACT Legislation Register — Fisheries Act 2000 & ACT Government",
+              "url": "https://www.legislation.act.gov.au/a/2000-38"
+            }
+          ],
+          "checked": "2026-12-07"
+        },
+        {
+          "title": "Core ACT recreational gear and bait rules",
+          "intro": "Even though no licence is required in public ACT waters, strict gear, attendance, and bait laws apply under the Fisheries Act 2000.",
+          "columns": [
+            "Rule category",
+            "ACT requirement",
+            "Compliance check"
+          ],
+          "rows": [
+            [
+              "Active rods / handlines",
+              "Maximum 2 rods in use at one time in Open Waters",
+              "Check Trout Water restrictions before using multiple lines"
+            ],
+            [
+              "Rod attendance",
+              "Stay within 10 metres of rods and keep them in sight",
+              "Unattended set lines are prohibited"
+            ],
+            [
+              "Prohibited baits",
+              "No live fish, fish eggs, or frogs as bait",
+              "Helps prevent aquatic invasive species and disease spread"
+            ],
+            [
+              "Protected native fish",
+              "Release protected species immediately unharmed",
+              "Verify closed seasons (including Murray cod) on ACT Government guidance before fishing"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "ACT Government — Recreational Fishing in the ACT",
+              "url": "https://www.act.gov.au/environment/animals-and-plants/animals/wildlife-management/fish/recreational-fishing-in-the-act"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Do you need a fishing licence for your Canberra / ACT trip?",
+        "intro": "Check which side of the ACT–NSW border your water sits on before casting. Every urban Canberra lake is free of licence fees, while nearby Googong Reservoir and NSW Snowy Mountains rivers require a NSW licence.",
+        "rows": [
+          {
+            "trip": "Lake Burley Griffin, Lake Ginninderra, or Lake Tuggeranong",
+            "permit": "No fishing licence needed. Follow the 2-rod limit, 10-metre attendance rule, and ACT bag/size limits.",
+            "authority": "ACT Government",
+            "source": "https://www.act.gov.au/environment/animals-and-plants/animals/wildlife-management/fish/recreational-fishing-in-the-act",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Murrumbidgee River inside ACT borders",
+            "permit": "No fishing licence needed inside the ACT; check Prohibited Waters and seasonal closures before fishing.",
+            "authority": "ACT Government",
+            "source": "https://www.legislation.act.gov.au/a/2000-38",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Googong Reservoir (near Queanbeyan)",
+            "permit": "NSW Recreational Fishing Fee required (unless NSW-exempt) because the reservoir lies inside New South Wales.",
+            "authority": "ACT Government / Service NSW",
+            "source": "https://www.act.gov.au/environment/animals-and-plants/animals/wildlife-management/fish/recreational-fishing-in-the-act",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Border-hopping into NSW Snowy Mountains or Tumut rivers",
+            "permit": "Buy a NSW recreational fishing fee receipt via Service NSW (see our fishing licence directory).",
+            "authority": "ACT Government",
+            "source": "https://www.legislation.act.gov.au/a/2000-38",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Confirm whether your target water is inside public ACT borders (no licence) or at Googong Reservoir / NSW (NSW fishing fee required).",
+          "Use no more than two rods or handlines at a time in ACT Open Waters and stay within 10 metres with lines in sight.",
+          "Leave live fish, fish eggs, and frogs at home — all three are banned as bait in the ACT.",
+          "Verify whether your chosen stream is classified as Open Water, Trout Water, or Prohibited Water before casting.",
+          "Check current seasonal closures and size limits (such as native Murray cod and golden perch) on act.gov.au before keeping any fish.",
+          "Release all protected native fish immediately with minimal handling."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do you need a fishing licence in Canberra and the ACT?",
+          "a": "No. You do not need a recreational fishing licence to fish in public ACT waters, including Canberra's urban lakes and the ACT section of the Murrumbidgee River."
+        },
+        {
+          "q": "Do I need a licence to fish at Googong Reservoir?",
+          "a": "Yes. Although Googong Reservoir is managed by the ACT, it is located in New South Wales, so you must hold a valid NSW recreational fishing fee receipt (unless you qualify for a NSW exemption)."
+        },
+        {
+          "q": "How many fishing rods can I use in the ACT?",
+          "a": "You may use no more than two rods at one time in public ACT Open Waters, and you must remain within 10 metres of your rods and keep them in sight."
+        },
+        {
+          "q": "Can I use live fish or frogs as bait in the ACT?",
+          "a": "No. The ACT prohibits using live fish, fish eggs, or frogs as bait in public waters."
+        },
+        {
+          "q": "What law governs recreational fishing in the ACT?",
+          "a": "Recreational fishing in the Australian Capital Territory is governed by the Fisheries Act 2000, administered by the ACT Government."
+        },
+        {
+          "q": "Are all rivers and lakes in the ACT open to fishing?",
+          "a": "No. ACT waters are divided into Open Waters, Trout Waters (with seasonal windows), and Prohibited Waters where fishing is banned for conservation."
+        },
+        {
+          "q": "Does a NSW fishing licence cover ACT waters?",
+          "a": "ACT public waters do not require any licence at all, so a NSW licence is only needed once you fish Googong Reservoir or other waters across the New South Wales border."
+        },
+        {
+          "q": "Where do I buy the NSW fishing licence needed for Googong Reservoir?",
+          "a": "Purchase a NSW recreational fishing fee receipt online through Service NSW or by phone at 1300 369 365 before fishing Googong Reservoir."
+        }
+      ]
     },
     {
       "id": "au-new-south-wales",

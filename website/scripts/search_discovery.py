@@ -137,6 +137,21 @@ MAX_1206_C8 = {
 }
 ANSWER_PAGES += [path for paths in MAX_1206_C8.values() for path in paths]
 
+# MAX 2026-12-07 cycle 1 (Neon lead): 5 major international/AU licences (Costa Rica, Finland, Iceland, Croatia, ACT), 6 species (warmouth, green-sunfish, longnose-gar, gulf-flounder, pacific-bonito, silver-perch), 8 US state hubs (SD, UT, VT, ID, WY, TN, MO, AZ), and final 4 non-protected environments.
+MAX_1207_C1 = {
+    'Fishing licences': ['/fishing-licenses/' + j + '/' for j in ('cr-national', 'fi-finland', 'is-iceland', 'hr-croatia', 'au-australian-capital-territory')],
+    'Fish and local names': ['/species/' + f + '/' for f in ('warmouth', 'green-sunfish', 'longnose-gar', 'gulf-flounder', 'pacific-bonito', 'silver-perch')],
+    'Waters and trip guides': [
+        '/north-america/united-states/south-dakota/', '/north-america/united-states/utah/',
+        '/north-america/united-states/vermont/', '/north-america/united-states/idaho/',
+        '/north-america/united-states/wyoming/', '/north-america/united-states/tennessee/',
+        '/north-america/united-states/missouri/', '/north-america/united-states/arizona/',
+        '/environments/backcountry-small-streams/', '/environments/canals-urban-water/',
+        '/environments/glacier-influenced/', '/environments/tropical-floodplains/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1207_C1.values() for path in paths]
+
 
 def feeds(dist, pages, root, origin):
     if not origin:
@@ -178,6 +193,8 @@ def feeds(dist, pages, root, origin):
     for topic, paths in MAX_1206_C7.items():
         topics[topic] += paths
     for topic, paths in MAX_1206_C8.items():
+        topics[topic] += paths
+    for topic, paths in MAX_1207_C1.items():
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
     topics['Tide charts'] = ['/tides/'] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)

@@ -5,6 +5,8 @@ PAGES = {
 }
 
 CORRECTIONS = [
+    ('December 7, 2026', 'Nova Scotia, Northwest Territories, and Colorado licence checklists and links', 'Restored missing dollar digits in four formatted fee amounts ($34.55 / $13.04 on Nova Scotia, $51.73 / $12.93 on Northwest Territories, and $12.76 Habitat Stamp on the Colorado hub link).'),
+    ('December 7, 2026', 'Costa Rica, Finland, Iceland, Croatia, and ACT licences, 8 US state hubs, 4 water guides, and 6 species pages', 'Added live-verified fee tables, gear-disinfection and permit rules, and FAQs for Costa Rica (INCOPESCA), Finland (Metsähallitus), Iceland (MAST Act 60/2006 & Directorate of Fisheries), Croatia (May 2026 NN 48/2026 sea fees & freshwater rights-holder permits), and Australian Capital Territory (Fisheries Act 2000 & Googong NSW rule); upgraded South Dakota, Utah, Vermont, Idaho, Wyoming, Tennessee, Missouri, and Arizona fishing hubs; completed all remaining non-protected water guides (backcountry small streams, canals and urban water, glacier-influenced rivers, tropical floodplains); rebuilt warmouth, green sunfish, longnose gar, Gulf flounder, Pacific bonito, and Australian silver perch ID and rules pages.'),
     ('December 6, 2026', 'Amberjack, triggerfish, and bream species pages', 'Replaced charter, travel-operator, and tourism links with Florida FWC, NOAA Fisheries, and FishBase species identification and regulation records.'),
     ('December 6, 2026', 'Canada, Australia, and Sweden licences, 6 US state hubs, and 4 water guides', 'Added live-verified fee tables, access permit summaries, and FAQs for Nova Scotia, Northwest Territories, Northern Territory, and Sweden fishing licences; upgraded New York, Colorado, Wisconsin, Oregon, Maine, and Ohio fishing hubs; added federal 50 CFR 622, FWC, NWS, NPS, USFWS, and CDFW tables for reef-bottom, alpine lakes, spring-fed creeks, and rocky shores and kelp; rebuilt chain pickerel, Atlantic croaker, and black rockfish ID guides.'),
     ('December 6, 2026', 'Sailfish species page', 'Replaced a tourism-board link (visitfloridakeys.com) with NOAA Fisheries Atlantic billfish minimum sizes (63-inch LJFL), 50 CFR 635.21 tournament circle-hook and in-water release rules, and FishBase records for Atlantic and Indo-Pacific sailfish.'),
@@ -110,10 +112,10 @@ def about_sections():
 
 def install(pages, add, intro, footer):
     sections = about_sections()
-    body = intro('CASTWARD / ABOUT', 'About Castward', 'Last updated December 6, 2026') + '<article class="wrap prose trust-content">' + ''.join('<section' + (' id="' + anchor + '"' if anchor else '') + '><h2>' + h + '</h2><p>' + p + '</p></section>' for h, p, anchor in sections) + '</article>'
+    body = intro('CASTWARD / ABOUT', 'About Castward', 'Last updated December 7, 2026') + '<article class="wrap prose trust-content">' + ''.join('<section' + (' id="' + anchor + '"' if anchor else '') + '><h2>' + h + '</h2><p>' + p + '</p></section>' for h, p, anchor in sections) + '</article>'
     body += credits().replace('<section class="section">', '<section class="section" id="photo-credits">', 1)
     add('/about/', 'About Castward: how we check fishing facts | Castward', 'What Castward is, how we check licence fees, seasons and limits against fisheries agency pages, how to send a correction, and how the site earns money.', body, 'trust')
-    pages['/about/']['modified'] = '2026-12-06'
+    pages['/about/']['modified'] = '2026-12-07'
     for slug, (title, sections) in LEGAL.items():
         add('/'+slug+'/', title+' | Castward', title+' for the Castward fishing atlas, planner and contact service.', legal_body(slug,title,sections,intro), 'trust')
         pages['/'+slug+'/']['modified']='2026-11-10'
