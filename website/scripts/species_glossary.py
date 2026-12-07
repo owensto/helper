@@ -249,7 +249,7 @@ def install(pages, root, add, trips, data):
         if s['id'] == 'tarakihi' and not answer:
             body = heading('Species / Tarakihi', 'Tarakihi (Nemadactylus macropterus)', 'Tarakihi is Nemadactylus macropterus, known in Australia as jackass morwong. Look for the dark band behind its head and an unusually long ray in the pectoral fin. It lives around southern Australia and New Zealand. Match those features with the scientific name before you compare local names or plan a trip.')
             body += '<div class="wrap"><p class="small">Updated November 17, 2026 · ' + link('https://fishesofaustralia.net.au/home/species/433', 'Fishes of Australia: jackass morwong identification') + '</p></div>'
-        if s['id'] == 'common-dace':
+        if s['id'] == 'common-dace' and not answer:
             body = heading('Species / Common dace', 'Common dace (Leuciscus leuciscus)', 'Common dace is Leuciscus leuciscus, a slender silver fish of European rivers. Look for a forked tail, a pointed head and a small mouth set slightly below the snout. In summer, it uses flowing water over gravel and pebbles. Compare these features together before relying on a local name.')
             body += '<div class="wrap"><p class="small">Updated November 17, 2026 · ' + link('https://doris.ffessm.fr/Especes/Leuciscus-leuciscus-Vandoise-2166', 'DORIS: common dace identification and habitat') + '</p></div>'
         if s['id'] == 'largemouth-bass':
@@ -369,7 +369,7 @@ def install(pages, root, add, trips, data):
             pages[species_url(s['id'])].update(desc='Find largemouth bass from a pier or bank near weeds, lily pads and fallen wood. Use the beginner habitat table, bait advice and official rules.', modified='2026-11-17')
         if s['id'] == 'tarakihi' and not s.get('searchAnswer'):
             pages[species_url(s['id'])].update(title='Tarakihi (Nemadactylus macropterus): names and ID', desc='Tarakihi is Nemadactylus macropterus, or jackass morwong. Check its dark shoulder band, long pectoral-fin ray, local names and fishing destinations.', modified='2026-11-17')
-        if s['id'] == 'common-dace':
+        if s['id'] == 'common-dace' and not s.get('searchAnswer'):
             pages[species_url(s['id'])].update(title='Common dace (Leuciscus leuciscus): names and ID', desc='Identify common dace, Leuciscus leuciscus, by its slender silver body, forked tail and small mouth. Check river habitat, local names and destinations.', modified='2026-11-17')
         if s['id'] == 'sand-steenbras':
             pages[species_url(s['id'])].update(title='Sand steenbras (Lithognathus mormyrus): names and ID', desc='Identify sand steenbras, Lithognathus mormyrus, also called striped seabream. Check its dark bands, local names and source-linked fishing destinations.', modified='2026-11-17')

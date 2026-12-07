@@ -152,6 +152,21 @@ MAX_1207_C1 = {
 }
 ANSWER_PAGES += [path for paths in MAX_1207_C1.values() for path in paths]
 
+# MAX 2026-12-07 cycle 2 (Neon lead): final 7 US state hubs (MD, OK, IN, IA, NM, WV, ND — 100% US hubs complete), 5 regional/continent hubs (Europe, Oceania, Pacific Northwest, Appalachia, Pacific Canada), and 8 high-demand / active-impression species (blacktip-shark, florida-gar, black-bullhead, golden-perch, grayling, common-dace, orange-spotted-grouper, white-stumpnose).
+MAX_1207_C2 = {
+    'Fish and local names': ['/species/' + f + '/' for f in ('blacktip-shark', 'florida-gar', 'black-bullhead', 'golden-perch', 'grayling', 'common-dace', 'orange-spotted-grouper', 'white-stumpnose')],
+    'Waters and trip guides': [
+        '/north-america/united-states/maryland/', '/north-america/united-states/oklahoma/',
+        '/north-america/united-states/indiana/', '/north-america/united-states/iowa/',
+        '/north-america/united-states/new-mexico/', '/north-america/united-states/west-virginia/',
+        '/north-america/united-states/north-dakota/', '/continents/europe/', '/continents/oceania/',
+        '/north-america/united-states/regions/pacific-northwest/',
+        '/north-america/united-states/regions/appalachia/',
+        '/north-america/canada/regions/pacific-canada/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1207_C2.values() for path in paths]
+
 
 def feeds(dist, pages, root, origin):
     if not origin:
@@ -195,6 +210,8 @@ def feeds(dist, pages, root, origin):
     for topic, paths in MAX_1206_C8.items():
         topics[topic] += paths
     for topic, paths in MAX_1207_C1.items():
+        topics[topic] += paths
+    for topic, paths in MAX_1207_C2.items():
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
     topics['Tide charts'] = ['/tides/'] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)
