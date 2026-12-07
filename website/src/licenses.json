@@ -2529,7 +2529,7 @@
         "url": "https://www.gov.nu.ca/en/environment-and-wildlife/sport-fishing-guide"
       },
       "buyUrl": null,
-      "summary": "Visitors aged 16 and older need a Nunavut sport fishing licence ($24.63 season / $18.47 3-day for Canadian residents; $49.27 season / $36.95 3-day for foreign non-residents, plus 5% GST). Nunavut residents pay no fee, Nunavut Agreement Beneficiaries are exempt, and a territorial licence is not valid inside National Parks.",
+      "summary": "Visitors aged 16 and older need a Nunavut sport fishing licence ($24.63 season / $18.47 3-day for Canadian residents; $49.27 season / $36.95 3-day for foreign non-residents, plus 5% GST). Nunavut residents pay $11.99 a season plus GST, Nunavut Agreement Beneficiaries are exempt, and a territorial licence is not valid inside National Parks.",
       "whoNeedsOne": [
         "Visitors who do not meet an exemption."
       ],
@@ -2627,15 +2627,15 @@
           "rows": [
             [
               "Nunavut Resident",
-              "No fee (licence still needed if 65+)",
-              "Not needed",
+              "$11.99 + 5% GST (no fee if over 65)",
+              "Not offered",
               "Under 16 exempt; Nunavut Agreement Beneficiaries exempt"
             ],
             [
               "Canadian Resident (other provinces/territories)",
               "$24.63 + 5% GST",
               "$18.47 + 5% GST",
-              "Under 16 exempt; Canadian residents 65+ need a licence at no fee"
+              "Under 16 exempt; Canadian residents over 65 need a licence at no fee"
             ],
             [
               "Non-Resident (foreign / international)",
@@ -2719,7 +2719,7 @@
             "checked": "2026-12-07"
           },
           {
-            "trip": "Canadian visitor aged 65+",
+            "trip": "Canadian visitor over 65",
             "permit": "Canadian Resident senior licence ($0 fee, but a licence must still be obtained and carried).",
             "authority": "Government of Nunavut",
             "source": "https://www.gov.nu.ca/en/environment-and-wildlife/sport-fishing-guide",
@@ -2748,11 +2748,11 @@
         },
         {
           "q": "Do Nunavut residents pay for a sport fishing licence?",
-          "a": "No. Nunavut residents (Canadian citizens or permanent residents who have lived continuously in Nunavut for at least 3 months immediately before fishing) pay no fee, and Nunavut Agreement Beneficiaries are exempt from needing a sport fishing licence."
+          "a": "Yes. Nunavut residents (Canadian citizens or permanent residents who have lived continuously in Nunavut for at least 3 months immediately before fishing) pay $11.99 plus 5% GST for a season licence. Residents over 65 pay no fee, and Nunavut Agreement Beneficiaries are exempt from needing a sport fishing licence."
         },
         {
           "q": "Do seniors need a fishing licence in Nunavut?",
-          "a": "Canadian residents aged 65 and older still require a sport fishing licence, though it is issued at no fee. Foreign visitors aged 65+ pay standard non-resident rates."
+          "a": "Nunavut and Canadian residents over 65 still need a sport fishing licence, but there is no fee. Foreign visitors over 65 pay standard non-resident rates."
         },
         {
           "q": "At what age do kids need a fishing licence in Nunavut?",
@@ -5109,7 +5109,7 @@
       "feeTables": [
         {
           "title": "Bahamas Flats Fishing Personal Licence fees (BSD, VAT-inclusive)",
-          "intro": "Verified verbatim from the Fisheries Resources (Jurisdiction and Conservation) (Flats Fishing) (Amendment) Regulations, 2023 (Third Schedule, effective July 1, 2023; 1 BSD = 1 USD).",
+          "intro": "From the Fisheries Resources (Jurisdiction and Conservation) (Flats Fishing) (Amendment) Regulations, 2023 (Third Schedule, effective July 1, 2023; 1 BSD = 1 USD). One government service page still lists older fees ($20 to $60 plus VAT), so confirm the price when you buy.",
           "checked": "2026-12-07",
           "columns": [
             "Licence tier",
@@ -5151,7 +5151,7 @@
           ],
           "sources": [
             {
-              "title": "Bahamas Flats Fishing (Amendment) Regulations 2023 (Official Gazette PDF)",
+              "title": "Bahamas Flats Fishing (Amendment) Regulations 2023 (Government PDF)",
               "url": "https://cdn.bahamas.gov.bs/tenant/tenantministryofattorneygenera/documents/All%20Documents/FisheriesResourcesJurisdictionandConservationFlatsFishingAmendmentRegulations2023-copysentforsignature-20240507125521.pdf"
             }
           ]
@@ -5173,12 +5173,12 @@
             ],
             [
               "Flats vessel & guide rule",
-              "Non-residents fishing the flats from a boat must use a Bahamian-registered boat and certified Bahamian flats guide",
-              "Individual Personal Flats Licence still required"
+              "A foreign-owned boat needs a Sport Fishing Permit and one certified guide for every two anglers; a one-person boat is exempt from the guide rule",
+              "Every angler 12+ still needs a flats licence. The tourism office says only Bahamian-registered boats may fish the flats, so check with Marine Resources before using your own"
             ],
             [
               "Flats catch-and-release",
-              "Bonefish, permit, and tarpon on the flats are strictly catch-and-release",
+              "Bonefish, permit, tarpon, snook, and cobia on the flats are strictly catch-and-release",
               "Applies to all anglers"
             ],
             [
@@ -5189,15 +5189,15 @@
           ],
           "sources": [
             {
-              "title": "Bahamas Flats Fishing (Amendment) Regulations 2023 (PDF)",
-              "url": "https://cdn.bahamas.gov.bs/tenant/tenantministryofattorneygenera/documents/All%20Documents/FisheriesResourcesJurisdictionandConservationFlatsFishingAmendmentRegulations2023-copysentforsignature-20240507125521.pdf"
+              "title": "Bahamas Flats Fishing Regulations 2017 (PDF)",
+              "url": "https://cdn.bahamas.gov.bs/tenant/tenanttgotb/documents/FlatFishingRegulations-20250527075826.pdf"
             }
           ]
         }
       ],
       "tripPlanning": {
         "title": "Which Bahamas fishing permit fits your trip?",
-        "intro": "Under the 2023 Third Schedule, a $50 weekly flats licence beats four $15 daily passes ($60), and a $100 monthly licence beats two weekly passes ($100) for stays longer than a week.",
+        "intro": "Under the 2023 Third Schedule, a $50 weekly flats licence beats four $15 daily passes ($60), and a $100 monthly licence costs the same as two weekly passes ($100), so it wins for stays longer than two weeks.",
         "rows": [
           {
             "trip": "1–3 days of bonefishing or permit wading/skiff fishing",
@@ -5217,15 +5217,15 @@
             "trip": "Private foreign boat crossing from Florida to Bimini",
             "permit": "Customs clearance + Foreign Vessel Sport Fishing Permit (plus individual Flats Licences if fishing the flats).",
             "authority": "Bahamas Customs / Marine Resources",
-            "source": "https://cdn.bahamas.gov.bs/tenant/tenantministryofattorneygenera/documents/All%20Documents/FisheriesResourcesJurisdictionandConservationFlatsFishingAmendmentRegulations2023-copysentforsignature-20240507125521.pdf",
+            "source": "https://www.bahamas.gov.bs/service/sport-fishing-permit",
             "checked": "2026-12-07"
           }
         ],
         "checklist": [
           "Buy a Personal Flats Fishing Licence for every visiting angler aged 12+ before fishing shallow flats.",
           "Clear Customs and Immigration at an official Port of Entry before deploying any fishing gear from a foreign vessel.",
-          "Use a certified Bahamian guide and Bahamian-registered skiff whenever boat-fishing the flats.",
-          "Release all bonefish, permit, and tarpon immediately.",
+          "Hire one certified Bahamian guide for every two anglers if you fish the flats from a foreign-owned boat.",
+          "Release all bonefish, permit, tarpon, snook, and cobia caught on the flats.",
           "Release all Nassau grouper during the December 1 – February 28/29 closed season."
         ]
       },
@@ -5240,7 +5240,7 @@
         },
         {
           "q": "Can visiting anglers fish the flats from their own tender or dinghy?",
-          "a": "Bahamas flats regulations require non-resident anglers fishing the flats from a vessel to fish with a certified Bahamian flats guide on a Bahamian-registered vessel."
+          "a": "The 2017 flats regulations require a Sport Fishing Permit for a foreign-owned boat, plus one certified Bahamian guide for every two anglers. A boat carrying one person is exempt from the guide rule. The Bahamas tourism office says only Bahamian-registered boats may fish the flats, so check with the Department of Marine Resources before using your own."
         },
         {
           "q": "When is Nassau grouper closed in The Bahamas?",
@@ -5248,7 +5248,7 @@
         },
         {
           "q": "Can you keep bonefish, permit, or tarpon in The Bahamas?",
-          "a": "No. Bonefish, permit, and tarpon on the flats are strictly catch-and-release species."
+          "a": "No. Bonefish, permit, tarpon, snook, and cobia caught on the flats are all catch-and-release."
         },
         {
           "q": "Are Bahamas flats licence prices in USD or BSD?",
@@ -5320,7 +5320,7 @@
         "url": "https://apps.coastalzonebelize.org/"
       },
       "buyUrl": "https://apps.coastalzonebelize.org/",
-      "summary": "Belize requires a Coastal Zone Management Authority and Institute (CZMAI) Sport Fishing Licence for shore, reef, coral flat, saltwater fly, and deep-sea sport fishing: BZ$20 for 1 day, BZ$50 for 1 week, or BZ$100 for 1 year (1-year passes must be bought in person at CZMAI with valid ID). Bonefish, tarpon, and permit are strictly catch-and-release nationwide.",
+      "summary": "Belize requires a Coastal Zone Management Authority and Institute (CZMAI) Sport Fishing Licence for shore, reef, coral flat, saltwater fly, and deep-sea sport fishing: BZ$20 for 1 day, BZ$50 for 1 week, or BZ$100 for 1 year (1-year licences are only for permanent residents of Belize, in person with proof of residency). Bonefish, tarpon, and permit are strictly catch-and-release nationwide.",
       "whoNeedsOne": [
         "Anglers participating in sport fishing under the CZMAI licence programme."
       ],
@@ -5418,7 +5418,7 @@
               "One (1) year",
               "BZ$100.00",
               "~US$50",
-              "In person at CZMAI office with valid photo ID (per CZMAI brochure)"
+              "Permanent residents of Belize only: in person at CZMAI with photo ID and proof of residency"
             ]
           ],
           "sources": [
@@ -5495,10 +5495,10 @@
             "checked": "2026-12-07"
           },
           {
-            "trip": "Seasonal resident / frequent visitor",
-            "permit": "Annual Sport Fishing Licence (BZ$100) — apply in person at CZMAI office with valid photo ID.",
+            "trip": "Permanent resident of Belize",
+            "permit": "Annual Sport Fishing Licence (BZ$100) — apply in person at CZMAI with photo ID and proof of permanent residency. Visitors buy day or week licences.",
             "authority": "CZMAI",
-            "source": "https://www.coastalzonebelize.org/wp-content/uploads/2019/09/Sport-fishing-Brochure.pdf",
+            "source": "https://www.coastalzonebelize.org/sports-fishing-program-unit/",
             "checked": "2026-12-07"
           }
         ],
@@ -5513,11 +5513,11 @@
       "faq": [
         {
           "q": "How much does a Belize fishing licence cost?",
-          "a": "CZMAI Sport Fishing Licences cost BZ$20 (about US$10) for 1 day, BZ$50 (about US$25) for 1 week, and BZ$100 (about US$50) for 1 year."
+          "a": "CZMAI Sport Fishing Licences cost BZ$20 (about US$10) for 1 day, BZ$50 (about US$25) for 1 week, and BZ$100 (about US$50) for 1 year. Only permanent residents of Belize can buy the 1-year licence."
         },
         {
           "q": "Can I buy a Belize fishing licence online?",
-          "a": "Yes. Daily (BZ$20) and weekly (BZ$50) licences are sold online at apps.coastalzonebelize.org. Annual (BZ$100) licences require applying in person at the CZMAI office with valid ID."
+          "a": "Yes. Daily (BZ$20) and weekly (BZ$50) licences are sold online at apps.coastalzonebelize.org. Annual (BZ$100) licences are only for permanent residents of Belize, who apply in person with photo ID and proof of residency."
         },
         {
           "q": "Do I need a Belize fishing licence for shore or catch-and-release fishing?",
@@ -8944,7 +8944,7 @@
         "url": "https://fishinginireland.info/faq/"
       },
       "buyUrl": "https://store.fishinginireland.info/",
-      "summary": "Inland Fisheries Ireland (IFI) requires a State Angling Licence only for salmon and sea trout (over 40 cm): €100 All-Districts Annual, €64 One-District Annual, €50 21-day, €36 1-day, or €10 Juvenile (under 18). No state licence is required for brown trout, coarse fish, pike, or sea fishing, though many inland fisheries require a separate local permit.",
+      "summary": "Inland Fisheries Ireland (IFI) requires a State Angling Licence only for salmon and sea trout of any size: €100 All-Districts Annual, €64 One-District Annual, €50 21-day, €36 1-day, or €10 Juvenile (under 18). No state licence is required for brown trout, coarse fish, pike, or sea fishing, though many inland fisheries require a separate local permit.",
       "whoNeedsOne": [
         "Anyone who fishes for salmon or sea trout needs a state licence."
       ],
@@ -9092,7 +9092,7 @@
           ],
           "rows": [
             [
-              "Atlantic salmon & sea trout (>40 cm)",
+              "Atlantic salmon & sea trout (any size)",
               "Yes (IFI State Licence)",
               "Usually yes (club, estate, or IFI fishery permit)",
               "Must carry logbook and gill tags; check annual river open/C&R status"
@@ -9158,7 +9158,7 @@
           }
         ],
         "checklist": [
-          "Buy an IFI State Licence before targeting salmon or sea trout (>40 cm).",
+          "Buy an IFI State Licence before targeting salmon or sea trout of any size.",
           "Book the separate local beat or club fishery permit in addition to the State Licence.",
           "Carry your salmon logbook and gill tags on the river and return the logbook at season end.",
           "Confirm whether your salmon river is open for harvest, catch-and-release only, or closed.",
@@ -9192,7 +9192,7 @@
         },
         {
           "q": "Do sea trout under 40 cm require an Irish State Licence?",
-          "a": "IFI guidance ties the State Salmon and Sea Trout licence requirement to salmon and sea trout (specifically over 40 cm for sea trout tagging/harvest rules); verify local district rules before targeting sea trout estuaries."
+          "a": "Yes. You need a State licence to fish for sea trout of any size. The 40 cm mark matters for tags and bag limits: sea trout over 40 cm fall under the salmon tagging rules."
         },
         {
           "q": "What comes with an Irish State Salmon Licence?",
@@ -11900,7 +11900,7 @@
         "url": "https://www.gov.scot/policies/salmon-and-recreational-fisheries/recreational-fishing/"
       },
       "buyUrl": null,
-      "summary": "Scotland does not require a national government rod fishing licence for recreational freshwater or sea angling. However, you must obtain a permit or written permission from the fishing-rights holder before fishing any inland river or loch, Sunday rod fishing for salmon is prohibited nationwide, and the Border Esk requires an England and Wales Environment Agency rod licence.",
+      "summary": "Scotland does not require a national government rod fishing licence for recreational freshwater or sea angling. However, you must obtain a permit or written permission from the fishing-rights holder before fishing any inland river or loch, Sunday rod fishing for salmon and sea trout is prohibited nationwide, and the Border Esk requires an England and Wales Environment Agency rod licence.",
       "whoNeedsOne": [
         "Freshwater anglers need the relevant fishery permit or written permission.",
         "Anglers in the Border Esk must also meet the England and Wales rod licence rules."
@@ -11962,7 +11962,7 @@
               "Scottish rivers & lochs (salmon, sea trout)",
               "No national licence",
               "Mandatory written permission or beat permit from fishing-rights owner",
-              "No rod fishing for salmon on Sundays; check river conservation grading"
+              "No rod fishing for salmon or sea trout on Sundays; check river conservation grading"
             ],
             [
               "Scottish freshwater (brown trout, coarse, pike, grayling)",
@@ -12015,8 +12015,8 @@
           ],
           "rows": [
             [
-              "Sunday salmon ban",
-              "Rod fishing for salmon is prohibited on Sundays across Scotland",
+              "Sunday salmon and sea trout ban",
+              "Rod fishing for salmon and sea trout is prohibited on Sundays across Scotland",
               "gov.scot / local DSFB"
             ],
             [
@@ -12084,7 +12084,7 @@
           "Confirm who owns the fishing rights (separate from land access rights in Scotland) before casting in freshwater.",
           "Buy and carry your written day ticket, club permit, or estate booking confirmation.",
           "Buy an England & Wales EA rod licence if any part of your itinerary includes the Border Esk.",
-          "Schedule salmon days Monday through Saturday (no Sunday salmon fishing).",
+          "Schedule salmon and sea trout days Monday through Saturday (no Sunday fishing for either).",
           "Check the river's current Scottish Government salmon conservation category for mandatory catch-and-release."
         ]
       },
@@ -12107,7 +12107,7 @@
         },
         {
           "q": "Can you fish for salmon on Sundays in Scotland?",
-          "a": "No. Rod fishing for Atlantic salmon is prohibited on Sundays across Scotland."
+          "a": "No. Rod fishing for salmon and sea trout is prohibited on Sundays across Scotland."
         },
         {
           "q": "Do you need a licence for sea fishing in Scotland?",
@@ -12119,7 +12119,7 @@
         },
         {
           "q": "How do Scotland's rules differ from England and Wales?",
-          "a": "In England and Wales, every freshwater angler aged 13+ must buy a national Environment Agency rod licence plus a local day ticket; in Scotland (outside the Border Esk), only the local fishing-rights permit is required."
+          "a": "In England and Wales, freshwater anglers aged 13+ need an Environment Agency rod licence (free for ages 13 to 16) plus permission from the fishery owner; in Scotland (outside the Border Esk), only the local fishing-rights permit is required."
         }
       ]
     },
@@ -33616,7 +33616,7 @@
             [
               "Sharks & Whale sharks",
               "Superorder Selachimorpha; Family Rhincodontidae",
-              "Prohibited nationwide; fines up to 5,000 MVR (unlicensed) / 400,000 MVR (other) + 4x market value"
+              "Prohibited nationwide; fine is 4x market value, capped at 5,000 MVR if you need no fishing licence or 400,000 MVR for others"
             ],
             [
               "Napoleon wrasse & Parrotfishes",
@@ -33705,7 +33705,7 @@
         },
         {
           "q": "What are the fines for catching protected species in the Maldives?",
-          "a": "Under Regulation R-75/2020, taking Schedule 2 protected species carries fines up to 5,000 MVR for unlicensed individuals and up to 400,000 MVR for licensed or other parties, plus four times the market value of the species."
+          "a": "Under Regulation R-75/2020, the fine for taking a Schedule 2 protected species is four times its market value, up to 5,000 MVR for people who do not need a fishing licence and up to 400,000 MVR for everyone else."
         },
         {
           "q": "Can recreational anglers troll near Maldives Fish Aggregating Devices (FADs)?",
@@ -34441,7 +34441,7 @@
         },
         {
           "q": "Where do I apply for Conservation Area permits in Nepal?",
-          "a": "National Trust for Nature Conservation (NTNC) operates the ePermit portal (epermit.ntnc.org.np) for Annapurna and Manaslu conservation areas; confirm fishing-specific endorsements with the conservation office before fishing."
+          "a": "National Trust for Nature Conservation (NTNC) operates the ePermit portal (epermit.ntnc.org.np) for Annapurna and Manaslu conservation areas; that portal covers entry only. NTNC says fishing permits come from the local Conservation Area Management Committee, so ask at your lodge."
         },
         {
           "q": "What fishing methods are illegal nationwide in Nepal?",
@@ -34452,8 +34452,8 @@
           "a": "Nepal's Himalayan foothills and Terai rivers hold golden mahseer, snow trout, and goonch catfish. Practice gentle catch-and-release on native migratory species."
         },
         {
-          "q": "Why are exact NPR fishing fees not listed in one table for Nepal?",
-          "a": "Because Nepal sets protected-area fishing fees by individual park or conservation area regulation rather than one nationwide fee schedule; confirm current fees directly with the relevant DNPWC or NTNC office."
+          "q": "How much is a Nepal Conservation Area fishing permit?",
+          "a": "Schedule 1 of the Conservation Area Management Rules sets the fishing fee at Rs 50 for Nepali citizens, Rs 200 for SAARC citizens, and Rs 500 for other foreigners, on top of the entry fee. Confirm the current amount with the local conservation office. For national parks, ask the park office."
         },
         {
           "q": "Do I need a guide to fish inside Nepal's national parks?",
@@ -34464,7 +34464,7 @@
       "feeTables": [
         {
           "title": "Nepal fishing permission framework by water type",
-          "intro": "Verified from Nepal's Conservation Area Management Rules, 2053 (1996) (FAOLEX official law copy) and NTNC ePermit portal. Fees vary by protected area and are not published as one national angler rate.",
+          "intro": "Verified from Nepal's Conservation Area Management Rules, 2053 (1996) (FAOLEX official law copy) and NTNC ePermit portal. Conservation Area fishing fees in Schedule 1 of those rules are Rs 50 for Nepali citizens, Rs 200 for SAARC citizens, and Rs 500 for other foreigners; confirm the current rate locally.",
           "checked": "2026-12-07",
           "columns": [
             "Water / protected area",
@@ -34543,8 +34543,8 @@
         "rows": [
           {
             "trip": "Conservation Area river (Annapurna / Manaslu)",
-            "permit": "Foreign visitor Admission Card plus separate Schedule-3 fishing permit through the Conservation Area office / NTNC.",
-            "authority": "NTNC / Conservation Area Office",
+            "permit": "Foreign visitor Admission Card plus separate Schedule-3 fishing permit from the local Conservation Area Management Committee (ask at your lodge).",
+            "authority": "NTNC / Conservation Area Management Committee",
             "source": "https://epermit.ntnc.org.np/",
             "checked": "2026-12-07"
           },
