@@ -230,6 +230,14 @@ MAX_1207_C5B = {
 }
 ANSWER_PAGES += [path for paths in MAX_1207_C5B.values() for path in paths]
 
+# MAX 2026-12-07 cycle 6: 16 licence guides (VA, ON, MZ, NZ F&G, OH, NY, LA, TX, SA, SI, ZW + released Parks Canada, Lake Taupo, Germany, Netherlands, Denmark), 10 species guides (marble trout, redtail catfish, largescale blackfish, goldlined seabream, whitespotted smooth-hound + released white perch, lake whitefish, landlocked salmon, Guadalupe bass, California halibut), and 5 US state hubs (GA, AL, AR, IL, KY).
+MAX_1207_C6 = {
+    'Fishing licences': ['/fishing-licenses/' + j + '/' for j in ('us-virginia', 'ca-ontario', 'mz', 'nz-fish-and-game', 'us-ohio', 'us-new-york', 'us-louisiana', 'us-texas', 'au-south-australia', 'si-slovenia', 'zw', 'ca-national-parks', 'nz-taupo', 'de-germany', 'nl-netherlands', 'dk-denmark')],
+    'Fish and local names': ['/species/' + f + '/' for f in ('marble-trout', 'redtail-catfish', 'largescale-blackfish', 'goldlined-seabream', 'whitespotted-smooth-hound', 'white-perch', 'lake-whitefish', 'landlocked-salmon', 'guadalupe-bass', 'california-flounder')],
+    'Waters and trip guides': ['/north-america/united-states/' + s + '/' for s in ('georgia', 'alabama', 'arkansas', 'illinois', 'kentucky')],
+}
+ANSWER_PAGES += [path for paths in MAX_1207_C6.values() for path in paths]
+
 
 
 def feeds(dist, pages, root, origin):
@@ -284,6 +292,8 @@ def feeds(dist, pages, root, origin):
     for topic, paths in MAX_1207_C5.items():
         topics[topic] += paths
     for topic, paths in MAX_1207_C5B.items():
+        topics[topic] += paths
+    for topic, paths in MAX_1207_C6.items():
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
     topics['Tide charts'] = ['/tides/'] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)

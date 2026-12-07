@@ -2989,7 +2989,7 @@
       ],
       "checked": "2026-11-26",
       "checkOfficial": "Listed fees are the official 2026 prices before 13% HST, in effect until December 31, 2026. Confirm zone limits and seasons before the trip.",
-      "contentModified": "2026-12-05",
+      "contentModified": "2026-12-07",
       "faq": [
         {
           "q": "How much is a fishing licence in Ontario?",
@@ -3028,7 +3028,7 @@
           "a": "Canadian residents could fish without a licence four times in 2026: February 14–16, May 9–10, June 20–21, and June 27–July 5. Conservation licence catch limits apply on those days, and each angler carries government-issued identification with name and date of birth."
         }
       ],
-      "description": "Ontario fishing licence fees for 2026: residents from $15.07 a year, visitors from $24.86 a day. Who needs one, senior and under-18 rules, Outdoors Card.",
+      "description": "2026 Ontario fishing licence fees: residents $15.07+ conservation / $25.88 sport, visitors $24.86/day, $54.38 8-day, $83.19/yr. Outdoors Card & ages.",
       "feeTables": [
         {
           "title": "Ontario fishing licence fees for 2026 by residency",
@@ -3098,7 +3098,55 @@
           ],
           "checked": "2026-12-05"
         }
-      ]
+      ],
+      "title": "Ontario Fishing License Cost: 2026 Fees & Card",
+      "tripPlanning": {
+        "title": "Which Ontario fishing licence fits your trip?",
+        "intro": "Ontario splits anglers into Ontario residents, other Canadian residents, and non-Canadian residents, and separates higher-limit Sport licences from lower-limit Conservation licences.",
+        "rows": [
+          {
+            "trip": "One-day non-Canadian visitor fishing trip",
+            "permit": "Non-Canadian 1-day Sport licence ($24.86 CAD; no Outdoors Card required for a 1-day licence).",
+            "authority": "Ontario MNRF",
+            "source": "https://www.ontario.ca/page/fishing-licence-fees-non-canadian-residents",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Week-long non-Canadian visitor trip (up to 8 days)",
+            "permit": "Outdoors Card plus 8-day Sport ($54.38 CAD) or 8-day Conservation ($31.52 CAD) licence.",
+            "authority": "Ontario MNRF",
+            "source": "https://www.ontario.ca/page/fishing-licence-fees-non-canadian-residents",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Full-season foreign visitor or multiple trips in one year",
+            "permit": "Outdoors Card plus annual Sport ($83.19 CAD) or Conservation ($52.71 CAD) licence.",
+            "authority": "Ontario MNRF",
+            "source": "https://www.ontario.ca/page/fishing-licence-fees-non-canadian-residents",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Canadian residents under 18 or aged 65+",
+            "permit": "Licence-free across Ontario with valid proof of age and Canadian residency; must follow Conservation catch limits unless holding a Sport licence.",
+            "authority": "Ontario MNRF",
+            "source": "https://www.ontario.ca/page/fishing-licence-fees-canadian-residents",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Canadian residents aged 18–64",
+            "permit": "Outdoors Card plus 1-year or 3-year Sport or Conservation licence via Hunt and Fish Ontario.",
+            "authority": "Ontario MNRF",
+            "source": "https://www.ontario.ca/page/fishing-licence-fees-canadian-residents",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Confirm whether you need a 3-year Ontario Outdoors Card in addition to your fishing licence (1-day foreign licences do not require an Outdoors Card).",
+          "Pick Sport versus Conservation catch limits before purchasing—Conservation limits are lower.",
+          "Verify your Fisheries Management Zone (FMZ) seasons, sanctuaries, and slot limits on ontario.ca.",
+          "Carry valid proof of age and residency if fishing licence-free as a Canadian resident under 18 or aged 65+."
+        ]
+      }
     },
     {
       "id": "ca-prince-edward-island",
@@ -4295,7 +4343,7 @@
         "url": "https://parks.canada.ca/pn-np/ab/jasper/activ/experience/ete-summer/peche-fishing"
       },
       "buyUrl": null,
-      "summary": "Anglers need a Parks Canada fishing permit where national park fishing is allowed. A provincial or territorial licence does not replace it, and permit coverage varies by park.",
+      "summary": "Provincial fishing licences are not valid inside Canadian national parks. To fish Banff, Jasper, Yoho, or Kootenay national parks, anglers aged 16 and older need a Parks Canada National Park Fishing Permit—CAD $15.00 daily or CAD $51.25 annually—in addition to a valid park admission pass. Strict federal rules ban felt-soled wading boots, natural bait, chemical attractants, and lead tackle under 50 grams.",
       "whoNeedsOne": [
         "Anglers aged 16 and older in parks where fishing is permitted."
       ],
@@ -4358,9 +4406,173 @@
           "url": "https://parks.canada.ca/pn-np/ab/banff/visit/tarifs-fees"
         }
       ],
-      "checked": "2026-11-30",
+      "checked": "2026-12-07",
       "checkOfficial": "Banff lists the quoted prices for the four named mountain parks. Jasper lists additional park coverage; confirm acceptance with the destination park. Free park admission does not establish a fishing-permit exemption.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-12-07",
+      "title": "Parks Canada Fishing Permit: Banff & Jasper Fees",
+      "description": "2026 Parks Canada fishing permit fees: CAD $15.00/day or $51.25/yr for Banff, Jasper, Yoho & Kootenay. Youth <16 rule, lead ban & no felt-soled boots.",
+      "feeTables": [
+        {
+          "title": "Parks Canada fishing permit fees (Banff, Jasper, Yoho & Kootenay)",
+          "intro": "Published on Parks Canada's Banff National Park fees page (prices in Canadian dollars). A valid national park admission pass (Day Pass or Discovery Pass) is also required to enter the parks.",
+          "columns": [
+            "Permit option",
+            "Fee (CAD)",
+            "Coverage",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Daily National Park Fishing Permit",
+              "$15.00",
+              "Banff, Jasper, Yoho, and Kootenay national parks",
+              "Valid for one day; keep permit in immediate possession while angling."
+            ],
+            [
+              "Annual National Park Fishing Permit",
+              "$51.25",
+              "Banff, Jasper, Yoho, and Kootenay national parks",
+              "Covers full season; provincial Alberta/BC licences are NOT valid inside park boundaries."
+            ],
+            [
+              "Youth under age 16 (accompanied)",
+              "Free (no separate permit)",
+              "When accompanied by an adult holding a valid Parks Canada fishing permit",
+              "Youth catch counts toward the accompanying permit holder's daily limit."
+            ]
+          ],
+          "note": "Check Parks Canada water activity zones before visiting Banff: lakes and rivers are grouped into three zones with specific closures and AIS decontamination rules.",
+          "sources": [
+            {
+              "title": "Parks Canada — Banff National Park fees",
+              "url": "https://parks.canada.ca/pn-np/ab/banff/visit/tarifs-fees"
+            },
+            {
+              "title": "Parks Canada — Banff National Park fishing regulations",
+              "url": "https://parks.canada.ca/pn-np/ab/banff/activ/peche-fishing"
+            }
+          ],
+          "checked": "2026-12-07"
+        },
+        {
+          "title": "Mandatory Parks Canada gear & bait restrictions (Canada National Parks Act)",
+          "intro": "Parks Canada enforces strict aquatic invasive species (AIS) and wildlife protection rules within 100 metres of park waters.",
+          "columns": [
+            "Restricted item or practice",
+            "Rule in national park waters",
+            "Reason cited by Parks Canada"
+          ],
+          "rows": [
+            [
+              "Felt-soled wading boots",
+              "Prohibited in any water body",
+              "Porous felt traps whirling disease spores and invasive organisms."
+            ],
+            [
+              "Natural bait & chemical attractants",
+              "Unlawful to fish with or possess within 100 m of park waters",
+              "Prevents invasive species introductions and deep hooking."
+            ],
+            [
+              "Lead tackle under 50 grams",
+              "Unlawful to use or possess within 100 m (sinkers, jigs, lures, flies)",
+              "Protects loons and waterbirds from lead poisoning."
+            ],
+            [
+              "Live or dead fish (or parts) as bait",
+              "Strictly prohibited within 100 m of park waters",
+              "Prevents aquatic disease and non-native species transfer."
+            ],
+            [
+              "Hooks & lines",
+              "Max 1 line at a time; max 1 artificial fly per line; max 2 treble hooks per lure",
+              "General Canada National Parks Act angling rules."
+            ]
+          ],
+          "note": "Additional park-specific catch-and-release or seasonal closures apply on individual streams and lakes—download the current Parks Canada fishing regulations brochure before fishing.",
+          "sources": [
+            {
+              "title": "Parks Canada — Banff National Park fishing regulations",
+              "url": "https://parks.canada.ca/pn-np/ab/banff/activ/peche-fishing"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Planning a Canada national park fishing trip",
+        "intro": "Confirm both your park admission pass and your Parks Canada fishing permit, and audit your tackle box before stepping within 100 metres of park water.",
+        "rows": [
+          {
+            "trip": "Banff, Jasper, Yoho, or Kootenay day trip",
+            "permit": "Parks Canada Daily Fishing Permit ($15.00 CAD) + Park Day Pass or Discovery Pass.",
+            "authority": "Parks Canada",
+            "source": "https://parks.canada.ca/pn-np/ab/banff/visit/tarifs-fees",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Multi-day Rocky Mountain national park road trip (4+ days)",
+            "permit": "Parks Canada Annual Fishing Permit ($51.25 CAD) breaks even on day 4 vs four $15 daily permits.",
+            "authority": "Parks Canada",
+            "source": "https://parks.canada.ca/pn-np/ab/banff/visit/tarifs-fees",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Fishing with kids under 16",
+            "permit": "Youth under 16 fish free when accompanied by a permit-holding adult (their fish count toward the adult's bag limit).",
+            "authority": "Parks Canada",
+            "source": "https://parks.canada.ca/pn-np/ab/banff/activ/peche-fishing",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Stepping outside park boundaries into Alberta or British Columbia",
+            "permit": "Separate provincial licence required (Parks Canada permits are not valid outside national parks).",
+            "authority": "Alberta / BC provincial agencies",
+            "source": "https://parks.canada.ca/pn-np/ab/banff/activ/peche-fishing",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Buy BOTH a Parks Canada National Park Fishing Permit ($15 daily / $51.25 annual) AND a valid park admission pass.",
+          "Leave felt-soled wading boots at home—felt soles are prohibited in all park waters.",
+          "Remove all natural bait, chemical attractants, and lead tackle under 50 grams before coming within 100 m of park water.",
+          "Rig a single line with a single artificial fly (or single lure with at most two treble hooks) and check Banff water activity zones."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Parks Canada fishing permit for Banff and Jasper?",
+          "a": "Parks Canada charges CAD $15.00 for a daily fishing permit and CAD $51.25 for an annual fishing permit valid across Banff, Jasper, Yoho, and Kootenay national parks."
+        },
+        {
+          "q": "Is an Alberta or British Columbia fishing licence valid in Banff or Jasper National Park?",
+          "a": "No. Provincial fishing licences are not valid inside Canadian national parks, and a Parks Canada fishing permit is not valid outside park boundaries."
+        },
+        {
+          "q": "Do I also need a national park entry pass to fish in Banff or Jasper?",
+          "a": "Yes. You must hold a valid Parks Canada national park admission pass (Day Pass or Discovery Pass) in addition to your national park fishing permit."
+        },
+        {
+          "q": "Do children under 16 need a Parks Canada fishing permit?",
+          "a": "No. Youth under 16 can fish without a permit when accompanied by an adult holding a valid Parks Canada fishing permit, though any fish they keep count toward the adult's daily limit."
+        },
+        {
+          "q": "Are felt-soled wading boots allowed in Banff or Jasper?",
+          "a": "No. Parks Canada strictly prohibits felt-soled wading boots in all park water bodies to prevent the spread of whirling disease spores and invasive species."
+        },
+        {
+          "q": "Can I use lead split shot, jigs, or worms in Canadian national parks?",
+          "a": "No. Within 100 metres of park waters it is unlawful to use or possess natural bait, live or dead fish, chemical attractants, or any lead tackle (sinkers, jigs, lures, or weighted flies) under 50 grams."
+        },
+        {
+          "q": "Can I fish a two-fly dry-dropper rig in Banff National Park?",
+          "a": "No. Under Parks Canada general fishing regulations, you may fish only one line at a time and may not fish a line with more than one artificial fly."
+        },
+        {
+          "q": "When does the Parks Canada annual fishing permit save money?",
+          "a": "At CAD $51.25 annually versus CAD $15.00 per day, the annual permit costs less than four daily permits—making it cheaper for any trip of four or more fishing days."
+        }
+      ]
     },
     {
       "id": "mx-national",
@@ -7742,7 +7954,7 @@
         "url": "https://www.borger.dk/kultur-og-fritid/ud-i-naturen/fisketegn"
       },
       "buyUrl": "https://fisketegn.dk/en/buy-angling-license",
-      "summary": "Anglers aged 18 up to the applicable state-pension age normally need the national angling licence. Some freshwater sites also charge for access, so check the water permit separately.",
+      "summary": "Anglers aged 18 up to the Danish state pension age (folkepensionsalderen) need a national Danish angling licence (lystfiskertegn) to fish coastal and public waters in Denmark. Official Fisketegn.dk prices are DKK 46 for 1 day, DKK 150 for 1 week, and DKK 214 for 12 months. Youth under 18 and anglers at or above state pension age are exempt, though private and club freshwater streams or lakes often require a separate local day ticket.",
       "whoNeedsOne": [
         "Rod anglers aged 18 until the applicable state-pension age."
       ],
@@ -7805,9 +8017,141 @@
           "url": "https://um.dk/media/ubzi0l3b/gfd-rev-december-2025.pdf"
         }
       ],
-      "checked": "2026-11-29",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm pension-age eligibility, any private-lake exemption, local access fees and guide coverage.",
-      "contentModified": "2026-11-15"
+      "contentModified": "2026-12-07",
+      "title": "Denmark Fishing License: 2026 Fisketegn Cost & Ages",
+      "description": "2026 Denmark angling licence (Fisketegn) prices: DKK 46/day, DKK 150/week, DKK 214/year. Required ages 18 to state pension age; under 18 & pensioners free.",
+      "feeTables": [
+        {
+          "title": "Denmark national angling licence (Lystfiskertegn) fees (2026)",
+          "intro": "Published live on Fisketegn.dk and Borger.dk (prices in Danish kroner, DKK). Applies equally to Danish residents and foreign visitors.",
+          "columns": [
+            "Licence option",
+            "Price (DKK)",
+            "Validity",
+            "Who needs it"
+          ],
+          "rows": [
+            [
+              "National Day Licence (Dagkort)",
+              "DKK 46",
+              "1 day (24 hours)",
+              "Anglers aged 18 up to state pension age"
+            ],
+            [
+              "National Week Licence (Ugekort)",
+              "DKK 150",
+              "1 week (7 days)",
+              "Anglers aged 18 up to state pension age"
+            ],
+            [
+              "National Annual Licence (Årskort)",
+              "DKK 214",
+              "12 months from chosen start date",
+              "Anglers aged 18 up to state pension age"
+            ],
+            [
+              "Youth under 18",
+              "Free (exempt)",
+              "Always exempt",
+              "Under 18 years old"
+            ],
+            [
+              "State pension age (Folkepensionsalderen)",
+              "Free (exempt)",
+              "Exempt upon reaching Danish public pension age",
+              "Check birth-year pension age on Borger.dk (currently 67 for recent cohorts)"
+            ]
+          ],
+          "note": "Passive gear (nets, traps, eel pots) requires a separate Fritidsfiskertegn (recreational passive-gear licence), not the rod-and-line Lystfiskertegn. Many Danish rivers and lakes also require a separate local landowner or club permit (dagkort).",
+          "sources": [
+            {
+              "title": "Fisketegn.dk — Buy Danish angling license",
+              "url": "https://fisketegn.dk/en/buy-angling-license"
+            },
+            {
+              "title": "Borger.dk — Fisketegn (official citizen guide)",
+              "url": "https://www.borger.dk/kultur-og-fritid/ud-i-naturen/fisketegn"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Picking the right Denmark fishing licence",
+        "intro": "Compare day, week, and annual Fisketegn rates—and check whether your freshwater river needs a local day ticket.",
+        "rows": [
+          {
+            "trip": "Coastal sea trout fishing (1–3 days)",
+            "permit": "National Day Licences (DKK 46 each; 3 days = DKK 138, cheaper than the DKK 150 weekly ticket). No separate shore access ticket needed on public coast.",
+            "authority": "Fisketegn.dk",
+            "source": "https://fisketegn.dk/en/buy-angling-license",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "4 to 7 days of Danish coastal angling",
+            "permit": "National Week Licence (DKK 150) beats four daily tickets (DKK 184).",
+            "authority": "Fisketegn.dk",
+            "source": "https://fisketegn.dk/en/buy-angling-license",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Two weeks or multiple trips in 12 months",
+            "permit": "National Annual Licence (DKK 214) beats two weekly licences (DKK 300).",
+            "authority": "Fisketegn.dk",
+            "source": "https://fisketegn.dk/en/buy-angling-license",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Freshwater salmon or trout rivers (e.g., Skjern Å, Gudenå)",
+            "permit": "National Fisketegn PLUS a local river association day/week ticket from the water-rights holder.",
+            "authority": "Fisketegn.dk + local angling association",
+            "source": "https://www.borger.dk/kultur-og-fritid/ud-i-naturen/fisketegn",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Buy your Danish Fisketegn (DKK 46 day / DKK 150 week / DKK 214 year) online at fisketegn.dk if aged 18 up to state pension age.",
+          "Verify whether your birth year has reached Danish state pension age (folkepensionsalderen) on Borger.dk before assuming senior exemption.",
+          "Buy an additional local landowner or club day ticket (dagkort) before fishing private Danish rivers or lakes.",
+          "Check seasonal river-mouth protection zones and minimum size limits before wading coastal fjords."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much does a Denmark fishing licence (Fisketegn) cost?",
+          "a": "Official Fisketegn.dk rates for rod-and-line angling (lystfiskertegn) are DKK 46 for 1 day, DKK 150 for 1 week, and DKK 214 for 12 months."
+        },
+        {
+          "q": "What ages need a fishing licence in Denmark?",
+          "a": "Anglers aged 18 up to the Danish state pension age (folkepensionsalderen, currently 67 depending on birth year) must hold a valid Fisketegn. Youth under 18 and state pensioners are exempt."
+        },
+        {
+          "q": "Do foreign tourists pay the same Fisketegn price in Denmark?",
+          "a": "Yes. Foreign visitors pay the exact same DKK 46 / DKK 150 / DKK 214 rates as Danish residents and can buy online in English at fisketegn.dk without a Danish MitID."
+        },
+        {
+          "q": "Does the Danish Fisketegn cover coastal sea trout fishing?",
+          "a": "Yes. The national Fisketegn covers rod-and-line fishing along Denmark's public coastline and fjords without an extra landowner ticket (respect seasonal river-mouth protection zones)."
+        },
+        {
+          "q": "Do I need an extra permit for Danish rivers and lakes?",
+          "a": "Often yes. While the national Fisketegn is required by law, fishing rights on most freshwater rivers and lakes belong to local landowners or angling clubs that sell separate local day or week permits."
+        },
+        {
+          "q": "Does the annual Denmark fishing licence expire on December 31?",
+          "a": "No. The DKK 214 annual angling licence runs for 12 months from the chosen start date."
+        },
+        {
+          "q": "Are seniors over 65 automatically exempt in Denmark?",
+          "a": "Not automatically at 65. Denmark ties the senior exemption to the official Danish state pension age (folkepensionsalderen, which is 67+ depending on birth year); verify your exact threshold on Borger.dk."
+        },
+        {
+          "q": "Can I use nets or traps with a standard Danish angling licence?",
+          "a": "No. The standard Lystfiskertegn covers rod-and-line angling only; passive gear such as nets and traps requires a separate Fritidsfiskertegn."
+        }
+      ]
     },
     {
       "id": "ee-estonia",
@@ -8562,7 +8906,7 @@
         "url": "https://service.berlin.de/dienstleistung/324355/"
       },
       "buyUrl": null,
-      "summary": "Choose the state before you arrange your fishing documents. In Berlin, you need both a fishing licence and a water permit; a tourist licence does not provide access to every water.",
+      "summary": "Germany regulates fishing by federal state (Bundesland), and nearly everywhere you need TWO documents: a state fishing licence (Fischereischein) plus a local water permit (Erlaubnisschein or Angelkarte) from the club or water-rights holder. Residents normally pass a state angling exam (Fischerprüfung), while several states—including Bavaria (Munich tourist annual licence valid 3 months within 12 months)—offer tourist options for non-residents.",
       "whoNeedsOne": [
         "Berlin anglers need a Fischereischein and an Angelkarte.",
         "In Bavaria, foreign visitors can apply for a tourist licence under the visitor rules."
@@ -8611,9 +8955,128 @@
           "url": "https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99042018006000/herausgeber/SH-279004305/region/010000000000"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm your state's visitor qualifications, fee, coastal rules, age exemptions and guide coverage. These examples are not countrywide licence terms.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-12-07",
+      "title": "Germany Fishing License: Tourist & State Rules",
+      "description": "Germany fishing licence rules (Fischereischein): state-by-state two-document system, Bavaria/Munich tourist 3-month licence, lifetime €35 + levy & Angelkarte.",
+      "feeTables": [
+        {
+          "title": "Germany two-document system & verified Bavaria (Munich) fee structure",
+          "intro": "Germany has no single national fishing licence. Check the exact federal state before travelling. Verified Munich/Bavaria figures below come directly from the City of Munich Waffenbehörde portal (stadt.muenchen.de).",
+          "columns": [
+            "Document / category",
+            "Who it covers",
+            "Verified official rule / fee",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Bavaria Tourist Annual Licence (Jahresfischereischein für Touristen)",
+              "Non-residents temporarily staying in Germany without German residence",
+              "Valid for 3 months within a 12-month period; requires credible proof of home-country angling authorisation (with certified translation if needed).",
+              "City of Munich (stadt.muenchen.de)"
+            ],
+            [
+              "Bavaria Resident Lifetime Licence (Fischereischein auf Lebenszeit)",
+              "Residents who pass the Bavarian state fishing exam (Fischerprüfung)",
+              "€35 licence fee plus fishing levy (Fischereiabgabe): €40 for 5 years, or age-scaled lifetime levy (€352 ages 14–16 down to €32 ages 63–67).",
+              "City of Munich (stadt.muenchen.de)"
+            ],
+            [
+              "Local water permit (Erlaubnisschein / Angelkarte)",
+              "Every angler (resident or tourist)",
+              "Sold separately by the fishing club, municipality, or water-rights holder for each river, lake, or coastal stretch.",
+              "State fishery authorities"
+            ],
+            [
+              "State-specific holiday licences (e.g., Schleswig-Holstein / northern states)",
+              "Tourists without a German Fischereischein",
+              "Several northern and eastern states issue temporary holiday licences (Urlauberfischereischein) valid for limited days; verify fees on the state portal before arrival.",
+              "Verwaltung Bund / state portals"
+            ]
+          ],
+          "note": "Never fish a German lake or river with only a Fischereischein—you must also hold the water-specific Angelkarte / Erlaubnisschein and obey state minimum sizes, closed seasons, and handling laws.",
+          "sources": [
+            {
+              "title": "City of Munich — Apply for a fishing licence (Bavaria)",
+              "url": "https://stadt.muenchen.de/service/en-GB/info/waffenbehorde/10423699/"
+            },
+            {
+              "title": "Federal Portal (Verwaltung Bund) — Schleswig-Holstein fishery service",
+              "url": "https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99042018006000/herausgeber/SH-279004305/region/010000000000"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "How to arrange legal fishing papers in Germany",
+        "intro": "Identify the German federal state (Bundesland) first—rules for tourists differ sharply between Bavaria, Berlin, and coastal northern states.",
+        "rows": [
+          {
+            "trip": "International tourist fishing in Bavaria (e.g., Munich / alpine lakes)",
+            "permit": "Apply in person at the local municipality (e.g., Munich Waffenbehörde) for a Tourist Annual Licence with proof of home-country angling qualification, then buy a local Angelkarte.",
+            "authority": "Bavarian municipality + local fishing club",
+            "source": "https://stadt.muenchen.de/service/en-GB/info/waffenbehorde/10423699/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "German resident living in Bavaria",
+            "permit": "Pass the state Fischerprüfung, pay €35 for the lifetime Fischereischein + €40 (5-year) or age-scaled lifetime fishing levy, then buy water permits.",
+            "authority": "Bavarian municipality / Landesfischereiverband Bayern",
+            "source": "https://stadt.muenchen.de/service/en-GB/info/waffenbehorde/10423699/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Visiting northern coastal states (e.g., Schleswig-Holstein)",
+            "permit": "Check state Urlauberfischereischein (holiday licence) eligibility and pay the state fishing levy plus any local water permit.",
+            "authority": "State fisheries office",
+            "source": "https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99042018006000/herausgeber/SH-279004305/region/010000000000",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Check the exact German federal state (Bundesland) rules before travelling—licensing is not national.",
+          "For Bavaria tourist licences, bring passport ID and credible proof of home-country angling authorisation (certified translation if required).",
+          "Purchase a separate local water permit (Angelkarte / Erlaubnisschein) for every specific lake or river before casting.",
+          "Confirm state minimum sizes, closed seasons, and landing-net / handling rules on the local permit."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Is there one national fishing licence for all of Germany?",
+          "a": "No. Each of Germany's 16 federal states (Bundesländer) sets its own fishing licence (Fischereischein) rules and tourist permit options."
+        },
+        {
+          "q": "What two documents do you need to fish legally in Germany?",
+          "a": "Almost everywhere in Germany you need (1) a state fishing licence (Fischereischein or state tourist equivalent) AND (2) a water-specific fishing permit (Angelkarte / Erlaubnisschein) from the club or owner managing that water."
+        },
+        {
+          "q": "Can foreign tourists fish in Bavaria without taking the German exam?",
+          "a": "Yes. Non-residents staying temporarily in Germany without a German residence can apply at a Bavarian municipality (such as Munich) for a Tourist Annual Fishing Licence valid for 3 months within 12 months by showing credible proof of home-country angling authorisation."
+        },
+        {
+          "q": "How much is a Bavarian resident lifetime fishing licence in Munich?",
+          "a": "Munich charges €35 for the lifetime Fischereischein itself, plus the Bavarian fishing levy (Fischereiabgabe): either €40 for 5 years or a one-time age-scaled lifetime payment ranging from €352 (ages 14–16) down to €32 (ages 63–67)."
+        },
+        {
+          "q": "Do I need a certified translation for a Bavarian tourist fishing licence?",
+          "a": "The City of Munich states that tourists must present credible proof of authorisation to fish in their country of origin, with an officially certified translation if necessary."
+        },
+        {
+          "q": "Can I fish without a local Angelkarte if I hold a Fischereischein?",
+          "a": "No. The state Fischereischein proves you are legally permitted to hold an angling licence, while the separate Angelkarte / Erlaubnisschein grants permission to fish a specific lake, river stretch, or canal."
+        },
+        {
+          "q": "Are fishing exams from other German states accepted in Bavaria?",
+          "a": "The City of Munich notes that fishing examinations from other German federal states are recognized in Bavaria under specific statutory conditions."
+        },
+        {
+          "q": "Where do I buy the local Angelkarte water permit?",
+          "a": "Buy local Angelkarten from the managing angling club (Angelverein), local tackle shops, tourist offices, or municipal permit desks for the exact water you plan to fish."
+        }
+      ]
     },
     {
       "id": "gr-greece",
@@ -9736,7 +10199,7 @@
         "url": "https://www.government.nl/themes/economy/fisheries/applying-for-a-vispas-fishing-permit"
       },
       "buyUrl": "https://www.vispas.nl/",
-      "summary": "Most inland fishing requires a VISpas or another valid written permission. Club membership normally includes the VISpas, but it covers only the waters listed for that pass.",
+      "summary": "In the Netherlands, most inland freshwater canals, rivers, and lakes require a 1-year VISpas (or Kleine VISpas / JeugdVISpas) issued through an angling club affiliated with Sportvisserij Nederland. Recreational rod fishing in Dutch coastal waters, the sea area, and the Visserijzone requires NO VISpas—but from 2026 under EU rules, marine anglers aged 14 and older MUST register in the EU RecFishing app and log catches of European seabass, bluefin tuna, and European eel within 24 hours.",
       "whoNeedsOne": [
         "Anglers in most inland waters need the applicable fishing permission."
       ],
@@ -9781,9 +10244,167 @@
           "url": "https://english.rvo.nl/topics/recreational-fishing-salt-waters"
         }
       ],
-      "checked": "2026-11-21",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm current club fees, youth conditions, night or extra-rod permissions, and charter requirements.",
-      "contentModified": "2026-11-15"
+      "contentModified": "2026-12-07",
+      "title": "Netherlands Fishing License: VISpas & 2026 Sea App",
+      "description": "Netherlands fishing licence rules (Government.nl & RVO): inland waters need a 1-year VISpas; sea angling needs no VISpas but 2026 EU RecFishing app (age 14+).",
+      "feeTables": [
+        {
+          "title": "Netherlands inland VISpas vs 2026 coastal & sea fishing rules",
+          "intro": "Official requirements verified directly on Government.nl and the Netherlands Enterprise Agency (RVO, checked 17 August 2026).",
+          "columns": [
+            "Water & permit type",
+            "Who needs it",
+            "Validity / registration",
+            "Official source"
+          ],
+          "rows": [
+            [
+              "VISpas (regular inland permit)",
+              "Most anglers fishing Dutch inland canals, rivers, and lakes",
+              "Valid 1 year; automatically included when joining a Sportvisserij Nederland-affiliated angling club (hengelsportvereniging).",
+              "Government.nl"
+            ],
+            [
+              "Kleine VISpas (small permit)",
+              "Anglers fishing a limited set of public inland waters with 1 rod and restricted bait",
+              "Valid 1 year; narrower water access than full VISpas.",
+              "Government.nl"
+            ],
+            [
+              "JeugdVISpas (youth permit)",
+              "Youth anglers fishing inland waters",
+              "Valid 1 year via an affiliated angling association.",
+              "Government.nl"
+            ],
+            [
+              "Coastal waters, sea area & Visserijzone (rod angling)",
+              "Recreational sea anglers from beach, pier, or boat",
+              "NO VISpas needed, BUT anglers aged 14+ MUST register in the free EU RecFishing app (2026 rule) and show registration on request.",
+              "Netherlands Enterprise Agency (RVO)"
+            ]
+          ],
+          "note": "Check exact eligible inland waters before casting using the VISplanner / VISpas check—club membership covers only waters included in the national and club lists. Selling recreationally caught fish is prohibited.",
+          "sources": [
+            {
+              "title": "Government.nl — Applying for a VISpas fishing permit",
+              "url": "https://www.government.nl/themes/economy/fisheries/applying-for-a-vispas-fishing-permit"
+            },
+            {
+              "title": "Netherlands Enterprise Agency (RVO) — Recreational fishing in salt waters",
+              "url": "https://english.rvo.nl/topics/recreational-fishing-salt-waters"
+            }
+          ],
+          "checked": "2026-12-07"
+        },
+        {
+          "title": "Mandatory 2026 Dutch saltwater catch reporting (EU RecFishing app)",
+          "intro": "Under 2026 European rules published on RVO.nl, every recreational marine angler aged 14+ in Dutch coastal waters, the sea area, or the Visserijzone must register in the EU RecFishing app—even if already a club member.",
+          "columns": [
+            "Species (EU code)",
+            "Mandatory reporting in RecFishing app?",
+            "Deadline to log catch"
+          ],
+          "rows": [
+            [
+              "European seabass (BSS)",
+              "Mandatory from 2026",
+              "Same session or within 24 hours if offline"
+            ],
+            [
+              "Atlantic bluefin tuna (BFT)",
+              "Mandatory from 2026",
+              "Same session or within 24 hours if offline"
+            ],
+            [
+              "European eel (ELE)",
+              "Mandatory from 2026",
+              "Same session or within 24 hours if offline"
+            ],
+            [
+              "Other marine species",
+              "Optional catch entry (personal app registration still mandatory at age 14+)",
+              "Optional"
+            ]
+          ],
+          "note": "The EU RecFishing app is free on iOS and Android. Enforcement supervisors can ask to inspect your active app registration on your phone while you are fishing.",
+          "sources": [
+            {
+              "title": "Netherlands Enterprise Agency (RVO) — Recreational fishing in salt waters (checked 17 Aug 2026)",
+              "url": "https://english.rvo.nl/topics/recreational-fishing-salt-waters"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "What do you need to fish legally in the Netherlands?",
+        "intro": "Separate inland freshwater trips (VISpas) from North Sea coastal trips (no VISpas, mandatory 2026 RecFishing app).",
+        "rows": [
+          {
+            "trip": "Pike, zander, or perch in Dutch canals, rivers, or lakes",
+            "permit": "Full VISpas (1-year club membership via Sportvisserij Nederland / vispas.nl) + check eligible waters before fishing.",
+            "authority": "Sportvisserij Nederland / Government.nl",
+            "source": "https://www.government.nl/themes/economy/fisheries/applying-for-a-vispas-fishing-permit",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "North Sea beach, pier, or boat angling (age 14+)",
+            "permit": "No VISpas required, but register free in the EU RecFishing app before fishing and log any seabass, bluefin tuna, or eel within 24 hours.",
+            "authority": "Netherlands Enterprise Agency (RVO)",
+            "source": "https://english.rvo.nl/topics/recreational-fishing-salt-waters",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Light-tackle limited inland fishing or youth trips",
+            "permit": "Kleine VISpas (limited waters/bait) or JeugdVISpas for youth anglers.",
+            "authority": "Government.nl",
+            "source": "https://www.government.nl/themes/economy/fisheries/applying-for-a-vispas-fishing-permit",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Join a Sportvisserij Nederland-affiliated club to obtain your 1-year VISpas before fishing Dutch inland canals, rivers, or lakes.",
+          "Verify that your exact inland bank or canal appears on your VISpas / VISplanner water list.",
+          "For Dutch coastal or North Sea angling (age 14+), install and register in the free EU RecFishing app before fishing.",
+          "Log any European seabass (BSS), bluefin tuna (BFT), or European eel (ELE) catches in the RecFishing app within 24 hours."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do you need a VISpas to fish in the Netherlands?",
+          "a": "Yes for almost all inland freshwater canals, rivers, and lakes. Joining an angling association (hengelsportvereniging) affiliated with Sportvisserij Nederland automatically provides a 1-year VISpas."
+        },
+        {
+          "q": "Do you need a VISpas for sea or beach fishing in the Netherlands?",
+          "a": "No. A VISpas is for inland waters only and is not required for recreational rod fishing in Dutch coastal waters, the sea area, or the Visserijzone."
+        },
+        {
+          "q": "What is the new 2026 EU RecFishing app rule in the Netherlands?",
+          "a": "According to RVO.nl, from 2026 anyone aged 14 or older fishing recreationally in Dutch coastal waters, the sea area, or the Visserijzone must register in the free EU RecFishing app—even if they already belong to an angling club."
+        },
+        {
+          "q": "Which saltwater fish must be logged in the RecFishing app in 2026?",
+          "a": "From 2026, Dutch marine anglers must register catches of European seabass (BSS), bluefin tuna (BFT), and European eel (ELE) in the RecFishing app, within 24 hours at the latest."
+        },
+        {
+          "q": "What is the difference between a VISpas, Kleine VISpas, and JeugdVISpas?",
+          "a": "Government.nl lists three inland permit types: the standard VISpas (widest water access via club membership), the Kleine VISpas (limited public waters), and the JeugdVISpas for youth anglers."
+        },
+        {
+          "q": "How long is a Dutch VISpas valid?",
+          "a": "A VISpas is valid for one calendar year."
+        },
+        {
+          "q": "Can I sell fish I catch recreationally in the Netherlands?",
+          "a": "No. RVO rules state that recreational catches are strictly for personal use and may not be sold."
+        },
+        {
+          "q": "Does the VISpas cover every freshwater lake and canal in the Netherlands?",
+          "a": "No. A VISpas covers only the inland waters listed for your club and federation; always verify your exact spot before fishing."
+        }
+      ]
     },
     {
       "id": "no-norway",
@@ -10606,7 +11227,7 @@
         "url": "https://spot.gov.si/en/activities-and-professions/activities/fishing-in-fishing-waters"
       },
       "buyUrl": "https://www.ribiskekarte.si/",
-      "summary": "Freshwater fishing requires a permit from the manager of the chosen water. At sea, ordinary shore angling is free, but recreational boat fishing requires a personal permit.",
+      "summary": "Freshwater fishing in Slovenia requires a daily or annual permit issued by the manager of the specific fishing district (revir), such as the Fisheries Research Institute of Slovenia (ZZRS) or a local angling society. At sea along the Adriatic coast, recreational shore fishing is permit-free, whereas fishing from a boat requires a personal, non-transferable marine permit bought at least one hour before fishing.",
       "whoNeedsOne": [
         "Freshwater anglers need the local manager's fishing permit.",
         "Recreational anglers who fish from a boat at sea need a marine permit."
@@ -10670,10 +11291,140 @@
           "url": "https://www.zsrm-slo.org/"
         }
       ],
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm current permit prices, the official marine purchase link and guide-client requirements.",
-      "contentModified": "2026-11-20",
-      "licenceNeeded": "local"
+      "contentModified": "2026-12-07",
+      "licenceNeeded": "local",
+      "title": "Slovenia Fishing License: Freshwater & Sea Permits",
+      "description": "Slovenia fishing permit rules (SPOT & ZZRS): freshwater anglers need a local district permit; Adriatic shore fishing is free, boat angling needs a permit.",
+      "feeTables": [
+        {
+          "title": "Slovenia freshwater vs marine fishing permit rules",
+          "intro": "Slovenia separates inland river and lake permits (managed per fishing district) from Adriatic marine permits (regulated under national sea-fishing rules on SPOT and sold via the Sea Sport Fishing Federation of Slovenia).",
+          "columns": [
+            "Water type",
+            "Permit required?",
+            "Where to buy / manager",
+            "Key rule"
+          ],
+          "rows": [
+            [
+              "Freshwater rivers & lakes (e.g., Soča, Sava, Unica, Krka)",
+              "Yes — per fishing district (revir)",
+              "District manager (ZZRS or local angling club; online via ribiskekarte.si)",
+              "Prices vary by district and catch-and-release vs retention permit; follow district fly-only or barbless rules."
+            ],
+            [
+              "Adriatic Sea — recreational shore fishing",
+              "No permit required",
+              "None needed",
+              "Ordinary shore angling with a rod is free; obey marine minimum sizes and catch limits."
+            ],
+            [
+              "Adriatic Sea — recreational boat fishing",
+              "Yes — daily or weekly personal permit",
+              "Sea Sport Fishing Federation (ZŠRMS) / ribiskekarte.si / authorized points of sale",
+              "Buy online at least 1 hour before fishing; carry permit; non-transferable; no live vertebrates as bait."
+            ],
+            [
+              "Sea sport fishing (annual / spearfishing)",
+              "Yes — annual membership & permit",
+              "Sea sport fishing society affiliated with ZŠRMS",
+              "Annual sea sport and spearfishing permits require society membership."
+            ]
+          ],
+          "note": "Always confirm district-specific seasons, catch-and-release zones, and daily permit rates directly with the fishing district manager (such as ZZRS for Soča/Idrijca/Tolminka basins) before fishing.",
+          "sources": [
+            {
+              "title": "SPOT — Fishing in freshwater fishing waters",
+              "url": "https://spot.gov.si/en/activities-and-professions/activities/fishing-in-fishing-waters"
+            },
+            {
+              "title": "SPOT — Recreational marine fishing",
+              "url": "https://spot.gov.si/en/activities-and-professions/activities/recreational-marine-fishing/"
+            },
+            {
+              "title": "Fisheries Research Institute of Slovenia (ZZRS)",
+              "url": "https://zzrs.si/"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which Slovenia fishing permit do you need?",
+        "intro": "Match your permit to the exact river district inland, or confirm whether you are casting from shore versus a boat on the Adriatic.",
+        "rows": [
+          {
+            "trip": "Fly fishing the Soča River basin for marble trout",
+            "permit": "District daily permit for the exact Soča stretch (ZZRS or local Tolmin/Bovec fishing club).",
+            "authority": "ZZRS / local district manager",
+            "source": "https://zzrs.si/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Sava Bohinjka, Sava Dolinka, or alpine lakes",
+            "permit": "District daily permit (catch-and-release or catch-and-keep depending on district rules).",
+            "authority": "Local angling society / ribiskekarte.si",
+            "source": "https://spot.gov.si/en/activities-and-professions/activities/fishing-in-fishing-waters",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Adriatic Sea angling from the beach or harbour pier",
+            "permit": "No permit required for recreational shore fishing.",
+            "authority": "Republic of Slovenia (SPOT)",
+            "source": "https://spot.gov.si/en/activities-and-professions/activities/recreational-marine-fishing/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Adriatic Sea angling from a boat",
+            "permit": "Personal daily or weekly marine recreational permit bought at least 1 hour before fishing.",
+            "authority": "ZŠRMS / ribiskekarte.si",
+            "source": "https://www.ribiskekarte.si/zveza-za-sportni-ribolov-na-morju-slovenije/morje-slovenije",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Identify the exact freshwater fishing district (revir) and buy that manager's daily permit (ZZRS or local club / ribiskekarte.si) before arriving.",
+          "Check catch-and-release, fly-only, and barbless single-hook rules for the Soča or Sava district.",
+          "For Adriatic boat fishing, purchase your personal marine permit online at least 1 hour before fishing.",
+          "Pack non-vertebrate bait if marine fishing—live vertebrates are prohibited as marine bait."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do you need a national fishing licence for freshwater fishing in Slovenia?",
+          "a": "No single national pass covers all Slovenian rivers. Instead, freshwater anglers buy a daily or annual permit for the exact fishing district (revir) from its manager, such as the Fisheries Research Institute of Slovenia (ZZRS) or the local fishing club."
+        },
+        {
+          "q": "Is sea fishing from the shore free in Slovenia?",
+          "a": "Yes. Under Slovenia's official SPOT portal, recreational marine fishing from the shore does not require a permit."
+        },
+        {
+          "q": "Do you need a permit to fish from a boat on the Slovenian coast?",
+          "a": "Yes. Recreational anglers fishing from a boat at sea need a personal, non-transferable daily or weekly marine permit sold through the Sea Sport Fishing Federation of Slovenia (ZŠRMS) and authorized outlets."
+        },
+        {
+          "q": "How far in advance must I buy an online marine permit in Slovenia?",
+          "a": "If you buy a Slovenian recreational marine fishing permit online, you must purchase it at least one hour before you begin fishing."
+        },
+        {
+          "q": "Can you use live bait when sea fishing in Slovenia?",
+          "a": "No. Live vertebrates are prohibited as bait in recreational marine fishing in Slovenia."
+        },
+        {
+          "q": "Where do I buy a Soča River or marble trout fishing permit?",
+          "a": "Buy permits for the exact river section you plan to fish through the district manager—either the Fisheries Research Institute of Slovenia (ZZRS) or the local fishing club—many of which sell online via ribiskekarte.si."
+        },
+        {
+          "q": "Are Slovenia marine fishing permits transferable between anglers?",
+          "a": "No. Marine fishing permits are issued in an individual's name, must be carried while fishing, and cannot be transferred to another person."
+        },
+        {
+          "q": "Do you need club membership to buy an annual sea sport or spearfishing permit in Slovenia?",
+          "a": "Yes. Annual sea sport fishing permits and spearfishing permits require membership in a sea sport fishing society affiliated with the Sea Sport Fishing Federation of Slovenia (ZŠRMS)."
+        }
+      ]
     },
     {
       "id": "es-spain",
@@ -18355,7 +19106,7 @@
       ],
       "checked": "2026-12-05",
       "checkOfficial": "The fee source is the LDWF 2026 fishing regulations guide. Confirm current prices and special gear permits at purchase. Use the authority page to confirm the current online purchase link.",
-      "contentModified": "2026-12-05",
+      "contentModified": "2026-12-07",
       "freeDays": {
         "has": "yes",
         "rule": "The Louisiana Wildlife and Fisheries Commission may designate up to two free recreational fishing days each year (R.S. 56:302.7).",
@@ -18593,7 +19344,8 @@
           "q": "How long must you live in Louisiana to buy a resident fishing license?",
           "a": "You must live continuously in Louisiana for 6 months immediately before applying, establish legal domicile in Louisiana, and present a Louisiana driver’s license valid for 6 months or more, or a Louisiana ID card."
         }
-      ]
+      ],
+      "title": "Louisiana Fishing License Cost: 2026 Resident & Visitor"
     },
     {
       "id": "us-maine",
@@ -23251,7 +24003,7 @@
       ],
       "checked": "2026-12-05",
       "checkOfficial": "Use the authority page to confirm the current online purchase link. Confirm whether a guided trip covers the client's licence.",
-      "contentModified": "2026-12-05",
+      "contentModified": "2026-12-07",
       "freeDays": {
         "has": "yes",
         "rule": "Designated Free Fishing Days each year, set by NYSDEC: Presidents' Day weekend, a late-June weekend, National Hunting and Fishing Day, and Veterans Day.",
@@ -23490,7 +24242,8 @@
           "q": "How long do you have to live in New York to get a resident fishing license?",
           "a": "You must maintain a fixed, permanent New York residence for more than 30 days immediately before applying for an annual resident license, or for one full year immediately before applying for a New York lifetime license."
         }
-      ]
+      ],
+      "title": "New York Fishing License Cost: 2026 Fees & Marine"
     },
     {
       "id": "us-north-carolina",
@@ -24352,7 +25105,7 @@
       ],
       "checked": "2026-12-05",
       "checkOfficial": "Use the authority page to confirm the current online purchase link. Confirm whether a guided trip covers the client's licence.",
-      "contentModified": "2026-12-05",
+      "contentModified": "2026-12-07",
       "freeDays": {
         "has": "yes",
         "rule": "The third Sunday in June and the Saturday immediately before it each year (Ohio Adm. Code 1501:31-13-10).",
@@ -24572,7 +25325,8 @@
           "q": "Can I show my Ohio fishing license on my phone?",
           "a": "Yes. ODNR allows anglers to carry and display their valid fishing license on a mobile device, or print a free copy online at wildohio.gov."
         }
-      ]
+      ],
+      "title": "Ohio Fishing License Cost: 2026 Resident & Visitor Fees"
     },
     {
       "id": "us-oklahoma",
@@ -27224,7 +27978,7 @@
       ],
       "checked": "2026-12-03",
       "checkOfficial": "Check the public-water rules, the purchase identification requirements and your exact licence expiry. For Lake Texoma, use the lake-specific licence conditions. For another state boundary, do not extend the Texoma exception to a different water.",
-      "contentModified": "2026-12-03",
+      "contentModified": "2026-12-07",
       "freeDays": {
         "has": "yes",
         "rule": "The first Saturday in June of each year",
@@ -27419,7 +28173,8 @@
           "q": "Can I use one license on both sides of Lake Texoma?",
           "a": "The $12 Lake Texoma licence covers the Texas and Oklahoma parts of Lake Texoma without additional fishing licences for that lake. It expires December 31 and covers no other water. Texas residents aged 65 or older do not need this lake licence for the Oklahoma part. Confirm your age and residency exception before purchase."
         }
-      ]
+      ],
+      "description": "2026 Texas fishing license fees (TPWD): resident $11/day or $30–$40/yr, visitor $16/day or $58–$68/yr. Age 17+, fresh/salt packages & red drum tag."
     },
     {
       "id": "us-utah",
@@ -28200,9 +28955,9 @@
           "url": "https://www.mrc.virginia.gov/regulations/recfish-licensing.shtm"
         }
       ],
-      "checked": "2026-11-26",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm trout-permit dates, FIP registration, and any special-area permit.",
-      "contentModified": "2026-12-05",
+      "contentModified": "2026-12-07",
       "freeDays": {
         "has": "yes",
         "rule": "",
@@ -28301,6 +29056,90 @@
             }
           ],
           "checked": "2026-12-05"
+        }
+      ],
+      "title": "Virginia Fishing License Cost: Buy Online & Fees",
+      "description": "2026 Virginia fishing license fees (DWR & VMRC): resident $28 freshwater / $17.50 saltwater, visitor $20/day, $36 5-day, $72/yr. Free FIP & trout rules.",
+      "tripPlanning": {
+        "title": "Which Virginia fishing license fits your trip?",
+        "intro": "Virginia splits freshwater licensing (DWR) and saltwater licensing (VMRC), though DWR issues both through Go Outdoors Virginia with issuance fees included.",
+        "rows": [
+          {
+            "trip": "One-day visitor freshwater trip (rivers or reservoirs)",
+            "permit": "Non-resident 1-day freshwater ($20.00); add Trout License ($48.00 non-resident) for designated stocked trout waters.",
+            "authority": "Virginia DWR",
+            "source": "https://dwr.virginia.gov/fishing/regulations/licenses/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Weekend or 5-day freshwater + Chesapeake Bay trip",
+            "permit": "Non-resident 5-day freshwater & saltwater combo ($46.00) or resident 5-day combo ($28.00).",
+            "authority": "Virginia DWR / VMRC",
+            "source": "https://dwr.virginia.gov/fishing/regulations/licenses/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Saltwater shore, pier, or Chesapeake Bay fishing",
+            "permit": "Saltwater 10-day ($10.00 resident or non-resident) or annual ($17.50 resident / $25.00 non-resident). Unlicensed exempt anglers (65+, boat/pier) must complete free annual FIP registration.",
+            "authority": "Virginia MRC (VMRC)",
+            "source": "https://www.mrc.virginia.gov/regulations/recfish-licensing.shtm",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Designated stocked trout waters or South Holston Reservoir trout",
+            "permit": "Freshwater license plus Trout License ($28.00 resident / $48.00 non-resident). Fee-fishing trout areas also require a $13.00 daily permit.",
+            "authority": "Virginia DWR",
+            "source": "https://dwr.virginia.gov/fishing/regulations/licenses/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Youth under 16 or Virginia Free Fishing Days",
+            "permit": "Anglers under 16 need no paid freshwater, trout, or saltwater license. Free Fishing Days waive paid license requirements on designated 2026 dates (fee-fishing areas still charge their daily fee).",
+            "authority": "Virginia DWR / VMRC",
+            "source": "https://dwr.virginia.gov/fishing/regulations/licenses/",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Choose freshwater (DWR), saltwater (VMRC), or combined fresh/saltwater coverage based on your exact water.",
+          "Buy online through Go Outdoors Virginia (gooutdoorsvirginia.com) and save a phone copy or printed copy.",
+          "Add a Virginia Trout License if fishing designated stocked trout waters or South Holston Reservoir.",
+          "If exempt from a saltwater licence (age 65+ or fishing on a licensed boat), complete the free annual FIP registration before casting.",
+          "Check Potomac River and Maryland/Virginia saltwater reciprocity lines before crossing boundary waters."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Virginia fishing license for non-residents?",
+          "a": "Virginia DWR non-resident freshwater licenses cost $20.00 for 1 day, $36.00 for 5 consecutive days, or $72.00 for 1 year. Non-resident saltwater licenses cost $10.00 for 10 days or $25.00 for 1 year, and combined fresh/saltwater licenses cost $46.00 for 5 days or $96.00 annually."
+        },
+        {
+          "q": "How much is a Virginia resident fishing license?",
+          "a": "Virginia resident freshwater licenses cost $28.00 per year ($9.00 for residents aged 65+, $19.00 for 5 consecutive days, or $21.00 county/city only). Resident saltwater licenses cost $17.50 per year or $10.00 for 10 days, and an annual combined fresh/saltwater license is $44.50."
+        },
+        {
+          "q": "Where do I buy a Virginia fishing license online?",
+          "a": "Buy both Virginia DWR freshwater and VMRC saltwater licenses online through Go Outdoors Virginia (gooutdoorsvirginia.com), by phone at 1-866-721-6911, or from authorized license agents. Issuance fees are included in DWR's published prices."
+        },
+        {
+          "q": "Do I need a separate trout license in Virginia?",
+          "a": "Yes, if you fish designated waters stocked with trout by DWR or fish for or keep trout in South Holston Reservoir. The trout license adds $28.00 for residents or $48.00 for non-residents on top of a freshwater license. Youth under 16 are exempt."
+        },
+        {
+          "q": "What is Virginia's Fisherman Identification Program (FIP)?",
+          "a": "FIP is Virginia's free annual saltwater angler registry run by VMRC. Holders of an individual paid Virginia saltwater license are covered automatically, but exempt saltwater anglers—including anglers aged 65+ without a paid lifetime saltwater license and passengers on licensed recreational boats—must register with FIP."
+        },
+        {
+          "q": "Do seniors need a fishing license in Virginia?",
+          "a": "Virginia residents aged 65 and older pay a reduced $9.00 annual freshwater license. In saltwater, anglers aged 65+ do not need a paid license but must complete free annual FIP registration (or Virginia residents 65+ can buy an optional $5 lifetime saltwater license to skip FIP)."
+        },
+        {
+          "q": "What age do you need a fishing license in Virginia?",
+          "a": "Anglers aged 16 and older need a license in Virginia unless another statutory exemption applies. Both resident and non-resident youth under 16 fish freshwater, designated trout waters, and saltwater without a paid license."
+        },
+        {
+          "q": "Can I carry my Virginia fishing license on my phone?",
+          "a": "Yes. Virginia DWR allows anglers to carry an electronic copy, printed paper copy, or annual hard card and present it immediately upon request by a conservation police officer or landowner."
         }
       ]
     },
@@ -31085,7 +31924,7 @@
       ],
       "checked": "2026-12-06",
       "checkOfficial": "Confirm the current reservoir permit price and any special gear registrations.",
-      "contentModified": "2026-12-06",
+      "contentModified": "2026-12-07",
       "licenceNeeded": "no",
       "feeTables": [
         {
@@ -31257,7 +32096,9 @@
           "q": "Are SA Water reservoir fishing permits refundable?",
           "a": "No. SA Water states that all reservoir fishing permits are non-refundable, so review site conditions of access before purchasing."
         }
-      ]
+      ],
+      "title": "South Australia Fishing Licence: Sea Free & Reservoir",
+      "description": "No general fishing licence is needed for saltwater, coast, or River Murray angling in South Australia. SA Water reservoir permits cost $12–$39.75 AUD."
     },
     {
       "id": "au-tasmania",
@@ -34148,7 +34989,7 @@
       ],
       "checked": "2026-12-01",
       "checkOfficial": "Article 36(2) allows the Fisheries and Finance Ministers to update Annex XII fees by joint ministerial diploma; confirm current metical fees, provincial office hours, and any conservation-area access charges before fishing.",
-      "contentModified": "2026-12-01",
+      "contentModified": "2026-12-07",
       "tripPlanning": {
         "rows": [
           {
@@ -34243,6 +35084,52 @@
         {
           "q": "Do I need an extra permit to fish in Bazaruto or Maputo National Park?",
           "a": "Yes. Under Article 17, fishing inside a conservation area follows both Decree 82/2021 and the park's own management plan. Even if you hold a valid provincial fishing licence issued outside the park, you must pay the conservation-area access fee and follow park-specific catch limits and closed zones."
+        }
+      ],
+      "title": "Mozambique Fishing License: Cost & Tourist Rules",
+      "description": "Mozambique fishing licence fees (Decree 82/2021): foreign visitors pay 1,600 MZN/day, 3,300 MZN/week, or 4,900 MZN/month at sea. Shore & province rules.",
+      "feeTables": [
+        {
+          "title": "Mozambique recreational fishing licence fees (Decree 82/2021, Annex XII)",
+          "intro": "Every recreational angler in Mozambique—including foreign visitors fishing from shore or a boat—needs an individual licence valid only in the issuing province (Decree 82/2021, Articles 10 and 15). Prices are in Mozambican meticais (MZN).",
+          "columns": [
+            "Licence category",
+            "Daily",
+            "Weekly",
+            "Monthly"
+          ],
+          "rows": [
+            [
+              "Foreign visitor — marine surface / line",
+              "1,600 MZN",
+              "3,300 MZN",
+              "4,900 MZN"
+            ],
+            [
+              "Foreign visitor — marine spearfishing",
+              "1,600 MZN",
+              "4,100 MZN",
+              "6,200 MZN"
+            ],
+            [
+              "Foreign visitor — inland surface / spearfishing",
+              "1,100 MZN",
+              "2,000 MZN",
+              "3,800 MZN"
+            ]
+          ],
+          "note": "Annual licences are restricted to Mozambican nationals and resident foreigners (Article 11(3)). Licences expire December 31 at the latest and are valid only in the issuing province. Minors under 16 may fish only when licensed and accompanied by a parent, guardian, or legal representative (Article 12(3)).",
+          "sources": [
+            {
+              "title": "Decree 82/2021 — Recreational and Sport Fishing Regulation (SIBMOZ)",
+              "url": "https://sibmoz.gov.mz/content/uploads/2022/02/Decreto-82_2021-Regulamento-da-Pesca-Recreativa-e-Desportiva.pdf"
+            },
+            {
+              "title": "ADNAP — Regulamento da Pesca Recreativa e Desportiva",
+              "url": "https://adnap.gov.mz/download/regulamento-da-pesca-recreativa-de-desportiva"
+            }
+          ],
+          "checked": "2026-12-07"
         }
       ]
     },
@@ -34671,8 +35558,8 @@
           "url": "https://www.govt.nz/browse/recreation-and-the-environment/hunting-and-fishing/fishing/"
         }
       ],
-      "checked": "2026-11-30",
-      "contentModified": "2026-11-30",
+      "checked": "2026-12-07",
+      "contentModified": "2026-12-07",
       "tripPlanning": {
         "rows": [
           {
@@ -34761,6 +35648,82 @@
           "q": "Does a fishing guide cover my New Zealand licence?",
           "a": "No. Every client on a guided freshwater trip must hold and carry their own valid Fish & Game (or DOC Taupo) licence before fishing."
         }
+      ],
+      "title": "New Zealand Fish & Game License: 2026/27 Fees",
+      "description": "New Zealand Fish & Game licence fees (2026/27): overseas adult NZ$39/day or NZ$273/season; NZ resident NZ$158/season. Taupō exclusion & Designated Waters.",
+      "feeTables": [
+        {
+          "title": "New Zealand Fish & Game freshwater licence fees (2026–2027 season, GST inclusive)",
+          "intro": "Fish & Game New Zealand licences cover freshwater sports fishing across all Fish & Game regions from 1 October to 30 September, excluding the Lake Taupō District (managed separately by DOC). Prices are in New Zealand dollars (NZD), checked live on Fish & Game New Zealand.",
+          "columns": [
+            "Licence type",
+            "NZ resident",
+            "Non-resident (overseas visitor)",
+            "Validity"
+          ],
+          "rows": [
+            [
+              "Whole Season — Adult (18+)",
+              "NZ$158",
+              "NZ$273",
+              "1 Oct – 30 Sep"
+            ],
+            [
+              "Whole Season — Junior (12–17) / Non-resident Junior & Child",
+              "NZ$31 (ages 12–17)",
+              "NZ$52 (under 18)",
+              "1 Oct – 30 Sep"
+            ],
+            [
+              "Whole Season — Child (under 12)",
+              "Free (licence required)",
+              "NZ$52 (see Junior/Child)",
+              "1 Oct – 30 Sep"
+            ],
+            [
+              "Whole Season — Family (resident)",
+              "NZ$207",
+              "Not sold",
+              "1 Oct – 30 Sep"
+            ],
+            [
+              "Whole Season — Adult Local Area (1 region)",
+              "NZ$127",
+              "Not sold",
+              "1 Oct – 30 Sep"
+            ],
+            [
+              "Whole Season — Loyal Senior (65+)",
+              "NZ$135",
+              "Not sold",
+              "1 Oct – 30 Sep"
+            ],
+            [
+              "One Day — Adult (24 hours)",
+              "NZ$25",
+              "NZ$39",
+              "24 hours from chosen start"
+            ],
+            [
+              "One Day — Non-resident Junior / Child",
+              "—",
+              "NZ$24",
+              "24 hours from chosen start"
+            ]
+          ],
+          "note": "Non-resident anglers fishing backcountry Designated Waters need an additional Non-Resident Designated Waters Licence (per region) on top of a Non-Resident Whole Season licence. Marine saltwater fishing in New Zealand requires no licence (MPI rules apply). For Lake Taupō, buy a separate DOC Taupō licence.",
+          "sources": [
+            {
+              "title": "Fish & Game New Zealand — Standard licence options",
+              "url": "https://www.fishandgame.org.nz/freshwater-fishing-in-new-zealand/fishing-licences-and-regulations/standard-licence-options/"
+            },
+            {
+              "title": "Fish & Game New Zealand — General fishing licence info",
+              "url": "https://www.fishandgame.org.nz/freshwater-fishing-in-new-zealand/fishing-licences-and-regulations/general-fishing-licence-info/"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
       ]
     },
     {
@@ -34773,7 +35736,7 @@
         "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/taupo-trout-fishery/other-pages/licences"
       },
       "buyUrl": "https://permits-licences.doc.govt.nz/buy-fishing-licences/",
-      "summary": "You need a Taupo licence to fish for trout in the Taupo Fishing District. A Fish & Game licence is not valid here, and a Taupo licence does not cover other Fish & Game waters.",
+      "summary": "Fishing for trout in New Zealand's Taupō Fishing District requires a separate Department of Conservation (DOC) Taupō licence—a Fish & Game New Zealand licence is NOT valid in Taupō, and a Taupō licence does not cover Fish & Game waters. Seasons run 1 July to 30 June. GST-inclusive fees are NZ$23 (24-hour adult), NZ$5 (24-hour child), NZ$49 resident / NZ$89 non-resident (week), and NZ$105 resident / NZ$90 senior 65+ / NZ$159 family / NZ$169 non-resident (whole season).",
       "whoNeedsOne": [
         "Trout anglers in the Taupo Fishing District, including visitors and children."
       ],
@@ -34841,8 +35804,191 @@
           "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/taupo-trout-fishery/other-pages/licences"
         }
       ],
-      "checked": "2026-11-21",
-      "contentModified": "2026-11-15"
+      "checked": "2026-12-07",
+      "contentModified": "2026-12-07",
+      "title": "Lake Taupo Fishing Licence: 2026/27 DOC Fees",
+      "description": "2026/27 Lake Taupō trout licence fees (NZ DOC, GST incl.): 24-hr adult NZ$23 ($5 child), week $49 ($89 non-resident), season $105 ($169 non-resident).",
+      "feeTables": [
+        {
+          "title": "Taupō Trout Fishery licence fees (NZ DOC, 1 July – 30 June, GST inclusive)",
+          "intro": "Published live on the New Zealand Department of Conservation (DOC) Taupō Trout Fishery licences page. All prices are in New Zealand dollars (NZD) and include GST.",
+          "columns": [
+            "Licence duration",
+            "NZ resident / standard",
+            "Non-resident (overseas visitor)",
+            "Age / group definition"
+          ],
+          "rows": [
+            [
+              "24-hour — Adult",
+              "NZ$23.00",
+              "NZ$23.00",
+              "Adult (18+ on 1 July); same 24-hour rate"
+            ],
+            [
+              "24-hour — Child",
+              "NZ$5.00",
+              "NZ$5.00",
+              "Under 18 years old on 1 July"
+            ],
+            [
+              "Week (7 consecutive days)",
+              "NZ$49.00 (Adult)",
+              "NZ$89.00",
+              "Non-resident = not NZ citizen or permanent resident"
+            ],
+            [
+              "Whole Season — Adult",
+              "NZ$105.00",
+              "NZ$169.00",
+              "1 July to 30 June"
+            ],
+            [
+              "Whole Season — Senior",
+              "NZ$90.00",
+              "Not sold (use Non-resident)",
+              "Aged 65+ on 1 July (NZ resident)"
+            ],
+            [
+              "Whole Season — Family",
+              "NZ$159.00",
+              "Not sold",
+              "1–2 adults plus up to 4 dependants/grandchildren under 18 on 1 July"
+            ],
+            [
+              "Whole Season — Child",
+              "NZ$13.50",
+              "NZ$13.50",
+              "Under 18 years old on 1 July"
+            ]
+          ],
+          "note": "Online purchases through the DOC permit portal accept Visa and Mastercard only. A Taupō licence does not cover the Tongariro National Trout Centre or Lake Rotoaira (which requires its own separate Lake Rotoaira licence).",
+          "sources": [
+            {
+              "title": "NZ DOC — Taupō Trout Fishery licence options & fees",
+              "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/taupo-trout-fishery/other-pages/licences/"
+            }
+          ],
+          "checked": "2026-12-07"
+        },
+        {
+          "title": "Lake Taupō District boundaries vs Fish & Game & Lake Rotoaira",
+          "intro": "Confirm which authority manages your water before buying a New Zealand freshwater trout licence.",
+          "columns": [
+            "Water body",
+            "Licence required",
+            "Managing agency"
+          ],
+          "rows": [
+            [
+              "Lake Taupō & inflowing tributaries (Tongariro, Waitahanui, Tauranga-Taupō, Hinemaiaia)",
+              "DOC Taupō Trout Fishery licence",
+              "Department of Conservation (DOC)"
+            ],
+            [
+              "Waikato River down to Huka Falls, Lake Kuratau, Moawhango, Lake Otamangakau",
+              "DOC Taupō Trout Fishery licence",
+              "Department of Conservation (DOC)"
+            ],
+            [
+              "Lake Rotoaira",
+              "Separate Lake Rotoaira fishing licence (Taupō licence no longer needed)",
+              "Lake Rotoaira Forest Trust / separate permit"
+            ],
+            [
+              "All other New Zealand rivers & lakes outside Taupō District",
+              "Fish & Game New Zealand licence",
+              "Fish & Game New Zealand"
+            ]
+          ],
+          "note": "Overseas visitors fishing both Taupō and South Island/Rotorua rivers need BOTH a DOC Taupō licence and a Fish & Game New Zealand non-resident licence.",
+          "sources": [
+            {
+              "title": "NZ DOC — Taupō Trout Fishery licence options & fees",
+              "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/taupo-trout-fishery/other-pages/licences/"
+            },
+            {
+              "title": "Fish & Game New Zealand — Standard licence options",
+              "url": "https://www.fishandgame.org.nz/freshwater-fishing-in-new-zealand/fishing-licences-and-regulations/standard-licence-options/"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Choosing the right Lake Taupō fishing licence",
+        "intro": "Pick the shortest licence that covers your Taupō days—and remember to buy a separate Fish & Game licence if you travel outside the district.",
+        "rows": [
+          {
+            "trip": "Overseas visitor fishing 1–3 days on the Tongariro River or Lake Taupō",
+            "permit": "24-hour Adult licences (NZ$23.00 each) cost less than the NZ$89.00 Non-Resident Week licence for 1–3 days.",
+            "authority": "NZ DOC",
+            "source": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/taupo-trout-fishery/other-pages/licences/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Overseas visitor fishing 4–7 days in Taupō",
+            "permit": "Non-Resident Week licence (NZ$89.00) beats four 24-hour licences (NZ$92.00).",
+            "authority": "NZ DOC",
+            "source": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/taupo-trout-fishery/other-pages/licences/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Overseas visitor fishing 8+ days or multiple visits across 1 July – 30 June",
+            "permit": "Non-Resident Whole-Season licence (NZ$169.00) beats two Non-Resident Week licences (NZ$178.00).",
+            "authority": "NZ DOC",
+            "source": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/taupo-trout-fishery/other-pages/licences/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "New Zealand family holiday on Lake Taupō",
+            "permit": "Whole-Season Family licence (NZ$159.00) covers 1–2 adults plus up to four children or grandchildren under 18 on 1 July.",
+            "authority": "NZ DOC",
+            "source": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/taupo-trout-fishery/other-pages/licences/",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Buy a DOC Taupō Trout Fishery licence (separate from Fish & Game New Zealand) via permits-licences.doc.govt.nz using Visa or Mastercard.",
+          "Confirm you are inside the Taupō District (Lake Taupō, Tongariro & inflowing rivers, Waikato to Huka Falls)—Lake Rotoaira needs its own separate licence.",
+          "Buy a separate Fish & Game licence if your itinerary also includes Rotorua or South Island rivers.",
+          "Clean, check, and dry all waders and gear to prevent didymo and aquatic pests."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Does a Fish & Game New Zealand licence cover Lake Taupō or the Tongariro River?",
+          "a": "No. Lake Taupō and its tributaries (including the Tongariro River and the Waikato River down to Huka Falls) require a separate DOC Taupō Trout Fishery licence."
+        },
+        {
+          "q": "How much is a Lake Taupō fishing licence for overseas visitors?",
+          "a": "DOC charges NZ$23.00 for a 24-hour adult licence, NZ$89.00 for a Non-Resident Week licence, and NZ$169.00 for a Non-Resident Whole-Season licence (all GST-inclusive)."
+        },
+        {
+          "q": "How much is a Lake Taupō fishing licence for New Zealand residents?",
+          "a": "NZ resident GST-inclusive rates are NZ$23.00 (24-hour adult), NZ$49.00 (week), NZ$105.00 (whole-season adult), NZ$90.00 (senior 65+), NZ$159.00 (family with up to 4 children under 18), and NZ$5.00/day or NZ$13.50/season for children under 18."
+        },
+        {
+          "q": "When does the Lake Taupō fishing licence season run?",
+          "a": "Taupō whole-season licences run for 12 months from 1 July through 30 June each year (unlike Fish & Game licences, which run 1 October through 30 September)."
+        },
+        {
+          "q": "Do children need a fishing licence at Lake Taupō?",
+          "a": "Yes, anglers under 18 years old on 1 July require a Child licence (NZ$5.00 for 24 hours or NZ$13.50 for the whole season) unless covered under a resident Family licence."
+        },
+        {
+          "q": "Do I need a Taupō fishing licence to fish Lake Rotoaira?",
+          "a": "No. DOC states that anglers no longer need a Taupō fishing licence to fish Lake Rotoaira, but you must buy a separate Lake Rotoaira fishing licence instead."
+        },
+        {
+          "q": "Which rivers and lakes are included in the Lake Taupō fishing district?",
+          "a": "The district includes Lake Taupō, all tributaries flowing into Lake Taupō (such as the Tongariro River), the Waikato River down to Huka Falls, Lake Kuratau, Moawhango, and Lake Otamangakau (excluding the Tongariro National Trout Centre)."
+        },
+        {
+          "q": "How do I pay for a Taupō fishing licence online?",
+          "a": "Buy online through the DOC permit portal (permits-licences.doc.govt.nz), which accepts Mastercard and Visa."
+        }
+      ]
     },
     {
       "id": "nu",
@@ -36960,7 +38106,7 @@
         "url": "https://www.zimparks.org.zw/media/2024/04/SI-362-OF-1990-PARKS-AND-WILD-LIFE-GENERAL.pdf"
       },
       "buyUrl": null,
-      "summary": "ZimParks issues fishing permits for waters under its rules. A general angling-society block permit excludes Chimanimani and Rhodes Inyanga National Parks, so check your exact water.",
+      "summary": "Recreational fishing inside Zimbabwe's Parks and Wild Life Estate—including Lake Kariba, Zambezi River park stretches, and national park dams—requires a permit from the Zimbabwe Parks and Wildlife Management Authority (ZimParks) under Statutory Instrument 362 of 1990 (sections 28–30). A general angling-society block permit does not cover Chimanimani or Rhodes Inyanga (Nyanga) National Parks, so confirm the permit category for your exact water before you cast.",
       "whoNeedsOne": [
         "Anglers in waters where ZimParks requires a fishing permit."
       ],
@@ -36997,9 +38143,124 @@
           "url": "https://www.zimparks.org.zw/wp-content/uploads/2024/04/2023-ZIMPARKS-RATES-1.pdf"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm current visitor fees, access charges and separate trout-water permits. Published Kariba local subsistence concessions are not visitor rates.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-12-07",
+      "title": "Zimbabwe Fishing License: ZimParks & Kariba Permits",
+      "description": "Zimbabwe fishing permit rules (ZimParks SI 362/1990): national park permits, Lake Kariba rules, Chimanimani & Nyanga exclusions, and catch returns.",
+      "feeTables": [
+        {
+          "title": "Zimbabwe recreational fishing permit framework (ZimParks)",
+          "intro": "Zimbabwe regulates sport fishing in Parks and Wild Life Estate waters under the Parks and Wild Life (General) Regulations (SI 362 of 1990, sections 28–30) and water-specific plans such as the Lake Kariba Inshore Fishery Management Plan 2023–2032. Confirm current USD tariff sheets directly with ZimParks before travel.",
+          "columns": [
+            "Water / park category",
+            "Permit requirement",
+            "Key statutory rule",
+            "Authority"
+          ],
+          "rows": [
+            [
+              "Parks and Wild Life Estate waters (general)",
+              "ZimParks fishing permit required",
+              "Follow species, bag, and gear limits printed on your permit; submit catch returns when required.",
+              "ZimParks"
+            ],
+            [
+              "Lake Kariba (Zimbabwe side)",
+              "ZimParks recreational fishing permit & park/lake entry fees",
+              "Governed by ZimParks Lake Kariba Inshore Fishery Management Plan 2023–2032; obey closed breeding areas and tigerfish/bream bag rules.",
+              "ZimParks"
+            ],
+            [
+              "Chimanimani & Rhodes Inyanga (Nyanga) National Parks",
+              "Park-specific fishing permit required",
+              "Excluded from general angling-society block permits under SI 362 of 1990; obtain park-specific authorisation.",
+              "ZimParks"
+            ],
+            [
+              "National park daily fishing (e.g., Gonarezhou & Estate camps)",
+              "Daily park fishing permit + conservation/entry fee",
+              "Purchased at park offices or designated camps; adhere to daily catch limits and park hours.",
+              "ZimParks"
+            ]
+          ],
+          "note": "ZimParks publishes updated USD fee schedules periodically. Verify current daily fishing, boat launching, and park conservation fees directly on zimparks.org.zw before your trip.",
+          "sources": [
+            {
+              "title": "Parks and Wild Life (General) Regulations — SI 362 of 1990, sections 28–30",
+              "url": "https://www.zimparks.org.zw/media/2024/04/SI-362-OF-1990-PARKS-AND-WILD-LIFE-GENERAL.pdf"
+            },
+            {
+              "title": "ZimParks — Lake Kariba Inshore Fishery Management Plan 2023–2032",
+              "url": "https://www.zimparks.org.zw/wp-content/uploads/2024/06/Lake-Kariba-Inshore-Fishery-Management-Plan-2023-2032.pdf"
+            },
+            {
+              "title": "ZimParks — Official Tariff Schedule",
+              "url": "https://www.zimparks.org.zw/wp-content/uploads/2024/04/2023-ZIMPARKS-RATES-1.pdf"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "What permit do you need for fishing in Zimbabwe?",
+        "intro": "Confirm park entry fees, fishing permits, and boat registration before arriving at Lake Kariba, the Zambezi, or Eastern Highlands trout waters.",
+        "rows": [
+          {
+            "trip": "Lake Kariba tigerfish or bream trip",
+            "permit": "ZimParks recreational fishing permit plus applicable park/lake conservation and boat fees.",
+            "authority": "ZimParks",
+            "source": "https://www.zimparks.org.zw/wp-content/uploads/2024/06/Lake-Kariba-Inshore-Fishery-Management-Plan-2023-2032.pdf",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Eastern Highlands trout in Nyanga or Chimanimani",
+            "permit": "Park-specific ZimParks fishing permit (general angling-society block permits do not apply here).",
+            "authority": "ZimParks",
+            "source": "https://www.zimparks.org.zw/media/2024/04/SI-362-OF-1990-PARKS-AND-WILD-LIFE-GENERAL.pdf",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Guided lodge or houseboat trip on Lake Kariba / Zambezi",
+            "permit": "Confirm in advance whether the lodge or operator collects ZimParks fishing and conservation fees or if you pay ZimParks directly at the gate.",
+            "authority": "ZimParks",
+            "source": "https://www.zimparks.org.zw/wp-content/uploads/2024/04/2023-ZIMPARKS-RATES-1.pdf",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Confirm current ZimParks USD fishing permit, boat-launch, and park conservation fees directly on zimparks.org.zw.",
+          "Verify whether your lodge or houseboat collects ZimParks fishing permits or if you must pay at the park gate.",
+          "Buy a park-specific fishing permit for Chimanimani or Nyanga National Parks (excluded from general angling-society block permits).",
+          "Check Lake Kariba closed breeding bays and catch-return instructions printed on your permit."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Who issues fishing permits in Zimbabwe?",
+          "a": "The Zimbabwe Parks and Wildlife Management Authority (ZimParks) issues recreational fishing permits for waters within the Parks and Wild Life Estate under Statutory Instrument 362 of 1990 (sections 28–30)."
+        },
+        {
+          "q": "Do you need a fishing permit on Lake Kariba?",
+          "a": "Yes. Recreational anglers fishing the Zimbabwe side of Lake Kariba need a valid ZimParks fishing permit and must follow the Lake Kariba Inshore Fishery Management Plan 2023–2032, including closed breeding areas and bag limits."
+        },
+        {
+          "q": "Does an angling-society block permit cover Nyanga and Chimanimani National Parks?",
+          "a": "No. Under SI 362 of 1990, general angling-society block permits explicitly exclude Chimanimani National Park and Rhodes Inyanga (Nyanga) National Park, which require separate park permits."
+        },
+        {
+          "q": "Are catch returns required when fishing in Zimbabwe?",
+          "a": "Yes, whenever your permit conditions or an authorized ZimParks officer requires a catch return, you must submit it."
+        },
+        {
+          "q": "Do Zimbabwe fishing permits include national park entry fees?",
+          "a": "No. Park conservation and entry fees, camping or boat-launch fees, and recreational fishing permits are listed separately on ZimParks tariff schedules."
+        },
+        {
+          "q": "Can visitors fish for tigerfish in Zimbabwe with a lodge?",
+          "a": "Yes, visitors commonly target tigerfish on Lake Kariba and the Zambezi River through lodges or houseboats, but every angler still needs valid ZimParks fishing permission and must follow permit catch limits."
+        }
+      ]
     }
   ]
 }
