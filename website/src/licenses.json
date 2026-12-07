@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-11",
+  "checked": "2026-12-07",
   "jurisdictions": [
     {
       "id": "ca-alberta",
@@ -3268,12 +3268,14 @@
         "url": "https://www.quebec.ca/tourisme-loisirs-sport/activites-sportives-et-de-plein-air/peche-sportive/permis"
       },
       "buyUrl": "https://www.quebec.ca/en/tourism-recreation-sport/sporting-and-outdoor-activities/my-hunting-fishing-account",
-      "summary": "Visitors generally need a Quebec sport fishing licence. A licence does not remove the outfitter requirement in specified northern and eastern areas.",
+      "summary": "Quebec sportfishing licences run April 1 to March 31 and include taxes plus the wildlife conservation contribution. For 2026–2027, a general licence costs $26.73 CAD for Quebec residents under 65 ($21.21 for 65+, $15.30 3-day) and $95.68 annual, $57.67 7-day, $38.36 3-day, or $22.36 1-day for non-residents. Atlantic salmon requires a separate salmon licence ($59.76 resident / $191.72 non-resident annual).",
       "whoNeedsOne": [
-        "Non-residents fishing for species covered by Quebec's sport fishing rules."
+        "All resident and non-resident anglers unless fishing under a valid spouse/youth sharing rule or resident Fête de la pêche exemption.",
+        "Anyone targeting Atlantic salmon — or fishing for ANY species in a designated salmon river during salmon season — needs a separate Atlantic salmon licence."
       ],
       "exemptions": [
-        "Quebec residents could fish without a licence during June 5–7, 2026, except for Atlantic salmon. All other fishing rules still applied."
+        "A spouse or youth under 18 (and students aged 18–24 with a student card) may fish under a valid licence holder's licence subject to shared bag limits and rules on quebec.ca.",
+        "Quebec residents may fish without a licence during the annual Fête de la pêche weekend (non-residents are NOT exempt)."
       ],
       "options": [
         {
@@ -3282,7 +3284,9 @@
           "duration": "1 day",
           "price": 22.36,
           "currency": "CAD",
-          "water": "freshwater"
+          "water": "freshwater",
+          "compare": "short",
+          "tripDays": 1
         },
         {
           "name": "Non-resident general 3-day",
@@ -3306,46 +3310,294 @@
           "duration": "April 1 to March 31",
           "price": 95.68,
           "currency": "CAD",
+          "water": "freshwater",
+          "compare": "annual",
+          "tripDays": 365
+        },
+        {
+          "name": "Non-resident mandatory catch-and-release (outfitter only)",
+          "who": "non-resident",
+          "duration": "April 1 to March 31",
+          "price": 37.52,
+          "currency": "CAD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident general annual (under 65)",
+          "who": "resident",
+          "duration": "April 1 to March 31",
+          "price": 26.73,
+          "currency": "CAD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident general annual (65+)",
+          "who": "resident",
+          "duration": "April 1 to March 31",
+          "price": 21.21,
+          "currency": "CAD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident general 3-day",
+          "who": "resident",
+          "duration": "3 consecutive days",
+          "price": 15.3,
+          "currency": "CAD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Atlantic salmon annual (resident, 4 tags)",
+          "who": "resident",
+          "duration": "Salmon season",
+          "price": 59.76,
+          "currency": "CAD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Atlantic salmon annual (non-resident, 4 tags)",
+          "who": "non-resident",
+          "duration": "Salmon season",
+          "price": 191.72,
+          "currency": "CAD",
           "water": "freshwater"
         }
       ],
       "extras": [
         {
-          "name": "Atlantic salmon licence",
-          "when": "The general licence excludes Atlantic salmon.",
-          "price": null,
-          "currency": "CAD"
+          "name": "Atlantic salmon 3-day (small salmon only, 1 tag)",
+          "note": "$26.04 CAD resident / $51.08 CAD non-resident (quebec.ca)"
+        },
+        {
+          "name": "Atlantic salmon mandatory catch-and-release",
+          "note": "$26.04 CAD resident / $51.08 CAD non-resident (quebec.ca)"
+        },
+        {
+          "name": "ZEC, Sépaq wildlife reserve, or salmon-river access fee",
+          "note": "Paid separately to the local ZEC, Sépaq, or outfitter in addition to your provincial licence"
         }
       ],
-      "saltwater": null,
-      "guidedTrips": "Non-residents must use an outfitter north of 52°N in the specified zones, or east of the Saint-Augustin River. Confirm the exact zone.",
+      "saltwater": "Quebec's provincial sportfishing licence covers freshwater species and Atlantic salmon; marine fishing in the Gulf of St. Lawrence and St. Lawrence Estuary is regulated by Fisheries and Oceans Canada (DFO).",
+      "guidedTrips": "Each angler needs a personal provincial licence (unless legally sharing under Quebec's family rule). In certain northern zones (Zones 19, 22, 23, 24), non-residents must use an authorized outfitter.",
       "keyRules": [
-        "Carry the licence and government-issued photo identification.",
-        "Use the correct residency category.",
-        "Annual licences end on March 31."
+        "Carry your licence AND government-issued photo ID at all times while fishing; show both immediately on request by a wildlife protection officer.",
+        "Non-residents aged 65+ do not get a senior discount — they pay the regular non-resident annual rate ($95.68 CAD).",
+        "Annual Atlantic salmon licences include 4 tags; you can never keep more than 4 Atlantic salmon in one licence year (April 1–March 31) across any combination of permits.",
+        "Once all salmon tags on an annual or 3-day salmon licence are used, that licence expires and is no longer valid even for other species in a salmon river."
       ],
-      "howToBuy": "Use My Hunting and Fishing Account or a licence sales outlet.",
+      "howToBuy": "Buy online through Mon dossier chasse et pêche on quebec.ca or at authorized sales agents across Quebec (sporting goods stores, outfitters, and ZEC welcome stations).",
       "sources": [
         {
-          "title": "Current Quebec licence fees and identification rules",
+          "title": "Gouvernement du Québec — Fishing licences and 2026–2027 fees",
           "url": "https://www.quebec.ca/tourisme-loisirs-sport/activites-sportives-et-de-plein-air/peche-sportive/permis"
         },
         {
-          "title": "Quebec licence rules and non-resident outfitter requirement",
+          "title": "Gouvernement du Québec — Sport fishing licence rules (English)",
           "url": "https://www.quebec.ca/en/tourism-recreation-sport/sporting-and-outdoor-activities/sport-fishing/fishing-licence"
         },
         {
-          "title": "Online licence account",
+          "title": "Gouvernement du Québec — Mon dossier chasse et pêche (online portal)",
           "url": "https://www.quebec.ca/en/tourism-recreation-sport/sporting-and-outdoor-activities/my-hunting-fishing-account"
         },
         {
-          "title": "Quebec 2026 fishing festival and resident-only exemption",
+          "title": "Gouvernement du Québec — Fête de la pêche (resident-only exemption)",
           "url": "https://www.quebec.ca/tourisme-loisirs-sport/activites-sportives-et-de-plein-air/peche-sportive/fete-peche"
         }
       ],
-      "checked": "2026-11-28",
-      "checkOfficial": "Prices include taxes. Confirm salmon options, family exemptions, water-access fees, and zone 21 species rules for the exact trip.",
-      "contentModified": "2026-11-15"
+      "checked": "2026-12-07",
+      "checkOfficial": "Check fishing zone open dates (Zones 1–29), daily bag limits, and non-resident northern outfitter rules on quebec.ca before your trip.",
+      "contentModified": "2026-12-07",
+      "title": "Quebec Fishing Licence: 2026–2027 Fees & Salmon Rules",
+      "description": "2026–2027 Quebec sportfishing licence fees (CAD, taxes included): resident annual $26.73 ($21.21 65+), non-resident $22.36 1-day, $38.36 3-day, $57.67 7-day, $95.68 annual; Atlantic salmon separate.",
+      "feeTables": [
+        {
+          "title": "2026–2027 Quebec general sportfishing licence fees (CAD, taxes incl.)",
+          "intro": "Verified on quebec.ca. Valid April 1 to March 31 for annual licences, or the exact consecutive dates selected for short-term licences. Excludes Atlantic salmon.",
+          "columns": [
+            "Licence category",
+            "Quebec resident",
+            "Non-resident",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Annual (under 65)",
+              "$26.73",
+              "$95.68",
+              "Valid April 1 – March 31"
+            ],
+            [
+              "Annual (65 and over)",
+              "$21.21",
+              "Not offered (pay $95.68)",
+              "Non-residents pay regular annual rate regardless of age"
+            ],
+            [
+              "7 consecutive days",
+              "Not offered",
+              "$57.67",
+              "Valid for selected dates"
+            ],
+            [
+              "3 consecutive days",
+              "$15.30",
+              "$38.36",
+              "Cheaper than two 1-day non-resident licences ($44.72)"
+            ],
+            [
+              "1 day",
+              "Not offered",
+              "$22.36",
+              "Valid for date printed on licence"
+            ],
+            [
+              "Mandatory catch-and-release",
+              "$15.30",
+              "$37.52",
+              "Valid at outfitting establishments only"
+            ],
+            [
+              "Lake Saint-Jean burbot (lotte)",
+              "$26.77",
+              "$86.16",
+              "Sold online and in Saguenay–Lac-Saint-Jean"
+            ],
+            [
+              "Replacement licence",
+              "$7.15",
+              "$7.15",
+              "For lost or damaged licences"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Gouvernement du Québec — Fishing licences and 2026–2027 fees",
+              "url": "https://www.quebec.ca/tourisme-loisirs-sport/activites-sportives-et-de-plein-air/peche-sportive/permis"
+            },
+            {
+              "title": "Gouvernement du Québec — Sport fishing licence rules (English)",
+              "url": "https://www.quebec.ca/en/tourism-recreation-sport/sporting-and-outdoor-activities/sport-fishing/fishing-licence"
+            }
+          ],
+          "checked": "2026-12-07"
+        },
+        {
+          "title": "2026–2027 Quebec Atlantic salmon licence fees (CAD, taxes incl.)",
+          "intro": "Verified on quebec.ca. Required to fish for Atlantic salmon anywhere in Quebec, and to fish for ANY species in a salmon river during salmon season.",
+          "columns": [
+            "Salmon licence type",
+            "Quebec resident",
+            "Non-resident",
+            "Tag & retention rule"
+          ],
+          "rows": [
+            [
+              "Annual Atlantic salmon",
+              "$59.76",
+              "$191.72",
+              "Includes 4 tags; annual retention cap is 4 salmon total"
+            ],
+            [
+              "3 consecutive days (small salmon)",
+              "$26.04",
+              "$51.08",
+              "Includes 1 tag; valid for small salmon only"
+            ],
+            [
+              "Mandatory catch-and-release",
+              "$26.04",
+              "$51.08",
+              "Season-long catch-and-release only (0 tags)"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Gouvernement du Québec — Fishing licences and 2026–2027 fees",
+              "url": "https://www.quebec.ca/tourisme-loisirs-sport/activites-sportives-et-de-plein-air/peche-sportive/permis"
+            },
+            {
+              "title": "Gouvernement du Québec — Sport fishing licence rules (English)",
+              "url": "https://www.quebec.ca/en/tourism-recreation-sport/sporting-and-outdoor-activities/sport-fishing/fishing-licence"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which Quebec fishing licence fits your trip?",
+        "intro": "Two non-resident 1-day licences ($44.72) cost more than a 3-day licence ($38.36), and two 7-day licences ($115.34) cost more than a full-year licence ($95.68).",
+        "rows": [
+          {
+            "trip": "2- or 3-day walleye, pike, or trout trip (non-resident)",
+            "permit": "Non-resident 3-day general licence ($38.36 CAD) — cheaper than two 1-day passes ($44.72).",
+            "authority": "Gouvernement du Québec",
+            "source": "https://www.quebec.ca/tourisme-loisirs-sport/activites-sportives-et-de-plein-air/peche-sportive/permis",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "1-week outfitter or ZEC lake trip (non-resident)",
+            "permit": "7-day general licence ($57.67 CAD) or Mandatory C&R ($37.52 CAD at outfitters only) + ZEC/outfitter access fees.",
+            "authority": "Gouvernement du Québec",
+            "source": "https://www.quebec.ca/tourisme-loisirs-sport/activites-sportives-et-de-plein-air/peche-sportive/permis",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Gaspé or North Shore Atlantic salmon river trip",
+            "permit": "Atlantic salmon annual ($191.72 non-res / $59.76 res) or catch-and-release ($51.08 / $26.04) + river access rights.",
+            "authority": "Gouvernement du Québec",
+            "source": "https://www.quebec.ca/tourisme-loisirs-sport/activites-sportives-et-de-plein-air/peche-sportive/permis",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Multiple trips or 8+ days across one season (non-resident)",
+            "permit": "Annual general licence ($95.68 CAD) — saves $19.66 over two 7-day licences ($115.34).",
+            "authority": "Gouvernement du Québec",
+            "source": "https://www.quebec.ca/tourisme-loisirs-sport/activites-sportives-et-de-plein-air/peche-sportive/permis",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Buy the right Quebec licence for April 1–March 31 ($26.73 res / $95.68 non-res annual; $22.36 1-day, $38.36 3-day, $57.67 7-day non-res CAD).",
+          "Buy a separate Atlantic salmon licence ($59.76 res / $191.72 non-res annual) before fishing any salmon river during salmon season.",
+          "Pack government-issued photo ID alongside your fishing licence — both are mandatory on the water.",
+          "Book separate ZEC, Sépaq wildlife reserve, or salmon-river access rights before driving to managed waters.",
+          "Verify your Quebec Fishing Zone (Zones 1–29) open dates, species quotas, and northern non-resident outfitter rules on quebec.ca."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a non-resident fishing licence in Quebec for 2026–2027?",
+          "a": "A non-resident general sportfishing licence costs $22.36 for 1 day, $38.36 for 3 consecutive days, $57.67 for 7 consecutive days, $95.68 for an annual licence (April 1–March 31), or $37.52 for mandatory catch-and-release at outfitters (CAD, taxes included)."
+        },
+        {
+          "q": "Do non-resident seniors get a discount on a Quebec fishing licence?",
+          "a": "No. While Quebec residents aged 65+ pay a reduced $21.21 annual fee, non-residents pay the standard $95.68 annual fee regardless of age."
+        },
+        {
+          "q": "Does a general Quebec fishing licence cover Atlantic salmon?",
+          "a": "No. You need a dedicated Atlantic salmon licence ($59.76 resident / $191.72 non-resident annual; $26.04 / $51.08 for 3-day small salmon or catch-and-release) plus local river access rights."
+        },
+        {
+          "q": "Can non-residents fish free during Quebec's Fête de la pêche?",
+          "a": "No. Quebec's annual Fête de la pêche licence exemption applies to Quebec residents only."
+        },
+        {
+          "q": "How many Atlantic salmon can I keep in Quebec per year?",
+          "a": "Quebec sets a strict annual cap of 4 kept Atlantic salmon per angler across the licence year (April 1–March 31), regardless of how many salmon licences you buy."
+        },
+        {
+          "q": "Do I need photo ID along with my Quebec fishing licence?",
+          "a": "Yes. Quebec requires you to carry both your fishing licence and government-issued photo ID on the water at all times."
+        },
+        {
+          "q": "Do I also need a ZEC or Sépaq permit in Quebec?",
+          "a": "Yes, if you fish inside a ZEC (controlled harvesting zone), Sépaq wildlife reserve, or managed salmon river; daily access rights are paid separately from the provincial licence."
+        },
+        {
+          "q": "Where can I buy a Quebec fishing licence online?",
+          "a": "Purchase online through Mon dossier chasse et pêche on quebec.ca or in person at authorized Quebec retail agents."
+        }
+      ]
     },
     {
       "id": "ca-saskatchewan",
@@ -3780,25 +4032,27 @@
         "url": "https://www.gob.mx/conapesca/es/documentos/conapesca-01-016-pesca-deportivo-recreativa"
       },
       "buyUrl": "https://tramites.ebajacalifornia.gob.mx/ventanillaunica/tramites/pesca",
-      "summary": "Visitors need an individual permit for recreational fishing from a boat or underwater. Shore fishing has a permit exemption, but catch limits and closed seasons still apply.",
+      "summary": "In Mexico, every person aboard a vessel conducting sport fishing — plus anglers spear-fishing/free-diving or fishing inland waters — must hold a personal federal CONAPESCA sportfishing permit: $204 MXN (1 day), $510 MXN (1 week), $766 MXN (1 month), or $1,021 MXN (1 year) in 2026. Recreational rod fishing from ocean shore does not require a federal permit.",
       "whoNeedsOne": [
-        "Mexican and foreign anglers fishing from boats.",
-        "Underwater recreational anglers."
+        "Every person aboard a vessel conducting sport fishing in Mexican marine waters (even non-fishing passengers on a boat carrying fishing gear).",
+        "Anyone free-diving/underwater fishing or sport fishing in Mexican inland waters (lakes and reservoirs such as El Salto or Baccarac)."
       ],
       "exemptions": [
-        "Recreational fishing from land does not require the national permit."
+        "Recreational anglers fishing from land/shore in coastal marine waters do not need a CONAPESCA individual sportfishing permit."
       ],
       "options": [
         {
-          "name": "Individual 1-day",
+          "name": "CONAPESCA individual permit (1 day)",
           "who": "any",
           "duration": "1 day",
           "price": 204,
           "currency": "MXN",
-          "water": "both"
+          "water": "both",
+          "compare": "short",
+          "tripDays": 1
         },
         {
-          "name": "Individual 1-week",
+          "name": "CONAPESCA individual permit (1 week)",
           "who": "any",
           "duration": "7 days",
           "price": 510,
@@ -3806,7 +4060,7 @@
           "water": "both"
         },
         {
-          "name": "Individual 1-month",
+          "name": "CONAPESCA individual permit (1 month)",
           "who": "any",
           "duration": "1 month",
           "price": 766,
@@ -3814,56 +4068,186 @@
           "water": "both"
         },
         {
-          "name": "Individual 1-year",
+          "name": "CONAPESCA individual permit (1 year)",
           "who": "any",
           "duration": "1 year",
           "price": 1021,
           "currency": "MXN",
-          "water": "both"
+          "water": "both",
+          "compare": "annual",
+          "tripDays": 365
         }
       ],
-      "extras": [],
-      "saltwater": "The shore exemption also applies at sea. Boat fishing requires a permit; marine protected areas have their own restrictions.",
-      "guidedTrips": "Baja California requires each person who fishes from a boat to hold an individual permit. Confirm whether the charter purchases it for you.",
-      "keyRules": [
-        "Follow the minimum sizes, closed seasons, catch limits and permitted gear.",
-        "Do not sell a recreational catch.",
-        "CONANP's Cabo Pulmo visitor page states that fishing inside the park is prohibited."
+      "extras": [
+        {
+          "name": "Baja California Sur (FONMAR) state fee",
+          "note": "Buying through BCS's FONMAR portal adds a $115 MXN state charge ($319 / $625 / $881 / $1,136 MXN total); federal CONAPESCA and Baja California portals charge the federal tariff only"
+        },
+        {
+          "name": "CONANP marine park wristband",
+          "note": "Separate conservation fee required inside protected federal marine parks such as Cabo Pulmo, Espíritu Santo, or Loreto Bay"
+        }
       ],
-      "howToBuy": "Use CONAPESCA's e5cinco service or the official Baja California permit shop. Baja California Sur also sells permits through FONMAR.",
+      "saltwater": "CONAPESCA permits cover both saltwater boat fishing and freshwater inland waters nationwide. Shore fishing in saltwater requires no permit, though bag limits and protected-species rules still apply.",
+      "guidedTrips": "Confirm whether your Cabo San Lucas, Puerto Vallarta, Cancún, or San Diego long-range charter includes the personal CONAPESCA permit or requires you to buy it beforehand. Boat permits do NOT replace each passenger's individual permit.",
+      "keyRules": [
+        "Every person aboard a boat carrying fishing gear in Mexican waters needs an individual permit — double-check full legal name and exact start date before paying, as official portals allow no refunds or edits.",
+        "Species reserved strictly for sport fishing within 50 nautical miles of shore include marlin, sailfish, swordfish, roosterfish, dolphinfish (dorado), and shad (sábalo/tarpon).",
+        "Daily bag limit under CONAPESCA sportfishing rules is 10 fish total per angler per day, with no more than 5 of any single species (and stricter caps of 1 billfish, 2 dorado/roosterfish/tarpon/halibut, etc.).",
+        "Inside CONANP National Marine Parks (such as Cabo Pulmo), no-take zones and separate park visitor fees apply."
+      ],
+      "howToBuy": "Buy online directly in Mexican Pesos through the official Baja California portal (tramites.ebajacalifornia.gob.mx/ventanillaunica/tramites/pesca), the Baja California Sur FONMAR portal (sportfishingbcs.gob.mx), or CONAPESCA (gob.mx/conapesca).",
       "sources": [
         {
-          "title": "CONAPESCA individual permit and shore exemption",
+          "title": "Baja California Official 2026 Sportfishing Permit Prices & Portal",
+          "url": "https://tramites.ebajacalifornia.gob.mx/ventanillaunica/tramites/pesca"
+        },
+        {
+          "title": "CONAPESCA — Individual Sportfishing Permit (CONAPESCA-01-016)",
           "url": "https://www.gob.mx/conapesca/es/documentos/conapesca-01-016-pesca-deportivo-recreativa"
         },
         {
-          "title": "Baja California official online permit shop",
-          "url": "https://sportfishing.bajacalifornia.gob.mx/"
-        },
-        {
-          "title": "Baja California individual permit requirement",
-          "url": "https://retys.bajacalifornia.gob.mx/Portal/TyS/1582"
-        },
-        {
-          "title": "Baja California Sur permit sales",
-          "url": "https://tramites.bcs.gob.mx/catX/venta-de-permisos-de-pesca-deportiva/"
-        },
-        {
-          "title": "CONANP Cabo Pulmo visitor rules",
-          "url": "https://www.gob.mx/conanp/documentos/parque-nacional-cabo-pulmo"
-        },
-        {
-          "title": "CONAPESCA sport fishing guide",
+          "title": "CONAPESCA — Official Sportfishing Guide",
           "url": "https://www.gob.mx/conapesca/documentos/guia-de-pesca-deportiva"
         },
         {
-          "title": "Baja California official 2026 permit prices and purchase page",
-          "url": "https://tramites.ebajacalifornia.gob.mx/ventanillaunica/tramites/pesca"
+          "title": "Baja California Sur FONMAR — Sportfishing Permits",
+          "url": "https://www.sportfishingbcs.gob.mx/"
+        },
+        {
+          "title": "CONANP — Cabo Pulmo National Park Visitor Rules",
+          "url": "https://www.gob.mx/conanp/documentos/parque-nacional-cabo-pulmo"
         }
       ],
-      "checked": "2026-11-28",
-      "checkOfficial": "The Baja California shop confirms the 2026 prices. Check CONAPESCA and CONANP for current shore, inland-water, and protected-area rules. The national document pages blocked this recheck; no free-fishing-day exemption was confirmed.",
-      "contentModified": "2026-11-15"
+      "checked": "2026-12-07",
+      "checkOfficial": "Check CONAPESCA (gob.mx/conapesca) and CONANP park pages for current marine park wristbands, biosphere permit rules, and annual Federal Law of Fees updates.",
+      "contentModified": "2026-12-07",
+      "title": "Mexico Fishing License: 2026 CONAPESCA Fees & Rules",
+      "description": "2026 Mexico CONAPESCA sportfishing license fees: $204 MXN 1-day, $510 1-week, $766 1-month, $1,021 1-year. Required for everyone aboard a fishing boat; marine shore fishing exempt.",
+      "feeTables": [
+        {
+          "title": "2026 Mexico CONAPESCA federal sportfishing permit fees (MXN)",
+          "intro": "Verified directly on the official Baja California 2026 permit portal (tramites.ebajacalifornia.gob.mx). Same federal fees apply to Mexican nationals and foreign visitors nationwide.",
+          "columns": [
+            "Permit duration",
+            "Federal fee (MXN)",
+            "BCS FONMAR portal total (incl. $115 state fee)",
+            "Break-even note"
+          ],
+          "rows": [
+            [
+              "1 day",
+              "$204 MXN",
+              "$319 MXN",
+              "Best for a single 1- or 2-day charter"
+            ],
+            [
+              "1 week (7 days)",
+              "$510 MXN",
+              "$625 MXN",
+              "Cheaper than three 1-day permits ($612 MXN)"
+            ],
+            [
+              "1 month",
+              "$766 MXN",
+              "$881 MXN",
+              "Cheaper than two 1-week permits ($1,020 MXN)"
+            ],
+            [
+              "1 year",
+              "$1,021 MXN",
+              "$1,136 MXN",
+              "Same as two 1-week permits ($1,020 MXN) — best for repeat Mexico anglers"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Baja California Official 2026 Sportfishing Permit Prices & Portal",
+              "url": "https://tramites.ebajacalifornia.gob.mx/ventanillaunica/tramites/pesca"
+            },
+            {
+              "title": "CONAPESCA — Individual Sportfishing Permit (CONAPESCA-01-016)",
+              "url": "https://www.gob.mx/conapesca/es/documentos/conapesca-01-016-pesca-deportivo-recreativa"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which Mexico fishing license fits your trip?",
+        "intro": "One federal CONAPESCA permit is valid across all Mexican states (Baja California, BCS/Cabo, Sinaloa, Jalisco, Quintana Roo, and inland bass lakes).",
+        "rows": [
+          {
+            "trip": "1- or 2-day charter in Cabo San Lucas, Puerto Vallarta, or Cancún",
+            "permit": "1-day permit ($204 MXN per day federal; $319 MXN via BCS FONMAR) for each person aboard.",
+            "authority": "CONAPESCA / FONMAR",
+            "source": "https://tramites.ebajacalifornia.gob.mx/ventanillaunica/tramites/pesca",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "3- to 7-day Baja, East Cape, or Lake El Salto bass trip",
+            "permit": "1-week permit ($510 MXN federal) — cheaper than three 1-day passes ($612 MXN).",
+            "authority": "CONAPESCA",
+            "source": "https://tramites.ebajacalifornia.gob.mx/ventanillaunica/tramites/pesca",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Two or more Mexico fishing trips in 12 months (or San Diego offshore runs into Mexican waters)",
+            "permit": "1-year permit ($1,021 MXN federal) — breaks even on the second weekly trip.",
+            "authority": "CONAPESCA",
+            "source": "https://tramites.ebajacalifornia.gob.mx/ventanillaunica/tramites/pesca",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Surf casting from an ocean beach",
+            "permit": "No federal CONAPESCA permit required for marine shore fishing; obey park and bag rules.",
+            "authority": "CONAPESCA",
+            "source": "https://www.gob.mx/conapesca/es/documentos/conapesca-01-016-pesca-deportivo-recreativa",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Buy a personal CONAPESCA permit for every person aboard a sportfishing boat ($204 1-day, $510 1-week, $766 1-month, $1,021 1-year MXN federal; +$115 via BCS FONMAR).",
+          "Double-check exact legal name and start date before paying — official portals allow no refunds or edits.",
+          "Check whether your charter captain includes individual permits or requires passengers to buy them in advance.",
+          "Purchase a separate CONANP wristband if fishing near federal marine parks such as Cabo Pulmo or Loreto Bay.",
+          "Follow CONAPESCA's 10-fish daily bag cap (max 5 per species; stricter caps on billfish, dorado, and roosterfish) and keep copies on board."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Mexico fishing license in 2026?",
+          "a": "Official 2026 federal CONAPESCA fees are $204 MXN for 1 day, $510 MXN for 1 week, $766 MXN for 1 month, and $1,021 MXN for 1 year. Purchasing through Baja California Sur's FONMAR portal adds a $115 MXN state charge."
+        },
+        {
+          "q": "Do I need a fishing license to fish from the beach in Mexico?",
+          "a": "No. CONAPESCA exempts recreational anglers fishing from ocean shore. You do need a permit to fish from any boat, kayak/panga, while free-diving, or in inland freshwater lakes."
+        },
+        {
+          "q": "Do non-fishing passengers on a charter boat in Mexico need a license?",
+          "a": "Yes. Official CONAPESCA and Baja California rules require every person aboard a vessel conducting sport fishing to hold an individual permit."
+        },
+        {
+          "q": "Is a Baja California online CONAPESCA permit valid in Cabo, Cancún, and Puerto Vallarta?",
+          "a": "Yes. CONAPESCA permits are federal licences valid in marine and inland waters throughout Mexico."
+        },
+        {
+          "q": "Does a Mexico fishing license cover Cabo Pulmo or Loreto National Park?",
+          "a": "No. Federal marine parks managed by CONANP enforce strict no-take zones and require a separate park wristband/conservation fee where fishing is allowed."
+        },
+        {
+          "q": "Can I fix a typo or get a refund on a Mexico fishing license?",
+          "a": "No. The official Baja California permit portal states clearly that there are no refunds and no corrections after payment, so verify names and exact dates before paying."
+        },
+        {
+          "q": "Do children need a fishing license on a boat in Mexico?",
+          "a": "Yes. Because Mexican regulations require every person aboard a sportfishing vessel to hold a permit without an age exemption, children riding on fishing boats need permits too."
+        },
+        {
+          "q": "Where can I buy an official Mexico fishing license online?",
+          "a": "Buy directly in MXN through tramites.ebajacalifornia.gob.mx/ventanillaunica/tramites/pesca (federal tariff) or sportfishingbcs.gob.mx (FONMAR BCS portal)."
+        }
+      ]
     },
     {
       "id": "ar-national",
@@ -8580,66 +8964,227 @@
         "url": "https://www.environmentagency.no/areas-of-activity/hunting-and-fishing/rules-for-recreational-fishing-in-rivers-and-lakes/"
       },
       "buyUrl": "https://fiskeravgift.miljodirektoratet.no/",
-      "summary": "Anglers aged 18 and above need the national fee payment for salmon, sea trout and migratory Arctic char in rivers and lakes. They also need the local water permit; ordinary freshwater fish require the local permission without that national fee.",
+      "summary": "Recreational sea angling with a rod or handline in Norway is free and requires no licence for residents or tourists. For inland rivers and lakes, anglers aged 18+ need a local landowner permit (fiskekort), and anyone aged 18+ fishing for anadromous salmon, sea trout, or Arctic char in rivers must ALSO pay the national fishing fee (fiskeravgift) to Miljødirektoratet. Tourist sea-fish export drops from 15 kg to 10 kg (twice per year, registered camps only) on January 1, 2027.",
       "whoNeedsOne": [
-        "Anglers aged 18 and above who fish for migratory salmonids in freshwater must pay the national fee.",
-        "Freshwater anglers must obtain the water owner's permission."
+        "Saltwater rod and handline anglers need NO licence.",
+        "Freshwater trout, grayling, pike, and perch anglers aged 16–18+ (age varies locally; under 16 always free in inland freshwater) need a local landowner fishing card (fiskekort).",
+        "Salmon, sea trout, and sea-run Arctic char anglers aged 18+ in rivers need BOTH the national state fishing fee (fiskeravgift) AND the local beat fiskekort."
       ],
       "exemptions": [
-        "Anglers under 18 do not pay the national fishing fee. Local permission can still be required."
+        "All rod and handline sea anglers in Norway's fjords and coastal waters fish licence-free.",
+        "Youth under 18 are exempt from the national salmon/sea-trout fishing fee (fiskeravgift).",
+        "Children under 16 fish free for non-anadromous inland freshwater species nationwide between January 1 and August 20 (under Norway's Salmon and Inland Fisheries Act)."
       ],
       "options": [],
       "extras": [
         {
-          "name": "Local fishing licence",
-          "when": "For the chosen river or lake, including when the national salmon fee is required.",
-          "price": null,
-          "currency": "NOK"
+          "name": "National fishing fee (fiskeravgift)",
+          "note": "Paid online at fiskeravgift.miljodirektoratet.no after January 1 each season; required for age 18+ fishing salmon, sea trout, or sea char in rivers"
+        },
+        {
+          "name": "Local landowner permit (fiskekort)",
+          "note": "Bought per river, beat, or lake from the local landowner association or inatur.no"
+        },
+        {
+          "name": "Tackle disinfection certificate",
+          "note": "Required on many Norwegian salmon rivers before fishing to prevent Gyrodactylus salaris"
         }
       ],
-      "saltwater": "Ordinary recreational sea angling does not require a fishing licence. Foreign visitors must use hand-held tackle and must not sell the catch.",
-      "guidedTrips": null,
+      "saltwater": "Sea angling with rod and handline is free for tourists and residents. Foreign tourists may only use handheld tackle (no nets, pots, or longlines) and may not sell their catch. Tourist fish export is restricted to registered tourist fishing camps: 15 kg twice/year in 2026, dropping to 10 kg twice/year on January 1, 2027 (age 12+ only; no separate trophy fish allowance).",
+      "guidedTrips": "On salmon rivers, every angler aged 18+ must pay the personal state fiskeravgift AND hold the river beat fiskekort. For saltwater trips where you plan to take fillets home, book a Directorate of Fisheries registered tourist fishing camp.",
       "keyRules": [
-        "Stay at least 100 metres from fish farms when fishing.",
-        "Observe sea-fish minimum sizes.",
-        "In 2026, tourists may export up to 15 kg of sea fish twice a year only through a registered tourist-fishing business.",
-        "The export allowance requires the visitor to be at least 12 and carry the required documentation."
+        "From January 1, 2027, Norway's tourist sea-fish export quota drops from 15 kg to 10 kg of fish or fish products, allowed up to twice per calendar year (age 12+ only, registered fishing camp documentation mandatory).",
+        "No extra trophy fish may be exported above the 15 kg (2026) / 10 kg (2027) quota; freshwater salmon, trout, and char are excluded from the sea-fish export quota.",
+        "Keep at least 100 metres away from aquaculture fish farms and respect minimum sea-fish sizes (such as halibut, cod, and coastal eel/spurdog bans).",
+        "For salmon and sea-trout rivers, carry your printed or digital fiskeravgift receipt AND your local beat fiskekort."
       ],
-      "howToBuy": "Sea rod fishing needs no licence. For salmon, sea trout or sea char in rivers, pay the national fee online, then buy the local fishing card (fiskekort) from the landowner or local association.",
+      "howToBuy": "Pay the national salmon/sea-trout fee online at fiskeravgift.miljodirektoratet.no (opens after January 1 for each calendar year) and buy local freshwater fiskekort from the landowner or local river association.",
       "sources": [
         {
-          "title": "Rules for fishing in rivers and lakes",
+          "title": "Norwegian Environment Agency — Rules for recreational fishing in rivers and lakes",
           "url": "https://www.environmentagency.no/areas-of-activity/hunting-and-fishing/rules-for-recreational-fishing-in-rivers-and-lakes/"
         },
         {
-          "title": "National fishing fee",
+          "title": "Miljødirektoratet — National fishing fee (fiskeravgift) portal",
           "url": "https://fiskeravgift.miljodirektoratet.no/"
         },
         {
-          "title": "Rules for tourist sea anglers",
-          "url": "https://www.fiskeridir.no/turistfiske/reglar-for-turistfiske"
-        },
-        {
-          "title": "Sea-fish export quota",
-          "url": "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota"
-        },
-        {
-          "title": "Official information for tourist anglers",
-          "url": "https://www.dsb.no/globalassets/regelverk/information_for_tourists_2018.pdf"
-        },
-        {
-          "title": "Pay the fishing fee (Norwegian Environment Agency)",
+          "title": "Miljødirektoratet — Pay the fishing fee (betale fiskeravgift)",
           "url": "https://www.miljodirektoratet.no/ansvarsomrader/arter-naturtyper/fiske/nar-kan-jeg-fiske-laks-sjoorret-og-sjoroye/betale-fiskeravgift/"
         },
         {
-          "title": "2025 fee notice (338 NOK)",
-          "url": "https://www.miljodirektoratet.no/aktuelt/fagmeldinger/2025/mai-2025/husk-fiskeravgiften-for-laksefisket-starter/"
+          "title": "Directorate of Fisheries (Fiskeridir) — Sea-fish export quota (2026 & Jan 1, 2027 change)",
+          "url": "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota"
+        },
+        {
+          "title": "Directorate of Fisheries — Rules for tourist sea anglers",
+          "url": "https://www.fiskeridir.no/turistfiske/reglar-for-turistfiske"
         }
       ],
-      "checked": "2026-11-20",
-      "checkOfficial": "Confirm national fee prices, local youth conditions, salmon closures and guide arrangements.",
-      "contentModified": "2026-11-20",
-      "licenceNeeded": "local"
+      "checked": "2026-12-07",
+      "checkOfficial": "The 2026 fiskeravgift portal closes at season end; the 2027 national fee opens after January 1, 2027 at fiskeravgift.miljodirektoratet.no. Check fiskeridir.no for minimum sea-fish sizes and protected zones.",
+      "contentModified": "2026-12-07",
+      "licenceNeeded": "local",
+      "title": "Norway Fishing License: Sea Rules, Fees & 2027 Quota",
+      "description": "Saltwater rod fishing in Norway is free, but tourist fish export drops from 15 kg to 10 kg on Jan 1, 2027 (registered camps only). Salmon/sea-trout rivers require state fiskeravgift (18+) plus local fiskekort.",
+      "feeTables": [
+        {
+          "title": "Norway fishing licence & permit matrix by water type",
+          "intro": "Verified on miljodirektoratet.no, environmentagency.no, and fiskeridir.no. Saltwater rod angling is free; inland and salmon rivers have separate state and local fees.",
+          "columns": [
+            "Water & target",
+            "State fiskeravgift",
+            "Local fiskekort",
+            "Key age & gear rule"
+          ],
+          "rows": [
+            [
+              "Saltwater fjords & coast (cod, halibut, pollock, mackerel)",
+              "Not required",
+              "Not required",
+              "Free for all ages; tourists restricted to rod & handline only"
+            ],
+            [
+              "Inland freshwater lakes & rivers (brown trout, perch, pike, grayling)",
+              "Not required",
+              "Required (landowner)",
+              "Youth under 16 fish free Jan 1–Aug 20"
+            ],
+            [
+              "Salmon, sea trout & sea-run Arctic char in rivers",
+              "Required (age 18+)",
+              "Required (beat/river)",
+              "Pay state fee after Jan 1 at fiskeravgift.miljodirektoratet.no + check disinfection rules"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Norwegian Environment Agency — Rules for recreational fishing in rivers and lakes",
+              "url": "https://www.environmentagency.no/areas-of-activity/hunting-and-fishing/rules-for-recreational-fishing-in-rivers-and-lakes/"
+            },
+            {
+              "title": "Miljødirektoratet — National fishing fee (fiskeravgift) portal",
+              "url": "https://fiskeravgift.miljodirektoratet.no/"
+            }
+          ],
+          "checked": "2026-12-07"
+        },
+        {
+          "title": "Norway tourist sea-fish export quota (2026 vs. January 1, 2027)",
+          "intro": "Verified directly on fiskeridir.no/english/sea-angling-in-norway/export-quota. Applies strictly to marine fish caught through registered tourist fishing businesses.",
+          "columns": [
+            "Rule",
+            "Through Dec 31, 2026",
+            "From Jan 1, 2027",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Export weight cap",
+              "15 kg fish or products",
+              "10 kg fish or products",
+              "Up to twice per calendar year; no extra trophy fish"
+            ],
+            [
+              "Minimum angler age",
+              "12 years and older",
+              "12 years and older",
+              "Must be named on camp export document"
+            ],
+            [
+              "Camp registration",
+              "Mandatory registered camp",
+              "Mandatory registered camp",
+              "Unregistered stays = 0 kg sea-fish export allowed"
+            ],
+            [
+              "Freshwater species (salmon, trout, char)",
+              "Excluded from sea quota",
+              "Excluded from sea quota",
+              "Not counted toward the 15 kg / 10 kg marine cap"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Norwegian Environment Agency — Rules for recreational fishing in rivers and lakes",
+              "url": "https://www.environmentagency.no/areas-of-activity/hunting-and-fishing/rules-for-recreational-fishing-in-rivers-and-lakes/"
+            },
+            {
+              "title": "Miljødirektoratet — National fishing fee (fiskeravgift) portal",
+              "url": "https://fiskeravgift.miljodirektoratet.no/"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "What permits do you need for a Norway fishing trip?",
+        "intro": "Your exact permit depends on whether you fish saltwater fjords, inland trout waters, or Atlantic salmon rivers.",
+        "rows": [
+          {
+            "trip": "Fjord or Lofoten sea-angling trip (taking fillets home)",
+            "permit": "No fishing licence needed; stay at a registered tourist fishing camp to qualify for the 15 kg (2026) / 10 kg (from Jan 1, 2027) export quota.",
+            "authority": "Fiskeridirektoratet",
+            "source": "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Atlantic salmon, sea trout, or sea-char river trip (age 18+)",
+            "permit": "National state fiskeravgift (fiskeravgift.miljodirektoratet.no) + local river beat fiskekort + tackle disinfection where required.",
+            "authority": "Miljødirektoratet & Landowner",
+            "source": "https://fiskeravgift.miljodirektoratet.no/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Inland brown trout, grayling, or pike fishing (lakes & non-salmon streams)",
+            "permit": "Local landowner fiskekort only (no state fiskeravgift needed); youth under 16 free Jan 1–Aug 20.",
+            "authority": "Norwegian Environment Agency",
+            "source": "https://www.environmentagency.no/areas-of-activity/hunting-and-fishing/rules-for-recreational-fishing-in-rivers-and-lakes/",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Fish saltwater fjords and coast licence-free with rod and handline only (no nets, pots, or longlines for foreign tourists).",
+          "Book a Directorate of Fisheries registered tourist fishing camp if you plan to export marine fillets (15 kg twice/yr in 2026 -> 10 kg twice/yr from Jan 1, 2027; age 12+).",
+          "Pay the state fiskeravgift online at fiskeravgift.miljodirektoratet.no (after Jan 1 each year) if aged 18+ and fishing salmon, sea trout, or sea char in rivers.",
+          "Buy the local landowner fiskekort for every inland lake or river beat before casting.",
+          "Disinfect wading gear and tackle where required on Norwegian salmon rivers and stay 100 m clear of aquaculture pens."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do you need a fishing licence for sea fishing in Norway?",
+          "a": "No. Saltwater angling with a rod or handline is free for both residents and foreign tourists across Norway's fjords and coast."
+        },
+        {
+          "q": "What is Norway's tourist fish export limit in 2026 and 2027?",
+          "a": "Under Fiskeridirektoratet rules, tourists aged 12+ fishing through a registered tourist fishing camp may export up to 15 kg twice per calendar year in 2026, dropping to 10 kg twice per calendar year starting January 1, 2027."
+        },
+        {
+          "q": "Can I export sea fish from Norway if I rent a private cabin not registered as a fishing camp?",
+          "a": "No. Only tourists who fish through a registered tourist fishing business and carry official export documentation from that business may take marine fish out of Norway."
+        },
+        {
+          "q": "Who has to pay Norway's national fishing fee (fiskeravgift)?",
+          "a": "Anyone aged 18 or older fishing for anadromous salmon, sea trout, or Arctic char in Norwegian rivers and lakes must pay the national state fiskeravgift in addition to buying a local river fiskekort."
+        },
+        {
+          "q": "When can I pay the 2027 Norway fishing fee?",
+          "a": "According to fiskeravgift.miljodirektoratet.no, the 2026 season portal has closed and the 2027 fiskeravgift opens for payment after January 1, 2027."
+        },
+        {
+          "q": "Do children need a fishing licence in Norway?",
+          "a": "No. Youth under 18 do not pay the state fiskeravgift for salmon rivers, sea angling is free for all ages, and youth under 16 fish free in inland freshwater from January 1 to August 20."
+        },
+        {
+          "q": "Can tourists export a trophy fish on top of Norway's 10 kg / 15 kg limit?",
+          "a": "No. Fiskeridirektoratet explicitly states that you cannot export a trophy fish in addition to the export quota."
+        },
+        {
+          "q": "Do freshwater salmon or trout count toward Norway's marine export quota?",
+          "a": "No. Fiskeridirektoratet confirms that salmon, trout, char, and other freshwater species are excluded from the sea-fish export quota."
+        }
+      ]
     },
     {
       "id": "pl-poland",
@@ -8976,24 +9521,27 @@
         "url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_polovnictvo-a-rybarstvo/"
       },
       "buyUrl": "https://esrz.sk/",
-      "summary": "Anglers need both a municipal fishing card and a permit for the fishing ground. The inexpensive municipal card alone does not authorise access to a river or lake.",
+      "summary": "Fishing in Slovakia requires two documents under Act No. 216/2018 Coll.: a municipal state fishing card (rybársky lístok: €3 week, €5 month, €10 year, €25 three-year; fee-exempt under 15) AND a water-specific fishing permit (povolenie na rybolov) from the Slovak Anglers Union (SRZ) or fishery operator. On SRZ Council waters such as the Danube, adult non-member guest permits cost €40/day or €150/week.",
       "whoNeedsOne": [
-        "Anglers need the fishing card and the water manager's fishing permit."
+        "Every angler (resident or foreign visitor) needs both a state rybársky lístok AND a valid water permit (povolenie na rybolov).",
+        "Children under 15 still require a rybársky lístok, though they are exempt from the state administrative fee."
       ],
       "exemptions": [
-        "Children under 15 are exempt from the municipal card fee, not from the card requirement."
+        "Children under 15 pay €0 administrative fee for the municipal rybársky lístok (permit rules still apply)."
       ],
       "options": [
         {
-          "name": "Municipal fishing card",
+          "name": "Municipal fishing card (rybársky lístok, 1 week)",
           "who": "any",
           "duration": "1 week",
           "price": 3,
           "currency": "EUR",
-          "water": "freshwater"
+          "water": "freshwater",
+          "compare": "short",
+          "tripDays": 7
         },
         {
-          "name": "Municipal fishing card",
+          "name": "Municipal fishing card (rybársky lístok, 1 month)",
           "who": "any",
           "duration": "1 month",
           "price": 5,
@@ -9001,46 +9549,225 @@
           "water": "freshwater"
         },
         {
-          "name": "Municipal fishing card",
+          "name": "Municipal fishing card (rybársky lístok, 1 year)",
           "who": "any",
           "duration": "1 year",
           "price": 10,
+          "currency": "EUR",
+          "water": "freshwater",
+          "compare": "annual",
+          "tripDays": 365
+        },
+        {
+          "name": "Municipal fishing card (rybársky lístok, 3 years)",
+          "who": "any",
+          "duration": "3 years",
+          "price": 25,
           "currency": "EUR",
           "water": "freshwater"
         }
       ],
       "extras": [
         {
-          "name": "Fishing-ground permit",
-          "when": "For the chosen water, in addition to the municipal fishing card.",
-          "price": null,
-          "currency": "EUR"
+          "name": "SRZ Council Danube / council-water guest permit (non-member adult)",
+          "note": "€40.00/day or €150.00/week on listed SRZ Council waters (srzrada.sk); local club waters set their own guest rates"
+        },
+        {
+          "name": "SRZ member guest permit (council waters)",
+          "note": "€15.00/day or €40.00/week for adult SRZ members; €5.00/week child member, €10.00/week child non-member"
         }
       ],
-      "saltwater": null,
-      "guidedTrips": null,
+      "saltwater": "Slovakia is landlocked; all fisheries are freshwater rivers, reservoirs, and ponds regulated under Act No. 216/2018 Coll.",
+      "guidedTrips": "A guide does not replace your personal municipal rybársky lístok or SRZ guest permit. Carry both documents, your catch log, and photo ID on the bank.",
       "keyRules": [
-        "Obtain both the card and the fishing-ground permit.",
-        "Return the permit with the completed catch record after use, as instructed by the issuer."
+        "The state rybársky lístok alone never grants fishing access; you must also hold a water permit for the exact river or reservoir number (revír).",
+        "Carry your rybársky lístok, water permit (povolenie), attendance/catch log (záznam o dochádzke), and photo ID/passport at all times.",
+        "Respect water classifications: trout waters (pstruhové), grayling/lipňové waters, and carp waters (kaprové) have distinct open seasons and bait/hook rules."
       ],
-      "howToBuy": "First get the fishing card at a municipal office or through the slovensko.sk e-service. Then buy a guest permit for the water from the Slovak Fishing Union online, or from the fishery user.",
+      "howToBuy": "Get the state rybársky lístok at any Slovak municipal office (obecný/mestský úrad) or via slovensko.sk, then buy SRZ Council guest permits online through esrz.sk / srzrada.sk or from the local SRZ club for local revírs.",
       "sources": [
         {
-          "title": "Fishing card and water permit",
+          "title": "Slovensko.sk — Fishing card (rybársky lístok) and water permit rules",
           "url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_polovnictvo-a-rybarstvo/"
         },
         {
-          "title": "Guest permits and 2026 prices, Slovak Fishing Union",
+          "title": "Slovak Anglers Union (SRZ Rada) — 2026 guest permits (hosťovacie povolenia)",
           "url": "https://srzrada.sk/hostovacie-povolenia/"
         },
         {
-          "title": "Fishing card e-service",
+          "title": "Slovensko.sk — Electronic service for rybársky lístok",
           "url": "https://www.slovensko.sk/sk/detail-sluzby?externalCode=sluzba_egov_385"
         }
       ],
-      "checked": "2026-12-06",
-      "checkOfficial": "Confirm the water permit price, return deadline, visitor documents and guide arrangements.",
-      "contentModified": "2026-11-20"
+      "checked": "2026-12-07",
+      "checkOfficial": "Check the exact revír number and local SRZ organization guest-permit price on srzrada.sk before fishing, as trout rivers and local club waters have separate tariffs and seasons.",
+      "contentModified": "2026-12-07",
+      "title": "Slovakia Fishing License: 2026 State & SRZ Fees",
+      "description": "2026 Slovakia fishing licence rules under Act 216/2018: municipal rybársky lístok (€3 wk, €5 mo, €10 yr, €25 3-yr; under 15 free) plus SRZ guest water permit (€40/day, €150/wk on Danube).",
+      "feeTables": [
+        {
+          "title": "Slovakia state fishing card (rybársky lístok) fees — Act No. 216/2018",
+          "intro": "Issued by any town or municipal office (and via slovensko.sk) to both Slovak residents and foreign visitors.",
+          "columns": [
+            "Card duration",
+            "Adult fee (15+)",
+            "Children under 15",
+            "Issuing authority"
+          ],
+          "rows": [
+            [
+              "1 week (7 days)",
+              "€3.00",
+              "Free (card still required)",
+              "Municipal office / slovensko.sk"
+            ],
+            [
+              "1 month",
+              "€5.00",
+              "Free (card still required)",
+              "Municipal office / slovensko.sk"
+            ],
+            [
+              "1 year",
+              "€10.00",
+              "Free (card still required)",
+              "Municipal office / slovensko.sk"
+            ],
+            [
+              "3 years",
+              "€25.00",
+              "Free (card still required)",
+              "Municipal office / slovensko.sk"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Slovensko.sk — Fishing card (rybársky lístok) and water permit rules",
+              "url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_polovnictvo-a-rybarstvo/"
+            },
+            {
+              "title": "Slovak Anglers Union (SRZ Rada) — 2026 guest permits (hosťovacie povolenia)",
+              "url": "https://srzrada.sk/hostovacie-povolenia/"
+            }
+          ],
+          "checked": "2026-12-07"
+        },
+        {
+          "title": "SRZ Council guest permits (hosťovacie povolenia) — Danube & council waters",
+          "intro": "Live prices published on srzrada.sk/hostovacie-povolenia/ for SRZ Council waters (including Danube sections 1–3 and major reservoirs). Local SRZ club waters set separate daily/weekly guest fees.",
+          "columns": [
+            "Angler category",
+            "Daily guest permit",
+            "Weekly guest permit",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Adult non-member (nečlen SRZ)",
+              "€40.00",
+              "€150.00",
+              "Buy online via esrz.sk after ID registration"
+            ],
+            [
+              "Adult SRZ member (člen SRZ)",
+              "€15.00",
+              "€40.00",
+              "Requires active SRZ membership"
+            ],
+            [
+              "Child non-member (deti nečlen)",
+              "Not listed",
+              "€10.00",
+              "Weekly council guest permit"
+            ],
+            [
+              "Child SRZ member (deti člen)",
+              "Not listed",
+              "€5.00",
+              "Weekly council guest permit"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Slovensko.sk — Fishing card (rybársky lístok) and water permit rules",
+              "url": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_polovnictvo-a-rybarstvo/"
+            },
+            {
+              "title": "Slovak Anglers Union (SRZ Rada) — 2026 guest permits (hosťovacie povolenia)",
+              "url": "https://srzrada.sk/hostovacie-povolenia/"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "How to license a fishing trip in Slovakia",
+        "intro": "Always secure the cheap municipal card first, then purchase the water-specific SRZ guest permit for your exact river or reservoir code (revír).",
+        "rows": [
+          {
+            "trip": "1- to 7-day visitor trip on Danube or SRZ Council reservoirs",
+            "permit": "1-week rybársky lístok (€3) + SRZ Council non-member guest permit (€40/day or €150/week via esrz.sk).",
+            "authority": "Municipal office & SRZ Rada",
+            "source": "https://srzrada.sk/hostovacie-povolenia/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Trout or grayling fly-fishing on Váh, Poprad, or Hron beats",
+            "permit": "Municipal rybársky lístok (€3–€10) + local SRZ club guest permit for that exact trout revír.",
+            "authority": "Local SRZ organization",
+            "source": "https://srzrada.sk/hostovacie-povolenia/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Multi-trip annual visiting angler",
+            "permit": "1-year rybársky lístok (€10) saves over buying four separate weekly cards (€12).",
+            "authority": "Slovensko.sk / Municipality",
+            "source": "https://www.slovensko.sk/sk/zivotne-situacie/zivotna-situacia/_polovnictvo-a-rybarstvo/",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Obtain your state municipal rybársky lístok (€3 week, €5 month, €10 year, €25 3-year; under 15 fee-exempt) with your passport.",
+          "Buy the separate water permit (povolenie na rybolov) for your exact revír code (SRZ Council Danube non-member: €40/day or €150/week via esrz.sk).",
+          "Confirm whether your river is classified as trout (pstruhové), grayling (lipňové), or carp (kaprové) before selecting tackle.",
+          "Fill in your attendance and catch log (záznam o dochádzke) before making your first cast.",
+          "Carry rybársky lístok, water permit, catch log, and photo ID/passport together at the water."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a fishing licence in Slovakia?",
+          "a": "The state municipal fishing card (rybársky lístok) costs €3 for 1 week, €5 for 1 month, €10 for 1 year, or €25 for 3 years. You must also buy a separate water permit (povolenie), which costs €40/day or €150/week for adult non-members on SRZ Council Danube waters."
+        },
+        {
+          "q": "Can I fish in Slovakia with only a rybársky lístok?",
+          "a": "No. The municipal rybársky lístok is only your state eligibility card; fishing without a valid water permit (povolenie na rybolov) for the exact revír is illegal under Act No. 216/2018."
+        },
+        {
+          "q": "Can foreign tourists buy a Slovak fishing licence without taking a test?",
+          "a": "Yes. Foreign visitors can buy a municipal rybársky lístok with a passport and purchase non-member guest permits (hosťovacie povolenia) without taking the SRZ membership exam."
+        },
+        {
+          "q": "Where do I buy a Slovakia guest fishing permit online?",
+          "a": "SRZ Council guest permits for Danube and council-managed waters can be bought online after registering an ID through esrz.sk / srzrada.sk."
+        },
+        {
+          "q": "Do children under 15 need a fishing licence in Slovakia?",
+          "a": "Children under 15 are exempt from paying the state administrative fee for a rybársky lístok, but they still need the document issued and a valid youth water permit (€10/week non-member on council waters)."
+        },
+        {
+          "q": "What documents must I carry while fishing in Slovakia?",
+          "a": "Carry your rybársky lístok, your valid water permit (povolenie na rybolov), your catch/attendance log (záznam o dochádzke), and government photo ID or passport."
+        },
+        {
+          "q": "Are Slovak trout and carp waters open year-round?",
+          "a": "No. Trout, grayling, and carp waters have distinct open seasons, hook/bait restrictions, and species closed seasons set under Act No. 216/2018 and SRZ fishery orders."
+        },
+        {
+          "q": "Can I buy a 1-day SRZ permit by SMS?",
+          "a": "SRZ Rada offers SMS 1-day permits on listed council waters for registered users, though international SIM cards may not work; online purchase via esrz.sk is more reliable for foreign visitors."
+        }
+      ]
     },
     {
       "id": "si-slovenia",
@@ -10401,25 +11128,28 @@
         "url": "https://www.nidirect.gov.uk/articles/angling-rod-licences-explained"
       },
       "buyUrl": "https://www.nidirect.gov.uk/services/buy-rod-licences-permits-and-river-bush-day-tickets",
-      "summary": "Anglers need a rod licence for the correct DAERA or Loughs Agency area and a separate water permit or day ticket. An England and Wales licence does not cover Northern Ireland.",
+      "summary": "To fish freshwater in Northern Ireland from age 12, you need two items: a rod licence (DAERA for most of NI, or Loughs Agency for Foyle and Carlingford) AND a permit or day ticket from the fishery owner. DAERA season licences cost £17 for adults (19–59), £5 for 60+ or qualifying disability, £2 for ages 12–18, £3.50 for 3 days, and £9 for 14 days; under 12s fish free.",
       "whoNeedsOne": [
-        "DAERA anglers aged 12 and above need the applicable rod licence.",
-        "Anglers of all ages need a licence in the Loughs Agency area."
+        "Freshwater anglers aged 12 and over need both a rod licence and a separate water permit or day ticket.",
+        "DAERA covers most of Northern Ireland; the Loughs Agency covers the Foyle and Carlingford catchments.",
+        "No rod licence is required for sea angling from the coast or a boat in Northern Ireland."
       ],
       "exemptions": [
-        "In the DAERA area, children under 12 do not need a rod licence. Water-permit conditions still apply."
+        "Children under 12 do not need a DAERA rod licence (allowed 1 rod for game or 2 rods for coarse fishing)."
       ],
       "options": [
         {
-          "name": "DAERA game licence, one rod",
+          "name": "DAERA game licence (3 consecutive days, 1 rod)",
           "who": "any",
           "duration": "3 consecutive days",
           "price": 3.5,
           "currency": "GBP",
-          "water": "both"
+          "water": "freshwater",
+          "compare": "short",
+          "tripDays": 3
         },
         {
-          "name": "DAERA coarse licence, two rods",
+          "name": "DAERA coarse licence (3 consecutive days, 2 rods)",
           "who": "any",
           "duration": "3 consecutive days",
           "price": 3.5,
@@ -10427,65 +11157,279 @@
           "water": "freshwater"
         },
         {
-          "name": "DAERA game licence, one rod",
+          "name": "DAERA game licence (14 consecutive days, 1 rod)",
           "who": "any",
           "duration": "14 consecutive days",
-          "price": 9,
+          "price": 9.0,
           "currency": "GBP",
-          "water": "both"
+          "water": "freshwater"
         },
         {
-          "name": "DAERA coarse licence, two rods",
+          "name": "DAERA coarse licence (14 consecutive days, 2 rods)",
           "who": "any",
           "duration": "14 consecutive days",
-          "price": 9,
+          "price": 9.0,
+          "currency": "GBP",
+          "water": "freshwater"
+        },
+        {
+          "name": "DAERA season game licence (age 19-59, 1 rod)",
+          "who": "any",
+          "duration": "January to December",
+          "price": 17.0,
+          "currency": "GBP",
+          "water": "freshwater",
+          "compare": "annual",
+          "tripDays": 365
+        },
+        {
+          "name": "DAERA season coarse licence (age 19-59, 2 rods)",
+          "who": "any",
+          "duration": "January to December",
+          "price": 17.0,
+          "currency": "GBP",
+          "water": "freshwater"
+        },
+        {
+          "name": "DAERA season concession (age 60+ or qualifying disability)",
+          "who": "any",
+          "duration": "January to December",
+          "price": 5.0,
+          "currency": "GBP",
+          "water": "freshwater"
+        },
+        {
+          "name": "DAERA juvenile season licence (age 12-18)",
+          "who": "any",
+          "duration": "January to December",
+          "price": 2.0,
           "currency": "GBP",
           "water": "freshwater"
         }
       ],
       "extras": [
         {
-          "name": "Water permit or day ticket",
-          "when": "For the chosen public, club or private fishery, in addition to the rod licence.",
-          "price": null,
-          "currency": "GBP"
+          "name": "DAERA Public Angling Estate permit or club day ticket",
+          "note": "Required in addition to a rod licence before fishing any freshwater water"
         },
         {
-          "name": "DAERA/Loughs Agency endorsement",
-          "when": "To extend the relevant rod licence to both authorities' areas; water permission remains separate.",
-          "price": 1,
-          "currency": "GBP"
+          "name": "Cross-border Loughs Agency / DAERA endorsement (£1.00)",
+          "note": "Extends an existing DAERA or Loughs Agency rod licence across both NI jurisdictions"
         }
       ],
-      "saltwater": "Ordinary sea angling needs no rod licence. Salmon and sea trout require a game rod licence.",
-      "guidedTrips": null,
+      "saltwater": "Sea angling from Northern Ireland's coast or boats does not require a DAERA rod licence, though marine size limits and bass rules still apply.",
+      "guidedTrips": "Guided freshwater trips still require each angler aged 12+ to hold their own rod licence plus the water permit or day ticket for that beat.",
       "keyRules": [
-        "Use the licence for the correct authority's area.",
-        "Do not split a short-term licence across non-consecutive dates.",
-        "A DAERA game licence allows only one rod at a time."
+        "Carry both your rod licence AND your water permit (Public Angling Estate permit or club day ticket) when fishing inland.",
+        "A DAERA game licence covers 1 rod at a time for either game or coarse fishing; a coarse licence covers 2 rods at a time for coarse fish only.",
+        "Short-term 3-day and 14-day licences run for consecutive days and cannot be split across weeks.",
+        "Check whether your river sits in the DAERA region or the Loughs Agency (Foyle/Carlingford) catchment before buying."
       ],
-      "howToBuy": "Buy DAERA licences and public-water permits online or from distributors. Use the Loughs Agency eLicence service for its area.",
+      "howToBuy": "Buy DAERA rod licences, Public Angling Estate permits, and River Bush day tickets online at nidirect.gov.uk, or buy Loughs Agency licences through elicence.loughs-agency.org.",
       "sources": [
         {
-          "title": "Rod licences and separate water permits",
+          "title": "nidirect — Angling rod licences explained",
           "url": "https://www.nidirect.gov.uk/articles/angling-rod-licences-explained"
         },
         {
-          "title": "Short-term and tourist licence prices",
-          "url": "https://www.nidirect.gov.uk/articles/short-term-and-tourist-rod-licence-prices-daera"
-        },
-        {
-          "title": "DAERA game licence ages and exemptions",
+          "title": "nidirect — Game rod licence prices (DAERA)",
           "url": "https://www.nidirect.gov.uk/articles/game-rod-licence-prices-daera"
         },
         {
-          "title": "Buy licences and permits",
+          "title": "nidirect — Coarse rod licence prices (DAERA)",
+          "url": "https://www.nidirect.gov.uk/articles/coarse-rod-licence-prices-daera"
+        },
+        {
+          "title": "nidirect — Short-term and tourist rod licence prices (DAERA)",
+          "url": "https://www.nidirect.gov.uk/articles/short-term-and-tourist-rod-licence-prices-daera"
+        },
+        {
+          "title": "nidirect — Buy rod licences, permits, and River Bush day tickets",
           "url": "https://www.nidirect.gov.uk/services/buy-rod-licences-permits-and-river-bush-day-tickets"
         }
       ],
-      "checked": "2026-11-21",
-      "checkOfficial": "Check Loughs Agency prices, the specific water permit and guide arrangements.",
-      "contentModified": "2026-11-15"
+      "checked": "2026-12-07",
+      "checkOfficial": "Confirm Public Angling Estate permit prices and Loughs Agency Foyle/Carlingford salmon tag rules on nidirect.gov.uk and loughs-agency.org before your trip.",
+      "contentModified": "2026-12-07",
+      "title": "Northern Ireland Fishing Licence: 2026 DAERA Fees",
+      "description": "2026 Northern Ireland fishing licence fees: DAERA season £17 (£5 age 60+, £2 youth 12-18), 3-day £3.50, 14-day £9, under 12 free, plus water permit and Loughs Agency rules.",
+      "feeTables": [
+        {
+          "title": "DAERA season rod licence prices (valid January to December)",
+          "intro": "Prices verified on nidirect.gov.uk. Both residents and visiting anglers pay the same DAERA rod licence rates.",
+          "columns": [
+            "Age or category",
+            "Game licence (1 rod, game or coarse)",
+            "Coarse licence (2 rods, coarse only)",
+            "Validity"
+          ],
+          "rows": [
+            [
+              "Under 12 years old",
+              "Free (no licence needed)",
+              "Free (no licence needed)",
+              "Year-round"
+            ],
+            [
+              "Juvenile (12 to 18 years)",
+              "£2.00",
+              "£2.00",
+              "Jan–Dec"
+            ],
+            [
+              "Adult (19 to 59 years)",
+              "£17.00",
+              "£17.00",
+              "Jan–Dec"
+            ],
+            [
+              "Concession (60 years and over)",
+              "£5.00",
+              "£5.00",
+              "Jan–Dec"
+            ],
+            [
+              "Anglers with a qualifying disability",
+              "£5.00",
+              "£5.00",
+              "Jan–Dec"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "nidirect — Angling rod licences explained",
+              "url": "https://www.nidirect.gov.uk/articles/angling-rod-licences-explained"
+            },
+            {
+              "title": "nidirect — Game rod licence prices (DAERA)",
+              "url": "https://www.nidirect.gov.uk/articles/game-rod-licence-prices-daera"
+            }
+          ],
+          "checked": "2026-12-07"
+        },
+        {
+          "title": "DAERA short-term & tourist rod licence prices",
+          "intro": "Short-term licences are valid for consecutive calendar days only. Buying two 14-day licences (£18.00) costs more than an adult season licence (£17.00).",
+          "columns": [
+            "Licence type",
+            "Rods allowed",
+            "Price (GBP)",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "3-day game rod licence",
+              "1 rod (game or coarse)",
+              "£3.50",
+              "3 consecutive days"
+            ],
+            [
+              "3-day coarse rod licence",
+              "2 rods (coarse only)",
+              "£3.50",
+              "3 consecutive days"
+            ],
+            [
+              "14-day game rod licence",
+              "1 rod (game or coarse)",
+              "£9.00",
+              "14 consecutive days"
+            ],
+            [
+              "14-day coarse rod licence",
+              "2 rods (coarse only)",
+              "£9.00",
+              "14 consecutive days"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "nidirect — Angling rod licences explained",
+              "url": "https://www.nidirect.gov.uk/articles/angling-rod-licences-explained"
+            },
+            {
+              "title": "nidirect — Game rod licence prices (DAERA)",
+              "url": "https://www.nidirect.gov.uk/articles/game-rod-licence-prices-daera"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which Northern Ireland fishing licence fits your trip?",
+        "intro": "Remember the two-document rule: a rod licence alone does not grant access to a river or lough. Add the water permit or day ticket for your specific venue.",
+        "rows": [
+          {
+            "trip": "Weekend trout or pike trip in DAERA waters (Lough Erne, Lough Neagh, Lower Bann)",
+            "permit": "3-day DAERA game (£3.50, 1 rod) or coarse (£3.50, 2 rods) licence + DAERA Public Angling Estate permit or club day ticket.",
+            "authority": "DAERA / nidirect",
+            "source": "https://www.nidirect.gov.uk/articles/short-term-and-tourist-rod-licence-prices-daera",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Two-week holiday or multiple visits in one calendar year",
+            "permit": "14-day licence (£9.00) for one trip; buy the £17.00 season licence if making two 14-day trips (£18.00).",
+            "authority": "DAERA / nidirect",
+            "source": "https://www.nidirect.gov.uk/articles/game-rod-licence-prices-daera",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Fishing both DAERA waters and Foyle/Carlingford rivers",
+            "permit": "Buy your primary licence in the first area plus the £1.00 cross-agency endorsement to cover both jurisdictions.",
+            "authority": "DAERA & Loughs Agency",
+            "source": "https://www.nidirect.gov.uk/articles/angling-rod-licences-explained",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Saltwater shore or boat fishing off the Antrim or Down coast",
+            "permit": "No DAERA rod licence required; follow UK marine minimum sizes and bass limits.",
+            "authority": "DAERA",
+            "source": "https://www.nidirect.gov.uk/articles/angling-rod-licences-explained",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Confirm whether your water sits inside DAERA jurisdiction or the Loughs Agency (Foyle & Carlingford) catchment.",
+          "Buy both your DAERA rod licence (£3.50 3-day, £9 14-day, £17 season, £5 age 60+) AND your Public Angling Estate permit or club day ticket.",
+          "Add the £1.00 cross-agency endorsement if your trip crosses between DAERA and Loughs Agency rivers.",
+          "Match rod count to your licence: 1 rod for a DAERA game licence (covers game or coarse), 2 rods for a coarse-only licence.",
+          "Carry digital or printed copies of both your rod licence and water permit on the bank."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Northern Ireland fishing licence in 2026?",
+          "a": "DAERA rod licences cost £17.00 for an adult season (ages 19–59), £5.00 for age 60+ or qualifying disability, £2.00 for ages 12–18, £3.50 for 3 consecutive days, and £9.00 for 14 consecutive days."
+        },
+        {
+          "q": "Do I need both a rod licence and a permit in Northern Ireland?",
+          "a": "Yes. In freshwater you need a DAERA (or Loughs Agency) rod licence PLUS a permit or day ticket from the fishery owner or DAERA's Public Angling Estate."
+        },
+        {
+          "q": "What is the difference between a DAERA game and coarse rod licence?",
+          "a": "A game licence covers salmon, brown trout, sea trout, and Arctic char (and also permits coarse fishing) using 1 rod at a time. A coarse licence covers pike, bream, roach, perch, carp, tench, and rudd using up to 2 rods at a time."
+        },
+        {
+          "q": "Do children under 12 need a fishing licence in Northern Ireland?",
+          "a": "No. Anglers under 12 do not need a DAERA rod licence and may fish with 1 rod for game fish or 2 rods for coarse fish (water permit rules still apply)."
+        },
+        {
+          "q": "Do I need a separate licence for the Foyle or Carlingford areas?",
+          "a": "Yes. The Loughs Agency manages the Foyle and Carlingford catchments. If you already hold a DAERA licence, you can buy a £1.00 endorsement to cover Loughs Agency waters (and vice versa)."
+        },
+        {
+          "q": "Do I need a fishing licence for sea fishing in Northern Ireland?",
+          "a": "No. You do not need a DAERA rod licence for sea angling from shore or boat around Northern Ireland."
+        },
+        {
+          "q": "Are tourist prices higher than resident prices in Northern Ireland?",
+          "a": "No. DAERA charges the same rod licence fees to residents and visiting anglers."
+        },
+        {
+          "q": "Can I split a 3-day or 14-day DAERA licence across different weeks?",
+          "a": "No. According to nidirect.gov.uk, 3-day and 14-day rod licences run for consecutive calendar days only."
+        }
+      ]
     },
     {
       "id": "us-alabama",
@@ -28351,28 +29295,32 @@
         "url": "https://www.dpird.nsw.gov.au/fishing/recreational/recreational-fishing-fee"
       },
       "buyUrl": "https://www.service.nsw.gov.au/transaction/apply-for-a-recreational-fishing-licence-1-year-or-3-year",
-      "summary": "Most adult anglers must pay the recreational fishing fee in fresh and salt water. A charter covers you only if the operator holds a recreational fishing fee exemption certificate.",
+      "summary": "Every angler aged 18 or over fishing in New South Wales freshwater or saltwater must pay the NSW Recreational Fishing Fee: $7 for 3 days, $14 for 1 month, $35 for 1 year, or $85 for 3 years (AUD). The same fee covers both residents and interstate/overseas visitors, and applies to line fishing, spearfishing, bait gathering, prawn netting, or carrying gear beside the water.",
       "whoNeedsOne": [
-        "Anglers aged 18 or over, unless exempt.",
-        "People who collect bait or use fishing gear beside the water."
+        "All resident, interstate, and overseas anglers aged 18 or older fishing NSW freshwater or saltwater.",
+        "Anyone spearfishing, hand lining, bait collecting, trapping, prawn netting, or in possession of fishing gear in, on, or adjacent to NSW waters."
       ],
       "exemptions": [
-        "Children under 18.",
-        "Aboriginal people.",
-        "An adult who helps a child with one rod.",
-        "Eligible concession card holders; a Seniors Card alone does not qualify."
+        "Children under 18 years old.",
+        "An adult assisting a person under 18 to take fish with a single rod or take prawns with a single dip or scoop net.",
+        "First Nations / Aboriginal people.",
+        "Holders of qualifying Centrelink or DVA Pensioner Concession Cards or DVA Gold Cards (a NSW Seniors Card alone does not exempt you).",
+        "Fishing in a private dam with a surface area of 2 hectares or less.",
+        "Fishing aboard a charter boat or hire boat whose operator holds a valid NSW recreational fishing fee exemption certificate."
       ],
       "options": [
         {
-          "name": "Three-day fee",
+          "name": "NSW recreational fishing fee (3 days)",
           "who": "any",
           "duration": "3 days",
           "price": 7,
           "currency": "AUD",
-          "water": "both"
+          "water": "both",
+          "compare": "short",
+          "tripDays": 3
         },
         {
-          "name": "Monthly fee",
+          "name": "NSW recreational fishing fee (1 month)",
           "who": "any",
           "duration": "1 month",
           "price": 14,
@@ -28380,15 +29328,17 @@
           "water": "both"
         },
         {
-          "name": "Annual fee",
+          "name": "NSW recreational fishing fee (1 year)",
           "who": "any",
           "duration": "1 year",
           "price": 35,
           "currency": "AUD",
-          "water": "both"
+          "water": "both",
+          "compare": "annual",
+          "tripDays": 365
         },
         {
-          "name": "Three-year fee",
+          "name": "NSW recreational fishing fee (3 years)",
           "who": "any",
           "duration": "3 years",
           "price": 85,
@@ -28396,26 +29346,219 @@
           "water": "both"
         }
       ],
-      "extras": [],
-      "saltwater": "The same fee covers freshwater and saltwater.",
-      "guidedTrips": "Ask whether the operator holds a fee exemption certificate. Otherwise, each client must pay unless personally exempt.",
-      "keyRules": [
-        "Carry your fee receipt.",
-        "Observe the fishing rules even if you are exempt from the fee."
+      "extras": [
+        {
+          "name": "No separate saltwater or trout stamp",
+          "note": "One NSW Recreational Fishing Fee covers ocean, estuary, beach, river, and Snowy Mountains trout waters"
+        }
       ],
-      "howToBuy": "Pay online through Service NSW, at an agent, or by phone on 1300 369 365.",
+      "saltwater": "One NSW Recreational Fishing Fee covers all saltwater (ocean, estuary, beach, rock) and freshwater waters across New South Wales.",
+      "guidedTrips": "A charter covers your fee ONLY if the operator holds a current NSW recreational fishing fee exemption certificate; otherwise each angler aged 18+ must hold their own receipt.",
+      "keyRules": [
+        "Carry your official receipt, Service NSW app digital licence, or plastic card (issued for 1-year and 3-year fees) whenever fishing or carrying gear near water.",
+        "A NSW Seniors Card alone does NOT grant a fee exemption — only qualifying Centrelink/DVA Pensioner or Gold Cards qualify.",
+        "Follow NSW DPIRD freshwater and saltwater size, bag, and seasonal closures (such as the Sept 1–Nov 30 Murray cod closed season and June–October trout stream closure)."
+      ],
+      "howToBuy": "Pay online through Service NSW (service.nsw.gov.au), by phone on 1300 369 365, at a Service NSW Centre kiosk, or at authorized tackle shop fee agents.",
       "sources": [
         {
-          "title": "Recreational fishing fee",
+          "title": "NSW DPIRD — Recreational fishing fee",
           "url": "https://www.dpird.nsw.gov.au/fishing/recreational/recreational-fishing-fee"
         },
         {
-          "title": "Fee exemptions",
+          "title": "NSW DPIRD — Recreational fishing fee exemptions",
           "url": "https://www.dpird.nsw.gov.au/fishing/recreational/recreational-fishing-fee/exemptions"
+        },
+        {
+          "title": "Service NSW — Apply for a 1-year or 3-year recreational fishing licence",
+          "url": "https://www.service.nsw.gov.au/transaction/apply-for-a-recreational-fishing-licence-1-year-or-3-year"
+        },
+        {
+          "title": "NSW DPIRD — Freshwater bag and size limits",
+          "url": "https://www.dpird.nsw.gov.au/fishing/recreational/fishing-rules-and-regs/freshwater-bag-and-size-limits"
         }
       ],
-      "checked": "2026-11-21",
-      "contentModified": "2026-11-15"
+      "checked": "2026-12-07",
+      "contentModified": "2026-12-07",
+      "title": "NSW Fishing Licence: 2026 Fees, Exemptions & Rules",
+      "description": "2026 New South Wales recreational fishing fee (fresh and salt water): $7 for 3 days, $14 1-month, $35 1-year, $85 3-year AUD. Under 18 and eligible concession holders exempt.",
+      "checkOfficial": "Check NSW DPIRD (dpird.nsw.gov.au) for current bag/size limits, marine park sanctuary zones, and seasonal Murray cod or trout closures before fishing.",
+      "feeTables": [
+        {
+          "title": "2026 NSW Recreational Fishing Fee prices (AUD)",
+          "intro": "Verified on dpird.nsw.gov.au and service.nsw.gov.au. Residents, interstate visitors, and overseas tourists pay the same fees.",
+          "columns": [
+            "Duration",
+            "Fee (AUD)",
+            "Waters covered",
+            "Break-even note"
+          ],
+          "rows": [
+            [
+              "3 days",
+              "$7.00",
+              "All NSW freshwater & saltwater",
+              "Best for a single weekend trip"
+            ],
+            [
+              "1 month",
+              "$14.00",
+              "All NSW freshwater & saltwater",
+              "Same cost as two 3-day fees ($14)"
+            ],
+            [
+              "1 year",
+              "$35.00",
+              "All NSW freshwater & saltwater",
+              "Cheaper than three 1-month fees ($42); digital card in Service NSW app"
+            ],
+            [
+              "3 years",
+              "$85.00",
+              "All NSW freshwater & saltwater",
+              "Saves $20 vs. three separate 1-year licences ($105)"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "NSW DPIRD — Recreational fishing fee",
+              "url": "https://www.dpird.nsw.gov.au/fishing/recreational/recreational-fishing-fee"
+            },
+            {
+              "title": "NSW DPIRD — Recreational fishing fee exemptions",
+              "url": "https://www.dpird.nsw.gov.au/fishing/recreational/recreational-fishing-fee/exemptions"
+            }
+          ],
+          "checked": "2026-12-07"
+        },
+        {
+          "title": "Who is exempt from the NSW fishing fee?",
+          "intro": "Exemptions verified on NSW DPIRD. Always carry your qualifying concession card when fishing without a paid fee.",
+          "columns": [
+            "Group",
+            "Exempt?",
+            "Condition or exception"
+          ],
+          "rows": [
+            [
+              "Under 18 years old",
+              "Yes",
+              "No receipt needed; bag and size limits still apply"
+            ],
+            [
+              "Adult helping a child under 18",
+              "Yes",
+              "Limited to assisting with 1 rod or 1 prawn dip/scoop net"
+            ],
+            [
+              "NSW Seniors Card holder (only)",
+              "No",
+              "Must pay the fee unless also holding a qualifying Pensioner/DVA card"
+            ],
+            [
+              "Centrelink / DVA Pensioner Concession or DVA Gold Card",
+              "Yes",
+              "Carry the qualifying card while fishing"
+            ],
+            [
+              "Aboriginal / First Nations people",
+              "Yes",
+              "Exempt across NSW waters"
+            ],
+            [
+              "Charter / hire-boat customer",
+              "Conditional",
+              "Exempt only if the operator holds an active exemption certificate"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "NSW DPIRD — Recreational fishing fee",
+              "url": "https://www.dpird.nsw.gov.au/fishing/recreational/recreational-fishing-fee"
+            },
+            {
+              "title": "NSW DPIRD — Recreational fishing fee exemptions",
+              "url": "https://www.dpird.nsw.gov.au/fishing/recreational/recreational-fishing-fee/exemptions"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which NSW fishing licence fits your trip?",
+        "intro": "Because one NSW fee covers beaches, estuaries, Sydney Harbour, inland rivers, and Snowy Mountains trout streams, duration is the only choice.",
+        "rows": [
+          {
+            "trip": "Weekend Sydney Harbour, South Coast, or Murray River trip",
+            "permit": "3-day fee ($7 AUD) online via Service NSW before casting.",
+            "authority": "NSW DPIRD / Service NSW",
+            "source": "https://www.dpird.nsw.gov.au/fishing/recreational/recreational-fishing-fee",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "1- to 4-week coastal road trip or holiday",
+            "permit": "1-month fee ($14 AUD) — breaks even against two 3-day passes.",
+            "authority": "NSW DPIRD / Service NSW",
+            "source": "https://www.dpird.nsw.gov.au/fishing/recreational/recreational-fishing-fee",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Regular angler fishing 3+ months per year",
+            "permit": "1-year ($35 AUD) or 3-year ($85 AUD, saves $20); store digitally in the Service NSW app.",
+            "authority": "Service NSW",
+            "source": "https://www.service.nsw.gov.au/transaction/apply-for-a-recreational-fishing-licence-1-year-or-3-year",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Deep-sea or estuary charter boat",
+            "permit": "Ask whether the vessel holds an NSW exemption certificate; if not, buy a $7 3-day fee.",
+            "authority": "NSW DPIRD",
+            "source": "https://www.dpird.nsw.gov.au/fishing/recreational/recreational-fishing-fee/exemptions",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Pay the NSW Recreational Fishing Fee online via Service NSW ($7 3-day, $14 month, $35 year, $85 3-year AUD) if aged 18+ and not exempt.",
+          "Do not rely on a NSW Seniors Card alone for an exemption — carry a qualifying Centrelink/DVA Pensioner or DVA Gold Card if claiming exemption.",
+          "Save your digital fishing licence in the Service NSW app or keep your payment receipt with you (even when only collecting bait).",
+          "Check NSW DPIRD marine park sanctuary zones, Murray cod closed seasons (Sept 1–Nov 30), and freshwater/saltwater bag and size limits.",
+          "Confirm whether a booked charter boat holds a NSW recreational fishing fee exemption certificate before departure."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a NSW fishing licence in 2026?",
+          "a": "The NSW Recreational Fishing Fee costs $7 for 3 days, $14 for 1 month, $35 for 1 year, or $85 for 3 years (AUD). The same rates apply to NSW residents and visitors."
+        },
+        {
+          "q": "Does a NSW fishing licence cover both saltwater and freshwater?",
+          "a": "Yes. One NSW Recreational Fishing Fee covers ocean, beach, rock, estuary, river, impoundment, and alpine trout waters across New South Wales."
+        },
+        {
+          "q": "Are NSW Seniors Card holders exempt from paying the fishing fee?",
+          "a": "No. NSW DPIRD specifies that a NSW Seniors Card alone does not grant an exemption; only holders of qualifying Centrelink or DVA Pensioner Concession Cards or DVA Gold Cards are exempt."
+        },
+        {
+          "q": "Do children need a fishing licence in NSW?",
+          "a": "No. Anyone under 18 years old is exempt from paying the NSW Recreational Fishing Fee."
+        },
+        {
+          "q": "Do I need a NSW fishing licence on a charter boat?",
+          "a": "Only if the operator does not hold a valid NSW recreational fishing fee exemption certificate. Confirm exemption coverage with your charter captain before departing."
+        },
+        {
+          "q": "Do I need a licence just to collect bait or pump nippers in NSW?",
+          "a": "Yes. NSW DPIRD requires the recreational fishing fee for bait collecting, trapping, hand gathering, prawn netting, spearfishing, or carrying fishing gear beside the water."
+        },
+        {
+          "q": "Does a NSW licence cover Googong Dam or ACT waters?",
+          "a": "Googong Dam is located inside New South Wales and requires a NSW fishing licence, whereas waters inside the Australian Capital Territory (such as Lake Burley Griffin) do not require a licence."
+        },
+        {
+          "q": "Can I show my NSW fishing licence on my phone?",
+          "a": "Yes. You can carry your digital licence in the Service NSW app or show your official payment receipt to a fisheries officer."
+        }
+      ]
     },
     {
       "id": "au-northern-territory",
@@ -28666,55 +29809,206 @@
         "url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits/buy"
       },
       "buyUrl": "https://dpiqld.auspost.com.au/",
-      "summary": "Queensland has no general recreational fishing licence. Anglers aged 18 or over need a Stocked Impoundment Permit to use a line in listed dams and weirs.",
+      "summary": "You do NOT need a general recreational fishing licence for saltwater beaches, estuaries, Great Barrier Reef waters, or unstocked rivers in Queensland. You only need a Stocked Impoundment Permit (SIPS) if you are aged 18 or over and line fishing in Queensland's designated stocked dams and weirs: $13.60 per week, $64.58 per year, or $46.45 per year with an eligible concession card (AUD, updated July 1, 2026).",
       "whoNeedsOne": [
-        "People aged 18 or over who use a fishing line in a SIPS dam or weir."
+        "Anglers aged 18 and over line fishing in any Queensland dam or weir listed in the Stocked Impoundment Permit Scheme (SIPS).",
+        "No general licence is required for Queensland saltwater fishing, estuaries, or wild unstocked rivers."
       ],
       "exemptions": [
-        "Anglers under 18 do not need a SIPS permit."
+        "Children and teenagers under 18 years old do not need a SIPS permit.",
+        "All recreational saltwater anglers (shore, estuary, reef, offshore) and anglers fishing unstocked freshwater rivers need no permit."
       ],
       "options": [
         {
-          "name": "Stocked Impoundment Permit",
+          "name": "Stocked Impoundment Permit (SIPS, 1 week)",
           "who": "any",
           "duration": "1 week",
           "price": 13.6,
           "currency": "AUD",
-          "water": "freshwater"
+          "water": "freshwater",
+          "compare": "short",
+          "tripDays": 7
         },
         {
-          "name": "Stocked Impoundment Permit",
+          "name": "Stocked Impoundment Permit (SIPS, 1 year)",
           "who": "any",
           "duration": "1 year",
           "price": 64.58,
           "currency": "AUD",
+          "water": "freshwater",
+          "compare": "annual",
+          "tripDays": 365
+        },
+        {
+          "name": "Stocked Impoundment Permit (SIPS, 1 year concession)",
+          "who": "resident",
+          "duration": "1 year",
+          "price": 46.45,
+          "currency": "AUD",
           "water": "freshwater"
         }
       ],
-      "extras": [],
-      "saltwater": "No general marine recreational licence applies; marine park zones and fishing limits still apply.",
-      "guidedTrips": null,
-      "keyRules": [
-        "Carry your SIPS permit; a digital copy is acceptable.",
-        "Check whether your dam or weir appears in the permit scheme."
+      "extras": [
+        {
+          "name": "No saltwater fishing licence in Queensland",
+          "note": "Great Barrier Reef Marine Park zoning rules and QLD size/possession limits still apply"
+        }
       ],
-      "howToBuy": "Buy through the Queensland Government's Australia Post service, by phone on 1300 575 359, or at Queensland Australia Post outlets.",
+      "saltwater": "Queensland has no general saltwater recreational fishing licence. Check Great Barrier Reef Marine Park Green (no-take) Zones and QLD tidal size and possession limits before casting.",
+      "guidedTrips": "Each angler aged 18+ fishing inside a SIPS stocked dam (such as Monduran, Awoonga, Somerset, or Wivenhoe) needs a personal SIPS permit even with a guide; saltwater charters require no personal licence.",
+      "keyRules": [
+        "One SIPS permit covers line fishing across all SIPS stocked impoundments in Queensland — you do not buy separate permits per dam.",
+        "Eligible concession cards ($46.45/year) are the Queensland Government Seniors Card, Pensioner Concession Card, Health Care Card (including Low Income), and Repatriation Health Care Card (Gold Card).",
+        "On July 1, 2026, SIPS fees were indexed by 3.4% to $13.60 (weekly), $64.58 (annual), and $46.45 (annual concession).",
+        "Observe closed seasons in wild waters (such as the Aug 1–Oct 31 Murray cod closure and Nov 1–Jan 31 East Coast barramundi closure — many SIPS dams stay open year-round)."
+      ],
+      "howToBuy": "Buy a SIPS permit online via the Queensland Government / Australia Post portal (qld.gov.au), by phone on 1300 575 359, or in person at participating Queensland and border-NSW Australia Post outlets.",
       "sources": [
         {
-          "title": "Buy a SIPS permit",
+          "title": "Queensland Government — Buy a Stocked Impoundment Permit (SIPS fees from July 1, 2026)",
           "url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits/buy"
         },
         {
-          "title": "Queensland Government fisheries submission",
-          "url": "https://www.pc.gov.au/__data/assets/pdf_file/0010/199567/sub060-fisheries-aquaculture.pdf"
+          "title": "Queensland Government — Fishing in dams and weirs (SIPS locations)",
+          "url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams"
         },
         {
-          "title": "Great Barrier Reef Marine Park management",
-          "url": "https://elibrary.gbrmpa.gov.au/server/api/core/bitstreams/2a66e404-8cc3-484c-8a21-99409fc3ffe0/content"
+          "title": "Queensland Government — Freshwater size and possession limits",
+          "url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/limits-fresh"
+        },
+        {
+          "title": "Queensland Government — Tidal size and possession limits",
+          "url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/limits-tidal"
         }
       ],
-      "checked": "2026-11-21",
-      "contentModified": "2026-11-15"
+      "checked": "2026-12-07",
+      "contentModified": "2026-12-07",
+      "title": "Queensland Fishing Licence: 2026 SIPS Fees & Rules",
+      "description": "Queensland needs NO fishing licence for saltwater, beaches, estuaries, or wild rivers. Only 63 stocked dams need a SIPS permit (from July 2026: $13.60 wk, $64.58 yr, $46.45 concession AUD).",
+      "checkOfficial": "Check the current list of SIPS dams and Queensland tidal/freshwater size and possession limits on qld.gov.au before fishing.",
+      "feeTables": [
+        {
+          "title": "Queensland SIPS permit fees (effective July 1, 2026, AUD)",
+          "intro": "Verified on qld.gov.au. Only required for line fishing by anglers aged 18+ inside designated SIPS stocked dams and weirs.",
+          "columns": [
+            "Permit type",
+            "Fee (AUD)",
+            "Eligibility",
+            "Coverage"
+          ],
+          "rows": [
+            [
+              "SIPS Weekly Permit",
+              "$13.60",
+              "Age 18+ (resident or visitor)",
+              "All Queensland SIPS dams & weirs (1 week)"
+            ],
+            [
+              "SIPS Annual Permit",
+              "$64.58",
+              "Age 18+ (resident or visitor)",
+              "All Queensland SIPS dams & weirs (1 year)"
+            ],
+            [
+              "SIPS Annual Concession Permit",
+              "$46.45",
+              "QLD Seniors Card, Pensioner, Health Care, or Gold Card",
+              "All Queensland SIPS dams & weirs (1 year)"
+            ],
+            [
+              "Youth under 18 (SIPS dams)",
+              "Free",
+              "Under 18 years old",
+              "No SIPS permit needed"
+            ],
+            [
+              "Saltwater, estuaries & unstocked rivers",
+              "Free (no licence)",
+              "All ages, residents & visitors",
+              "No general fishing licence required in QLD"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Queensland Government — Buy a Stocked Impoundment Permit (SIPS fees from July 1, 2026)",
+              "url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits/buy"
+            },
+            {
+              "title": "Queensland Government — Fishing in dams and weirs (SIPS locations)",
+              "url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Do you need a permit for your Queensland fishing trip?",
+        "intro": "Buying five weekly SIPS permits ($68.00) costs more than a single annual permit ($64.58), so frequent impoundment anglers save with the annual permit.",
+        "rows": [
+          {
+            "trip": "Gold Coast, Sunshine Coast, Cairns, or Great Barrier Reef saltwater fishing",
+            "permit": "No fishing licence needed; check Marine Park zoning and QLD tidal limits.",
+            "authority": "Queensland DPI",
+            "source": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/limits-tidal",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "1-week impoundment barramundi, bass, or Murray cod trip (Monduran, Awoonga, Somerset, Boondooma)",
+            "permit": "SIPS Weekly Permit ($13.60 AUD) if aged 18+.",
+            "authority": "Queensland DPI",
+            "source": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits/buy",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Multiple freshwater dam trips in 12 months",
+            "permit": "SIPS Annual Permit ($64.58 AUD, or $46.45 concession) — covers every SIPS dam.",
+            "authority": "Queensland DPI",
+            "source": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/dams/stocked-impoundment-permits/buy",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Confirm whether your target water is a SIPS stocked dam (permit needed age 18+) or saltwater/unstocked river (no licence needed).",
+          "Buy a SIPS permit ($13.60 weekly, $64.58 annual, or $46.45 eligible concession AUD from July 1, 2026) online via qld.gov.au or at Australia Post.",
+          "Carry your qualifying Queensland Seniors, Pensioner, Health Care, or Gold Card if using the $46.45 annual concession rate.",
+          "Check Great Barrier Reef Marine Park Green (no-take) Zones before fishing coastal reefs or islands.",
+          "Verify wild-river closed seasons (barramundi Nov 1–Jan 31 East Coast; Murray cod Aug 1–Oct 31) and SIPS dam exemptions on qld.gov.au."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do you need a fishing licence to fish in saltwater in Queensland?",
+          "a": "No. Queensland does not require a general recreational fishing licence for beaches, estuaries, offshore reefs, or unstocked wild rivers."
+        },
+        {
+          "q": "How much is a Queensland SIPS dam fishing permit in 2026?",
+          "a": "Effective July 1, 2026 (following the 3.4% indexation on qld.gov.au), a Stocked Impoundment Permit costs $13.60 per week, $64.58 per year, or $46.45 per year with an eligible concession card (AUD)."
+        },
+        {
+          "q": "Who qualifies for the Queensland SIPS concession rate?",
+          "a": "Holders of a Queensland Government Seniors Card, Pensioner Concession Card, Health Care Card (including Low Income), or Repatriation Health Care Card (Gold Card) pay $46.45/year."
+        },
+        {
+          "q": "Do I need a separate permit for each Queensland stocked dam?",
+          "a": "No. One SIPS permit covers line fishing at every impoundment included in the Stocked Impoundment Permit Scheme."
+        },
+        {
+          "q": "Do children under 18 need a SIPS permit in Queensland?",
+          "a": "No. Children and teenagers under 18 do not require a Stocked Impoundment Permit."
+        },
+        {
+          "q": "Where can I buy a Queensland SIPS permit?",
+          "a": "Buy online via qld.gov.au / Australia Post, by phone at 1300 575 359, or over the counter at participating Australia Post outlets in Queensland and border NSW."
+        },
+        {
+          "q": "Do interstate or overseas visitors pay more for a Queensland SIPS permit?",
+          "a": "No. Visitors and Queensland residents pay the same $13.60 weekly or $64.58 annual standard SIPS fee."
+        },
+        {
+          "q": "Are SIPS dams open during wild barramundi or Murray cod closed seasons?",
+          "a": "Many SIPS stocked dams remain open year-round during wild-water closures (for example, listed Murray cod dams during Aug 1–Oct 31), though you must verify each dam's specific rules on qld.gov.au."
+        }
+      ]
     },
     {
       "id": "au-south-australia",
@@ -33803,11 +35097,15 @@
         "url": "https://www.tongafish.gov.to/index.php/application-forms/local-fishing-vessel"
       },
       "buyUrl": null,
-      "summary": "Paid sport-fishing boats need a commercial sport fishing vessel licence. Community-managed waters can require additional permits, so boat approval alone does not settle local access.",
+      "summary": "Individual recreational anglers using a rod and line in open Tongan waters do not need a personal fishing licence under the Fisheries Management Act 2002. Commercial sport-fishing charter boats must hold a Ministry of Fisheries vessel licence, and village-managed Special Management Areas (SMAs) enforce local access and no-take reserve rules.",
       "whoNeedsOne": [
-        "Operators who use a vessel for sport fishing for reward or hire."
+        "No personal licence is listed for an individual recreational hook-and-line angler in open waters.",
+        "Any vessel used for sport fishing for hire or reward must hold a Commercial Sport Fishing Vessel Licence from the Ministry of Fisheries.",
+        "Anglers entering a coastal community Special Management Area (SMA) or fish habitat reserve must follow local community rules and permissions."
       ],
-      "exemptions": [],
+      "exemptions": [
+        "Individual recreational hook-and-line anglers in open waters outside restricted SMAs and marine reserves do not need a personal permit."
+      ],
       "options": [],
       "extras": [
         {
@@ -33823,26 +35121,150 @@
           "currency": "TOP"
         }
       ],
-      "saltwater": null,
-      "guidedTrips": "The vessel must hold a commercial sport fishing licence. Confirm any individual or community permit with the ministry.",
+      "saltwater": "Tonga's recreational fishery is marine. National conservation rules (size limits, closed seasons, and protected species bans) apply even where no personal licence is required.",
+      "guidedTrips": "Confirm that your charter operator holds a current Ministry of Fisheries Commercial Sport Fishing Vessel Licence before boarding.",
       "keyRules": [
-        "Stay within the areas and methods stated on the vessel licence.",
-        "Follow the local rules in Special Management Areas."
+        "Do not fish inside village Fish Habitat Reserves (no-take zones inside coastal SMAs).",
+        "Follow national protected-species bans (including sea turtles, whales, and regulated reef species) and minimum size limits.",
+        "Check local SMA committee rules before fishing inshore reefs or lagoons near coastal villages."
       ],
-      "howToBuy": "No personal licence is published for visiting anglers. Book a boat that holds the Ministry of Fisheries commercial sport fishing vessel licence, and ask the village before fishing in a Special Management Area.",
+      "howToBuy": "Individual visiting anglers do not buy a personal card; charter operators apply for vessel licences through the Ministry of Fisheries MCS and Licensing division in Nuku'alofa (tongafish.gov.to).",
       "sources": [
         {
-          "title": "Fisheries Management Act 2002, section 30",
+          "title": "Tonga Ministry of Fisheries — Fisheries Management Act 2002 (Section 30)",
           "url": "https://www.tongafish.gov.to/images/documents/Legislations/Act/Fisheries%20Management%20Act%202002.pdf"
         },
         {
-          "title": "Community and vessel regulations",
+          "title": "Tonga Ministry of Fisheries — MCS & Vessel Licensing",
+          "url": "https://www.tongafish.gov.to/index.php/application-forms/local-fishing-vessel"
+        },
+        {
+          "title": "Tonga Ministry of Fisheries — Fisheries Regulations & Coastal Communities",
           "url": "https://fisheries.gov.to/fisheries-regulation/"
         }
       ],
-      "checked": "2026-11-20",
-      "checkOfficial": "Confirm whether independent visitors need a personal permit and ask for current community rules and fees.",
-      "contentModified": "2026-11-20"
+      "checked": "2026-12-07",
+      "checkOfficial": "Check the Ministry of Fisheries (tongafish.gov.to) and your local island host before fishing inshore reefs, as new coastal community SMAs and no-take Fish Habitat Reserves are gazetted periodically.",
+      "contentModified": "2026-12-07",
+      "title": "Tonga Fishing License: Visitor & Charter Boat Rules",
+      "description": "Individual rod anglers in Tonga do not need a personal fishing licence in open waters, but charter boats need a Ministry of Fisheries licence and village SMAs have local rules.",
+      "feeTables": [
+        {
+          "title": "Tonga recreational vs. charter vessel licensing rules",
+          "intro": "Tonga regulates recreational angling at the vessel and community-zone level rather than issuing individual tourist angling cards.",
+          "columns": [
+            "Angler or vessel category",
+            "Licence requirement",
+            "Governing authority",
+            "Key condition"
+          ],
+          "rows": [
+            [
+              "Individual visiting or local rod angler (open water)",
+              "No personal fishing licence required",
+              "Tonga Ministry of Fisheries",
+              "Must obey national size limits, closed seasons, and protected species bans"
+            ],
+            [
+              "Charter or for-hire sport-fishing vessel",
+              "Commercial Sport Fishing Vessel Licence required",
+              "Ministry of Fisheries (MCS & Licensing)",
+              "Valid 12 months; required before taking paying anglers"
+            ],
+            [
+              "Inshore village Special Management Area (SMA)",
+              "Local community authorization / rules apply",
+              "Coastal Community Management Committee & Ministry",
+              "Fish Habitat Reserves inside SMAs are strict no-take zones"
+            ],
+            [
+              "Private foreign yacht fishing in Tongan waters",
+              "Check customs and Ministry of Fisheries clearance",
+              "Tonga Ministry of Fisheries",
+              "Confirm gear limits and no-take zones at port of entry"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Tonga Ministry of Fisheries — Fisheries Management Act 2002 (Section 30)",
+              "url": "https://www.tongafish.gov.to/images/documents/Legislations/Act/Fisheries%20Management%20Act%202002.pdf"
+            },
+            {
+              "title": "Tonga Ministry of Fisheries — MCS & Vessel Licensing",
+              "url": "https://www.tongafish.gov.to/index.php/application-forms/local-fishing-vessel"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "What do you need before fishing in Tonga?",
+        "intro": "Most visitors fish off Tongatapu, Vava'u, or Ha'apai on licensed charter boats or from open beaches. Check boat licensing and village SMA boundaries before casting.",
+        "rows": [
+          {
+            "trip": "Offshore marlin, tuna, or wahoo charter (Vava'u, Tongatapu, Ha'apai)",
+            "permit": "No personal angler permit needed; confirm the boat carries a valid Commercial Sport Fishing Vessel Licence.",
+            "authority": "Ministry of Fisheries",
+            "source": "https://www.tongafish.gov.to/index.php/application-forms/local-fishing-vessel",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Shore casting or reef edge fishing near coastal villages",
+            "permit": "Verify whether the reef sits inside a community SMA or no-take Fish Habitat Reserve before fishing.",
+            "authority": "Ministry of Fisheries",
+            "source": "https://fisheries.gov.to/fisheries-regulation/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Cruising yacht trolling between island groups",
+            "permit": "Confirm recreational gear rules and protected-species prohibitions at clearance with customs and fisheries.",
+            "authority": "Ministry of Fisheries",
+            "source": "https://www.tongafish.gov.to/",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Confirm your charter boat carries a current Ministry of Fisheries Commercial Sport Fishing Vessel Licence before boarding.",
+          "Check local village Special Management Area (SMA) maps so you do not cast inside a no-take Fish Habitat Reserve.",
+          "Review Tonga's national protected-species bans (turtles, marine mammals, regulated reef species) and minimum size limits.",
+          "If arriving on a private yacht, clear customs and confirm local fisheries gear rules at your port of entry.",
+          "Save contact details for the Tonga Ministry of Fisheries (tongafish.gov.to) before heading to Vava'u or Ha'apai."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do tourists need a personal fishing licence in Tonga?",
+          "a": "No. Individual recreational anglers fishing with rod and line in open Tongan waters do not need a personal fishing licence, though national conservation rules and village SMA restrictions still apply."
+        },
+        {
+          "q": "Does a Tonga charter boat need a fishing licence?",
+          "a": "Yes. Under Tonga's Fisheries Management Act and regulations, any vessel conducting sport fishing for hire or reward must hold a valid Commercial Sport Fishing Vessel Licence from the Ministry of Fisheries."
+        },
+        {
+          "q": "What is a Special Management Area (SMA) in Tonga?",
+          "a": "An SMA is a coastal zone co-managed by a local village community and the Ministry of Fisheries under the Fisheries (Coastal Communities) Regulations. Many SMAs include a no-take Fish Habitat Reserve where all fishing is prohibited."
+        },
+        {
+          "q": "Can I fish from shore in Vava'u or Tongatapu without a permit?",
+          "a": "Open-water shore angling does not require a personal state card, but you must stay outside no-take Fish Habitat Reserves and respect local village SMA rules."
+        },
+        {
+          "q": "Where do charter operators apply for a Tonga vessel licence?",
+          "a": "Operators submit vessel licence applications through the Ministry of Fisheries MCS and Licensing division in Nuku'alofa or via tongafish.gov.to."
+        },
+        {
+          "q": "Are marine species protected in Tonga even without a personal licence?",
+          "a": "Yes. National fisheries regulations enforce size limits, closed seasons, and protected species bans on turtles, marine mammals, and regulated reef species across all Tongan waters."
+        },
+        {
+          "q": "Do children need a fishing permit in Tonga?",
+          "a": "No. Because Tonga does not require personal recreational angling licences in open waters, neither adults nor children need an individual licence for casual rod-and-line fishing outside restricted zones."
+        },
+        {
+          "q": "Where can I check current Tonga fisheries regulations before a trip?",
+          "a": "Check the official Tonga Ministry of Fisheries portal (tongafish.gov.to) and legislation pages (fisheries.gov.to) for current SMA maps, closed seasons, and vessel licensing notices."
+        }
+      ]
     },
     {
       "id": "tn",

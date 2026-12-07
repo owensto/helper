@@ -199,6 +199,23 @@ MAX_1207_C4 = {
 }
 ANSWER_PAGES += [path for paths in MAX_1207_C4.values() for path in paths]
 
+# MAX 2026-12-07 cycle 5 (Neon lead, owner override): 7 upgraded active pos 5-40 pages + 15 rebuilt & released high-demand held pages (5 licences, 5 head species, 5 North America hubs).
+MAX_1207_C5 = {
+    'Fishing licences': ['/fishing-licenses/' + j + '/' for j in ('to', 'gb-northern-ireland', 'sk-slovakia', 'au-new-south-wales', 'au-queensland', 'mx-national', 'ca-quebec', 'no-norway')],
+    'Fish and local names': ['/species/' + f + '/' for f in ('gray-rockfish', 'atlantic-cod', 'atlantic-mackerel', 'lingcod', 'murray-cod', 'european-sea-bass')],
+    'Waters and trip guides': [
+        '/north-america/canada/',
+        '/north-america/canada/british-columbia/',
+        '/north-america/canada/ontario/',
+        '/north-america/united-states/alaska/',
+        '/north-america/united-states/michigan/',
+        '/north-america/united-states/virginia/',
+        '/north-america/united-states/texas/llano-river-river-smallmouth-and-bass/',
+        '/north-america/united-states/arizona/roosevelt-lake-lake-and-reservoir-bass/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1207_C5.values() for path in paths]
+
 
 def feeds(dist, pages, root, origin):
     if not origin:
@@ -248,6 +265,8 @@ def feeds(dist, pages, root, origin):
     for topic, paths in MAX_1207_C3.items():
         topics[topic] += paths
     for topic, paths in MAX_1207_C4.items():
+        topics[topic] += paths
+    for topic, paths in MAX_1207_C5.items():
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
     topics['Tide charts'] = ['/tides/'] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)
