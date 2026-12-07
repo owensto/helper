@@ -183,6 +183,22 @@ MAX_1207_C3 = {
 }
 ANSWER_PAGES += [path for paths in MAX_1207_C3.values() for path in paths]
 
+# MAX 2026-12-07 cycle 4 (Neon lead): 8 active-impression & iconic US/Spain booking-intent trip guides + 10 active-impression & zero-table high-demand species.
+MAX_1207_C4 = {
+    'Fish and local names': ['/species/' + f + '/' for f in ('pickhandle-barracuda', 'greasy-grouper', 'giant-mottled-eel', 'north-african-catfish', 'spanish-flag-snapper', 'australian-freshwater-catfish', 'blacktip-trevally', 'european-hake', 'tigerfish', 'dogtooth-tuna')],
+    'Waters and trip guides': [
+        '/trips/g-spain-river-ebro-caspe/',
+        '/trips/texas-inshore-redfish/',
+        '/north-america/united-states/ohio/lake-erie-port-clinton-walleye-and-reservoir-fishing/',
+        '/north-america/united-states/alaska/russian-river-river-salmon/',
+        '/north-america/united-states/florida/mosquito-lagoon-inshore-estuary-fishing/',
+        '/north-america/united-states/massachusetts/cape-cod-canal-rocky-shore-fishing/',
+        '/north-america/united-states/colorado/south-platte-dream-stream-river-trout-and-grayling/',
+        '/north-america/united-states/minnesota/lake-of-the-woods-minnesota-base-walleye-and-reservoir-fishing/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1207_C4.values() for path in paths]
+
 
 def feeds(dist, pages, root, origin):
     if not origin:
@@ -230,6 +246,8 @@ def feeds(dist, pages, root, origin):
     for topic, paths in MAX_1207_C2.items():
         topics[topic] += paths
     for topic, paths in MAX_1207_C3.items():
+        topics[topic] += paths
+    for topic, paths in MAX_1207_C4.items():
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
     topics['Tide charts'] = ['/tides/'] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)

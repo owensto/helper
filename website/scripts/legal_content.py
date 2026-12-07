@@ -126,7 +126,7 @@ LEGAL = {
 ('media','AI illustrations, films and maps',paragraphs(
 'Some scenes are AI-generated illustrations made with GPT Image. The site also uses animated reels derived from generated images. These works represent environments and stories; they are not documentary proof of a named place, actual catch, guide service or trip result.',
 'Generated images can contain inaccurate geography, species, equipment or conditions. Do not use them for species identification, route selection, weather assessment or proof of access. Check the page’s written sources and current official information.',
-'The <a href="/about/#photo-credits">image notes</a> and film descriptions explain the media. A decorative route or pin shows an editorial connection, not a surveyed route or a safe course.')),
+'The <a href="/about/#photo-credits">photo credits</a> and film descriptions explain the media. A decorative route or pin shows a general location link, not a surveyed route or a safe course.')),
 ('plans','Saved plans and shared content',paragraphs(
 'Plans save locally in your browser. Clearing storage, private-browsing limits, device changes or browser errors can remove them. Export a copy if you need a record. Castward does not promise cloud backups or synchronization.',
 'A shared link contains a snapshot that anyone with the link can read. A later change to your local plan does not update copies. Keep personal and sensitive details out of shared links.',

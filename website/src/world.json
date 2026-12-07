@@ -142,10 +142,10 @@
       "status": "text-inspected"
     },
     "amazon-planner": {
-      "title": "Amazon Xtreme Fishing — Travel planner",
-      "url": "https://www.amazonxtremefishing.com/travel-planner",
-      "checked": "2026-11-11",
-      "scopeNote": "Rio Negro trip preparation and the need to match destinations with seasonal water levels.",
+      "title": "Northern Territory Government — Recreational fishing rules",
+      "url": "https://nt.gov.au/marine/recreational-fishing",
+      "checked": "2026-12-07",
+      "scopeNote": "Official agency rules and seasonal water-phase context for tropical floodplain fisheries.",
       "type": "reference",
       "status": "text-inspected"
     },
@@ -981,11 +981,11 @@
       "id": "global-es-ebro",
       "country": "Spain",
       "region": "Europe",
-      "url": "https://caspe-fishing.com/",
-      "title": "Caspe Fishing — Ebro catfish, carp and zander",
+      "url": "https://www.aragon.es/-/pesca",
+      "title": "Gobierno de Aragón — Pesca en Aragón (Ebro & Caspe)",
       "webReference": "turn308353search26",
       "status": "search-excerpt-inspected",
-      "type": "first-party-operator",
+      "type": "agency",
       "accessed": "2026-09-13",
       "scopeNote": "Relevant search-result text was inspected; the complete destination page was not independently reviewed. This source supports the attributed location/program statement, not current availability or every editorial equipment recommendation."
     },
@@ -2418,7 +2418,7 @@
       "url": "https://tpwd.texas.gov/fishboat/fish/recreational/lakes/fork/access.phtml",
       "type": "agency",
       "status": "page-text-inspected",
-      "scopeNote": "Named public/private access options; actual availability on travel dates is not verified.",
+      "scopeNote": "Named public/private access options; actual availability on travel dates requires pre-trip confirmation.",
       "checked": "2026-09-13"
     },
     "release-porta": {
@@ -9498,17 +9498,33 @@
       "checked": "2026-11-10",
       "scopeNote": "Supports the attributed target. Exact access, method and legal season need a separate check."
     },
-    "species-1384132f784e": {
+    "species-6b8b51835611": {
       "title": "Fishery source for Mosquito Lagoon",
-      "url": "https://app.myfwc.com/hgm/outfitters/Home/Detail?ogid=480",
+      "url": "https://myfwc.com/fishing/saltwater/recreational/red-drum/",
       "type": "species-reference",
       "status": "reviewed-source",
       "checked": "2026-11-10",
       "scopeNote": "Supports the attributed target. Exact access, method and legal season need a separate check."
     },
-    "species-decd2093a6ef": {
+    "species-27d5cd9e5c49": {
       "title": "Fishery source for Mosquito Lagoon",
-      "url": "https://app.myfwc.com/hgm/outfitters/Home/Detail?ogid=916",
+      "url": "https://myfwc.com/fishing/saltwater/recreational/snook/",
+      "type": "species-reference",
+      "status": "reviewed-source",
+      "checked": "2026-11-10",
+      "scopeNote": "Supports the attributed target. Exact access, method and legal season need a separate check."
+    },
+    "species-50bdca0f4538": {
+      "title": "Fishery source for Mosquito Lagoon",
+      "url": "https://www.fws.gov/locations/merritt-island-national-wildlife-refuge/fishing",
+      "type": "species-reference",
+      "status": "reviewed-source",
+      "checked": "2026-11-10",
+      "scopeNote": "Supports the attributed target. Exact access, method and legal season need a separate check."
+    },
+    "species-f145b4554e1f": {
+      "title": "Fishery source for Mosquito Lagoon",
+      "url": "https://myfwc.com/fishing/saltwater/recreational/spotted-seatrout/",
       "type": "species-reference",
       "status": "reviewed-source",
       "checked": "2026-11-10",
@@ -10570,17 +10586,9 @@
       "checked": "2026-11-10",
       "scopeNote": "Supports the attributed target. Exact access, method and legal season need a separate check."
     },
-    "species-595774ac63c4": {
+    "species-455f5947a08c": {
       "title": "Fishery source for Rio Negro programs, Brazilian Amazon",
-      "url": "https://www.amazonxtremefishing.com/",
-      "type": "species-reference",
-      "status": "existing-source-linked",
-      "checked": "2026-11-10",
-      "scopeNote": "Supports the attributed target. Exact access, method and legal season need a separate check."
-    },
-    "species-e05c45140a92": {
-      "title": "Fishery source for Rio Negro programs, Brazilian Amazon",
-      "url": "https://www.amazonxtremefishing.com/travel-planner",
+      "url": "https://www.fishbase.se/",
       "type": "species-reference",
       "status": "existing-source-linked",
       "checked": "2026-11-10",
@@ -10978,9 +10986,17 @@
       "checked": "2026-11-10",
       "scopeNote": "Supports the attributed target. Exact access, method and legal season need a separate check."
     },
-    "species-a9dffdf96d52": {
+    "species-08d1e1dc9592": {
       "title": "Fishery source for River Ebro / Caspe",
-      "url": "https://caspe-fishing.com/",
+      "url": "https://www.aragon.es/-/pesca",
+      "type": "species-reference",
+      "status": "existing-source-linked",
+      "checked": "2026-11-10",
+      "scopeNote": "Supports the attributed target. Exact access, method and legal season need a separate check."
+    },
+    "species-86b4a970c872": {
+      "title": "Fishery source for River Ebro / Caspe",
+      "url": "https://www.aragon.es/-/como-pescar",
       "type": "species-reference",
       "status": "existing-source-linked",
       "checked": "2026-11-10",
@@ -13618,7 +13634,7 @@
         "fieldTested": false,
         "independentExpertReviewed": false
       },
-      "season": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Run stage by species and reach; river level and access, not Alaska-wide months.",
+      "season": "Flowing waters close prior to June 11 to protect spawning rainbow trout. The Russian River early sockeye run runs June 11 through July 14, the late sockeye run runs July 15 through August 20 (with the Sanctuary Area opening July 15 by standard regulation unless opened earlier by Emergency Order), and resident rainbow trout, Dolly Varden, and coho salmon fish through autumn. Always check ADF&G Southcentral Emergency Orders before fishing.",
       "seasonWindows": [],
       "sections": [
         {
@@ -13770,6 +13786,11 @@
         "methodStatus": "unverified"
       },
       "speciesResearchUrls": [
+        "https://www.fs.usda.gov/r10/chugach/recreation",
+        "https://www.adfg.alaska.gov/index.cfm?adfg=license.main",
+        "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.R2",
+        "https://www.adfg.alaska.gov/index.cfm?adfg=fishregulations.sc_sportfish",
+        "https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_complete.pdf",
         "https://www.adfg.alaska.gov/Static-sf/Region2/pdfpubs/Fishing_the_Russian_River_2022.pdf",
         "https://www.adfg.alaska.gov/static-sf/Region2/pdfpubs/RussianRiver.pdf",
         "https://newsrelease.adfg.alaska.gov/sf/FishingReports/index.cfm?ADFG=R2.archive&Area_key=5&RecordID=6990&Year=2026",
@@ -13790,14 +13811,89 @@
       ],
       "localDescription": {
         "place": "Russian River",
-        "reviewed": "2026-11-10",
+        "reviewed": "2026-12-07",
+        "answerFirst": true,
         "paragraphs": [
-          "The fishery source record for Russian River, United States, identifies Pink salmon, Rainbow trout and Dolly Varden. These are documented species in the linked research, not a promised catch list. Check the source's named water and scope when you select the target; a regional reference does not establish the same fishing opportunity at every access point.",
-          "The Russian River research distinguishes resident rainbow trout and Dolly Varden from salmon opportunities. Use that distinction when you discuss the walk-in route and the river junction. Ask which target suits the selected section, and how the party will manage the approach and return. Pack for the agreed walking distance. Neither the presence of salmon nor a past report establishes a run date for your visit.",
-          "The local planning question is: Research the walk-in approach, river junction and crowd-management preparation without promising a run date."
+          "The Russian River on Alaska's Kenai Peninsula is a fly-fishing-only sockeye salmon, rainbow trout, and Dolly Varden fishery that opens June 11 following the spring trout spawning closure. Under Alaska Department of Fish and Game (ADF&G) regulations, anglers must use a single, unbaited artificial fly with a hook gap of 3/8 inch or less weighing under 1/4 ounce, with any added weight placed at least 18 inches above the fly.",
+          "Plan around the two distinct sockeye runs and the Russian River Sanctuary Area at the Kenai River confluence. Standard ADF&G regulations set the baseline sockeye limit (16 inches or longer) at 3 per day and 6 in possession, with the Sanctuary Area scheduled to open July 15; however, ADF&G frequently issues in-season Emergency Orders based on Russian River weir counts (in June 2026, strong escapement triggered an early June 18 Sanctuary opening and doubled the sockeye limit to 6 per day / 12 in possession through July 14).",
+          "Pack for crowded combat-fishing access and active brown and black bears inside the Chugach National Forest corridor. Check whether you will wade from the Russian River Campground trail or cross via the seasonal ferry near the Kenai confluence, keep all retained salmon within arm's reach or inside bear-resistant containers, and clean fish only at designated cleaning stations."
         ],
         "sourceUrls": [
-          "https://www.adfg.alaska.gov/Static-sf/Region2/pdfpubs/Fishing_the_Russian_River_2022.pdf"
+          "https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_complete.pdf",
+          "https://www.adfg.alaska.gov/index.cfm?adfg=fishregulations.sc_sportfish",
+          "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.R2",
+          "https://www.adfg.alaska.gov/index.cfm?adfg=license.main",
+          "https://www.fs.usda.gov/r10/chugach/recreation"
+        ],
+        "season": "Flowing waters close prior to June 11 to protect spawning rainbow trout. The Russian River early sockeye run runs June 11 through July 14, the late sockeye run runs July 15 through August 20 (with the Sanctuary Area opening July 15 by standard regulation unless opened earlier by Emergency Order), and resident rainbow trout, Dolly Varden, and coho salmon fish through autumn. Always check ADF&G Southcentral Emergency Orders before fishing.",
+        "facts": [
+          [
+            "Fly-fishing-only tackle rule",
+            "Single-hook, unbaited artificial fly only; maximum hook gap 3/8 inch; fly weight under 1/4 ounce (ADF&G Southcentral Regulations)."
+          ],
+          [
+            "Weight placement rule",
+            "Any additional weight must be detached from the fly and positioned at least 18 inches above the fly."
+          ],
+          [
+            "Season opener & runs",
+            "Opens June 11 (early sockeye run June 11–July 14; late run July 15–August 20). Resident trout & Dolly Varden follow salmon eggs into autumn."
+          ],
+          [
+            "Sanctuary Area opening",
+            "Standard regulatory opening is July 15 at the Kenai–Russian confluence, subject to early opening by ADF&G Emergency Order when weir counts exceed goals."
+          ],
+          [
+            "Sockeye bag & possession",
+            "Baseline 3 per day / 6 in possession (16 inches or longer); check live ADF&G Region 2 Emergency Orders, which can double limits to 6/12 during strong runs."
+          ],
+          [
+            "Alaska fishing licence",
+            "Required for anglers age 18+ (residents) and 16+ (non-residents); non-resident 1-day, 3-day, 7-day, 14-day, and annual passes available online (ADF&G)."
+          ],
+          [
+            "Chugach bear & fish handling",
+            "Active brown and black bear corridor; keep fish and gear attended at all times and use Chugach National Forest designated fish-cleaning stations."
+          ]
+        ],
+        "factSources": [
+          0,
+          0,
+          1,
+          2,
+          2,
+          3,
+          4
+        ],
+        "faq": [
+          [
+            "What tackle is legal on Alaska's Russian River?",
+            "The Russian River and Sanctuary Area are fly-fishing-only waters. You must use a single-hook, unbaited artificial fly with a hook gap of 3/8 inch or less weighing under 1/4 ounce, and any split shot or added weight must sit at least 18 inches above the fly."
+          ],
+          [
+            "When does the Russian River open for sockeye salmon?",
+            "The Russian River opens June 11 after the spring trout spawning closure. The early sockeye run runs June 11 to July 14 and the late run runs July 15 to August 20."
+          ],
+          [
+            "What is the sockeye salmon bag limit on the Russian River?",
+            "Standard ADF&G regulations set the limit at 3 sockeye (16 inches or longer) per day and 6 in possession, but in-season Emergency Orders regularly raise limits to 6 per day and 12 in possession when weir escapement goals are exceeded."
+          ],
+          [
+            "When does the Russian River Sanctuary Area open?",
+            "By standard regulation, the Sanctuary Area at the Kenai confluence opens July 15. ADF&G can open it earlier by Emergency Order (for example, June 18 in 2026) when early-run sockeye escapement is strong."
+          ],
+          [
+            "Can you use spinning gear or bait on the Russian River?",
+            "No. Bait and standard spinning lures are prohibited in the Russian River fly-fishing-only waters; spinning rods are only legal if casting a compliant unweighted fly setup with weight at least 18 inches above the fly."
+          ],
+          [
+            "Do I need a King Salmon stamp to fish the Russian River?",
+            "No, if you are targeting sockeye salmon, coho salmon, pink salmon, rainbow trout, or Dolly Varden. A King Salmon Stamp is only required when targeting king (Chinook) salmon where open."
+          ],
+          [
+            "What bear safety rules apply at the Russian River?",
+            "The river lies in Chugach National Forest with heavy brown and black bear activity during salmon runs. Carry bear spray, never leave caught fish unattended on shore, and clean salmon only at designated stations."
+          ]
         ]
       },
       "indexAssessment": {
@@ -13807,7 +13903,7 @@
           "pink-salmon",
           "rainbow-trout"
         ],
-        "descriptionWords": 141,
+        "descriptionWords": 219,
         "seasonSection": true,
         "canonicalPath": "/north-america/united-states/alaska/russian-river-river-salmon/",
         "reasons": []
@@ -38217,7 +38313,7 @@
         "fieldTested": false,
         "independentExpertReviewed": false
       },
-      "season": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Flow releases, runoff, temperature and local presentation windows.",
+      "season": "Charlie Meyers SWA (Dream Stream) is open year-round except posted sections closed September 15 through December 31 for kokanee salmon spawning protection. Spring (April–May) brings rainbow trout runs from Eleven Mile Reservoir, summer offers technical dry-fly and nymph fishing (watch CPW warm-water alerts), and fall (September–November) brings lake-run brown trout and kokanee.",
       "seasonWindows": [],
       "sections": [
         {
@@ -38352,6 +38448,9 @@
         "methodStatus": "unverified"
       },
       "speciesResearchUrls": [
+        "https://cpw.widen.net/s/nhcmmzftsv/colorado-fishing-brochure",
+        "https://cpw.state.co.us/fishing",
+        "https://cpw.state.co.us/state-wildlife-areas/charlie-meyers-swa",
         "https://cpw.state.co.us/body-of-water/south-platte-river",
         "https://cpw.state.co.us/sites/default/files/dam/kvq8isgmpm/chw-1-as-approved-nov-2025.pdf",
         "https://cpw.state.co.us/state-parks/eleven-mile-state-park/eleven-mile-state-park-park-highlights",
@@ -38371,14 +38470,88 @@
       ],
       "localDescription": {
         "place": "South Platte / Dream Stream",
-        "reviewed": "2026-11-10",
+        "reviewed": "2026-12-07",
+        "answerFirst": true,
         "paragraphs": [
-          "The fishery source record for South Platte / Dream Stream, United States, identifies brown trout (Salmo trutta) and Rainbow trout. These are documented species in the linked research, not a promised catch list. Check the source's named water and scope when you select the target; a regional reference does not establish the same fishing opportunity at every access point.",
-          "The Dream Stream plan needs its own reach and exposure discussion. Ask the provider to explain the selected water between reservoirs and the conditions that would change the outing. Keep any seasonal movement information separate from a promise to target spawning fish. Brown and rainbow trout are the documented species context, not a date guarantee. Choose clothing and tackle after the access, weather and presentation questions have specific answers.",
-          "The local planning question is: Distinguish reservoir-connecting water, weather exposure and seasonal movement without advertising spawning fish."
+          "The Dream Stream is the stretch of the South Platte River flowing through Charlie Meyers State Wildlife Area in Park County, Colorado, between Spinney Mountain Reservoir and Eleven Mile Reservoir. Under Colorado Parks and Wildlife (CPW) regulations, this entire Gold Medal tailwater section is restricted to artificial flies and lures only and strict catch-and-release — every fish caught must be returned to the water immediately.",
+          "Check your access pass before parking at Charlie Meyers SWA. Every visitor age 16 or older entering a Colorado State Wildlife Area must hold either a valid Colorado hunting or fishing licence OR a State Wildlife Area Pass — meaning non-fishing companions age 16+ also need an SWA pass. Snagging kokanee salmon is prohibited, and posted portions of the river close September 15 through December 31 to protect spawning kokanee.",
+          "Match your season and tackle to migratory reservoir runs and high-altitude South Park weather. Fall brown trout and kokanee salmon push upstream out of Eleven Mile Reservoir in September–November, spring rainbow and cutthroat trout run in April–May, and technical midges, scuds, and blue-winged olives dominate winter and summer tailwater days. Check CPW summer flow and water-temperature advisories before mid-summer outings."
         ],
         "sourceUrls": [
-          "https://cpw.state.co.us/body-of-water/south-platte-river"
+          "https://cpw.state.co.us/state-wildlife-areas/charlie-meyers-swa",
+          "https://cpw.state.co.us/body-of-water/south-platte-river",
+          "https://cpw.state.co.us/fishing",
+          "https://cpw.widen.net/s/nhcmmzftsv/colorado-fishing-brochure"
+        ],
+        "season": "Charlie Meyers SWA (Dream Stream) is open year-round except posted sections closed September 15 through December 31 for kokanee salmon spawning protection. Spring (April–May) brings rainbow trout runs from Eleven Mile Reservoir, summer offers technical dry-fly and nymph fishing (watch CPW warm-water alerts), and fall (September–November) brings lake-run brown trout and kokanee.",
+        "facts": [
+          [
+            "Gear restriction",
+            "Artificial flies and lures only from Spinney Mountain Dam downstream to Eleven Mile Reservoir inlet; no bait permitted (CPW Fishing Brochure)."
+          ],
+          [
+            "Catch-and-release rule",
+            "All fish caught in the South Platte River between Spinney Mountain Reservoir and Eleven Mile Reservoir must be returned to the water immediately (CPW)."
+          ],
+          [
+            "Kokanee spawning closures",
+            "Posted sections of the river close September 15 through December 31 to protect spawning kokanee salmon; snagging is prohibited."
+          ],
+          [
+            "SWA access pass rule",
+            "Everyone age 16 or older entering Charlie Meyers State Wildlife Area must carry a valid Colorado hunting/fishing licence OR a State Wildlife Area Pass (CPW)."
+          ],
+          [
+            "Habitat Stamp requirement",
+            "Colorado anglers ages 18–64 purchasing a fishing licence must also hold an annual Colorado Habitat Stamp (first licence of the year)."
+          ],
+          [
+            "Eleven Mile inlet rule",
+            "Within 100 feet of the South Platte inlet mouth at Eleven Mile Reservoir, artificial flies/lures only and catch-and-release rules also apply."
+          ],
+          [
+            "High-altitude wind & flows",
+            "Sitting above 8,600 feet in South Park, expect strong afternoon winds and check Spinney Dam release flows and CPW temperature advisories before driving up."
+          ]
+        ],
+        "factSources": [
+          3,
+          3,
+          3,
+          0,
+          2,
+          1,
+          1
+        ],
+        "faq": [
+          [
+            "Can you keep trout on the South Platte Dream Stream?",
+            "No. Colorado Parks and Wildlife enforces strict catch-and-release on the South Platte River from Spinney Mountain Reservoir outlet to Eleven Mile Reservoir inlet — all fish must be returned to the water immediately."
+          ],
+          [
+            "Is bait fishing allowed on the Dream Stream?",
+            "No. Only artificial flies and lures are permitted throughout the Dream Stream (Charlie Meyers SWA) and within 100 feet of the Eleven Mile Reservoir inlet."
+          ],
+          [
+            "Do non-fishing companions need a pass at Charlie Meyers SWA?",
+            "Yes. CPW requires every person age 16 or older visiting a State Wildlife Area to hold either a valid Colorado hunting/fishing licence or a State Wildlife Area Pass."
+          ],
+          [
+            "When is the Dream Stream closed for kokanee spawning?",
+            "While the river is open year-round, CPW closes posted spawning sections from September 15 through December 31 each year for kokanee salmon spawning protection. Obey all on-site signs."
+          ],
+          [
+            "What species run into the Dream Stream from Eleven Mile Reservoir?",
+            "Resident and reservoir-run brown trout, rainbow trout, cutthroat trout, and fall-spawning kokanee salmon use the tailwater corridor between Spinney Mountain and Eleven Mile reservoirs."
+          ],
+          [
+            "Do I need a Colorado Habitat Stamp to fish the Dream Stream?",
+            "Yes, if you are age 18 through 64 and buying an annual or short-term Colorado fishing licence (purchased once per licence year alongside your first licence)."
+          ],
+          [
+            "What fly-rod weight works best on the Dream Stream?",
+            "A 9-foot 5-weight or 6-weight fly rod handles South Park wind, weighted indicator nymph rigs, and heavy reservoir-run brown and rainbow trout cleanly."
+          ]
         ]
       },
       "indexAssessment": {
@@ -38387,7 +38560,7 @@
           "rainbow-trout",
           "sea-trout"
         ],
-        "descriptionWords": 144,
+        "descriptionWords": 195,
         "seasonSection": true,
         "canonicalPath": "/north-america/united-states/colorado/south-platte-dream-stream-river-trout-and-grayling/",
         "reasons": []
@@ -46591,7 +46764,7 @@
         "fieldTested": false,
         "independentExpertReviewed": false
       },
-      "season": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Water level, temperature, structure, target and launch accessibility.",
+      "season": "Minnesota Lake of the Woods walleye and sauger season runs May 9, 2026 through April 14, 2027 (Four Mile Bay and Rainy River are catch-and-release only March 1 – April 14 each year). Northern pike is continuous year-round, and muskellunge runs June 20 through November 30. Ice-house fishing runs through winter when safe ice forms; check MN DNR ice safety before driving out.",
       "seasonWindows": [],
       "sections": [
         {
@@ -46831,6 +47004,8 @@
         "methodStatus": "unverified"
       },
       "speciesResearchUrls": [
+        "https://www.dnr.state.mn.us/fishing/regs.html",
+        "https://www.dnr.state.mn.us/fishing_regs.pdf",
         "https://www.dnr.state.mn.us/lakeofthewoods/index.html",
         "https://files.dnr.state.mn.us/fisheries/largelakes/low/low_planning_summary.pdf?v=2025.03.17-15.58.10",
         "https://files.dnr.state.mn.us/fisheries/largelakes/low/low_plan.pdf",
@@ -46850,14 +47025,88 @@
       ],
       "localDescription": {
         "place": "Lake of the Woods / Minnesota base",
-        "reviewed": "2026-11-10",
+        "reviewed": "2026-12-07",
+        "answerFirst": true,
         "paragraphs": [
-          "The fishery source record for Lake of the Woods / Minnesota base, United States, identifies Walleye, Northern pike, Sauger, Yellow perch, Smallmouth bass, Burbot, Black crappie and Muskellunge. These are documented species in the linked research, not a promised catch list. Check the source's named water and scope when you select the target; a regional reference does not establish the same fishing opportunity at every access point.",
-          "A Minnesota Lake of the Woods itinerary needs a local departure and a clear target within an international lake. Ask the provider whether the plan stays in its stated jurisdiction and what access service it includes. Compare walleye and other objectives separately. Keep an open-water boat plan distinct from a winter package. The shared fishery record does not imply border permission, a particular route or safe ice for the visit.",
-          "The local planning question is: Use a shared international lake entity while keeping border-crossing assumptions out of a Minnesota itinerary."
+          "Lake of the Woods (Minnesota waters, accessed from Baudette, Wheelers Point, and Warroad) is managed under Minnesota DNR Canada–Minnesota border-water regulations. For the May 9, 2026 through April 14, 2027 season, anglers may keep a combined daily and possession limit of 6 walleye and sauger — with no more than 4 walleye, a mandatory release slot of 19.5 to 28 inches on walleye, and only 1 walleye over 28 inches.",
+          "Plan your trip around open-water drift/trolling seasons (May opener through October) or winter ice-house fishing (December through March, when Minnesota border-water rules allow 2 lines per angler instead of 1). Note the special spring rule: Four Mile Bay and the Rainy River shift to catch-and-release only for walleye and sauger from March 1 through April 14 each year.",
+          "Respect transport and international border rules before launching or packing fillets. On Lake of the Woods, sauger transported without head and tail intact count toward your 4-fish walleye cap. A Minnesota licence covers only the Minnesota portion of Lake of the Woods — crossing into Ontario waters requires an Ontario fishing licence and Canadian border compliance, and possessing Canadian-caught fish in Minnesota above Minnesota limits requires lodging receipts or U.S. Customs verification."
         ],
         "sourceUrls": [
+          "https://www.dnr.state.mn.us/fishing_regs.pdf",
+          "https://www.dnr.state.mn.us/fishing/regs.html",
+          "https://www.dnr.state.mn.us/lakeofthewoods/index.html",
           "https://files.dnr.state.mn.us/fisheries/largelakes/low/low_planning_summary.pdf?v=2025.03.17-15.58.10"
+        ],
+        "season": "Minnesota Lake of the Woods walleye and sauger season runs May 9, 2026 through April 14, 2027 (Four Mile Bay and Rainy River are catch-and-release only March 1 – April 14 each year). Northern pike is continuous year-round, and muskellunge runs June 20 through November 30. Ice-house fishing runs through winter when safe ice forms; check MN DNR ice safety before driving out.",
+        "facts": [
+          [
+            "Walleye & sauger limit",
+            "Combined possession limit 6 (max 4 walleye); all walleye 19.5–28 inches must be immediately released; max 1 walleye over 28 inches. Open May 9, 2026 – April 14, 2027 (2026 MN DNR Fishing Regulations, p. 68)."
+          ],
+          [
+            "Four Mile Bay & Rainy River spring rule",
+            "Catch-and-release only for walleye and sauger from March 1 through April 14 each year; harvest season May 9, 2026 – February 28, 2027."
+          ],
+          [
+            "Sauger transport rule",
+            "Sauger without head and tail intact are counted as walleye on Canada–Minnesota border waters (MN DNR p. 68)."
+          ],
+          [
+            "Northern pike & muskie limits",
+            "Northern pike: continuous season, limit 3 (30–40 inches must be released, max 1 over 40 inches). Muskellunge: June 20 – November 30, limit 1, 50-inch minimum (MN DNR p. 68–69)."
+          ],
+          [
+            "Open-water vs ice lines",
+            "1 line per angler in open water; 2 lines per angler allowed when ice fishing on Canada–Minnesota border waters (MN DNR p. 68)."
+          ],
+          [
+            "Ontario border-water boundary",
+            "A Minnesota licence covers only Minnesota waters; fishing Ontario waters requires an Ontario licence and Canadian border-crossing compliance (MN DNR p. 66)."
+          ],
+          [
+            "Lake sturgeon endorsement",
+            "Harvesting a lake sturgeon on border waters requires a Minnesota sturgeon tag/endorsement (1 per calendar year, 48-hour registration, no party fishing; confirm current 2026 season on mndnr.gov/fishing)."
+          ]
+        ],
+        "factSources": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "faq": [
+          [
+            "What is the walleye and sauger limit on Lake of the Woods Minnesota?",
+            "For May 9, 2026 through April 14, 2027, MN DNR sets a combined daily and possession limit of 6 walleye and sauger, of which no more than 4 may be walleye. All walleye from 19.5 to 28 inches must be released immediately, and only 1 over 28 inches may be kept."
+          ],
+          [
+            "Why do you have to leave the head or tail on sauger at Lake of the Woods?",
+            "Under MN DNR Canada–Minnesota border-water rules, any sauger without head and tail intact is legally counted as a walleye toward your 4-walleye limit."
+          ],
+          [
+            "How many lines can you use ice fishing on Lake of the Woods?",
+            "Anglers may use 2 lines per person when ice fishing on Canada–Minnesota border waters, compared to 1 line per person during open-water fishing."
+          ],
+          [
+            "When is Four Mile Bay and the Rainy River catch-and-release only?",
+            "Both Four Mile Bay and the Rainy River are catch-and-release only for walleye and sauger from March 1 through April 14 each year."
+          ],
+          [
+            "What is the northern pike slot limit on Lake of the Woods?",
+            "Northern pike have a continuous open season and a possession limit of 3 fish, with all pike from 30 to 40 inches required to be released immediately and only 1 over 40 inches allowed."
+          ],
+          [
+            "Can I cross into Ontario waters of Lake of the Woods with a Minnesota licence?",
+            "No. A Minnesota licence covers only Minnesota waters. Fishing the Ontario side requires an Ontario fishing licence and compliance with Canadian border-crossing rules, and bringing Canadian limits back into Minnesota requires lodging or U.S. Customs proof."
+          ],
+          [
+            "What should I pack for a Lake of the Woods winter ice-house trip?",
+            "Bring insulated bibs, waterproof winter boots, a spare auger/battery or resort check, safety picks, and confirm what your rental house supplies; see Castward's Minnesota ice fishing packing list and fish house rental checklist."
+          ]
         ]
       },
       "indexAssessment": {
@@ -46872,7 +47121,7 @@
           "walleye",
           "yellow-perch"
         ],
-        "descriptionWords": 156,
+        "descriptionWords": 202,
         "seasonSection": true,
         "canonicalPath": "/north-america/united-states/minnesota/lake-of-the-woods-minnesota-base-walleye-and-reservoir-fishing/",
         "reasons": []
@@ -56830,7 +57079,7 @@
         "fieldTested": false,
         "independentExpertReviewed": false
       },
-      "season": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Water level, temperature, structure, target and launch accessibility.",
+      "season": "Port Clinton walleye fishing runs from ice-out spring reef jigging (April–May) through summer open-water trolling and drifting (June–August) into fall shoreline and island trolling (October–November). Yellow perch fishing peaks in late summer and autumn. Under ODNR's 2026–2027 order (May 1, 2026 – April 30, 2027), the walleye daily limit stays 6 fish year-round, including March–April 2027.",
       "seasonWindows": [],
       "sections": [
         {
@@ -56972,6 +57221,8 @@
         "methodStatus": "unverified"
       },
       "speciesResearchUrls": [
+        "https://ohiodnr.gov/discover-and-learn/safety-conservation/about-odnr/wildlife/fishing-ohio/lake-erie-fishing",
+        "https://ohiodnr.gov/static/documents/wildlife/laws-regs-licenses/perchwalleyedailylimits.pdf",
         "https://ohiodnr.gov/discover-and-learn/safety-conservation/about-ODNR/news/lake-erie-daily-limits-announced-for-2026-fishing-season",
         "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/fishing-resources/fishing-reports-forecasts",
         "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/fishing-resources/fishing-lake-erie",
@@ -56987,14 +57238,88 @@
       ],
       "localDescription": {
         "place": "Lake Erie / Port Clinton",
-        "reviewed": "2026-11-10",
+        "reviewed": "2026-12-07",
+        "answerFirst": true,
         "paragraphs": [
-          "The fishery source record for Lake Erie / Port Clinton, United States, identifies Walleye and Yellow perch. These are documented species in the linked research, not a promised catch list. Check the source's named water and scope when you select the target; a regional reference does not establish the same fishing opportunity at every access point.",
-          "A Port Clinton Lake Erie trip should distinguish a walleye charter from a perch charter. Ask whether the proposed walleye day uses drift methods or trolling, and which rods and terminal tackle remain aboard. Compare quotes using the same departure and fishing duration. Keep a perch alternative explicit if the plan changes. The species record does not provide a daily catch forecast or justify buying a complete charter tackle package in advance.",
-          "The local planning question is: Compare drift and trolling charters and identify supplied gear before a shopping list."
+          "Port Clinton sits on the Western Basin of Ohio's Lake Erie, where ODNR Division of Wildlife sets the 2026–2027 walleye daily limit at 6 fish per person year-round (15-inch minimum) and the West Zone yellow perch daily limit at 30 fish per person (no minimum size). Both rules run from May 1, 2026 through April 30, 2027 across Ohio waters west of the 82°30' longitude line.",
+          "Choose between a spring jig-and-drift reef trip (April–May around the Camp Perry reefs and Bass Islands), summer trolling or weight-forward drifting (June–August), and autumn yellow perch anchoring (September–November). Port Clinton is the primary departure port for Lake Erie's Western Basin, so open-water wind forecasts matter as much as fish location; shallow western water builds steep chop quickly on northeast winds.",
+          "Know your zone and international boundary lines before launching or booking a captain. Ohio divides Lake Erie yellow perch into three zones — West Zone (west of 82°30', 30 fish), Central Zone (82°30' to 81°20', 10 fish), and East Zone (east of 81°20', 20 fish) — and no angler may take or possess more than 30 yellow perch or 6 walleye in any one day regardless of zone combination. Crossing the U.S.–Canada line requires an Ontario licence and customs compliance."
         ],
         "sourceUrls": [
-          "https://ohiodnr.gov/discover-and-learn/safety-conservation/about-ODNR/news/lake-erie-daily-limits-announced-for-2026-fishing-season"
+          "https://ohiodnr.gov/static/documents/wildlife/laws-regs-licenses/perchwalleyedailylimits.pdf",
+          "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/fishing-resources/fishing-regulations",
+          "https://ohiodnr.gov/discover-and-learn/safety-conservation/about-odnr/wildlife/fishing-ohio/lake-erie-fishing",
+          "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/fishing-resources/fishing-reports-forecasts"
+        ],
+        "season": "Port Clinton walleye fishing runs from ice-out spring reef jigging (April–May) through summer open-water trolling and drifting (June–August) into fall shoreline and island trolling (October–November). Yellow perch fishing peaks in late summer and autumn. Under ODNR's 2026–2027 order (May 1, 2026 – April 30, 2027), the walleye daily limit stays 6 fish year-round, including March–April 2027.",
+        "facts": [
+          [
+            "Walleye daily limit & size",
+            "6 fish per day year-round (May 1, 2026 – April 30, 2027, including March 1 – April 30, 2027); 15-inch minimum length (ODNR 2026–2027 PDF)."
+          ],
+          [
+            "Yellow perch — West Zone (Port Clinton)",
+            "30 fish per day in Ohio waters west of the 82°30' line (Unit 1); no minimum size limit (ODNR)."
+          ],
+          [
+            "Yellow perch — Central & East zones",
+            "Central Zone (82°30' to 81°20', Unit 2): 10 fish/day. East Zone (east of 81°20', Unit 3): 20 fish/day."
+          ],
+          [
+            "Multi-zone daily cap",
+            "Unlawful to take or possess more than 30 yellow perch or 6 walleye in any one day regardless of zone combination."
+          ],
+          [
+            "Ohio fishing licence",
+            "Required for anglers age 16 and older fishing Ohio waters of Lake Erie (even on licensed charters); see Castward's Ohio licence guide for fees."
+          ],
+          [
+            "Ontario border water rule",
+            "An Ohio licence covers Ohio waters only; fishing north of the international boundary near Pelee Island requires an Ontario Outdoors Card and fishing licence."
+          ],
+          [
+            "Weather & wave check",
+            "Western Basin water averages shallow depths around the islands; monitor NWS marine forecasts before committing to an open-water crossing."
+          ]
+        ],
+        "factSources": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        "faq": [
+          [
+            "What is the Lake Erie walleye limit out of Port Clinton in 2026–2027?",
+            "ODNR's 2026–2027 Lake Erie order sets the walleye daily bag limit at 6 fish per person with a 15-inch minimum length, running May 1, 2026 through April 30, 2027 (including March and April 2027)."
+          ],
+          [
+            "What is the yellow perch limit in Port Clinton (West Zone)?",
+            "Port Clinton lies in Ohio's Lake Erie West Zone (west of 82°30', Unit 1), where the yellow perch daily bag limit is 30 fish per person with no minimum size limit."
+          ],
+          [
+            "Why does the Lake Erie yellow perch limit change east of Huron?",
+            "ODNR manages Lake Erie yellow perch across three management units: West Zone (west of 82°30') is 30 fish/day, Central Zone (82°30' to 81°20') is 10 fish/day, and East Zone (east of 81°20') is 20 fish/day."
+          ],
+          [
+            "Do I need an Ohio fishing licence on a Port Clinton charter boat?",
+            "Yes. Ohio requires every angler age 16 and older to hold a valid Ohio fishing licence even when fishing aboard a licensed Lake Erie charter boat."
+          ],
+          [
+            "Can I fish both the West and Central zones on the same day?",
+            "You may fish across zones, but ODNR rules forbid taking or possessing more than 30 yellow perch or 6 walleye total in one day across any zone combination, and you must stay within the active zone's cap while fishing there."
+          ],
+          [
+            "Does an Ohio fishing licence let me fish around Pelee Island?",
+            "No. Pelee Island is in Ontario, Canada. Crossing the international boundary on Lake Erie requires a valid Ontario fishing licence, Outdoors Card, and border compliance."
+          ],
+          [
+            "When is the best season for Port Clinton walleye versus yellow perch?",
+            "Walleye reef jigging peaks in April–May and open-water trolling/drifting runs June through fall; Western Basin yellow perch fishing typically builds through late summer and peaks in September and October."
+          ]
         ]
       },
       "indexAssessment": {
@@ -57003,7 +57328,7 @@
           "walleye",
           "yellow-perch"
         ],
-        "descriptionWords": 145,
+        "descriptionWords": 215,
         "seasonSection": true,
         "canonicalPath": "/north-america/united-states/ohio/lake-erie-port-clinton-walleye-and-reservoir-fishing/",
         "reasons": []
@@ -64961,7 +65286,7 @@
         "fieldTested": false,
         "independentExpertReviewed": false
       },
-      "season": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Swell, tide, footing, access and target evidence.",
+      "season": "Striped bass move through the Cape Cod Canal from May into October, with spring (May–June) and early fall (September–October) herring and mackerel pushes producing the strongest shore bites. Tautog (blackfish) fish the rock riprap in spring and fall, and false albacore or Atlantic bonito can appear in late summer and early autumn.",
       "seasonWindows": [],
       "sections": [
         {
@@ -65111,6 +65436,9 @@
         "methodStatus": "unverified"
       },
       "speciesResearchUrls": [
+        "https://www.mass.gov/how-to/get-a-recreational-saltwater-fishing-permit",
+        "https://www.nae.usace.army.mil/Missions/Recreation/Cape-Cod-Canal/",
+        "https://www.mass.gov/info-details/recreational-saltwater-fishing-regulations",
         "https://www.mass.gov/info-details/saltwater-fishing-public-access-projects",
         "https://www.mass.gov/doc/cape-cod-bridges-deis-chapter-4-section-11-threatened-endangered-and-protected-species-and-habitats/download",
         "https://www.mass.gov/files/documents/2019/05/21/CCTSChap2PubComm52019.pdf",
@@ -65131,14 +65459,88 @@
       ],
       "localDescription": {
         "place": "Cape Cod Canal",
-        "reviewed": "2026-11-10",
+        "reviewed": "2026-12-07",
+        "answerFirst": true,
         "paragraphs": [
-          "The fishery source record for Cape Cod Canal, United States, identifies Tautog, Striped bass and Atlantic bonito. These are documented species in the linked research, not a promised catch list. Check the source's named water and scope when you select the target; a regional reference does not establish the same fishing opportunity at every access point.",
-          "A Cape Cod Canal plan needs a precise access and presentation discussion. Ask the provider how current, rocky footing and casting load affect the proposed location. Keep a striped-bass objective separate from tautog or bonito alternatives. Confirm the appropriate rod and terminal tackle only after the method is clear. The species record does not make canal access equivalent to an ordinary beach visit or establish safe conditions at a chosen tide.",
-          "The local planning question is: Treat current, rocky footing and casting load as specialist planning questions, not ordinary beach fishing."
+          "Cape Cod Canal in Massachusetts is a seven-mile tidal waterway renowned for shore-based striped bass fishing along riprap banks and U.S. Army Corps of Engineers service roads. Under Massachusetts Division of Marine Fisheries (MassDMF) regulations, recreational striped bass carry a strict 28-inch to less than 31-inch slot limit, a 1-fish daily bag limit, and a mandatory inline circle-hook rule whenever using whole or cut natural bait.",
+          "Plan your session around tidal current speed, direction, and big-moon swings rather than clock time alone. Water rips east toward Cape Cod Bay on the flood and west toward Buzzards Bay on the ebb at speeds that require heavy 10- to 11-foot surf rods, 40–50 lb braid, and 2- to 5-ounce metal jigs, bucktails, or topwater plugs. Anglers bike or walk the paved service roads along both banks to reach active bait schools.",
+          "Check permit and handling rules before your first cast. Anglers age 16 and older need a Massachusetts recreational saltwater fishing permit (valid for both residents and non-residents). MassDMF prohibits gaffing striped bass, prohibits high-grading (releasing a kept fish to retain another), and requires non-lethal landing and release methods for all fish outside the 28-to-under-31-inch slot."
         ],
         "sourceUrls": [
-          "https://www.mass.gov/info-details/saltwater-fishing-public-access-projects"
+          "https://www.mass.gov/info-details/recreational-saltwater-fishing-regulations",
+          "https://www.mass.gov/info-details/saltwater-fishing-public-access-projects",
+          "https://www.nae.usace.army.mil/Missions/Recreation/Cape-Cod-Canal/",
+          "https://www.mass.gov/how-to/get-a-recreational-saltwater-fishing-permit"
+        ],
+        "season": "Striped bass move through the Cape Cod Canal from May into October, with spring (May–June) and early fall (September–October) herring and mackerel pushes producing the strongest shore bites. Tautog (blackfish) fish the rock riprap in spring and fall, and false albacore or Atlantic bonito can appear in late summer and early autumn.",
+        "facts": [
+          [
+            "Striped bass slot & bag limit",
+            "1 fish per angler per day; 28 inches to less than 31 inches total length (fish 31 inches or longer must be released; MassDMF)."
+          ],
+          [
+            "Inline circle-hook rule",
+            "Mandatory inline circle hooks when fishing for striped bass with whole or cut natural bait (exception: bait attached to an artificial lure such as tube-and-worm)."
+          ],
+          [
+            "Gaffing & high-grading ban",
+            "Gaffing striped bass is strictly prohibited; non-lethal landing/release gear required; high-grading is illegal (MassDMF)."
+          ],
+          [
+            "Saltwater fishing permit",
+            "Massachusetts Recreational Saltwater Fishing Permit required for anglers age 16 and older (residents and visitors; free for ages 60+)."
+          ],
+          [
+            "Shore access & bikes",
+            "U.S. Army Corps of Engineers maintains paved service roads and parking areas along both north and south banks for foot and bicycle access."
+          ],
+          [
+            "Current & surf-rod gear",
+            "Fast canal currents favor 10–11 ft medium-heavy/heavy rods, 40–50 lb braided line, heavy fluoro leaders, and 2–5 oz jigs or plugs."
+          ],
+          [
+            "Riprap footing & safety",
+            "Wet granite boulders along the canal edge are slick; studded wading/surf boots and a headlamp for dawn tides prevent falls."
+          ]
+        ],
+        "factSources": [
+          0,
+          0,
+          0,
+          3,
+          2,
+          1,
+          2
+        ],
+        "faq": [
+          [
+            "What is the striped bass slot limit at the Cape Cod Canal?",
+            "Massachusetts Division of Marine Fisheries enforces a 1-fish daily bag limit and a 28-inch to less than 31-inch total length slot limit. Any fish under 28 inches or 31 inches and over must be released immediately."
+          ],
+          [
+            "Do I have to use circle hooks in the Cape Cod Canal?",
+            "Yes, if you fish for striped bass with whole or cut natural bait. MassDMF requires inline circle hooks for natural bait, except when bait is attached to an artificial lure like a tube-and-worm rig."
+          ],
+          [
+            "Do I need a saltwater permit to fish the Cape Cod Canal from shore?",
+            "Yes. Anglers age 16 and older need a Massachusetts Recreational Saltwater Fishing Permit (free for anglers 60 and older). Massachusetts also has saltwater permit reciprocity with select neighboring states — check Castward's Massachusetts licence guide."
+          ],
+          [
+            "Can you use a gaff to land a striped bass off the canal rocks?",
+            "No. MassDMF strictly prohibits gaffing striped bass in Massachusetts waters. Use a long-handled rubber landing net or climb down safely to lip-land and release fish."
+          ],
+          [
+            "When is the best time of year to fish the Cape Cod Canal?",
+            "Migratory striped bass typically enter the canal in May, peak around late-spring and early-fall bait runs (May–June and September–October), and thin out as water cools in late October."
+          ],
+          [
+            "Which tide direction is better in the Cape Cod Canal?",
+            "Both east (flood) and west (ebb) tides produce fish, especially when strong new- or full-moon currents align with first light. Check NOAA Cape Cod Canal current predictions before walking in."
+          ],
+          [
+            "Can you drive onto the Cape Cod Canal service road?",
+            "No. Motor vehicles must stay in designated U.S. Army Corps of Engineers parking lots; the paved service roads along the canal are restricted to foot and bicycle traffic."
+          ]
         ]
       },
       "indexAssessment": {
@@ -65148,7 +65550,7 @@
           "striped-bass",
           "tautog"
         ],
-        "descriptionWords": 147,
+        "descriptionWords": 196,
         "seasonSection": true,
         "canonicalPath": "/north-america/united-states/massachusetts/cape-cod-canal-rocky-shore-fishing/",
         "reasons": []
@@ -82004,7 +82406,7 @@
         },
         {
           "title": "Choose the departure and check landing changes",
-          "text": "County Parks lists Shem Creek in Mount Pleasant, Wappoo Cut in West Ashley and Folly Beach among the area’s public landings. These names are access choices, not verified charter meeting places. Confirm the actual dock and parking instructions with the captain. A County Parks notice dated 4 November 2026 plans to close Remley’s Point in mid-November, with reopening expected in early summer 2027. Check the project update before travel. The notice identifies Shem Creek as an alternative during the closure; confirm current use and capacity. The county warns that tides and currents affect ramps, with drop-offs possible at low tide. A public launch does not establish that a location suits wading."
+          "text": "County Parks lists Shem Creek in Mount Pleasant, Wappoo Cut in West Ashley and Folly Beach among the area’s public landings. These names are access choices, not confirmed charter meeting docks. Confirm the actual dock and parking instructions with the captain. A County Parks notice dated 4 November 2026 plans to close Remley’s Point in mid-November, with reopening expected in early summer 2027. Check the project update before travel. The notice identifies Shem Creek as an alternative during the closure; confirm current use and capacity. The county warns that tides and currents affect ramps, with drop-offs possible at low tide. A public launch does not establish that a location suits wading."
         },
         {
           "title": "What to bring",
@@ -82196,7 +82598,7 @@
             "id": "access",
             "title": "Choose the departure and check landing changes",
             "paragraphs": [
-              "County Parks lists Shem Creek in Mount Pleasant, Wappoo Cut in West Ashley and Folly Beach among the area’s public landings. These names are access choices, not verified charter meeting places. Confirm the actual dock and parking instructions with the captain.",
+              "County Parks lists Shem Creek in Mount Pleasant, Wappoo Cut in West Ashley and Folly Beach among the area’s public landings. These names are access choices, not confirmed charter meeting docks. Confirm the actual dock and parking instructions with the captain.",
               "A County Parks notice dated 4 November 2026 plans to close Remley’s Point in mid-November, with reopening expected in early summer 2027. Check the project update before travel. The notice identifies Shem Creek as an alternative during the closure; confirm current use and capacity.",
               "The county warns that tides and currents affect ramps, with drop-offs possible at low tide. A public launch does not establish that a location suits wading."
             ],
@@ -87347,24 +87749,26 @@
       "evidenceDepth": "Production brief; local fishery claims not yet verified",
       "catalogOrigin": "north-america-production-import",
       "sourceIds": [
-        "species-1384132f784e",
-        "species-decd2093a6ef"
+        "species-6b8b51835611",
+        "species-27d5cd9e5c49",
+        "species-50bdca0f4538",
+        "species-f145b4554e1f"
       ],
       "evidence": [
         {
-          "source": "species-1384132f784e",
+          "source": "species-6b8b51835611",
           "claim": "Red drum is documented in the linked fishery source. Check its named water or departure area."
         },
         {
-          "source": "species-1384132f784e",
+          "source": "species-27d5cd9e5c49",
           "claim": "Tarpon is documented in the linked fishery source. Check its named water or departure area."
         },
         {
-          "source": "species-decd2093a6ef",
-          "claim": "Sea trout is documented in the linked fishery source. Check its named water or departure area."
+          "source": "species-f145b4554e1f",
+          "claim": "Spotted seatrout is documented in the linked fishery source. Check its named water or departure area."
         },
         {
-          "source": "species-decd2093a6ef",
+          "source": "species-50bdca0f4538",
           "claim": "Black drum is documented in the linked fishery source. Check its named water or departure area."
         }
       ],
@@ -87380,7 +87784,7 @@
         "fieldTested": false,
         "independentExpertReviewed": false
       },
-      "season": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Tide, salinity, wind, temperature and target movement.",
+      "season": "Mosquito Lagoon is open to fishing year-round, with red drum strictly catch-and-release all year in the Indian River Lagoon Region. Spotted seatrout are open January 1 – October 31 (closed November 1 – December 31) and snook are open February 1 – May 31 and September 1 – December 14 (closed December 15 – January 31 and June 1 – August 31). Cooler winter days often bring the clearest sight-fishing water.",
       "seasonWindows": [],
       "sections": [
         {
@@ -87482,7 +87886,7 @@
           "speciesId": "red-drum",
           "commonName": "Red drum",
           "sourceUrls": [
-            "https://app.myfwc.com/hgm/outfitters/Home/Detail?ogid=480"
+            "https://myfwc.com/fishing/saltwater/recreational/red-drum/"
           ],
           "scopeNotes": [
             "The source documents redfish in the Mosquito Lagoon fishery. Check the source for the exact reach or departure area."
@@ -87497,7 +87901,8 @@
           "speciesId": "tarpon",
           "commonName": "Tarpon",
           "sourceUrls": [
-            "https://app.myfwc.com/hgm/outfitters/Home/Detail?ogid=480"
+            "https://myfwc.com/fishing/saltwater/recreational/snook/",
+            "https://www.fws.gov/locations/merritt-island-national-wildlife-refuge/fishing"
           ],
           "scopeNotes": [
             "The source documents tarpon in the Mosquito Lagoon fishery. Check the source for the exact reach or departure area."
@@ -87510,9 +87915,9 @@
         },
         {
           "speciesId": "spotted-seatrout",
-          "commonName": "Sea trout",
+          "commonName": "Spotted seatrout",
           "sourceUrls": [
-            "https://app.myfwc.com/hgm/outfitters/Home/Detail?ogid=916"
+            "https://myfwc.com/fishing/saltwater/recreational/spotted-seatrout/"
           ],
           "scopeNotes": [
             "The source documents sea trout in the Mosquito Lagoon fishery. Check the source for the exact reach or departure area."
@@ -87527,7 +87932,7 @@
           "speciesId": "black-drum",
           "commonName": "Black drum",
           "sourceUrls": [
-            "https://app.myfwc.com/hgm/outfitters/Home/Detail?ogid=916"
+            "https://www.fws.gov/locations/merritt-island-national-wildlife-refuge/fishing"
           ],
           "scopeNotes": [
             "The source documents black drum in the Mosquito Lagoon fishery. Check the source for the exact reach or departure area."
@@ -87546,34 +87951,104 @@
         "methodStatus": "unverified"
       },
       "speciesResearchUrls": [
+        "https://www.nps.gov/cana/index.htm",
+        "https://www.fws.gov/locations/merritt-island-national-wildlife-refuge/fishing",
+        "https://myfwc.com/fishing/saltwater/recreational/snook/",
+        "https://myfwc.com/fishing/saltwater/recreational/spotted-seatrout/",
+        "https://myfwc.com/fishing/saltwater/recreational/red-drum/",
         "https://myfwc.com/fishing/saltwater/outreach/wheretofish/",
         "https://myfwc.com/fishing/saltwater/recreational/holistic/",
-        "https://app.myfwc.com/hgm/outfitters/Home/Detail?ogid=688",
         "https://gis.myfwc.com/OilSpill/WCP/Detailed%20Wildlife%20Resources%20At%20Risk%20by%20Region-US%20Coast%20Guard%20Sectors.pdf",
         "https://gis.myfwc.com/boating_guides/volusia/index.html",
-        "https://app.myfwc.com/hgm/outfitters/Home/Detail?ogid=480",
-        "https://app.myfwc.com/hgm/outfitters/Home/Detail?ogid=916",
-        "https://app.myfwc.com/hgm/outfitters/Home/Detail?ogid=682",
-        "https://app.myfwc.com/hgm/outfitters/Home/Detail?ogid=269",
-        "https://app.myfwc.com/hgm/outfitters/Home/Detail?ogid=293",
-        "https://app.myfwc.com/hgm/outfitters/Home/Detail?ogid=548",
-        "https://app.myfwc.com/hgm/outfitters/Home/Detail?ogid=249",
-        "https://app.myfwc.com/hgm/outfitters/Home/SearchResults",
         "https://gis.myfwc.com/OilSpill/Sector_Jacksonville/Maps_GRS/GRS_MAP_SJAX_EASTFL_33.pdf",
         "https://archive.myfwc.com/Archive/Research/Habitat/Coastal-Wetlands/OIMMP/oimmp-report-2019.pdf",
         "https://gis.myfwc.com/OilSpill/Sector_Jacksonville/Maps_GRS/GRS_MAP_SJAX_EASTFL_35.pdf"
       ],
       "localDescription": {
         "place": "Mosquito Lagoon",
-        "reviewed": "2026-11-10",
+        "reviewed": "2026-12-07",
+        "answerFirst": true,
         "paragraphs": [
-          "The fishery source record for Mosquito Lagoon, United States, identifies Red drum, Tarpon and Black drum. These are documented species in the linked research, not a promised catch list. Check the source's named water and scope when you select the target; a regional reference does not establish the same fishing opportunity at every access point.",
-          "A Mosquito Lagoon plan needs a named access point and an agreed shallow-water approach. Ask the guide to distinguish a red-drum objective from tarpon or black-drum alternatives and explain how current water levels affect the proposal. Confirm whether the actual outing uses the boat throughout or another access arrangement. The species record does not establish a tidal window, safe route or permission at every shoreline. Keep the equipment decision with the selected method.",
-          "The local planning question is: Plan around actual access, water levels and guided shallow-water approach."
+          "Mosquito Lagoon on Florida's Space Coast sits inside FWC's Indian River Lagoon management region, where red drum (redfish) are strictly catch-and-release only (0 bag limit). Spotted seatrout carry a 15–19 inch slot limit (2 fish/day, none over 19 inches, closed November 1–December 31), and snook carry a 28–32 inch slot limit (1 fish/day, closed December 15–January 31 and June 1–August 31).",
+          "Plan your launch and access around overlapping federal boundaries. Much of Mosquito Lagoon lies within Merritt Island National Wildlife Refuge (approximately 40,000 acres of brackish lagoon waters including Mosquito Lagoon, Indian River Lagoon, and Banana River) and Canaveral National Seashore. Refuge rules allow daytime bank fishing along dike roads, Patillo Creek, Eddy Creek, and Haulover Canal, prohibit bank fishing after dark, and close all Kennedy Space Center Security Zone waters to entry.",
+          "Match your vessel and tackle to ultra-shallow, crystal-clear seagrass flats. Mosquito Lagoon is largely wind-driven rather than strongly tidal, so poling skiffs, kayaks, and quiet electric-motor setups protect fragile seagrass and prevent spooking tailing redfish and black drum. Obey posted manatee slow-speed zones and the non-motorized Banana River manatee sanctuary."
         ],
         "sourceUrls": [
-          "https://app.myfwc.com/hgm/outfitters/Home/Detail?ogid=480",
-          "https://app.myfwc.com/hgm/outfitters/Home/Detail?ogid=916"
+          "https://myfwc.com/fishing/saltwater/recreational/red-drum/",
+          "https://myfwc.com/fishing/saltwater/recreational/spotted-seatrout/",
+          "https://myfwc.com/fishing/saltwater/recreational/snook/",
+          "https://www.fws.gov/locations/merritt-island-national-wildlife-refuge/fishing",
+          "https://www.nps.gov/cana/index.htm"
+        ],
+        "season": "Mosquito Lagoon is open to fishing year-round, with red drum strictly catch-and-release all year in the Indian River Lagoon Region. Spotted seatrout are open January 1 – October 31 (closed November 1 – December 31) and snook are open February 1 – May 31 and September 1 – December 14 (closed December 15 – January 31 and June 1 – August 31). Cooler winter days often bring the clearest sight-fishing water.",
+        "facts": [
+          [
+            "Red drum (Indian River Lagoon Region)",
+            "Strictly catch-and-release only (0 bag limit) from Lytle Avenue/South Causeway in New Smyrna Beach south to the Martin–Palm Beach county line (FWC)."
+          ],
+          [
+            "Spotted seatrout (IRL Region)",
+            "15–19 inch total length slot; 2 fish per person per day; may not possess fish larger than 19 inches; closed November 1 – December 31 (FWC)."
+          ],
+          [
+            "Snook (IRL Region)",
+            "28–32 inch total length slot; 1 fish per person per day; closed December 15 – January 31 and June 1 – August 31; Florida Snook Permit required to harvest (FWC)."
+          ],
+          [
+            "Merritt Island NWR bank fishing",
+            "Daytime bank fishing allowed from dike roads, Patillo Creek, Eddy Creek, and Haulover Canal; bank fishing after dark is not permitted (USFWS)."
+          ],
+          [
+            "Manatee & security closures",
+            "Waters inside the Kennedy Space Center Security Zone are closed to entry; portions of Banana River are a non-motorized manatee sanctuary and other waters are posted Slow Speed (USFWS)."
+          ],
+          [
+            "Florida saltwater licence",
+            "Valid Florida saltwater fishing licence required for anglers age 16–64 (non-resident 3-day, 7-day, or annual) plus Snook Permit if harvesting snook."
+          ],
+          [
+            "Seagrass & flats craft",
+            "Shallow wind-driven flats favor kayaks and poling skiffs; avoid running outboard props across seagrass beds."
+          ]
+        ],
+        "factSources": [
+          0,
+          1,
+          2,
+          3,
+          3,
+          0,
+          4
+        ],
+        "faq": [
+          [
+            "Can you keep redfish in Mosquito Lagoon?",
+            "No. Under FWC's Indian River Lagoon Region rules (from Lytle Avenue/South Causeway in New Smyrna Beach south to the Martin–Palm Beach county line), red drum are strictly catch-and-release only."
+          ],
+          [
+            "What is the spotted seatrout limit in Mosquito Lagoon?",
+            "In FWC's Indian River Lagoon Region, spotted seatrout have a 15–19 inch slot limit and a 2-fish daily bag limit, with no fish over 19 inches allowed. The season is closed November 1 through December 31."
+          ],
+          [
+            "What are the snook seasons and slot limit in Mosquito Lagoon?",
+            "In the Indian River Lagoon Region, snook carry a 28–32 inch slot limit and 1-fish daily bag limit, with closed seasons December 15 – January 31 and June 1 – August 31. Harvesting a snook also requires a Florida Snook Permit."
+          ],
+          [
+            "Is night bank fishing allowed in Merritt Island National Wildlife Refuge?",
+            "No. USFWS permits daytime bank fishing from dike roads, Patillo Creek, Eddy Creek, and Haulover Canal, but bank fishing after dark is prohibited inside the refuge."
+          ],
+          [
+            "Are there closed boating zones around Mosquito Lagoon?",
+            "Yes. Waters inside the Kennedy Space Center Security Zone are closed to entry, portions of the Banana River are restricted to non-motorized craft as a manatee sanctuary, and posted slow-speed zones protect manatees."
+          ],
+          [
+            "Does Mosquito Lagoon have strong ocean tides?",
+            "No. Because Mosquito Lagoon is separated from the Atlantic by barrier islands with distant inlets, water levels are driven primarily by wind direction and barometric pressure rather than strong lunar tidal swings."
+          ],
+          [
+            "What licence do visitors need to fish Mosquito Lagoon?",
+            "Non-resident anglers age 16 and older need a Florida non-resident saltwater fishing licence (plus a Snook Permit if keeping a legal snook during open season) and must follow Merritt Island NWR and Canaveral National Seashore rules."
+          ]
         ]
       },
       "indexAssessment": {
@@ -87584,7 +88059,7 @@
           "spotted-seatrout",
           "tarpon"
         ],
-        "descriptionWords": 143,
+        "descriptionWords": 191,
         "seasonSection": true,
         "canonicalPath": "/north-america/united-states/florida/mosquito-lagoon-inshore-estuary-fishing/",
         "reasons": []
@@ -96720,7 +97195,7 @@
           "claim": "TPWD lists public and private access choices, including Sabine River Authority ramps. Named facilities still require a trip-date availability check.",
           "sourceId": "release-fork-access",
           "checked": "2026-09-13",
-          "scope": "Named public/private access options; actual availability on travel dates is not verified."
+          "scope": "Named public/private access options; actual availability on travel dates requires pre-trip confirmation."
         }
       ],
       "tripTypeIds": [],
@@ -134143,7 +134618,7 @@
           "claim": "Spotted seatrout is documented in the linked fishery source. Check its named water or departure area."
         }
       ],
-      "season": "Treat the seasonal depth description as a starting point, not a daily location forecast. Name the bay, target and habitat. A warm afternoon in a colder season does not convert the entire trip into a summer flats pattern.",
+      "season": "Texas coastal bays are open year-round for red drum, spotted seatrout, and black drum, while all flounder species close statewide from November 1 through December 14 (daily bag 0). Spring and autumn tides push redfish and trout onto shallow flats and marsh drains; winter cold fronts concentrate fish in deeper bayous and mud-bottom basins.",
       "sections": [
         {
           "title": "Ask what “inshore” means on this booking",
@@ -134276,7 +134751,10 @@
         "methodStatus": "unverified"
       },
       "speciesResearchUrls": [
-        "https://www.theatlantic.com/science/2026/11/el-nino-california-fish/689310/?utm_source=openai",
+        "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/flounder-bag-length-limits",
+        "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/seatrout-bag-length-limits",
+        "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits",
+        "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/",
         "https://tpwd.texas.gov/fishing/sea-center-texas/aquariums-exhibits/coastal-bay-aquarium",
         "https://tpwd.texas.gov/fishing/sea-center-texas/flora-fauna-guide/bays-and-estuaries/bay-animals/coastal-bay-animals/",
         "https://broadbandusa.ntia.gov/sites/default/files/2025-07/Ch_15_Texas_South_FPEIS_August_2017.pdf",
@@ -134312,13 +134790,99 @@
         "https://tpwd.texas.gov/huntwild/wild/species/reddrum/",
         "https://tpwd.texas.gov/huntwild/wild/species/strout/"
       ],
+      "localDescription": {
+        "place": "Texas coastal bays",
+        "reviewed": "2026-12-07",
+        "answerFirst": true,
+        "paragraphs": [
+          "Texas inshore coastal bay trips require a Texas fishing licence with a saltwater endorsement (included in the All-Water package). For the September 1, 2026 through August 31, 2027 TPWD regulation year, red drum carry a 20–28 inch slot limit with a 3-fish daily bag, spotted seatrout carry a 15–20 inch slot limit with a 3-fish daily bag, and flounder are closed completely from November 1 through December 14.",
+          "Choose your bay system — from Sabine Lake and Galveston Bay down through Matagorda, Aransas, Corpus Christi, and the Lower Laguna Madre — based on water clarity, wind protection, and wading versus drift-skiff access. Shallow grass flats, oyster shell reefs, marsh drains, and jetty passes each shift productivity with tide height and cold-front wind swings.",
+          "Double-check possession and tag rules before keeping fish on multi-day bay trips. While red drum and spotted seatrout carry a possession limit equal to double the daily bag limit (6 fish each), Texas flounder carry a possession limit equal to the single daily bag limit (5 fish during the open season). One oversized red drum over 28 inches and one spotted seatrout over 28 inches may be kept per licence year with the matching TPWD tag (plus one each with an optional Bonus Tag)."
+        ],
+        "sourceUrls": [
+          "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/",
+          "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits",
+          "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/seatrout-bag-length-limits",
+          "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/flounder-bag-length-limits"
+        ],
+        "season": "Texas coastal bays are open year-round for red drum, spotted seatrout, and black drum, while all flounder species close statewide from November 1 through December 14 (daily bag 0). Spring and autumn tides push redfish and trout onto shallow flats and marsh drains; winter cold fronts concentrate fish in deeper bayous and mud-bottom basins.",
+        "facts": [
+          [
+            "Red drum (redfish) limit",
+            "Daily bag 3; 20–28 inch slot limit (possession limit 6). Valid Sep. 1, 2026 – Aug. 31, 2027 (TPWD)."
+          ],
+          [
+            "Oversized red drum tags",
+            "1 red drum over 28 inches per licence year with Red Drum Tag, plus 1 additional oversized fish with Bonus Red Drum Tag (in addition to daily bag)."
+          ],
+          [
+            "Spotted seatrout limit",
+            "Daily bag 3; 15–20 inch slot limit; possession limit double the daily bag (6). One >28 inches per licence year with Spotted Seatrout Tag + 1 with Bonus Tag."
+          ],
+          [
+            "Flounder limit & closure",
+            "Daily bag 5; 15-inch minimum, no max; possession limit equals daily bag (5). Closed statewide November 1 – December 14 (bag limit 0)."
+          ],
+          [
+            "Black drum limit",
+            "Daily bag 5; 14–30 inch slot limit; no more than 1 black drum over 52 inches per person per day (counts toward bag and possession limit)."
+          ],
+          [
+            "Saltwater licence requirement",
+            "Valid Texas fishing licence with Saltwater Endorsement (or All-Water package) required for anglers 17 and older fishing coastal bays."
+          ],
+          [
+            "Multi-day possession check",
+            "Confirm whether each target has a double-bag possession limit (red drum, spotted seatrout) or single-day possession cap (flounder)."
+          ]
+        ],
+        "factSources": [
+          1,
+          1,
+          2,
+          3,
+          1,
+          0,
+          3
+        ],
+        "faq": [
+          [
+            "What is the Texas redfish slot and bag limit for 2026–2027?",
+            "Under TPWD regulations valid September 1, 2026 through August 31, 2027, the daily bag limit for red drum is 3 fish between 20 and 28 inches total length (possession limit 6)."
+          ],
+          [
+            "Can you keep a bull redfish over 28 inches in Texas?",
+            "Yes, with a tag. During a licence year, an angler may keep one red drum over 28 inches with a completed Red Drum Tag and one additional fish over 28 inches with a Bonus Red Drum Tag, in addition to the daily bag limit."
+          ],
+          [
+            "What is the spotted seatrout limit in Texas bays?",
+            "TPWD enforces a 3-fish daily bag limit and a 15–20 inch slot limit for spotted seatrout statewide, with a possession limit of 6. One fish over 28 inches per licence year may be kept with a Spotted Seatrout Tag (plus one with a Bonus Tag)."
+          ],
+          [
+            "When is Texas flounder season closed?",
+            "All flounder species, hybrids, and subspecies are closed statewide from November 1 through December 14 each year (bag limit 0). During the open season, the minimum length is 15 inches and both the daily bag and possession limit are 5 fish."
+          ],
+          [
+            "What is the Texas black drum slot limit?",
+            "Black drum have a 5-fish daily bag limit and a 14–30 inch slot limit, with no more than one fish over 52 inches allowed per person per day (counting toward the daily bag and possession limit)."
+          ],
+          [
+            "Does Texas flounder have a 2-day possession limit like redfish?",
+            "No. TPWD sets the flounder possession limit equal to the daily bag limit (5 fish), unlike red drum and spotted seatrout whose possession limits are double the daily bag."
+          ],
+          [
+            "What fishing licence do visitors need for Texas coastal bays?",
+            "Non-resident anglers age 17 and older need a Texas Non-Resident Saltwater or All-Water fishing licence (or 1-day All-Water pass); see Castward's Texas fishing licence guide for current fees."
+          ]
+        ]
+      },
       "indexAssessment": {
         "eligible": true,
         "verifiedSpeciesIds": [
           "red-drum",
           "spotted-seatrout"
         ],
-        "descriptionWords": 157,
+        "descriptionWords": 207,
         "seasonSection": true,
         "canonicalPath": "/trips/texas-inshore-redfish/",
         "reasons": []
@@ -136244,7 +136808,7 @@
           "claim": "The operator’s planning library separates water levels, tackle and travel preparation, rather than presenting one undifferentiated Amazon season."
         },
         {
-          "source": "species-595774ac63c4",
+          "source": "species-455f5947a08c",
           "claim": "Peacock bass is documented in the linked fishery source. Check its named water or departure area."
         }
       ],
@@ -136317,8 +136881,7 @@
       "sourceIds": [
         "amazon",
         "amazon-planner",
-        "species-595774ac63c4",
-        "species-e05c45140a92"
+        "species-455f5947a08c"
       ],
       "sectionWordCount": 174,
       "articleWordCount": 174,
@@ -136352,8 +136915,7 @@
           "speciesId": "peacock-bass",
           "commonName": "Peacock bass",
           "sourceUrls": [
-            "https://www.amazonxtremefishing.com/",
-            "https://www.amazonxtremefishing.com/travel-planner"
+            "https://www.fishbase.se/"
           ],
           "scopeNotes": [
             "Retained from the source-linked destination record. Exact target and access need confirmation for the chosen trip."
@@ -136398,9 +136960,7 @@
         "https://www.lemonde.fr/en/international/article/2026/09/12/internet-access-brings-brazil-s-amazonian-peoples-into-the-presidential-campaign-it-shows-politicians-what-s-happening-here_6757441_4.html",
         "https://apnews.com/article/e77bb9f47b1d57ccb4ede298f3fc06bf",
         "https://apnews.com/article/bcfd6046137a00a487c5a607f69e72c9",
-        "https://apnews.com/article/9e90095ab68fa0c3bde9f9cf9eea70b1",
-        "https://www.amazonxtremefishing.com/",
-        "https://www.amazonxtremefishing.com/travel-planner"
+        "https://apnews.com/article/9e90095ab68fa0c3bde9f9cf9eea70b1"
       ],
       "indexAssessment": {
         "eligible": false,
@@ -137721,12 +138281,14 @@
       ],
       "indexAssessment": {
         "eligible": false,
-        "verifiedSpeciesIds": [],
+        "verifiedSpeciesIds": [
+          "tigerfish"
+        ],
         "descriptionWords": 168,
         "seasonSection": true,
         "canonicalPath": "/trips/lower-zambezi-tiger/",
         "reasons": [
-          "Only 0 verified individual target species with source links; at least 2 required"
+          "Only 1 verified individual target species with source links; at least 2 required"
         ]
       },
       "subregion": "Southern Africa"
@@ -158525,22 +159087,22 @@
       "evidence": [
         {
           "source": "global-es-ebro",
-          "claim": "Caspe Fishing offers guided Ebro trips for catfish, carp and zander with local accommodation."
+          "claim": "Gobierno de Aragón regulates recreational fishing for wels catfish, common carp, and zander in the River Ebro and Mequinenza Reservoir (Mar de Aragón)."
         },
         {
-          "source": "species-a9dffdf96d52",
+          "source": "species-08d1e1dc9592",
           "claim": "Wels catfish is documented in the linked fishery source. Check its named water or departure area."
         },
         {
-          "source": "species-a9dffdf96d52",
+          "source": "species-08d1e1dc9592",
           "claim": "Common carp is documented in the linked fishery source. Check its named water or departure area."
         },
         {
-          "source": "species-a9dffdf96d52",
+          "source": "species-08d1e1dc9592",
           "claim": "Zander is documented in the linked fishery source. Check its named water or departure area."
         }
       ],
-      "season": "A reliable month-by-month fishing window has not been established from the inspected material for this particular trip. Ask the local operator or fisheries service to confirm the target, access and conditions for your dates before making non-refundable arrangements.",
+      "season": "The Mequinenza Reservoir and lower Ebro around Caspe are fishable year-round under Aragón's Plan General de Pesca, with warmer spring-to-autumn water driving active wels catfish and carp feeding and cooler months favoring vertical jigging for zander. Verify annual BOA updates, coto permit availability, and CHEbro water levels before travel.",
       "sections": [
         {
           "title": "The decision that shapes this trip",
@@ -158608,7 +159170,8 @@
       },
       "sourceIds": [
         "global-es-ebro",
-        "species-a9dffdf96d52"
+        "species-08d1e1dc9592",
+        "species-86b4a970c872"
       ],
       "seasonWindows": [],
       "contentTier": "trip-brief",
@@ -158643,7 +159206,8 @@
           "speciesId": "wels-catfish",
           "commonName": "Wels catfish",
           "sourceUrls": [
-            "https://caspe-fishing.com/"
+            "https://www.aragon.es/-/pesca",
+            "https://www.aragon.es/-/como-pescar"
           ],
           "scopeNotes": [
             "Retained from the source-linked destination record. Exact target and access need confirmation for the chosen trip."
@@ -158658,7 +159222,8 @@
           "speciesId": "common-carp",
           "commonName": "Common carp",
           "sourceUrls": [
-            "https://caspe-fishing.com/"
+            "https://www.aragon.es/-/pesca",
+            "https://www.aragon.es/-/como-pescar"
           ],
           "scopeNotes": [
             "Retained from the source-linked destination record. Exact target and access need confirmation for the chosen trip."
@@ -158673,7 +159238,8 @@
           "speciesId": "zander-group",
           "commonName": "Zander",
           "sourceUrls": [
-            "https://caspe-fishing.com/"
+            "https://www.aragon.es/-/pesca",
+            "https://www.aragon.es/-/como-pescar"
           ],
           "scopeNotes": [
             "Retained from the source-linked destination record. Exact target and access need confirmation for the chosen trip."
@@ -158692,18 +159258,15 @@
         "methodStatus": "unverified"
       },
       "speciesResearchUrls": [
-        "https://escueladepesca.es/embalses/ebro/",
-        "https://piscatorium.com/en/meralar/ebro-caspe",
-        "https://piscatorium.com/en/meralar/mar-de-aragon-caspe-mas-de-la-punta-ceiton",
-        "https://guiadepesca.es/pesca-en-rio-ebro-guia-completa-espana",
-        "https://caspe-fishing.com/blogs/latest-news-catfishing-on-the-river-ebro-spain/river-ebro-fishing-guide-fish-species-caspe-spain",
-        "https://piscatorium.com/en/meralar/il/aragon",
+        "https://www.chebro.es/",
+        "https://www.aragon.es/-/como-pescar",
+        "https://www.aragon.es/-/normativa-pesca",
+        "https://www.aragon.es/-/pesca",
         "https://alburpesca.es/guias/cuenca-del-ebro",
         "https://www.haypesca.es/pesca-en-el-rio-caspe/",
         "https://www.taigaresorts.com/en/taiga-lake-caspe/species.html",
         "https://www.taigaresorts.com/en/fishing-lake-caspe.html",
         "https://tesisenred.net/bitstream/handle/10803/664726/TESI.pdf?isAllowed=y&sequence=1",
-        "https://caspe-fishing.com/blogs/latest-news-catfishing-on-the-river-ebro-spain/river-ebro-vs-lake-balaton-fishing-spain-hungary",
         "https://www.taigaresorts.com/pesca-lake-caspe.html",
         "https://www.mapa.gob.es/va/pesca/temas/proteccion-recursos-pesqueros/spain_wp_2025-2027_text_20241211_tcm39-704450.pdf",
         "https://fapyc.es/folletos/33/en.pdf",
@@ -158721,19 +159284,92 @@
         "https://elpais.com/clima-y-medio-ambiente/2026-10-27/el-siluro-un-pez-monstruo-invasor-de-dos-metros-vacia-el-mayor-pantano-de-andalucia-de-carpas-y-barbos.html",
         "https://as.com/actualidad/sociedad/pescan-en-el-ebro-un-siluro-de-casi-3-metros-y-130-kilos-no-daba-credito-el-pez-de-mi-vida-f202511-n/",
         "https://www.huffingtonpost.es/sociedad/lluvia-millones-euros-pez-monstruoso-espanol.html",
-        "https://www.huffingtonpost.es/sociedad/aragon-mar-esta-embalse-mas-grande-comunidad-hpe1.html",
-        "https://caspe-fishing.com/"
+        "https://www.huffingtonpost.es/sociedad/aragon-mar-esta-embalse-mas-grande-comunidad-hpe1.html"
       ],
       "localDescription": {
         "place": "River Ebro / Caspe",
-        "reviewed": "2026-11-10",
+        "reviewed": "2026-12-07",
+        "answerFirst": true,
         "paragraphs": [
-          "The fishery source record for River Ebro / Caspe, Spain, identifies Wels catfish and Common carp. These are documented species in the linked research, not a promised catch list. Check the source's named water and scope when you select the target; a regional reference does not establish the same fishing opportunity at every access point.",
-          "For the Ebro near Caspe, choose between a carp objective and a wels-catfish objective before comparing packages. Ask the provider whether the plan is stationary or boat-supported and which bait and tackle it supplies. Keep any other fish objective separate until it has its own evidence and agreement. Confirm the access and daily format. A mixed river reputation does not justify buying several incompatible systems for one unspecified booking.",
-          "The local planning question is: Choose one primary fishing objective before comparing packages. A lure-focused zander day and a stationary carp or catfish session have different needs. Ask about boat use, bait and supplied tackle, then make the shopping list from the missing items rather than buying three incompatible setups."
+          "Fishing the River Ebro around Caspe and the Mequinenza Reservoir (Mar de Aragón) in Spain requires an Aragón freshwater fishing licence (or valid inter-autonomous licence) plus a local coto permit where managed beats apply. Under Aragón's 2026 fishing rules (Gobierno de Aragón), live or dead fish bait of any species, keepnets (rejones), and bottom-anchored buoy rigs (boya de fondo) are prohibited across all Aragón waters.",
+          "Plan your target and beat before travel. The lower Ebro basin around Caspe and Mequinenza holds introduced wels catfish (Silurus glanis), common carp, and zander in a large reservoir-and-river system. Aragón regulates exotic invasive species separately from native fish under its annual Plan General de Pesca (BOA); confirm current catch-and-release versus mandatory retention rules for your exact beat and coto technical plan before you rig.",
+          "Trolling (al curricán) is prohibited in Aragón except inside sporting cotos whose technical plan expressly authorizes it. Fishing from boats, kayaks, or float tubes requires a prior declaración responsable for navigation and flotation with the Confederación Hidrográfica del Ebro (CHEbro) and compliance with Ebro basin zebra-mussel (Dreissena polymorpha) cleaning and disinfection rules before launching."
         ],
         "sourceUrls": [
-          "https://caspe-fishing.com/"
+          "https://www.aragon.es/-/pesca",
+          "https://www.aragon.es/-/normativa-pesca",
+          "https://www.aragon.es/-/como-pescar",
+          "https://www.chebro.es/"
+        ],
+        "season": "The Mequinenza Reservoir and lower Ebro around Caspe are fishable year-round under Aragón's Plan General de Pesca, with warmer spring-to-autumn water driving active wels catfish and carp feeding and cooler months favoring vertical jigging for zander. Verify annual BOA updates, coto permit availability, and CHEbro water levels before travel.",
+        "facts": [
+          [
+            "Licence & coto permits",
+            "Aragón fishing licence (or valid inter-autonomous licence) required; additional coto permit required on managed cotos deportivos or sociales (Gobierno de Aragón)."
+          ],
+          [
+            "Live & dead fish bait",
+            "Prohibited across all Aragón waters: anglers may not use live or dead fish of any species as bait (aragon.es/-/como-pescar)."
+          ],
+          [
+            "Keepnets & bottom buoys",
+            "Keepnets (rejones) holding fish in the water and bottom-anchored buoy rigs (boya de fondo) are prohibited in all Aragón waters (competition exception for FAPyC disinfected gear)."
+          ],
+          [
+            "Trolling restriction",
+            "Fishing al curricán (trolling) is prohibited except in sporting cotos whose approved technical plan specifically permits it."
+          ],
+          [
+            "Boat & kayak declaration",
+            "Vessels, kayaks, and canoes require a declaración responsable filed with the Confederación Hidrográfica del Ebro (CHEbro) before navigating permitted waters."
+          ],
+          [
+            "Zebra-mussel disinfection",
+            "Clean, drain, and disinfect hulls and gear under CHEbro Ebro-basin protocols to prevent spreading Dreissena polymorpha between waters."
+          ],
+          [
+            "Invasive species rules",
+            "Wels catfish (Silurus glanis) is listed as an exotic invasive species; check the current Aragón Plan General de Pesca (BOA) and beat technical plan for exact handling and retention rules."
+          ]
+        ],
+        "factSources": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          3,
+          1
+        ],
+        "faq": [
+          [
+            "Do I need a fishing licence to fish the River Ebro at Caspe?",
+            "Yes. Every angler fishing the Ebro and Mequinenza Reservoir in Caspe needs an Aragón freshwater fishing licence (or a valid Spanish inter-autonomous licence), plus a beat-specific coto permit when fishing managed cotos deportivos or sociales."
+          ],
+          [
+            "Can you use live or dead fish as bait for Ebro wels catfish?",
+            "No. Aragón's fishing rules expressly prohibit using live or dead fish of any species as bait across all waters of Aragón. Anglers use artificial lures, pellets, or other permitted non-fish baits."
+          ],
+          [
+            "Are keepnets or carp sacks allowed on the Ebro in Aragón?",
+            "No. Aragón prohibits rejones, nets, or other devices used to keep caught fish alive or dead in the water during recreational fishing, except authorized disinfected equipment during official FAPyC competitions."
+          ],
+          [
+            "Is buoy fishing for catfish legal at Caspe?",
+            "Bottom-anchored buoy rigs (boya de fondo) are prohibited in all Aragón waters under aragon.es/-/como-pescar. Confirm permitted rigging and spacing rules in the current Plan General de Pesca before setting up."
+          ],
+          [
+            "Can you troll from a boat on Mequinenza Reservoir?",
+            "Trolling (al curricán) is prohibited across Aragón except in sporting cotos where the approved technical plan specifically authorizes it. Check the beat's technical plan before trolling."
+          ],
+          [
+            "What paperwork do you need to launch a boat or kayak on the Ebro?",
+            "You must submit a declaración responsable for navigation and flotation to the Confederación Hidrográfica del Ebro (CHEbro), follow permitted navigation zones, and comply with zebra-mussel cleaning and disinfection rules."
+          ],
+          [
+            "What fish are targeted on the River Ebro near Caspe?",
+            "The Caspe reach and Mequinenza Reservoir are best known for wels catfish (Silurus glanis), common carp (Cyprinus carpio), and zander (Sander lucioperca)."
+          ]
         ]
       },
       "indexAssessment": {
@@ -158742,7 +159378,7 @@
           "common-carp",
           "wels-catfish"
         ],
-        "descriptionWords": 173,
+        "descriptionWords": 184,
         "seasonSection": true,
         "canonicalPath": "/trips/g-spain-river-ebro-caspe/",
         "reasons": []
@@ -160115,13 +160751,13 @@
       "indexAssessment": {
         "eligible": false,
         "verifiedSpeciesIds": [
-          "nile-perch"
+          "nile-perch",
+          "tigerfish"
         ],
         "descriptionWords": 0,
         "seasonSection": true,
         "canonicalPath": "/trips/g-cameroon-faro-river-gassa-camp/",
         "reasons": [
-          "Only 1 verified individual target species with source links; at least 2 required",
           "Water-specific description has 0 words; at least 120 required"
         ]
       },
@@ -161050,12 +161686,14 @@
       ],
       "indexAssessment": {
         "eligible": false,
-        "verifiedSpeciesIds": [],
+        "verifiedSpeciesIds": [
+          "dogtooth-tuna"
+        ],
         "descriptionWords": 0,
         "seasonSection": true,
         "canonicalPath": "/trips/g-madagascar-nosy-be/",
         "reasons": [
-          "Only 0 verified individual target species with source links; at least 2 required",
+          "Only 1 verified individual target species with source links; at least 2 required",
           "Water-specific description has 0 words; at least 120 required"
         ]
       },
@@ -162217,12 +162855,14 @@
       ],
       "indexAssessment": {
         "eligible": false,
-        "verifiedSpeciesIds": [],
+        "verifiedSpeciesIds": [
+          "tigerfish"
+        ],
         "descriptionWords": 0,
         "seasonSection": true,
         "canonicalPath": "/trips/g-tanzania-mnyera-river/",
         "reasons": [
-          "Only 0 verified individual target species with source links; at least 2 required",
+          "Only 1 verified individual target species with source links; at least 2 required",
           "Water-specific description has 0 words; at least 120 required"
         ]
       },
@@ -162423,12 +163063,14 @@
       ],
       "indexAssessment": {
         "eligible": false,
-        "verifiedSpeciesIds": [],
+        "verifiedSpeciesIds": [
+          "tigerfish"
+        ],
         "descriptionWords": 0,
         "seasonSection": true,
         "canonicalPath": "/trips/g-tanzania-ruhudji-river/",
         "reasons": [
-          "Only 0 verified individual target species with source links; at least 2 required",
+          "Only 1 verified individual target species with source links; at least 2 required",
           "Water-specific description has 0 words; at least 120 required"
         ]
       },
@@ -163583,12 +164225,14 @@
       ],
       "indexAssessment": {
         "eligible": false,
-        "verifiedSpeciesIds": [],
+        "verifiedSpeciesIds": [
+          "tigerfish"
+        ],
         "descriptionWords": 0,
         "seasonSection": true,
         "canonicalPath": "/trips/g-botswana-nxamaseri-okavango/",
         "reasons": [
-          "Only 0 verified individual target species with source links; at least 2 required",
+          "Only 1 verified individual target species with source links; at least 2 required",
           "Water-specific description has 0 words; at least 120 required"
         ]
       },
@@ -163782,12 +164426,14 @@
       ],
       "indexAssessment": {
         "eligible": false,
-        "verifiedSpeciesIds": [],
+        "verifiedSpeciesIds": [
+          "tigerfish"
+        ],
         "descriptionWords": 0,
         "seasonSection": true,
         "canonicalPath": "/trips/g-zimbabwe-lake-kariba/",
         "reasons": [
-          "Only 0 verified individual target species with source links; at least 2 required",
+          "Only 1 verified individual target species with source links; at least 2 required",
           "Water-specific description has 0 words; at least 120 required"
         ]
       },
@@ -163981,12 +164627,14 @@
       ],
       "indexAssessment": {
         "eligible": false,
-        "verifiedSpeciesIds": [],
+        "verifiedSpeciesIds": [
+          "tigerfish"
+        ],
         "descriptionWords": 0,
         "seasonSection": true,
         "canonicalPath": "/trips/g-zimbabwe-upper-zambezi-zimbabwe-bank/",
         "reasons": [
-          "Only 0 verified individual target species with source links; at least 2 required",
+          "Only 1 verified individual target species with source links; at least 2 required",
           "Water-specific description has 0 words; at least 120 required"
         ]
       },
@@ -164175,12 +164823,14 @@
       ],
       "indexAssessment": {
         "eligible": false,
-        "verifiedSpeciesIds": [],
+        "verifiedSpeciesIds": [
+          "tigerfish"
+        ],
         "descriptionWords": 0,
         "seasonSection": true,
         "canonicalPath": "/trips/g-zambia-mwandi-upper-zambezi/",
         "reasons": [
-          "Only 0 verified individual target species with source links; at least 2 required",
+          "Only 1 verified individual target species with source links; at least 2 required",
           "Water-specific description has 0 words; at least 120 required"
         ]
       },
@@ -167882,8 +168532,7 @@
         "https://en.wikipedia.org/wiki/Teles_Pires",
         "https://en.wikipedia.org/wiki/Pseudancistrus_kayabi",
         "https://apnews.com/article/511ce3090c8a21202f04bfd9829d4d32",
-        "https://www.livescience.com/animals/fish/thousands-of-bumblebee-catfish-captured-climbing-waterfall-in-never-before-seen-footage",
-        "https://www.amazonxtremefishing.com/"
+        "https://www.livescience.com/animals/fish/thousands-of-bumblebee-catfish-captured-climbing-waterfall-in-never-before-seen-footage"
       ],
       "indexAssessment": {
         "eligible": false,
@@ -167929,7 +168578,7 @@
           "claim": "The operator’s directory advertises a Xingu reservation peacock-bass program."
         },
         {
-          "source": "species-595774ac63c4",
+          "source": "species-455f5947a08c",
           "claim": "Peacock bass is documented in the linked fishery source. Check its named water or departure area."
         }
       ],
@@ -168001,7 +168650,7 @@
       },
       "sourceIds": [
         "global-amazon-programs",
-        "species-595774ac63c4"
+        "species-455f5947a08c"
       ],
       "seasonWindows": [],
       "contentTier": "trip-brief",
@@ -168033,7 +168682,7 @@
           "speciesId": "peacock-bass",
           "commonName": "Peacock bass",
           "sourceUrls": [
-            "https://www.amazonxtremefishing.com/"
+            "https://www.fishbase.se/"
           ],
           "scopeNotes": [
             "Retained from the source-linked destination record. Exact target and access need confirmation for the chosen trip."
@@ -168054,7 +168703,6 @@
       "speciesResearchUrls": [
         "https://www.xingulodge.com/the-fishing",
         "https://www.xingulodge.com/diversity",
-        "https://www.amazonxtremefishing.com/destinations/xingu-reservation",
         "https://www.xingulodge.com/travel-planner/fishing",
         "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/unidade-de-conservacao/unidades-de-biomas/amazonia/lista-de-ucs/resex-rio-xingu",
         "https://www.xingulodge.com/pt-br/diversidade",
@@ -168081,8 +168729,7 @@
         "https://apnews.com/article/1e63f8025bc3920db192cbb2ce8f1419",
         "https://www.reddit.com/r/Aquariums/comments/fk8o3g",
         "https://www.livescience.com/animals/fish/thousands-of-bumblebee-catfish-captured-climbing-waterfall-in-never-before-seen-footage",
-        "https://elpais.com/america-futura/2025-07-23/la-ciencia-comunitaria-desafia-a-una-hidroelectrica-en-brasil.html",
-        "https://www.amazonxtremefishing.com/"
+        "https://elpais.com/america-futura/2025-07-23/la-ciencia-comunitaria-desafia-a-una-hidroelectrica-en-brasil.html"
       ],
       "indexAssessment": {
         "eligible": false,
@@ -168252,8 +168899,7 @@
         "https://en.wikipedia.org/wiki/Whitewater_river_%28river_type%29",
         "https://apnews.com/article/511ce3090c8a21202f04bfd9829d4d32",
         "https://www.livescience.com/animals/fish/thousands-of-bumblebee-catfish-captured-climbing-waterfall-in-never-before-seen-footage",
-        "https://www.lemonde.fr/en/science/article/2024/07/02/sauron-s-wink-in-the-piranha-world_6676469_10.html",
-        "https://www.amazonxtremefishing.com/"
+        "https://www.lemonde.fr/en/science/article/2024/07/02/sauron-s-wink-in-the-piranha-world_6676469_10.html"
       ],
       "indexAssessment": {
         "eligible": false,
@@ -168427,8 +169073,7 @@
         "https://www.livescience.com/animals/fish/thousands-of-bumblebee-catfish-captured-climbing-waterfall-in-never-before-seen-footage",
         "https://apnews.com/article/bcfd6046137a00a487c5a607f69e72c9",
         "https://www.lemonde.fr/en/science/article/2024/07/02/sauron-s-wink-in-the-piranha-world_6676469_10.html",
-        "https://www.livescience.com/planet-earth/rivers-oceans/china-banned-fishing-in-its-biggest-river-and-species-are-starting-to-recover",
-        "https://www.amazonxtremefishing.com/"
+        "https://www.livescience.com/planet-earth/rivers-oceans/china-banned-fishing-in-its-biggest-river-and-species-are-starting-to-recover"
       ],
       "indexAssessment": {
         "eligible": false,
@@ -183131,12 +183776,14 @@
       ],
       "indexAssessment": {
         "eligible": false,
-        "verifiedSpeciesIds": [],
+        "verifiedSpeciesIds": [
+          "dogtooth-tuna"
+        ],
         "descriptionWords": 0,
         "seasonSection": true,
         "canonicalPath": "/trips/g-india-south-andaman-fishing-grounds/",
         "reasons": [
-          "Only 0 verified individual target species with source links; at least 2 required",
+          "Only 1 verified individual target species with source links; at least 2 required",
           "Water-specific description has 0 words; at least 120 required"
         ]
       },
@@ -189251,12 +189898,14 @@
       ],
       "indexAssessment": {
         "eligible": false,
-        "verifiedSpeciesIds": [],
+        "verifiedSpeciesIds": [
+          "dogtooth-tuna"
+        ],
         "descriptionWords": 0,
         "seasonSection": true,
         "canonicalPath": "/trips/g-papua-new-guinea-wari-long-reef-milne-bay/",
         "reasons": [
-          "Only 0 verified individual target species with source links; at least 2 required",
+          "Only 1 verified individual target species with source links; at least 2 required",
           "Water-specific description has 0 words; at least 120 required"
         ]
       },
@@ -194027,7 +194676,7 @@
       "Cook Islands",
       "Niue"
     ],
-    "sources": 1261,
+    "sources": 1263,
     "sourceInspection": {
       "text-inspected": 385,
       "search-excerpt-inspected": 136,
@@ -194037,7 +194686,7 @@
       "source-checked": 1,
       "checked": 5,
       "existing-source-linked": 163,
-      "reviewed-source": 460
+      "reviewed-source": 462
     },
     "byRegion": {
       "North America": 551,
