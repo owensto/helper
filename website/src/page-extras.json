@@ -3015,5 +3015,694 @@
         "url": "https://fwp.mt.gov/buyandapply/fishinglicenses"
       }
     ]
+  },
+  "/near-me/": {
+    "title": "Fish Near Me: Local Waters, Weather & Licence Lookup",
+    "description": "Find public fishing waters near your town with a 7-day Open-Meteo wind and rain check, state licence lookup, USGS river gauge links, and NOAA tide references.",
+    "answer": {
+      "q": "How do you find legal public fishing spots near you right now?",
+      "a": "Start by entering your town or sharing location above to match nearby Castward waters and the calmest 7-day Open-Meteo forecast window. Before you cast, verify three agency checks: (1) your state fisheries agency licence and water-specific bag limits, (2) live river flow on the [USGS National Water Dashboard](https://dashboard.waterdata.usgs.gov/) or tidal heights on [NOAA Tides & Currents](https://tidesandcurrents.noaa.gov/), and (3) marine or wind advisories from the [National Weather Service](https://www.weather.gov/marine)."
+    },
+    "paragraphs": [
+      "Finding water close to home takes more than a map pin. Every US state manages its own public access maps, trout stocking lists, and licence exemptions, while federal agencies publish real-time river discharge, tide predictions, and marine weather advisories. Use the two verified reference tables below alongside the four-tap finder above to turn a local map pin into a legal, safe outing."
+    ],
+    "tables": [
+      {
+        "title": "What to check before fishing near you (by water type)",
+        "headers": [
+          "Water type",
+          "Licence & access check",
+          "Live water & weather source",
+          "Key safety check"
+        ],
+        "rows": [
+          [
+            "Rivers & tailwaters",
+            "State freshwater licence + trout stamp where required ([all 51 US licences](/fishing-licenses/))",
+            "[USGS National Water Dashboard](https://dashboard.waterdata.usgs.gov/) (flow & gage height)",
+            "Check dam release horns & wading flow; never wade flooded banks"
+          ],
+          [
+            "Lakes, ponds & reservoirs",
+            "State freshwater licence + public boat-ramp/park access rules",
+            "[NOAA National Water Prediction Service](https://water.noaa.gov/) & local NWS forecast",
+            "USCG-approved life jacket for every person aboard ([USCG Boating](https://www.uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php))"
+          ],
+          [
+            "Coast, bays, flats & surf",
+            "State saltwater licence or marine registry ([state rules](/fishing-licenses/))",
+            "[NOAA Tides & Currents](https://tidesandcurrents.noaa.gov/) & [Castward tide charts](/tides/)",
+            "Check rip currents, incoming-tide sandbars, and [NWS Marine](https://www.weather.gov/marine) advisories"
+          ],
+          [
+            "Offshore & reef by boat",
+            "State saltwater licence + [NOAA HMS permit](/fishing-licenses/us-federal/) for tunas/billfish/sharks",
+            "[NWS Marine Forecasts](https://www.weather.gov/marine) (wave height, wind, Small Craft Advisory)",
+            "File a float plan; verify VHF radio, flares, and USCG safety gear"
+          ],
+          [
+            "National Parks & federal lands",
+            "Most parks use state licences ([36 CFR § 2.3](https://home.nps.gov/subjects/fishing/how-regulations-work.htm)); Yellowstone requires its own permit",
+            "Park Superintendent’s Compendium & USGS river gauges",
+            "Check lead-free tackle, barbless hook, and felt-sole restrictions"
+          ]
+        ],
+        "sourceLabel": "USGS National Water Dashboard, NOAA Tides & Currents, NWS Marine, and USCG Boating Safety",
+        "sourceUrl": "https://dashboard.waterdata.usgs.gov/"
+      },
+      {
+        "title": "Official US pre-trip tools and Castward links",
+        "headers": [
+          "Planning step",
+          "Castward tool or page",
+          "Primary government data source"
+        ],
+        "rows": [
+          [
+            "Check your state licence & stamps",
+            "[US Fishing Licences Directory](/fishing-licenses/) & [Non-Resident Cost Table](/fishing-licenses/non-resident-prices/)",
+            "State fish & wildlife agencies (51 US jurisdictions verified)"
+          ],
+          [
+            "Check 45-day high & low tides",
+            "[Local Tide Charts](/tides/) & [Live Tide Lookup](/tools/tides/)",
+            "[NOAA CO-OPS Tides & Currents](https://tidesandcurrents.noaa.gov/)"
+          ],
+          [
+            "Check 7-day wind, rain & pressure",
+            "[Fishing Weather Forecast](/tools/weather/)",
+            "Open-Meteo (CC BY 4.0) & [National Weather Service](https://www.weather.gov/marine)"
+          ],
+          [
+            "Check moon phases & spring tides",
+            "[2026–2027 Fishing Calendar](/tools/fishing-calendar/)",
+            "NASA moon phase ephemeris & NOAA Ocean Service"
+          ],
+          [
+            "Check aquatic invasive species rules",
+            "[Clean, Drain, Dry — USFWS](https://www.fws.gov/program/aquatic-nuisance-species-task-force)",
+            "U.S. Fish & Wildlife Service ANS Task Force"
+          ]
+        ],
+        "sourceLabel": "NOAA Tides & Currents & USFWS ANS Task Force",
+        "sourceUrl": "https://tidesandcurrents.noaa.gov/"
+      }
+    ],
+    "faq": [
+      {
+        "q": "How does Castward Fish Near Me pick the best day this week?",
+        "a": "It reads the 7-day forecast from Open-Meteo (CC BY 4.0) and highlights the calmest, driest day for wind and rain. Castward does not rate days as good or bad for fish biting."
+      },
+      {
+        "q": "Do I need a fishing licence to fish public ponds or rivers near me?",
+        "a": "Almost always, once you reach your state’s licensing age (commonly 16, though it ranges from 10 in Arizona to 18 in Indiana and South Dakota). Check your state on our [fishing licences directory](/fishing-licenses/) or fish on an official [Free Fishing Day](/fishing-licenses/free-fishing-days/)."
+      },
+      {
+        "q": "How can I check whether a nearby river is too high or muddy to fish?",
+        "a": "Look up the nearest streamgage on the [USGS National Water Dashboard](https://dashboard.waterdata.usgs.gov/) to compare live cubic-feet-per-second (cfs) discharge and gage height against seasonal median flow."
+      },
+      {
+        "q": "Do Castward map pins show exact public boat ramps or parking spots?",
+        "a": "No. Map points mark broad waters and trip areas so you can compare regions, licences, and species. Always confirm legal public access and parking signs through your state fisheries agency before going."
+      },
+      {
+        "q": "Where do I check tide times near me for coastal fishing?",
+        "a": "Open our [local tide charts](/tides/) for 295 NOAA CO-OPS stations or use the [live tide lookup](/tools/tides/) for any coastal town."
+      },
+      {
+        "q": "Does Castward store my GPS location when I click Use my location?",
+        "a": "No. Location lookup runs locally in your browser to sort nearby waters and fetch the forecast; no account or central location tracking is used."
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS — National Water Dashboard (real-time streamgages)",
+        "url": "https://dashboard.waterdata.usgs.gov/"
+      },
+      {
+        "label": "NOAA — Tides & Currents (CO-OPS)",
+        "url": "https://tidesandcurrents.noaa.gov/"
+      },
+      {
+        "label": "NOAA — National Water Prediction Service",
+        "url": "https://water.noaa.gov/"
+      },
+      {
+        "label": "National Weather Service — Marine Forecasts",
+        "url": "https://www.weather.gov/marine"
+      },
+      {
+        "label": "U.S. Coast Guard — Life Jacket & Boating Safety",
+        "url": "https://www.uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php"
+      },
+      {
+        "label": "USFWS — Aquatic Nuisance Species Task Force",
+        "url": "https://www.fws.gov/program/aquatic-nuisance-species-task-force"
+      }
+    ]
+  },
+  "/environments/": {
+    "title": "Fishing Waters: Rivers, Lakes, Flats, Surf & Ice Guide",
+    "description": "Compare 22 fishing water types from rivers, tailwaters, and lakes to saltwater flats, surf, and offshore—with official agency licensing triggers, tide/flow tools, and safety rules.",
+    "answer": {
+      "q": "How does water type change your fishing licence, tackle, and safety plan?",
+      "a": "Water type determines which agency regulates your trip, which stamps you need, and which live conditions matter most. Freshwater rivers, lakes, and tailwaters require a state freshwater licence (plus trout or salmon stamps on designated coldwaters) and [USGS streamgage](https://dashboard.waterdata.usgs.gov/) checks; tidal estuaries, flats, surf, and offshore waters trigger state saltwater licences or marine registries, [NOAA tide predictions](https://tidesandcurrents.noaa.gov/), and [USCG boating safety rules](https://www.uscgboating.org/recreational-boaters/index.php)."
+    },
+    "paragraphs": [
+      "Each water guide below links real species, seasonal windows, and trips to its habitat. Before picking a water type for your next trip, use the reference tables below to compare licensing boundaries, live condition gauges, and equipment decontamination rules across freshwater and marine environments."
+    ],
+    "tables": [
+      {
+        "title": "Freshwater vs saltwater environments: licensing and live data triggers",
+        "headers": [
+          "Environment group",
+          "Primary licence trigger",
+          "Live condition tool",
+          "Core Castward guide"
+        ],
+        "rows": [
+          [
+            "Rivers, streams & tailwaters",
+            "State freshwater licence + trout/salmon stamp on designated coldwaters",
+            "[USGS National Water Dashboard](https://dashboard.waterdata.usgs.gov/) & [weather tool](/tools/weather/)",
+            "[Rivers & streams](/environments/rivers-streams/) · [Tailwaters](/environments/tailwaters/)"
+          ],
+          [
+            "Lakes, reservoirs & Great Lakes",
+            "State/provincial freshwater licence; border-water rules on Great Lakes & boundary reservoirs",
+            "[NWS Marine & Lakes](https://www.weather.gov/marine) (wind/wave advisories)",
+            "[Lakes & reservoirs](/environments/lakes-reservoirs/) · [Great Lakes](/environments/great-lakes/)"
+          ],
+          [
+            "Saltwater flats, estuaries & piers",
+            "State saltwater licence or free marine registry (e.g., NJ/MD); pier/charter exemptions vary",
+            "[NOAA CO-OPS Tide Charts](/tides/) & [live tide lookup](/tools/tides/)",
+            "[Saltwater flats](/environments/saltwater-flats/) · [Estuaries](/environments/estuaries-mangroves/) · [Piers](/environments/piers-jetties-bridges/)"
+          ],
+          [
+            "Surf beaches & rocky shores",
+            "State saltwater licence (reciprocal in NY/CT/RI/MA/ME; non-resident marine required in HI)",
+            "[NOAA Tides](/tides/) & NWS surf/rip-current statements",
+            "[Surf beaches](/environments/surf-beaches/)"
+          ],
+          [
+            "Offshore & reef by boat",
+            "State saltwater licence + [NOAA HMS Angling permit](/fishing-licenses/us-federal/) for tunas/billfish/sharks",
+            "[NWS Marine Forecasts](https://www.weather.gov/marine) & offshore buoy data",
+            "[Offshore](/environments/offshore/)"
+          ],
+          [
+            "Ice fishing & winter waters",
+            "Standard state freshwater licence; ice-shelter registration & extra-line permits in northern states",
+            "Local state DNR ice-thickness guidance (never rely on visual ice color alone)",
+            "[Minnesota ice packing list](/guides/minnesota-ice-fishing-packing-list/)"
+          ]
+        ],
+        "sourceLabel": "USGS, NOAA Tides & Currents, National Weather Service, and USCG Boating Safety",
+        "sourceUrl": "https://www.weather.gov/marine"
+      },
+      {
+        "title": "Gear decontamination and environmental rules across waters",
+        "headers": [
+          "Rule area",
+          "Where it applies most",
+          "Official standard"
+        ],
+        "rows": [
+          [
+            "Clean, Drain, Dry (AIS)",
+            "Moving boats, kayaks, or waders between lakes and rivers",
+            "Remove all mud/plants, drain bilges/livewells, dry gear completely ([USFWS ANS Task Force](https://www.fws.gov/program/aquatic-nuisance-species-task-force))"
+          ],
+          [
+            "Felt-soled wading boots",
+            "Yellowstone NP, Alaska, Maryland, Missouri, Vermont, South Dakota & other coldwaters",
+            "Banned in multiple states and National Parks to slow Didymo and whirling disease; use rubber soles"
+          ],
+          [
+            "Lead-free terminal tackle",
+            "Yellowstone NP, New Hampshire, Maine, Massachusetts & select loon lakes",
+            "Substitute tungsten, bismuth-tin, or steel split-shot and jig heads where lead is restricted"
+          ],
+          [
+            "Life jackets (PFDs)",
+            "All boats, kayaks, and paddlecraft nationwide",
+            "One USCG-approved, properly sized wearable PFD per person aboard ([USCG Boating](https://www.uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php))"
+          ]
+        ],
+        "sourceLabel": "USFWS Aquatic Nuisance Species Task Force & USCG Boating Safety",
+        "sourceUrl": "https://www.fws.gov/program/aquatic-nuisance-species-task-force"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which fishing environments require a saltwater licence instead of a freshwater licence?",
+        "a": "Tidal bays, estuaries, saltwater flats, surf beaches, and coastal piers generally require a state saltwater licence or marine registry—though exact boundaries vary (for example, Mississippi uses I-10 and U.S. Hwy 90, while Florida licences follow the species you target)."
+      },
+      {
+        "q": "Why do tailwaters have special safety and tackle rules compared to freestone rivers?",
+        "a": "Hydroelectric dams can raise tailwater depth and current rapidly with little warning, and cold bottom releases often hold trout that require a state trout stamp or barbless artificial rules. Check dam generation schedules and [USGS gauges](https://dashboard.waterdata.usgs.gov/) before wading."
+      },
+      {
+        "q": "Where are felt-soled wading boots prohibited?",
+        "a": "Felt soles are banned in Yellowstone National Park, Alaska, Maryland, Vermont, South Dakota, and other jurisdictions to prevent spreading aquatic invasive species such as Didymo. Rubber-soled wading boots (with removable studs where legal) avoid violations."
+      },
+      {
+        "q": "Do kayaks and paddleboards need USCG safety gear on fishing waters?",
+        "a": "Yes. Under U.S. Coast Guard regulations, kayaks and stand-up paddleboards are vessels outside swimming/surfing zones and must carry one USCG-approved wearable life jacket per person plus a sound-producing device (whistle) and white navigation light at night."
+      },
+      {
+        "q": "How do I check wind and wave advisories for the Great Lakes or ocean?",
+        "a": "Check the [National Weather Service Marine Forecasts](https://www.weather.gov/marine) for Small Craft Advisories, gale warnings, and wave height forecasts before launching on coastal waters or the Great Lakes."
+      },
+      {
+        "q": "How should I clean waders and boats when moving between two fishing waters?",
+        "a": "Follow the USFWS Clean, Drain, Dry protocol: inspect and remove all plants and mud, drain all livewells and bilges away from the ramp, and dry boats, nets, and waders thoroughly before entering another waterbody."
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS — National Water Dashboard",
+        "url": "https://dashboard.waterdata.usgs.gov/"
+      },
+      {
+        "label": "NOAA — Tides & Currents",
+        "url": "https://tidesandcurrents.noaa.gov/"
+      },
+      {
+        "label": "National Weather Service — Marine Forecasts",
+        "url": "https://www.weather.gov/marine"
+      },
+      {
+        "label": "U.S. Coast Guard — Boating Safety & Life Jackets",
+        "url": "https://www.uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php"
+      },
+      {
+        "label": "USFWS — Aquatic Nuisance Species Task Force",
+        "url": "https://www.fws.gov/program/aquatic-nuisance-species-task-force"
+      }
+    ]
+  },
+  "/trip-types/": {
+    "title": "Fishing Trip Styles: Charters, Fly, Float & Lodge Rules",
+    "description": "Compare fishing trip styles—offshore bluewater, fly fishing, river floats, remote fly-in lodges, bank wading, and ice trips—with official USCG, FAA, and state permit rules.",
+    "answer": {
+      "q": "How do permit, safety, and packing rules differ across fishing trip styles?",
+      "a": "Trip style controls who carries the licence, what gear is legal, and how you travel. Guided coastal charters in states like Florida or Connecticut often cover passengers under a vessel licence, while walk-in wading, river floats, and remote lodges require every angler to hold personal state or provincial licences—and air travel to lodges triggers [TSA rod/hook rules](https://www.tsa.gov/travel/security-screening/whatcanibring/items/fishing-poles) and [FAA dry-ice limits](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-175/subpart-A/section-175.10) (49 CFR § 175.10)."
+    },
+    "paragraphs": [
+      "Use the trip-style directory below to compare preparation requirements across every style of fishing day. The two official-source tables summarize licensing, federal safety checks, and transport limits before you book a captain, float a river, or fly to a remote lodge."
+    ],
+    "tables": [
+      {
+        "title": "Licensing and federal rule triggers by fishing trip style",
+        "headers": [
+          "Trip style",
+          "Who holds the fishing licence?",
+          "Key federal or agency rule",
+          "Castward guide"
+        ],
+        "rows": [
+          [
+            "Offshore & bluewater",
+            "Charter vessel licence in some states; private boats need state + [NOAA HMS permit](/fishing-licenses/us-federal/) ($24) for HMS species",
+            "USCG vessel safety & visual distress signals ([33 CFR Part 175](https://www.ecfr.gov/current/title-33/chapter-I/subchapter-S/part-175))",
+            "[Offshore bluewater](/trip-types/offshore-bluewater/)"
+          ],
+          [
+            "Fly fishing & wading",
+            "Every angler (state freshwater/saltwater + trout stamp where required)",
+            "Barbless/single-hook & felt-sole bans in select parks and special trout waters",
+            "[Fly fishing](/trip-types/fly-fishing/)"
+          ],
+          [
+            "River float trips",
+            "Every angler aboard (check border-river reciprocity on shared rivers)",
+            "USCG wearable PFD per person + [USGS river discharge](https://dashboard.waterdata.usgs.gov/) check",
+            "[River float](/trip-types/river-float/)"
+          ],
+          [
+            "Remote fly-in lodges",
+            "Individual state/provincial licence + conservation/harvest tags before boarding floatplane",
+            "FAA dry-ice cap: 2.5 kg (5.5 lb) per passenger ([49 CFR § 175.10](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-175/subpart-A/section-175.10))",
+            "[Remote lodge](/trip-types/remote-lodge/)"
+          ],
+          [
+            "Ice fishing trips",
+            "Individual freshwater licence + shelter/spearing/extra-line tags where applicable",
+            "State DNR shelter ID, removal deadlines, and ice-thickness safety standards",
+            "[Ice fishing](/trip-types/ice-fishing/)"
+          ]
+        ],
+        "sourceLabel": "NOAA Fisheries, USCG (33 CFR 175), eCFR (49 CFR 175.10), and USGS",
+        "sourceUrl": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-S/part-175"
+      },
+      {
+        "title": "Travel & charter verification checks before departure",
+        "headers": [
+          "Check item",
+          "Official rule or agency",
+          "Why it matters"
+        ],
+        "rows": [
+          [
+            "Charter captain credential",
+            "U.S. Coast Guard Merchant Mariner Credential (OUPV / Master) on navigable federal waters",
+            "Required whenever a captain carries paying passengers for hire"
+          ],
+          [
+            "Flying with rods & tackle",
+            "[TSA What Can I Bring](https://www.tsa.gov/travel/security-screening/whatcanibring/items/fishing-poles)",
+            "Rods allowed in carry-on (subject to airline size) or checked bags; large fish hooks and knives must be checked"
+          ],
+          [
+            "Flying home with frozen fish",
+            "FAA [49 CFR § 175.10](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-175/subpart-A/section-175.10)",
+            "Dry ice limited to 5.5 lb (2.5 kg) per passenger in vented, labelled packaging with airline approval"
+          ],
+          [
+            "State fish transport rules",
+            "State/provincial DNR fillet & skin-patch rules",
+            "Many states require leaving a skin patch or whole carcass during transport for species/length verification"
+          ]
+        ],
+        "sourceLabel": "TSA Fishing Poles Guidance & 49 CFR § 175.10",
+        "sourceUrl": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/fishing-poles"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do fishing charters always include my fishing licence?",
+        "a": "No. While coastal charter boats in states like Florida, Connecticut, and Rhode Island often cover passengers under a vessel licence, freshwater guides and states like Alaska, Montana, and Hawaii generally require every passenger to buy their own individual fishing licence."
+      },
+      {
+        "q": "Can I bring fishing rods and hooks in carry-on luggage?",
+        "a": "According to TSA, fishing poles are allowed in carry-on or checked bags (check your airline’s length limit), while sharp fillet knives and large fish hooks must go in checked baggage."
+      },
+      {
+        "q": "How much dry ice can I pack to fly home with fish?",
+        "a": "Under FAA regulation 49 CFR § 175.10, passengers may carry up to 2.5 kg (5.5 lb) of dry ice in vented packaging clearly marked “Dry Ice” or “Carbon Dioxide, Solid” with the net weight, subject to airline approval."
+      },
+      {
+        "q": "What credentials should an offshore charter captain hold?",
+        "a": "Any captain taking paying passengers on navigable U.S. waters must hold a valid U.S. Coast Guard Merchant Mariner Credential (such as an OUPV “Six-Pack” or Master licence), plus an HMS Charter/Headboat permit if targeting Atlantic tunas, billfish, swordfish, or sharks."
+      },
+      {
+        "q": "When do I need a separate licence to float a river that borders two states?",
+        "a": "Border rivers (such as the Mississippi, Missouri, Connecticut, or Potomac) have specific reciprocity compacts. Always check your state’s [licence page](/fishing-licenses/) to see whether you may fish from the opposite bank or tributaries."
+      },
+      {
+        "q": "How do I pick between an inshore and offshore charter?",
+        "a": "Compare boat size, run distance, seasickness tolerance, and federal vs state water rules in our [inshore vs offshore charter guide](/guides/inshore-vs-offshore-fishing-charter/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "eCFR — 33 CFR Part 175 (USCG Vessel Safety Equipment)",
+        "url": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-S/part-175"
+      },
+      {
+        "label": "eCFR — 49 CFR § 175.10 (FAA Passenger Dry Ice Exceptions)",
+        "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-175/subpart-A/section-175.10"
+      },
+      {
+        "label": "TSA — Fishing Poles Carry-On & Checked Rules",
+        "url": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/fishing-poles"
+      },
+      {
+        "label": "USGS — National Water Dashboard",
+        "url": "https://dashboard.waterdata.usgs.gov/"
+      }
+    ]
+  },
+  "/trip-types/offshore-bluewater/": {
+    "title": "Offshore Bluewater Fishing: NOAA Permits & USCG Rules",
+    "description": "Plan an offshore bluewater fishing trip with verified NOAA Atlantic HMS permit rules ($24), USCG 33 CFR 175 safety equipment requirements, and NWS marine weather checks.",
+    "answer": {
+      "q": "What permits and safety gear are required for an offshore bluewater fishing trip?",
+      "a": "Private boats fishing for Atlantic tunas, billfish, swordfish, or sharks need a [NOAA Fisheries Atlantic HMS Angling vessel permit](https://www.fisheries.noaa.gov/permit/atlantic-highly-migratory-species-angling-permit-open-access) ($24/year, plus the free Shark Endorsement for sharks), while for-hire captains need an HMS Charter/Headboat permit and USCG Merchant Mariner Credential. Under [33 CFR Part 175](https://www.ecfr.gov/current/title-33/chapter-I/subchapter-S/part-175), offshore vessels must carry USCG-approved life jackets for every person, visual distress signals (day and night on boats 16 ft and longer), and a sound-producing device."
+    },
+    "paragraphs": [
+      "Bluewater fishing runs miles beyond sight of land into federal waters (beyond 3 nautical miles off most U.S. coasts, and beyond 9 nautical miles off Texas and Gulf Florida). Use the two verified regulatory tables below to verify federal HMS permits, catch reporting, and U.S. Coast Guard equipment before leaving the inlet."
+    ],
+    "tables": [
+      {
+        "title": "NOAA Fisheries offshore permit and reporting checklist (Atlantic/Gulf)",
+        "headers": [
+          "Requirement",
+          "Who needs it",
+          "Fee & renewal",
+          "Official rule"
+        ],
+        "rows": [
+          [
+            "Atlantic HMS Angling Permit",
+            "Private recreational vessels targeting tunas, billfish, swordfish, or sharks",
+            "$24 / calendar year (expires Dec 31)",
+            "Issued to the vessel at [hmspermits.noaa.gov](https://hmspermits.noaa.gov/); hardcopy kept aboard"
+          ],
+          [
+            "HMS Charter/Headboat Permit",
+            "For-hire captains carrying paying passengers for HMS species",
+            "Annual vessel permit",
+            "Covers passengers for HMS; captain also holds USCG MMC"
+          ],
+          [
+            "HMS Shark Endorsement",
+            "Any HMS Angling or Charter vessel fishing for sharks",
+            "Free ($0)",
+            "Online educational video + shark ID quiz required"
+          ],
+          [
+            "Mandatory HMS Catch Reporting",
+            "Private vessels landing bluefin tuna, billfish, or swordfish",
+            "Free (mandatory)",
+            "Report landings within 24 hours via NOAA HMS Permit Shop or app"
+          ],
+          [
+            "State saltwater licence",
+            "Anglers fishing state waters or landing fish in coastal states",
+            "Varies by state ([compare](/fishing-licenses/))",
+            "HMS vessel permit does not replace state saltwater licences"
+          ]
+        ],
+        "sourceLabel": "NOAA Fisheries — Atlantic HMS Permits",
+        "sourceUrl": "https://www.fisheries.noaa.gov/permit/atlantic-highly-migratory-species-angling-permit-open-access"
+      },
+      {
+        "title": "USCG offshore safety & NWS weather verification (33 CFR Part 175)",
+        "headers": [
+          "Safety system",
+          "Federal requirement / guidance",
+          "Source"
+        ],
+        "rows": [
+          [
+            "Wearable life jackets (PFDs)",
+            "One USCG-approved, serviceable, properly sized PFD per person aboard (plus throwable Type IV on boats >= 16 ft)",
+            "[33 CFR § 175.15](https://www.ecfr.gov/current/title-33/chapter-I/subchapter-S/part-175)"
+          ],
+          [
+            "Visual Distress Signals (VDS)",
+            "Coastal/open waters: boats >= 16 ft need day & night VDS; boats < 16 ft need night VDS between sunset and sunrise",
+            "[33 CFR § 175.110](https://www.ecfr.gov/current/title-33/chapter-I/subchapter-S/part-175)"
+          ],
+          [
+            "Marine weather & Small Craft Advisory",
+            "Check wind speed, wave height, wave period, and gale/thunderstorm warnings before clearing the inlet",
+            "[NWS Marine Forecasts](https://www.weather.gov/marine)"
+          ],
+          [
+            "Emergency communications",
+            "VHF marine radio (Channel 16 monitoring) and registered 406 MHz EPIRB/PLB strongly advised beyond cell range",
+            "[USCG Boating Safety](https://www.uscgboating.org/recreational-boaters/index.php)"
+          ]
+        ],
+        "sourceLabel": "eCFR 33 CFR Part 175 & National Weather Service Marine Forecasts",
+        "sourceUrl": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-S/part-175"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do I need a NOAA HMS permit on a guided offshore charter boat?",
+        "a": "No—the charter boat itself must hold an HMS Charter/Headboat permit. You only buy an HMS Angling permit ($24) when fishing aboard a private recreational vessel."
+      },
+      {
+        "q": "Where do U.S. federal offshore fishing waters begin?",
+        "a": "For most U.S. coastal states, federal waters begin 3 nautical miles from the coastline. Off Texas and the Gulf coast of Florida, state waters extend to 9 nautical miles before federal waters begin."
+      },
+      {
+        "q": "Which offshore fish must be reported to NOAA after landing?",
+        "a": "Recreational vessels under an Atlantic HMS Angling permit must report all landed Atlantic bluefin tuna, blue marlin, white marlin, roundscale spearfish, sailfish, and swordfish within 24 hours through NOAA Fisheries."
+      },
+      {
+        "q": "What visual distress signals are required offshore?",
+        "a": "Under 33 CFR § 175.110, boats 16 feet and longer operating on coastal waters or open seas must carry USCG-approved day and night visual distress signals (such as current unexpired flares or an approved electric distress light plus day flag). Boats under 16 feet must carry night signals between sunset and sunrise."
+      },
+      {
+        "q": "Does a NOAA HMS permit cover mahi-mahi or wahoo?",
+        "a": "No. Mahi-mahi (dolphinfish) and wahoo are managed under regional Fishery Management Councils (such as SAFMC and GMFMC), not the Atlantic HMS permit—though many bluewater boats hold an HMS permit because tunas and billfish share the same currents."
+      },
+      {
+        "q": "What should I pack for a first offshore bluewater charter?",
+        "a": "Bring non-marking deck shoes, polarized sunglasses, reef-safe sun protection, motion-sickness medication taken the night before if prone, and a cooler left in your vehicle for filleted catch. See our [first offshore charter checklist](/guides/first-offshore-fishing-charter-checklist/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NOAA Fisheries — Atlantic HMS Angling Permit",
+        "url": "https://www.fisheries.noaa.gov/permit/atlantic-highly-migratory-species-angling-permit-open-access"
+      },
+      {
+        "label": "NOAA Fisheries — HMS Permit Shop",
+        "url": "https://hmspermits.noaa.gov/"
+      },
+      {
+        "label": "eCFR — 33 CFR Part 175 (USCG Equipment Requirements)",
+        "url": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-S/part-175"
+      },
+      {
+        "label": "National Weather Service — Marine Forecasts",
+        "url": "https://www.weather.gov/marine"
+      },
+      {
+        "label": "U.S. Coast Guard — Boating Safety Resource Center",
+        "url": "https://www.uscgboating.org/recreational-boaters/index.php"
+      }
+    ]
+  },
+  "/trip-types/river-float/": {
+    "title": "River Float Fishing: USGS Gauges, Safety & Permit Rules",
+    "description": "Prepare for a drift boat, raft, or kayak river float fishing trip with verified USGS streamgage checks, USCG PFD rules, AIS boat inspection standards, and licence rules.",
+    "answer": {
+      "q": "What must you check before launching a river float fishing trip?",
+      "a": "Verify four agency checks before launching a drift boat, raft, or kayak: (1) live flow and stage on the [USGS National Water Dashboard](https://dashboard.waterdata.usgs.gov/) so the reach is neither too low to float nor in flood, (2) one USCG-approved wearable life jacket per person aboard ([USCG Boating](https://www.uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php)), (3) state AIS watercraft inspection or registration decals (mandatory in states like Montana, Wyoming, Idaho, and Yellowstone NP), and (4) every angler’s state fishing licence and any special river float permit."
+    },
+    "paragraphs": [
+      "Floating lets anglers cover miles of river in a single day, but moving water leaves zero margin for missed take-outs, low-head dams, or uninspected hulls. Use the two agency-sourced reference tables below to plan safe flows, legal gear, and invasive-species compliance before rigging the boat."
+    ],
+    "tables": [
+      {
+        "title": "Pre-launch river float verification table",
+        "headers": [
+          "Check",
+          "Official agency source",
+          "What to confirm before launch"
+        ],
+        "rows": [
+          [
+            "Live river flow & trend",
+            "[USGS National Water Dashboard](https://dashboard.waterdata.usgs.gov/)",
+            "Current cubic feet per second (cfs), gage height, and whether upstream flow is rising or falling"
+          ],
+          [
+            "Flood stage & rainfall",
+            "[NOAA National Water Prediction Service](https://water.noaa.gov/)",
+            "Action/flood stages and upstream rain forecasts that can blow out tributaries mid-float"
+          ],
+          [
+            "Life jackets & cold water",
+            "[USCG Boating Safety](https://www.uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php) & [NWS Cold Water](https://www.weather.gov/safety/coldwater)",
+            "One properly fitted USCG PFD per person aboard (children under 13 must wear on moving vessels under federal rules); cold-water shock risk"
+          ],
+          [
+            "AIS boat inspection & decals",
+            "[USFWS ANS Task Force](https://www.fws.gov/program/aquatic-nuisance-species-task-force)",
+            "Clean, Drain, Dry every boat/trailer; stop at mandatory western state AIS roadside checkpoints and buy required state AIS decals"
+          ],
+          [
+            "Public access & float permits",
+            "State fish & wildlife agency / USFS / BLM / NPS",
+            "Confirm legal put-in and take-out access, river shuttle timing, and limited-entry float permits (e.g., Smith River MT, Middle Fork Salmon ID)"
+          ]
+        ],
+        "sourceLabel": "USGS National Water Dashboard, NOAA NWPS, USCG, NWS, and USFWS",
+        "sourceUrl": "https://dashboard.waterdata.usgs.gov/"
+      },
+      {
+        "title": "Common state & federal rules affecting float anglers",
+        "headers": [
+          "Rule topic",
+          "Example jurisdiction",
+          "What to verify"
+        ],
+        "rows": [
+          [
+            "No fishing from a floating vessel",
+            "Select reaches in Montana (e.g., upper Madison wade-only sections)",
+            "Some rivers allow floating for transport only—anglers must anchor or exit the boat to cast"
+          ],
+          [
+            "Border-river licensing",
+            "Mississippi, Missouri, Connecticut, Delaware, Snake rivers",
+            "Check state reciprocity rules before wading out onto the opposite bank or floating into tributaries"
+          ],
+          [
+            "Watercraft AIS inspection",
+            "Montana, Wyoming, Idaho, Colorado, Yellowstone NP",
+            "Out-of-state boats and rafts often require an AIS decal and/or mandatory inspection prior to launch"
+          ],
+          [
+            "Felt-sole & lead-free rules",
+            "Yellowstone NP, Alaska, Vermont, Maryland, South Dakota",
+            "Wear rubber-soled boots and check lead-free / barbless artificial regulations on trout reaches"
+          ]
+        ],
+        "sourceLabel": "NPS Yellowstone Regulations & State Agency Rules",
+        "sourceUrl": "https://www.nps.gov/yell/planyourvisit/fishing.htm"
+      }
+    ],
+    "faq": [
+      {
+        "q": "How do I check river water levels before a float fishing trip?",
+        "a": "Look up the closest streamgage on the [USGS National Water Dashboard](https://dashboard.waterdata.usgs.gov/) and [NOAA National Water Prediction Service](https://water.noaa.gov/) to check live discharge (cfs), gage height, and whether flows are rising after rain or dam releases."
+      },
+      {
+        "q": "Do drift boats, rafts, and fishing kayaks require life jackets?",
+        "a": "Yes. Under U.S. Coast Guard regulations, every vessel—including drift boats, rafts, canoes, and kayaks—must carry one USCG-approved, serviceable, properly sized life jacket for each person aboard, and children under 13 must wear one while underway on federally regulated waters."
+      },
+      {
+        "q": "Can I always fish directly from my drift boat or raft?",
+        "a": "Not on every river. Several famed western trout reaches—such as designated wade-only sections of Montana’s Madison River—prohibit fishing from a floating vessel, allowing boats only for transport between wade spots. Check state regulations for each river reach."
+      },
+      {
+        "q": "Do inflatable rafts and fishing kayaks need AIS inspections in western states?",
+        "a": "Often yes. States like Montana, Wyoming, and Idaho—as well as Yellowstone National Park—require non-motorized watercraft (including rafts, drift boats, kayaks, and even float tubes in Yellowstone) to pass AIS inspection and/or display a state AIS decal."
+      },
+      {
+        "q": "Do I need a special permit to float famous rivers like the Smith or Middle Fork of the Salmon?",
+        "a": "Yes. Certain multi-day wild rivers require limited-entry float permits allocated by lottery (for example, Montana’s Smith River through FWP or Idaho’s Middle Fork of the Salmon through Recreation.gov) in addition to your state fishing licence."
+      },
+      {
+        "q": "What is the biggest hazard to check on an unfamiliar river float?",
+        "a": "Low-head dams, logjams (strainers), rapid dam-release surges on tailwaters, and cold-water immersion shock. Scout unfamiliar reaches using agency river maps and USGS gauges before launching."
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS — National Water Dashboard",
+        "url": "https://dashboard.waterdata.usgs.gov/"
+      },
+      {
+        "label": "NOAA — National Water Prediction Service",
+        "url": "https://water.noaa.gov/"
+      },
+      {
+        "label": "U.S. Coast Guard — Life Jacket Wear & Boating Safety",
+        "url": "https://www.uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php"
+      },
+      {
+        "label": "National Weather Service — Cold Water Safety",
+        "url": "https://www.weather.gov/safety/coldwater"
+      },
+      {
+        "label": "USFWS — Aquatic Nuisance Species Task Force",
+        "url": "https://www.fws.gov/program/aquatic-nuisance-species-task-force"
+      },
+      {
+        "label": "NPS — Yellowstone Fishing & AIS Watercraft Rules",
+        "url": "https://www.nps.gov/yell/planyourvisit/fishing.htm"
+      }
+    ]
   }
 }

@@ -9786,19 +9786,33 @@
         "url": "https://www.azgfd.com/fishing-2/licenses-and-regulations/"
       },
       "buyUrl": "https://license.azgfd.com/",
-      "summary": "Residents and visitors aged 10 or older need a licence for publicly accessible waters. Children aged 10 to 17 need the youth licence.",
+      "summary": "Anglers age 10 and older need an Arizona fishing licence for publicly accessible waters; children under 10 fish free. Arizona Game and Fish Department (AZGFD) licences run 365 days from purchase and cost $37 for residents ($57 hunt/fish combo, $15/day short-term combo) or $55 for non-residents ($160 combo, $20/day short-term combo). Youth ages 10 to 17 pay $5 for a 365-day combo licence (resident or non-resident). Every licence includes trout, two poles simultaneously, and Colorado River border waters.",
       "whoNeedsOne": [
-        "Residents and non-residents aged 10 or older in publicly accessible water."
+        "Residents and non-residents age 10 or older fishing any publicly accessible water in Arizona.",
+        "Anglers age 10 to 17 need the $5 Youth Combination Hunt and Fish licence (resident or non-resident)."
       ],
       "exemptions": [
-        "Children under 10.",
-        "Blind Arizona residents."
+        "Children under age 10 (resident and non-resident) fish free without a state licence.",
+        "Blind Arizona residents are exempt from state fishing licences.",
+        "Arizona Pioneer License: free lifetime combination licence for Arizona residents age 70+ with 25 or more consecutive years of Arizona residency (apply via AZGFD Form 2728).",
+        "Arizona Free Fishing Day (Saturday, June 6, 2026) waives state licences on public waters and community lakes; tribal waters still require tribal permits."
       ],
       "options": [
         {
+          "name": "Non-resident short-term combo (per day)",
+          "who": "non-resident",
+          "duration": "1 selected calendar day",
+          "price": 20,
+          "currency": "USD",
+          "water": "freshwater",
+          "compare": "short",
+          "tripDays": 1,
+          "extraDay": 20
+        },
+        {
           "name": "Non-resident general fishing",
           "who": "non-resident",
-          "duration": "365 days",
+          "duration": "365 days from purchase",
           "price": 55,
           "currency": "USD",
           "water": "freshwater",
@@ -9806,42 +9820,78 @@
           "tripDays": 365
         },
         {
-          "name": "Youth combination, ages 10–17",
-          "who": "any",
-          "duration": "365 days",
-          "price": 5,
-          "currency": "USD",
-          "water": "freshwater"
-        },
-        {
-          "name": "Non-resident short-term combination",
+          "name": "Non-resident hunt & fish combo",
           "who": "non-resident",
-          "duration": "Per selected day",
-          "price": 20,
+          "duration": "365 days from purchase",
+          "price": 160,
           "currency": "USD",
           "water": "freshwater",
-          "compare": "short",
-          "tripDays": 1,
-          "extraDay": 20
+          "tripDays": 365
+        },
+        {
+          "name": "Youth combo hunt & fish (ages 10–17)",
+          "who": "any",
+          "duration": "365 days from purchase",
+          "price": 5,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 365
+        },
+        {
+          "name": "Resident short-term combo (per day)",
+          "who": "resident",
+          "duration": "1 selected calendar day",
+          "price": 15,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 1
+        },
+        {
+          "name": "Resident general fishing",
+          "who": "resident",
+          "duration": "365 days from purchase",
+          "price": 37,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 365
+        },
+        {
+          "name": "Resident hunt & fish combo",
+          "who": "resident",
+          "duration": "365 days from purchase",
+          "price": 57,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 365
         }
       ],
       "extras": [],
-      "saltwater": null,
+      "saltwater": "Landlocked freshwater state. Separate tribal permits are required on Reservation waters (such as White Mountain Apache or Navajo Nation waters) instead of or in addition to state rules.",
       "guidedTrips": null,
       "keyRules": [
-        "Annual licences last 365 days.",
-        "Purchased licences cannot be exchanged or refunded."
+        "All annual Arizona fishing licences are valid for 365 days from the purchase date (or selected future start date).",
+        "No separate trout stamp, two-pole stamp, or Colorado River special-use stamp is required—all are included in every AZGFD fishing licence.",
+        "Arizona licences cover boundary waters of the Colorado River (including Lakes Mead, Mohave, and Havasu) shared with California and Nevada.",
+        "Purchased licences cannot be exchanged or refunded; verify tribal permit rules before fishing reservation lakes or streams."
       ],
-      "howToBuy": "Use the online purchase links on the department's fishing licence page.",
+      "howToBuy": "Buy online at license.azgfd.com or at authorized Arizona licence dealers. Pioneer License applications (age 70+, 25+ years residency) are submitted by mail or in person at an AZGFD office.",
       "sources": [
         {
-          "title": "Fishing licences and regulations",
+          "title": "AZGFD — Fishing Licenses and Regulations",
           "url": "https://www.azgfd.com/fishing-2/licenses-and-regulations/"
+        },
+        {
+          "title": "AZGFD — Online License Portal",
+          "url": "https://license.azgfd.com/"
+        },
+        {
+          "title": "AZGFD — 2026 Free Fishing Day Bulletin",
+          "url": "https://content.govdelivery.com/accounts/AZGFD/bulletins/418e3a7"
         }
       ],
-      "checked": "2026-11-22",
+      "checked": "2026-12-06",
       "checkOfficial": "Confirm tribal-water permits, local rules, and guide coverage with the relevant authority. Use the authority page to confirm the current online purchase link.",
-      "contentModified": "2026-11-19",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "",
@@ -9851,7 +9901,217 @@
         "notes": "State waters and community lakes. Bag limits and other rules apply.",
         "source": "https://content.govdelivery.com/accounts/AZGFD/bulletins/418e3a7",
         "checked": "2026-11-22"
-      }
+      },
+      "title": "Arizona Fishing License Cost: 2026 AZGFD Fees & Rules",
+      "description": "2026 Arizona fishing license fees (AZGFD): resident $37, non-resident $55, youth ages 10-17 $5, short-term combo $15/$20 per day. Valid 365 days; two poles included.",
+      "feeTables": [
+        {
+          "title": "2026 Arizona fishing license fees (AZGFD)",
+          "intro": "Official Arizona Game and Fish Department fee schedule verified live. All annual licences run 365 days from purchase and include trout, two poles, and Colorado River border waters.",
+          "columns": [
+            "Licence type",
+            "Who qualifies",
+            "2026 fee",
+            "Validity & inclusions"
+          ],
+          "rows": [
+            [
+              "Resident General Fishing",
+              "AZ residents age 18+",
+              "$37.00",
+              "365 days; includes trout & 2 poles"
+            ],
+            [
+              "Resident Hunt & Fish Combo",
+              "AZ residents age 18+",
+              "$57.00",
+              "365 days; fishing + small game"
+            ],
+            [
+              "Resident Short-Term Combo",
+              "AZ residents age 18+",
+              "$15.00 / day",
+              "Selected calendar day(s); fish + small game"
+            ],
+            [
+              "Non-Resident General Fishing",
+              "Visitors age 18+",
+              "$55.00",
+              "365 days; includes trout & 2 poles"
+            ],
+            [
+              "Non-Resident Hunt & Fish Combo",
+              "Visitors age 18+",
+              "$160.00",
+              "365 days; fishing + small game"
+            ],
+            [
+              "Non-Resident Short-Term Combo",
+              "Visitors age 18+",
+              "$20.00 / day",
+              "Selected calendar day(s); fish + small game"
+            ],
+            [
+              "Youth Combo Hunt & Fish (10–17)",
+              "Residents & visitors ages 10–17",
+              "$5.00",
+              "365 days; same price for visitors"
+            ],
+            [
+              "Youth Under Age 10",
+              "Residents & visitors under 10",
+              "Free",
+              "No state licence required"
+            ],
+            [
+              "Pioneer License (70+ / 25+ yrs)",
+              "AZ residents 70+ w/ 25 consecutive yrs",
+              "Free (lifetime)",
+              "Apply via AZGFD office/mail (Form 2728)"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "AZGFD — Fishing Licenses and Regulations",
+              "url": "https://www.azgfd.com/fishing-2/licenses-and-regulations/"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Arizona stamps, border waters, and special access rules",
+          "intro": "Arizona consolidated older add-on stamps into its standard licence, but tribal waters remain separately regulated.",
+          "columns": [
+            "Item or water",
+            "Requirement",
+            "Cost",
+            "Rule detail"
+          ],
+          "rows": [
+            [
+              "Trout & two-pole privileges",
+              "Included automatically",
+              "$0 extra",
+              "Every AZGFD licence covers trout and two simultaneous poles"
+            ],
+            [
+              "Colorado River border waters",
+              "Included automatically",
+              "$0 extra",
+              "Covers Lakes Mead, Mohave, Havasu & mainstem border with CA/NV"
+            ],
+            [
+              "Community Fishing Program lakes",
+              "Standard AZGFD licence (10+)",
+              "Included",
+              "Urban stocked ponds require a regular licence except Free Fishing Day"
+            ],
+            [
+              "Tribal / Reservation waters",
+              "Tribal fishing permit required",
+              "Set by tribe",
+              "State AZGFD licences do not cover White Mountain Apache, Navajo, or other tribal waters"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "AZGFD — Fishing Licenses and Regulations",
+              "url": "https://www.azgfd.com/fishing-2/licenses-and-regulations/"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which Arizona fishing licence fits your trip?",
+        "intro": "Because AZGFD charges $20 per day for non-resident short-term licences and $55 for 365 days, the break-even point is exactly three days.",
+        "rows": [
+          {
+            "trip": "1-day or 2-day non-resident trip",
+            "permit": "Non-Resident Short-Term Combo ($20 for 1 day; $40 for 2 days): beats the $55 annual licence.",
+            "authority": "AZGFD Licenses & Regulations",
+            "source": "https://www.azgfd.com/fishing-2/licenses-and-regulations/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "3+ days non-resident trip (or multiple trips in 365 days)",
+            "permit": "Non-Resident General Fishing ($55 for 365 days): saves $5 over three short-term days ($60) and covers an entire rolling year.",
+            "authority": "AZGFD Licenses & Regulations",
+            "source": "https://www.azgfd.com/fishing-2/licenses-and-regulations/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Visiting teen age 10 to 17 (any length)",
+            "permit": "Youth Combo Hunt & Fish ($5 for 365 days): costs one-fourth of a single adult short-term day.",
+            "authority": "AZGFD Licenses & Regulations",
+            "source": "https://www.azgfd.com/fishing-2/licenses-and-regulations/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Lake Mead, Lake Mohave, or Lake Havasu boat trip",
+            "permit": "Standard AZGFD licence covers mutual Arizona–Nevada and Arizona–California border waters with no extra Colorado River stamp.",
+            "authority": "AZGFD Licenses & Regulations",
+            "source": "https://www.azgfd.com/fishing-2/licenses-and-regulations/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Lees Ferry, Oak Creek, or White Mountains",
+            "permit": "Standard AZGFD licence covers Lees Ferry and state waters (no trout stamp); buy a separate tribal permit before entering White Mountain Apache waters.",
+            "authority": "AZGFD Licenses & Regulations",
+            "source": "https://www.azgfd.com/fishing-2/licenses-and-regulations/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Arizona Free Fishing Day (June 6, 2026)",
+            "permit": "No state licence required on public state waters and community lakes; bag limits and tribal permit rules still apply.",
+            "authority": "AZGFD Bulletin",
+            "source": "https://content.govdelivery.com/accounts/AZGFD/bulletins/418e3a7",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Check whether any angler is age 10 to 17—buy the $5 365-day Youth Combo instead of a $20 daily pass.",
+          "If fishing 3 or more days as a visitor, choose the $55 365-day General Fishing licence over $20/day short-term passes.",
+          "Confirm whether your lake or stream is on tribal land (tribal permits are separate from AZGFD).",
+          "Remember trout, two poles, and Colorado River border waters are already included—no extra stamps needed.",
+          "Save your digital licence from license.azgfd.com before heading into canyons with weak cell service.",
+          "Verify water-specific slot limits and artificial-only rules (such as Lees Ferry) before casting."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is an Arizona fishing license for residents and non-residents?",
+          "a": "A 365-day Arizona General Fishing licence costs $37 for residents and $55 for non-residents. Short-term combination licences cost $15 per day for residents and $20 per day for non-residents. Youth ages 10 to 17 pay $5 for a 365-day combo licence regardless of residency."
+        },
+        {
+          "q": "At what age do you need a fishing license in Arizona?",
+          "a": "Age 10. Both resident and non-resident anglers under age 10 fish free on state public waters. Anglers ages 10 through 17 need the $5 Youth Combo licence."
+        },
+        {
+          "q": "When does an Arizona fishing license expire?",
+          "a": "Every annual Arizona fishing licence is valid for 365 consecutive days from the date of purchase (or your selected start date), not December 31."
+        },
+        {
+          "q": "Do I need a trout stamp or two-pole stamp in Arizona?",
+          "a": "No. AZGFD eliminated separate trout, two-pole, and Colorado River special-use stamps. Every standard Arizona fishing licence automatically includes trout privileges, two simultaneous poles, and Colorado River border waters."
+        },
+        {
+          "q": "When is the 365-day non-resident licence cheaper than daily passes?",
+          "a": "At three days. Two non-resident short-term days cost $40 ($20/day), while three days cost $60—more than the $55 365-day Non-Resident General Fishing licence."
+        },
+        {
+          "q": "Does an Arizona fishing license cover Lake Mead, Lake Mohave, and Lake Havasu?",
+          "a": "Yes. A valid Arizona fishing licence covers fishing on the mainstream Colorado River and its border reservoirs shared with Nevada and California, subject to posted border-water bag and size limits."
+        },
+        {
+          "q": "Do seniors fish free in Arizona?",
+          "a": "Arizona residents age 70 or older who have lived in Arizona for at least 25 consecutive years qualify for a free lifetime Pioneer License (apply via AZGFD Form 2728). Non-resident seniors pay standard visitor rates."
+        },
+        {
+          "q": "Does an Arizona state fishing license cover tribal reservation waters?",
+          "a": "No. Tribal waters such as White Mountain Apache or Navajo Nation lakes and streams require separate tribal permits and follow tribal regulations."
+        }
+      ]
     },
     {
       "id": "us-arkansas",
@@ -10851,13 +11111,16 @@
         "url": "https://portal.ct.gov/deep-fishinglicense"
       },
       "buyUrl": "https://portal.ct.gov/CTOutdoorLicenses",
-      "summary": "Anglers aged 16 or older need inland, marine, or all-waters coverage. The trout and salmon stamp applies in some managed waters even for catch and release.",
+      "summary": "Anglers age 16 and older need a Connecticut DEEP licence for inland waters, marine waters, or all waters; annual licences expire December 31. Residents ages 18 to 64 pay $28 inland, $10 marine, or $32 all waters (ages 16–17 pay half: $14/$5/$16; resident seniors 65+ get a free licence renewed annually). Non-residents age 16+ pay $55 inland ($22 for 3 days), $15 marine ($8 for 3 days), or $63 all waters. The Trout and Salmon Stamp is $5 ($3 for resident ages 16–17).",
       "whoNeedsOne": [
-        "Anglers aged 16 or older in inland or marine waters, unless exempt."
+        "Residents and non-residents age 16 or older fishing Connecticut inland waters or marine waters (or landing offshore marine fish in CT).",
+        "Anglers age 16+ keeping trout, kokanee, or Atlantic salmon from any water, or fishing designated Trout Management Areas, Wild Trout Management Areas, Trout Parks, or Atlantic Salmon Management Areas, need the Trout and Salmon Stamp."
       ],
       "exemptions": [
-        "Children under 16.",
-        "Eligible marine anglers with recognised reciprocal state licences."
+        "Youth under age 16 fish free in both inland and marine waters.",
+        "Connecticut residents age 65 and older receive Inland and Marine licences free, but must renew annually (required for NOAA saltwater registry exemption).",
+        "Marine reciprocity: anglers holding a valid Marine Waters Fishing License from Maine, Massachusetts, Rhode Island, or New York may fish Connecticut marine waters without a CT marine licence.",
+        "Passengers on CT DEEP-registered party or charter boats are exempt from the marine licence requirement."
       ],
       "options": [
         {
@@ -10876,7 +11139,17 @@
           "duration": "3 consecutive days",
           "price": 8,
           "currency": "USD",
-          "water": "saltwater"
+          "water": "saltwater",
+          "tripDays": 3
+        },
+        {
+          "name": "Non-resident marine annual",
+          "who": "non-resident",
+          "duration": "Through December 31",
+          "price": 15,
+          "currency": "USD",
+          "water": "saltwater",
+          "tripDays": 365
         },
         {
           "name": "Non-resident inland annual",
@@ -10896,43 +11169,72 @@
           "currency": "USD",
           "water": "both",
           "tripDays": 365
+        },
+        {
+          "name": "Resident inland annual (18–64)",
+          "who": "resident",
+          "duration": "Through December 31",
+          "price": 28,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 365
+        },
+        {
+          "name": "Resident marine annual (18–64)",
+          "who": "resident",
+          "duration": "Through December 31",
+          "price": 10,
+          "currency": "USD",
+          "water": "saltwater",
+          "tripDays": 365
+        },
+        {
+          "name": "Resident all-waters annual (18–64)",
+          "who": "resident",
+          "duration": "Through December 31",
+          "price": 32,
+          "currency": "USD",
+          "water": "both",
+          "tripDays": 365
         }
       ],
       "extras": [
         {
           "name": "Trout and Salmon Stamp",
-          "when": "Required to keep trout or salmon, or fish designated trout/salmon management waters, unless exempt.",
+          "when": "Required age 16+ to harvest trout, kokanee, or Atlantic salmon from any water, or to fish Trout Management Areas, Wild Trout Management Areas, Trout Parks, or Atlantic Salmon Management Areas.",
           "price": 5,
           "currency": "USD"
         }
       ],
-      "saltwater": "Use a marine or all-waters licence. Reciprocity depends on the other state and residency.",
-      "guidedTrips": "Passengers on CT DEEP-registered party or charter vessels are exempt from the marine licence requirement.",
+      "saltwater": "Marine Waters Fishing Licenses ($10 resident, $15 non-resident, $8 non-resident 3-day, $5 resident 1-day) cover Long Island Sound and tidal waters. CT has marine reciprocity with ME, MA, RI, and NY.",
+      "guidedTrips": "Passengers fishing aboard a CT DEEP-registered party or charter vessel are exempt from needing an individual marine fishing licence.",
       "keyRules": [
-        "Annual licences expire December 31.",
-        "Online licences are electronically signed; agent-issued licences must be printed and signed."
+        "All annual inland, marine, all-waters licences and Trout & Salmon Stamps run on a calendar year and expire December 31.",
+        "Online licences from CT Outdoor Licenses are electronically signed and valid on a smartphone; vendor-issued licences must be printed and signed.",
+        "2026 Free Fishing Days: Saturday, May 9, 2026 (no licence needed); Sunday, June 21, 2026 and Saturday, August 8, 2026 (free 1-day licence required from the online system starting 3 weeks prior).",
+        "Connecticut resident seniors age 65+ pay $0 for inland and marine licences but must still obtain the free renewal each calendar year."
       ],
-      "howToBuy": "Use CT Outdoor Licenses, participating retailers and town halls, or selected DEEP offices.",
+      "howToBuy": "Buy online at portal.ct.gov/CTOutdoorLicenses (electronically signed for smartphone carry), at DEEP offices, or at participating town clerks and retail agents.",
       "sources": [
         {
-          "title": "Fisheries licences and permits",
+          "title": "CT DEEP — Fisheries Licenses, Permits, and Related Products",
           "url": "https://portal.ct.gov/deep-fishinglicense"
         },
         {
-          "title": "Trout and salmon stamp",
+          "title": "CT DEEP — Trout and Salmon Stamp Rules",
           "url": "https://portal.ct.gov/deep/fishing/general-information/trout-and-salmon-stamp"
         },
         {
-          "title": "Saltwater licence questions",
+          "title": "CT DEEP — Saltwater License FAQ",
           "url": "https://portal.ct.gov/deep/fishing/saltwater/saltwater-license-frequently-asked-questions"
         },
         {
-          "title": "Licence formats and purchase",
+          "title": "CT DEEP — License Formats and Purchase",
           "url": "https://portal.ct.gov/deep/fishing/freshwater-fishing-guide/licenses-and-permits"
         }
       ],
-      "checked": "2026-11-22",
-      "contentModified": "2026-11-15",
+      "checked": "2026-12-06",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "",
@@ -10942,7 +11244,231 @@
         "notes": "June 21 and Aug 8 need a free 1-day licence, available from 3 weeks before.",
         "source": "https://portal.ct.gov/deep/fishing/general-information/fisheries-licenses-and-permits",
         "checked": "2026-11-22"
-      }
+      },
+      "title": "Connecticut Fishing License Cost: 2026 CT DEEP Fees",
+      "description": "2026 Connecticut fishing license fees (CT DEEP): resident inland $28, marine $10, all-waters $32, seniors 65+ free; non-resident inland $55 ($22 3-day), marine $15 ($8 3-day), trout stamp $5.",
+      "feeTables": [
+        {
+          "title": "2026 Connecticut fishing license fees (CT DEEP)",
+          "intro": "Official Connecticut Department of Energy and Environmental Protection fees verified live. All annual licences and stamps expire December 31.",
+          "columns": [
+            "Licence or stamp",
+            "CT Resident",
+            "Non-Resident",
+            "Notes & age rules"
+          ],
+          "rows": [
+            [
+              "Inland Waters Annual (18–64 / 16+ NR)",
+              "$28.00",
+              "$55.00",
+              "Expires Dec 31; freshwater only"
+            ],
+            [
+              "Inland Waters Youth (CT Res 16–17)",
+              "$14.00",
+              "N/A (use $55)",
+              "50% discount for CT resident teens 16–17"
+            ],
+            [
+              "Inland Waters 3-Day (16+)",
+              "N/A",
+              "$22.00",
+              "3 consecutive days, non-residents only"
+            ],
+            [
+              "Marine Waters Annual (18–64 / 16+ NR)",
+              "$10.00",
+              "$15.00",
+              "Expires Dec 31; reciprocal w/ ME, MA, RI, NY"
+            ],
+            [
+              "Marine Waters Youth (CT Res 16–17)",
+              "$5.00",
+              "N/A (use $15)",
+              "50% discount for CT resident teens 16–17"
+            ],
+            [
+              "Marine Waters Short-Term",
+              "$5.00 (1-day; $3 age 16–17)",
+              "$8.00 (3-day)",
+              "1-day for CT residents; 3 consecutive days for visitors"
+            ],
+            [
+              "All Waters Annual (Inland + Marine)",
+              "$32.00 ($16 age 16–17)",
+              "$63.00",
+              "Saves $6 (Res) or $7 (NR) vs buying both separately"
+            ],
+            [
+              "Resident Senior Annual (65+)",
+              "Free (renew yearly)",
+              "Standard NR fees",
+              "CT residents 65+ must renew annually at $0"
+            ],
+            [
+              "Trout and Salmon Stamp (16+)",
+              "$5.00 ($3 age 16–17)",
+              "$5.00",
+              "Required to keep trout/salmon or fish designated TMAs/Trout Parks"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "CT DEEP — Fisheries Licenses and Permits",
+              "url": "https://portal.ct.gov/deep-fishinglicense"
+            },
+            {
+              "title": "CT DEEP — Trout and Salmon Stamp",
+              "url": "https://portal.ct.gov/deep/fishing/general-information/trout-and-salmon-stamp"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Connecticut 2026 free fishing days & marine reciprocity",
+          "intro": "Check reciprocity and free-day registration rules before buying a marine or holiday licence.",
+          "columns": [
+            "Program or rule",
+            "Dates or states covered",
+            "Licence needed?",
+            "Key condition"
+          ],
+          "rows": [
+            [
+              "Free Fishing Day",
+              "Saturday, May 9, 2026",
+              "No",
+              "No fishing licence required"
+            ],
+            [
+              "Free Fishing License Day 1",
+              "Sunday, June 21, 2026",
+              "Free 1-day licence",
+              "Must claim free 1-day licence online (opens 3 weeks prior)"
+            ],
+            [
+              "Free Fishing License Day 2",
+              "Saturday, August 8, 2026",
+              "Free 1-day licence",
+              "Must claim free 1-day licence online (opens 3 weeks prior)"
+            ],
+            [
+              "Marine Reciprocity",
+              "ME, MA, RI, NY",
+              "No CT marine licence",
+              "Valid marine licence from listed states covers CT marine district"
+            ],
+            [
+              "Party / Charter Boats",
+              "CT DEEP-registered vessels",
+              "Exempt (marine)",
+              "Passengers exempt on registered marine party/charter boats"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "CT DEEP — Fisheries Licenses and Permits",
+              "url": "https://portal.ct.gov/deep-fishinglicense"
+            },
+            {
+              "title": "CT DEEP — Saltwater License FAQ",
+              "url": "https://portal.ct.gov/deep/fishing/saltwater/saltwater-license-frequently-asked-questions"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which Connecticut fishing licence fits your trip?",
+        "intro": "Compare short-term 3-day passes, All Waters bundles, and New England marine reciprocity before checking out.",
+        "rows": [
+          {
+            "trip": "1-to-3-day visitor freshwater trip (bass or panfish)",
+            "permit": "Non-Resident Inland 3-Day ($22): saves $33 vs the $55 annual inland licence.",
+            "authority": "CT DEEP Licenses",
+            "source": "https://portal.ct.gov/deep-fishinglicense",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Visitor trout trip on the Farmington or Housatonic TMA",
+            "permit": "Non-Resident Inland 3-Day ($22) + Trout & Salmon Stamp ($5) = $27 total (stamp required even for catch-and-release inside TMAs).",
+            "authority": "CT DEEP Trout Stamp",
+            "source": "https://portal.ct.gov/deep/fishing/general-information/trout-and-salmon-stamp",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "3+ inland trips in one calendar year (visitor)",
+            "permit": "Non-Resident Inland Annual ($55): cheaper than three 3-day passes ($66).",
+            "authority": "CT DEEP Licenses",
+            "source": "https://portal.ct.gov/deep-fishinglicense",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Long Island Sound striped bass trip (visitor from NY/RI/MA/ME)",
+            "permit": "$0 extra if you already hold a valid marine licence from NY, RI, MA, or ME; otherwise Non-Resident Marine 3-Day ($8) or Annual ($15).",
+            "authority": "CT DEEP Saltwater FAQ",
+            "source": "https://portal.ct.gov/deep/fishing/saltwater/saltwater-license-frequently-asked-questions",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Full-year freshwater + Long Island Sound angler",
+            "permit": "All Waters Annual ($32 resident / $63 non-resident): saves $6 (resident) or $7 (visitor) compared to buying Inland and Marine separately.",
+            "authority": "CT DEEP Licenses",
+            "source": "https://portal.ct.gov/deep-fishinglicense",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Connecticut resident age 65+",
+            "permit": "Free Inland and Marine licences—renew online each January so your NOAA saltwater registry exemption stays active.",
+            "authority": "CT DEEP Saltwater FAQ",
+            "source": "https://portal.ct.gov/deep/fishing/saltwater/saltwater-license-frequently-asked-questions",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Confirm whether you are fishing Inland, Marine, or both—All Waters saves $6 (residents) or $7 (non-residents) over separate annual licences.",
+          "Add the $5 Trout and Salmon Stamp if keeping trout/salmon or fishing any Trout Management Area (even catch-and-release).",
+          "Check if your NY, RI, MA, or ME marine licence already covers Long Island Sound under CT reciprocity.",
+          "Buy online at CTOutdoorLicenses if you want a digitally signed smartphone licence (agent paper licences must be signed in ink).",
+          "For June 21 or August 8 Free Fishing License Days, claim your $0 1-day licence online before heading out.",
+          "Remember all annual licences expire December 31 regardless of purchase month."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Connecticut fishing license in 2026?",
+          "a": "For CT residents ages 18–64, Inland is $28, Marine is $10, and All Waters is $32 (ages 16–17 pay half; 65+ is free with annual renewal). For non-residents age 16+, Inland is $55 ($22 for 3 days), Marine is $15 ($8 for 3 days), and All Waters is $63."
+        },
+        {
+          "q": "Do I need a Connecticut Trout and Salmon Stamp for catch-and-release fishing?",
+          "a": "Yes, if you fish in a designated Trout Management Area (TMA), Wild Trout Management Area, Trout Park, or Atlantic Salmon Management Area. Outside those areas, the $5 stamp ($3 for CT residents 16–17) is required whenever you harvest trout, kokanee, or Atlantic salmon."
+        },
+        {
+          "q": "Does my New York, Rhode Island, or Massachusetts saltwater license work in Connecticut?",
+          "a": "Yes. Under CT DEEP reciprocity agreements, anglers holding a valid marine fishing licence from New York, Rhode Island, Massachusetts, or Maine may fish Connecticut marine waters and land marine fish in Connecticut."
+        },
+        {
+          "q": "At what age do you need a fishing license in Connecticut?",
+          "a": "Age 16. Youth under age 16 fish free in both inland and marine waters."
+        },
+        {
+          "q": "Do Connecticut seniors age 65+ need to renew their free fishing license?",
+          "a": "Yes. Connecticut residents age 65 and older receive Inland and Marine licences free of charge, but must obtain a new licence each calendar year to satisfy federal NOAA saltwater registry exemption rules."
+        },
+        {
+          "q": "Can I show my Connecticut fishing license on my phone?",
+          "a": "Yes, if you bought it online through CT Outdoor Licenses (it is electronically signed at purchase). Licences purchased from an in-person retail agent or town hall must be printed and signed."
+        },
+        {
+          "q": "When are Connecticut Free Fishing Days in 2026?",
+          "a": "Saturday, May 9, 2026 requires no licence. Sunday, June 21, 2026 and Saturday, August 8, 2026 are Free Fishing License Days that require claiming a $0 1-day licence online starting 3 weeks before each date."
+        },
+        {
+          "q": "Do I need a licence on a Connecticut saltwater charter boat?",
+          "a": "No. Passengers fishing aboard a CT DEEP-registered marine party or charter vessel are exempt from the marine fishing licence requirement."
+        }
+      ]
     },
     {
       "id": "us-delaware",
@@ -12045,20 +12571,22 @@
         "url": "https://dlnr.hawaii.gov/dar/licenses-permits/"
       },
       "buyUrl": "https://fishing.hawaii.gov/",
-      "summary": "Visitors aged 15 or older need a recreational marine fishing licence. Hawaii also has a separate licence for introduced freshwater game fish.",
+      "summary": "Under Hawaii HRS § 188-72 and HAR § 13-74-11 (effective May 2, 2024), non-residents age 15 and older must hold a Nonresident Recreational Marine Fishing License (NRMFL) to ocean fish: $20 for 1 day (12am–11:59pm selected day), $40 for 7 days, or $70 for 1 year (+ online processing fee). Hawaii residents ocean fish free with no registration. For freshwater sport fish (streams and reservoirs), everyone age 9+ needs a Freshwater Game Fishing License ($5 resident/military 16+, $3 ages 9–15, free seniors 65+; non-residents $10 7-day, $20 30-day, $25 annual).",
       "whoNeedsOne": [
-        "Non-residents aged 15 or older who fish in the ocean.",
-        "Anglers who take introduced freshwater game fish, subject to freshwater licence exemptions."
+        "Non-residents age 15 and older fishing recreationally in Hawaii ocean waters (shore, boat, or charter) need the Nonresident Recreational Marine Fishing License (NRMFL).",
+        "Both residents and non-residents age 9 and older taking introduced freshwater sport fish in public streams or reservoirs need a Freshwater Game Fishing License."
       ],
       "exemptions": [
-        "Marine anglers aged 14 or younger.",
-        "Active-duty military members in Hawaii, their spouses, and minor children are exempt from the marine licence."
+        "Hawaii residents ocean fish free with no marine licence or registration required (carry Hawaii ID or recent official Hawaii-address document).",
+        "Non-resident children age 14 and under are exempt from the marine licence; children age 8 and under are exempt from the freshwater licence.",
+        "Active-duty U.S. military stationed in Hawaii, plus their spouses and minor children, are exempt from the Nonresident Recreational Marine Fishing License.",
+        "Seniors age 65 and older receive the Freshwater Game Fishing License free."
       ],
       "options": [
         {
           "name": "Non-resident marine 1-day",
           "who": "non-resident",
-          "duration": "Selected calendar day",
+          "duration": "1 selected calendar day (12am–11:59pm)",
           "price": 20,
           "currency": "USD",
           "water": "saltwater",
@@ -12068,7 +12596,7 @@
         {
           "name": "Non-resident marine 7-day",
           "who": "non-resident",
-          "duration": "7 days",
+          "duration": "7 consecutive days",
           "price": 40,
           "currency": "USD",
           "water": "saltwater",
@@ -12077,7 +12605,7 @@
         {
           "name": "Non-resident marine annual",
           "who": "non-resident",
-          "duration": "1 year",
+          "duration": "1 year (365 days)",
           "price": 70,
           "currency": "USD",
           "water": "saltwater",
@@ -12085,50 +12613,296 @@
           "tripDays": 365
         },
         {
-          "name": "Tourist freshwater 7-day",
+          "name": "Non-resident freshwater 7-day tourist",
           "who": "non-resident",
           "duration": "7 days",
           "price": 10,
           "currency": "USD",
-          "water": "freshwater"
+          "water": "freshwater",
+          "tripDays": 7
         },
         {
-          "name": "Tourist freshwater 30-day",
+          "name": "Non-resident freshwater 30-day tourist",
           "who": "non-resident",
           "duration": "30 days",
           "price": 20,
           "currency": "USD",
-          "water": "freshwater"
+          "water": "freshwater",
+          "tripDays": 30
+        },
+        {
+          "name": "Non-resident freshwater annual",
+          "who": "non-resident",
+          "duration": "1 year",
+          "price": 25,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 365
+        },
+        {
+          "name": "Resident & military freshwater (16+)",
+          "who": "resident",
+          "duration": "1 year",
+          "price": 5,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 365
         }
       ],
       "extras": [
         {
-          "name": "Wahiawa Public Fishing Area entry permit",
-          "when": "Required for entry to fish, with a freshwater game fishing licence.",
+          "name": "Wahiawa Public Fishing Area entry permit (Oʻahu)",
+          "when": "Required to enter and fish Lake Wilson (Wahiawa PFA), alongside a valid Freshwater Game Fishing License (HAR 13-62).",
           "price": 0,
           "currency": "USD"
         }
       ],
-      "saltwater": "Residents need no recreational marine licence. Visitors need the separate marine licence.",
-      "guidedTrips": "DAR advises all non-resident fishing-charter passengers to hold a marine licence, even if they do not plan to fish.",
+      "saltwater": "Marine and freshwater licences are completely separate. Non-resident ocean licences ($20/$40/$70) are sold online only at fishing.hawaii.gov and do not cover freshwater streams or reservoirs.",
+      "guidedTrips": "DLNR-DAR advises that all non-resident passengers on a Hawaii fishing charter boat hold a Nonresident Recreational Marine Fishing License, even if they do not intend to fish.",
       "keyRules": [
-        "A marine one-day licence ends at 11:59 p.m.",
-        "Deep 7 bottomfish vessels require separate registration."
+        "The Nonresident Recreational Marine Fishing License (HAR § 13-74-11) is available online only at fishing.hawaii.gov; an additional online processing fee applies.",
+        "One-day marine licences run from 12:00 AM to 11:59 PM on the selected date; you get a one-time courtesy date change until 11:59 PM HST the day before the effective date.",
+        "A phone screenshot, PDF copy, or printed hard copy is accepted as valid proof of your Hawaii marine licence.",
+        "Check Marine Life Conservation Districts (MLCDs) and Fishery Management Areas before fishing—many popular reef coves (such as Hanauma Bay and Molokini) are no-take or heavily restricted."
       ],
-      "howToBuy": "Buy the marine licence online at fishing.hawaii.gov. Online processing fees can apply.",
+      "howToBuy": "Buy the Nonresident Recreational Marine Fishing License online only at fishing.hawaii.gov. Buy Freshwater Game Fishing Licenses and free Wahiawa PFA permits online via DLNR-DAR or in person at DAR offices.",
       "sources": [
         {
-          "title": "Licences and permits",
+          "title": "Hawaii DLNR DAR — Licenses & Permits",
           "url": "https://dlnr.hawaii.gov/dar/licenses-permits/"
         },
         {
-          "title": "Marine licence questions",
+          "title": "Hawaii DLNR DAR — Nonresident Marine Fishing License FAQs (PDF)",
           "url": "https://dlnr.hawaii.gov/dar/files/2025/01/NRMFL-FAQs.pdf"
+        },
+        {
+          "title": "Hawaii DLNR — Online Marine Licensing Portal",
+          "url": "https://fishing.hawaii.gov/"
         }
       ],
-      "checked": "2026-11-22",
+      "checked": "2026-12-06",
       "checkOfficial": "Confirm freshwater age exemptions before a family trip.",
-      "contentModified": "2026-11-15"
+      "contentModified": "2026-12-06",
+      "title": "Hawaii Fishing License Cost: 2026 Marine & Freshwater",
+      "description": "2026 Hawaii DLNR fishing license fees: non-resident marine $20 1-day, $40 7-day, $70 annual (age 15+, residents free); freshwater $5 res, $25 non-res ($10 7-day, $20 30-day).",
+      "feeTables": [
+        {
+          "title": "2026 Hawaii fishing license fees (DLNR-DAR)",
+          "intro": "Official Hawaii Division of Aquatic Resources fee schedules for Marine (HAR § 13-74-11) and Freshwater (HAR § 13-74-10) fishing. Additional online processing fees may apply.",
+          "columns": [
+            "Licence type",
+            "Who qualifies",
+            "2026 base fee",
+            "Validity & authority"
+          ],
+          "rows": [
+            [
+              "Resident Ocean Fishing",
+              "Hawaii residents (all ages)",
+              "Free (no licence)",
+              "No marine registration required; carry proof of residency"
+            ],
+            [
+              "Non-Resident Marine 1-Day (NRMFL)",
+              "Visitors age 15+",
+              "$20.00",
+              "12am–11:59pm selected day (HAR 13-74-11)"
+            ],
+            [
+              "Non-Resident Marine 7-Day (NRMFL)",
+              "Visitors age 15+",
+              "$40.00",
+              "7 consecutive days; online only at fishing.hawaii.gov"
+            ],
+            [
+              "Non-Resident Marine 1-Year (NRMFL)",
+              "Visitors age 15+",
+              "$70.00",
+              "1 year; online only at fishing.hawaii.gov"
+            ],
+            [
+              "Active-Duty Military Marine (in HI)",
+              "Active duty stationed in HI + spouse/minors",
+              "Free (exempt)",
+              "Exempt from NRMFL under HAR 13-74-11"
+            ],
+            [
+              "Resident & Military Freshwater (16+)",
+              "HI residents & military age 16+",
+              "$5.00",
+              "Introduced freshwater sport fish (HAR 13-74-10)"
+            ],
+            [
+              "Freshwater Minors (ages 9–15)",
+              "Residents & visitors ages 9–15",
+              "$3.00",
+              "Under age 9 free"
+            ],
+            [
+              "Freshwater Seniors (65+)",
+              "Seniors age 65+",
+              "Free",
+              "Freshwater Game Fishing License"
+            ],
+            [
+              "Non-Resident Freshwater 7-Day Tourist",
+              "Visitors age 16+",
+              "$10.00",
+              "7 days; streams & reservoirs"
+            ],
+            [
+              "Non-Resident Freshwater 30-Day Tourist",
+              "Visitors age 16+",
+              "$20.00",
+              "30 days; streams & reservoirs"
+            ],
+            [
+              "Non-Resident Freshwater Annual",
+              "Visitors age 16+",
+              "$25.00",
+              "1 year; streams & reservoirs"
+            ],
+            [
+              "Wahiawa PFA Entry Permit (Oʻahu)",
+              "All anglers at Lake Wilson",
+              "Free ($0)",
+              "Required alongside Freshwater licence (HAR 13-62)"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Hawaii DLNR DAR — Licenses & Permits",
+              "url": "https://dlnr.hawaii.gov/dar/licenses-permits/"
+            },
+            {
+              "title": "Hawaii DLNR DAR — NRMFL FAQs PDF",
+              "url": "https://dlnr.hawaii.gov/dar/files/2025/01/NRMFL-FAQs.pdf"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Hawaii marine licence rules, date changes, and charter guidance",
+          "intro": "Key compliance details from the Hawaii DLNR Division of Aquatic Resources NRMFL FAQ.",
+          "columns": [
+            "Topic",
+            "Official rule",
+            "Deadline or scope"
+          ],
+          "rows": [
+            [
+              "Effective date change",
+              "One-time courtesy change allowed online",
+              "Must submit by 11:59 PM HST the day before the effective date"
+            ],
+            [
+              "Proof of licence",
+              "Phone screenshot, PDF, or paper printout accepted",
+              "Valid on all islands"
+            ],
+            [
+              "Charter boat passengers",
+              "All non-resident passengers advised to hold an NRMFL",
+              "Even if not planning to touch a rod"
+            ],
+            [
+              "Freshwater vs ocean",
+              "Licences do not cross over",
+              "Ocean NRMFL does not cover Lake Wilson or freshwater reservoirs"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Hawaii DLNR DAR — NRMFL FAQs PDF",
+              "url": "https://dlnr.hawaii.gov/dar/files/2025/01/NRMFL-FAQs.pdf"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which Hawaii fishing licence fits your trip?",
+        "intro": "Choose between the 1-day, 7-day, and annual marine licences—and add a separate freshwater licence if fishing peacock bass on Oʻahu or trout on Kauaʻi.",
+        "rows": [
+          {
+            "trip": "Single-day Kona, Maui, or Oʻahu charter or shore day",
+            "permit": "Non-Resident Marine 1-Day ($20 + processing fee at fishing.hawaii.gov).",
+            "authority": "DLNR-DAR NRMFL FAQ",
+            "source": "https://dlnr.hawaii.gov/dar/files/2025/01/NRMFL-FAQs.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "2 to 7 days of ocean fishing on a Hawaii vacation",
+            "permit": "Non-Resident Marine 7-Day ($40): costs the same as two 1-day passes ($40) and covers all 7 days.",
+            "authority": "DLNR-DAR NRMFL FAQ",
+            "source": "https://dlnr.hawaii.gov/dar/files/2025/01/NRMFL-FAQs.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Two separate Hawaii trips within 12 months (or 8+ ocean days)",
+            "permit": "Non-Resident Marine Annual ($70): saves $10 compared to buying two 7-day passes ($80).",
+            "authority": "DLNR-DAR NRMFL FAQ",
+            "source": "https://dlnr.hawaii.gov/dar/files/2025/01/NRMFL-FAQs.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Peacock bass on Oʻahu (Lake Wilson / Wahiawa Reservoir)",
+            "permit": "Freshwater 7-Day Tourist ($10) + free Wahiawa PFA Entry Permit (ocean NRMFL does not cover freshwater).",
+            "authority": "DLNR-DAR Licenses & Permits",
+            "source": "https://dlnr.hawaii.gov/dar/licenses-permits/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Active-duty military stationed in Hawaii (or spouse/minor child)",
+            "permit": "$0 for ocean fishing (exempt from NRMFL); $5 annual Freshwater licence if fishing streams/reservoirs.",
+            "authority": "DLNR-DAR NRMFL FAQ",
+            "source": "https://dlnr.hawaii.gov/dar/files/2025/01/NRMFL-FAQs.pdf",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Buy your Nonresident Marine Fishing License online at fishing.hawaii.gov before boarding your charter or hitting the surf.",
+          "If you plan to fish 2 or more ocean days in a week, pick the $40 7-Day pass instead of buying two $20 1-Day passes.",
+          "Remember that a date change must be made by 11:59 PM HST the night before—changes are locked on the effective day.",
+          "Save a screenshot or PDF of your marine licence on your phone before heading to remote beaches.",
+          "If targeting peacock bass or freshwater fish, buy a separate Freshwater Game Fishing License (plus the free Wahiawa PFA permit for Lake Wilson).",
+          "Check Hawaii MLCD no-take boundaries (such as Hanauma Bay, Molokini, and Pupukea) before casting."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do tourists need a fishing license in Hawaii?",
+          "a": "Yes. Since May 2, 2024 (HRS § 188-72 / HAR § 13-74-11), non-residents age 15 and older need a Nonresident Recreational Marine Fishing License ($20 1-day, $40 7-day, or $70 annual, plus online processing fee) to fish in Hawaii ocean waters."
+        },
+        {
+          "q": "Do Hawaii residents need a saltwater fishing license?",
+          "a": "No. Hawaii residents ocean fish free with no licence or registration required. Residents age 16+ still need a $5 Freshwater Game Fishing License to take introduced freshwater sport fish."
+        },
+        {
+          "q": "Do I need a Hawaii fishing license on a charter boat?",
+          "a": "Yes. DLNR-DAR advises that all non-resident passengers age 15 and older aboard a fishing charter boat hold a Nonresident Recreational Marine Fishing License, even if they do not plan to fish."
+        },
+        {
+          "q": "Does the Hawaii non-resident marine license cover Lake Wilson peacock bass?",
+          "a": "No. The marine licence covers ocean waters only. Fishing Lake Wilson (Wahiawa Public Fishing Area) requires a separate Freshwater Game Fishing License ($10 7-day tourist, $20 30-day, or $25 annual) plus the free Wahiawa PFA entry permit."
+        },
+        {
+          "q": "Can I change the date on my Hawaii 1-day marine fishing license if weather cancels my charter?",
+          "a": "Yes, once—as long as you make the change online before 11:59 PM HST the day before your licence effective date. Changes are not permitted on the effective date itself."
+        },
+        {
+          "q": "At what age do kids need a fishing license in Hawaii?",
+          "a": "For ocean fishing, non-residents need a licence at age 15 (14 and under are exempt). For freshwater sport fishing, minors ages 9 to 15 pay $3 (8 and under are free)."
+        },
+        {
+          "q": "Are military members exempt from Hawaii’s non-resident marine fishing license?",
+          "a": "Yes. Active-duty U.S. armed forces stationed in Hawaii, along with their spouses and minor children, are exempt from the Nonresident Recreational Marine Fishing License."
+        },
+        {
+          "q": "Is a phone screenshot valid proof of my Hawaii fishing license?",
+          "a": "Yes. DLNR-DAR accepts a screenshot, PDF copy on your phone, or printed paper copy."
+        }
+      ]
     },
     {
       "id": "us-idaho",
@@ -13145,17 +13919,20 @@
         "url": "https://www.iowadnr.gov/things-do/fishing/fishing-licenses"
       },
       "buyUrl": "https://gooutdoorsiowa.com/",
-      "summary": "Anglers aged 16 or older need a fishing licence. Children need their own trout fee to keep a separate trout limit.",
+      "summary": "Anglers age 16 and older need an Iowa DNR fishing licence; annual licences expire January 10 of the following year. Resident fishing costs $22 annual ($62 3-year Angler’s Special, $10.50 1-day, $15.50 7-day, $61.50 lifetime age 65+). Non-resident fishing costs $48 annual ($12 1-day, $20.50 3-day, $37.50 7-day). Fishing for or possessing trout requires the Trout Fee ($14.50 resident, $17.50 non-resident, $65 resident lifetime 65+); a third line requires the $14 Bonus Line permit.",
       "whoNeedsOne": [
-        "Residents and non-residents aged 16 or older, unless exempt."
+        "Residents and non-residents age 16 or older fishing Iowa public waters and boundary rivers.",
+        "Any licensed angler fishing for or possessing trout needs the Iowa Trout Fee ($14.50 resident / $17.50 non-resident); children under 16 need a Trout Fee only if keeping their own separate trout limit instead of sharing an accompanying licensed adult’s limit."
       ],
       "exemptions": [
-        "Children under 16 need no base licence.",
-        "Children can share a trout limit with an adult who has paid the trout fee."
+        "Youth under age 16 (resident and non-resident) fish free without a base fishing licence.",
+        "Boundary-water reciprocity (Code of Iowa § 481A.19): anglers licensed by Illinois, Minnesota, Missouri, Nebraska, South Dakota, or Wisconsin may fish shared boundary rivers without an Iowa licence where mutual reciprocity applies.",
+        "Iowa Free Fishing Weekend (June 5–7, 2026) waives fishing licences and trout fees for Iowa residents only.",
+        "Low-income Iowa residents age 65+ or permanently disabled (below federal poverty guidelines) may apply for a free annual licence via Form 542-8056."
       ],
       "options": [
         {
-          "name": "Non-resident 1-day",
+          "name": "Non-resident 1-day fishing",
           "who": "non-resident",
           "duration": "1 day",
           "price": 12,
@@ -13165,7 +13942,7 @@
           "tripDays": 1
         },
         {
-          "name": "Non-resident 3-day",
+          "name": "Non-resident 3-day fishing",
           "who": "non-resident",
           "duration": "3 days",
           "price": 20.5,
@@ -13174,7 +13951,7 @@
           "tripDays": 3
         },
         {
-          "name": "Non-resident 7-day",
+          "name": "Non-resident 7-day fishing",
           "who": "non-resident",
           "duration": "7 days",
           "price": 37.5,
@@ -13183,50 +13960,92 @@
           "tripDays": 7
         },
         {
-          "name": "Non-resident annual",
+          "name": "Non-resident annual fishing",
           "who": "non-resident",
-          "duration": "Annual",
+          "duration": "Through January 10 of following year",
           "price": 48,
           "currency": "USD",
           "water": "freshwater",
           "compare": "annual",
           "tripDays": 365
+        },
+        {
+          "name": "Resident 1-day fishing",
+          "who": "resident",
+          "duration": "1 day",
+          "price": 10.5,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 1
+        },
+        {
+          "name": "Resident 7-day fishing",
+          "who": "resident",
+          "duration": "7 days",
+          "price": 15.5,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 7
+        },
+        {
+          "name": "Resident annual fishing",
+          "who": "resident",
+          "duration": "Through January 10 of following year",
+          "price": 22,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 365
+        },
+        {
+          "name": "Resident Angler’s Special (3-year)",
+          "who": "resident",
+          "duration": "3 licence years",
+          "price": 62,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 1095
         }
       ],
       "extras": [
         {
-          "name": "Non-resident trout fee",
-          "when": "Required to fish for or possess trout; children need it for their own trout limit.",
+          "name": "Non-resident Trout Fee",
+          "when": "Required to fish for or possess trout in Iowa (resident Trout Fee is $14.50).",
           "price": 17.5,
           "currency": "USD"
         },
         {
-          "name": "Bonus Line privilege",
-          "when": "Required for a third fishing line.",
+          "name": "Bonus Line (3rd Fishing Line)",
+          "when": "Required for residents and non-residents using a third fishing line (two lines allowed with base licence).",
           "price": 14,
           "currency": "USD"
         }
       ],
-      "saltwater": null,
+      "saltwater": "Landlocked freshwater state bordered by the Mississippi, Missouri, and Big Sioux rivers.",
       "guidedTrips": null,
       "keyRules": [
-        "Show the licence to an enforcement officer or the person who controls the land or water upon request.",
-        "An unlicensed child's shared trout catch counts toward the adult's daily limit."
+        "Iowa annual fishing licences expire on January 10 of the following year (covering early-January ice fishing).",
+        "Base licences allow up to two fishing lines; adding a third line requires the $14 Bonus Line permit (same fee for residents and visitors).",
+        "Trout fishing or possessing trout requires the $14.50 resident or $17.50 non-resident Trout Fee.",
+        "Iowa Free Fishing Weekend (June 5–7, 2026) applies to Iowa residents only—visitors still need a non-resident licence."
       ],
-      "howToBuy": "Use Go Outdoors Iowa or local licence retailers and bait shops.",
+      "howToBuy": "Buy online at gooutdoorsiowa.com or at authorized Iowa DNR license agents across the state.",
       "sources": [
         {
-          "title": "Fishing licences and fees",
+          "title": "Iowa DNR — Fishing Licenses & Permit Fees",
           "url": "https://www.iowadnr.gov/things-do/fishing/fishing-licenses"
         },
         {
-          "title": "Trout fishing requirements",
+          "title": "Iowa DNR — Trout Fishing Requirements",
           "url": "https://www.iowadnr.gov/things-do/fishing/where-fish/trout-fishing"
+        },
+        {
+          "title": "Iowa DNR — 2026 Free Fishing Weekend Release",
+          "url": "https://www.iowadnr.gov/news-release/2026-05-19/take-tackle-along-all-your-summer-outdoor-adventures"
         }
       ],
-      "checked": "2026-11-23",
+      "checked": "2026-12-06",
       "checkOfficial": "Confirm whether a guided trip covers the client's licence.",
-      "contentModified": "2026-11-15",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "",
@@ -13236,7 +14055,222 @@
         "notes": "Iowa residents only. All other regulations remain in place.",
         "source": "https://www.iowadnr.gov/news-release/2026-05-19/take-tackle-along-all-your-summer-outdoor-adventures",
         "checked": "2026-11-23"
-      }
+      },
+      "title": "Iowa Fishing License Cost: 2026 DNR Fees & Trout Rules",
+      "description": "2026 Iowa fishing license fees (Iowa DNR): resident $22 ($62 3-yr, $61.50 lifetime 65+), non-resident $48 ($12 1-day, $20.50 3-day, $37.50 7-day), trout fee $14.50/$17.50.",
+      "feeTables": [
+        {
+          "title": "2026 Iowa fishing license fees (Iowa DNR)",
+          "intro": "Official Iowa Department of Natural Resources fee schedule verified live. Annual licences expire January 10 of the following year.",
+          "columns": [
+            "Licence or privilege",
+            "Iowa Resident",
+            "Non-Resident",
+            "Validity & notes"
+          ],
+          "rows": [
+            [
+              "Annual Fishing (16+)",
+              "$22.00",
+              "$48.00",
+              "Expires Jan 10 of following year"
+            ],
+            [
+              "1-Day Fishing",
+              "$10.50",
+              "$12.00",
+              "1 day"
+            ],
+            [
+              "3-Day Fishing",
+              "N/A",
+              "$20.50",
+              "3 days (non-residents only)"
+            ],
+            [
+              "7-Day Fishing",
+              "$15.50",
+              "$37.50",
+              "7 days"
+            ],
+            [
+              "Angler’s Special (3-Year Fishing)",
+              "$62.00",
+              "N/A",
+              "Saves $4 over three resident annuals"
+            ],
+            [
+              "Outdoor Combo (Hunt/Fish/Habitat)",
+              "$55.00",
+              "N/A",
+              "Iowa residents only"
+            ],
+            [
+              "Lifetime Fishing (65+)",
+              "$61.50",
+              "N/A",
+              "Iowa residents age 65+ (plus $65 optional lifetime trout)"
+            ],
+            [
+              "Trout Fish Fee",
+              "$14.50",
+              "$17.50",
+              "Required to fish for or possess trout"
+            ],
+            [
+              "Bonus Line (3rd Fishing Line)",
+              "$14.00",
+              "$14.00",
+              "Allows 3rd line (2 lines included with base licence)"
+            ],
+            [
+              "Boundary Water Trotline",
+              "$26.00",
+              "$49.50",
+              "Mississippi/Missouri/Big Sioux boundary waters"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Iowa DNR — Fishing Licenses & Permit Fees",
+              "url": "https://www.iowadnr.gov/things-do/fishing/fishing-licenses"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Iowa age, boundary-water, and free fishing rules",
+          "intro": "Check Driftless trout fees, boundary-river reciprocity, and resident-only free weekend rules before your trip.",
+          "columns": [
+            "Rule",
+            "Details",
+            "Applies to"
+          ],
+          "rows": [
+            [
+              "Youth under age 16",
+              "No base fishing licence required; may share adult trout limit or pay Trout Fee for own limit",
+              "Residents & visitors"
+            ],
+            [
+              "License expiration",
+              "Annual licences run through January 10 of the following year",
+              "All annual holders"
+            ],
+            [
+              "Boundary waters (§ 481A.19)",
+              "Reciprocal agreements on shared rivers with IL, MN, MO, NE, SD, and WI",
+              "Licensed border-state anglers"
+            ],
+            [
+              "Free Fishing Weekend 2026",
+              "June 5–7, 2026 (no licence or trout fee needed)",
+              "Iowa residents only"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Iowa DNR — Fishing Licenses & Permit Fees",
+              "url": "https://www.iowadnr.gov/things-do/fishing/fishing-licenses"
+            },
+            {
+              "title": "Iowa DNR — Trout Fishing",
+              "url": "https://www.iowadnr.gov/things-do/fishing/where-fish/trout-fishing"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which Iowa fishing licence fits your trip?",
+        "intro": "Compare Iowa’s 1-day ($12), 3-day ($20.50), 7-day ($37.50), and annual ($48) visitor options plus the $17.50 Trout Fee.",
+        "rows": [
+          {
+            "trip": "1-day non-resident lake or river outing",
+            "permit": "Non-Resident 1-Day ($12.00): add $17.50 Trout Fee if fishing Northeast Iowa Driftless trout streams.",
+            "authority": "Iowa DNR Fees",
+            "source": "https://www.iowadnr.gov/things-do/fishing/fishing-licenses",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "2-to-3-day non-resident weekend trip",
+            "permit": "Non-Resident 3-Day ($20.50): beats two 1-day passes ($24.00) immediately at day 2.",
+            "authority": "Iowa DNR Fees",
+            "source": "https://www.iowadnr.gov/things-do/fishing/fishing-licenses",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "4-to-7-day non-resident Okoboji or Spirit Lake trip",
+            "permit": "Non-Resident 7-Day ($37.50): beats two 3-day passes ($41.00) and saves $10.50 vs annual.",
+            "authority": "Iowa DNR Fees",
+            "source": "https://www.iowadnr.gov/things-do/fishing/fishing-licenses",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Multiple Iowa trips in one year (or 8+ days)",
+            "permit": "Non-Resident Annual ($48.00): beats a 7-day + 1-day ($49.50) and stays valid through January 10 next year.",
+            "authority": "Iowa DNR Fees",
+            "source": "https://www.iowadnr.gov/things-do/fishing/fishing-licenses",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Ice fishing with 3 tip-ups/rods",
+            "permit": "Add the $14.00 Bonus Line privilege (base licence covers 2 lines).",
+            "authority": "Iowa DNR Fees",
+            "source": "https://www.iowadnr.gov/things-do/fishing/fishing-licenses",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Iowa resident age 65+",
+            "permit": "Lifetime Fishing ($61.50) pays for itself in 3 years compared to three $22 annual licences ($66).",
+            "authority": "Iowa DNR Fees",
+            "source": "https://www.iowadnr.gov/things-do/fishing/fishing-licenses",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "For a 2-day visitor trip, buy the $20.50 3-Day licence—it is already $3.50 cheaper than two 1-Day passes ($24).",
+          "Add the Trout Fee ($14.50 resident / $17.50 non-resident) before fishing Northeast Iowa trout streams or community trout ponds.",
+          "Add the $14 Bonus Line permit if running a third line (including winter tip-ups).",
+          "Remember Iowa annual licences remain valid through January 10 of the following year.",
+          "If fishing the Mississippi or Missouri River from a neighboring state, check boundary-water reciprocity rules first.",
+          "Note that Iowa Free Fishing Weekend (June 5–7, 2026) is for Iowa residents only."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is an Iowa fishing license in 2026?",
+          "a": "Iowa DNR annual fishing costs $22 for residents ($10.50 1-day, $15.50 7-day, $62 3-year, $61.50 lifetime age 65+) and $48 for non-residents ($12 1-day, $20.50 3-day, $37.50 7-day)."
+        },
+        {
+          "q": "When does an Iowa annual fishing license expire?",
+          "a": "Annual Iowa fishing licences expire on January 10 of the year following the licence year."
+        },
+        {
+          "q": "Do I need a trout stamp in Iowa?",
+          "a": "Yes. Anyone fishing for or possessing trout must purchase the Iowa Trout Fee ($14.50 resident, $17.50 non-resident, or $65 resident lifetime 65+). Children under 16 need a Trout Fee only if keeping their own separate trout limit."
+        },
+        {
+          "q": "At what age do you need a fishing license in Iowa?",
+          "a": "Age 16. Residents and non-residents under age 16 fish free without a base licence."
+        },
+        {
+          "q": "How many lines can you fish with in Iowa?",
+          "a": "A standard Iowa fishing licence allows up to two fishing lines. Purchasing the $14 Bonus Line permit allows a third line."
+        },
+        {
+          "q": "Does Iowa have a 2-day non-resident fishing license?",
+          "a": "No, but the Non-Resident 3-Day licence ($20.50) is already cheaper than buying two 1-Day licences ($24.00)."
+        },
+        {
+          "q": "Can non-residents fish free during Iowa Free Fishing Weekend?",
+          "a": "No. Iowa’s Free Fishing Weekend (June 5–7, 2026) applies to Iowa residents only."
+        },
+        {
+          "q": "Are senior fishing licenses free in Iowa?",
+          "a": "Not automatically. Iowa residents age 65+ can buy a $61.50 Lifetime Fishing licence (and $65 Lifetime Trout Fee). Low-income Iowa seniors 65+ below federal poverty guidelines may apply for a free annual licence via Form 542-8056."
+        }
+      ]
     },
     {
       "id": "us-kansas",
@@ -15935,16 +16969,20 @@
         "url": "https://www.mdwfp.com/licenses-permits/fishing-license-requirements"
       },
       "buyUrl": "https://www.ms.gov/mdwfp/licensing/login",
-      "summary": "Non-residents aged 16 or older need a fishing licence. Louisiana residents face an extra saltwater rule and must also buy freshwater privileges.",
+      "summary": "Anglers age 16 and older need a Mississippi fishing licence (valid 365 days from start date). MDWFP adds fixed agent and processing fees to every base price: resident Small Game/Freshwater is $10 base ($13.49 total), resident 3-day freshwater is $3 ($6.49 total), and resident saltwater is $10 ($13.49 total; 65+ lifetime saltwater $5 base / $8.49 total). Non-residents pay $68 base ($75.42 total) annual freshwater, $30 ($36.42) 3-day, or $10 ($15.42) 1-day; saltwater is $30 ($37.42) annual or $15 ($21.42) 3-day. Louisiana residents fishing MS saltwater must buy both Freshwater and LA Saltwater ($60 base / $67.42).",
       "whoNeedsOne": [
-        "Non-residents aged 16 or older in fresh or marine waters."
+        "Residents ages 16 to 64 and non-residents age 16+ fishing public freshwater north of I-10 or saltwater south of U.S. Highway 90.",
+        "Mississippi residents age 65+ are exempt from freshwater licences, but need the one-time Senior Lifetime Saltwater License ($5 base + $1 agent + $2.49 process = $8.49) for marine waters.",
+        "Anglers age 16+ landing listed offshore fish need the free MDMR Recreational Offshore Landing Permit (ROLP), and red snapper trips require a Tails n’ Scales trip authorization number."
       ],
       "exemptions": [
-        "Non-residents under 16."
+        "Youth under age 16 (resident and non-resident) fish free.",
+        "Mississippi residents age 65 and older are exempt from freshwater fishing licences (carry proof of age/residency).",
+        "Mississippi Free Fishing Days (June 6–7, 2026 and July 4, 2026) apply to Mississippi residents only (state fishing lake and state park lake permits still apply on July 4)."
       ],
       "options": [
         {
-          "name": "Non-resident freshwater 1-day",
+          "name": "Non-resident freshwater 1-day (base; +$5.42 fees)",
           "who": "non-resident",
           "duration": "1 day",
           "price": 10,
@@ -15954,7 +16992,7 @@
           "tripDays": 1
         },
         {
-          "name": "Non-resident freshwater 3-day",
+          "name": "Non-resident freshwater 3-day (base; +$6.42 fees)",
           "who": "non-resident",
           "duration": "3 days",
           "price": 30,
@@ -15963,9 +17001,9 @@
           "tripDays": 3
         },
         {
-          "name": "Non-resident freshwater annual",
+          "name": "Non-resident freshwater annual (base; +$7.42 fees)",
           "who": "non-resident",
-          "duration": "1 year",
+          "duration": "365 days from start date",
           "price": 68,
           "currency": "USD",
           "water": "freshwater",
@@ -15973,61 +17011,86 @@
           "tripDays": 365
         },
         {
-          "name": "Non-resident saltwater 3-day",
+          "name": "Non-resident saltwater 3-day (base; +$6.42 fees)",
           "who": "non-resident",
           "duration": "3 days",
           "price": 15,
           "currency": "USD",
-          "water": "saltwater"
+          "water": "saltwater",
+          "tripDays": 3
         },
         {
-          "name": "Non-resident saltwater annual, except Louisiana",
+          "name": "Non-resident saltwater annual (base; +$7.42 fees)",
           "who": "non-resident",
-          "duration": "1 year",
+          "duration": "365 days from start date",
           "price": 30,
           "currency": "USD",
-          "water": "saltwater"
+          "water": "saltwater",
+          "tripDays": 365
+        },
+        {
+          "name": "Resident small game/freshwater annual (base; +$3.49 fees)",
+          "who": "resident",
+          "duration": "365 days from start date",
+          "price": 10,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 365
+        },
+        {
+          "name": "Resident saltwater annual (base; +$3.49 fees)",
+          "who": "resident",
+          "duration": "365 days from start date",
+          "price": 10,
+          "currency": "USD",
+          "water": "saltwater",
+          "tripDays": 365
         }
       ],
       "extras": [
         {
-          "name": "Tails n' Scales trip authorisation",
-          "when": "At least one angler aboard needs a trip number for a red snapper trip.",
-          "price": null,
+          "name": "MDMR Recreational Offshore Landing Permit (ROLP)",
+          "when": "Required age 16+ to possess listed offshore fish in Mississippi (some inshore gray snapper fishing exempt).",
+          "price": 0,
           "currency": "USD"
         },
         {
-          "name": "Recreational Offshore Landing Permit",
-          "when": "Required from age 16 to possess listed offshore fish, unless exempt; some inshore gray snapper fishing is exempt.",
+          "name": "Tails n’ Scales Red Snapper Trip Authorization",
+          "when": "At least one angler per vessel must hold a free trip authorization number before targeting red snapper in Mississippi waters.",
           "price": 0,
           "currency": "USD"
         }
       ],
-      "saltwater": "Saltwater coverage applies south of US 90. Either licence works between I-10 and US 90; saltwater coverage stops north of I-10.",
+      "saltwater": "Waters south of U.S. Highway 90 require a Saltwater Fishing License; waters north of I-10 require a Freshwater License; between I-10 and U.S. Hwy 90, either licence is valid. Louisiana residents fishing MS saltwater must hold both a Non-Resident Freshwater privilege and the Non-Resident LA Saltwater Fishing privilege ($60 base).",
       "guidedTrips": "A charter captain's ROLP covers passengers for that permit. Confirm separate client fishing-licence coverage.",
       "keyRules": [
-        "Louisiana residents need freshwater privileges plus the special Louisiana non-resident saltwater privilege.",
-        "The listed licence prices exclude agent and processing fees.",
-        "Create a red snapper trip in Tails n' Scales before departure and close it after return."
+        "MDWFP publishes base prices separately from mandatory Agent Fees ($1–$3) and Electronic Processing Fees ($2.49 resident / $4.42 non-resident).",
+        "Annual Mississippi fishing licences run 365 days from the chosen start date.",
+        "Freshwater vs saltwater boundary: north of I-10 = freshwater; south of U.S. Hwy 90 = saltwater; between I-10 and Hwy 90 = either licence accepted.",
+        "Red snapper anglers must hold a valid Saltwater Fishing License plus a Tails n’ Scales trip authorization number (dmr.ms.gov/snapper/)."
       ],
-      "howToBuy": "Use MDWFP's official online purchase link.",
+      "howToBuy": "Buy online through the MDWFP licensing portal (ms.gov/mdwfp/licensing/login) or at authorized Mississippi retail agents.",
       "sources": [
         {
-          "title": "Fishing licence requirements",
-          "url": "https://www.mdwfp.com/licenses-permits/fishing-license-requirements"
-        },
-        {
-          "title": "Licence prices",
+          "title": "MDWFP — Hunting and Fishing License Prices (Base, Agent & Process Fees)",
           "url": "https://www.mdwfp.com/licenses-permits/hunting-and-fishing-license-prices"
         },
         {
-          "title": "Offshore permits and red snapper reporting",
+          "title": "MDWFP — Fishing License Requirements",
+          "url": "https://www.mdwfp.com/licenses-permits/fishing-license-requirements"
+        },
+        {
+          "title": "MDMR — Recreational Offshore Landing Permit (ROLP) Fact Sheet",
           "url": "https://dmr.ms.gov/wp-content/uploads/2025/03/ROLP-Fact-Sheet-20250312.pdf"
+        },
+        {
+          "title": "MDWFP — Free Fishing Days",
+          "url": "https://www.mdwfp.com/fishing-boating/free-fishing-days"
         }
       ],
-      "checked": "2026-11-23",
+      "checked": "2026-12-06",
       "checkOfficial": "Confirm the current red snapper season, trip-system fees, and charter-client fishing licence requirements. Use the authority page to confirm the current online purchase link.",
-      "contentModified": "2026-11-19",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "",
@@ -16037,7 +17100,228 @@
         "notes": "Mississippi residents only. On July 4, permits are still required at state fishing lakes and state park lakes.",
         "source": "https://www.mdwfp.com/fishing-boating/free-fishing-days",
         "checked": "2026-11-23"
-      }
+      },
+      "title": "Mississippi Fishing License Cost: 2026 MDWFP Fees",
+      "description": "2026 Mississippi fishing license fees (MDWFP): resident $10 (+$3.49 fees), non-resident freshwater $68 ($10 1-day, $30 3-day), saltwater $30 ($15 3-day) plus agent/process fees.",
+      "feeTables": [
+        {
+          "title": "2026 Mississippi fishing license fees (MDWFP — base + agent + process)",
+          "intro": "Official Mississippi Department of Wildlife, Fisheries, and Parks fee table verified live. Every purchase adds the published Agent Fee and Processing Fee shown below.",
+          "columns": [
+            "Licence type",
+            "Base price",
+            "Agent + process fee",
+            "Total cost"
+          ],
+          "rows": [
+            [
+              "Resident Small Game / Freshwater Annual",
+              "$10.00",
+              "$1.00 + $2.49",
+              "$13.49"
+            ],
+            [
+              "Resident 3-Day Freshwater",
+              "$3.00",
+              "$1.00 + $2.49",
+              "$6.49"
+            ],
+            [
+              "Resident Saltwater Annual",
+              "$10.00",
+              "$1.00 + $2.49",
+              "$13.49"
+            ],
+            [
+              "Resident Senior Lifetime Saltwater (65+)",
+              "$5.00",
+              "$1.00 + $2.49",
+              "$8.49"
+            ],
+            [
+              "Resident Sportsman’s (excl. saltwater)",
+              "$45.00",
+              "$1.00 + $2.49",
+              "$48.49"
+            ],
+            [
+              "Non-Resident Freshwater Annual",
+              "$68.00",
+              "$3.00 + $4.42",
+              "$75.42"
+            ],
+            [
+              "Non-Resident 3-Day Freshwater",
+              "$30.00",
+              "$2.00 + $4.42",
+              "$36.42"
+            ],
+            [
+              "Non-Resident 1-Day Freshwater",
+              "$10.00",
+              "$1.00 + $4.42",
+              "$15.42"
+            ],
+            [
+              "Non-Resident Saltwater Annual",
+              "$30.00",
+              "$3.00 + $4.42",
+              "$37.42"
+            ],
+            [
+              "Non-Resident 3-Day Saltwater",
+              "$15.00",
+              "$2.00 + $4.42",
+              "$21.42"
+            ],
+            [
+              "Non-Resident LA Saltwater (LA residents)",
+              "$60.00",
+              "$3.00 + $4.42",
+              "$67.42 (+ FW req.)"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "MDWFP — Hunting and Fishing License Prices",
+              "url": "https://www.mdwfp.com/licenses-permits/hunting-and-fishing-license-prices"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Mississippi freshwater/saltwater zones and offshore permits",
+          "intro": "Know the I-10 / U.S. Highway 90 dividing zone and Mississippi DMR offshore reporting requirements before launching.",
+          "columns": [
+            "Zone or permit",
+            "Boundary or trigger",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "North of Interstate 10",
+              "Inland rivers, lakes, reservoirs",
+              "Freshwater Fishing License required (age 16+)"
+            ],
+            [
+              "Between I-10 and U.S. Hwy 90",
+              "Coastal marshes and tidal rivers",
+              "Either a Freshwater OR a Saltwater licence is accepted"
+            ],
+            [
+              "South of U.S. Highway 90",
+              "Mississippi Sound & Gulf marine waters",
+              "Saltwater Fishing License required (age 16+; LA residents need FW + LA SW)"
+            ],
+            [
+              "ROLP & Tails n’ Scales",
+              "Offshore reef fish & Red Snapper",
+              "Free ROLP (age 16+) + vessel Tails n’ Scales trip number for Red Snapper"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "MDWFP — Fishing License Requirements",
+              "url": "https://www.mdwfp.com/licenses-permits/fishing-license-requirements"
+            },
+            {
+              "title": "MDMR — ROLP Fact Sheet",
+              "url": "https://dmr.ms.gov/wp-content/uploads/2025/03/ROLP-Fact-Sheet-20250312.pdf"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which Mississippi fishing licence fits your trip?",
+        "intro": "Factor in MDWFP’s mandatory agent and processing fees when comparing 1-day, 3-day, and 365-day licences.",
+        "rows": [
+          {
+            "trip": "1-day or 2-day non-resident freshwater trip (crappie/bass)",
+            "permit": "Non-Resident 1-Day Freshwater ($15.42 total; two separate 1-days = $30.84, which still beats the $36.42 3-Day total).",
+            "authority": "MDWFP License Prices",
+            "source": "https://www.mdwfp.com/licenses-permits/hunting-and-fishing-license-prices",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "3-day non-resident freshwater trip (Grenada/Sardis/Enid)",
+            "permit": "Non-Resident 3-Day Freshwater ($36.42 total): saves $9.84 compared to three 1-day purchases ($46.26).",
+            "authority": "MDWFP License Prices",
+            "source": "https://www.mdwfp.com/licenses-permits/hunting-and-fishing-license-prices",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Two 3-day visitor trips (or 7+ days) within 365 days",
+            "permit": "Non-Resident Freshwater Annual ($75.42 total): nearly identical to two 3-day passes ($72.84) and covers 365 days.",
+            "authority": "MDWFP License Prices",
+            "source": "https://www.mdwfp.com/licenses-permits/hunting-and-fishing-license-prices",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Gulf Coast / Biloxi saltwater trip (non-LA visitor)",
+            "permit": "3-Day Saltwater ($21.42 total) for a single weekend, or Annual Saltwater ($37.42 total) if taking two or more coastal trips in 365 days.",
+            "authority": "MDWFP License Prices",
+            "source": "https://www.mdwfp.com/licenses-permits/hunting-and-fishing-license-prices",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Louisiana resident fishing Mississippi marine waters",
+            "permit": "MDWFP requires BOTH a Non-Resident Freshwater privilege AND the Non-Resident LA Saltwater privilege ($60 base / $67.42 total).",
+            "authority": "MDWFP License Prices",
+            "source": "https://www.mdwfp.com/licenses-permits/hunting-and-fishing-license-prices",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Mississippi Gulf Red Snapper trip",
+            "permit": "Valid Saltwater licence + free ROLP (age 16+) + Tails n’ Scales vessel trip authorization number at dmr.ms.gov/snapper/.",
+            "authority": "MDMR ROLP Fact Sheet",
+            "source": "https://dmr.ms.gov/wp-content/uploads/2025/03/ROLP-Fact-Sheet-20250312.pdf",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Budget for MDWFP’s mandatory Agent Fee ($1–$3) and Process Fee ($2.49 resident / $4.42 non-resident) on top of base prices.",
+          "Check whether your water is north of I-10 (freshwater), south of U.S. Hwy 90 (saltwater), or in between (either works).",
+          "If you are a Louisiana resident fishing MS saltwater, purchase both the Freshwater privilege and the LA Saltwater privilege.",
+          "Register for the free MDMR Recreational Offshore Landing Permit (ROLP) before possessing listed offshore species.",
+          "Obtain a Tails n’ Scales trip authorization number before heading out for Red Snapper.",
+          "Remember Mississippi Free Fishing Days (June 6–7 and July 4, 2026) are for Mississippi residents only."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Mississippi fishing license with all fees included?",
+          "a": "Including MDWFP’s mandatory agent and processing fees, resident Small Game/Freshwater annual is $13.49 ($10 base) and resident Saltwater is $13.49 ($10 base). Non-resident Freshwater is $75.42 annual ($68 base), $36.42 3-day ($30 base), or $15.42 1-day ($10 base); Non-resident Saltwater is $37.42 annual ($30 base) or $21.42 3-day ($15 base)."
+        },
+        {
+          "q": "Where is the saltwater boundary line in Mississippi?",
+          "a": "North of Interstate 10 requires a freshwater licence. South of U.S. Highway 90 requires a saltwater licence. In the coastal zone between I-10 and U.S. Highway 90, either a freshwater or saltwater licence is valid."
+        },
+        {
+          "q": "Why do Louisiana residents pay a different saltwater fee in Mississippi?",
+          "a": "Under MDWFP reciprocity rules, Louisiana residents fishing Mississippi marine waters must purchase both a Non-Resident Freshwater privilege and the Non-Resident LA Saltwater Fishing privilege ($60 base + $3 agent + $4.42 processing = $67.42)."
+        },
+        {
+          "q": "Do Mississippi seniors age 65+ need a fishing license?",
+          "a": "Mississippi residents age 65+ are exempt from freshwater fishing licences, but must purchase the one-time Senior Lifetime Saltwater License ($5 base + $1 agent + $2.49 process = $8.49) to fish saltwater."
+        },
+        {
+          "q": "How long is an annual Mississippi fishing license valid?",
+          "a": "365 days (one full year) from your chosen license start date."
+        },
+        {
+          "q": "At what age do you need a fishing license in Mississippi?",
+          "a": "Age 16. Youth under age 16 fish free in both freshwater and saltwater."
+        },
+        {
+          "q": "What permits are needed for Red Snapper in Mississippi?",
+          "a": "A valid Saltwater Fishing License, a free MDMR Recreational Offshore Landing Permit (ROLP) for anglers 16+, and a Tails n’ Scales trip authorization number held by at least one angler on the vessel."
+        },
+        {
+          "q": "Can non-residents fish free on Mississippi Free Fishing Days?",
+          "a": "No. Mississippi Free Fishing Days (June 6–7 and July 4, 2026) apply to Mississippi residents only, and state lake permits still apply on July 4."
+        }
+      ]
     },
     {
       "id": "us-missouri",
@@ -21015,18 +22299,22 @@
         "url": "https://dem.ri.gov/natural-resources-bureau/natural-resources-divisions/fish-wildlife/freshwater-fishing/licenses-0"
       },
       "buyUrl": "https://rio.ri.gov/",
-      "summary": "Freshwater anglers need a licence from age 15; marine anglers generally need one from age 16. The two licences have different annual expiry dates.",
+      "summary": "Rhode Island DEM licences freshwater at age 15+ (valid March 1 through the last day of February) and saltwater at age 16+ (valid through December 31). Online via RIO.ri.gov, freshwater costs $24 resident ($43 hunt/fish combo), $41 non-resident, or $20 non-resident 3-day tourist (in-person vendors charge $2 more), plus $6 online ($6.50 vendor) for the Trout Conservation Stamp. Saltwater costs $7 resident, $10 non-resident, or $5 for 7 days, with marine reciprocity across NY, CT, MA, and ME.",
       "whoNeedsOne": [
-        "Freshwater anglers aged 15 or older.",
-        "Marine finfish anglers and spearfishers aged 16 or older, unless exempt."
+        "Residents and non-residents age 15 or older fishing Rhode Island freshwater ponds or streams.",
+        "Anglers and spearfishers age 16 or older fishing Rhode Island marine waters (unless holding a reciprocal marine licence from NY, CT, MA, or ME, or a NOAA registration/HMS Angling permit).",
+        "Freshwater anglers keeping trout, salmon, or char, or fishing designated catch-and-release / fly-fishing-only areas, need the Trout Conservation Stamp."
       ],
       "exemptions": [
-        "Children under 15 in freshwater and under 16 in saltwater.",
-        "Marine anglers on licensed party or charter boats."
+        "Youth under age 15 (freshwater) and under age 16 (saltwater) fish free.",
+        "Rhode Island residents age 65+ receive a free permanent freshwater licence and a free saltwater licence (must obtain the free saltwater licence); 100% permanently disabled persons and blind persons are also exempt.",
+        "Saltwater reciprocity: RI honors valid recreational saltwater licences from New York, Connecticut, Massachusetts, and Maine, plus NOAA Fisheries registrations and HMS Angling permits.",
+        "Saltwater charter/party boat passengers fishing aboard a licensed RI party or charter boat are exempt from the marine licence.",
+        "Freshwater border-pond reciprocity: CT licences valid on Beach, Killingly, Hazard, and Peck ponds; MA licences valid on Wallum Lake."
       ],
       "options": [
         {
-          "name": "Non-resident freshwater 3-day",
+          "name": "Non-resident freshwater 3-day tourist (online)",
           "who": "non-resident",
           "duration": "3 consecutive days",
           "price": 20,
@@ -21036,9 +22324,9 @@
           "tripDays": 3
         },
         {
-          "name": "Non-resident freshwater annual",
+          "name": "Non-resident freshwater annual (online)",
           "who": "non-resident",
-          "duration": "March 1 through the last day of February",
+          "duration": "March 1 through last day of February",
           "price": 41,
           "currency": "USD",
           "water": "freshwater",
@@ -21046,12 +22334,13 @@
           "tripDays": 365
         },
         {
-          "name": "Saltwater 7-day",
+          "name": "Saltwater 7-day (resident or non-resident)",
           "who": "any",
           "duration": "7 days",
           "price": 5,
           "currency": "USD",
-          "water": "saltwater"
+          "water": "saltwater",
+          "tripDays": 7
         },
         {
           "name": "Non-resident saltwater annual",
@@ -21059,50 +22348,287 @@
           "duration": "Through December 31",
           "price": 10,
           "currency": "USD",
-          "water": "saltwater"
+          "water": "saltwater",
+          "tripDays": 365
+        },
+        {
+          "name": "Resident freshwater annual (online)",
+          "who": "resident",
+          "duration": "March 1 through last day of February",
+          "price": 24,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 365
+        },
+        {
+          "name": "Resident saltwater annual",
+          "who": "resident",
+          "duration": "Through December 31",
+          "price": 7,
+          "currency": "USD",
+          "water": "saltwater",
+          "tripDays": 365
         }
       ],
       "extras": [
         {
           "name": "Trout Conservation Stamp",
-          "when": "Required to keep trout, salmon or char, or fish designated catch-and-release or fly-only areas, unless exempt.",
+          "when": "Required to keep trout, salmon, or char, or to fish designated catch-and-release or fly-only waters ($6.00 online / $6.50 vendor).",
           "price": 6,
           "currency": "USD"
         }
       ],
-      "saltwater": "Separate marine coverage applies. DEM also recognises specified reciprocal licences and NOAA registration.",
-      "guidedTrips": "Licensed party and charter boats cover the individual marine licence requirement.",
+      "saltwater": "Rhode Island marine licences ($7 resident, $10 non-resident, $5 7-day) expire December 31 and are reciprocal with NY, CT, MA, and ME. Non-residents may not harvest blue crabs and need a separate shellfish licence for shellfish.",
+      "guidedTrips": "Anglers fishing aboard licensed RI party or charter vessels in party/charter mode do not need an individual RI saltwater fishing licence.",
       "keyRules": [
-        "Non-residents may not harvest blue crabs.",
-        "Non-residents need separate shellfish coverage; lobster also has a separate licence."
+        "Freshwater and saltwater licences have different starting ages (15 freshwater vs 16 saltwater) and different expiration dates (last day of February freshwater vs December 31 saltwater).",
+        "Buying freshwater licences online at RIO.ri.gov saves $2 per licence ($24 vs $26 res; $41 vs $43 non-res; $20 vs $22 3-day) and $0.50 on the Trout Stamp ($6 vs $6.50).",
+        "Rhode Island Free Fishing Weekend in 2026 is May 2–3, 2026 (freshwater only; no licence or trout stamp needed; open to residents and non-residents).",
+        "Non-residents are prohibited from harvesting blue crabs in Rhode Island marine waters."
       ],
-      "howToBuy": "Use Rhode Island Outdoors, participating vendors, or town clerks for eligible products.",
+      "howToBuy": "Buy online at rio.ri.gov (lowest fee) or at participating city/town clerks and authorized RI DEM retail vendors.",
       "sources": [
         {
-          "title": "Freshwater licence fees",
+          "title": "RI DEM — Freshwater Fishing License Fees",
           "url": "https://dem.ri.gov/natural-resources-bureau/natural-resources-divisions/fish-wildlife/freshwater-fishing/licenses-0"
         },
         {
-          "title": "Marine licence rules",
+          "title": "RI DEM — Recreational Saltwater Fishing Licensing",
           "url": "https://dem.ri.gov/office-divisions/natural-resources-bureau/natural-resources-divisions/marine-fisheries-1"
         },
         {
-          "title": "2026–2027 freshwater guide",
+          "title": "RI DEM — 2026–2027 Freshwater Regulation Guide PDF",
           "url": "https://dem.ri.gov/sites/g/files/xkgbur861/files/2026-03/fw-abstract.pdf"
         }
       ],
-      "checked": "2026-11-25",
-      "contentModified": "2026-11-15",
+      "checked": "2026-12-06",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
-        "rule": "Free Fishing Weekend in May each year.",
+        "rule": "Free Fishing Weekend in May each year (freshwater only).",
         "dates2027": "",
-        "dates2026": "",
+        "dates2026": "May 2–3, 2026",
         "nonResidents": "yes",
         "notes": "Freshwater only; no licence or trout stamp needed. Size and creel limits apply.",
-        "source": "https://rio.ri.gov/",
-        "checked": "2026-11-22"
-      }
+        "source": "https://dem.ri.gov/sites/g/files/xkgbur861/files/2026-03/fw-abstract.pdf",
+        "checked": "2026-12-06"
+      },
+      "title": "Rhode Island Fishing License Cost: 2026 RI DEM Fees",
+      "description": "2026-27 Rhode Island fishing license fees (RI DEM): freshwater $24 res / $41 non-res ($20 3-day), trout stamp $6, saltwater $7 res / $10 non-res ($5 7-day).",
+      "feeTables": [
+        {
+          "title": "2026–2027 Rhode Island fishing license fees (RI DEM)",
+          "intro": "Official Rhode Island Department of Environmental Management fees verified live. Freshwater licences run March 1 through the last day of February; saltwater licences expire December 31.",
+          "columns": [
+            "Licence or stamp",
+            "Online (RIO.ri.gov)",
+            "Vendor fee",
+            "Age & expiration"
+          ],
+          "rows": [
+            [
+              "Resident Freshwater Annual (or US military)",
+              "$24.00",
+              "$26.00",
+              "Age 15+; expires last day of Feb"
+            ],
+            [
+              "Resident Hunt & Freshwater Combo",
+              "$43.00",
+              "$45.00",
+              "Age 15+; expires last day of Feb"
+            ],
+            [
+              "Non-Resident Freshwater Annual",
+              "$41.00",
+              "$43.00",
+              "Age 15+; expires last day of Feb"
+            ],
+            [
+              "Non-Resident 3-Day Freshwater Tourist",
+              "$20.00",
+              "$22.00",
+              "Age 15+; 3 consecutive days"
+            ],
+            [
+              "Trout Conservation Stamp (Res & NR)",
+              "$6.00",
+              "$6.50",
+              "Required to keep trout/salmon/char or fish C&R/fly-only waters"
+            ],
+            [
+              "Resident Senior 65+ Freshwater",
+              "Free (permanent)",
+              "Free",
+              "RI residents age 65+"
+            ],
+            [
+              "Resident Saltwater Annual",
+              "$7.00",
+              "$7.00",
+              "Age 16+; expires Dec 31"
+            ],
+            [
+              "Non-Resident Saltwater Annual",
+              "$10.00",
+              "$10.00",
+              "Age 16+; expires Dec 31"
+            ],
+            [
+              "Temporary 7-Day Saltwater (Res & NR)",
+              "$5.00",
+              "$5.00",
+              "Age 16+; 7 days"
+            ],
+            [
+              "Resident Senior 65+ Saltwater",
+              "Free (must obtain)",
+              "Free",
+              "RI residents 65+ & active military stationed in RI"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "RI DEM — Freshwater License Fees",
+              "url": "https://dem.ri.gov/natural-resources-bureau/natural-resources-divisions/fish-wildlife/freshwater-fishing/licenses-0"
+            },
+            {
+              "title": "RI DEM — Marine Fisheries Licensing",
+              "url": "https://dem.ri.gov/office-divisions/natural-resources-bureau/natural-resources-divisions/marine-fisheries-1"
+            },
+            {
+              "title": "RI DEM — 2026–2027 Freshwater Guide PDF",
+              "url": "https://dem.ri.gov/sites/g/files/xkgbur861/files/2026-03/fw-abstract.pdf"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Rhode Island reciprocity and exemption summary",
+          "intro": "Rhode Island participates in the Northeast marine reciprocity compact and limited freshwater border-pond reciprocity.",
+          "columns": [
+            "Water type",
+            "Reciprocal states / permits",
+            "Special notes"
+          ],
+          "rows": [
+            [
+              "RI Marine Waters (out to 3 nm)",
+              "NY, CT, MA, ME marine licences; NOAA registration; HMS Angling permit",
+              "Covers finfish angling & spearfishing; not lobster/shellfish"
+            ],
+            [
+              "RI Freshwater Border Ponds",
+              "CT (Beach, Killingly, Hazard, Peck ponds); MA (Wallum Lake)",
+              "Only those specific border ponds"
+            ],
+            [
+              "Party / Charter Boats",
+              "Licensed RI party & charter boats",
+              "Passengers exempt in party/charter mode"
+            ],
+            [
+              "Free Fishing Weekend 2026",
+              "May 2–3, 2026 (freshwater only)",
+              "No licence or trout stamp needed; open to visitors"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "RI DEM — Marine Fisheries Licensing",
+              "url": "https://dem.ri.gov/office-divisions/natural-resources-bureau/natural-resources-divisions/marine-fisheries-1"
+            },
+            {
+              "title": "RI DEM — 2026–2027 Freshwater Guide PDF",
+              "url": "https://dem.ri.gov/sites/g/files/xkgbur861/files/2026-03/fw-abstract.pdf"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which Rhode Island fishing licence fits your trip?",
+        "intro": "Check Northeast marine reciprocity first, then buy online at RIO.ri.gov to avoid vendor surcharges.",
+        "rows": [
+          {
+            "trip": "Narragansett Bay or Block Island surf/boat trip (visitor from NY/CT/MA/ME)",
+            "permit": "$0 extra—your home state marine licence is honored in Rhode Island marine waters.",
+            "authority": "RI DEM Marine Licensing",
+            "source": "https://dem.ri.gov/office-divisions/natural-resources-bureau/natural-resources-divisions/marine-fisheries-1",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Saltwater visitor from outside New England/NY",
+            "permit": "7-Day Saltwater ($5) for one week, or Annual Saltwater ($10) if taking two or more trips before Dec 31.",
+            "authority": "RI DEM Marine Licensing",
+            "source": "https://dem.ri.gov/office-divisions/natural-resources-bureau/natural-resources-divisions/marine-fisheries-1",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "1-to-3-day non-resident freshwater trip",
+            "permit": "Non-Resident 3-Day Tourist ($20 online at RIO.ri.gov); add $6 Trout Conservation Stamp if keeping trout or fishing fly-only/C&R streams.",
+            "authority": "RI DEM Freshwater Fees",
+            "source": "https://dem.ri.gov/natural-resources-bureau/natural-resources-divisions/fish-wildlife/freshwater-fishing/licenses-0",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Two or more visitor freshwater trips (March–February)",
+            "permit": "Non-Resident Annual Freshwater ($41 online): virtually identical to two 3-day passes ($40) and covers 12 months.",
+            "authority": "RI DEM Freshwater Fees",
+            "source": "https://dem.ri.gov/natural-resources-bureau/natural-resources-divisions/fish-wildlife/freshwater-fishing/licenses-0",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Freshwater Free Fishing Weekend (May 2–3, 2026)",
+            "permit": "No freshwater licence or trout stamp required for residents or visitors; saltwater licences still apply in marine waters.",
+            "authority": "RI DEM 2026–27 Guide",
+            "source": "https://dem.ri.gov/sites/g/files/xkgbur861/files/2026-03/fw-abstract.pdf",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Check if you already hold a NY, CT, MA, or ME marine licence—RI honors all four in saltwater.",
+          "Buy freshwater licences online at RIO.ri.gov to save $2 ($0.50 on the Trout Stamp) vs retail vendors.",
+          "Remember freshwater starts at age 15 (expires last day of Feb) while saltwater starts at age 16 (expires Dec 31).",
+          "Add the $6 Trout Conservation Stamp if keeping trout or fishing designated fly-only or catch-and-release areas.",
+          "Note that non-residents may not harvest blue crabs and need a separate shellfish licence for clams/oysters.",
+          "If age 65+ (RI resident), obtain your free saltwater licence even though the fee is $0."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Rhode Island fishing license in 2026?",
+          "a": "Online at RIO.ri.gov, freshwater licences cost $24 resident, $41 non-resident, or $20 non-resident 3-day tourist ($2 higher at vendors), plus $6 ($6.50 vendor) for a Trout Conservation Stamp. Saltwater licences cost $7 resident, $10 non-resident, or $5 for 7 days."
+        },
+        {
+          "q": "Does my Massachusetts, Connecticut, or New York saltwater license work in Rhode Island?",
+          "a": "Yes. Rhode Island honors valid recreational saltwater fishing licences from Massachusetts, Connecticut, New York, and Maine, as well as NOAA Fisheries registrations and HMS Angling permits."
+        },
+        {
+          "q": "When do Rhode Island fishing licenses expire?",
+          "a": "Freshwater licences run March 1 through the last day of February. Saltwater licences expire December 31."
+        },
+        {
+          "q": "At what age do you need a fishing license in Rhode Island?",
+          "a": "Age 15 for freshwater fishing and age 16 for saltwater fishing."
+        },
+        {
+          "q": "Do I need a Rhode Island Trout Conservation Stamp for catch-and-release?",
+          "a": "Yes, if fishing in designated catch-and-release or fly-fishing-only areas. Elsewhere, the $6 online stamp ($6.50 vendor) is required whenever you keep trout, salmon, or char."
+        },
+        {
+          "q": "Do Rhode Island seniors fish free?",
+          "a": "Yes. RI residents age 65+ qualify for a free permanent freshwater licence and a free saltwater licence (they must still obtain the free saltwater licence)."
+        },
+        {
+          "q": "When is Rhode Island Free Fishing Weekend in 2026?",
+          "a": "May 2–3, 2026. It applies to freshwater fishing only (no licence or trout stamp required) and is open to both residents and non-residents."
+        },
+        {
+          "q": "Can non-residents harvest blue crabs or shellfish with a RI saltwater fishing license?",
+          "a": "No. Non-residents are prohibited from harvesting blue crabs in Rhode Island, and shellfish require a separate non-resident shellfish licence."
+        }
+      ]
     },
     {
       "id": "us-south-carolina",
@@ -22572,18 +24098,21 @@
         "url": "https://wildlife.utah.gov/fees"
       },
       "buyUrl": "https://wildlifelicense.utah.gov/hflo",
-      "summary": "Anglers aged 12 or older need a fishing licence. The reduced senior price applies to residents, not visiting seniors.",
+      "summary": "Anglers age 12 and older need a Utah Division of Wildlife Resources (DWR) fishing licence; annual licences run 365 days from purchase (online/card purchases add a 2.2% transaction fee). Residents pay $40 annual (ages 18–64; $39/yr multiyear up to 5 yrs), $31 senior (65+), $16 youth (14–17), $5 youth (12–13), $19 3-day, or $30 7-day. Non-residents pay $120 annual (18+; $119/yr multiyear), $44 youth (14–17), $18 youth (12–13), $44 3-day, or $91 7-day. Utah does not sell a 1-day fishing licence.",
       "whoNeedsOne": [
-        "Residents and non-residents aged 12 or older."
+        "Residents and non-residents age 12 or older fishing public waters in Utah.",
+        "Children under age 12 fish free without a licence, but must stay within the bag limit of an accompanying licensed adult unless they hold their own youth licence."
       ],
       "exemptions": [
-        "Children aged 11 or younger."
+        "Children under age 12 (resident and non-resident) do not need a fishing licence.",
+        "Utah Free Fishing Day (Saturday, June 6, 2026—first Saturday in June) allows both residents and non-residents to fish any public Utah water without a licence (bag and size limits still apply).",
+        "Utah residents with qualifying disabilities or disabled veterans qualify for reduced-fee licences ($12 annual for resident disabled veterans)."
       ],
       "options": [
         {
-          "name": "Non-resident 3-day",
+          "name": "Non-resident 3-day fishing",
           "who": "non-resident",
-          "duration": "3 days",
+          "duration": "3 consecutive days",
           "price": 44,
           "currency": "USD",
           "water": "freshwater",
@@ -22591,18 +24120,18 @@
           "tripDays": 3
         },
         {
-          "name": "Non-resident 7-day",
+          "name": "Non-resident 7-day fishing",
           "who": "non-resident",
-          "duration": "7 days",
+          "duration": "7 consecutive days",
           "price": 91,
           "currency": "USD",
           "water": "freshwater",
           "tripDays": 7
         },
         {
-          "name": "Non-resident adult annual",
+          "name": "Non-resident adult annual (18+)",
           "who": "non-resident",
-          "duration": "365 days",
+          "duration": "365 days from purchase",
           "price": 120,
           "currency": "USD",
           "water": "freshwater",
@@ -22610,50 +24139,91 @@
           "tripDays": 365
         },
         {
-          "name": "Non-resident youth annual, ages 12–13",
+          "name": "Non-resident youth annual (ages 12–13)",
           "who": "non-resident",
-          "duration": "365 days",
+          "duration": "365 days from purchase",
           "price": 18,
           "currency": "USD",
-          "water": "freshwater"
+          "water": "freshwater",
+          "tripDays": 365
         },
         {
-          "name": "Non-resident youth annual, ages 14–17",
+          "name": "Non-resident youth annual (ages 14–17)",
           "who": "non-resident",
-          "duration": "365 days",
+          "duration": "365 days from purchase",
           "price": 44,
           "currency": "USD",
-          "water": "freshwater"
+          "water": "freshwater",
+          "tripDays": 365
+        },
+        {
+          "name": "Resident 3-day fishing",
+          "who": "resident",
+          "duration": "3 consecutive days",
+          "price": 19,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 3
+        },
+        {
+          "name": "Resident 7-day fishing",
+          "who": "resident",
+          "duration": "7 consecutive days",
+          "price": 30,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 7
+        },
+        {
+          "name": "Resident adult annual (18–64)",
+          "who": "resident",
+          "duration": "365 days from purchase",
+          "price": 40,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 365
         }
       ],
       "extras": [
         {
-          "name": "Non-resident setline permit",
-          "when": "Required to use a setline, with a valid fishing licence.",
+          "name": "Flaming Gorge Reciprocal Permit",
+          "when": "Allows a Utah or Wyoming licence holder to fish the other state’s portion of Flaming Gorge Reservoir.",
+          "price": 59,
+          "currency": "USD"
+        },
+        {
+          "name": "Non-resident Setline Permit",
+          "when": "Required to fish a setline alongside a valid fishing licence ($22 for residents).",
           "price": 48,
           "currency": "USD"
         }
       ],
-      "saltwater": null,
+      "saltwater": "Landlocked freshwater state; major border waters include Flaming Gorge Reservoir (WY), Bear Lake (ID), and Lake Powell (AZ).",
       "guidedTrips": null,
       "keyRules": [
-        "The setline permit is valid only with the fishing licence.",
-        "Online and in-person card payments have a 2.2 percent transaction fee."
+        "Utah DWR does NOT offer a 1-day fishing licence—the shortest option for both residents and visitors is the 3-day licence ($19 resident / $44 non-resident).",
+        "Annual licences run 365 days from the purchase date; multiyear licences (up to 5 years) save $1/year ($39/yr resident, $119/yr non-resident).",
+        "Online and in-person credit/debit card purchases carry a 2.2% transaction fee.",
+        "No separate trout stamp is required in Utah; trout are included in all base fishing licences."
       ],
-      "howToBuy": "Use DWR's online licence service or an in-person licence seller.",
+      "howToBuy": "Buy online at wildlifelicense.utah.gov/hflo, through the Utah Hunting & Fishing app, or at authorized Utah DWR licence agents.",
       "sources": [
         {
-          "title": "Licence and permit fees",
+          "title": "Utah DWR — Official License and Permit Fees",
           "url": "https://wildlife.utah.gov/fees"
         },
         {
-          "title": "2026 fishing guidebook",
+          "title": "Utah DWR — 2026 Fishing Guidebook PDF",
           "url": "https://wildlife.utah.gov/guidebooks/fishing_guidebook.pdf"
+        },
+        {
+          "title": "Utah DWR — 2026 Free Fishing Day Announcement",
+          "url": "https://wildlife.utah.gov/news/2026/05/20/great-places-to-go-fishing-on-memorial-day-weekend-and-free-fishing-day"
         }
       ],
-      "checked": "2026-11-26",
+      "checked": "2026-12-06",
       "checkOfficial": "Confirm boundary-water coverage and guide requirements before the trip. Use the authority page to confirm the current online purchase link.",
-      "contentModified": "2026-11-19",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "",
@@ -22663,7 +24233,215 @@
         "notes": "Anyone can fish any public waterbody without a licence. All other fishing rules, including daily limits, still apply.",
         "source": "https://wildlife.utah.gov/news/2026/05/20/great-places-to-go-fishing-on-memorial-day-weekend-and-free-fishing-day",
         "checked": "2026-11-22"
-      }
+      },
+      "title": "Utah Fishing License Cost: 2026 DWR Fees & Age Rules",
+      "description": "2026 Utah fishing license fees (Utah DWR): resident $40 ($19 3-day, $30 7-day, $31 senior 65+), non-resident $120 ($44 3-day, $91 7-day; youth $18/$44). Valid 365 days.",
+      "feeTables": [
+        {
+          "title": "2026 Utah fishing license fees (Utah DWR)",
+          "intro": "Official Utah Division of Wildlife Resources fee schedule verified live. Card payments add a 2.2% transaction fee; annual licences run 365 days from purchase.",
+          "columns": [
+            "Licence or permit",
+            "Utah Resident",
+            "Non-Resident",
+            "Validity & notes"
+          ],
+          "rows": [
+            [
+              "Annual Fishing (ages 18–64 / 18+ NR)",
+              "$40.00 ($39/yr multiyear)",
+              "$120.00 ($119/yr multiyear)",
+              "365 days; multiyear up to 5 yrs"
+            ],
+            [
+              "Annual Senior Fishing (65+)",
+              "$31.00",
+              "Standard $120.00",
+              "Utah residents 65+; multiyear $31/yr"
+            ],
+            [
+              "Annual Youth Fishing (ages 14–17)",
+              "$16.00",
+              "$44.00",
+              "365 days; same price as 3-day for NR teens"
+            ],
+            [
+              "Annual Youth Fishing (ages 12–13)",
+              "$5.00",
+              "$18.00",
+              "365 days; under age 12 free"
+            ],
+            [
+              "Disabled Veteran Annual",
+              "$12.00",
+              "N/A",
+              "Utah resident disabled veterans"
+            ],
+            [
+              "3-Day Fishing (all ages)",
+              "$19.00",
+              "$44.00",
+              "Shortest term—Utah has no 1-day licence"
+            ],
+            [
+              "7-Day Fishing (all ages)",
+              "$30.00",
+              "$91.00",
+              "7 consecutive days"
+            ],
+            [
+              "Combination Hunt & Fish (18–64 / 18+ NR)",
+              "$44.00 ($35 65+)",
+              "$190.00 ($58 age 17 & under)",
+              "365 days; includes fishing + basic hunting"
+            ],
+            [
+              "Setline Permit (with valid licence)",
+              "$22.00",
+              "$48.00",
+              "Required to use a setline"
+            ],
+            [
+              "Flaming Gorge Reciprocal Permit",
+              "$59.00",
+              "$59.00",
+              "Fishes WY side of Flaming Gorge Reservoir"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Utah DWR — Official License and Permit Fees",
+              "url": "https://wildlife.utah.gov/fees"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Utah age, border-water, and Free Fishing Day rules",
+          "intro": "Key rules for family trips, Green River/Flaming Gorge visits, and Bear Lake or Lake Powell outings.",
+          "columns": [
+            "Rule or water",
+            "Details",
+            "Authority"
+          ],
+          "rows": [
+            [
+              "Youth under age 12",
+              "No licence needed; fish count toward accompanying licensed adult’s limit unless child holds a licence",
+              "Utah DWR"
+            ],
+            [
+              "Trout & two-pole rules",
+              "No separate trout stamp; check 2026 Guidebook for waters allowing two poles",
+              "Utah DWR Guidebook"
+            ],
+            [
+              "Flaming Gorge Reservoir (UT/WY)",
+              "Add the $59 Flaming Gorge Reciprocal Permit to fish both Utah and Wyoming sides",
+              "Utah DWR Fees"
+            ],
+            [
+              "Free Fishing Day 2026",
+              "Saturday, June 6, 2026—anyone (resident or visitor) fishes public waters without a licence",
+              "Utah DWR"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Utah DWR — Fees",
+              "url": "https://wildlife.utah.gov/fees"
+            },
+            {
+              "title": "Utah DWR — 2026 Free Fishing Day",
+              "url": "https://wildlife.utah.gov/news/2026/05/20/great-places-to-go-fishing-on-memorial-day-weekend-and-free-fishing-day"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which Utah fishing licence fits your trip?",
+        "intro": "Because Utah starts at 3 days ($44 non-resident) and prices youth annuals sharply lower, check the exact math before buying.",
+        "rows": [
+          {
+            "trip": "1-to-3-day adult visitor trip (Green River, Provo, Weber)",
+            "permit": "Non-Resident 3-Day ($44 + 2.2% card fee): Utah has no 1-day licence.",
+            "authority": "Utah DWR Fees",
+            "source": "https://wildlife.utah.gov/fees",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "4-to-7-day adult visitor trip",
+            "permit": "Non-Resident 7-Day ($91): vs two 3-day passes ($88 for 6 days). If fishing 8+ days or returning within 365 days, buy Annual ($120).",
+            "authority": "Utah DWR Fees",
+            "source": "https://wildlife.utah.gov/fees",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Visiting youth age 12–13 or 14–17 (even for 1–3 days)",
+            "permit": "Always buy the 365-day Youth Annual ($18 for ages 12–13; $44 for ages 14–17) instead of a $44 3-day or $91 7-day licence.",
+            "authority": "Utah DWR Fees",
+            "source": "https://wildlife.utah.gov/fees",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Fishing both Utah and Wyoming sides of Flaming Gorge",
+            "permit": "Hold your Utah licence plus the $59 Flaming Gorge Reciprocal Permit.",
+            "authority": "Utah DWR Fees",
+            "source": "https://wildlife.utah.gov/fees",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Utah Free Fishing Day (June 6, 2026)",
+            "permit": "Free for both Utah residents and out-of-state visitors on all public Utah waterbodies; bag/size limits still apply.",
+            "authority": "Utah DWR News",
+            "source": "https://wildlife.utah.gov/news/2026/05/20/great-places-to-go-fishing-on-memorial-day-weekend-and-free-fishing-day",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Do not search for a 1-day Utah licence—3-day ($19 res / $44 non-res) is the shortest option Utah DWR sells.",
+          "For visiting teens ages 12–17, buy the 365-day Youth Annual ($18 for 12–13; $44 for 14–17)—it beats or matches a 3-day pass.",
+          "Account for Utah DWR’s 2.2% card transaction fee when budgeting online or agent purchases.",
+          "If fishing Flaming Gorge across the Wyoming line, add the $59 Flaming Gorge Reciprocal Permit.",
+          "Check water-specific artificial-only, catch-and-release, and two-pole rules in the 2026 Utah Fishing Guidebook.",
+          "Keep a copy in the Utah Hunting & Fishing app before entering canyon rivers with no signal."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Does Utah sell a 1-day fishing license?",
+          "a": "No. The shortest fishing licence Utah DWR sells is the 3-day licence ($19 for residents, $44 for non-residents)."
+        },
+        {
+          "q": "How much is a non-resident Utah fishing license in 2026?",
+          "a": "Non-resident adult fishing costs $44 for 3 days, $91 for 7 days, or $120 for 365 days ($119/year multiyear). Non-resident youth annual licences cost $18 (ages 12–13) and $44 (ages 14–17). Card payments add 2.2%."
+        },
+        {
+          "q": "At what age do you need a fishing license in Utah?",
+          "a": "Age 12. Children under 12 fish free, though their catch counts toward the bag limit of an accompanying licensed adult unless they purchase a licence."
+        },
+        {
+          "q": "When does a Utah annual fishing license expire?",
+          "a": "365 days from the date of purchase, not December 31."
+        },
+        {
+          "q": "Do I need a trout stamp in Utah?",
+          "a": "No. Utah does not require a separate trout stamp."
+        },
+        {
+          "q": "Is Utah Free Fishing Day open to non-residents?",
+          "a": "Yes. On Utah’s Free Fishing Day (first Saturday in June—June 6, 2026), anyone—resident or visitor—can fish public waters in Utah without a licence."
+        },
+        {
+          "q": "What licence do I need to fish both Utah and Wyoming sides of Flaming Gorge?",
+          "a": "Hold a valid Utah (or Wyoming) fishing licence plus the $59 Flaming Gorge Reciprocal Permit."
+        },
+        {
+          "q": "Should a visiting teenager buy a 3-day or annual Utah fishing license?",
+          "a": "Always the 365-day Youth Annual: $18 for ages 12–13 (less than half the $44 3-day pass) and $44 for ages 14–17 (the exact same price as a 3-day pass, for a full year)."
+        }
+      ]
     },
     {
       "id": "us-vermont",
@@ -22675,16 +24453,19 @@
         "url": "https://vtfishandwildlife.com/licenses-and-lotteries/license-center/license-buying-faqs"
       },
       "buyUrl": "https://www.vtfwdsales.com/online/cid_entry.php",
-      "summary": "Anglers aged 15 or older need a fishing licence. A short-term licence covers consecutive dates, not separate days across a trip.",
+      "summary": "Anglers age 15 and older need a Vermont Fish and Wildlife Department fishing licence; annual licences run January 1 through December 31 with zero online service fee. Residents pay $28 annual, $11 for 3 consecutive days, or $8 youth (ages 15–17). Non-residents pay $54 annual, $21 1-day, $23 3-day, $31 7-day, or $15 youth (ages 15–17). Vermont residents age 66+ may obtain a permanent senior licence (updated free each January).",
       "whoNeedsOne": [
-        "Residents and visitors aged 15 or older."
+        "Residents and non-residents age 15 or older fishing Vermont public waters.",
+        "Residency requires living in Vermont for at least six months prior to purchasing a resident licence; owning Vermont land or a vacation home does not qualify."
       ],
       "exemptions": [
-        "Children under 15."
+        "Youth under age 15 (resident and non-resident) fish free without a licence.",
+        "Vermont holds two statutory Free Fishing Days each calendar year (10 V.S.A. § 4251(b)): one in winter (ice fishing season) and one in open-water summer season.",
+        "No-cost licences are available for qualifying individuals with disabilities; Vermont residents age 66+ qualify for a permanent licence (must renew free each calendar year)."
       ],
       "options": [
         {
-          "name": "Non-resident 1-day",
+          "name": "Non-resident 1-day fishing",
           "who": "non-resident",
           "duration": "1 day",
           "price": 21,
@@ -22694,7 +24475,7 @@
           "tripDays": 1
         },
         {
-          "name": "Non-resident 3-day",
+          "name": "Non-resident 3-day fishing",
           "who": "non-resident",
           "duration": "3 consecutive days",
           "price": 23,
@@ -22703,7 +24484,7 @@
           "tripDays": 3
         },
         {
-          "name": "Non-resident 7-day",
+          "name": "Non-resident 7-day fishing",
           "who": "non-resident",
           "duration": "7 consecutive days",
           "price": 31,
@@ -22712,9 +24493,9 @@
           "tripDays": 7
         },
         {
-          "name": "Non-resident annual",
+          "name": "Non-resident annual fishing",
           "who": "non-resident",
-          "duration": "Annual",
+          "duration": "Calendar year (through Dec 31)",
           "price": 54,
           "currency": "USD",
           "water": "freshwater",
@@ -22722,35 +24503,69 @@
           "tripDays": 365
         },
         {
-          "name": "Non-resident youth, ages 15–17",
+          "name": "Non-resident youth annual (ages 15–17)",
           "who": "non-resident",
-          "duration": "Annual",
+          "duration": "Calendar year (through Dec 31)",
           "price": 15,
           "currency": "USD",
-          "water": "freshwater"
+          "water": "freshwater",
+          "tripDays": 365
+        },
+        {
+          "name": "Resident 3-day fishing",
+          "who": "resident",
+          "duration": "3 consecutive days",
+          "price": 11,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 3
+        },
+        {
+          "name": "Resident annual fishing",
+          "who": "resident",
+          "duration": "Calendar year (through Dec 31)",
+          "price": 28,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 365
+        },
+        {
+          "name": "Resident youth annual (ages 15–17)",
+          "who": "resident",
+          "duration": "Calendar year (through Dec 31)",
+          "price": 8,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 365
         }
       ],
       "extras": [],
-      "saltwater": null,
+      "saltwater": "Landlocked freshwater state, including Lake Champlain (shared with New York and Quebec) and the Connecticut River (border with New Hampshire).",
       "guidedTrips": null,
       "keyRules": [
-        "All short-term licence dates are inclusive and consecutive.",
-        "A parent or guardian must sign for a licence buyer aged 15 or younger."
+        "Vermont charges $0 service fee for purchasing a fishing licence online at vtfishandwildlife.com.",
+        "All term licences (1-day, 3-day, 7-day) cover inclusive, consecutive dates only.",
+        "Annual licences run on the calendar year and expire December 31; permanent senior (66+) holders must renew free each January 1.",
+        "No separate trout stamp is required in Vermont; owning property in Vermont does not establish residency (6-month residence required)."
       ],
-      "howToBuy": "Buy online, at participating licence agents, or at department district offices.",
+      "howToBuy": "Buy online with zero service fee at vtfwdsales.com/online/cid_entry.php, at participating Vermont licence agents, or at Vermont Fish & Wildlife district offices.",
       "sources": [
         {
-          "title": "Fishing licence options",
+          "title": "Vermont Fish & Wildlife — Fish VT License Types and Fees",
           "url": "https://www.vtfishandwildlife.com/fishvt"
         },
         {
-          "title": "Licence purchase questions",
-          "url": "https://vtfishandwildlife.com/licenses-and-lotteries/license-center/license-buying-faqs"
+          "title": "Vermont Fish & Wildlife — License Buying FAQs",
+          "url": "https://www.vtfishandwildlife.com/licenses-and-lotteries/license-center/license-buying-faqs"
+        },
+        {
+          "title": "Vermont Statutes — 10 V.S.A. § 4251 (Free Fishing Days)",
+          "url": "https://legislature.vermont.gov/statutes/section/10/105/04251"
         }
       ],
-      "checked": "2026-11-26",
+      "checked": "2026-12-06",
       "checkOfficial": "Confirm whether a guided trip covers the client's licence.",
-      "contentModified": "2026-11-15",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "Two free fishing days each calendar year: one in the open water season and one in the ice fishing season (10 V.S.A. 4251(b))",
@@ -22760,7 +24575,195 @@
         "notes": "",
         "source": "https://legislature.vermont.gov/statutes/section/10/105/04251",
         "checked": "2026-11-22"
-      }
+      },
+      "title": "Vermont Fishing License Cost: 2026 VTFW Fees & Rules",
+      "description": "2026 Vermont fishing license fees (VT Fish & Wildlife): resident $28 ($11 3-day, $8 youth 15-17), non-resident $54 ($21 1-day, $23 3-day, $31 7-day, $15 youth). Zero online fee.",
+      "feeTables": [
+        {
+          "title": "2026 Vermont fishing license fees (VT Fish & Wildlife)",
+          "intro": "Official Vermont Fish and Wildlife Department fees verified live. There is no online service fee, and no separate trout stamp is required.",
+          "columns": [
+            "Licence type",
+            "Vermont Resident",
+            "Non-Resident",
+            "Validity & notes"
+          ],
+          "rows": [
+            [
+              "Annual Fishing (age 18+)",
+              "$28.00",
+              "$54.00",
+              "Calendar year (expires Dec 31)"
+            ],
+            [
+              "Youth Fishing Annual (ages 15–17)",
+              "$8.00",
+              "$15.00",
+              "Calendar year; under age 15 free"
+            ],
+            [
+              "1-Day Fishing",
+              "N/A",
+              "$21.00",
+              "1 calendar day (non-residents only)"
+            ],
+            [
+              "3-Day Fishing",
+              "$11.00",
+              "$23.00",
+              "3 inclusive consecutive days"
+            ],
+            [
+              "7-Day Fishing",
+              "N/A",
+              "$31.00",
+              "7 inclusive consecutive days"
+            ],
+            [
+              "Youth Under Age 15",
+              "Free",
+              "Free",
+              "No fishing licence required"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Vermont Fish & Wildlife — Fish VT License Types and Fees",
+              "url": "https://www.vtfishandwildlife.com/fishvt"
+            },
+            {
+              "title": "Vermont Fish & Wildlife — License Buying FAQs",
+              "url": "https://www.vtfishandwildlife.com/licenses-and-lotteries/license-center/license-buying-faqs"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Vermont residency, senior, and free fishing day rules",
+          "intro": "Check residency proof, border-water rules, and free fishing day statutes before buying.",
+          "columns": [
+            "Rule",
+            "Official Vermont provision",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Online service fee",
+              "$0 online fee (district office reprints may charge up to $1.50)",
+              "VTFW Buying FAQs"
+            ],
+            [
+              "Residency rule",
+              "Must reside in Vermont at least 6 months prior to purchase; owning land/house does not qualify",
+              "VTFW Buying FAQs"
+            ],
+            [
+              "Permanent Senior (66+)",
+              "VT residents 66+ eligible for permanent licence; must update free each year starting Jan 1",
+              "VTFW"
+            ],
+            [
+              "Free Fishing Days",
+              "Two statutory days per calendar year: one winter ice-fishing day and one open-water summer day",
+              "10 V.S.A. § 4251(b)"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Vermont Fish & Wildlife — License Buying FAQs",
+              "url": "https://www.vtfishandwildlife.com/licenses-and-lotteries/license-center/license-buying-faqs"
+            },
+            {
+              "title": "Vermont Statutes — 10 V.S.A. § 4251",
+              "url": "https://legislature.vermont.gov/statutes/section/10/105/04251"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which Vermont fishing licence fits your trip?",
+        "intro": "Notice how close Vermont’s 1-day ($21) and 3-day ($23) non-resident prices are—just $2 apart.",
+        "rows": [
+          {
+            "trip": "1-day non-resident trout or Champlain trip",
+            "permit": "Non-Resident 1-Day ($21)—or spend just $2 more for the 3-Day ($23) if weather might shift your fishing day.",
+            "authority": "VTFW License Fees",
+            "source": "https://www.vtfishandwildlife.com/fishvt",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "2-to-3-day non-resident weekend trip",
+            "permit": "Non-Resident 3-Day ($23): saves $19 over two 1-day passes ($42).",
+            "authority": "VTFW License Fees",
+            "source": "https://www.vtfishandwildlife.com/fishvt",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "4-to-7-day non-resident Lake Champlain or Batten Kill week",
+            "permit": "Non-Resident 7-Day ($31): beats two 3-day passes ($46) and saves $23 vs annual.",
+            "authority": "VTFW License Fees",
+            "source": "https://www.vtfishandwildlife.com/fishvt",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Two or more visitor trips in one calendar year",
+            "permit": "Non-Resident Annual ($54): beats two 7-day passes ($62) and covers open water + ice fishing through Dec 31.",
+            "authority": "VTFW License Fees",
+            "source": "https://www.vtfishandwildlife.com/fishvt",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Visiting teen age 15 to 17 (even for 1 day)",
+            "permit": "Non-Resident Youth Annual ($15): $6 cheaper than a single 1-day adult licence ($21) and valid all year.",
+            "authority": "VTFW License Fees",
+            "source": "https://www.vtfishandwildlife.com/fishvt",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "If visiting for 1 day with flexible weather plans, consider the $23 3-Day pass—only $2 more than the $21 1-Day pass.",
+          "For visiting teens ages 15–17, buy the $15 Youth Annual—it is cheaper than a single 1-day adult licence.",
+          "Buy online at vtfwdsales.com to pay $0 online service fee.",
+          "Remember that owning a second home or land in Vermont does not qualify you for resident rates (6-month residence required).",
+          "Check Lake Champlain (NY/VT) and Connecticut River (NH/VT) border-water regulations before crossing state lines.",
+          "Confirm seasonal trout stream closures (many Vermont trout streams close after October 31)."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Vermont fishing license in 2026?",
+          "a": "Vermont residents pay $28 annual, $11 for 3 days, or $8 youth (ages 15–17). Non-residents pay $54 annual, $21 1-day, $23 3-day, $31 7-day, or $15 youth (ages 15–17). Online purchases have $0 service fee."
+        },
+        {
+          "q": "At what age do you need a fishing license in Vermont?",
+          "a": "Age 15. Both resident and non-resident children under age 15 fish free."
+        },
+        {
+          "q": "Does Vermont charge an online convenience fee for fishing licenses?",
+          "a": "No. Vermont Fish and Wildlife states there is no service fee for purchasing a fishing licence online."
+        },
+        {
+          "q": "Do I need a trout stamp in Vermont?",
+          "a": "No. Vermont does not require a separate trout stamp."
+        },
+        {
+          "q": "Does owning a vacation home in Vermont qualify me for a resident fishing license?",
+          "a": "No. Vermont Fish and Wildlife requires living in Vermont for at least six months prior to purchase; owning land or a house in Vermont does not qualify."
+        },
+        {
+          "q": "When do Vermont annual fishing licenses expire?",
+          "a": "Annual Vermont fishing licences run on the calendar year and expire December 31."
+        },
+        {
+          "q": "Should a visiting teen age 15–17 buy a 1-day or annual Vermont fishing license?",
+          "a": "Always buy the $15 Non-Resident Youth Annual—it costs $6 less than a $21 1-day licence and covers the entire calendar year."
+        },
+        {
+          "q": "Does Vermont have Free Fishing Days?",
+          "a": "Yes. Under 10 V.S.A. § 4251(b), Vermont holds two free fishing days each calendar year: one during winter ice-fishing season and one during open-water summer season."
+        }
+      ]
     },
     {
       "id": "us-virginia",
@@ -24392,91 +26395,307 @@
         "url": "https://www.fisheries.noaa.gov/permit/atlantic-highly-migratory-species-angling-permit-open-access"
       },
       "buyUrl": "https://hmspermits.noaa.gov/",
-      "summary": "Atlantic HMS trips require the appropriate vessel permit for tunas, billfish, swordfish, and sharks. National parks apply park-specific rules; Yellowstone needs its own permit instead of a state fishing licence.",
+      "summary": "There is no single nationwide US federal fishing licence. Recreational anglers need federal permits in two main situations: (1) a NOAA Fisheries Atlantic Highly Migratory Species (HMS) Angling vessel permit ($24 per calendar year via hmspermits.noaa.gov, plus a free Shark Endorsement quiz to fish for sharks) to fish for Atlantic tunas, billfish, swordfish, or sharks from a private boat; and (2) park-specific permits in certain National Parks such as Yellowstone ($40 3-day, $55 7-day, $75 season for ages 16+ through Dec 31, 2026), while most other National Parks adopt the surrounding state licence under 36 CFR § 2.3.",
       "whoNeedsOne": [
-        "Vessels that fish for covered Atlantic HMS species.",
-        "Yellowstone anglers aged 16 or older."
+        "Private recreational vessel owners fishing for, retaining, or possessing Atlantic Highly Migratory Species (tunas, billfish, swordfish, or sharks) in federal or most state Atlantic/Gulf/Caribbean waters need a NOAA HMS Angling vessel permit ($24).",
+        "Anglers age 16 and older fishing in Yellowstone National Park need a Yellowstone NP fishing permit (state licences from WY, MT, or ID are not valid inside the park).",
+        "Anglers fishing most other National Parks, National Seashores, or National Wildlife Refuges need the applicable state fishing licence plus compliance with 36 CFR § 2.3 and the park Superintendent’s Compendium."
       ],
       "exemptions": [
-        "Yellowstone children aged 15 or younger may fish under a permitted adult's direct supervision or obtain a free signed child permit."
+        "Passengers aboard a vessel holding a valid NOAA HMS Charter/Headboat permit do not need their own HMS vessel permit (though state saltwater licences may still apply unless covered by the charter).",
+        "Youth age 15 and under in Yellowstone National Park may fish free under direct supervision of a permitted adult, or obtain a free adult-signed youth permit to fish unsupervised.",
+        "Most National Parks do not charge a separate federal fishing fee beyond the surrounding state fishing licence and standard park entrance fee."
       ],
       "options": [
         {
-          "name": "Atlantic HMS Angling vessel permit",
+          "name": "NOAA Atlantic HMS Angling vessel permit",
           "who": "any",
-          "duration": "Annual renewal",
+          "duration": "Calendar year (through Dec 31)",
           "price": 24,
           "currency": "USD",
-          "water": "saltwater"
+          "water": "saltwater",
+          "tripDays": 365
         },
         {
-          "name": "Yellowstone 3-day permit",
+          "name": "Yellowstone National Park 3-day permit (age 16+)",
           "who": "any",
-          "duration": "3 days",
+          "duration": "3 consecutive days",
           "price": 40,
           "currency": "USD",
-          "water": "freshwater"
+          "water": "freshwater",
+          "tripDays": 3
         },
         {
-          "name": "Yellowstone 7-day permit",
+          "name": "Yellowstone National Park 7-day permit (age 16+)",
           "who": "any",
-          "duration": "7 days",
+          "duration": "7 consecutive days",
           "price": 55,
           "currency": "USD",
-          "water": "freshwater"
+          "water": "freshwater",
+          "tripDays": 7
         },
         {
-          "name": "Yellowstone season permit",
+          "name": "Yellowstone National Park season permit (age 16+)",
           "who": "any",
           "duration": "Through December 31, 2026",
           "price": 75,
           "currency": "USD",
-          "water": "freshwater"
+          "water": "freshwater",
+          "tripDays": 365
         }
       ],
       "extras": [
         {
-          "name": "HMS shark endorsement",
-          "when": "Required to fish for sharks under an HMS Angling or Charter/Headboat permit; training and a quiz apply.",
-          "price": null,
+          "name": "NOAA HMS Shark Endorsement",
+          "when": "Mandatory add-on to fish for, retain, or possess sharks under an HMS Angling or Charter/Headboat permit; requires watching a short video and passing an identification quiz.",
+          "price": 0,
           "currency": "USD"
         }
       ],
-      "saltwater": "Atlantic HMS permits concern the Atlantic, Gulf, and Caribbean management area. Check other federal fisheries and state landing requirements separately.",
-      "guidedTrips": "For-hire HMS trips use the vessel's HMS Charter/Headboat permit. Check each state's client licence rules and each park's permit rules.",
+      "saltwater": "NOAA HMS Angling permits are issued to the vessel (not the individual) for Atlantic, Gulf, and Caribbean tunas, billfish, swordfish, and sharks. Federal waters generally begin 3 nautical miles offshore (9 nm off Texas and Gulf Florida).",
+      "guidedTrips": "For-hire vessels targeting Atlantic HMS must hold an HMS Charter/Headboat permit instead of an Angling permit. Guided fishing in National Parks requires an NPS-authorized guide/commercial use authorization.",
       "keyRules": [
-        "HMS permits attach to the vessel and require annual renewal.",
-        "HMS Angling vessels cannot sell their catch.",
-        "Yellowstone prohibits felt-soled fishing footwear.",
-        "Yellowstone requires barbless hooks and lead-free artificial lures or flies.",
-        "Park closures and special rules can override otherwise applicable state rules."
+        "NOAA HMS permits expire December 31 each year; 2027 HMS permits open for purchase December 11, 2026 via hmspermits.noaa.gov (online application required since 2025).",
+        "HMS Angling permits cover the vessel and everyone aboard for HMS species only—you still need a state saltwater licence when fishing in state waters or landing non-HMS fish.",
+        "Under 36 CFR § 2.3, National Parks adopt non-conflicting state fishing laws, but park-specific rules in 36 CFR § 7, § 13 (Alaska), and each Superintendent’s Compendium supersede state rules.",
+        "Yellowstone National Park bans leaded terminal tackle, bans felt-soled footwear, requires barbless hooks, mandates release of all native fish (cutthroat trout, Arctic grayling, mountain whitefish), and requires AIS watercraft inspection."
       ],
-      "howToBuy": "Buy HMS permits through NOAA's permit portal. Buy Yellowstone permits through Recreation.gov or local permit sellers.",
+      "howToBuy": "Buy NOAA Atlantic HMS permits online at hmspermits.noaa.gov (call 888-872-8862 only if transferring permit history from a previous vessel owner). Buy Yellowstone National Park fishing permits online at Recreation.gov or locally in the park.",
       "sources": [
         {
-          "title": "HMS Angling permit",
+          "title": "NOAA Fisheries — Atlantic HMS Angling Permit (Open Access)",
           "url": "https://www.fisheries.noaa.gov/permit/atlantic-highly-migratory-species-angling-permit-open-access"
         },
         {
-          "title": "HMS vessel permits",
-          "url": "https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/atlantic-highly-migratory-species-permits"
+          "title": "NOAA Fisheries — HMS Permit Shop",
+          "url": "https://hmspermits.noaa.gov/"
         },
         {
-          "title": "Yellowstone fishing",
+          "title": "National Park Service — How Fishing Regulations Work (36 CFR 2.3)",
+          "url": "https://home.nps.gov/subjects/fishing/how-regulations-work.htm"
+        },
+        {
+          "title": "National Park Service — Yellowstone Fishing Permits & Rules",
           "url": "https://www.nps.gov/yell/planyourvisit/fishing.htm"
         },
         {
-          "title": "2026 Yellowstone regulations",
+          "title": "NPS — 2026 Yellowstone Fishing Regulations PDF",
           "url": "https://www.nps.gov/yell/planyourvisit/upload/2026-Fishing-Regulations-digital.pdf"
-        },
-        {
-          "title": "How park rules work",
-          "url": "https://home.nps.gov/subjects/fishing/how-regulations-work.htm"
         }
       ],
-      "checked": "2026-11-23",
+      "checked": "2026-12-06",
       "checkOfficial": "Confirm current HMS reporting, species closures, shark endorsement fees, and the specific park's permit rules.",
-      "contentModified": "2026-11-15"
+      "contentModified": "2026-12-06",
+      "title": "US Federal Fishing Permits: NOAA HMS & National Parks",
+      "description": "Official 2026 US federal fishing permits: NOAA Atlantic HMS Angling vessel permit ($24 + free Shark Endorsement), National Park rules (36 CFR 2.3), and Yellowstone permits ($40/$55/$75).",
+      "feeTables": [
+        {
+          "title": "2026 US federal fishing permits and fees (NOAA & NPS)",
+          "intro": "Official NOAA Fisheries and National Park Service permit fees verified live. Federal permits supplement—rather than replace—state licences outside exclusive-permit parks like Yellowstone.",
+          "columns": [
+            "Federal permit or rule",
+            "Issuing agency",
+            "2026 fee",
+            "Validity & scope"
+          ],
+          "rows": [
+            [
+              "Atlantic HMS Angling Permit (vessel)",
+              "NOAA Fisheries",
+              "$24.00",
+              "Calendar year (expires Dec 31; 2027 opens Dec 11, 2026)"
+            ],
+            [
+              "HMS Shark Endorsement",
+              "NOAA Fisheries",
+              "Free ($0)",
+              "Mandatory video + shark ID quiz on HMS permit"
+            ],
+            [
+              "Yellowstone NP 3-Day Permit (16+)",
+              "National Park Service",
+              "$40.00",
+              "3 consecutive days; state licences not valid in park"
+            ],
+            [
+              "Yellowstone NP 7-Day Permit (16+)",
+              "National Park Service",
+              "$55.00",
+              "7 consecutive days; buy via Recreation.gov"
+            ],
+            [
+              "Yellowstone NP Season Permit (16+)",
+              "National Park Service",
+              "$75.00",
+              "Valid through Dec 31, 2026; Memorial Day Sat–Oct 31 standard season"
+            ],
+            [
+              "Yellowstone Youth (age 15 & under)",
+              "National Park Service",
+              "Free",
+              "No permit w/ permitted adult, or free adult-signed permit alone"
+            ],
+            [
+              "Most other National Parks & Seashores",
+              "NPS (36 CFR § 2.3)",
+              "State licence fee",
+              "State fishing licence + park compendium/special rules apply"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "NOAA Fisheries — Atlantic HMS Angling Permit",
+              "url": "https://www.fisheries.noaa.gov/permit/atlantic-highly-migratory-species-angling-permit-open-access"
+            },
+            {
+              "title": "NPS — Yellowstone Fishing Permits & Rules",
+              "url": "https://www.nps.gov/yell/planyourvisit/fishing.htm"
+            },
+            {
+              "title": "NPS — How Fishing Regulations Work",
+              "url": "https://home.nps.gov/subjects/fishing/how-regulations-work.htm"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Federal vs state waters & Yellowstone special rules",
+          "intro": "Knowing where federal rules layer on top of state rules avoids the most common offshore and National Park violations.",
+          "columns": [
+            "Jurisdiction or rule",
+            "Where it applies",
+            "Key requirement",
+            "Authority"
+          ],
+          "rows": [
+            [
+              "Atlantic HMS species",
+              "Tunas, billfish, swordfish, sharks (Atlantic/Gulf/Caribbean)",
+              "Vessel HMS Angling permit ($24) + mandatory catch reporting for bluefin/billfish/swordfish",
+              "NOAA Fisheries"
+            ],
+            [
+              "Non-HMS federal ocean fish",
+              "3–200 nm (9–200 nm TX & Gulf FL)",
+              "No general federal angler licence; state landing/saltwater licence usually required",
+              "NOAA / State Agencies"
+            ],
+            [
+              "National Park general rule",
+              "All NPS units nationwide",
+              "36 CFR § 2.3 adopts non-conflicting state rules; check 36 CFR § 7/§ 13 & Compendium",
+              "National Park Service"
+            ],
+            [
+              "Yellowstone tackle & AIS",
+              "All Yellowstone NP waters",
+              "Lead-free artificial lures/flies only, barbless hooks, no felt soles, mandatory AIS boat inspection",
+              "NPS Yellowstone"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "NOAA Fisheries — Atlantic HMS Permits",
+              "url": "https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/atlantic-highly-migratory-species-permits"
+            },
+            {
+              "title": "NPS — 2026 Yellowstone Fishing Regulations",
+              "url": "https://www.nps.gov/yell/planyourvisit/upload/2026-Fishing-Regulations-digital.pdf"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which federal fishing permit fits your trip?",
+        "intro": "Match your offshore vessel or National Park destination to the exact federal permit required before departure.",
+        "rows": [
+          {
+            "trip": "Private boat offshore for tuna, marlin, sailfish, or swordfish",
+            "permit": "NOAA Atlantic HMS Angling vessel permit ($24 at hmspermits.noaa.gov) + your state saltwater licence.",
+            "authority": "NOAA Fisheries HMS",
+            "source": "https://www.fisheries.noaa.gov/permit/atlantic-highly-migratory-species-angling-permit-open-access",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Private boat shark fishing in Atlantic/Gulf federal waters",
+            "permit": "NOAA HMS Angling permit ($24) + free Shark Endorsement (complete online video & quiz before fishing).",
+            "authority": "NOAA Fisheries HMS",
+            "source": "https://www.fisheries.noaa.gov/permit/atlantic-highly-migratory-species-angling-permit-open-access",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Yellowstone National Park 1-to-3-day trip (age 16+)",
+            "permit": "Yellowstone 3-Day permit ($40 via Recreation.gov); state licences from WY, MT, or ID do not work inside Yellowstone.",
+            "authority": "NPS Yellowstone",
+            "source": "https://www.nps.gov/yell/planyourvisit/fishing.htm",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Yellowstone National Park 4-to-7-day or multi-visit trip",
+            "permit": "7-Day permit ($55) beats two 3-day permits ($80); Season permit ($75) beats two 7-day permits ($110).",
+            "authority": "NPS Yellowstone",
+            "source": "https://www.nps.gov/yell/planyourvisit/fishing.htm",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Cape Hatteras, Biscayne, Everglades, or Great Smoky Mountains NP",
+            "permit": "Surrounding state fishing licence (NC, FL, or TN/NC) + review the park Superintendent’s Compendium for special closed zones or bait bans.",
+            "authority": "NPS How Regulations Work",
+            "source": "https://home.nps.gov/subjects/fishing/how-regulations-work.htm",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Renewing an HMS permit in December for next season",
+            "permit": "Wait until December 11, 2026 to buy a 2027 HMS permit—permits purchased before December 11 expire December 31, 2026.",
+            "authority": "NOAA HMS Permit Shop",
+            "source": "https://hmspermits.noaa.gov/",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "If taking a private boat for Atlantic tunas, billfish, swordfish, or sharks, buy the $24 vessel HMS Angling permit at hmspermits.noaa.gov.",
+          "Complete the free NOAA Shark Endorsement video and quiz if there is any chance you will target or keep sharks.",
+          "Print and keep a hardcopy of the HMS permit aboard the vessel as required by NOAA.",
+          "For Yellowstone National Park, download or print your Recreation.gov permit before entering (cell signal is limited).",
+          "Pack lead-free tackle, pinch barbs, leave felt-soled boots at home, and schedule an AIS boat inspection for Yellowstone.",
+          "For any other National Park, buy the state fishing licence first and read the park Superintendent’s Compendium."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Is there a single US federal fishing license that works in all states?",
+          "a": "No. Recreational fishing in the United States is licensed state by state. Federal permits apply only to specific jurisdictions—most notably NOAA Atlantic Highly Migratory Species (HMS) vessel permits offshore and park-specific permits like Yellowstone National Park."
+        },
+        {
+          "q": "How much is a NOAA HMS Angling Permit in 2026?",
+          "a": "The NOAA Fisheries Atlantic HMS Angling Permit costs $24 per vessel per calendar year. It expires December 31; 2027 permits go on sale December 11, 2026 at hmspermits.noaa.gov."
+        },
+        {
+          "q": "Does a NOAA HMS permit cover every angler on the boat?",
+          "a": "Yes for HMS species (tunas, billfish, swordfish, and sharks with the free Shark Endorsement), because the HMS permit is issued to the vessel. Anglers still need state saltwater licences when required by the state where they fish or land fish."
+        },
+        {
+          "q": "Do I need a state fishing license inside a National Park?",
+          "a": "In most National Parks, yes—under 36 CFR § 2.3, the NPS adopts state fishing licence requirements alongside park-specific rules. Yellowstone National Park is a major exception: state licences are not valid there, and anglers age 16+ must buy a Yellowstone permit ($40 3-day, $55 7-day, $75 season)."
+        },
+        {
+          "q": "How do I get the NOAA HMS Shark Endorsement?",
+          "a": "It is free when applying for or renewing your HMS Angling or Charter/Headboat permit online at hmspermits.noaa.gov, after watching a short educational video and passing a shark identification quiz."
+        },
+        {
+          "q": "Do children need a Yellowstone National Park fishing permit?",
+          "a": "No. Anglers age 15 and under may fish free under direct supervision of a permitted adult, or obtain a free adult-signed youth permit to fish without direct supervision."
+        },
+        {
+          "q": "What gear is banned in Yellowstone National Park?",
+          "a": "Yellowstone prohibits leaded terminal tackle (split-shot, lead jigs), felt-soled wading footwear, organic/inorganic baits, scented attractants, and barbed hooks. Only lead-free artificial lures or barbless flies are allowed."
+        },
+        {
+          "q": "Can I buy a NOAA HMS permit for a boat I just bought used?",
+          "a": "Yes, but NOAA notes that if the vessel was previously permitted under another owner, you must call the HMS Permits Customer Service Center at (888) 872-8862 so permit history is maintained."
+        }
+      ]
     },
     {
       "id": "ao",
