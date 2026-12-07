@@ -247,6 +247,16 @@
       "title": "U.S. Fish and Wildlife Service: arapaima",
       "url": "https://www.fws.gov/species/arapaima-arapaima-gigas",
       "checked": "2026-12-06"
+    },
+    "noaa-bluefish": {
+      "title": "NOAA Fisheries: bluefish",
+      "url": "https://www.fisheries.noaa.gov/species/bluefish",
+      "checked": "2026-12-06"
+    },
+    "asmfc-tautog": {
+      "title": "Atlantic States Marine Fisheries Commission: tautog",
+      "url": "https://asmfc.org/species/tautog/",
+      "checked": "2026-12-06"
     }
   },
   "regions": [
@@ -517,6 +527,17 @@
       "intro": "Rockfish means striped bass on the Chesapeake. A citation is an award for a qualifying catch, rather than just a big-fish compliment.",
       "terms": [
         {
+          "term": "Chopper",
+          "meaning": "Another name for bluefish.",
+          "species": [
+            "Bluefish"
+          ],
+          "sources": [
+            "noaa-bluefish"
+          ],
+          "example": "A chopper just tore through that bait."
+        },
+        {
           "term": "Citation",
           "meaning": "A Virginia Saltwater Fishing Tournament award for a fish that meets the species’ weight or release requirements.",
           "species": [],
@@ -527,10 +548,9 @@
         },
         {
           "term": "Puppy drum",
-          "meaning": "A juvenile drum; the name can mean a young red drum or black drum.",
+          "meaning": "A name for red drum on the North Carolina coast.",
           "species": [
-            "Red drum",
-            "Black drum"
+            "Red drum"
           ],
           "sources": [
             "nc-dmf-red-drum"
@@ -547,6 +567,17 @@
             "md-dnr-striped-bass"
           ],
           "example": "We’re after rockfish on the Chesapeake."
+        },
+        {
+          "term": "Spottail bass",
+          "meaning": "A Carolina name for red drum, also called redfish or channel bass.",
+          "species": [
+            "Red drum"
+          ],
+          "sources": [
+            "nc-dmf-red-drum"
+          ],
+          "example": "Look for spottail bass along that grass edge."
         }
       ],
       "continent": "North America"
@@ -596,7 +627,7 @@
             "Tautog"
           ],
           "sources": [
-            "njdep-tautog",
+            "asmfc-tautog",
             "fishbase-tautog"
           ],
           "example": "We’re after tog around the rocks."
