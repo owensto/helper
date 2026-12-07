@@ -48579,9 +48579,14 @@
         "United States"
       ],
       "localNames": [],
-      "waterTypes": [],
+      "waterTypes": [
+        "Saltwater"
+      ],
       "sourceUrls": [
-        "https://www.fisheries.noaa.gov/species/western-atlantic-bluefin-tuna"
+        "https://www.fisheries.noaa.gov/species/western-atlantic-bluefin-tuna",
+        "https://www.fisheries.noaa.gov/species/pacific-bluefin-tuna",
+        "https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag",
+        "https://hmspermits.noaa.gov/"
       ],
       "seasons": [],
       "seasonStatus": "unverified",
@@ -48589,13 +48594,187 @@
       "methodStatus": "unverified",
       "regulationNotes": [
         {
-          "region": "Global",
-          "agency": "FAOLEX",
-          "url": "https://www.fao.org/faolex/en/",
-          "note": "Identify the exact species before checking local rules."
+          "region": "United States (Atlantic & Gulf)",
+          "agency": "NOAA Fisheries",
+          "url": "https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag",
+          "note": "Requires a federal Atlantic HMS Angling or Charterboat/Headboat vessel permit; retention limits and trophy-area closures change in-season."
         }
       ],
-      "referenceRole": "Broad name; species identification required"
+      "referenceRole": "Broad name; species identification required",
+      "searchAnswer": {
+        "title": "Bluefin Tuna: Atlantic vs Pacific ID & HMS Rules | Castward",
+        "description": "Compare Atlantic (Thunnus thynnus), Pacific (T. orientalis), and Southern bluefin tuna: pectoral fin ID, curved fork length size classes, and NOAA HMS permit rules.",
+        "question": "How do you identify bluefin tuna and which US permits apply?",
+        "answer": "Bluefin tuna covers three separate species: Atlantic (Thunnus thynnus), Pacific (T. orientalis), and Southern (T. maccoyii). Per NOAA Fisheries, bluefin are separated from yellowfin and bigeye tuna by short pectoral fins that do not reach the front of the second dorsal fin. In US Atlantic and Gulf waters, vessels targeting bluefin need a federal HMS Angling or Charter permit ($24) and must check live in-season curved-fork-length retention limits.",
+        "updated": "2026-12-06",
+        "facts": [
+          [
+            "Three bluefin species",
+            "Atlantic bluefin (Thunnus thynnus), Pacific bluefin (Thunnus orientalis), and Southern bluefin (Thunnus maccoyii)"
+          ],
+          [
+            "Diagnostic pectoral fin",
+            "Short pectoral fins whose tips do not reach the front of the second dorsal fin, separating bluefin from yellowfin and bigeye tuna (NOAA Fisheries)"
+          ],
+          [
+            "Atlantic bluefin max size",
+            "Largest tuna species: reaches up to 13 feet and 2,000 pounds; lifespan 20+ years; spawns mid-April to June (NOAA Fisheries)"
+          ],
+          [
+            "Pacific bluefin max size",
+            "Maximum reported 3 m (9.8 feet) and 450 kg (990 pounds); matures around age 5; lifespan ~15 years (NOAA Fisheries)"
+          ],
+          [
+            "US Atlantic size classes",
+            "Measured in curved fork length (CFL): School (27 to <47 in), Large School/Small Medium (47 to <73 in), Trophy (73+ in) (NOAA Fisheries)"
+          ],
+          [
+            "Federal permit & shark rule",
+            "US Atlantic vessels need an HMS Angling ($24) or Charter/Headboat permit; bluefin cannot be retained if a hammerhead shark is on board or offloaded (NOAA Fisheries)"
+          ]
+        ],
+        "factSources": [
+          "https://www.fisheries.noaa.gov/species/western-atlantic-bluefin-tuna",
+          "https://www.fisheries.noaa.gov/species/pacific-bluefin-tuna",
+          "https://www.fisheries.noaa.gov/species/western-atlantic-bluefin-tuna",
+          "https://www.fisheries.noaa.gov/species/pacific-bluefin-tuna",
+          "https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag",
+          "https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag"
+        ],
+        "tables": [
+          {
+            "question": "Atlantic vs Pacific vs Southern bluefin tuna comparison",
+            "columns": [
+              "Species",
+              "Scientific name",
+              "Primary ocean range",
+              "Reported max size",
+              "Key NOAA / FishBase note"
+            ],
+            "rows": [
+              [
+                "Atlantic bluefin tuna",
+                "Thunnus thynnus",
+                "North Atlantic, Mediterranean, Gulf",
+                "Up to 13 ft and 2,000 lb (NOAA)",
+                "Colorless vertical lines alternating with colorless spots on lower sides; short pectorals"
+              ],
+              [
+                "Pacific bluefin tuna",
+                "Thunnus orientalis",
+                "North Pacific (California, Mexico, Japan)",
+                "Up to 9.8 ft (3 m) and 990 lb (450 kg) (NOAA)",
+                "Pectoral fin tips do not reach front of second dorsal fin; relatively small eyes"
+              ],
+              [
+                "Southern bluefin tuna",
+                "Thunnus maccoyii",
+                "Southern Hemisphere oceans (Australia, NZ)",
+                "Large pelagic tuna (FishBase #145)",
+                "Spawns south of Java; regulated by Australian and NZ marine fisheries agencies"
+              ]
+            ],
+            "source": [
+              "NOAA Fisheries — Western Atlantic & Pacific Bluefin Tuna Profiles",
+              "https://www.fisheries.noaa.gov/species/western-atlantic-bluefin-tuna"
+            ]
+          },
+          {
+            "question": "US Atlantic recreational bluefin tuna size classes & federal rules (NOAA HMS)",
+            "columns": [
+              "Size class / Rule",
+              "Measurement (Curved Fork Length)",
+              "Key federal requirement"
+            ],
+            "rows": [
+              [
+                "School bluefin",
+                "27 to <47 inches CFL",
+                "Retention limits are per vessel per day/trip (no multi-day stacking); varies by permit and in-season notice"
+              ],
+              [
+                "Large School / Small Medium",
+                "47 to <73 inches CFL",
+                "Per-vessel daily/trip limit; check live NOAA HMS status page before leaving the dock"
+              ],
+              [
+                "Trophy bluefin",
+                "73 inches CFL or greater",
+                "Regional trophy quotas (Gulf of Maine, Southern New England, South, Gulf) close in-season once met"
+              ],
+              [
+                "Vessel permit",
+                "Applies to all US Atlantic HMS trips",
+                "HMS Angling ($24/yr) or HMS Charterboat/Headboat permit via hmspermits.noaa.gov"
+              ],
+              [
+                "Hammerhead restriction",
+                "All recreational permit types",
+                "Bluefin tuna cannot be retained if a hammerhead shark is already on board or has been offloaded (NOAA)"
+              ]
+            ],
+            "source": [
+              "NOAA Fisheries — Recreational Atlantic Bluefin Tuna Statuses and Bag Limits",
+              "https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag"
+            ]
+          }
+        ],
+        "sections": [
+          {
+            "question": "Why checking in-season closures matters before every bluefin trip",
+            "answer": "NOAA Fisheries manages US Atlantic recreational bluefin tuna under strict subquotas aligned with ICCAT limits, and trophy subquotas frequently close mid-year once regional landings reach their metric-ton caps (for example, in 2026 the South trophy area closed January 13, Gulf closed May 21, Southern New England closed July 3, and Gulf of Maine closed August 4). Retention limits for fish under 73 inches curved fork length are always per vessel per trip regardless of trip length. On the US West Coast, check California Department of Fish and Wildlife ocean sport fishing regulations for current Pacific bluefin daily bag limits.",
+            "source": "https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag"
+          }
+        ],
+        "faq": [
+          [
+            "How do you tell a bluefin tuna from a yellowfin or bigeye tuna?",
+            "Check the pectoral fin length. Per NOAA Fisheries, bluefin tuna have short pectoral fins whose tips do not reach the front of the second dorsal fin, unlike yellowfin and bigeye tuna."
+          ],
+          [
+            "What is the minimum legal size for recreational Atlantic bluefin tuna?",
+            "Recreational school-class Atlantic bluefin tuna start at 27 inches curved fork length (CFL). Always verify live NOAA Fisheries retention limits before keeping any fish, as size-class limits change in-season."
+          ],
+          [
+            "How do you measure curved fork length (CFL) on a bluefin tuna?",
+            "Curved fork length is measured along the contour of the body from the tip of the upper jaw over the curve of the pectoral-fin region to the fork of the tail, not in a straight line."
+          ],
+          [
+            "What permit is required to fish for Atlantic bluefin tuna from a private boat?",
+            "A federal NOAA Atlantic HMS Angling vessel permit ($24 application fee at hmspermits.noaa.gov), which covers everyone fishing on that boat, plus any required state saltwater licence."
+          ],
+          [
+            "Can multi-day offshore trips keep multiple daily limits of bluefin tuna?",
+            "No. Per NOAA Fisheries, recreational retention limits for Atlantic bluefin tuna under 73 inches CFL are per vessel per day/trip; regardless of trip duration, no more than one day's retention limit may be kept."
+          ],
+          [
+            "Are Atlantic bluefin and Pacific bluefin the same species?",
+            "No. Atlantic bluefin (Thunnus thynnus) and Pacific bluefin (Thunnus orientalis) are distinct species with separate stock assessments and regional regulations."
+          ]
+        ],
+        "sources": [
+          [
+            "NOAA Fisheries — Western Atlantic Bluefin Tuna",
+            "https://www.fisheries.noaa.gov/species/western-atlantic-bluefin-tuna"
+          ],
+          [
+            "NOAA Fisheries — Pacific Bluefin Tuna",
+            "https://www.fisheries.noaa.gov/species/pacific-bluefin-tuna"
+          ],
+          [
+            "NOAA Fisheries — Recreational Atlantic Bluefin Tuna Statuses & Bag Limits",
+            "https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag"
+          ],
+          [
+            "NOAA Fisheries — HMS Permit Shop",
+            "https://hmspermits.noaa.gov/"
+          ],
+          [
+            "FishBase — Thunnus maccoyii (Southern bluefin tuna)",
+            "https://www.fishbase.se/summary/145"
+          ]
+        ]
+      }
     },
     {
       "id": "bluefish",
@@ -61832,9 +62011,14 @@
         "United States"
       ],
       "localNames": [],
-      "waterTypes": [],
+      "waterTypes": [
+        "Freshwater"
+      ],
       "sourceUrls": [
-        "https://idfg.idaho.gov/press/check-out-idahos-warmwater-fishing-destinations"
+        "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/freshwater-fishing/catfish-identification",
+        "https://mdc.mo.gov/discover-nature/field-guide/channel-catfish",
+        "https://mdc.mo.gov/discover-nature/field-guide/blue-catfish",
+        "https://mdc.mo.gov/discover-nature/field-guide/flathead-catfish"
       ],
       "seasons": [],
       "seasonStatus": "unverified",
@@ -61842,13 +62026,202 @@
       "methodStatus": "unverified",
       "regulationNotes": [
         {
-          "region": "Global",
-          "agency": "FAOLEX",
-          "url": "https://www.fao.org/faolex/en/",
-          "note": "Identify the exact species before checking local rules."
+          "region": "Texas",
+          "agency": "Texas Parks and Wildlife Department",
+          "url": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/freshwater-fishing/catfish-identification",
+          "note": "Many states set separate minimum lengths and daily bag limits for channel/blue catfish versus flathead catfish; check the anal fin and tail before keeping a fish."
         }
       ],
-      "referenceRole": "Broad name; species identification required"
+      "referenceRole": "Broad name; species identification required",
+      "searchAnswer": {
+        "title": "Catfish Species: Channel vs Blue vs Flathead ID | Castward",
+        "description": "How to tell channel, blue, and flathead catfish apart using tail shape, anal fin margin, anal fin ray count (24–29 vs 30–36), and lower jaw.",
+        "question": "How do you tell channel, blue, and flathead catfish apart?",
+        "answer": "Check the tail fin first, then the anal fin. Channel and blue catfish both have deeply forked tails, while a flathead catfish has a squared-off tail, a broad flat head, and a projecting lower jaw. Per Texas Parks and Wildlife, channel catfish have a rounded anal fin with 24 to 29 rays, whereas blue catfish have a straight-edged anal fin with 30 to 36 rays.",
+        "updated": "2026-12-06",
+        "facts": [
+          [
+            "Channel catfish (Ictalurus punctatus)",
+            "Deeply forked tail, rounded outer margin on anal fin with 24–29 rays; dark body spots often fade in large adults (TPWD)"
+          ],
+          [
+            "Blue catfish (Ictalurus furcatus)",
+            "Deeply forked tail, straight outer margin on anal fin with 30–36 rays; no dark spots on body (TPWD)"
+          ],
+          [
+            "Flathead catfish (Pylodictis olivaris)",
+            "Broad, flattened head with small eyes on top, projecting lower jaw, and mostly squared-off (unforked) tail fin (MDC)"
+          ],
+          [
+            "Bullheads (Ameiurus spp.)",
+            "Smaller North American catfishes (black, brown, yellow bullheads) with squared or rounded unforked tails and upper jaw equal to or longer than lower jaw"
+          ],
+          [
+            "Shared family traits",
+            "North American catfishes (family Ictaluridae) have smooth scaleless skin, whisker-like barbels around the mouth, and an adipose fin (MDC)"
+          ],
+          [
+            "Why ID affects legality",
+            "States frequently manage channel and blue catfish under one combined limit while setting a higher minimum size and smaller bag for flathead catfish"
+          ]
+        ],
+        "factSources": [
+          "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/freshwater-fishing/catfish-identification",
+          "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/freshwater-fishing/catfish-identification",
+          "https://mdc.mo.gov/discover-nature/field-guide/flathead-catfish",
+          "https://www.fishbase.se/summary/291",
+          "https://mdc.mo.gov/discover-nature/field-guide/flathead-catfish",
+          "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/freshwater-fishing/catfish-identification"
+        ],
+        "tables": [
+          {
+            "question": "Channel vs blue vs flathead catfish: definitive field ID table",
+            "columns": [
+              "Feature",
+              "Channel catfish (I. punctatus)",
+              "Blue catfish (I. furcatus)",
+              "Flathead catfish (P. olivaris)"
+            ],
+            "rows": [
+              [
+                "Tail fin shape",
+                "Deeply forked",
+                "Deeply forked",
+                "Mostly squared off (not deeply forked)"
+              ],
+              [
+                "Anal fin margin",
+                "Rounded outer edge",
+                "Straight outer edge",
+                "Short, rounded anal fin"
+              ],
+              [
+                "Anal fin ray count",
+                "24 to 29 rays (TPWD)",
+                "30 to 36 rays (TPWD)",
+                "14 to 17 rays (short base)"
+              ],
+              [
+                "Dark body spots",
+                "Usually present (may fade on large adults)",
+                "Absent",
+                "Mottled brown/yellow-olive blotches"
+              ],
+              [
+                "Head & jaw shape",
+                "Upper jaw projects slightly past lower jaw",
+                "Upper jaw projects slightly past lower jaw",
+                "Broad, flat head; lower jaw projects beyond upper jaw (MDC)"
+              ]
+            ],
+            "source": [
+              "Texas Parks & Wildlife — Catfish Identification & MDC Flathead Catfish",
+              "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/freshwater-fishing/catfish-identification"
+            ]
+          },
+          {
+            "question": "North American catfish species pages and FishBase records",
+            "columns": [
+              "Common name",
+              "Scientific name",
+              "Typical tail shape",
+              "Castward species page"
+            ],
+            "rows": [
+              [
+                "Channel catfish",
+                "Ictalurus punctatus",
+                "Deeply forked",
+                "Channel catfish guide (/species/channel-catfish/)"
+              ],
+              [
+                "Blue catfish",
+                "Ictalurus furcatus",
+                "Deeply forked",
+                "Blue catfish guide (/species/blue-catfish/)"
+              ],
+              [
+                "Flathead catfish",
+                "Pylodictis olivaris",
+                "Squared off",
+                "Flathead catfish guide (/species/flathead-catfish/)"
+              ],
+              [
+                "Black bullhead",
+                "Ameiurus melas",
+                "Slightly notched / squared",
+                "Black bullhead guide (/species/black-bullhead/)"
+              ],
+              [
+                "Yellow bullhead",
+                "Ameiurus natalis",
+                "Rounded",
+                "Yellow bullhead guide (/species/yellow-bullhead/)"
+              ]
+            ],
+            "source": [
+              "Missouri Department of Conservation & FishBase",
+              "https://mdc.mo.gov/discover-nature/field-guide/channel-catfish"
+            ]
+          }
+        ],
+        "sections": [
+          {
+            "question": "Why body color and spots fail on big channel catfish",
+            "answer": "Large adult male channel catfish often turn dark blue-gray during spawning and lose the scattered black spots seen on smaller fish, leading anglers to misidentify them as blue catfish. Texas Parks and Wildlife recommends checking the anal fin instead of color: a channel catfish has a rounded anal fin margin with 24 to 29 rays, whereas a blue catfish has a straight-edged anal fin with 30 to 36 rays.",
+            "source": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/freshwater-fishing/catfish-identification"
+          },
+          {
+            "question": "Separating young flathead catfish from bullheads",
+            "answer": "Both flathead catfish and bullheads lack deeply forked tails, which causes confusion on small fish. Per the Missouri Department of Conservation, check the jaw profile: a flathead catfish has a distinctly flattened head and a lower jaw that projects past the upper jaw (underbite), whereas bullheads have a rounded snout whose upper jaw meets or extends slightly past the lower jaw.",
+            "source": "https://mdc.mo.gov/discover-nature/field-guide/flathead-catfish"
+          }
+        ],
+        "faq": [
+          [
+            "How do you tell a blue catfish from a channel catfish without spots?",
+            "Check the anal fin shape and count the rays. Per Texas Parks and Wildlife, a blue catfish has a straight outer margin on its anal fin with 30 to 36 rays, while a channel catfish has a rounded anal fin edge with 24 to 29 rays."
+          ],
+          [
+            "Does a flathead catfish have a forked tail?",
+            "No. Per the Missouri Department of Conservation, a flathead catfish has a mostly squared-off tail fin, a broad flattened head with small eyes on top, and a lower jaw that projects beyond the upper jaw."
+          ],
+          [
+            "Do all North American catfish have scales?",
+            "No. North American catfishes in family Ictaluridae have smooth, scaleless skin and whisker-like sensory barbels around the mouth."
+          ],
+          [
+            "Why do states require anglers to tell flathead catfish from channel and blue catfish?",
+            "Many state agencies set different minimum lengths and daily bag limits for flathead catfish versus channel and blue catfish because flatheads are slower-growing apex predators."
+          ],
+          [
+            "Can bullheads be confused with flathead catfish?",
+            "Yes, small flatheads and bullheads both have unforked tails. Check the lower jaw: a flathead's lower jaw extends noticeably beyond its upper jaw, while a bullhead's upper jaw meets or overhangs the lower jaw."
+          ],
+          [
+            "Where can you check catfish bag and length limits by state?",
+            "Always check the current state wildlife agency regulations for your exact lake or river, because border waters and individual reservoirs often carry trophy-catfish slot or maximum-fish rules."
+          ]
+        ],
+        "sources": [
+          [
+            "Texas Parks & Wildlife — Catfish Comparison and Identification",
+            "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/freshwater-fishing/catfish-identification"
+          ],
+          [
+            "Missouri Department of Conservation — Channel Catfish",
+            "https://mdc.mo.gov/discover-nature/field-guide/channel-catfish"
+          ],
+          [
+            "Missouri Department of Conservation — Blue Catfish",
+            "https://mdc.mo.gov/discover-nature/field-guide/blue-catfish"
+          ],
+          [
+            "Missouri Department of Conservation — Flathead Catfish",
+            "https://mdc.mo.gov/discover-nature/field-guide/flathead-catfish"
+          ]
+        ]
+      }
     },
     {
       "id": "catla",
@@ -68232,9 +68605,15 @@
         "United States"
       ],
       "localNames": [],
-      "waterTypes": [],
+      "waterTypes": [
+        "Saltwater"
+      ],
       "sourceUrls": [
-        "https://www.adfg.alaska.gov/sf/FishingReports/index.cfm?ADFG=R2.archive&Area_key=11&RecordID=6828&Year=2026"
+        "https://www.fisheries.noaa.gov/species/atlantic-cod",
+        "https://www.fisheries.noaa.gov/species/pacific-cod",
+        "https://www.fisheries.noaa.gov/species/haddock",
+        "https://www.fishbase.se/summary/69",
+        "https://www.fishbase.se/summary/308"
       ],
       "seasons": [],
       "seasonStatus": "unverified",
@@ -68242,19 +68621,144 @@
       "methodStatus": "unverified",
       "regulationNotes": [
         {
-          "region": "Alaska",
-          "agency": "Alaska Department of Fish and Game",
-          "url": "https://www.adfg.alaska.gov/index.cfm?adfg=fishregulations.sport",
-          "note": "Check the current area rules, emergency orders and fish identification before the trip."
-        },
-        {
-          "region": "Global",
-          "agency": "FAOLEX",
-          "url": "https://www.fao.org/faolex/en/",
-          "note": "Identify the exact species before checking local rules."
+          "region": "United States",
+          "agency": "NOAA Fisheries",
+          "url": "https://www.fisheries.noaa.gov/species/atlantic-cod",
+          "note": "Atlantic cod recreational seasons, minimum sizes, and bag limits are tightly restricted in New England waters; verify federal GARFO and state rules before keeping fish."
         }
       ],
-      "referenceRole": "Broad name; species identification required"
+      "referenceRole": "Broad name; species identification required",
+      "searchAnswer": {
+        "title": "Cod: Atlantic Cod vs Pacific Cod & Haddock ID | Castward",
+        "description": "How to identify Atlantic cod (Gadus morhua), Pacific cod (Gadus macrocephalus), and haddock using the chin barbel, three dorsal fins, and lateral line.",
+        "question": "How do you identify Atlantic cod, Pacific cod, and haddock?",
+        "answer": "True cods in the family Gadidae have three separate dorsal fins, two anal fins, and a prominent whisker-like barbel under the lower jaw. Per NOAA Fisheries, Atlantic cod (Gadus morhua) show mottled speckles, a pale lateral line, and reach 51 inches and 77 pounds; Pacific cod (Gadus macrocephalus) inhabit Alaska and West Coast waters; haddock are separated by a black 'thumbprint' blotch on each side.",
+        "updated": "2026-12-06",
+        "facts": [
+          [
+            "Atlantic cod (Gadus morhua)",
+            "Heavy-bodied groundfish with a distinct chin barbel, three dorsal fins, two anal fins, pale lateral line, and mottled olive/red/yellowish speckles (NOAA Fisheries)"
+          ],
+          [
+            "Atlantic cod max size & age",
+            "Up to 51 inches and 77 pounds; lifespan more than 20 years; reproduces at 2 to 3 years (NOAA Fisheries)"
+          ],
+          [
+            "Pacific cod (Gadus macrocephalus)",
+            "Also called gray cod, Alaska cod, or true cod; four US stocks across Bering Sea, Aleutian Islands, Gulf of Alaska, and Pacific Coast (NOAA Fisheries)"
+          ],
+          [
+            "Haddock (Melanogrammus aeglefinus)",
+            "Same cod family (Gadidae), typically 1–3 feet long, separated by a distinct black 'thumbprint' on each side and less mottled skin (NOAA Fisheries)"
+          ],
+          [
+            "Local Atlantic cod names",
+            "Codling, scrod cod, markets, steakers (NOAA Fisheries)"
+          ],
+          [
+            "Regulation warning",
+            "US Atlantic cod face strict seasonal closures and low bag limits under Northeast groundfish rebuilding plans; always verify current state and federal NOAA rules"
+          ]
+        ],
+        "factSources": [
+          "https://www.fisheries.noaa.gov/species/atlantic-cod",
+          "https://www.fisheries.noaa.gov/species/atlantic-cod",
+          "https://www.fisheries.noaa.gov/species/pacific-cod",
+          "https://www.fisheries.noaa.gov/species/haddock",
+          "https://www.fisheries.noaa.gov/species/atlantic-cod",
+          "https://www.fisheries.noaa.gov/species/atlantic-cod"
+        ],
+        "tables": [
+          {
+            "question": "Atlantic cod vs Pacific cod vs haddock: field identification table",
+            "columns": [
+              "Species",
+              "Scientific name",
+              "US region",
+              "Key visual marks (NOAA Fisheries)"
+            ],
+            "rows": [
+              [
+                "Atlantic cod",
+                "Gadus morhua",
+                "New England / Mid-Atlantic",
+                "Prominent chin barbel, mottled speckles on body/fins, pale lateral line; up to 51 in & 77 lb"
+              ],
+              [
+                "Pacific cod",
+                "Gadus macrocephalus",
+                "Alaska & US West Coast",
+                "Prominent chin barbel, three dorsal fins, two anal fins; gray/brown mottled back (true cod / gray cod)"
+              ],
+              [
+                "Haddock",
+                "Melanogrammus aeglefinus",
+                "New England / Mid-Atlantic",
+                "Black 'thumbprint' spot on each side behind gill cover, less mottled skin, typically 1–3 ft"
+              ]
+            ],
+            "source": [
+              "NOAA Fisheries — Atlantic Cod, Pacific Cod, and Haddock Profiles",
+              "https://www.fisheries.noaa.gov/species/atlantic-cod"
+            ]
+          }
+        ],
+        "sections": [
+          {
+            "question": "Separating true cod from lingcod and rockfish",
+            "answer": "Anglers on the US West Coast and Alaska catch several bottomfish nicknamed 'cod' that are not true cods. Pacific cod (Gadus macrocephalus) have three dorsal fins, two anal fins, and a single chin barbel. Lingcod (Ophiodon elongatus) belong to the greenling family with a single long notched dorsal fin and large canine teeth, while black cod (sablefish) lack a chin barbel and have two dorsal fins.",
+            "source": "https://www.fisheries.noaa.gov/species/pacific-cod"
+          }
+        ],
+        "faq": [
+          [
+            "How do you tell an Atlantic cod from a haddock?",
+            "Check behind the gill cover and look at the body markings. Per NOAA Fisheries, haddock have a distinct black 'thumbprint' blotch on each side and less mottled skin than Atlantic cod."
+          ],
+          [
+            "How big do Atlantic cod get?",
+            "Per NOAA Fisheries, Atlantic cod can grow up to 51 inches long, weigh up to 77 pounds, and live more than 20 years."
+          ],
+          [
+            "Are Atlantic cod and Pacific cod the same species?",
+            "No. Atlantic cod (Gadus morhua) live in the North Atlantic, while Pacific cod (Gadus macrocephalus) live across Alaska and the US West Coast."
+          ],
+          [
+            "Is lingcod a true cod?",
+            "No. Lingcod belong to the greenling family (Hexagrammidae), whereas true cods (Atlantic cod, Pacific cod, haddock, pollock) belong to family Gadidae and have three dorsal fins and two anal fins."
+          ],
+          [
+            "Why is Atlantic cod heavily regulated in New England?",
+            "NOAA Fisheries manages Atlantic cod under Northeast groundfish rebuilding plans with limited recreational harvest windows, minimum sizes, and bag limits. Always check federal and state rules before targeting cod."
+          ],
+          [
+            "What are scrod, market, and steaker cod?",
+            "Per NOAA Fisheries, scrod cod, markets, and steakers are traditional New England market size names for Atlantic cod (Gadus morhua), not separate fish species."
+          ]
+        ],
+        "sources": [
+          [
+            "NOAA Fisheries — Atlantic Cod",
+            "https://www.fisheries.noaa.gov/species/atlantic-cod"
+          ],
+          [
+            "NOAA Fisheries — Pacific Cod",
+            "https://www.fisheries.noaa.gov/species/pacific-cod"
+          ],
+          [
+            "NOAA Fisheries — Haddock",
+            "https://www.fisheries.noaa.gov/species/haddock"
+          ],
+          [
+            "FishBase — Gadus morhua",
+            "https://www.fishbase.se/summary/69"
+          ],
+          [
+            "FishBase — Gadus macrocephalus",
+            "https://www.fishbase.se/summary/308"
+          ]
+        ]
+      }
     },
     {
       "id": "coho-salmon",
@@ -77861,9 +78365,13 @@
         "United States"
       ],
       "localNames": [],
-      "waterTypes": [],
+      "waterTypes": [
+        "Freshwater"
+      ],
       "sourceUrls": [
-        "https://idfg.idaho.gov/press/check-out-idahos-warmwater-fishing-destinations"
+        "https://mdc.mo.gov/discover-nature/field-guide/black-crappie",
+        "https://mdc.mo.gov/discover-nature/field-guide/white-crappie",
+        "https://www.dnr.state.mn.us/fish/crappie/index.html"
       ],
       "seasons": [],
       "seasonStatus": "unverified",
@@ -77871,13 +78379,169 @@
       "methodStatus": "unverified",
       "regulationNotes": [
         {
-          "region": "Global",
-          "agency": "FAOLEX",
-          "url": "https://www.fao.org/faolex/en/",
-          "note": "Identify the exact species before checking local rules."
+          "region": "Missouri",
+          "agency": "Missouri Department of Conservation",
+          "url": "https://mdc.mo.gov/discover-nature/field-guide/black-crappie",
+          "note": "Most states manage black and white crappie under a combined crappie bag and minimum length limit, though reservoir-specific length limits apply."
         }
       ],
-      "referenceRole": "Broad name; species identification required"
+      "referenceRole": "Broad name; species identification required",
+      "searchAnswer": {
+        "title": "Crappie: Black vs White Crappie Spines & ID | Castward",
+        "description": "How to tell black crappie (Pomoxis nigromaculatus) from white crappie (Pomoxis annularis) by dorsal spine count (7–8 vs 6) and vertical bars vs speckles.",
+        "question": "How do you tell a black crappie from a white crappie?",
+        "answer": "Count the sharp spines at the front of the dorsal fin and check the side pattern. Per Missouri Department of Conservation field guides, a black crappie (Pomoxis nigromaculatus) has 7 or 8 dorsal spines and irregular dark speckles and blotches. A white crappie (Pomoxis annularis) usually has 6 dorsal spines and 5 to 10 faint, dark vertical bars.",
+        "updated": "2026-12-06",
+        "facts": [
+          [
+            "Black crappie dorsal spines",
+            "7 or 8 spines at the front of the dorsal fin (MDC)"
+          ],
+          [
+            "White crappie dorsal spines",
+            "Usually 6 spines at the front of the dorsal fin (MDC)"
+          ],
+          [
+            "Side markings",
+            "Black crappie: irregular speckles and blotches; white crappie: 5 to 10 regularly arranged vertical bars (MDC)"
+          ],
+          [
+            "Anal fin spines",
+            "Both black and white crappie have 6 anal fin spines and an anal fin nearly as large as the dorsal fin (MDC)"
+          ],
+          [
+            "Typical & upper size",
+            "Usually 9–10 inches; black crappie seldom exceed 14 inches (~4 lb), white crappie seldom exceed 15 inches (~4 lb) (MDC)"
+          ],
+          [
+            "Common local names",
+            "Speck, speckled perch, sac-a-lait, papermouth, calicos, bachelor perch (MDC)"
+          ]
+        ],
+        "factSources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/black-crappie",
+          "https://mdc.mo.gov/discover-nature/field-guide/white-crappie",
+          "https://mdc.mo.gov/discover-nature/field-guide/white-crappie",
+          "https://mdc.mo.gov/discover-nature/field-guide/black-crappie",
+          "https://mdc.mo.gov/discover-nature/field-guide/white-crappie",
+          "https://mdc.mo.gov/discover-nature/field-guide/white-crappie"
+        ],
+        "tables": [
+          {
+            "question": "Black crappie vs white crappie: field identification table",
+            "columns": [
+              "Feature",
+              "Black crappie (Pomoxis nigromaculatus)",
+              "White crappie (Pomoxis annularis)"
+            ],
+            "rows": [
+              [
+                "Dorsal fin spines",
+                "7 or 8 sharp spines (definitive)",
+                "Usually 6 sharp spines (definitive)"
+              ],
+              [
+                "Side pattern",
+                "Irregularly arranged dark speckles and blotches",
+                "5 to 10 often faint, dark vertical bars"
+              ],
+              [
+                "Anal fin spines",
+                "6 spines",
+                "6 spines"
+              ],
+              [
+                "Dorsal fin connection",
+                "Spiny and soft parts broadly connected without a notch",
+                "Spiny and soft parts broadly connected without a notch"
+              ],
+              [
+                "Typical & upper size",
+                "9–10 in typical; seldom exceeds 14 in / ~4 lb (MDC)",
+                "9–10 in typical; seldom exceeds 15 in / ~4 lb (MDC)"
+              ]
+            ],
+            "source": [
+              "Missouri Department of Conservation — Black Crappie & White Crappie Field Guides",
+              "https://mdc.mo.gov/discover-nature/field-guide/black-crappie"
+            ]
+          },
+          {
+            "question": "Crappie species pages and FishBase records",
+            "columns": [
+              "Species",
+              "Scientific name",
+              "FishBase ID",
+              "Habitat note"
+            ],
+            "rows": [
+              [
+                "Black crappie",
+                "Pomoxis nigromaculatus",
+                "3388",
+                "Prevalent in clear natural lakes, reservoirs, and navigation pools (MDC)"
+              ],
+              [
+                "White crappie",
+                "Pomoxis annularis",
+                "3387",
+                "Widespread across reservoirs, lakes, and slow pools (MDC)"
+              ]
+            ],
+            "source": [
+              "FishBase & Minnesota DNR — Crappie",
+              "https://www.dnr.state.mn.us/fish/crappie/index.html"
+            ]
+          }
+        ],
+        "sections": [
+          {
+            "question": "Why color shade alone misleads anglers during spring spawn",
+            "answer": "Breeding male white crappie darken dramatically across the head, throat, and belly during the spring spawn, causing many anglers to mistake them for black crappie. Counting the hard spines along the front edge of the dorsal fin resolves the question in every season: 7 or 8 spines identify a black crappie, whereas 6 spines identify a white crappie (Missouri Department of Conservation).",
+            "source": "https://mdc.mo.gov/discover-nature/field-guide/black-crappie"
+          }
+        ],
+        "faq": [
+          [
+            "What is the fastest reliable way to tell black crappie from white crappie?",
+            "Count the sharp spines on the front of the dorsal fin. Per Missouri Department of Conservation guides, black crappie have 7 or 8 dorsal spines, while white crappie usually have 6."
+          ],
+          [
+            "Why do male white crappie look dark in spring?",
+            "Spawning male white crappie develop dark breeding coloration on the head and body. Check dorsal spine count (6) and the 5 to 10 vertical side bars rather than overall darkness."
+          ],
+          [
+            "How many anal fin spines do crappie have?",
+            "Both black crappie and white crappie have 6 anal fin spines, and the anal fin is nearly as large as the dorsal fin."
+          ],
+          [
+            "What family do crappie belong to?",
+            "Crappie belong to the sunfish family (Centrarchidae), the same family as bluegill, rock bass, and largemouth bass."
+          ],
+          [
+            "What are common regional names for crappie?",
+            "Depending on the region, anglers call crappie specks, speckled perch, sac-a-lait, calico bass, papermouth, or bachelor perch."
+          ],
+          [
+            "Are black and white crappie regulated separately?",
+            "Most state fisheries agencies set a combined daily bag limit and minimum length limit for crappie, though individual reservoirs can carry stricter length limits. Check the state rule book for your water."
+          ]
+        ],
+        "sources": [
+          [
+            "Missouri Department of Conservation — Black Crappie",
+            "https://mdc.mo.gov/discover-nature/field-guide/black-crappie"
+          ],
+          [
+            "Missouri Department of Conservation — White Crappie",
+            "https://mdc.mo.gov/discover-nature/field-guide/white-crappie"
+          ],
+          [
+            "Minnesota DNR — Crappie",
+            "https://www.dnr.state.mn.us/fish/crappie/index.html"
+          ]
+        ]
+      }
     },
     {
       "id": "crevalle-jack",
@@ -147389,9 +148053,14 @@
         "Monaco"
       ],
       "localNames": [],
-      "waterTypes": [],
+      "waterTypes": [
+        "Saltwater"
+      ],
       "sourceUrls": [
-        "https://yfspecialist.com/french-riviera-fishing-offers-city-monaco"
+        "https://myfwc.com/wildlifehabitats/profiles/saltwater/mackerel/king-mackerel/",
+        "https://myfwc.com/wildlifehabitats/profiles/saltwater/mackerel/spanish-mackerel/",
+        "https://www.fisheries.noaa.gov/species/atlantic-mackerel",
+        "https://www.fisheries.noaa.gov/species/pacific-mackerel"
       ],
       "seasons": [],
       "seasonStatus": "unverified",
@@ -147399,13 +148068,158 @@
       "methodStatus": "unverified",
       "regulationNotes": [
         {
-          "region": "Global",
-          "agency": "FAOLEX",
-          "url": "https://www.fao.org/faolex/en/",
-          "note": "Identify the exact species before checking local rules."
+          "region": "Florida",
+          "agency": "Florida Fish and Wildlife Conservation Commission",
+          "url": "https://myfwc.com/wildlifehabitats/profiles/saltwater/mackerel/king-mackerel/",
+          "note": "Juvenile king mackerel carry yellow spots like Spanish mackerel but have a much larger minimum fork length; always check the lateral line and front dorsal fin."
         }
       ],
-      "referenceRole": "Broad name; species identification required"
+      "referenceRole": "Broad name; species identification required",
+      "searchAnswer": {
+        "title": "Mackerel: King vs Spanish, Atlantic & Pacific ID | Castward",
+        "description": "How to tell king mackerel from Spanish mackerel, cero, Atlantic mackerel, and Pacific chub mackerel using the lateral-line drop and first dorsal fin.",
+        "question": "How do you tell king mackerel from Spanish mackerel and other mackerels?",
+        "answer": "Check the lateral line and the front of the first dorsal fin. Per Florida FWC, a king mackerel (Scomberomorus cavalla) has a lateral line that drops sharply below the second dorsal fin and lacks a dark blotch on the front of its first dorsal fin. A Spanish mackerel (S. maculatus) has a gently sloping lateral line, golden-yellow spots, and a bluish-black blotch at the front of the first dorsal fin.",
+        "updated": "2026-12-06",
+        "facts": [
+          [
+            "King mackerel (Scomberomorus cavalla)",
+            "Lateral line drops sharply below the second dorsal fin; front of first dorsal fin lacks a dark blotch; grows up to 72 inches (FWC)"
+          ],
+          [
+            "Spanish mackerel (Scomberomorus maculatus)",
+            "Lateral line slopes gently from gill cover to tail; irregular golden-yellow spots; bluish-black blotch on front of first dorsal fin; up to 36 inches (FWC)"
+          ],
+          [
+            "Cero mackerel (Scomberomorus regalis)",
+            "Gently sloping lateral line, dark blotch on front of first dorsal fin, plus a distinct yellowish bronze stripe along the side (FWC)"
+          ],
+          [
+            "Atlantic mackerel (Scomber scombrus)",
+            "Also called Boston or common mackerel; New England/Mid-Atlantic pelagic schooling species in family Scombridae (NOAA Fisheries)"
+          ],
+          [
+            "Pacific mackerel (Scomber japonicus)",
+            "Also called chub mackerel; West Coast pelagic mackerel species regulated by Pacific states and NOAA Fisheries"
+          ],
+          [
+            "Juvenile ID trap",
+            "Juvenile king mackerel can have yellowish spots resembling Spanish mackerel, making the sharp lateral-line dip and clean front dorsal fin critical checks (FWC)"
+          ]
+        ],
+        "factSources": [
+          "https://myfwc.com/wildlifehabitats/profiles/saltwater/mackerel/king-mackerel/",
+          "https://myfwc.com/wildlifehabitats/profiles/saltwater/mackerel/spanish-mackerel/",
+          "https://myfwc.com/wildlifehabitats/profiles/saltwater/mackerel/king-mackerel/",
+          "https://www.fisheries.noaa.gov/species/atlantic-mackerel",
+          "https://www.fisheries.noaa.gov/species/pacific-mackerel",
+          "https://myfwc.com/wildlifehabitats/profiles/saltwater/mackerel/king-mackerel/"
+        ],
+        "tables": [
+          {
+            "question": "King vs Spanish vs cero vs Atlantic & Pacific mackerel ID table",
+            "columns": [
+              "Species",
+              "Scientific name",
+              "Lateral line",
+              "First dorsal fin & markings",
+              "Size / Region"
+            ],
+            "rows": [
+              [
+                "King mackerel",
+                "Scomberomorus cavalla",
+                "Drops sharply below second dorsal fin",
+                "No dark blotch on front of first dorsal; adults unspotted (juveniles may show yellow spots)",
+                "Up to 72 in; Southeast US & Gulf (FWC)"
+              ],
+              [
+                "Spanish mackerel",
+                "Scomberomorus maculatus",
+                "Slopes gently from gill cover to tail",
+                "Bluish-black blotch on front of first dorsal; irregular golden-yellow spots on sides",
+                "Up to 36 in; Southeast US & Gulf (FWC)"
+              ],
+              [
+                "Cero",
+                "Scomberomorus regalis",
+                "Slopes gently to tail",
+                "Dark blotch on front of first dorsal; yellowish stripe plus spots on sides",
+                "South Florida & Caribbean reefs (FWC)"
+              ],
+              [
+                "Atlantic mackerel",
+                "Scomber scombrus",
+                "Straight / gentle",
+                "Wavy dark tiger-like bars along upper back; silvery belly",
+                "New England / Mid-Atlantic (NOAA)"
+              ],
+              [
+                "Pacific mackerel",
+                "Scomber japonicus",
+                "Straight / gentle",
+                "Wavy dark bars on back; also called chub mackerel",
+                "US West Coast (NOAA)"
+              ]
+            ],
+            "source": [
+              "Florida FWC & NOAA Fisheries — Mackerel Species Profiles",
+              "https://myfwc.com/wildlifehabitats/profiles/saltwater/mackerel/king-mackerel/"
+            ]
+          }
+        ],
+        "sections": [
+          {
+            "question": "Why misidentifying a juvenile king mackerel as a Spanish mackerel is a costly mistake",
+            "answer": "Small king mackerel under two feet often show golden-yellow spots along their sides just like adult Spanish mackerel, which share the same coastal piers and nearshore schools. Because king mackerel carry a substantially larger minimum fork length than Spanish mackerel across Florida, Gulf, and South Atlantic states, keeping a spotted juvenile king mackerel by mistake violates size regulations. Check the lateral line below the second dorsal fin (sharp dip = king; smooth slope = Spanish) and the front edge of the first dorsal fin (clean = king; dark bluish-black blotch = Spanish) before putting any fish on ice.",
+            "source": "https://myfwc.com/wildlifehabitats/profiles/saltwater/mackerel/king-mackerel/"
+          }
+        ],
+        "faq": [
+          [
+            "How do you tell a juvenile king mackerel from a Spanish mackerel?",
+            "Check two features per Florida FWC: a king mackerel's lateral line plunges sharply downward below the second dorsal fin and its first dorsal fin lacks a black blotch at the front. A Spanish mackerel has a gently sloping lateral line and a bluish-black blotch on the front of its first dorsal fin."
+          ],
+          [
+            "How big do king mackerel get compared to Spanish mackerel?",
+            "Per Florida FWC species profiles, king mackerel grow up to 72 inches, whereas Spanish mackerel reach up to 36 inches."
+          ],
+          [
+            "How do you identify a cero mackerel?",
+            "Per Florida FWC, cero (Scomberomorus regalis) share the gently sloping lateral line and dark front dorsal blotch of Spanish mackerel, but also display a distinct yellowish longitudinal stripe along the sides."
+          ],
+          [
+            "Are Atlantic mackerel and Pacific mackerel the same as king and Spanish mackerel?",
+            "They are all in the mackerel and tuna family (Scombridae), but Atlantic mackerel (Scomber scombrus) and Pacific chub mackerel (Scomber japonicus) are smaller, cold-to-temperate schooling species with wavy dark back bars, distinct from the larger Scomberomorus king and Spanish mackerels."
+          ],
+          [
+            "How do you tell a king mackerel from a wahoo?",
+            "Per Florida FWC, a wahoo (Acanthocybium solandri) has a long, continuous first dorsal fin and dark vertical bars along its sides, whereas a king mackerel has a shorter triangular first dorsal fin and lacks vertical bars."
+          ],
+          [
+            "Do you measure mackerel by fork length or total length?",
+            "Federal and most Southeast state saltwater agencies measure king and Spanish mackerel by fork length (tip of snout to center of tail fork). Check your state agency's current measurement rule before keeping fish."
+          ]
+        ],
+        "sources": [
+          [
+            "Florida FWC — King Mackerel Species Profile",
+            "https://myfwc.com/wildlifehabitats/profiles/saltwater/mackerel/king-mackerel/"
+          ],
+          [
+            "Florida FWC — Spanish Mackerel Species Profile",
+            "https://myfwc.com/wildlifehabitats/profiles/saltwater/mackerel/spanish-mackerel/"
+          ],
+          [
+            "NOAA Fisheries — Atlantic Mackerel",
+            "https://www.fisheries.noaa.gov/species/atlantic-mackerel"
+          ],
+          [
+            "NOAA Fisheries — Pacific Mackerel",
+            "https://www.fisheries.noaa.gov/species/pacific-mackerel"
+          ]
+        ]
+      }
     },
     {
       "id": "macquarie-perch",
@@ -174911,12 +175725,18 @@
         "Guyana",
         "Panama",
         "Peru",
-        "Suriname"
+        "Suriname",
+        "United States"
       ],
       "localNames": [],
-      "waterTypes": [],
+      "waterTypes": [
+        "Freshwater"
+      ],
       "sourceUrls": [
-        "https://myfwc.com/wildlifehabitats/profiles/freshwater/butterfly-peacock/"
+        "https://myfwc.com/wildlifehabitats/profiles/freshwater/butterfly-peacock/",
+        "https://myfwc.com/fishing/freshwater/regulations/general/",
+        "https://www.fishbase.se/summary/457",
+        "https://www.fishbase.se/summary/13270"
       ],
       "seasons": [],
       "seasonStatus": "unverified",
@@ -174924,13 +175744,181 @@
       "methodStatus": "unverified",
       "regulationNotes": [
         {
-          "region": "Global",
-          "agency": "FAOLEX",
-          "url": "https://www.fao.org/faolex/en/",
-          "note": "Identify the exact species before checking local rules."
+          "region": "Florida",
+          "agency": "Florida Fish and Wildlife Conservation Commission",
+          "url": "https://myfwc.com/fishing/freshwater/regulations/general/",
+          "note": "Daily bag limit of 2 butterfly peacock bass, only one of which may be 17 inches or longer in total length."
         }
       ],
-      "referenceRole": "Broad name; species identification required"
+      "referenceRole": "Broad name; species identification required",
+      "searchAnswer": {
+        "title": "Peacock Bass: Florida FWC Rules & Cichla Species | Castward",
+        "description": "Butterfly peacock bass (Cichla ocellaris) in South Florida canals vs South American Cichla species: FWC 2-fish / 17-inch limit, 60°F temperature floor, and biology.",
+        "question": "Where can you catch peacock bass in the US, and what are the Florida FWC limits?",
+        "answer": "In the continental United States, butterfly peacock bass (Cichla ocellaris) live primarily in coastal freshwater canals of Miami-Dade and Broward counties, where Florida FWC introduced them in 1984 to control exotic fishes such as spotted tilapia. Under FWC statewide freshwater rules, the daily bag limit is 2 butterfly peacock bass, only one of which may be 17 inches or longer in total length.",
+        "updated": "2026-12-06",
+        "facts": [
+          [
+            "Taxonomy",
+            "Peacock bass are South American cichlids (genus Cichla, family Cichlidae), not black bass (Centrarchidae)"
+          ],
+          [
+            "Florida introduction",
+            "Introduced by Florida FWC into southeast Florida coastal canals in 1984 to help reduce exotic fishes, especially spotted tilapia (FWC)"
+          ],
+          [
+            "Florida FWC bag & size limit",
+            "2 butterfly peacock bass per day, only one of which may be 17 inches or longer in total length (FWC)"
+          ],
+          [
+            "Temperature & salinity floor",
+            "Cannot tolerate water temperatures below 60°F or salinities greater than 18 ppt, keeping US range centered in Miami-Dade and Broward canals (FWC)"
+          ],
+          [
+            "Spawning & feeding behavior",
+            "Spawns April through September (peak May–June) on flat, hard surfaces; feeds only during daylight hours (FWC)"
+          ],
+          [
+            "South American species",
+            "Multiple Cichla species inhabit the Amazon, Orinoco, and Essequibo basins, including C. ocellaris, C. monoculus, and C. orinocensis (FishBase)"
+          ]
+        ],
+        "factSources": [
+          "https://www.fishbase.se/summary/457",
+          "https://myfwc.com/wildlifehabitats/profiles/freshwater/butterfly-peacock/",
+          "https://myfwc.com/fishing/freshwater/regulations/general/",
+          "https://myfwc.com/wildlifehabitats/profiles/freshwater/butterfly-peacock/",
+          "https://myfwc.com/wildlifehabitats/profiles/freshwater/butterfly-peacock/",
+          "https://www.fishbase.se/summary/13270"
+        ],
+        "tables": [
+          {
+            "question": "Florida butterfly peacock bass rules and biology (FWC)",
+            "columns": [
+              "Topic",
+              "Official FWC fact or rule"
+            ],
+            "rows": [
+              [
+                "Daily bag limit",
+                "2 butterfly peacock bass per angler per day"
+              ],
+              [
+                "Size restriction",
+                "Only 1 of the 2 fish may be 17 inches or longer in total length"
+              ],
+              [
+                "Licence required",
+                "Florida freshwater fishing licence (resident $17/yr; visitor $17 3-day, $30 7-day, $47 annual)"
+              ],
+              [
+                "Primary US range",
+                "Coastal freshwater canals of Miami-Dade and Broward counties (introduced 1984)"
+              ],
+              [
+                "Water limits",
+                "Cannot tolerate temperatures below 60°F or salinity above 18 ppt"
+              ],
+              [
+                "Active feeding & spawn",
+                "Feeds strictly during daylight hours; spawns April–September (peaks May–June); reaches 12–14 in in 16–18 months"
+              ]
+            ],
+            "source": [
+              "Florida FWC — Butterfly Peacock Profile & General Freshwater Regulations",
+              "https://myfwc.com/wildlifehabitats/profiles/freshwater/butterfly-peacock/"
+            ]
+          },
+          {
+            "question": "Peacock bass (Cichla) species comparison across Florida and South America",
+            "columns": [
+              "Common name",
+              "Scientific name",
+              "FishBase ID",
+              "Region"
+            ],
+            "rows": [
+              [
+                "Butterfly peacock bass",
+                "Cichla ocellaris",
+                "457",
+                "Native to South America; established in SE Florida canals & Hawaii"
+              ],
+              [
+                "Monoculus peacock bass",
+                "Cichla monoculus",
+                "13270",
+                "Amazon basin (Brazil, Peru, Colombia)"
+              ],
+              [
+                "Orinoco peacock bass",
+                "Cichla orinocensis",
+                "46779",
+                "Orinoco and Rio Negro basins (Colombia, Venezuela, Brazil)"
+              ]
+            ],
+            "source": [
+              "FishBase — Cichla Species Records (#457, #13270, #46779)",
+              "https://www.fishbase.se/summary/457"
+            ]
+          }
+        ],
+        "sections": [
+          {
+            "question": "Why Florida peacock bass stay in South Florida canals",
+            "answer": "Unlike native largemouth bass, butterfly peacock bass are tropical South American cichlids. Florida FWC notes that they cannot survive water temperatures below 60°F or salinities above 18 parts per thousand, which prevents them from spreading north out of southeast Florida's warm coastal canal network. Because they are visual predators that feed only during daylight hours, prime canal fishing runs after sunrise once water warms rather than at night.",
+            "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/butterfly-peacock/"
+          }
+        ],
+        "faq": [
+          [
+            "Are peacock bass actually bass?",
+            "No. Peacock bass belong to the South American cichlid family (Cichlidae, genus Cichla), not the North American sunfish/black-bass family (Centrarchidae)."
+          ],
+          [
+            "What is the Florida bag limit for butterfly peacock bass?",
+            "Per Florida FWC statewide freshwater regulations, anglers may keep 2 butterfly peacock bass per day, and only one of those two fish may be 17 inches or longer in total length."
+          ],
+          [
+            "Why did Florida stock butterfly peacock bass?",
+            "Florida FWC legally introduced butterfly peacock bass into southeast Florida coastal canals in 1984 to create a sport fishery and help reduce undesirable exotic fishes, especially spotted tilapia."
+          ],
+          [
+            "Do peacock bass bite at night?",
+            "No. Per Florida FWC, butterfly peacock bass feed only during daylight hours."
+          ],
+          [
+            "Why don't peacock bass spread into northern Florida?",
+            "Per Florida FWC, butterfly peacock bass cannot tolerate water temperatures below 60°F or salinities greater than 18 ppt, keeping their abundant US population confined to coastal Miami-Dade and Broward counties."
+          ],
+          [
+            "Which fishing licence do you need for Florida canal peacock bass?",
+            "You need a valid Florida freshwater fishing licence (ages 16–64 for residents; 16+ for visitors). Check the Florida fishing licence guide for current resident and 3-day/7-day visitor rates."
+          ]
+        ],
+        "sources": [
+          [
+            "Florida FWC — Butterfly Peacock Species Profile",
+            "https://myfwc.com/wildlifehabitats/profiles/freshwater/butterfly-peacock/"
+          ],
+          [
+            "Florida FWC — General Statewide Freshwater Bag and Length Limits",
+            "https://myfwc.com/fishing/freshwater/regulations/general/"
+          ],
+          [
+            "FishBase — Cichla ocellaris",
+            "https://www.fishbase.se/summary/457"
+          ],
+          [
+            "FishBase — Cichla monoculus",
+            "https://www.fishbase.se/summary/13270"
+          ],
+          [
+            "FishBase — Cichla orinocensis",
+            "https://www.fishbase.se/summary/46779"
+          ]
+        ]
+      }
     },
     {
       "id": "peacock-cichlid",
@@ -176375,9 +177363,15 @@
         "United States"
       ],
       "localNames": [],
-      "waterTypes": [],
+      "waterTypes": [
+        "Freshwater",
+        "Brackish & estuarine"
+      ],
       "sourceUrls": [
-        "https://wildlife.dgf.nm.gov/legacy/publications/press_releases/documents/2012/032912releases.html"
+        "https://dnr.maryland.gov/fisheries/pages/fish-facts.aspx?fishname=Yellow+Perch",
+        "https://dnr.maryland.gov/fisheries/pages/fish-facts.aspx?fishname=White+Perch",
+        "https://www.fishbase.se/summary/358",
+        "https://www.fishbase.se/summary/359"
       ],
       "seasons": [],
       "seasonStatus": "unverified",
@@ -176385,13 +177379,156 @@
       "methodStatus": "unverified",
       "regulationNotes": [
         {
-          "region": "Global",
-          "agency": "FAOLEX",
-          "url": "https://www.fao.org/faolex/en/",
-          "note": "Identify the exact species before checking local rules."
+          "region": "Maryland",
+          "agency": "Maryland Department of Natural Resources",
+          "url": "https://dnr.maryland.gov/fisheries/pages/fish-facts.aspx?fishname=Yellow+Perch",
+          "note": "Yellow perch (true perch) and white perch (temperate bass) often carry different minimum sizes, seasons, and bag limits in coastal and inland waters."
         }
       ],
-      "referenceRole": "Broad name; species identification required"
+      "referenceRole": "Broad name; species identification required",
+      "searchAnswer": {
+        "title": "Perch: Yellow Perch vs White Perch & European ID | Castward",
+        "description": "Compare true perches (yellow perch, European perch in Percidae) with white perch (Moronidae) using vertical bands, dorsal fins, and habitat.",
+        "question": "What is the difference between yellow perch, white perch, and European perch?",
+        "answer": "Yellow perch (Perca flavescens) and European perch (Perca fluviatilis) are true perches in the family Percidae, marked by 6 to 8 dark vertical bands, two completely separated dorsal fins, and orange-red lower fins. White perch (Morone americana) are not true perches: per Maryland DNR, they belong to the temperate bass family Moronidae alongside striped bass and have silvery, unbarred sides.",
+        "updated": "2026-12-06",
+        "facts": [
+          [
+            "Yellow perch (Perca flavescens)",
+            "True perch (family Percidae); 6–8 dark vertical bands, completely divided two dorsal fins, 2 anal spines, red-orange lower fins (Maryland DNR)"
+          ],
+          [
+            "White perch (Morone americana)",
+            "Temperate bass (family Moronidae), closely related to striped bass; silvery body with irregular dusky longitudinal lines and slightly projecting lower jaw (Maryland DNR)"
+          ],
+          [
+            "European perch (Perca fluviatilis)",
+            "Eurasian true perch (family Percidae) sharing dark vertical flank bars and bright reddish pelvic/anal fins (FishBase #358)"
+          ],
+          [
+            "Walleye & sauger relation",
+            "Walleye (Sander vitreus) and sauger (Sander canadensis) are also members of the true perch family Percidae"
+          ],
+          [
+            "White perch spawning",
+            "Semi-anadromous; migrates to tidal fresh and slightly brackish waters from April through June to spawn over fine gravel or sand (Maryland DNR)"
+          ],
+          [
+            "Misnamed 'perch' fish",
+            "Sunfish (such as bluegill), freshwater drum (sheepshead), and surfperches are often nicknamed 'perch' locally but belong to completely different families"
+          ]
+        ],
+        "factSources": [
+          "https://dnr.maryland.gov/fisheries/pages/fish-facts.aspx?fishname=Yellow+Perch",
+          "https://dnr.maryland.gov/fisheries/pages/fish-facts.aspx?fishname=White+Perch",
+          "https://www.fishbase.se/summary/358",
+          "https://www.fishbase.se/summary/359",
+          "https://dnr.maryland.gov/fisheries/pages/fish-facts.aspx?fishname=White+Perch",
+          "https://dnr.maryland.gov/fisheries/pages/fish-facts.aspx?fishname=White+Perch"
+        ],
+        "tables": [
+          {
+            "question": "Yellow perch vs white perch vs European perch: identification table",
+            "columns": [
+              "Feature",
+              "Yellow perch (Perca flavescens)",
+              "White perch (Morone americana)",
+              "European perch (Perca fluviatilis)"
+            ],
+            "rows": [
+              [
+                "Taxonomic family",
+                "Percidae (true perches)",
+                "Moronidae (temperate basses)",
+                "Percidae (true perches)"
+              ],
+              [
+                "Side markings",
+                "6–8 dark vertical bands across back and sides",
+                "Silvery with irregular dusky horizontal lines; no bold vertical bars",
+                "Dark vertical flank bars on greenish-gold sides"
+              ],
+              [
+                "Dorsal fin",
+                "Completely divided into spiny front and soft rear fins",
+                "Deeply notched but joined at base",
+                "Two separate dorsal fins (spiny front, soft rear)"
+              ],
+              [
+                "Lower fin color",
+                "Red to orange (brightest on spawning males)",
+                "Pale to dusky gray-white",
+                "Bright reddish-orange pelvic, anal, and lower tail fins"
+              ],
+              [
+                "Native range",
+                "North America (freshwater & low-salinity estuaries)",
+                "Atlantic Coast of North America (fresh & brackish tidal rivers)",
+                "Europe and northern Asia (fresh & brackish waters)"
+              ]
+            ],
+            "source": [
+              "Maryland DNR Fish Facts & FishBase (#358, #359, #355)",
+              "https://dnr.maryland.gov/fisheries/pages/fish-facts.aspx?fishname=Yellow+Perch"
+            ]
+          }
+        ],
+        "sections": [
+          {
+            "question": "Why 'perch' means different fish across North America",
+            "answer": "In the Great Lakes, upper Midwest, and Northeast, 'perch' almost always means yellow perch (Perca flavescens). Along Chesapeake Bay and Atlantic tidal rivers, anglers catch both yellow perch and silvery white perch (Morone americana), which are regulated separately. In Texas and parts of the South, anglers informally call bluegill and other sunfish 'perch,' while West Coast beach anglers target saltwater surfperches (family Embiotocidae). Check the scientific name and local bag limit before keeping fish.",
+            "source": "https://dnr.maryland.gov/fisheries/pages/fish-facts.aspx?fishname=Yellow+Perch"
+          }
+        ],
+        "faq": [
+          [
+            "Is a white perch actually a perch?",
+            "No. Per Maryland DNR, white perch (Morone americana) belong to the temperate bass family Moronidae and are closely related to striped bass and white bass, not yellow perch."
+          ],
+          [
+            "How do you identify a yellow perch?",
+            "Look for 6 to 8 bold dark vertical bands across golden-yellow sides, a dorsal fin completely divided into two separate sections, 2 slender anal fin spines, and reddish-orange lower fins (Maryland DNR)."
+          ],
+          [
+            "Are yellow perch and European perch the same species?",
+            "No, they are closely related sister species in genus Perca: yellow perch (Perca flavescens) are native to North America, while European perch (Perca fluviatilis) are native to Europe and northern Asia."
+          ],
+          [
+            "Where do white perch spawn?",
+            "Per Maryland DNR, white perch are semi-anadromous and migrate to tidal fresh and slightly brackish waters of large rivers from April through June to spawn over fine gravel or sand."
+          ],
+          [
+            "What other popular game fish belong to the true perch family?",
+            "Walleye (Sander vitreus), sauger (Sander canadensis), and European zander (Sander lucioperca) are all members of the true perch family Percidae."
+          ],
+          [
+            "Do yellow perch and white perch share the same bag limit?",
+            "Often no. In tidal states such as Maryland, yellow perch and white perch have different minimum size limits and daily bag limits. Check the state agency regulation page before keeping fish."
+          ]
+        ],
+        "sources": [
+          [
+            "Maryland DNR — Yellow Perch Fish Facts",
+            "https://dnr.maryland.gov/fisheries/pages/fish-facts.aspx?fishname=Yellow+Perch"
+          ],
+          [
+            "Maryland DNR — White Perch Fish Facts",
+            "https://dnr.maryland.gov/fisheries/pages/fish-facts.aspx?fishname=White+Perch"
+          ],
+          [
+            "FishBase — Perca flavescens (Yellow perch)",
+            "https://www.fishbase.se/summary/359"
+          ],
+          [
+            "FishBase — Perca fluviatilis (European perch)",
+            "https://www.fishbase.se/summary/358"
+          ],
+          [
+            "FishBase — Morone americana (White perch)",
+            "https://www.fishbase.se/summary/355"
+          ]
+        ]
+      }
     },
     {
       "id": "permit",
@@ -199226,9 +200363,14 @@
         "United States"
       ],
       "localNames": [],
-      "waterTypes": [],
+      "waterTypes": [
+        "Saltwater"
+      ],
       "sourceUrls": [
-        "https://visitfloridakeys.com/experiences/what-were-famous-for/fishing"
+        "https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-billfish-fishery-statuses-minimum-sizes-and",
+        "https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-C/section-635.21",
+        "https://www.fishbase.se/summary/78",
+        "https://www.fishbase.se/summary/77"
       ],
       "seasons": [],
       "seasonStatus": "unverified",
@@ -199236,13 +200378,183 @@
       "methodStatus": "unverified",
       "regulationNotes": [
         {
-          "region": "Global",
-          "agency": "FAOLEX",
-          "url": "https://www.fao.org/faolex/en/",
-          "note": "Identify the exact species before checking local rules."
+          "region": "United States (Atlantic & Gulf)",
+          "agency": "NOAA Fisheries",
+          "url": "https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-billfish-fishery-statuses-minimum-sizes-and",
+          "note": "63 inches minimum lower-jaw fork length (LJFL); requires HMS Angling or Charter/Headboat vessel permit; unretained billfish must be released in the water."
         }
       ],
-      "referenceRole": "Broad name; species identification required"
+      "referenceRole": "Broad name; species identification required",
+      "searchAnswer": {
+        "title": "Sailfish: Atlantic vs Indo-Pacific ID & HMS Rules | Castward",
+        "description": "Compare Atlantic (Istiophorus albicans) and Indo-Pacific (I. platypterus) sailfish, US 63-inch LJFL minimum, NOAA HMS permits, and 50 CFR 635.21 release rules.",
+        "question": "What are the US sailfish size limits, permits, and release rules?",
+        "answer": "Sailfish are recognized by a tall, sail-like first dorsal fin much higher than their body depth and are divided into Atlantic (Istiophorus albicans) and Indo-Pacific (I. platypterus) populations. Per NOAA Fisheries, US Atlantic sailfish carry a 63-inch lower-jaw fork length (LJFL) minimum, require an HMS Angling ($24) or Charter vessel permit, and any unretained billfish must be released without removing it from the water.",
+        "updated": "2026-12-06",
+        "facts": [
+          [
+            "Species names",
+            "Atlantic sailfish (Istiophorus albicans, FishBase #78) and Indo-Pacific sailfish (Istiophorus platypterus, FishBase #77)"
+          ],
+          [
+            "Signature anatomy",
+            "Enlarged, spotted sail-like first dorsal fin taller than body depth, long slender upper bill, and long narrow pelvic fins"
+          ],
+          [
+            "US Atlantic minimum size",
+            "63 inches lower-jaw fork length (LJFL), measured in a straight line from tip of lower jaw to tail fork (NOAA Fisheries)"
+          ],
+          [
+            "Federal vessel permit",
+            "Valid HMS Angling ($24/yr) or HMS Charterboat/Headboat permit covers everyone fishing aboard the vessel (NOAA Fisheries)"
+          ],
+          [
+            "Tournament circle-hook rule",
+            "HMS-permitted vessels in Atlantic billfish tournaments must use only non-offset circle hooks with natural bait or natural-bait/lure combos (50 CFR 635.21)"
+          ],
+          [
+            "Mandatory in-water release",
+            "Unretained billfish must be released without removing the fish from the water by cutting the line near the hook or using a dehooking device (50 CFR 635.21)"
+          ]
+        ],
+        "factSources": [
+          "https://www.fishbase.se/summary/78",
+          "https://www.fishbase.se/summary/77",
+          "https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-billfish-fishery-statuses-minimum-sizes-and",
+          "https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-billfish-fishery-statuses-minimum-sizes-and",
+          "https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-C/section-635.21",
+          "https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-C/section-635.21"
+        ],
+        "tables": [
+          {
+            "question": "US Atlantic billfish federal minimums and permit rules (NOAA Fisheries)",
+            "columns": [
+              "Species",
+              "Minimum size (LJFL)",
+              "Federal status / rule",
+              "Permit required"
+            ],
+            "rows": [
+              [
+                "Atlantic sailfish",
+                "63 inches LJFL",
+                "Open; cannot retain if hammerhead or oceanic whitetip shark is on board or offloaded",
+                "HMS Angling ($24) or Charter/Headboat"
+              ],
+              [
+                "White marlin",
+                "66 inches LJFL",
+                "Counts toward 250-fish combined annual US marlin/spearfish cap",
+                "HMS Angling or Charter/Headboat"
+              ],
+              [
+                "Roundscale spearfish",
+                "66 inches LJFL",
+                "Counts toward 250-fish combined annual US marlin/spearfish cap",
+                "HMS Angling or Charter/Headboat"
+              ],
+              [
+                "Blue marlin",
+                "99 inches LJFL",
+                "Counts toward 250-fish combined annual US marlin/spearfish cap",
+                "HMS Angling or Charter/Headboat"
+              ]
+            ],
+            "source": [
+              "NOAA Fisheries — Recreational Atlantic Billfish Statuses, Minimum Sizes, and Bag Limits",
+              "https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-billfish-fishery-statuses-minimum-sizes-and"
+            ]
+          },
+          {
+            "question": "Atlantic sailfish vs Indo-Pacific sailfish & look-alike billfish",
+            "columns": [
+              "Fish",
+              "Scientific name",
+              "Ocean range",
+              "Dorsal fin check"
+            ],
+            "rows": [
+              [
+                "Atlantic sailfish",
+                "Istiophorus albicans",
+                "Atlantic Ocean, Gulf, Caribbean",
+                "Tall, dark-blue spotted sail much higher than body depth"
+              ],
+              [
+                "Indo-Pacific sailfish",
+                "Istiophorus platypterus",
+                "Indian and Pacific Oceans",
+                "Tall sail-like first dorsal fin; attains larger average size than Atlantic form"
+              ],
+              [
+                "White marlin / spearfish",
+                "Kajikia albida / Tetrapturus spp.",
+                "Atlantic & pelagic oceans",
+                "Lower first dorsal lobe that tapers steeply; lacks sailfish's tall full-length sail"
+              ]
+            ],
+            "source": [
+              "FishBase (#78, #77) & NOAA Fisheries",
+              "https://www.fishbase.se/summary/78"
+            ]
+          }
+        ],
+        "sections": [
+          {
+            "question": "How to measure lower-jaw fork length (LJFL) and release sailfish legally",
+            "answer": "NOAA Fisheries measures all Atlantic billfish by lower-jaw fork length (LJFL): a straight line from the tip of the lower jaw (not the tip of the upper bill) to the fork of the tail. Under 50 CFR 635.21, if a sailfish is not retained—which is standard practice across almost all recreational fisheries—it must be released without removing the fish from the water, either by cutting the leader close to the hook or using a dehooking device. Vessels fishing Atlantic billfish tournaments with natural bait or bait-and-lure rigs must use non-offset circle hooks.",
+            "source": "https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-C/section-635.21"
+          }
+        ],
+        "faq": [
+          [
+            "What is the federal minimum size for Atlantic sailfish?",
+            "63 inches lower-jaw fork length (LJFL), measured in a straight line from the tip of the lower jaw to the fork of the tail (NOAA Fisheries)."
+          ],
+          [
+            "Can you bring a sailfish into the boat for a photo if releasing it?",
+            "No. Under 50 CFR 635.21, any billfish caught by hook and not retained must be released in a way that maximizes survival without removing the fish from the water."
+          ],
+          [
+            "Are non-offset circle hooks legally required for Atlantic sailfish?",
+            "Under 50 CFR 635.21, HMS-permitted vessels participating in an Atlantic billfish tournament must deploy only non-offset circle hooks when using natural bait or natural-bait/artificial-lure combinations. Many states and anglers also use non-offset circle hooks outside tournaments to reduce deep hooking."
+          ],
+          [
+            "What permit covers recreational Atlantic sailfish fishing?",
+            "A federal NOAA Atlantic HMS Angling vessel permit ($24/year at hmspermits.noaa.gov) or an HMS Charterboat/Headboat permit covers everyone fishing aboard that vessel, alongside any applicable state saltwater licence."
+          ],
+          [
+            "How do you tell a sailfish from a marlin or spearfish?",
+            "Look at the first dorsal fin. A sailfish has a massive, tall, sail-shaped dorsal fin dotted with dark spots that stays high along most of its back, whereas marlin have a pointed front dorsal lobe that drops steeply behind the head."
+          ],
+          [
+            "Can you retain a sailfish if you already kept a hammerhead shark?",
+            "No. Per NOAA Fisheries, billfish cannot be retained if a hammerhead or oceanic whitetip shark is already on board or has been offloaded from the vessel."
+          ]
+        ],
+        "sources": [
+          [
+            "NOAA Fisheries — Recreational Atlantic Billfish Statuses, Minimum Sizes, and Bag Limits",
+            "https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-billfish-fishery-statuses-minimum-sizes-and"
+          ],
+          [
+            "eCFR — 50 CFR 635.21 Gear Operation and Deployment Restrictions",
+            "https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-C/section-635.21"
+          ],
+          [
+            "NOAA Fisheries — HMS Permit Shop",
+            "https://hmspermits.noaa.gov/"
+          ],
+          [
+            "FishBase — Istiophorus albicans (Atlantic sailfish)",
+            "https://www.fishbase.se/summary/78"
+          ],
+          [
+            "FishBase — Istiophorus platypterus (Indo-Pacific sailfish)",
+            "https://www.fishbase.se/summary/77"
+          ]
+        ]
+      }
     },
     {
       "id": "saithe",
@@ -248141,9 +249453,17 @@
         "United States"
       ],
       "localNames": [],
-      "waterTypes": [],
+      "waterTypes": [
+        "Freshwater",
+        "Coastal & anadromous"
+      ],
       "sourceUrls": [
-        "https://wdfw.wa.gov/places-to-go/life-outdoors/south-central"
+        "https://www.dnr.state.mn.us/fish/trout/index.html",
+        "https://mdc.mo.gov/discover-nature/field-guide/rainbow-trout",
+        "https://mdc.mo.gov/discover-nature/field-guide/brown-trout",
+        "https://www.michigan.gov/dnr/education/michigan-species/fish-species/brook-trout",
+        "https://www.michigan.gov/dnr/education/michigan-species/fish-species/lake-trout",
+        "https://wdfw.wa.gov/species-habitats/species/oncorhynchus-clarkii"
       ],
       "seasons": [],
       "seasonStatus": "unverified",
@@ -248151,13 +249471,222 @@
       "methodStatus": "unverified",
       "regulationNotes": [
         {
-          "region": "Global",
-          "agency": "FAOLEX",
-          "url": "https://www.fao.org/faolex/en/",
-          "note": "Identify the exact species before checking local rules."
+          "region": "United States",
+          "agency": "Minnesota DNR",
+          "url": "https://www.dnr.state.mn.us/fish/trout/index.html",
+          "note": "Identify exact species (rainbow, brown, cutthroat, brook, or lake trout) before keeping fish; stamps and slot limits vary by species and water."
+        },
+        {
+          "region": "Washington",
+          "agency": "Washington Department of Fish and Wildlife",
+          "url": "https://wdfw.wa.gov/species-habitats/species/oncorhynchus-clarkii",
+          "note": "Native cutthroat subspecies and sea-run populations often carry selective-gear or catch-and-release rules."
         }
       ],
-      "referenceRole": "Broad name; species identification required"
+      "referenceRole": "Broad name; species identification required",
+      "searchAnswer": {
+        "title": "Trout Species: Rainbow, Brown, Brook & Lake ID | Castward",
+        "description": "How to identify rainbow, brown, brook, lake, and cutthroat trout using spot color, tail shape, and fin edges, plus true trout vs char distinctions.",
+        "question": "How do you tell rainbow, brown, brook, lake, and cutthroat trout apart?",
+        "answer": "Check whether the fish has dark spots on a light background (true trout in Oncorhynchus and Salmo) or light spots on a dark background (char in Salvelinus). Rainbow trout show dark spots across a forked tail and a pink stripe; brown trout have red-orange spots with light halos on an un-forked tail; brook and lake trout are chars with light spots and white-edged lower fins.",
+        "updated": "2026-12-06",
+        "facts": [
+          [
+            "True trout genera",
+            "Oncorhynchus (rainbow, cutthroat) and Salmo (brown trout): dark spots on a lighter body (MDC; WDFW)"
+          ],
+          [
+            "Char genus (Salvelinus)",
+            "Brook trout (S. fontinalis) and lake trout (S. namaycush): light spots on a darker background (MN DNR; Michigan DNR)"
+          ],
+          [
+            "Rainbow trout key marks",
+            "Dark spots across a forked tail, pink-to-red lateral stripe, no red or orange spots, 10–11 anal rays (MDC)"
+          ],
+          [
+            "Brown trout key marks",
+            "Round black spots plus red-orange spots with light halos; tail usually un-forked with few or no spots; ~9 anal rays (MDC)"
+          ],
+          [
+            "Brook trout key marks",
+            "Wormlike markings (vermiculations) on back, red spots with bluish halos, white-then-black leading edge on lower fins, square tail (Michigan DNR)"
+          ],
+          [
+            "Lake trout key marks",
+            "Deeply forked tail with equal lobes, light spots on gray-to-black body, white leading edge on orange-red lower fins (Michigan DNR)"
+          ]
+        ],
+        "factSources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/rainbow-trout",
+          "https://www.dnr.state.mn.us/fish/trout/index.html",
+          "https://mdc.mo.gov/discover-nature/field-guide/rainbow-trout",
+          "https://mdc.mo.gov/discover-nature/field-guide/brown-trout",
+          "https://www.michigan.gov/dnr/education/michigan-species/fish-species/brook-trout",
+          "https://www.michigan.gov/dnr/education/michigan-species/fish-species/lake-trout"
+        ],
+        "tables": [
+          {
+            "question": "Rainbow vs brown vs brook vs lake vs cutthroat trout: field ID table",
+            "columns": [
+              "Species",
+              "Genus (group)",
+              "Spot pattern",
+              "Tail & lower fins",
+              "Key diagnostic check"
+            ],
+            "rows": [
+              [
+                "Rainbow trout",
+                "Oncorhynchus mykiss (true trout)",
+                "Dark spots on back, sides, and tail; no red spots",
+                "Forked tail thickly speckled with black spots",
+                "Pink-reddish lateral stripe; 10–11 anal rays (MDC)"
+              ],
+              [
+                "Brown trout",
+                "Salmo trutta (true trout)",
+                "Round black spots plus red-orange spots with light halos",
+                "Tail usually un-forked and usually spotless",
+                "Native to Europe; introduced to US in 1883; ~9 anal rays (MDC)"
+              ],
+              [
+                "Brook trout",
+                "Salvelinus fontinalis (char)",
+                "Light spots and red spots with bluish halos on dark body",
+                "Square or slightly forked tail; white-then-black edge on lower fins",
+                "Wormlike vermiculations across the back (Michigan DNR)"
+              ],
+              [
+                "Lake trout",
+                "Salvelinus namaycush (char)",
+                "Light spots on gray-to-black body; no red spots",
+                "Deeply forked tail; white leading edge on lower fins",
+                "8–10 anal rays; cold deep-water char (Michigan DNR)"
+              ],
+              [
+                "Cutthroat trout",
+                "Oncorhynchus clarkii (true trout)",
+                "Dark spots on lighter body; multiple western subspecies",
+                "Moderately forked tail with dark spots",
+                "Coastal, westslope, and Lahontan subspecies (WDFW)"
+              ]
+            ],
+            "source": [
+              "Missouri Department of Conservation & Michigan DNR — Trout Species Guides",
+              "https://www.dnr.state.mn.us/fish/trout/index.html"
+            ]
+          },
+          {
+            "question": "Water temperature tolerance and habitat across common trout species",
+            "columns": [
+              "Species",
+              "Water preference",
+              "Native range",
+              "Agency management note"
+            ],
+            "rows": [
+              [
+                "Brook trout",
+                "Coldest, clearest spring streams and cold lakes",
+                "Native to eastern North America and Great Lakes basin",
+                "Most sensitive to warm water and turbidity (MN DNR)"
+              ],
+              [
+                "Lake trout",
+                "Deep, cold, well-oxygenated lakes",
+                "Native to northern North America and Great Lakes",
+                "Slow-growing coldwater char; check lake-specific slot limits (Michigan DNR)"
+              ],
+              [
+                "Rainbow trout",
+                "Cold streams, tailwaters, lakes, and anadromous steelhead rivers",
+                "Native to western North America; stocked widely",
+                "Steelhead are sea-run or Great Lakes migratory forms of O. mykiss"
+              ],
+              [
+                "Brown trout",
+                "Cold-to-cool streams, tailwaters, and lakes",
+                "Native to Europe and the British Isles",
+                "Tolerates slightly warmer, less clear water than brook or rainbow trout (MN DNR)"
+              ],
+              [
+                "Cutthroat trout",
+                "Western mountain streams, lakes, and Pacific estuaries",
+                "Native to western North America",
+                "Sea-run coastal cutthroat use Puget Sound and lower Columbia (WDFW)"
+              ]
+            ],
+            "source": [
+              "Minnesota DNR — Trout Overview & WDFW Cutthroat Trout",
+              "https://www.dnr.state.mn.us/fish/trout/index.html"
+            ]
+          }
+        ],
+        "sections": [
+          {
+            "question": "Why brook trout and lake trout are chars, not true trout",
+            "answer": "Minnesota DNR and Michigan DNR classify brook trout (Salvelinus fontinalis) and lake trout (Salvelinus namaycush) in the char genus Salvelinus rather than the true trout genera Oncorhynchus and Salmo. Chars carry light spots on a darker body background and show white leading edges on their lower fins, whereas rainbow, brown, and cutthroat trout show dark spots on a lighter background. Distinguishing species matters on mixed-trout rivers where states set separate bag limits or catch-and-release rules for native brook, lake, or cutthroat trout.",
+            "source": "https://www.dnr.state.mn.us/fish/trout/index.html"
+          },
+          {
+            "question": "How trout stamps and water-specific rules work",
+            "answer": "Most US states and Canadian provinces separate general fishing licences from trout stamps or endorsements, and many tailwaters or mountain creeks enforce single-barbless-hook or delayed-harvest rules. Before keeping a fish, verify both the state trout stamp requirement and the special-regulation list for that exact stream reach or lake.",
+            "source": "https://wdfw.wa.gov/species-habitats/species/oncorhynchus-clarkii"
+          }
+        ],
+        "faq": [
+          [
+            "How do you tell a brook trout from a brown trout?",
+            "Look at the background and spot color. A brook trout (a char) has light spots and wormlike markings on a dark back plus a bright white-then-black front edge on its lower fins. A brown trout has dark black spots and red-orange spots with light halos on a lighter golden-brown body, without the white-and-black fin edge."
+          ],
+          [
+            "Are rainbow trout and steelhead the same species?",
+            "Yes. Both are Oncorhynchus mykiss. Freshwater resident populations are called rainbow trout, while anadromous ocean-migrating (and Great Lakes migratory) populations are managed as steelhead, often with separate stamps or catch record cards."
+          ],
+          [
+            "Which trout species is native to eastern North America?",
+            "Brook trout (Salvelinus fontinalis) and lake trout (Salvelinus namaycush) are native to eastern and northern North America. Brown trout are native to Europe and were introduced to the United States starting in 1883, while rainbow trout are native to western North America."
+          ],
+          [
+            "How do you tell a lake trout from a brook trout?",
+            "Check the tail fin and red spots. A lake trout has a deeply forked tail with equal lobes and lacks red spots or wormlike back markings, whereas a brook trout has a square or slightly notched tail, red spots with blue halos, and vermiculations along the back."
+          ],
+          [
+            "Which trout tolerates slightly warmer water?",
+            "Per Minnesota DNR, brown trout are the hardiest of the four common stream trout and can tolerate water somewhat warmer and less clear than rainbow trout and especially brook trout require."
+          ],
+          [
+            "Do you need a special stamp to fish for trout?",
+            "Many US states require a trout stamp or endorsement in addition to a base freshwater fishing licence when fishing designated trout waters or keeping trout. Check the state fishing licence guide before your trip."
+          ]
+        ],
+        "sources": [
+          [
+            "Minnesota DNR — Trout Overview",
+            "https://www.dnr.state.mn.us/fish/trout/index.html"
+          ],
+          [
+            "Missouri Department of Conservation — Rainbow Trout",
+            "https://mdc.mo.gov/discover-nature/field-guide/rainbow-trout"
+          ],
+          [
+            "Missouri Department of Conservation — Brown Trout",
+            "https://mdc.mo.gov/discover-nature/field-guide/brown-trout"
+          ],
+          [
+            "Michigan DNR — Brook Trout",
+            "https://www.michigan.gov/dnr/education/michigan-species/fish-species/brook-trout"
+          ],
+          [
+            "Michigan DNR — Lake Trout",
+            "https://www.michigan.gov/dnr/education/michigan-species/fish-species/lake-trout"
+          ],
+          [
+            "Washington DFW — Cutthroat Trout",
+            "https://wdfw.wa.gov/species-habitats/species/oncorhynchus-clarkii"
+          ]
+        ]
+      }
     },
     {
       "id": "trout-cod",

@@ -5,6 +5,8 @@ PAGES = {
 }
 
 CORRECTIONS = [
+    ('December 6, 2026', 'Sailfish species page', 'Replaced a tourism-board link (visitfloridakeys.com) with NOAA Fisheries Atlantic billfish minimum sizes (63-inch LJFL), 50 CFR 635.21 tournament circle-hook and in-water release rules, and FishBase records for Atlantic and Indo-Pacific sailfish.'),
+    ('December 6, 2026', 'Head-term species ID pages and US fishing hubs', 'Added agency-verified identification tables, regulations, and FAQs for trout, catfish, crappie, perch, bluefin tuna, sailfish, peacock bass, cod, and mackerel, plus US and state fishing hubs (Florida, California, Washington, Montana), all remaining trip types (big-game, lake-reservoir, bank-wading), and ponds and big-river environments.'),
     ('December 6, 2026', 'Non-resident fishing license cost table (Colorado row)', 'Added Colorado CPW $9.13 additional-day pricing so the 3-day cell ($52.92) and 7-day cell ($89.44) match the state licence page rather than jumping to the 5-day ($53.80) and annual ($136.77) prices.'),
     ('December 6, 2026', 'Montana and Georgia fishing licences', 'Added the Montana FWP Online Licensing Service 2.9% + $0.30 processing fee note to clarify counter vs online totals, and replaced placeholder Georgia trout wording with published Georgia DNR Trout License fees ($10 resident / $25 non-resident annual; $5 / $10 1-day).'),
     ('December 6, 2026', 'White bass species page', 'Replaced an incorrect NOAA Fisheries marine regulation link on freshwater white bass (Morone chrysops) with Texas Parks and Wildlife, Missouri Department of Conservation and Minnesota DNR freshwater references.'),
