@@ -12,6 +12,10 @@ MODIFIED = '2026-12-06'
 
 # path -> (marker the answer block goes before, marker the detail block goes before; None = end of body)
 PLACES = {
+    '/continents/': ('<section class="section library-section">', '<section class="wrap prose-block" data-recovery-hub-children>'),
+    '/environments/bayous-coastal-marsh/': ('<section class="section article-section">', '<section class="wrap prose-block" data-related-collections>'),
+    '/north-america/united-states/massachusetts/': ('<section class="section library-section">', '<section class="wrap prose-block" data-related-collections>'),
+    '/north-america/canada/manitoba/': ('<section class="section library-section">', '<section class="wrap prose-block" data-related-collections>'),
     '/continents/south-america/': ('<section class="section library-section">', '<section class="wrap prose-block" data-related-collections>'),
     '/continents/europe/': ('<section class="section library-section">', '<section class="wrap prose-block" data-related-collections>'),
     '/continents/oceania/': ('<section class="section library-section">', '<section class="wrap prose-block" data-related-collections>'),
@@ -271,6 +275,7 @@ def dedupe_schema(html):
         return data['@graph'] if isinstance(data, dict) and '@graph' in data else [data]
     articles = [(i, n) for i, data in enumerate(parsed) for n in nodes(data) if isinstance(n, dict) and n.get('@type') == 'Article']
     crumbs = [(i, n) for i, data in enumerate(parsed) for n in nodes(data) if isinstance(n, dict) and n.get('@type') == 'BreadcrumbList']
+    faqs = [(i, n) for i, data in enumerate(parsed) for n in nodes(data) if isinstance(n, dict) and n.get('@type') == 'FAQPage']
     drop = []
     if len(articles) > 1:
         keep = articles[0][1]
@@ -284,6 +289,15 @@ def dedupe_schema(html):
     if len(crumbs) > 1:
         best = max(crumbs, key=lambda c: len(c[1].get('itemListElement', [])))
         drop += [c for c in crumbs if c[1] is not best[1]]
+    if len(faqs) > 1:
+        keep_faq = faqs[0][1]
+        seen_q = {q.get('name', '').strip().casefold() for q in keep_faq.get('mainEntity', []) if isinstance(q, dict)}
+        for i, n in faqs[1:]:
+            for q in n.get('mainEntity', []):
+                if isinstance(q, dict) and q.get('name', '').strip().casefold() not in seen_q:
+                    keep_faq.setdefault('mainEntity', []).append(q)
+                    seen_q.add(q.get('name', '').strip().casefold())
+            drop.append((i, n))
     if not drop:
         return html
     for i, n in drop:

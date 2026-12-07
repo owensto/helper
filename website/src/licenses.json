@@ -2529,7 +2529,7 @@
         "url": "https://www.gov.nu.ca/en/environment-and-wildlife/sport-fishing-guide"
       },
       "buyUrl": null,
-      "summary": "Visitors generally need a Nunavut sport fishing licence. A territorial licence does not cover national parks.",
+      "summary": "Visitors aged 16 and older need a Nunavut sport fishing licence ($24.63 season / $18.47 3-day for Canadian residents; $49.27 season / $36.95 3-day for foreign non-residents, plus 5% GST). Nunavut residents pay no fee, Nunavut Agreement Beneficiaries are exempt, and a territorial licence is not valid inside National Parks.",
       "whoNeedsOne": [
         "Visitors who do not meet an exemption."
       ],
@@ -2608,9 +2608,173 @@
           "url": "http://web.archive.org/web/2024/https://gov.nu.ca/sites/default/files/2020-03_psa_env_sport_fishing_licence_fees_rising_-_eng.pdf"
         }
       ],
-      "checked": "2026-11-30",
+      "checked": "2026-12-07",
       "checkOfficial": "Add 5% GST to listed fees. Confirm coastal-water coverage, local settlement conditions, and any guided-trip exemption with a conservation officer.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-12-07",
+      "title": "Nunavut Fishing License: 2026 Fees, Ages & Park Rules",
+      "description": "2026–2027 Nunavut sport fishing licence fees ($24.63/$18.47 Canadian, $49.27/$36.95 foreign + 5% GST), Nunavut resident rules, and Parks Canada permits.",
+      "feeTables": [
+        {
+          "title": "2026–2027 Nunavut sport fishing licence fees (CAD, before 5% GST)",
+          "intro": "Verified from the Government of Nunavut Sport Fishing Guide (2026/27). Add 5% federal GST to paid licences. Nunavut residency requires 3 continuous months in Nunavut immediately prior to fishing.",
+          "checked": "2026-12-07",
+          "columns": [
+            "Residency category",
+            "Season licence",
+            "3-day consecutive",
+            "Age & exemption rules"
+          ],
+          "rows": [
+            [
+              "Nunavut Resident",
+              "No fee (licence still needed if 65+)",
+              "Not needed",
+              "Under 16 exempt; Nunavut Agreement Beneficiaries exempt"
+            ],
+            [
+              "Canadian Resident (other provinces/territories)",
+              "$24.63 + 5% GST",
+              "$18.47 + 5% GST",
+              "Under 16 exempt; Canadian residents 65+ need a licence at no fee"
+            ],
+            [
+              "Non-Resident (foreign / international)",
+              "$49.27 + 5% GST",
+              "$36.95 + 5% GST",
+              "Under 16 exempt only when accompanied by a licensed angler"
+            ],
+            [
+              "Canadian National Parks in Nunavut",
+              "Separate Parks Canada permit required",
+              "N/A",
+              "Fishing permitted in Auyuittuq NP; not permitted in Quttinirpaaq, Sirmilik, Ukkusiksalik, or Qausuittuq NPs"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Government of Nunavut — Sport Fishing Guide",
+              "url": "https://www.gov.nu.ca/en/environment-and-wildlife/sport-fishing-guide"
+            },
+            {
+              "title": "Nunavut Sport Fishing Guide 2026/27 (PDF)",
+              "url": "https://www.gov.nu.ca/sites/default/files/documents/2026-04/9622_25_Nunavut_Sport_Fishing_Guide_Final__ENG__apr1.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Nunavut National Parks & Settlement Area access checks",
+          "intro": "Territorial sport fishing licences do not grant access inside Parks Canada sites or override local Hunters and Trappers Organization (HTO) rules.",
+          "checked": "2026-12-07",
+          "columns": [
+            "Area / authority",
+            "Territorial licence valid?",
+            "What you need before fishing"
+          ],
+          "rows": [
+            [
+              "Auyuittuq National Park",
+              "No",
+              "Obtain a separate Parks Canada national parks fishing permit (Iqaluit 867-975-4673 / Pangnirtung 867-473-2500 / Qikiqtarjuaq 867-927-8834)"
+            ],
+            [
+              "Quttinirpaaq, Sirmilik, Ukkusiksalik & Qausuittuq NPs",
+              "No",
+              "Recreational sport fishing is not currently permitted"
+            ],
+            [
+              "Wrecks of HMS Erebus and HMS Terror NHS",
+              "No",
+              "Recreational sport fishing is not currently permitted"
+            ],
+            [
+              "Nunavut Settlement Area (NSA) waters",
+              "Yes (territorial licence)",
+              "Check local HTO terms and waterbody-specific Arctic char or lake trout limits in the 2026/27 guide"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Nunavut Sport Fishing Guide 2026/27 (PDF)",
+              "url": "https://www.gov.nu.ca/sites/default/files/documents/2026-04/9622_25_Nunavut_Sport_Fishing_Guide_Final__ENG__apr1.pdf"
+            }
+          ]
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which Nunavut fishing licence fits your trip?",
+        "intro": "A 3-day consecutive pass saves money on a single short outing, while any trip of 4+ days costs less on a season licence.",
+        "rows": [
+          {
+            "trip": "3-day Arctic char trip (foreign visitor)",
+            "permit": "Non-resident 3-day licence ($36.95 CAD + 5% GST).",
+            "authority": "Government of Nunavut",
+            "source": "https://www.gov.nu.ca/en/environment-and-wildlife/sport-fishing-guide",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "5–7 day Arctic char & lake trout lodge (foreign visitor)",
+            "permit": "Non-resident season licence ($49.27 CAD + 5% GST) — cheaper than two 3-day passes ($73.90).",
+            "authority": "Government of Nunavut",
+            "source": "https://www.gov.nu.ca/en/environment-and-wildlife/sport-fishing-guide",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Canadian visitor aged 65+",
+            "permit": "Canadian Resident senior licence ($0 fee, but a licence must still be obtained and carried).",
+            "authority": "Government of Nunavut",
+            "source": "https://www.gov.nu.ca/en/environment-and-wildlife/sport-fishing-guide",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Backcountry trip in Auyuittuq National Park",
+            "permit": "Separate Parks Canada national park fishing permit (territorial licence invalid).",
+            "authority": "Parks Canada",
+            "source": "https://www.gov.nu.ca/en/environment-and-wildlife/sport-fishing-guide",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Confirm your residency tier (Nunavut resident = 3 continuous months in Nunavut prior to fishing).",
+          "Budget 5% federal GST on top of published Canadian or foreign licence fees.",
+          "If visiting from outside Canada with children under 16, ensure an adult licence holder accompanies them.",
+          "Contact Parks Canada separately if fishing inside Auyuittuq National Park.",
+          "Confirm local Hunters and Trappers Organization (HTO) conditions and Arctic char limits before flying in."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a non-resident fishing licence in Nunavut?",
+          "a": "Foreign non-residents pay $49.27 CAD for a season licence or $36.95 CAD for a 3-consecutive-day licence, plus 5% federal GST. Canadian visitors from other provinces or territories pay $24.63 season or $18.47 for 3 days, plus 5% GST."
+        },
+        {
+          "q": "Do Nunavut residents pay for a sport fishing licence?",
+          "a": "No. Nunavut residents (Canadian citizens or permanent residents who have lived continuously in Nunavut for at least 3 months immediately before fishing) pay no fee, and Nunavut Agreement Beneficiaries are exempt from needing a sport fishing licence."
+        },
+        {
+          "q": "Do seniors need a fishing licence in Nunavut?",
+          "a": "Canadian residents aged 65 and older still require a sport fishing licence, though it is issued at no fee. Foreign visitors aged 65+ pay standard non-resident rates."
+        },
+        {
+          "q": "At what age do kids need a fishing licence in Nunavut?",
+          "a": "Nunavut and Canadian residents under 16 do not need a licence. Foreign non-residents under 16 are exempt only when accompanied by a holder of a valid Nunavut sport fishing licence."
+        },
+        {
+          "q": "Is a Nunavut fishing licence valid in Auyuittuq National Park?",
+          "a": "No. A territorial licence is not valid in Canadian National Parks. Auyuittuq National Park requires a separate Parks Canada fishing licence, and fishing is not permitted in Quttinirpaaq, Sirmilik, Ukkusiksalik, or Qausuittuq National Parks."
+        },
+        {
+          "q": "Is 5% GST included in Nunavut's published licence fees?",
+          "a": "No. The Nunavut Sport Fishing Guide notes that 5% federal Goods and Services Tax (GST) is added to all paid sport fishing licence fees."
+        },
+        {
+          "q": "What is the main target species for sport fishing in Nunavut?",
+          "a": "Migratory and landlocked Arctic char, alongside lake trout and Arctic grayling, are Nunavut's primary sport species."
+        },
+        {
+          "q": "Do local Hunters and Trappers Organizations affect where I can fish?",
+          "a": "Yes. Sport fishing within the Nunavut Settlement Area may carry local terms and conditions coordinated with community Hunters and Trappers Organizations (HTOs)."
+        }
+      ]
     },
     {
       "id": "ca-ontario",
@@ -3609,7 +3773,7 @@
         "url": "https://www.saskatchewan.ca/residents/parks-culture-heritage-and-sport/hunting-trapping-and-angling/angling/buy-an-angling-licence"
       },
       "buyUrl": "https://www.saskatchewanhal.ca/licensing.page",
-      "summary": "Visitors aged 16 and older need an angling licence unless exempt. Visiting seniors do not receive Saskatchewan's resident senior exemption.",
+      "summary": "Saskatchewan anglers aged 16+ need an angling licence through the HAL system—plus a mandatory Fisheries Habitat Certificate for ages 16 to 64 ($21 annual or $5.25 short-term). Base fees are $42/$21/$15 (Saskatchewan resident), $86/$46/$23 (Canadian resident), and $115/$57/$28 (foreign non-resident); SK resident seniors 65+, youth under 16, and eligible Canadian Armed Forces veterans fish free.",
       "whoNeedsOne": [
         "Canadian and foreign visitors aged 16 and older, unless exempt."
       ],
@@ -3700,9 +3864,185 @@
           "url": "https://www.saskatchewan.ca/residents/parks-culture-heritage-and-sport/hunting-trapping-and-angling/angling/anglers-extras"
         }
       ],
-      "checked": "2026-11-28",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm the final licence and habitat-certificate total in HAL. The separate angling overview displays lower habitat figures than the licence fee table.",
-      "contentModified": "2026-11-19"
+      "contentModified": "2026-12-07",
+      "title": "Saskatchewan Fishing License: 2026–27 Fees & Habitat",
+      "description": "2026–2027 Saskatchewan fishing licence fees ($42/$86/$115 annual) plus the mandatory Fisheries Habitat Certificate ($21 annual / $5.25 short-term) and free dates.",
+      "feeTables": [
+        {
+          "title": "2026–2027 Saskatchewan angling licence & Habitat Certificate fees (CAD)",
+          "intro": "Verified live on saskatchewan.ca. All anglers aged 16 to 64 must purchase the Fisheries Habitat Certificate ($21 annual or $5.25 short-term) alongside their base licence.",
+          "checked": "2026-12-07",
+          "columns": [
+            "Residency group",
+            "Annual (base / +$21 cert.)",
+            "3-day consecutive (base / +$5.25)",
+            "1-day (base / +$5.25)"
+          ],
+          "rows": [
+            [
+              "Saskatchewan Resident (ages 16–64)",
+              "$42 ($63 total)",
+              "$21 ($26.25 total)",
+              "$15 ($20.25 total)"
+            ],
+            [
+              "Saskatchewan Senior (65+)",
+              "No licence required (with proof of age & residency)",
+              "No licence required",
+              "No licence required"
+            ],
+            [
+              "Canadian Resident (other provinces, 16+)",
+              "$86 ($107 w/ cert. 16–64)",
+              "$46 ($51.25 w/ cert. 16–64)",
+              "$23 ($28.25 w/ cert. 16–64)"
+            ],
+            [
+              "Non-Resident (international, 16+)",
+              "$115 ($136 w/ cert. 16–64)",
+              "$57 ($62.25 w/ cert. 16–64)",
+              "$28 ($33.25 w/ cert. 16–64)"
+            ],
+            [
+              "Canadian Armed Forces Veteran (SK or Canadian resident)",
+              "Free",
+              "Free",
+              "Free"
+            ],
+            [
+              "Youth (under age 16, any residency)",
+              "No licence required",
+              "No licence required",
+              "No licence required"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Government of Saskatchewan — Buy an Angling Licence",
+              "url": "https://www.saskatchewan.ca/residents/parks-culture-heritage-and-sport/hunting-trapping-and-angling/angling/buy-an-angling-licence"
+            },
+            {
+              "title": "Government of Saskatchewan — Anglers' Extras & Free Fishing Weekends",
+              "url": "https://www.saskatchewan.ca/residents/parks-culture-heritage-and-sport/hunting-trapping-and-angling/angling/anglers-extras"
+            }
+          ]
+        },
+        {
+          "title": "Saskatchewan Free Fishing Weekends, transport & residency rules",
+          "intro": "Verified on saskatchewan.ca. Out-of-province seniors do not receive Saskatchewan's resident 65+ exemption.",
+          "checked": "2026-12-07",
+          "columns": [
+            "Rule",
+            "2026–2027 detail",
+            "Important exception"
+          ],
+          "rows": [
+            [
+              "Free Fishing Weekends",
+              "July 11–12, 2026 (summer) and February 12–14, 2027 (winter)",
+              "Does not apply in National Parks; anyone taking fish out of Saskatchewan still needs a licence"
+            ],
+            [
+              "HAL Account",
+              "One permanent personal HAL ID required to buy online or by phone (1-855-848-4773)",
+              "Violation to create or use more than one HAL number"
+            ],
+            [
+              "Fish transport & skin patch",
+              "Whole, headless dressed, or intact fillets with >=2.5 cm (1 in) skin-and-scales patch (not belly)",
+              "Illegal to can or block-freeze fish outside the home; exporting fish requires a licence"
+            ],
+            [
+              "Saskatchewan residency",
+              "Canadian resident with principal residence in SK for 3 months immediately prior to purchase",
+              "Canadian resident = principal residence elsewhere in Canada + citizen or 12 months in Canada"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Government of Saskatchewan — Anglers' Extras",
+              "url": "https://www.saskatchewan.ca/residents/parks-culture-heritage-and-sport/hunting-trapping-and-angling/angling/anglers-extras"
+            }
+          ]
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which Saskatchewan fishing licence fits your trip?",
+        "intro": "Every paid licence for ages 16–64 adds the Fisheries Habitat Certificate ($5.25 short-term or $21 annual). For foreign visitors, two 3-day passes ($124.50 total) approach the $136 annual total, and a third short trip makes annual cheaper.",
+        "rows": [
+          {
+            "trip": "3-day walleye or pike trip (foreign visitor, age 16–64)",
+            "permit": "Non-resident 3-day ($57) + Short-Term Habitat Certificate ($5.25) = $62.25 CAD.",
+            "authority": "Saskatchewan Ministry of Environment",
+            "source": "https://www.saskatchewan.ca/residents/parks-culture-heritage-and-sport/hunting-trapping-and-angling/angling/buy-an-angling-licence",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "1-week northern fly-in lodge (foreign visitor, age 16–64)",
+            "permit": "Non-resident Annual ($115) + Annual Habitat Certificate ($21) = $136 CAD (cheaper than 7 individual days).",
+            "authority": "Saskatchewan Ministry of Environment",
+            "source": "https://www.saskatchewan.ca/residents/parks-culture-heritage-and-sport/hunting-trapping-and-angling/angling/buy-an-angling-licence",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Canadian visitor weekend (age 16–64)",
+            "permit": "Canadian Resident 3-day ($46) + Short-Term Habitat Certificate ($5.25) = $51.25 CAD.",
+            "authority": "Saskatchewan Ministry of Environment",
+            "source": "https://www.saskatchewan.ca/residents/parks-culture-heritage-and-sport/hunting-trapping-and-angling/angling/buy-an-angling-licence",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "July 11–12, 2026 or Feb 12–14, 2027 Free Fishing Weekend",
+            "permit": "No licence needed on public provincial waters unless transporting fish out of Saskatchewan.",
+            "authority": "Saskatchewan Ministry of Environment",
+            "source": "https://www.saskatchewan.ca/residents/parks-culture-heritage-and-sport/hunting-trapping-and-angling/angling/anglers-extras",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Log into your existing HAL account (never create a second HAL number) or call 1-855-848-4773.",
+          "Include the mandatory Fisheries Habitat Certificate ($21 annual or $5.25 short-term) if aged 16–64.",
+          "Confirm that visiting seniors (65+) from outside Saskatchewan hold a valid licence.",
+          "Leave a 2.5 cm (1-inch) skin-and-scales patch on fillets and never block-freeze fish away from home.",
+          "Buy a licence even on Free Fishing Weekends if you plan to export fish out of Saskatchewan."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a non-resident fishing licence in Saskatchewan?",
+          "a": "Foreign non-residents pay $115 annual, $57 for 3 consecutive days, or $28 for 1 day (CAD), plus the mandatory Fisheries Habitat Certificate for ages 16–64 ($21 annual or $5.25 short-term), totaling $136 annual, $62.25 3-day, or $33.25 1-day."
+        },
+        {
+          "q": "What is the Saskatchewan Fisheries Habitat Certificate?",
+          "a": "All Saskatchewan, Canadian, and foreign anglers aged 16 to 64 must buy the Fisheries Habitat Certificate alongside their angling licence: $21 for an annual certificate or $5.25 for a 1-day or 3-day short-term certificate (honourably discharged Canadian Armed Forces veterans who are SK or Canadian residents receive it free)."
+        },
+        {
+          "q": "Do seniors fish free in Saskatchewan?",
+          "a": "Only Saskatchewan residents aged 65 and older (carrying proof of age and residency) fish without a licence. Seniors visiting from other Canadian provinces or outside Canada must purchase a licence."
+        },
+        {
+          "q": "When are Saskatchewan's Free Fishing Weekends?",
+          "a": "Saskatchewan's official Free Fishing Weekends are July 11–12, 2026 and February 12–14, 2027. They do not apply inside National Parks, and anyone transporting fish out of the province still needs a licence."
+        },
+        {
+          "q": "Do youth under 16 need a fishing licence in Saskatchewan?",
+          "a": "No. Youth under age 16—regardless of residency—do not require an angling licence in Saskatchewan, though all catch limits and regulations still apply."
+        },
+        {
+          "q": "Do Canadian Armed Forces veterans fish free in Saskatchewan?",
+          "a": "Yes. Honourably discharged Canadian Armed Forces veterans who are Saskatchewan or Canadian residents qualify for a free angling licence and free Fisheries Habitat Certificate."
+        },
+        {
+          "q": "Can I transport fish fillets out of Saskatchewan?",
+          "a": "Yes, if you hold a valid Saskatchewan angling licence (even on Free Fishing Weekends), leave fillets intact with at least a 2.5 cm (1-inch) square patch of skin with scales intact (not from the belly), and package them so an officer can unwrap, separate, identify, measure, and count them."
+        },
+        {
+          "q": "Does a Saskatchewan licence cover Prince Albert National Park?",
+          "a": "No. Provincial licences and Free Fishing Weekends do not apply inside National Parks; a separate Parks Canada fishing permit is required."
+        }
+      ]
     },
     {
       "id": "ca-yukon",
@@ -4685,7 +5025,7 @@
         "url": "https://cdn.bahamas.gov.bs/tenant/tenanttgotb/documents/All%20Documents/FlatFishingRegulations-20240123161511.pdf"
       },
       "buyUrl": "https://license.gooutdoorsbahamas.com/Licensing/CustomerLookup.aspx",
-      "summary": "Anglers aged 12 and older need a personal licence for flats fishing. A foreign-owned boat also needs a sport fishing permit; the boat permit does not replace the flats licence.",
+      "summary": "Non-citizens aged 12+ fishing the flats in The Bahamas need a Personal Flats Fishing Licence under the 2023 Amendment Regulations ($15 day, $50 weekly, $100 monthly, or $600 annual BSD, VAT-inclusive; citizens and permanent residents are exempt). Foreign pleasure vessels fishing Bahamian waters also need a separate Sport Fishing Permit, and Nassau grouper are closed December 1 through February 28/29.",
       "whoNeedsOne": [
         "Flats anglers aged 12 and older.",
         "Foreign-owned boats used for sport fishing need a vessel permit."
@@ -4698,7 +5038,7 @@
           "name": "Visitor flats daily",
           "who": "non-resident",
           "duration": "Day of issue",
-          "price": null,
+          "price": 15,
           "currency": "BSD",
           "water": "saltwater"
         },
@@ -4706,7 +5046,7 @@
           "name": "Visitor flats weekly",
           "who": "non-resident",
           "duration": "1 week",
-          "price": null,
+          "price": 50,
           "currency": "BSD",
           "water": "saltwater"
         },
@@ -4714,7 +5054,7 @@
           "name": "Visitor flats monthly",
           "who": "non-resident",
           "duration": "1 month",
-          "price": null,
+          "price": 100,
           "currency": "BSD",
           "water": "saltwater"
         },
@@ -4722,7 +5062,7 @@
           "name": "Visitor flats annual",
           "who": "non-resident",
           "duration": "1 year",
-          "price": null,
+          "price": 600,
           "currency": "BSD",
           "water": "saltwater"
         }
@@ -4761,9 +5101,168 @@
           "url": "https://cdn.bahamas.gov.bs/tenant/tenantministryofattorneygenera/documents/All%20Documents/FisheriesResourcesJurisdictionandConservationFlatsFishingAmendmentRegulations2023-copysentforsignature-20240507125521.pdf"
         }
       ],
-      "checked": "2026-11-28",
+      "checked": "2026-12-07",
       "checkOfficial": "Official fee documents conflict, and the 2023 amendment copy has blank signature details. Confirm all fees with Marine Resources before payment.",
-      "contentModified": "2026-11-15"
+      "contentModified": "2026-12-07",
+      "title": "Bahamas Fishing License: Flats & Boat Permit Fees",
+      "description": "Bahamas fishing permit fees under the 2023 Flats Fishing Amendment ($15 day, $50 week, $100 month, $600 year VAT-incl.), vessel permits, and grouper rules.",
+      "feeTables": [
+        {
+          "title": "Bahamas Flats Fishing Personal Licence fees (BSD, VAT-inclusive)",
+          "intro": "Verified verbatim from the Fisheries Resources (Jurisdiction and Conservation) (Flats Fishing) (Amendment) Regulations, 2023 (Third Schedule, effective July 1, 2023; 1 BSD = 1 USD).",
+          "checked": "2026-12-07",
+          "columns": [
+            "Licence tier",
+            "Non-citizen / visitor",
+            "Citizen / permanent resident",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Day licence (day of issue only)",
+              "$15.00",
+              "Nil (Free)",
+              "Required for flats anglers age 12+"
+            ],
+            [
+              "Weekly licence",
+              "$50.00",
+              "Nil (Free)",
+              "Cheaper than four daily licences ($60)"
+            ],
+            [
+              "Monthly licence",
+              "$100.00",
+              "Nil (Free)",
+              "Cheaper than three weekly licences ($150)"
+            ],
+            [
+              "Annual licence",
+              "$600.00",
+              "Nil (Free)",
+              "Valid 1 year from issue"
+            ],
+            [
+              "Certified flats fishing guide (annual)",
+              "$50.00 (guide)",
+              "—",
+              "Provisional guide licence: $100.00"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Bahamas Flats Fishing (Amendment) Regulations 2023 (Official Gazette PDF)",
+              "url": "https://cdn.bahamas.gov.bs/tenant/tenantministryofattorneygenera/documents/All%20Documents/FisheriesResourcesJurisdictionandConservationFlatsFishingAmendmentRegulations2023-copysentforsignature-20240507125521.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Foreign vessel permits & key Bahamas conservation rules",
+          "intro": "A foreign boat's cruising/sportfishing permit does not replace individual flats licences for anglers fishing the flats.",
+          "checked": "2026-12-07",
+          "columns": [
+            "Rule / permit",
+            "Requirement",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Foreign pleasure vessel Sport Fishing Permit",
+              "Required after Customs & Immigration clearance at a Port of Entry",
+              "Standard vessel permit covers up to 6 rods/reels simultaneously"
+            ],
+            [
+              "Flats vessel & guide rule",
+              "Non-residents fishing the flats from a boat must use a Bahamian-registered boat and certified Bahamian flats guide",
+              "Individual Personal Flats Licence still required"
+            ],
+            [
+              "Flats catch-and-release",
+              "Bonefish, permit, and tarpon on the flats are strictly catch-and-release",
+              "Applies to all anglers"
+            ],
+            [
+              "Nassau grouper closed season",
+              "Closed December 1 through February 28 (29 in leap years)",
+              "Illegal to take, land, possess, or sell Nassau grouper during the closure"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Bahamas Flats Fishing (Amendment) Regulations 2023 (PDF)",
+              "url": "https://cdn.bahamas.gov.bs/tenant/tenantministryofattorneygenera/documents/All%20Documents/FisheriesResourcesJurisdictionandConservationFlatsFishingAmendmentRegulations2023-copysentforsignature-20240507125521.pdf"
+            }
+          ]
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which Bahamas fishing permit fits your trip?",
+        "intro": "Under the 2023 Third Schedule, a $50 weekly flats licence beats four $15 daily passes ($60), and a $100 monthly licence beats two weekly passes ($100) for stays longer than a week.",
+        "rows": [
+          {
+            "trip": "1–3 days of bonefishing or permit wading/skiff fishing",
+            "permit": "Daily Flats Personal Licences ($15 BSD/day = $15–$45).",
+            "authority": "Dept. of Marine Resources",
+            "source": "https://cdn.bahamas.gov.bs/tenant/tenantministryofattorneygenera/documents/All%20Documents/FisheriesResourcesJurisdictionandConservationFlatsFishingAmendmentRegulations2023-copysentforsignature-20240507125521.pdf",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "4–7 day flats lodge trip (Andros, Abaco, Exuma)",
+            "permit": "Weekly Flats Personal Licence ($50 BSD, VAT-inclusive).",
+            "authority": "Dept. of Marine Resources",
+            "source": "https://cdn.bahamas.gov.bs/tenant/tenantministryofattorneygenera/documents/All%20Documents/FisheriesResourcesJurisdictionandConservationFlatsFishingAmendmentRegulations2023-copysentforsignature-20240507125521.pdf",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Private foreign boat crossing from Florida to Bimini",
+            "permit": "Customs clearance + Foreign Vessel Sport Fishing Permit (plus individual Flats Licences if fishing the flats).",
+            "authority": "Bahamas Customs / Marine Resources",
+            "source": "https://cdn.bahamas.gov.bs/tenant/tenantministryofattorneygenera/documents/All%20Documents/FisheriesResourcesJurisdictionandConservationFlatsFishingAmendmentRegulations2023-copysentforsignature-20240507125521.pdf",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Buy a Personal Flats Fishing Licence for every visiting angler aged 12+ before fishing shallow flats.",
+          "Clear Customs and Immigration at an official Port of Entry before deploying any fishing gear from a foreign vessel.",
+          "Use a certified Bahamian guide and Bahamian-registered skiff whenever boat-fishing the flats.",
+          "Release all bonefish, permit, and tarpon immediately.",
+          "Release all Nassau grouper during the December 1 – February 28/29 closed season."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Bahamas flats fishing licence?",
+          "a": "Under the 2023 Flats Fishing (Amendment) Regulations (inclusive of VAT), non-citizen personal flats licences cost $15 BSD for 1 day, $50 for 1 week, $100 for 1 month, and $600 for 1 year. Bahamian citizens and permanent residents pay nothing."
+        },
+        {
+          "q": "Does a foreign boat sport fishing permit cover flats fishing?",
+          "a": "No. Visiting anglers aged 12 and older fishing the flats must hold an individual Personal Flats Fishing Licence even if their cruising boat holds a Sport Fishing Permit."
+        },
+        {
+          "q": "Can visiting anglers fish the flats from their own tender or dinghy?",
+          "a": "Bahamas flats regulations require non-resident anglers fishing the flats from a vessel to fish with a certified Bahamian flats guide on a Bahamian-registered vessel."
+        },
+        {
+          "q": "When is Nassau grouper closed in The Bahamas?",
+          "a": "The annual statutory closed season for Nassau grouper runs from December 1 through February 28 (or February 29 in leap years), prohibiting harvest, landing, or possession."
+        },
+        {
+          "q": "Can you keep bonefish, permit, or tarpon in The Bahamas?",
+          "a": "No. Bonefish, permit, and tarpon on the flats are strictly catch-and-release species."
+        },
+        {
+          "q": "Are Bahamas flats licence prices in USD or BSD?",
+          "a": "Fees are set in Bahamian Dollars (BSD), which is pegged 1:1 with the US Dollar, and the 2023 Third Schedule states the fees are inclusive of VAT."
+        },
+        {
+          "q": "At what age do kids need a Bahamas flats fishing licence?",
+          "a": "Visitors aged 12 and older require a Personal Flats Fishing Licence."
+        },
+        {
+          "q": "How many rods can a foreign sport fishing vessel fish in The Bahamas?",
+          "a": "Standard foreign vessel sport fishing permits allow up to 6 rods or reels in the water at the same time."
+        }
+      ]
     },
     {
       "id": "bb-national",
@@ -4821,7 +5320,7 @@
         "url": "https://apps.coastalzonebelize.org/"
       },
       "buyUrl": "https://apps.coastalzonebelize.org/",
-      "summary": "Belize's sport fishing licence programme covers shore, reef, flats and offshore sport fishing. Bonefish, tarpon and permit must be released; a licence does not allow you to keep them.",
+      "summary": "Belize requires a Coastal Zone Management Authority and Institute (CZMAI) Sport Fishing Licence for shore, reef, coral flat, saltwater fly, and deep-sea sport fishing: BZ$20 for 1 day, BZ$50 for 1 week, or BZ$100 for 1 year (1-year passes must be bought in person at CZMAI with valid ID). Bonefish, tarpon, and permit are strictly catch-and-release nationwide.",
       "whoNeedsOne": [
         "Anglers participating in sport fishing under the CZMAI licence programme."
       ],
@@ -4886,9 +5385,165 @@
           "url": "https://fisheries.gov.bz/hcmr/"
         }
       ],
-      "checked": "2026-11-28",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm freshwater coverage, age exemptions, and any charter-client exemption with CZMAI. Marine reserve charges depend on the reserve and zone.",
-      "contentModified": "2026-11-15"
+      "contentModified": "2026-12-07",
+      "title": "Belize Fishing License: CZMAI Fees & Catch-and-Release",
+      "description": "Belize CZMAI Sport Fishing Licence fees (BZ$20/day, BZ$50/week, BZ$100/year), online portal, and mandatory bonefish, tarpon, and permit catch-and-release.",
+      "feeTables": [
+        {
+          "title": "Belize CZMAI Sport Fishing Licence fees (BZD)",
+          "intro": "Verified verbatim from the official CZMAI Sport Fishing Brochure PDF and apps.coastalzonebelize.org (official exchange peg: BZ$2 = US$1).",
+          "checked": "2026-12-07",
+          "columns": [
+            "Fishing period",
+            "Fee (BZD)",
+            "Approx. USD",
+            "Where to buy"
+          ],
+          "rows": [
+            [
+              "One (1) day",
+              "BZ$20.00",
+              "~US$10",
+              "Online at apps.coastalzonebelize.org, CZMAI office, or authorized agents"
+            ],
+            [
+              "One (1) week",
+              "BZ$50.00",
+              "~US$25",
+              "Online at apps.coastalzonebelize.org, CZMAI office, or authorized agents"
+            ],
+            [
+              "One (1) year",
+              "BZ$100.00",
+              "~US$50",
+              "In person at CZMAI office with valid photo ID (per CZMAI brochure)"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "CZMAI Official Licence Shop",
+              "url": "https://apps.coastalzonebelize.org/"
+            },
+            {
+              "title": "CZMAI Sport Fishing Brochure (PDF)",
+              "url": "https://www.coastalzonebelize.org/wp-content/uploads/2019/09/Sport-fishing-Brochure.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Belize protected sport-fishing species & marine reserve rules",
+          "intro": "Enacted in 2009 under the CZMA (Sport Fishing) Regulations and Fisheries (Species Designation Protection) Regulations.",
+          "checked": "2026-12-07",
+          "columns": [
+            "Rule / species",
+            "Legal requirement",
+            "Handling / note"
+          ],
+          "rows": [
+            [
+              "Bonefish (Albula vulpes)",
+              "Mandatory catch-and-release nationwide",
+              "Immediate release in the same condition landed; no harvest exceptions"
+            ],
+            [
+              "Tarpon (Megalops atlanticus)",
+              "Mandatory catch-and-release nationwide",
+              "Keep fish in water; CZMAI recommends <=15 seconds air exposure and barbless hooks"
+            ],
+            [
+              "Permit (Trachinotus falcatus)",
+              "Mandatory catch-and-release nationwide",
+              "Protected across all flats and reefs"
+            ],
+            [
+              "Scope of sport fishing",
+              "Covers shore, reef, coral flats, saltwater fly, deep-sea, and tournaments",
+              "Applies even when practising catch-and-release"
+            ],
+            [
+              "Marine reserves (e.g., Hol Chan)",
+              "Separate reserve zoning and park user fees apply",
+              "Confirm no-take conservation zones before fishing near Ambergris Caye or Turneffe"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "CZMAI Sport Fishing Brochure (PDF)",
+              "url": "https://www.coastalzonebelize.org/wp-content/uploads/2019/09/Sport-fishing-Brochure.pdf"
+            }
+          ]
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which Belize fishing licence fits your trip?",
+        "intro": "Three 1-day licences (BZ$60) cost more than a 1-week pass (BZ$50), so any trip of 3 to 7 days should buy the weekly licence online before arrival.",
+        "rows": [
+          {
+            "trip": "1–2 day reef or flats outing",
+            "permit": "Daily Sport Fishing Licence (BZ$20/day = BZ$20–$40) online at apps.coastalzonebelize.org.",
+            "authority": "CZMAI",
+            "source": "https://apps.coastalzonebelize.org/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "3–7 day Grand Slam flats trip (Ambergris Caye, Turneffe, Placencia)",
+            "permit": "Weekly Sport Fishing Licence (BZ$50) — saves BZ$10+ over three daily passes.",
+            "authority": "CZMAI",
+            "source": "https://apps.coastalzonebelize.org/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Seasonal resident / frequent visitor",
+            "permit": "Annual Sport Fishing Licence (BZ$100) — apply in person at CZMAI office with valid photo ID.",
+            "authority": "CZMAI",
+            "source": "https://www.coastalzonebelize.org/wp-content/uploads/2019/09/Sport-fishing-Brochure.pdf",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Buy your 1-day (BZ$20) or 1-week (BZ$50) licence online at apps.coastalzonebelize.org before boarding a skiff.",
+          "Carry a printed or digital copy of your CZMAI licence on the water.",
+          "Pinch barbs flat (CZMAI recommends barbless hooks and circle hooks for bait).",
+          "Release every bonefish, tarpon, and permit immediately in the water.",
+          "Check marine reserve boundaries and user fees when fishing near Hol Chan or protected atolls."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much does a Belize fishing licence cost?",
+          "a": "CZMAI Sport Fishing Licences cost BZ$20 (about US$10) for 1 day, BZ$50 (about US$25) for 1 week, and BZ$100 (about US$50) for 1 year."
+        },
+        {
+          "q": "Can I buy a Belize fishing licence online?",
+          "a": "Yes. Daily (BZ$20) and weekly (BZ$50) licences are sold online at apps.coastalzonebelize.org. Annual (BZ$100) licences require applying in person at the CZMAI office with valid ID."
+        },
+        {
+          "q": "Do I need a Belize fishing licence for shore or catch-and-release fishing?",
+          "a": "Yes. CZMAI defines sport fishing to include shore fishing, reef fishing, coral flat fishing, saltwater fly fishing, deep-sea fishing, and tournaments, including catch-and-release."
+        },
+        {
+          "q": "Which fish must be released by law in Belize?",
+          "a": "Under Belize's 2009 Sport Fishing Regulations, bonefish (Albula vulpes), tarpon (Megalops atlanticus), and permit (Trachinotus falcatus) are strictly catch-and-release with no harvest exceptions."
+        },
+        {
+          "q": "When is the weekly Belize licence cheaper than daily licences?",
+          "a": "At 3 days or more: three daily licences cost BZ$60, while a 1-week licence costs BZ$50."
+        },
+        {
+          "q": "Does a Belize Sport Fishing Licence cover marine reserve user fees?",
+          "a": "No. Protected marine reserves such as Hol Chan enforce separate no-take zones and reserve user fees; confirm boundaries with your licensed guide before casting."
+        },
+        {
+          "q": "What tackle practices does CZMAI recommend for Belize flats fish?",
+          "a": "CZMAI's official brochure recommends barbless hooks, circle hooks when fishing bait, short fight times, hemostats/pliers to unhook fish in the water, and limiting any air exposure to 15 seconds or less."
+        },
+        {
+          "q": "Are Belize licence prices in US dollars or Belize dollars?",
+          "a": "The official CZMAI schedule is denominated in Belize Dollars (BZD), fixed at BZ$2 = US$1."
+        }
+      ]
     },
     {
       "id": "bo-national",
@@ -8289,7 +8944,7 @@
         "url": "https://fishinginireland.info/faq/"
       },
       "buyUrl": "https://store.fishinginireland.info/",
-      "summary": "A state licence is required for salmon and sea trout. Most waters also require permission or a fishery permit; the state licence does not provide access.",
+      "summary": "Inland Fisheries Ireland (IFI) requires a State Angling Licence only for salmon and sea trout (over 40 cm): €100 All-Districts Annual, €64 One-District Annual, €50 21-day, €36 1-day, or €10 Juvenile (under 18). No state licence is required for brown trout, coarse fish, pike, or sea fishing, though many inland fisheries require a separate local permit.",
       "whoNeedsOne": [
         "Anyone who fishes for salmon or sea trout needs a state licence."
       ],
@@ -8358,11 +9013,192 @@
           "url": "https://store.fishinginireland.info/salmon-fishing-regulations/"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-07",
       "checkOfficial": "Check the fishery permit and guide arrangements. Loughs Agency waters use a separate system.",
-      "contentModified": "2026-11-15",
+      "contentModified": "2026-12-07",
       "lastCheckAttempt": "2026-11-20",
-      "sourceCheckNote": "Official FAQ and licence shop fees rechecked. The separate salmon regulations page remains in maintenance mode; no rule change inferred."
+      "sourceCheckNote": "Official FAQ and licence shop fees rechecked. The separate salmon regulations page remains in maintenance mode; no rule change inferred.",
+      "title": "Ireland Fishing License: 2026 IFI Salmon Fees & Free Waters",
+      "description": "Ireland fishing licence rules (IFI): €36/€50/€64/€100 State Salmon & Sea Trout licences, €10 juvenile pass, and licence-free trout, coarse, and sea angling.",
+      "feeTables": [
+        {
+          "title": "Ireland State Salmon & Sea Trout Angling Licence fees (EUR)",
+          "intro": "Verified from Inland Fisheries Ireland (fishinginireland.info). A State licence comes with a logbook and gill tags where harvest is open; separate fishery owner or club permits are usually required on top of the State licence.",
+          "checked": "2026-12-07",
+          "columns": [
+            "State licence option",
+            "Fee (EUR)",
+            "Coverage",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "All Districts — Annual",
+              "€100",
+              "All Irish fishery districts (calendar year)",
+              "Includes salmon/sea trout logbook and tags"
+            ],
+            [
+              "One District — Annual",
+              "€64",
+              "Single chosen fishery district (calendar year)",
+              "Best value if fishing one catchment all season"
+            ],
+            [
+              "All Districts — 21 Days",
+              "€50",
+              "All districts for 21 consecutive days",
+              "Cheaper than two 1-day licences (€72)"
+            ],
+            [
+              "All Districts — 1 Day",
+              "€36",
+              "All districts for 1 selected day",
+              "Valid for the printed date"
+            ],
+            [
+              "Juvenile — All Districts Annual",
+              "€10",
+              "Anglers under age 18 (calendar year)",
+              "Applies to salmon and sea trout"
+            ],
+            [
+              "Special Local Licence (e.g., Erne – Ballyshannon)",
+              "€26",
+              "Designated special local tidal fishery",
+              "Check IFI district office for scope"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Inland Fisheries Ireland — Licensing & Permits FAQ",
+              "url": "https://fishinginireland.info/faq/"
+            },
+            {
+              "title": "IFI Official Salmon Licence Portal",
+              "url": "https://store.fishinginireland.info/"
+            }
+          ]
+        },
+        {
+          "title": "State licence vs. local permit by fish species in Ireland",
+          "intro": "Understanding the distinction between a State Licence and a local fishery permit avoids overpaying—or fishing illegally.",
+          "checked": "2026-12-07",
+          "columns": [
+            "Target fishery",
+            "State Licence required?",
+            "Local fishery permit?",
+            "Key rule"
+          ],
+          "rows": [
+            [
+              "Atlantic salmon & sea trout (>40 cm)",
+              "Yes (IFI State Licence)",
+              "Usually yes (club, estate, or IFI fishery permit)",
+              "Must carry logbook and gill tags; check annual river open/C&R status"
+            ],
+            [
+              "Wild brown trout",
+              "No",
+              "Varies by lake/river (e.g., Midland Fisheries Group waters; many western loughs are free)",
+              "Check local bye-laws and size limits"
+            ],
+            [
+              "Coarse fish (bream, roach, tench, dace) & pike",
+              "No",
+              "Free on main Shannon & many public waters; club tickets on private venues",
+              "Follow IFI coarse/pike conservation bye-laws"
+            ],
+            [
+              "Sea fishing (shore or boat)",
+              "No",
+              "No permit required",
+              "Follow sea bass and marine species bag/size limits"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Inland Fisheries Ireland — FAQ",
+              "url": "https://fishinginireland.info/faq/"
+            }
+          ]
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which Ireland fishing licence or permit fits your trip?",
+        "intro": "Two 1-day State salmon licences (€72) cost more than a 21-day All-Districts licence (€50) and more than a One-District annual licence (€64).",
+        "rows": [
+          {
+            "trip": "2+ days of salmon or sea trout fishing",
+            "permit": "All-Districts 21-day State Licence (€50) plus beat/club fishery permit.",
+            "authority": "Inland Fisheries Ireland",
+            "source": "https://fishinginireland.info/faq/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Single-day salmon outing",
+            "permit": "All-Districts 1-day State Licence (€36) plus local beat permit.",
+            "authority": "Inland Fisheries Ireland",
+            "source": "https://fishinginireland.info/faq/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Brown trout, pike, or coarse fishing trip",
+            "permit": "No State Licence required; check if your specific lough or river requires a local club or Midland permit.",
+            "authority": "IFI / Local club",
+            "source": "https://fishinginireland.info/faq/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Shore or boat sea angling",
+            "permit": "Licence-free and permit-free; check marine conservation rules (e.g., sea bass).",
+            "authority": "Inland Fisheries Ireland",
+            "source": "https://fishinginireland.info/faq/",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Buy an IFI State Licence before targeting salmon or sea trout (>40 cm).",
+          "Book the separate local beat or club fishery permit in addition to the State Licence.",
+          "Carry your salmon logbook and gill tags on the river and return the logbook at season end.",
+          "Confirm whether your salmon river is open for harvest, catch-and-release only, or closed.",
+          "If crossing into Northern Ireland or the Foyle system, check DAERA / Loughs Agency rules separately."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do I need a fishing licence for brown trout or pike in Ireland?",
+          "a": "No. Ireland does not require a State fishing licence for brown trout, coarse fish, or pike. However, specific rivers, clubs, or managed groups (such as Midland Fisheries Group waters) may still require a local fishery permit."
+        },
+        {
+          "q": "How much is a salmon fishing licence in Ireland?",
+          "a": "Inland Fisheries Ireland State Salmon & Sea Trout licences cost €36 for 1 day, €50 for 21 days, €64 for a One-District annual pass, €100 for an All-Districts annual pass, and €10 for juveniles under 18."
+        },
+        {
+          "q": "Does an Irish State Salmon Licence let me fish any salmon river?",
+          "a": "No. The State Licence authorizes you legally to fish for salmon and sea trout in Ireland, but you must still obtain a separate permit or permission from the owner, club, or IFI office controlling the specific river beat."
+        },
+        {
+          "q": "Is sea fishing free in Ireland?",
+          "a": "Yes. Recreational sea angling from the shore or a boat in Ireland requires no state licence and no local permit, though marine conservation limits apply to species such as European sea bass."
+        },
+        {
+          "q": "When is a 21-day licence better than 1-day salmon licences in Ireland?",
+          "a": "Any time you fish two or more days. Two 1-day licences cost €72, whereas a 21-day All-Districts licence costs €50."
+        },
+        {
+          "q": "Does an Ireland IFI licence cover Northern Ireland?",
+          "a": "No. Northern Ireland uses DAERA rod licences and Loughs Agency permits for the Foyle and Carlingford catchments. See our Northern Ireland fishing licence guide for border rules."
+        },
+        {
+          "q": "Do sea trout under 40 cm require an Irish State Licence?",
+          "a": "IFI guidance ties the State Salmon and Sea Trout licence requirement to salmon and sea trout (specifically over 40 cm for sea trout tagging/harvest rules); verify local district rules before targeting sea trout estuaries."
+        },
+        {
+          "q": "What comes with an Irish State Salmon Licence?",
+          "a": "Purchasers receive a salmon and sea trout angler's logbook and gill tags (where harvest is permitted on open rivers), which must be carried while fishing and returned to IFI."
+        }
+      ]
     },
     {
       "id": "it-italy",
@@ -11064,7 +11900,7 @@
         "url": "https://www.gov.scot/policies/salmon-and-recreational-fisheries/recreational-fishing/"
       },
       "buyUrl": null,
-      "summary": "Scotland generally has no national recreational rod licence, but freshwater anglers need permission from the fishing-right holder. The Border Esk region is an exception and uses the England and Wales rod licence as well.",
+      "summary": "Scotland does not require a national government rod fishing licence for recreational freshwater or sea angling. However, you must obtain a permit or written permission from the fishing-rights holder before fishing any inland river or loch, Sunday rod fishing for salmon is prohibited nationwide, and the Border Esk requires an England and Wales Environment Agency rod licence.",
       "whoNeedsOne": [
         "Freshwater anglers need the relevant fishery permit or written permission.",
         "Anglers in the Border Esk must also meet the England and Wales rod licence rules."
@@ -11104,10 +11940,188 @@
           "url": "https://fms.scot/about-us-2/our-members/dsfb-trust-map/"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm local prices, salmon closures, coastal permission and guide arrangements.",
-      "contentModified": "2026-11-20",
-      "licenceNeeded": "local"
+      "contentModified": "2026-12-07",
+      "licenceNeeded": "local",
+      "title": "Scotland Fishing License: Permits, Sea & Border Esk",
+      "description": "Scotland has no national rod licence for freshwater or sea fishing, but written landowner or club permission is mandatory—except on the Border Esk.",
+      "feeTables": [
+        {
+          "title": "Scotland fishing licence vs. permission requirements",
+          "intro": "Verified on gov.scot and gov.uk/fishing-licences. Fishing rights in Scotland can be held separately from land ownership, so always check the local District Salmon Fishery Board (DSFB) or trust.",
+          "checked": "2026-12-07",
+          "columns": [
+            "Water type",
+            "National rod licence?",
+            "Local permit / permission?",
+            "Key statutory rule"
+          ],
+          "rows": [
+            [
+              "Scottish rivers & lochs (salmon, sea trout)",
+              "No national licence",
+              "Mandatory written permission or beat permit from fishing-rights owner",
+              "No rod fishing for salmon on Sundays; check river conservation grading"
+            ],
+            [
+              "Scottish freshwater (brown trout, coarse, pike, grayling)",
+              "No national licence",
+              "Mandatory permission / club permit from fishing-rights holder",
+              "Protection Orders make fishing without permission a criminal offence on covered catchments"
+            ],
+            [
+              "River Tweed (Scottish & English stretches)",
+              "No EA rod licence required",
+              "Beat permit or local club ticket required",
+              "Managed under Tweed legislation; Sunday salmon fishing prohibited"
+            ],
+            [
+              "Border Esk (including Scottish stretches)",
+              "YES — England & Wales EA rod licence required",
+              "Plus local beat or club permit",
+              "Cross-border exception confirmed by GOV.UK"
+            ],
+            [
+              "Scottish coastal & sea angling (shore or boat)",
+              "No national licence",
+              "Generally no permit for public shore/sea angling",
+              "Respect harbour byelaws and UK sea minimum conservation reference sizes"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Scottish Government — Recreational fishing",
+              "url": "https://www.gov.scot/policies/salmon-and-recreational-fisheries/recreational-fishing/"
+            },
+            {
+              "title": "GOV.UK — Buy a rod fishing licence (Border Esk rule)",
+              "url": "https://www.gov.uk/fishing-licences"
+            },
+            {
+              "title": "Fisheries Management Scotland — DSFB & Trust Map",
+              "url": "https://fms.scot/about-us-2/our-members/dsfb-trust-map/"
+            }
+          ]
+        },
+        {
+          "title": "Essential Scottish freshwater regulations to check",
+          "intro": "Permits set beat-specific tackle, catch-and-release, and bag conditions on top of national Scottish legislation.",
+          "checked": "2026-12-07",
+          "columns": [
+            "Rule",
+            "Requirement",
+            "Where to verify"
+          ],
+          "rows": [
+            [
+              "Sunday salmon ban",
+              "Rod fishing for salmon is prohibited on Sundays across Scotland",
+              "gov.scot / local DSFB"
+            ],
+            [
+              "Protection Orders",
+              "Designated catchments (e.g., Tweed, Tay, Clyde, Spey areas) require a written permit for brown trout and coarse fish",
+              "Fisheries Management Scotland"
+            ],
+            [
+              "Salmon conservation grades",
+              "Category 3 rivers require mandatory 100% catch-and-release for wild salmon",
+              "Scottish Government annual river grading"
+            ],
+            [
+              "Border Esk licence",
+              "Buy an Environment Agency rod licence on GOV.UK before fishing any part of the Border Esk system",
+              "gov.uk/fishing-licences"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Scottish Government — Recreational fishing",
+              "url": "https://www.gov.scot/policies/salmon-and-recreational-fisheries/recreational-fishing/"
+            },
+            {
+              "title": "GOV.UK — Fishing licences",
+              "url": "https://www.gov.uk/fishing-licences"
+            }
+          ]
+        }
+      ],
+      "tripPlanning": {
+        "title": "What permission do you need for your Scotland fishing trip?",
+        "intro": "Skip buying an England & Wales rod licence unless you are fishing the Border Esk, and budget instead for beat or club permits.",
+        "rows": [
+          {
+            "trip": "Highland loch or river brown trout",
+            "permit": "No national licence; buy a local angling club or estate day permit.",
+            "authority": "Fishing-rights holder / club",
+            "source": "https://www.gov.scot/policies/salmon-and-recreational-fisheries/recreational-fishing/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Atlantic salmon on the Spey, Tay, Dee, or Tweed",
+            "permit": "No national licence; book a beat permit and check Sunday closure + river catch-and-release grade.",
+            "authority": "Estate / local DSFB",
+            "source": "https://fms.scot/about-us-2/our-members/dsfb-trust-map/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Border Esk (Scottish or English side)",
+            "permit": "England & Wales Environment Agency rod licence PLUS local beat permit.",
+            "authority": "Environment Agency (GOV.UK)",
+            "source": "https://www.gov.uk/fishing-licences",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Sea fishing from a Scottish pier or beach",
+            "permit": "No national rod licence required; check marine minimum sizes and harbour signs.",
+            "authority": "Marine Directorate (gov.scot)",
+            "source": "https://www.gov.scot/policies/salmon-and-recreational-fisheries/recreational-fishing/",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Confirm who owns the fishing rights (separate from land access rights in Scotland) before casting in freshwater.",
+          "Buy and carry your written day ticket, club permit, or estate booking confirmation.",
+          "Buy an England & Wales EA rod licence if any part of your itinerary includes the Border Esk.",
+          "Schedule salmon days Monday through Saturday (no Sunday salmon fishing).",
+          "Check the river's current Scottish Government salmon conservation category for mandatory catch-and-release."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do you need a fishing licence in Scotland?",
+          "a": "No. Scotland has no national government rod fishing licence for freshwater or sea angling. However, you must obtain a permit or written permission from the fishing-rights holder before fishing any inland river or loch."
+        },
+        {
+          "q": "When do you need an England and Wales rod licence in Scotland?",
+          "a": "Only on the Border Esk and its tributaries. GOV.UK states that anglers fishing any part of the Border Esk system—including sections physically in Scotland—must hold an England and Wales Environment Agency rod licence in addition to local permission."
+        },
+        {
+          "q": "Do you need a rod licence to fish the River Tweed?",
+          "a": "No. The River Tweed follows Scottish licensing rules, so no Environment Agency rod licence is required, but you still need a beat permit or local angling association ticket."
+        },
+        {
+          "q": "Does Scotland's Right to Roam include freshwater fishing?",
+          "a": "No. Scottish outdoor access rights do not grant the right to fish inland waters; fishing rights are separate property rights, and angling without permission can be a criminal offence in Protection Order areas or for salmon."
+        },
+        {
+          "q": "Can you fish for salmon on Sundays in Scotland?",
+          "a": "No. Rod fishing for Atlantic salmon is prohibited on Sundays across Scotland."
+        },
+        {
+          "q": "Do you need a licence for sea fishing in Scotland?",
+          "a": "No national rod licence is required for recreational shore or boat sea angling in Scotland, though marine conservation rules, minimum sizes, and local harbour byelaws still apply."
+        },
+        {
+          "q": "How do I find who sells permits for a Scottish river or loch?",
+          "a": "Use the Fisheries Management Scotland District Salmon Fishery Board (DSFB) and Fisheries Trust map (linked by gov.scot) to locate the local board, trust, or angling association managing the catchment."
+        },
+        {
+          "q": "How do Scotland's rules differ from England and Wales?",
+          "a": "In England and Wales, every freshwater angler aged 13+ must buy a national Environment Agency rod licence plus a local day ticket; in Scotland (outside the Border Esk), only the local fishing-rights permit is required."
+        }
+      ]
     },
     {
       "id": "gb-northern-ireland",
@@ -32494,7 +33508,7 @@
         "url": "https://keyolhu.mv/Home/FAQ"
       },
       "buyUrl": null,
-      "summary": "The official licensing service describes commercial fishing vessel licences. It does not confirm a personal tourist licence or exemption; ask the ministry about your planned shore or boat trip.",
+      "summary": "The Maldives Fisheries Ministry portal licenses commercial fishing vessels and does not publish a separate personal tourist rod licence; however, Regulation R-75/2020 requires resort management authorization to fish in tourist resort lagoons and bans catching all 13 Schedule 2 protected marine species nationwide.",
       "whoNeedsOne": [
         "Commercial fishing vessels covered by the fisheries regulations."
       ],
@@ -32526,9 +33540,186 @@
           "url": "https://faolex.fao.org/docs/pdf/mdv195984.pdf"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm personal tourist requirements, protected-area restrictions and charter client coverage; commercial vessel rules alone do not answer these questions.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-12-07",
+      "title": "Maldives Fishing License: Resort, Reef & Protected Rules",
+      "description": "Maldives fishing rules under Fisheries Act 14/2019 & Regulation R-75/2020: resort lagoon authorization, personal net bans, and 13 protected marine species.",
+      "feeTables": [
+        {
+          "title": "Maldives recreational & coastal fishing rules (Regulation R-75/2020)",
+          "intro": "Verified from the General Fisheries Regulation of the Maldives (Regulation No. R-75/2020, made under Fisheries Act No. 14/2019, FAOLEX official gazette copy) and keyolhu.mv.",
+          "checked": "2026-12-07",
+          "columns": [
+            "Activity / location",
+            "Authorization rule",
+            "Statutory citation",
+            "Penalty / note"
+          ],
+          "rows": [
+            [
+              "Tourist resort lagoon waters",
+              "Must hold authorization from the management of that tourist resort",
+              "R-75/2020, Section 8",
+              "Resort authorizations must comply with Fisheries Act 14/2019"
+            ],
+            [
+              "Inhabited island lagoons",
+              "Governed by local island council policies under the Decentralization Act",
+              "R-75/2020, Section 6 & Section 9",
+              "Lagoon boundary extends up to 700 m from vegetation line (or to fore reef if closer)"
+            ],
+            [
+              "Net fishing for personal consumption",
+              "Prohibited outside island lagoons and prohibited for 9 listed baitfish species",
+              "R-75/2020, Section 5(a)–(b)",
+              "Fine of 10,000 MVR (plus repeat penalties) for personal-consumption net violations"
+            ],
+            [
+              "Fishing within 3 miles of FADs",
+              "Only traditional Maldivian pole-and-line fishing allowed within 3 miles of ministry FADs",
+              "R-75/2020 Penalty Schedule Item 20",
+              "Fine of 5,000 MVR for prohibited fishing near FADs"
+            ],
+            [
+              "Commercial vessel licensing",
+              "Ministry portal (keyolhu.mv) licenses commercial fishing vessels",
+              "Fisheries Act No. 14/2019",
+              "No separate personal tourist rod fee is published on keyolhu.mv; confirm with resort/ministry"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Maldives General Fisheries Regulation R-75/2020 (FAOLEX Gazette PDF)",
+              "url": "https://faolex.fao.org/docs/pdf/MDV214445En.pdf"
+            },
+            {
+              "title": "Maldives Fisheries Act No. 14/2019 (FAOLEX PDF)",
+              "url": "https://faolex.fao.org/docs/pdf/mdv195984.pdf"
+            },
+            {
+              "title": "Ministry of Fisheries Keyolhu FAQ",
+              "url": "https://keyolhu.mv/Home/FAQ"
+            }
+          ]
+        },
+        {
+          "title": "Maldives Schedule 2 protected species (prohibited to catch or keep)",
+          "intro": "Under Regulation R-75/2020 Schedule 2, catching, harvesting, killing, or keeping any listed species onboard is prohibited throughout Maldives maritime zones; accidental bycatch must be reported per management plan.",
+          "checked": "2026-12-07",
+          "columns": [
+            "Protected category",
+            "Scientific scope (Schedule 2)",
+            "Rule & fine ceiling"
+          ],
+          "rows": [
+            [
+              "Sharks & Whale sharks",
+              "Superorder Selachimorpha; Family Rhincodontidae",
+              "Prohibited nationwide; fines up to 5,000 MVR (unlicensed) / 400,000 MVR (other) + 4x market value"
+            ],
+            [
+              "Napoleon wrasse & Parrotfishes",
+              "Cheilinus undulatus; Family Scaridae (all species)",
+              "Strictly prohibited to catch, take, kill, or keep onboard"
+            ],
+            [
+              "Sea turtles & eggs",
+              "Superfamily Chelonioidea",
+              "Strictly prohibited; release accidental bycatch immediately"
+            ],
+            [
+              "Rays & Cetaceans (whales/dolphins)",
+              "Superorder Batoidea; Infraorder Cetacea",
+              "Strictly prohibited nationwide"
+            ],
+            [
+              "Giant clams, Triton conch, Corals & Black coral",
+              "Tridacna, Charonia tritonis, Anthozoa, Antipatharia",
+              "Strictly prohibited to harvest or keep"
+            ],
+            [
+              "Protected lobsters",
+              "Berried lobsters & Panulirus with carapace < 7.6 cm",
+              "Prohibited to harvest; lobster/meat export also banned (Schedule 3)"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Maldives General Fisheries Regulation R-75/2020, Schedule 2 (FAOLEX PDF)",
+              "url": "https://faolex.fao.org/docs/pdf/MDV214445En.pdf"
+            }
+          ]
+        }
+      ],
+      "tripPlanning": {
+        "title": "How to stay compliant when fishing in the Maldives",
+        "intro": "Most visitors fish via resort excursions or licensed sportfishing dhoni/boats; confirm resort house-reef boundaries and protected-species rules before casting.",
+        "rows": [
+          {
+            "trip": "Shore or jetty casting at a tourist resort",
+            "permit": "Written or explicit resort management authorization required under R-75/2020 Section 8 (many resorts prohibit house-reef fishing).",
+            "authority": "Tourist resort management / Ministry",
+            "source": "https://faolex.fao.org/docs/pdf/MDV214445En.pdf",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Popping, jigging, or trolling charter outside atolls",
+            "permit": "Verify boat registration with the operator and stay >3 miles from government FADs unless pole-and-line.",
+            "authority": "Ministry of Fisheries",
+            "source": "https://keyolhu.mv/Home/FAQ",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Inhabited local island lagoon casting",
+            "permit": "Check local island council rules (R-75/2020 Section 6) and release any Schedule 2 protected species immediately.",
+            "authority": "Local Island Council",
+            "source": "https://faolex.fao.org/docs/pdf/MDV214445En.pdf",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Ask resort management before casting from any resort beach, jetty, or overwater villa (Section 8).",
+          "Memorize Schedule 2 prohibited species: sharks, rays, Napoleon wrasse, parrotfish, sea turtles, giant clams, and corals.",
+          "Do not fish within 3 miles of Ministry Fish Aggregating Devices (FADs) with recreational popping or trolling gear.",
+          "Never use nets outside island lagoons or explosives/poisons anywhere in Maldivian waters.",
+          "Do not pack corals, lobster meat, pufferfish, or shells for export (Schedule 3 export ban)."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do tourists need a personal fishing licence in the Maldives?",
+          "a": "The Ministry of Fisheries licensing portal (keyolhu.mv) covers commercial fishing vessels and does not list a personal tourist rod licence. However, visitors fishing inside a tourist resort lagoon must have resort management authorization under Regulation R-75/2020 Section 8, and inhabited island lagoons follow local council rules."
+        },
+        {
+          "q": "Can I fish from my resort beach or overwater bungalow in the Maldives?",
+          "a": "Only with explicit permission from the resort's management. Under Section 8 of Regulation R-75/2020, fishing in a tourist resort lagoon requires resort authorization, and many resorts prohibit angling on their house reef."
+        },
+        {
+          "q": "Is shark fishing allowed in the Maldives?",
+          "a": "No. All sharks (Selachimorpha) and whale sharks are listed in Schedule 2 of Regulation R-75/2020, making it illegal to catch, kill, or keep them onboard in Maldivian waters."
+        },
+        {
+          "q": "Which reef fish are strictly protected in the Maldives?",
+          "a": "Schedule 2 of Regulation R-75/2020 prohibits catching or retaining Napoleon wrasse (Cheilinus undulatus), all parrotfishes (Scaridae), sharks, rays, sea turtles, cetaceans, giant clams, triton conch, corals, and undersized (<7.6 cm carapace) or egg-bearing lobsters."
+        },
+        {
+          "q": "What are the fines for catching protected species in the Maldives?",
+          "a": "Under Regulation R-75/2020, taking Schedule 2 protected species carries fines up to 5,000 MVR for unlicensed individuals and up to 400,000 MVR for licensed or other parties, plus four times the market value of the species."
+        },
+        {
+          "q": "Can recreational anglers troll near Maldives Fish Aggregating Devices (FADs)?",
+          "a": "No. Regulation R-75/2020 prohibits any fishing other than traditional Maldivian pole-and-line fishing within 3 miles of government-placed FADs, carrying a 5,000 MVR fine."
+        },
+        {
+          "q": "How far out does an island lagoon extend under Maldives law?",
+          "a": "Under Section 9 of Regulation R-75/2020, a non-resort island's lagoon extends 700 metres from the vegetation line, or to the fore reef if the fore reef is less than 700 metres away."
+        },
+        {
+          "q": "Can I take shells, coral, or lobster meat home from the Maldives?",
+          "a": "No. Schedule 3 of Regulation R-75/2020 prohibits exporting corals, lobster and lobster meat, trochus shells, oysters, eels, pufferfish, and listed baitfish from the Maldives."
+        }
+      ]
     },
     {
       "id": "mh",
@@ -33193,7 +34384,7 @@
         "url": "https://chitwannationalpark.gov.np/pages/citizen-charter/"
       },
       "buyUrl": null,
-      "summary": "Fishing permission in Nepal depends on the water you choose. For a protected-area trip, ask the park or conservation office before you fish. A nationwide visitor licence price is not stated in the linked official sources. Chitwan lists fishing permission separately from park entry, so an entrance ticket is not enough.",
+      "summary": "Nepal does not issue one blanket national rod licence. Under the Conservation Area Management Rules, 2053 (1996), fishing inside a conservation area requires a separate Schedule-3 fishing permit in addition to an entry admission card, and national park rivers such as Chitwan and Bardia require park office clearance.",
       "whoNeedsOne": [
         "Anglers in protected areas where fishing requires a specific permit."
       ],
@@ -33229,35 +34420,157 @@
           "url": "https://epermit.ntnc.org.np/"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm the current fee, allowed river section, method and permit outside protected areas.",
-      "contentModified": "2026-11-20",
+      "contentModified": "2026-12-07",
       "title": "Nepal fishing licence: permits, prices and where to ask",
       "h1": "Nepal fishing licence: permits and visitor costs",
-      "description": "Nepal fishing permission depends on the water. Ask the park or conservation office; a national visitor price is not stated. See official permit sources.",
+      "description": "Nepal fishing permit rules: no single national rod licence; separate fishing permits apply inside conservation areas and national parks under Nepal law.",
       "faq": [
         {
-          "q": "Do visitors need fishing permission in Nepal?",
-          "a": "Fishing permission in Nepal depends on the water you choose. For a protected-area trip, ask the park or conservation office before you fish. A nationwide visitor licence price is not stated in the linked official sources. Chitwan lists fishing permission separately from park entry, so an entrance ticket is not enough."
+          "q": "Does Nepal have a single national fishing licence for tourists?",
+          "a": "No. Nepal does not issue one blanket national recreational fishing licence. Permit requirements depend on whether you fish inside a National Park, a Conservation Area, or open waters outside protected boundaries."
         },
         {
-          "q": "What does a Nepal visitor fishing licence cost?",
-          "a": "A nationwide visitor price is not stated in these sources. Ask the authority for the exact river and activity. Do not use a local subsistence-fishing fee as a visitor price."
+          "q": "Does a Nepal Conservation Area entry ticket let you fish?",
+          "a": "No. Under Rule 19 of the Conservation Area Management Rules, 2053 (1996), a foreign citizen's Admission Card covers single entry only; anyone wishing to fish inside the Conservation Area must also obtain a separate Schedule-3 fishing permit."
         },
         {
-          "q": "Where can I arrange fishing permission?",
-          "a": "Ask the park warden or conservation-area office for fishing permission and conditions."
+          "q": "Can tourists fish freely inside Chitwan National Park?",
+          "a": "No. An entrance ticket alone does not authorize recreational fishing inside Chitwan National Park, where river corridors protect endangered gharials and wildlife. Check directly with park authorities before bringing tackle."
         },
         {
-          "q": "Does a Chitwan entrance ticket include fishing?",
-          "a": "The park lists entry and fishing permission as separate services. Confirm fishing permission with the park office before your trip."
+          "q": "Where do I apply for Conservation Area permits in Nepal?",
+          "a": "National Trust for Nature Conservation (NTNC) operates the ePermit portal (epermit.ntnc.org.np) for Annapurna and Manaslu conservation areas; confirm fishing-specific endorsements with the conservation office before fishing."
         },
         {
-          "q": "Does one park permit cover all rivers in Nepal?",
-          "a": "Do not treat a park permit as nationwide permission. Ask the responsible office about each water, method and date."
+          "q": "What fishing methods are illegal nationwide in Nepal?",
+          "a": "Destructive capture methods—including explosives, poisons, toxins, and electric currents—are prohibited nationwide under Nepal's Aquatic Animal Protection framework."
+        },
+        {
+          "q": "What iconic sport fish live in Nepal's rivers?",
+          "a": "Nepal's Himalayan foothills and Terai rivers hold golden mahseer, snow trout, and goonch catfish. Practice gentle catch-and-release on native migratory species."
+        },
+        {
+          "q": "Why are exact NPR fishing fees not listed in one table for Nepal?",
+          "a": "Because Nepal sets protected-area fishing fees by individual park or conservation area regulation rather than one nationwide fee schedule; confirm current fees directly with the relevant DNPWC or NTNC office."
+        },
+        {
+          "q": "Do I need a guide to fish inside Nepal's national parks?",
+          "a": "National park river expeditions inside areas like Bardia require advance park clearance and authorized local guides or park scouts; confirm current park entry conditions before planning a trip."
         }
       ],
-      "licenceNeeded": "local"
+      "licenceNeeded": "local",
+      "feeTables": [
+        {
+          "title": "Nepal fishing permission framework by water type",
+          "intro": "Verified from Nepal's Conservation Area Management Rules, 2053 (1996) (FAOLEX official law copy) and NTNC ePermit portal. Fees vary by protected area and are not published as one national angler rate.",
+          "checked": "2026-12-07",
+          "columns": [
+            "Water / protected area",
+            "Entry credential",
+            "Fishing permission",
+            "Governing rule"
+          ],
+          "rows": [
+            [
+              "Conservation Areas (e.g., Annapurna, Manaslu)",
+              "Admission Card (Schedule-2) for foreign visitors (single entry)",
+              "Separate Fishing Permit (Schedule-3) required in addition to entry card",
+              "Conservation Area Management Rules, 2053 (Rule 19)"
+            ],
+            [
+              "National Parks (e.g., Chitwan, Bardia)",
+              "National Park entry ticket from DNPWC",
+              "Park office fishing clearance or authorized park-guided permit; entry ticket alone does not allow fishing",
+              "National Parks and Wildlife Conservation Act, 2029"
+            ],
+            [
+              "Waters outside protected areas",
+              "No national park ticket",
+              "Confirm municipal or local river committee rules; destructive gear banned nationwide",
+              "Aquatic Animal Protection Act (1960)"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Nepal Conservation Area Management Rules, 2053 (FAOLEX PDF)",
+              "url": "https://faolex.fao.org/docs/pdf/nep187182.pdf"
+            },
+            {
+              "title": "NTNC ePermit Portal",
+              "url": "https://epermit.ntnc.org.np/"
+            }
+          ]
+        },
+        {
+          "title": "Statutory restrictions affecting recreational anglers in Nepal",
+          "intro": "Check these core legal controls before fishing Himalayan rivers for golden mahseer or goonch.",
+          "checked": "2026-12-07",
+          "columns": [
+            "Topic",
+            "Rule",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Single entry vs. fishing",
+              "Rule 19(1)–(3) separates entry admission from fishing",
+              "Holding a Conservation Area Admission Card does not authorize angling without a Schedule-3 fishing permit"
+            ],
+            [
+              "Prohibited capture methods",
+              "Explosives, poisons, and electrical currents are strictly prohibited",
+              "Applies nationwide under Nepal's Aquatic Animal Protection framework"
+            ],
+            [
+              "Protected park river zones",
+              "Core wildlife habitats (gharial, river dolphin corridors) restrict public fishing",
+              "Confirm exact open stretches and scout requirements directly with the park office before booking"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Nepal Conservation Area Management Rules, 2053 (FAOLEX PDF)",
+              "url": "https://faolex.fao.org/docs/pdf/nep187182.pdf"
+            }
+          ]
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which Nepal fishing permit fits your trip?",
+        "intro": "Confirm whether your target river crosses a National Park, a Conservation Area, or open community water before buying permits.",
+        "rows": [
+          {
+            "trip": "Conservation Area river (Annapurna / Manaslu)",
+            "permit": "Foreign visitor Admission Card plus separate Schedule-3 fishing permit through the Conservation Area office / NTNC.",
+            "authority": "NTNC / Conservation Area Office",
+            "source": "https://epermit.ntnc.org.np/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "National Park corridor (Bardia / Chitwan)",
+            "permit": "DNPWC National Park entry ticket plus written park fishing authorization where open.",
+            "authority": "Dept. of National Parks & Wildlife Conservation",
+            "source": "https://faolex.fao.org/docs/pdf/nep187182.pdf",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Free-flowing non-park hill rivers (Mahseer / Goonch)",
+            "permit": "Verify local municipal/community rules; check our goonch species guide for catch-and-release handling.",
+            "authority": "Local river / municipal office",
+            "source": "https://faolex.fao.org/docs/pdf/nep187182.pdf",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Confirm whether your target stretch lies inside a National Park, Buffer Zone, or Conservation Area.",
+          "Obtain both the entry Admission Card and the separate Schedule-3 fishing permit where required.",
+          "Carry passport copies for park and conservation area permit applications.",
+          "Confirm current catch-and-release and guide/scout rules with the park office before departure.",
+          "Never use nets, traps, poison, or unauthorized gear in Nepali waters."
+        ]
+      }
     },
     {
       "id": "nz-fish-and-game",

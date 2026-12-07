@@ -9330,20 +9330,20 @@
       "checked": "2026-11-10",
       "scopeNote": "Supports the attributed target. Exact access, method and legal season need a separate check."
     },
-    "species-6935fa780faa": {
+    "species-70ccb29e977c": {
       "title": "Fishery source for Outer Banks / Oregon Inlet offshore",
-      "url": "https://www.oregon-inlet.com/",
+      "url": "https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits",
       "type": "species-reference",
-      "status": "existing-source-linked",
-      "checked": "2026-11-10",
+      "status": "reviewed-source",
+      "checked": "2026-12-07",
       "scopeNote": "Supports the attributed target. Exact access, method and legal season need a separate check."
     },
-    "species-cb05a7c56d9f": {
+    "species-5da80b819b39": {
       "title": "Fishery source for Outer Banks / Oregon Inlet offshore",
-      "url": "https://www.nps.gov/caha/planyourvisit/fishing.htm",
+      "url": "https://www.fisheries.noaa.gov/topic/atlantic-highly-migratory-species",
       "type": "species-reference",
-      "status": "existing-source-linked",
-      "checked": "2026-11-10",
+      "status": "reviewed-source",
+      "checked": "2026-12-07",
       "scopeNote": "Supports the attributed target. Exact access, method and legal season need a separate check."
     },
     "species-dd59c875e1d1": {
@@ -80635,8 +80635,9 @@
       "climate": "mixed",
       "fish": [
         "Yellowfin tuna",
-        "Bluefin tuna",
-        "Mahi-mahi"
+        "Mahi-mahi",
+        "Atlantic bluefin tuna",
+        "Wahoo"
       ],
       "candidateTargets": "Tuna / mahi-mahi candidates",
       "summary": "Set out from Oregon Inlet for an Outer Banks offshore charter. Choose your boat and enjoy a day with the coast behind you.",
@@ -80651,8 +80652,8 @@
         "g26-noaa-hms",
         "g26-nc-license",
         "g26-nc-rules",
-        "species-6935fa780faa",
-        "species-cb05a7c56d9f"
+        "species-70ccb29e977c",
+        "species-5da80b819b39"
       ],
       "evidence": [
         {
@@ -80664,16 +80665,20 @@
           "claim": "NC DEQ describes yellowfin tuna trolling and its role in North Carolina offshore charters."
         },
         {
-          "source": "species-6935fa780faa",
+          "source": "species-70ccb29e977c",
           "claim": "Yellowfin tuna is documented in the linked fishery source. Check its named water or departure area."
         },
         {
-          "source": "species-6935fa780faa",
-          "claim": "Bluefin tuna is documented in the linked fishery source. Check its named water or departure area."
+          "source": "species-70ccb29e977c",
+          "claim": "Mahi-mahi is documented in the linked fishery source. Check its named water or departure area."
         },
         {
-          "source": "species-6935fa780faa",
-          "claim": "Mahi-mahi is documented in the linked fishery source. Check its named water or departure area."
+          "source": "species-70ccb29e977c",
+          "claim": "Atlantic bluefin tuna is documented in the linked fishery source. Check its named water or departure area."
+        },
+        {
+          "source": "species-70ccb29e977c",
+          "claim": "Wahoo is documented in the linked fishery source. Check its named water or departure area."
         }
       ],
       "related": [
@@ -80686,7 +80691,7 @@
         "fieldTested": false,
         "independentExpertReviewed": false
       },
-      "season": "NPS identifies offshore fishing from Oregon Inlet and general summer offshore opportunity. NC DEQ supports yellowfin as an offshore charter target, not a guaranteed month-by-month run.",
+      "season": "Offshore Gulf Stream trips out of Oregon Inlet run year-round when ocean swells allow safe inlet passage, with federal Atlantic HMS seasons and retention rules shifting in-season for tunas, billfish, and sharks. Check current NC Division of Marine Fisheries proclamations and NOAA Fisheries HMS notices before every trip.",
       "seasonWindows": [],
       "sections": [
         {
@@ -80782,7 +80787,7 @@
         "angle": "Outer Banks / Oregon Inlet offshore: the preparation decision to settle before buying gear — Separate offshore charter run times from inlet or nearshore trips and confirm tackle provision.",
         "searchIntentHypothesis": "Outer Banks / Oregon Inlet offshore North Carolina fishing Tuna / mahi-mahi"
       },
-      "indexEligible": false,
+      "indexEligible": true,
       "claimLedger": [
         {
           "claim": "The fishing center separates half-day inshore options from full-day offshore trips and names tuna and mahi-mahi among offshore targets. Its FAQ says its fleet supplies tackle and bait; fish cleaning is a separate paid service.",
@@ -80819,16 +80824,20 @@
             "claim": "NC DEQ describes yellowfin tuna trolling and its role in North Carolina offshore charters."
           },
           {
-            "source": "species-6935fa780faa",
+            "source": "species-70ccb29e977c",
             "claim": "Yellowfin tuna is documented in the linked fishery source. Check its named water or departure area."
           },
           {
-            "source": "species-6935fa780faa",
-            "claim": "Bluefin tuna is documented in the linked fishery source. Check its named water or departure area."
+            "source": "species-70ccb29e977c",
+            "claim": "Mahi-mahi is documented in the linked fishery source. Check its named water or departure area."
           },
           {
-            "source": "species-6935fa780faa",
-            "claim": "Mahi-mahi is documented in the linked fishery source. Check its named water or departure area."
+            "source": "species-70ccb29e977c",
+            "claim": "Atlantic bluefin tuna is documented in the linked fishery source. Check its named water or departure area."
+          },
+          {
+            "source": "species-70ccb29e977c",
+            "claim": "Wahoo is documented in the linked fishery source. Check its named water or departure area."
           }
         ],
         "sections": [
@@ -81014,53 +81023,68 @@
       },
       "speciesIds": [
         "yellowfin-tuna",
-        "bluefin-tuna",
-        "mahi-mahi-group"
+        "mahi-mahi",
+        "atlantic-bluefin-tuna",
+        "wahoo"
       ],
       "speciesEvidence": [
         {
           "speciesId": "yellowfin-tuna",
           "commonName": "Yellowfin tuna",
           "sourceUrls": [
-            "https://www.oregon-inlet.com/",
-            "https://www.nps.gov/caha/planyourvisit/fishing.htm"
+            "https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits",
+            "https://www.fisheries.noaa.gov/topic/atlantic-highly-migratory-species"
           ],
           "scopeNotes": [
-            "Retained from the source-linked destination record. Exact target and access need confirmation for the chosen trip."
+            "North Carolina DMF recreational coastal limits list yellowfin tuna at 27 inches curved fork length minimum and 3 fish per person per day under Federal HMS Management."
           ],
-          "status": "existing-source-linked",
+          "status": "reviewed-source",
           "seasons": [],
           "seasonStatus": "unverified",
           "methods": [],
           "methodStatus": "unverified"
         },
         {
-          "speciesId": "bluefin-tuna",
-          "commonName": "Bluefin tuna",
-          "sourceUrls": [
-            "https://www.oregon-inlet.com/",
-            "https://www.nps.gov/caha/planyourvisit/fishing.htm"
-          ],
-          "scopeNotes": [
-            "Retained from the source-linked destination record. Exact target and access need confirmation for the chosen trip."
-          ],
-          "status": "existing-source-linked",
-          "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
-        },
-        {
-          "speciesId": "mahi-mahi-group",
+          "speciesId": "mahi-mahi",
           "commonName": "Mahi-mahi",
           "sourceUrls": [
-            "https://www.oregon-inlet.com/",
-            "https://www.nps.gov/caha/planyourvisit/fishing.htm"
+            "https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits"
           ],
           "scopeNotes": [
-            "Retained from the source-linked destination record. Exact target and access need confirmation for the chosen trip."
+            "North Carolina DMF lists dolphin (mahi-mahi) with no minimum size limit and a 10-fish per person daily recreational bag limit."
           ],
-          "status": "existing-source-linked",
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "atlantic-bluefin-tuna",
+          "commonName": "Atlantic bluefin tuna",
+          "sourceUrls": [
+            "https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits",
+            "https://www.fisheries.noaa.gov/topic/atlantic-highly-migratory-species"
+          ],
+          "scopeNotes": [
+            "Regulated under NOAA Fisheries Atlantic Highly Migratory Species (HMS) permits and in-season retention limits; verify current federal proclamations before departure."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "wahoo",
+          "commonName": "Wahoo",
+          "sourceUrls": [
+            "https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits"
+          ],
+          "scopeNotes": [
+            "North Carolina DMF lists wahoo with no minimum size limit and a 2-fish per person daily recreational bag limit."
+          ],
+          "status": "reviewed-source",
           "seasons": [],
           "seasonStatus": "unverified",
           "methods": [],
@@ -81069,27 +81093,113 @@
       ],
       "speciesReview": {
         "status": "source-linked",
-        "reviewed": "2026-11-10",
+        "reviewed": "2026-12-07",
         "seasonStatus": "unverified",
         "methodStatus": "unverified"
       },
       "speciesResearchUrls": [
-        "https://www.ncwildlife.org/Portals/0/Conserving/documents/Protected-Wildlife-Species-of-NC.pdf",
-        "https://www.ncwildlife.org/Portals/0/Conserving/documents/2015WildlifeActionPlan/NC-WAP-2015-All-Documents.pdf",
-        "https://www.oregon-inlet.com/",
+        "https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits",
+        "https://www.fisheries.noaa.gov/topic/atlantic-highly-migratory-species",
         "https://www.nps.gov/caha/planyourvisit/fishing.htm"
       ],
+      "localDescription": {
+        "place": "Outer Banks / Oregon Inlet offshore",
+        "reviewed": "2026-12-07",
+        "answerFirst": true,
+        "season": "Offshore Gulf Stream trips out of Oregon Inlet run year-round when ocean swells allow safe inlet passage, with federal Atlantic HMS seasons and retention rules shifting in-season for tunas, billfish, and sharks. Check current NC Division of Marine Fisheries proclamations and NOAA Fisheries HMS notices before every trip.",
+        "sourceUrls": [
+          "https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits",
+          "https://www.fisheries.noaa.gov/topic/atlantic-highly-migratory-species",
+          "https://www.nps.gov/caha/planyourvisit/fishing.htm"
+        ],
+        "paragraphs": [
+          "Oregon Inlet sits on North Carolina's Outer Banks along Cape Hatteras National Seashore, giving offshore boats a direct run to the Gulf Stream edge for yellowfin tuna, mahi-mahi (dolphin), wahoo, and Atlantic bluefin tuna. Under current North Carolina Division of Marine Fisheries recreational rules, yellowfin tuna require a 27-inch curved fork length minimum and 3 fish per person per day, mahi-mahi carry a 10-fish daily limit with no minimum size, and wahoo allow 2 fish per person per day with no minimum size.",
+          "Two separate permit systems govern these waters. Every angler aged 16 or older fishing North Carolina coastal waters needs a Coastal Recreational Fishing License (CRFL) unless covered by a licensed charter vessel's blanket coastal licence, while any boat targeting or possessing Atlantic tunas, billfish, swordfish, or regulated sharks in federal waters must hold a federal NOAA Fisheries Atlantic Highly Migratory Species (HMS) permit.",
+          "Billfish and bigeye or bluefin tuna carry strict federal size and reporting controls. North Carolina DMF and NOAA HMS rules set minimum lower-jaw fork lengths of 99 inches for blue marlin, 66 inches for white marlin (with a combined vessel limit of 1 blue or white marlin per trip), and 63 inches for sailfish (1 per person per day), while Atlantic bluefin tuna retention limits change in-season by federal size class and quota notice.",
+          "Plan your inlet departure around weather and shore-access rules inside Cape Hatteras National Seashore. Oregon Inlet is a shifting, high-current ocean bar where onshore wind against an ebb tide builds steep breaking waves quickly; if offshore seas cancel a boat day, surf and sound anglers fishing inside the National Seashore still need a valid North Carolina CRFL and must follow National Park Service beach-driving and closure notices."
+        ],
+        "facts": [
+          [
+            "Yellowfin tuna limit",
+            "27 inches curved fork length (CFL) minimum; 3 fish per person per day under NC DMF and Federal HMS rules."
+          ],
+          [
+            "Dolphin (mahi-mahi) limit",
+            "No minimum size limit; 10 fish per person per day in North Carolina coastal waters."
+          ],
+          [
+            "Wahoo limit",
+            "No minimum size limit; 2 fish per person per day."
+          ],
+          [
+            "Bluefin & bigeye tuna",
+            "Bigeye tuna require 27 inches CFL; Atlantic bluefin tuna sizes, quotas, and open classes change in-season under NOAA HMS rules."
+          ],
+          [
+            "Billfish minimums",
+            "Blue marlin 99 inches LJFL and white marlin 66 inches LJFL (1 blue or white marlin per vessel per trip); sailfish 63 inches LJFL (1/day)."
+          ],
+          [
+            "State & federal permits",
+            "North Carolina Coastal Recreational Fishing License (CRFL) for anglers 16+ (or licensed charter coverage) plus a federal NOAA Atlantic HMS vessel permit for tunas, billfish, and sharks."
+          ],
+          [
+            "Cape Hatteras National Seashore",
+            "NPS enforces North Carolina saltwater fishing rules inside seashore boundaries, including beaches and Oregon Inlet shorelines."
+          ]
+        ],
+        "factSources": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          2
+        ],
+        "faq": [
+          [
+            "What fishing licence do you need for Oregon Inlet offshore charters?",
+            "Anglers aged 16 and older fishing North Carolina coastal waters need a Coastal Recreational Fishing License (CRFL), though licensed North Carolina for-hire charter boats carry a blanket coastal licence covering passengers. For tunas, billfish, and sharks in federal waters, the vessel must also hold a NOAA Fisheries Atlantic HMS permit."
+          ],
+          [
+            "What is the yellowfin tuna size and bag limit out of Oregon Inlet?",
+            "North Carolina Division of Marine Fisheries sets the yellowfin tuna minimum size at 27 inches curved fork length (CFL) with a daily bag limit of 3 fish per person."
+          ],
+          [
+            "How many mahi-mahi and wahoo can you keep in North Carolina?",
+            "North Carolina recreational limits allow 10 dolphin (mahi-mahi) per person per day and 2 wahoo per person per day, with no minimum size limit on either species."
+          ],
+          [
+            "Are Atlantic bluefin tuna always open to keep off Oregon Inlet?",
+            "No. NOAA Fisheries manages Atlantic bluefin tuna under strict federal HMS size classes and in-season quota closures. Confirm the active retention limit on NOAA Fisheries HMS notices before leaving the dock."
+          ],
+          [
+            "What are the billfish minimum size limits off the Outer Banks?",
+            "North Carolina DMF lists minimum lower-jaw fork lengths of 99 inches for blue marlin, 66 inches for white marlin (1 blue or white marlin per vessel per trip), and 63 inches for sailfish (1 per person per day)."
+          ],
+          [
+            "Do Cape Hatteras National Seashore rules apply around Oregon Inlet?",
+            "Yes. National Park Service seashore regulations adopt North Carolina saltwater fishing licence and harvest rules along Cape Hatteras National Seashore beaches and access points."
+          ],
+          [
+            "How is yellowfin tuna measured in North Carolina?",
+            "Tunas are measured by curved fork length (CFL), tracing a flexible tape over the curve of the body from the tip of the upper jaw to the fork of the tail."
+          ]
+        ]
+      },
       "indexAssessment": {
-        "eligible": false,
+        "eligible": true,
         "verifiedSpeciesIds": [
+          "atlantic-bluefin-tuna",
+          "mahi-mahi",
+          "wahoo",
           "yellowfin-tuna"
         ],
-        "descriptionWords": 564,
+        "descriptionWords": 287,
         "seasonSection": true,
         "canonicalPath": "/north-america/united-states/north-carolina/outer-banks-oregon-inlet-offshore-offshore-pelagic-fishing/",
-        "reasons": [
-          "Only 1 verified individual target species with source links; at least 2 required"
-        ]
+        "reasons": []
       },
       "articleWordCount": 564
     },
@@ -194805,8 +194915,8 @@
       "product-identity-only": 1,
       "source-checked": 1,
       "checked": 5,
-      "existing-source-linked": 163,
-      "reviewed-source": 460
+      "existing-source-linked": 161,
+      "reviewed-source": 462
     },
     "byRegion": {
       "North America": 551,

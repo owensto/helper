@@ -216,6 +216,21 @@ MAX_1207_C5 = {
 }
 ANSWER_PAGES += [path for paths in MAX_1207_C5.values() for path in paths]
 
+# MAX 2026-12-07 cycle 5 wave 2 (Neon lead, owner override): 8 weak active-impression pages upgraded (Oregon Inlet unblocked, /continents/, bayous-coastal-marsh 23/23, Nepal, Maldives, Nunavut, Japanese huchen, queen snapper) + 12 rebuilt & released high-demand held pages (Scotland, Ireland, Bahamas, Belize, Saskatchewan licences; black sea bass, gray/mangrove snapper, European perch, zander, Pacific cod; Massachusetts & Manitoba hubs).
+MAX_1207_C5B = {
+    'Fishing licences': ['/fishing-licenses/' + j + '/' for j in ('np', 'mv', 'ca-nunavut', 'gb-scotland', 'ie-ireland', 'bs-national', 'bz-national', 'ca-saskatchewan')],
+    'Fish and local names': ['/species/' + f + '/' for f in ('japanese-huchen', 'queen-snapper', 'black-seabass', 'grey-snapper', 'european-perch', 'zander', 'pacific-cod')],
+    'Waters and trip guides': [
+        '/continents/',
+        '/environments/bayous-coastal-marsh/',
+        '/north-america/united-states/north-carolina/outer-banks-oregon-inlet-offshore-offshore-pelagic-fishing/',
+        '/north-america/united-states/massachusetts/',
+        '/north-america/canada/manitoba/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1207_C5B.values() for path in paths]
+
+
 
 def feeds(dist, pages, root, origin):
     if not origin:
@@ -267,6 +282,8 @@ def feeds(dist, pages, root, origin):
     for topic, paths in MAX_1207_C4.items():
         topics[topic] += paths
     for topic, paths in MAX_1207_C5.items():
+        topics[topic] += paths
+    for topic, paths in MAX_1207_C5B.items():
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
     topics['Tide charts'] = ['/tides/'] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)
