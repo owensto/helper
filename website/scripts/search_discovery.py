@@ -167,6 +167,22 @@ MAX_1207_C2 = {
 }
 ANSWER_PAGES += [path for paths in MAX_1207_C2.values() for path in paths]
 
+# MAX 2026-12-07 cycle 3 (Neon lead): final 2 European regional hubs (Nordic-Baltic, Balkans-Eastern Europe — 100% regional hubs complete), 6 active-impression trip guides (Lake Vättern, Kenai River, Talkeetna/Clear Creek, South Fork Snake River, North Umpqua, Bimini), and 9 active-impression / high-demand species (coarse-fish, goonch, sand-steenbras, great-snakehead, snakehead, african-red-snapper, kawakawa, dusky-flathead, australian-salmon).
+MAX_1207_C3 = {
+    'Fish and local names': ['/species/' + f + '/' for f in ('coarse-fish', 'goonch', 'sand-steenbras', 'great-snakehead', 'snakehead', 'african-red-snapper', 'kawakawa', 'dusky-flathead', 'australian-salmon')],
+    'Waters and trip guides': [
+        '/continents/europe/regions/nordic-baltic/',
+        '/continents/europe/regions/balkans-eastern-europe/',
+        '/trips/g-sweden-lake-vattern/',
+        '/north-america/united-states/alaska/kenai-river-river-trout-and-grayling/',
+        '/north-america/united-states/alaska/talkeetna-clear-creek-remote-lodge-and-expedition/',
+        '/north-america/united-states/idaho/south-fork-snake-river-river-trout-and-grayling/',
+        '/north-america/united-states/oregon/umpqua-river-north-umpqua-steelhead-and-anadromous-trout/',
+        '/trips/g-bahamas-bimini/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1207_C3.values() for path in paths]
+
 
 def feeds(dist, pages, root, origin):
     if not origin:
@@ -212,6 +228,8 @@ def feeds(dist, pages, root, origin):
     for topic, paths in MAX_1207_C1.items():
         topics[topic] += paths
     for topic, paths in MAX_1207_C2.items():
+        topics[topic] += paths
+    for topic, paths in MAX_1207_C3.items():
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
     topics['Tide charts'] = ['/tides/'] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)

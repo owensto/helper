@@ -15,6 +15,8 @@ PLACES = {
     '/continents/south-america/': ('<section class="section library-section">', '<section class="wrap prose-block" data-related-collections>'),
     '/continents/europe/': ('<section class="section library-section">', '<section class="wrap prose-block" data-related-collections>'),
     '/continents/oceania/': ('<section class="section library-section">', '<section class="wrap prose-block" data-related-collections>'),
+    '/continents/europe/regions/nordic-baltic/': ('<section class="section library-section">', '<section class="wrap prose-block" data-related-collections>'),
+    '/continents/europe/regions/balkans-eastern-europe/': ('<section class="section library-section">', '<section class="wrap prose-block" data-related-collections>'),
     '/north-america/': ('<section class="section library-section">', '</section>'),
     '/north-america/canada/regions/pacific-canada/': ('<section class="section library-section">', '</section>'),
     '/north-america/united-states/': ('<section class="section library-section">', '<section class="wrap prose-block" data-recovery-hub-children>'),

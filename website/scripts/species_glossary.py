@@ -88,6 +88,7 @@ def link(url, label, cls=''):
 MERGED_SPECIES = {
     **{g + '-group': g for g in ('lake-trout', 'brook-trout', 'mahi-mahi', 'swordfish', 'giant-trevally', 'zander', 'grayling', 'tarpon', 'blue-marlin', 'bonefish', 'permit', 'sea-trout')},
     'pompano-group': 'florida-pompano',
+    'goonch-catfish': 'goonch',
 }
 
 
@@ -243,7 +244,7 @@ def install(pages, root, add, trips, data):
         if s['id'] == 'cisco' and not answer:
             body = heading('Species / Cisco', 'Cisco (Coregonus artedi): lake herring', 'Coregonus artedi is the cisco, also called lake herring or tullibee. Look at the snout when comparing it with lake whitefish: the cisco’s lower jaw reaches the snout tip or extends beyond it. Confirm the fish and local rules before planning a catch. Regional names alone are not enough.')
             body += '<div class="wrap"><p class="small">Updated November 16, 2026 · ' + link('https://www.dnr.state.mn.us/areas/fisheries/baudette/whitefish.html', 'Minnesota DNR: cisco and whitefish identification') + '</p></div>'
-        if s['id'] == 'sand-steenbras':
+        if s['id'] == 'sand-steenbras' and not answer:
             body = heading('Species / Sand steenbras', 'Sand steenbras (Lithognathus mormyrus)', 'Sand steenbras is Lithognathus mormyrus, also called striped seabream. Look for a silver body with dark bands that fade toward the belly. Reef Life Survey describes these marks and lists the species in several marine regions. Use the scientific name when comparing local names, then check the rules for your chosen water.')
             body += '<div class="wrap"><p class="small">Updated November 17, 2026 · ' + link('https://reeflife.org/species/lithognathus-mormyrus/', 'Reef Life Survey: sand steenbras') + '</p></div>'
         if s['id'] == 'tarakihi' and not answer:
@@ -371,7 +372,7 @@ def install(pages, root, add, trips, data):
             pages[species_url(s['id'])].update(title='Tarakihi (Nemadactylus macropterus): names and ID', desc='Tarakihi is Nemadactylus macropterus, or jackass morwong. Check its dark shoulder band, long pectoral-fin ray, local names and fishing destinations.', modified='2026-11-17')
         if s['id'] == 'common-dace' and not s.get('searchAnswer'):
             pages[species_url(s['id'])].update(title='Common dace (Leuciscus leuciscus): names and ID', desc='Identify common dace, Leuciscus leuciscus, by its slender silver body, forked tail and small mouth. Check river habitat, local names and destinations.', modified='2026-11-17')
-        if s['id'] == 'sand-steenbras':
+        if s['id'] == 'sand-steenbras' and not s.get('searchAnswer'):
             pages[species_url(s['id'])].update(title='Sand steenbras (Lithognathus mormyrus): names and ID', desc='Identify sand steenbras, Lithognathus mormyrus, also called striped seabream. Check its dark bands, local names and source-linked fishing destinations.', modified='2026-11-17')
         if s['id'] == 'cisco' and not s.get('searchAnswer'):
             pages[species_url(s['id'])].update(title='Cisco (Coregonus artedi): lake herring and local names', desc='Identify cisco, also called lake herring or tullibee. Compare its snout with lake whitefish and check local names, destinations and official rules.', modified='2026-11-16')
