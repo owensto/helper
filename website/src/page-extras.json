@@ -2295,5 +2295,725 @@
         "url": "https://myfwc.com/fishing/saltwater/recreational/"
       }
     ]
+  },
+  "/environments/lakes-reservoirs/": {
+    "modified": "2026-12-06",
+    "checked": "6 Dec 2026",
+    "answer": {
+      "q": "How do lake stratification, thermoclines, and fall turnover affect freshwater fishing?",
+      "a": "Deep temperate lakes stratify in summer because water is densest near 39°F (4°C). A warm, oxygenated upper epilimnion floats above a sharp temperature transition (thermocline) and a cold bottom hypolimnion that can lose dissolved oxygen. When surface water cools in autumn, wind mixes the full lake during fall turnover, restoring deep oxygen and scattering fish across depths."
+    },
+    "paragraphs": [
+      "Understanding seasonal temperature and dissolved-oxygen layers explains why warm-water species like [largemouth bass](/species/largemouth-bass/) and [black crappie](/species/black-crappie/) use shallow cover in spring while cold-water species like [lake trout](/species/lake-trout/) and [walleye](/species/walleye/) shift along deeper contours in late summer. Pair this guide with our [fishing calendar](/tools/fishing-calendar/), [weather tool](/tools/weather/), and state licence guides for [Minnesota](/fishing-licenses/us-minnesota/), [Texas](/fishing-licenses/us-texas/) and [Missouri](/fishing-licenses/us-missouri/)."
+    ],
+    "tables": [
+      {
+        "title": "Seasonal thermal layers in stratified lakes (MN DNR & MPCA)",
+        "headers": [
+          "Layer or season",
+          "Temperature & density",
+          "Dissolved oxygen",
+          "Fish distribution"
+        ],
+        "rows": [
+          [
+            "Epilimnion (summer surface)",
+            "Warm, wind-mixed upper water",
+            "High from wind mixing and aquatic plants",
+            "Warm-water fish (bass, bluegill, crappie) and active forage"
+          ],
+          [
+            "Metalimnion / Thermocline",
+            "Rapid temperature drop with depth; density barrier",
+            "Transition zone; often oxygen-rich at upper edge",
+            "Cool-water fish (walleye, pike) and cold-water fish squeezed between heat above and low oxygen below"
+          ],
+          [
+            "Hypolimnion (summer bottom)",
+            "Cold, dense water isolated from surface mixing",
+            "Drops as organic matter decomposes; can turn anoxic",
+            "Usable by cold-water fish only when dissolved oxygen remains adequate"
+          ],
+          [
+            "Fall & spring turnover",
+            "Uniform temperature top-to-bottom near 39°F (4°C)",
+            "Full water column re-oxygenated by wind",
+            "Fish disperse across wide depth ranges instead of holding on one narrow thermal band"
+          ]
+        ],
+        "sourceLabel": "Minnesota Pollution Control Agency — Lake Water Quality & Stratification",
+        "sourceUrl": "https://www.pca.state.mn.us/air-water-land-climate/lake-water-quality"
+      },
+      {
+        "title": "Reservoir boating, AIS, and licence checks before launching",
+        "headers": [
+          "Check item",
+          "Agency rule to verify",
+          "Why it matters"
+        ],
+        "rows": [
+          [
+            "Aquatic Invasive Species (AIS) inspections",
+            "Clean, drain, and dry hulls, livewells, and bilges; pull drain plugs during transport (state DNR / NPS)",
+            "Mandatory at state and federal ramps; prevents zebra mussel and milfoil fines"
+          ],
+          [
+            "Two-rod / multi-line permits",
+            "Check whether the state requires a paid second-rod stamp (e.g., Idaho Two-Pole Permit, Oregon Two-Rod Validation)",
+            "Allowed rod counts vary sharply between lakes, reservoirs, and rivers"
+          ],
+          [
+            "Special lake length & slot limits",
+            "Verify individual lake exceptions in the state guidebook (e.g., Lake Fork 16–24 in bass slot)",
+            "Reservoir-specific slots override general statewide bag and size limits"
+          ],
+          [
+            "USCG / state boating safety gear",
+            "One wearable USCG-approved life jacket per person, throwable device on boats 16 ft+, sound device, navigation lights",
+            "Required on navigable reservoirs and federal waters"
+          ]
+        ],
+        "sourceLabel": "Minnesota DNR — Lakes, Water Quality & Boating",
+        "sourceUrl": "https://www.dnr.state.mn.us/lakes/index.html"
+      }
+    ],
+    "faq": [
+      {
+        "q": "At what temperature is freshwater densest?",
+        "a": "Freshwater reaches its maximum density at approximately 39°F (4°C). Water warmer or colder than 39°F is lighter, which drives summer thermal stratification and winter inverse stratification under ice."
+      },
+      {
+        "q": "Why do cold-water fish struggle in deep summer lakes?",
+        "a": "Because decomposition in the isolated bottom hypolimnion consumes dissolved oxygen while the thermocline blocks surface mixing, cold-water fish like cisco and lake trout can be squeezed into a narrow band where water is still cool enough yet holds sufficient oxygen."
+      },
+      {
+        "q": "Does fall turnover stop fish from feeding?",
+        "a": "No. Fish keep feeding during fall turnover, but because temperature and oxygen equalize from top to bottom, fish spread out across many depths rather than concentrating along one tight thermocline."
+      },
+      {
+        "q": "Do shallow lakes form a summer thermocline?",
+        "a": "Usually not. Shallow lakes and windswept reservoirs often mix all the way to the bottom throughout summer, preventing a persistent hypolimnion from forming."
+      },
+      {
+        "q": "Why should anglers check reservoir-specific regulations before every trip?",
+        "a": "State agencies routinely apply special length limits, protected slots, and seasonal closures to individual reservoirs that differ from statewide general limits."
+      },
+      {
+        "q": "What aquatic invasive species rules apply when moving a boat between lakes?",
+        "a": "Clean plants and mud from trailers and gear, drain livewells and bilges with drain plugs removed for road transport, and complete mandatory AIS boat inspections where required by state or National Park rules."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Minnesota Pollution Control Agency — Lake Water Quality",
+        "url": "https://www.pca.state.mn.us/air-water-land-climate/lake-water-quality"
+      },
+      {
+        "label": "Minnesota DNR — Lakes & Fisheries Management",
+        "url": "https://www.dnr.state.mn.us/lakes/index.html"
+      }
+    ]
+  },
+  "/environments/rivers-streams/": {
+    "modified": "2026-12-06",
+    "checked": "6 Dec 2026",
+    "answer": {
+      "q": "What rules and safety checks matter most before fishing rivers and streams?",
+      "a": "Before wading or floating a river, check real-time stream discharge (cubic feet per second) and gage height, verify state stream-access and private-property boundary laws, and read reach-specific tackle rules such as artificial-only, single barbless hook, or wade-only restrictions. Wear a life jacket when boating or wading fast current and check seasonal thermal closures."
+    },
+    "paragraphs": [
+      "Rivers change faster than lakes: snowmelt, storms, and upstream dams can double discharge in hours, altering wading safety, water clarity, and legal access. Pair this guide with our [fly-fishing rules guide](/trip-types/fly-fishing/), [tailwaters guide](/environments/tailwaters/), and state licences for [Montana](/fishing-licenses/us-montana/), [Oregon](/fishing-licenses/us-oregon/), and [Idaho](/fishing-licenses/us-idaho/)."
+    ],
+    "tables": [
+      {
+        "title": "River and stream legal access & tackle rules to verify by state",
+        "headers": [
+          "Rule category",
+          "What varies by river reach",
+          "Primary example"
+        ],
+        "rows": [
+          [
+            "Stream access & private banks",
+            "Public access rules differ sharply by state (high-water mark vs streambed ownership)",
+            "Montana Stream Access Law permits public use between ordinary high-water marks; other states restrict streambed wading on non-navigable streams"
+          ],
+          [
+            "Boat vs wade-only reaches",
+            "Select trophy reaches prohibit fishing from any floating craft",
+            "Montana FWP prohibits boat fishing on the Madison River from Quake Lake outlet to Lyons Bridge and Ennis Bridge to Ennis Lake"
+          ],
+          [
+            "Tackle & hook restrictions",
+            "Individual reaches may require artificial lures/flies only and single barbless hooks",
+            "Alaska Situk River (unbaited single-hook artificials year-round); Yellowstone NP (barbless, lead-free, no felt soles)"
+          ],
+          [
+            "Thermal / Hoot Owl closures",
+            "Emergency afternoon closures protect cold-water trout during summer heat and low flows",
+            "Montana FWP Hoot Owl restrictions close stressed rivers from 2:00 p.m. to midnight"
+          ]
+        ],
+        "sourceLabel": "Montana FWP — Fishing Regulations & Stream Access",
+        "sourceUrl": "https://fwp.mt.gov/buyandapply/fishinglicenses"
+      },
+      {
+        "title": "Pre-trip river safety and hydrology checklist",
+        "headers": [
+          "Check",
+          "What to inspect",
+          "Safety action"
+        ],
+        "rows": [
+          [
+            "Streamflow & gage height",
+            "Current cubic feet per second (cfs) and 7-day trend vs seasonal median",
+            "Postpone wading when flows spike sharply or water turns high and opaque"
+          ],
+          [
+            "Wading gear & PFD",
+            "Wading belt cinched snugly, wading staff on slick cobble, USCG life jacket in fast water or dam zones",
+            "Keep feet pointed downstream if swept off balance; never try to stand in swift current"
+          ],
+          [
+            "Watercraft permits & AIS",
+            "Non-motorized boat permits and AIS inspections where required",
+            "Oregon requires a Waterway Access Permit ($8/7-day or $22/annual) for drift boats, rafts, and kayaks"
+          ],
+          [
+            "Footwear AIS rules",
+            "Check bans on absorbent felt-soled wading boots",
+            "Yellowstone National Park and several states prohibit felt-soled footgear to prevent AIS spread"
+          ]
+        ],
+        "sourceLabel": "National Park Service — Yellowstone Fishing & AIS Rules",
+        "sourceUrl": "https://www.nps.gov/yell/planyourvisit/fishing.htm"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Why should river anglers check stream discharge (cfs) before wading?",
+        "a": "Stream discharge in cubic feet per second and gage height show whether a river is rising, falling, or above safe wading levels after rain, snowmelt, or dam releases."
+      },
+      {
+        "q": "Are all rivers open to public wading across the United States?",
+        "a": "No. Stream-access laws vary by state: some states allow public use below the ordinary high-water mark, while others classify non-navigable streambeds as private property requiring landowner permission."
+      },
+      {
+        "q": "Can regulations change from one river bridge to the next?",
+        "a": "Yes. State wildlife agencies frequently divide rivers into reaches with different open seasons, bait bans, barbless hook mandates, and boat-fishing closures."
+      },
+      {
+        "q": "What is a Hoot Owl fishing restriction on trout rivers?",
+        "a": "A Hoot Owl restriction is an emergency closure (typically 2:00 p.m. to midnight) enacted by agencies like Montana FWP when high water temperatures and low flows put cold-water trout at risk."
+      },
+      {
+        "q": "Why are felt-soled wading boots banned on some rivers?",
+        "a": "Porous felt soles retain moisture, sediment, and microscopic aquatic invasive organisms such as whirling disease and didymo far longer than rubber soles, increasing transfer risk between watersheds."
+      },
+      {
+        "q": "Do drift boats and kayaks need permits on rivers?",
+        "a": "In some states, yes—for example, Oregon requires a Waterway Access Permit ($8 weekly or $22 annual) for non-motorized boats including drift boats, rafts, and paddleboards."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Montana FWP — Fishing Regulations & Licences",
+        "url": "https://fwp.mt.gov/buyandapply/fishinglicenses"
+      },
+      {
+        "label": "National Park Service — Yellowstone Fishing Rules",
+        "url": "https://www.nps.gov/yell/planyourvisit/fishing.htm"
+      },
+      {
+        "label": "ODFW — 2026 Oregon Sport Fishing Regulations",
+        "url": "https://myodfw.com/sites/default/files/2025-11/26_Fish_regs.pdf"
+      }
+    ]
+  },
+  "/environments/great-lakes/": {
+    "modified": "2026-12-06",
+    "checked": "6 Dec 2026",
+    "answer": {
+      "q": "What licence and marine weather rules apply to fishing the Great Lakes?",
+      "a": "The five Great Lakes are managed across eight U.S. states, Ontario, and tribal authorities—licences are not reciprocal across international or most state lines, so hold the licence for the exact waters you fish. Before launching, check National Weather Service marine forecasts: Central Region Small Craft Advisories trigger at 22–33 knot winds or waves over 4 feet, and cold water below 70°F causes rapid cold-water shock."
+    },
+    "paragraphs": [
+      "From Lake Erie [walleye](/species/walleye/) and [steelhead alley](/trip-types/steelhead-alley/) to Lake Michigan Chinook salmon and Lake Superior [lake trout](/species/lake-trout/), Great Lakes waters behave like inland seas with steep, short-period waves and multi-jurisdiction borders. Check state licences for [Michigan](/fishing-licenses/us-michigan/), [Ohio](/fishing-licenses/us-ohio/), [New York](/fishing-licenses/us-new-york/), [Pennsylvania](/fishing-licenses/us-pennsylvania/), [Wisconsin](/fishing-licenses/us-wisconsin/), [Minnesota](/fishing-licenses/us-minnesota/), [Illinois](/fishing-licenses/us-illinois/), [Indiana](/fishing-licenses/us-indiana/), and [Ontario](/fishing-licenses/ca-ontario/)."
+    ],
+    "tables": [
+      {
+        "title": "Great Lakes licensing and trout/salmon stamp checks by jurisdiction",
+        "headers": [
+          "Jurisdiction",
+          "Waters covered",
+          "Trout/salmon stamp or permit",
+          "Licence guide"
+        ],
+        "rows": [
+          [
+            "Michigan (MDNR)",
+            "Lakes Superior, Michigan, Huron, Erie, St. Clair & Detroit River",
+            "All-Species fishing licence covers trout & salmon (age 17+)",
+            "[Michigan licence](/fishing-licenses/us-michigan/)"
+          ],
+          [
+            "Ohio (ODNR) & New York (NYSDEC)",
+            "Lake Erie & Lake Ontario (NY)",
+            "Base state fishing licence covers Lake Erie/Ontario salmonids",
+            "[Ohio](/fishing-licenses/us-ohio/) & [New York](/fishing-licenses/us-new-york/)"
+          ],
+          [
+            "Pennsylvania (PFBC)",
+            "Lake Erie & tributaries",
+            "Requires Lake Erie Permit (or combo Trout/Lake Erie Permit)",
+            "[Pennsylvania licence](/fishing-licenses/us-pennsylvania/)"
+          ],
+          [
+            "Illinois (IDNR) & Indiana (IN DNR)",
+            "Lake Michigan",
+            "IL $6.50 Lake Michigan Salmon Stamp; IN $11 Trout/Salmon Stamp (incl. on 1-day)",
+            "[Illinois](/fishing-licenses/us-illinois/) & [Indiana](/fishing-licenses/us-indiana/)"
+          ],
+          [
+            "Wisconsin (WDNR) & Minnesota (MNDNR)",
+            "Lake Michigan & Lake Superior",
+            "WI Great Lakes Trout & Salmon Stamp; MN Trout Stamp for Lake Superior",
+            "[Wisconsin](/fishing-licenses/us-wisconsin/) & [Minnesota](/fishing-licenses/us-minnesota/)"
+          ],
+          [
+            "Ontario (MNRF)",
+            "Canadian waters of Superior, Huron, Erie, Ontario & Detroit River",
+            "Ontario Outdoors Card + Sport or Conservation Fishing Licence",
+            "[Ontario licence](/fishing-licenses/ca-ontario/)"
+          ]
+        ],
+        "sourceLabel": "Great Lakes Fishery Commission — Management & Jurisdictions",
+        "sourceUrl": "https://www.glfc.org/the-fishery.php"
+      },
+      {
+        "title": "National Weather Service Great Lakes marine & cold-water safety thresholds",
+        "headers": [
+          "Hazard",
+          "Official NWS / USCG threshold",
+          "Practical boating rule"
+        ],
+        "rows": [
+          [
+            "Small Craft Advisory (Great Lakes)",
+            "Sustained winds or frequent gusts 22–33 knots (25–38 mph) and/or waves greater than 4 feet",
+            "Stay off open water in small vessels; short-period Great Lakes waves steepen fast"
+          ],
+          [
+            "Significant wave height vs peak waves",
+            "Forecasts report average of highest one-third of waves; top 10% can reach nearly double forecast height",
+            "A 4-foot forecast can produce occasional 7- to 8-foot waves"
+          ],
+          [
+            "Cold-water shock",
+            "Water below 70°F (21°C) triggers involuntary gasping and rapid loss of swim control",
+            "Wear a fitted USCG life jacket at all times during spring, fall, and deep-lake summer runs"
+          ],
+          [
+            "Great Lakes piers & breakwalls",
+            "NWS warns dangerous structural currents form beside piers and breakwalls",
+            "Stay clear of pier walls when waves break over decks; check NWS Surf Zone forecasts"
+          ]
+        ],
+        "sourceLabel": "National Weather Service — Marine Forecasts & Cold Water Safety",
+        "sourceUrl": "https://www.weather.gov/safety/coldwater"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does a U.S. state fishing license allow you to fish Canadian waters of the Great Lakes?",
+        "a": "No. U.S. state fishing licences and Ontario fishing licences are not reciprocal across the U.S.–Canada border. You must hold the licence and follow the limits of whichever jurisdiction's waters you fish."
+      },
+      {
+        "q": "Which Great Lakes states require a separate salmon or trout stamp?",
+        "a": "Pennsylvania requires a Lake Erie Permit, Illinois requires a $6.50 Lake Michigan Salmon Stamp, Indiana requires an $11 Trout/Salmon Stamp (included on 1-day licences), Wisconsin requires a Great Lakes Trout & Salmon Stamp, and Minnesota requires a Trout Stamp on Lake Superior."
+      },
+      {
+        "q": "What triggers a Small Craft Advisory on the Great Lakes?",
+        "a": "National Weather Service Central Region criteria trigger a Small Craft Advisory on the Great Lakes for sustained winds or frequent gusts of 22 to 33 knots (25–38 mph) and/or wave heights greater than 4 feet."
+      },
+      {
+        "q": "Why can individual Great Lakes waves be much taller than the marine forecast?",
+        "a": "NWS forecasts report significant wave height—the average of the highest one-third of waves. Individual peak waves can reach nearly double the forecast height."
+      },
+      {
+        "q": "When is cold-water shock a risk on the Great Lakes?",
+        "a": "Any time water temperature is below 70°F (21°C), which includes most of spring, fall, and much of summer on deep lakes like Superior, Huron, and Michigan."
+      },
+      {
+        "q": "Who manages Great Lakes fish stocks?",
+        "a": "Fisheries management is coordinated across eight U.S. states, the Province of Ontario, and U.S. and Canadian tribal authorities under the Joint Strategic Plan facilitated by the Great Lakes Fishery Commission."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Great Lakes Fishery Commission — The Fishery",
+        "url": "https://www.glfc.org/the-fishery.php"
+      },
+      {
+        "label": "National Weather Service — Marine Forecasts",
+        "url": "https://www.weather.gov/marine/"
+      },
+      {
+        "label": "National Weather Service — Cold Water Safety",
+        "url": "https://www.weather.gov/safety/coldwater"
+      }
+    ]
+  },
+  "/environments/tailwaters/": {
+    "modified": "2026-12-06",
+    "checked": "6 Dec 2026",
+    "answer": {
+      "q": "Why do tailwaters support year-round trout fishing and what dam-safety rules apply?",
+      "a": "Bottom-release hydroelectric dams draw cold water from deep inside upstream reservoirs, creating cool year-round trout habitat miles below the dam even in southern summers. Because hydropower generation can raise river levels and velocity within minutes, check daily dam release schedules before wading, heed warning horns, and wear a U.S. Coast Guard-approved life jacket in mandatory PFD zones."
+    },
+    "paragraphs": [
+      "Major U.S. tailwaters—such as Georgia's [Chattahoochee below Buford Dam](/north-america/united-states/georgia/chattahoochee-below-buford-dam-river-trout-and-grayling/), Tennessee's Clinch, Caney Fork, and South Holston rivers, Missouri's Lake Taneycomo below Table Rock Dam, and Arkansas's White River—combine stable cold temperatures with strict dam-safety and trout-stamp rules. Check licences for [Georgia](/fishing-licenses/us-georgia/), [Tennessee](/fishing-licenses/us-tennessee/), [Missouri](/fishing-licenses/us-missouri/), and [Arkansas](/fishing-licenses/us-arkansas/)."
+    ],
+    "tables": [
+      {
+        "title": "Key tailwater safety and mandatory life-jacket rules",
+        "headers": [
+          "Tailwater rule",
+          "Official requirement",
+          "Primary example"
+        ],
+        "rows": [
+          [
+            "Mandatory wading/boating PFD zones",
+            "Select federal tailwater reaches require wearing a USCG-approved life jacket at all times while wading or boating",
+            "NPS Chattahoochee River NRA requires wearing a PFD from Buford Dam to Highway 20 and below Morgan Falls Dam"
+          ],
+          [
+            "Dam generation schedules",
+            "Check scheduled turbine release times and cubic-feet-per-second (cfs) output before stepping into the river",
+            "USACE Buford Dam release lines (770-945-1466 / 1-855-DAM-FLOW) and TVA / USACE river apps"
+          ],
+          [
+            "Sudden unscheduled releases",
+            "Power demand can trigger releases outside posted estimates; warning sirens sound before turbines start",
+            "Exit the river immediately when water rises, turns cloudy, or a dam horn sounds"
+          ],
+          [
+            "Cold-water immersion risk",
+            "Hypolimnetic dam releases stay near 45°F–55°F even in 95°F summer air",
+            "Cold shock impairs swimming rapidly if swept off footing during a rising pulse"
+          ]
+        ],
+        "sourceLabel": "National Park Service — Chattahoochee River NRA Fishing & PFD Safety",
+        "sourceUrl": "https://www.nps.gov/chat/planyourvisit/fishing.htm"
+      },
+      {
+        "title": "Tailwater trout permit requirements on major U.S. systems",
+        "headers": [
+          "Tailwater system",
+          "State agency",
+          "Trout permit or stamp rule"
+        ],
+        "rows": [
+          [
+            "Chattahoochee below Buford Dam (GA)",
+            "Georgia DNR WRD",
+            "Fishing licence + Trout License ($10 res / $25 non-res annual; $5 / $10 1-day) for age 16+; Nov 1–May 14 Delayed Harvest on Sope Creek–US 41"
+          ],
+          [
+            "Clinch, Caney Fork & South Holston (TN)",
+            "TWRA",
+            "Residents add $21 Annual Trout Supplemental; non-residents buy All-Species licence ($40 3-day / $61 10-day / $98 annual)"
+          ],
+          [
+            "Lake Taneycomo below Table Rock Dam (MO)",
+            "Missouri MDC",
+            "State Trout Permit ($12 res / $24 non-res / $6 youth) required year-round for all fishing upstream of the US-65 bridge"
+          ],
+          [
+            "White & Norfork rivers (AR)",
+            "Arkansas AGFC",
+            "Fishing licence + Trout Permit ($10 res / $20 non-res) required to keep trout or fish designated catch-and-release zones"
+          ]
+        ],
+        "sourceLabel": "Georgia DNR WRD — Choose Your License",
+        "sourceUrl": "https://georgiawildlife.com/licenses-permits-passes/choose"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Why is tailwater river water so cold in summer?",
+        "a": "Deep bottom-release dams pull water from the cold hypolimnion near the bottom of an upstream reservoir, keeping downstream river temperatures cool enough to support trout year-round."
+      },
+      {
+        "q": "How quickly can water rise below a hydroelectric dam?",
+        "a": "Water levels and current speed can rise dramatically within minutes once power generation begins, cutting off gravel bars and shallow wading routes."
+      },
+      {
+        "q": "Where are wading anglers legally required to wear a life jacket on a tailwater?",
+        "a": "On federal reaches with mandatory PFD rules—such as Georgia's Chattahoochee River National Recreation Area between Buford Dam and Highway 20, and below Morgan Falls Dam—NPS requires wearing a USCG-approved life jacket while wading or boating."
+      },
+      {
+        "q": "Do posted dam generation schedules guarantee zero water rise?",
+        "a": "No. Posted schedules are estimates that can change without notice due to electrical grid demand or flood control. Always watch water levels along bank rocks and exit immediately if a warning horn sounds or water rises."
+      },
+      {
+        "q": "Do you need a special trout stamp on tailwaters?",
+        "a": "Usually yes. States such as Georgia, Tennessee, Missouri (Lake Taneycomo above US-65), and Arkansas require a trout permit or all-species licence on tailwater trout fisheries."
+      },
+      {
+        "q": "Why is cold-water shock a hazard on summer tailwaters?",
+        "a": "Even when summer air exceeds 90°F, bottom-release tailwater water often stays near 45°F–55°F—well below the 70°F threshold where cold-water shock causes rapid gasping and loss of muscle control."
+      }
+    ],
+    "sources": [
+      {
+        "label": "National Park Service — Chattahoochee River NRA Fishing Rules",
+        "url": "https://www.nps.gov/chat/planyourvisit/fishing.htm"
+      },
+      {
+        "label": "National Weather Service — Cold Water Safety",
+        "url": "https://www.weather.gov/safety/coldwater"
+      },
+      {
+        "label": "Missouri MDC — 2026 Missouri Fishing Regulations PDF",
+        "url": "https://mdc.mo.gov/sites/default/files/2026-02/Fishing%20Summ%202026_508.pdf"
+      }
+    ]
+  },
+  "/trip-types/remote-lodge/": {
+    "modified": "2026-12-06",
+    "checked": "6 Dec 2026",
+    "answer": {
+      "q": "What travel, licence, and fish-transport rules apply to a remote fly-in fishing lodge?",
+      "a": "Remote fly-in lodges in Alaska, Ontario, and British Columbia require buying the proper non-resident fishing licence (plus species tags or Outdoors Card) before flying out, respecting small-aircraft baggage limits, and following fish-transport rules. For flying frozen fillets home, FAA 49 CFR 175.10(a)(10) caps dry ice at 5.5 pounds (2.5 kg) per passenger in a vented, non-airtight package with airline approval."
+    },
+    "paragraphs": [
+      "Once a floatplane drops anglers at an outpost or remote river camp, cell service and licence vendors disappear—every licence, tag, emergency-order check, and fillet-packaging rule must be settled before boarding. Pair this guide with [Ontario fly-in fishing](/trip-types/ontario-fly-in-fishing/), [one-week fishing trip checklist](/guides/one-week-fishing-trip-checklist/), [Alaska packing list](/guides/alaska-fishing-packing-list/), and licences for [Alaska](/fishing-licenses/us-alaska/), [Ontario](/fishing-licenses/ca-ontario/), and [British Columbia](/fishing-licenses/ca-british-columbia/)."
+    ],
+    "tables": [
+      {
+        "title": "FAA & TSA rules for flying home with frozen fish from a remote lodge",
+        "headers": [
+          "Rule item",
+          "Official limit / requirement",
+          "Agency source"
+        ],
+        "rows": [
+          [
+            "Dry ice allowance",
+            "Up to 5.5 lb (2.5 kg) per passenger in carry-on or checked baggage with airline approval",
+            "FAA PackSafe / 49 CFR 175.10(a)(10)"
+          ],
+          [
+            "Cooler venting & marking",
+            "Package must allow carbon dioxide gas to release (never airtight); checked bags marked 'DRY ICE' or 'CARBON DIOXIDE, SOLID' with net weight",
+            "FAA PackSafe / 49 CFR 175.10(a)(10)"
+          ],
+          [
+            "Gel ice packs at TSA checkpoints",
+            "Allowed in carry-on only if frozen solid at screening; partially melted or liquid gel packs >3.4 oz are not permitted in carry-on",
+            "TSA"
+          ],
+          [
+            "Skin-on fillet & possession rules",
+            "Keep required skin patches for species ID and never exceed legal possession limits during transport",
+            "ADF&G / Ontario MNRF / DFO"
+          ]
+        ],
+        "sourceLabel": "FAA PackSafe — Dry Ice (49 CFR 175.10(a)(10))",
+        "sourceUrl": "https://www.faa.gov/hazmat/packsafe/dry-ice"
+      },
+      {
+        "title": "Remote lodge licence & catch-limit checks by major destination",
+        "headers": [
+          "Destination",
+          "Required non-resident credential",
+          "Key remote-trip rule"
+        ],
+        "rows": [
+          [
+            "Alaska (ADF&G)",
+            "Non-resident 1/3/7/14-day or annual fishing licence + King Salmon Stamp (if targeting kings)",
+            "Check ADF&G Emergency Orders before flying; many remote rivers (e.g., Goodnews, Situk) mandate unbaited single-hook artificials"
+          ],
+          [
+            "Northern Ontario (FMZ 2, 4, 7, 8)",
+            "Ontario Outdoors Card ($8.57 CAD, valid 3 calendar years) + Non-resident Sport or Conservation Licence",
+            "Check FMZ walleye/pike slot limits and Bait Management Zone bans on moving live baitfish across zones"
+          ],
+          [
+            "British Columbia (freshwater)",
+            "BC Non-resident Freshwater Fishing Licence + Classified Waters Licence (for designated rivers)",
+            "Verify single barbless hook mandates and catch-and-release rules on wild steelhead and sturgeon rivers"
+          ]
+        ],
+        "sourceLabel": "Alaska Department of Fish and Game — Sport Fishing Regulations",
+        "sourceUrl": "https://www.adfg.alaska.gov/index.cfm?adfg=fishregulations.sport"
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much dry ice can you fly with when bringing frozen fish home from a lodge?",
+        "a": "Under FAA 49 CFR 175.10(a)(10), each passenger may carry or check up to 5.5 pounds (2.5 kg) of dry ice with airline approval, packed in a vented package that allows carbon dioxide gas to escape."
+      },
+      {
+        "q": "Can you use gel ice packs in a carry-on fish cooler at TSA security?",
+        "a": "Yes, if the gel packs are completely frozen solid when presented at the TSA checkpoint. Partially thawed or slushy gel packs over 3.4 oz must go in checked baggage."
+      },
+      {
+        "q": "Should you buy your fishing license before boarding a floatplane to a remote lodge?",
+        "a": "Yes. Purchase and download or print your state or provincial fishing licence, Outdoors Card, and any species tags before departing the hub town, as remote lodges often lack reliable connectivity."
+      },
+      {
+        "q": "Why do fish fillets need skin left on when travelling back from a remote lodge?",
+        "a": "Wildlife agencies in Alaska, Canada, and U.S. states often require a patch of skin left on each fillet so officers can verify species identity and possession limits during transport."
+      },
+      {
+        "q": "Can you bring live baitfish to an Ontario fly-in lodge?",
+        "a": "Check Ontario Bait Management Zone (BMZ) rules before packing any bait—moving live baitfish or leeches across BMZ boundaries is restricted or prohibited to stop invasive species."
+      },
+      {
+        "q": "How do possession limits work on multi-day remote lodge trips?",
+        "a": "A possession limit caps the total number of fish you may hold at camp, in a lodge freezer, and in transit combined—not just one day's catch. Check whether daily catch consumed at camp counts toward your possession limit in your destination's regulations."
+      }
+    ],
+    "sources": [
+      {
+        "label": "FAA PackSafe — Dry Ice Regulations",
+        "url": "https://www.faa.gov/hazmat/packsafe/dry-ice"
+      },
+      {
+        "label": "eCFR — 49 CFR 175.10(a)(10) Dry Ice Exceptions",
+        "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-175/subpart-A/section-175.10"
+      },
+      {
+        "label": "Alaska Department of Fish and Game — Sport Fishing Regulations",
+        "url": "https://www.adfg.alaska.gov/index.cfm?adfg=fishregulations.sport"
+      }
+    ]
+  },
+  "/trip-types/fly-fishing/": {
+    "modified": "2026-12-06",
+    "checked": "6 Dec 2026",
+    "answer": {
+      "q": "What special tackle, hook, and footwear rules apply on fly-fishing waters?",
+      "a": "Special-regulation trout and salmon waters often restrict anglers to artificial flies and lures only (prohibiting natural bait and scented attractants), single barbless hooks, lead-free weights, and rubber-soled wading boots instead of absorbent felt. Always verify reach-specific rules, catch-and-release seasons, and summer thermal closures in the state or National Park guidebook before rigging."
+    },
+    "paragraphs": [
+      "Fly-fishing regulations protect fragile wild trout, native char, and spawning salmon runs—especially in National Parks, Delayed Harvest streams, and blue-ribbon tailwaters. Pair this hub with our [beginner fly-tying guide](/guides/fly-tying-for-beginners/), [Montana first fly-fishing trip](/guides/montana-first-fly-fishing-trip/), [North Carolina Delayed Harvest trout](/trip-types/north-carolina-delayed-harvest-trout/), and [Madison River guide](/trip-types/madison-salmonfly-hatch/)."
+    ],
+    "tables": [
+      {
+        "title": "Common special-regulation fly-fishing rules (NPS & state agencies)",
+        "headers": [
+          "Regulation",
+          "What it requires",
+          "Official example"
+        ],
+        "rows": [
+          [
+            "Felt-soled wading boot ban",
+            "No absorbent felt or fibrous soles on wading boots",
+            "Yellowstone National Park prohibits felt-soled footgear statewide across park waters to stop AIS"
+          ],
+          [
+            "Lead-free tackle mandate",
+            "Prohibits leaded split-shot, leaded jigs, and soft lead nymph wire",
+            "Yellowstone National Park requires lead-free flies, lures, and sinkers"
+          ],
+          [
+            "Barbless hook rule",
+            "Barbs must be manufactured barbless or pinched completely flat with pliers",
+            "Yellowstone NP, Manitoba province-wide, and Montana Madison River (Varney Bridge to Ennis Lake)"
+          ],
+          [
+            "Artificial flies/lures only (no scent)",
+            "Bans organic/inorganic bait, worms, salmon eggs, and scented attractants",
+            "Alaska Situk River year-round; North Carolina Delayed Harvest Oct 1–early June"
+          ],
+          [
+            "Fly count & dropper limits",
+            "Caps number of flies/hooks allowed on a single leader",
+            "Yellowstone NP allows up to 2 single-hook flies on one leader"
+          ]
+        ],
+        "sourceLabel": "National Park Service — Yellowstone Fishing Regulations",
+        "sourceUrl": "https://www.nps.gov/yell/planyourvisit/fishing.htm"
+      },
+      {
+        "title": "Seasonal fly-fishing rule windows to verify before a trip",
+        "headers": [
+          "Window type",
+          "How it works",
+          "Primary agency examples"
+        ],
+        "rows": [
+          [
+            "Delayed Harvest (catch-and-release)",
+            "Single-hook artificial lures/flies only during cool months; opens to harvest on a set spring date",
+            "North Carolina (Oct 1 through Friday before 1st Saturday in June); Georgia Chattahoochee (Nov 1–May 14)"
+          ],
+          [
+            "Winter trout-park fly-only season",
+            "Catch-and-release fly fishing only on designated days with a state Trout Permit",
+            "Missouri Trout Parks (2nd Friday in November through 2nd Monday in February)"
+          ],
+          [
+            "Summer Hoot Owl thermal closures",
+            "Emergency afternoon bans (2:00 p.m.–midnight) when river temperatures spike",
+            "Montana FWP district emergency closures"
+          ],
+          [
+            "National Park separate permits",
+            "Select parks require a park-specific fishing permit instead of a state licence",
+            "Yellowstone NP ($40 3-day / $55 7-day / $75 season); Great Smoky Mountains accepts TN or NC state licences"
+          ]
+        ],
+        "sourceLabel": "Missouri MDC — Trout Parks Seasons & Rules",
+        "sourceUrl": "https://mdc.mo.gov/fishing/species/trout/trout-parks"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are felt-soled wading boots legal in Yellowstone National Park?",
+        "a": "No. The National Park Service strictly prohibits footgear with absorbent felt or other fibrous soles while fishing in Yellowstone National Park to prevent the spread of aquatic invasive species."
+      },
+      {
+        "q": "Can you use lead split-shot for nymphing in Yellowstone National Park?",
+        "a": "No. Yellowstone National Park requires lead-free tackle and prohibits leaded split-shot sinkers, leaded jigs, and soft lead-weighted wire."
+      },
+      {
+        "q": "Does pinching a hook barb down with pliers satisfy barbless hook rules?",
+        "a": "Yes. Agencies including the National Park Service and Manitoba wildlife officials accept hooks manufactured barbless or with the barb pinched completely flat."
+      },
+      {
+        "q": "How many flies can you fish on one leader in Yellowstone National Park?",
+        "a": "Yellowstone National Park allows up to two flies on a single leader, with one barbless hook per fly."
+      },
+      {
+        "q": "Can you use scented soft plastics or bait during Delayed Harvest trout seasons?",
+        "a": "No. Delayed Harvest waters in states like North Carolina and Georgia restrict anglers to single-hook artificial lures or flies with no natural bait or scented attractants during the catch-and-release season."
+      },
+      {
+        "q": "Does a state fishing license cover Yellowstone National Park?",
+        "a": "No. Yellowstone National Park requires its own park fishing permit (not a Wyoming, Montana, or Idaho state licence), whereas Great Smoky Mountains National Park accepts any valid Tennessee or North Carolina fishing licence."
+      }
+    ],
+    "sources": [
+      {
+        "label": "National Park Service — Yellowstone National Park Fishing",
+        "url": "https://www.nps.gov/yell/planyourvisit/fishing.htm"
+      },
+      {
+        "label": "Missouri MDC — Trout Parks Rules & Seasons",
+        "url": "https://mdc.mo.gov/fishing/species/trout/trout-parks"
+      },
+      {
+        "label": "Montana FWP — Fishing Regulations",
+        "url": "https://fwp.mt.gov/buyandapply/fishinglicenses"
+      }
+    ]
   }
 }

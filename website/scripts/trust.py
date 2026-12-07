@@ -5,6 +5,10 @@ PAGES = {
 }
 
 CORRECTIONS = [
+    ('December 6, 2026', 'Non-resident fishing license cost table (Colorado row)', 'Added Colorado CPW $9.13 additional-day pricing so the 3-day cell ($52.92) and 7-day cell ($89.44) match the state licence page rather than jumping to the 5-day ($53.80) and annual ($136.77) prices.'),
+    ('December 6, 2026', 'Montana and Georgia fishing licences', 'Added the Montana FWP Online Licensing Service 2.9% + $0.30 processing fee note to clarify counter vs online totals, and replaced placeholder Georgia trout wording with published Georgia DNR Trout License fees ($10 resident / $25 non-resident annual; $5 / $10 1-day).'),
+    ('December 6, 2026', 'White bass species page', 'Replaced an incorrect NOAA Fisheries marine regulation link on freshwater white bass (Morone chrysops) with Texas Parks and Wildlife, Missouri Department of Conservation and Minnesota DNR freshwater references.'),
+    ('December 6, 2026', 'Fishing lingo, research register and Kabinakagami fly-in trip', 'Removed magazine, charter and tourism-blog credits lacking primary agency sources from /fishing-lingo/, filtered non-primary hosts out of /research/ (replacing template wording), and replaced Northern Ontario Travel links with Ontario MNRF Zone 8, walleye and pike references.'),
     ('December 6, 2026', 'Non-resident fishing license cost table (Michigan row)', 'Michigan 3-day and 7-day cells showed the $76 annual licence instead of multi-day daily pricing; the table now calculates $30 (3 days) and $70 (7 days) from Michigan DNR $10 daily licences.'),
     ('December 6, 2026', 'North Carolina fishing licence', 'Missing inland licence prices were populated from the NCWRC fee schedule ($32 resident / $56 non-resident annual; $12 / $29 10-day) alongside NC DMF coastal CRFL fees and the $11 Mountain Heritage Trout 3-day licence.'),
     ('December 6, 2026', 'Tarakihi, black marlin, milkfish and yellowfin tuna', 'Remaining freshwater Fish & Game New Zealand rule links on these marine species were replaced with Fisheries New Zealand (MPI) marine recreational rules.'),

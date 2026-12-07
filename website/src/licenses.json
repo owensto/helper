@@ -9101,13 +9101,15 @@
         "url": "https://www.outdooralabama.com/freshwater-fishing-lic/fw-fish--nr"
       },
       "buyUrl": "https://www.myoutdooralabama.com/",
-      "summary": "Visitors aged 16 or older need the correct freshwater or saltwater licence. The senior exemption applies to Alabama residents, not visiting seniors.",
+      "summary": "Anglers age 16 and older need an Alabama fishing licence (youth under 16 and Alabama residents age 65+ are exempt from annual base licences; non-residents 65+ still need one). ADCNR licences expire August 31 each year and split freshwater and saltwater: residents pay $17.45 freshwater or $30.05 saltwater ($12.35 7-day saltwater), while non-residents from most states pay $68.20 annual / $38.05 7-day freshwater and $64.90 annual / $35.65 7-day saltwater (reciprocal rates apply for LA, MS, FL). Targeting Gulf reef fish requires the $10 Reef Fish Endorsement with zero exemptions.",
       "whoNeedsOne": [
-        "Non-residents aged 16 or older."
+        "Alabama residents aged 16–64 and all non-residents aged 16 or older (no non-resident 65+ exemption).",
+        "Everyone aged 16 or older—including Alabama seniors 65+ and lifetime licence holders—needs the $10 Gulf Reef Fish Endorsement to fish for reef fish (red snapper, grouper, amberjack, triggerfish)."
       ],
       "exemptions": [
-        "Children under 16.",
-        "Alabama residents aged 65 or older; saltwater registration can still apply."
+        "Youth under age 16 (resident and non-resident) need no base freshwater or saltwater fishing licence.",
+        "Alabama residents age 65+ are exempt from annual freshwater and saltwater base licences, but still need free Saltwater Angler Registration for saltwater and the $10 Reef Fish Endorsement for Gulf reef fish.",
+        "Free Fishing Day (one Saturday in June; June 13, 2026) waives base licences and the Reef Fish Endorsement in fresh and salt water for residents and non-residents."
       ],
       "options": [
         {
@@ -9121,55 +9123,100 @@
           "tripDays": 7
         },
         {
-          "name": "Non-resident freshwater annual",
+          "name": "Non-resident freshwater annual (most states)",
           "who": "non-resident",
           "duration": "Through August 31",
-          "price": null,
+          "price": 68.2,
           "currency": "USD",
           "water": "freshwater",
-          "compare": "annual"
+          "compare": "annual",
+          "tripDays": 365
         },
         {
-          "name": "Non-resident saltwater 7-day",
+          "name": "Non-resident saltwater 7-day (most states)",
           "who": "non-resident",
           "duration": "7 days",
-          "price": null,
+          "price": 35.65,
           "currency": "USD",
-          "water": "saltwater"
+          "water": "saltwater",
+          "tripDays": 7
+        },
+        {
+          "name": "Non-resident saltwater annual (most states)",
+          "who": "non-resident",
+          "duration": "Through August 31",
+          "price": 64.9,
+          "currency": "USD",
+          "water": "saltwater",
+          "tripDays": 365
+        },
+        {
+          "name": "Resident freshwater annual",
+          "who": "resident",
+          "duration": "Through August 31",
+          "price": 17.45,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 365
+        },
+        {
+          "name": "Resident saltwater annual",
+          "who": "resident",
+          "duration": "Through August 31",
+          "price": 30.05,
+          "currency": "USD",
+          "water": "saltwater",
+          "tripDays": 365
         }
       ],
       "extras": [
         {
           "name": "Gulf Reef Fish Endorsement",
-          "when": "Required from age 16 to take, attempt to take, or possess listed Gulf reef fish.",
+          "when": "Mandatory for all anglers age 16+ (no exemptions, incl. seniors 65+ and lifetime holders) targeting Gulf reef fish ($10 annual / $220 lifetime).",
           "price": 10,
+          "currency": "USD"
+        },
+        {
+          "name": "Saltwater Angler Registration",
+          "when": "Free mandatory registration for Alabama residents 16+ who are exempt from buying an annual saltwater licence (65+, lifetime holders, or licensed-pier-only anglers).",
+          "price": 0,
           "currency": "USD"
         }
       ],
-      "saltwater": "Saltwater areas require a separate licence. Fees can depend on the visitor's home state.",
+      "saltwater": "Freshwater and saltwater require separate Alabama licences (cast netting, flounder gigging, and recreational crab traps also require a saltwater licence). Saltwater fees vary by reciprocal home state (LA, FL, and all other states).",
       "guidedTrips": null,
       "keyRules": [
-        "Annual recreational licences expire August 31.",
-        "The public fishing lakes licence covers only state-owned county public fishing lakes."
+        "All annual recreational Alabama fishing licences expire August 31 regardless of purchase date.",
+        "Non-resident fees vary by home state under statutory reciprocity: freshwater annual is $68.20 (most states), $70.60 (LA), $75.42 (MS); saltwater annual is $64.90 (most states), $48.20 (FL), $129.20 (LA).",
+        "Alabama's $10 Gulf Reef Fish Endorsement has NO exemptions for anglers 16+ (seniors, disabled veterans, lifetime licence holders, and pier anglers must buy it to target reef fish).",
+        "At age 64, Alabama residents can buy a Resident 64 Lifetime License for the cost of one annual licence."
       ],
-      "howToBuy": "Online through Outdoor Alabama, at licence agents or department offices, or by phone at 1-888-848-6887.",
+      "howToBuy": "Buy online via Outdoor Alabama (outdooralabama.com), at county Probate Offices or License Commissioners, at authorized agents, or by phone at 1-888-848-6887.",
       "sources": [
         {
-          "title": "Non-resident freshwater licences",
+          "title": "Outdoor Alabama (ADCNR) — Resident Freshwater Fishing Licenses",
+          "url": "https://www.outdooralabama.com/freshwater-fishing-licenses/fw-rec-fishing-licenses-resident"
+        },
+        {
+          "title": "Outdoor Alabama (ADCNR) — Non-Resident Freshwater Fishing Licenses",
           "url": "https://www.outdooralabama.com/freshwater-fishing-lic/fw-fish--nr"
         },
         {
-          "title": "Saltwater licences",
+          "title": "Outdoor Alabama (ADCNR) — Saltwater Recreational Licenses",
           "url": "https://www.outdooralabama.com/licenses/saltwater-recreational-licenses"
         },
         {
-          "title": "Reef Fish Endorsement",
+          "title": "Outdoor Alabama (ADCNR) — Gulf Reef Fish Endorsement",
           "url": "https://www.outdooralabama.com/saltwater-fishing/saltwater-reef-fish-endorsement"
+        },
+        {
+          "title": "Outdoor Alabama (ADCNR) — Free Fishing Day",
+          "url": "https://www.outdooralabama.com/fishing/free-fishing-day"
         }
       ],
-      "checked": "2026-11-21",
-      "checkOfficial": "Confirm residence-based fees and charter coverage. The saltwater fee table is dated August 2025. Use the authority page to confirm the current online purchase link.",
-      "contentModified": "2026-11-21",
+      "checked": "2026-12-06",
+      "checkOfficial": "Check Outdoor Alabama's saltwater/freshwater boundary map and red snapper season dates before fishing.",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "The agency designates one Saturday in June each year as Free Fishing Day.",
@@ -9179,7 +9226,218 @@
         "notes": "Fresh and salt water; no reef fish endorsement needed. State Public Fishing Lakes still need a permit; some piers charge fees; park gate fees apply.",
         "source": "https://www.outdooralabama.com/fishing/free-fishing-day",
         "checked": "2026-11-22"
-      }
+      },
+      "title": "Alabama Fishing License Cost: 2026 Fees & Saltwater",
+      "description": "2026 Alabama fishing license fees (ADCNR): resident $17.45 freshwater / $30.05 saltwater; non-resident $68.20+ FW ($38.05 7-day), $64.90+ SW ($35.65 7-day), $10 Reef Fish Endorsement.",
+      "feeTables": [
+        {
+          "title": "Alabama freshwater & saltwater fishing license fees (ADCNR)",
+          "intro": "Official Outdoor Alabama (ADCNR) recreational fees (saltwater schedule updated August 29, 2025). All annual licences expire August 31.",
+          "columns": [
+            "Licence",
+            "Alabama resident",
+            "Non-resident (most states)",
+            "Reciprocal state note"
+          ],
+          "rows": [
+            [
+              "Freshwater Annual",
+              "$17.45",
+              "$68.20",
+              "LA $70.60; MS $75.42 (special agreements also for FL, GA, TN)"
+            ],
+            [
+              "Freshwater 7-Day Trip",
+              "N/A",
+              "$38.05",
+              "7 consecutive days"
+            ],
+            [
+              "Freshwater Public Fishing Lakes Daily",
+              "$7.80",
+              "N/A",
+              "State-owned county Public Fishing Lakes only"
+            ],
+            [
+              "Wildlife Heritage License (bank freshwater)",
+              "$14.30",
+              "N/A",
+              "Hook-and-line from bank statewide; included free with resident FW"
+            ],
+            [
+              "Saltwater Annual",
+              "$30.05",
+              "$64.90",
+              "FL $48.20; LA $129.20"
+            ],
+            [
+              "Saltwater 7-Day Trip",
+              "$12.35",
+              "$35.65",
+              "FL $30.20; LA $33.75"
+            ],
+            [
+              "Saltwater Pier License",
+              "$7.65",
+              "$14.15",
+              "Required for fishing public/licensed saltwater piers"
+            ],
+            [
+              "Gulf Reef Fish Endorsement",
+              "$10.00 ($220 lifetime)",
+              "$10.00 ($220 lifetime)",
+              "Mandatory age 16+ (zero exemptions) for reef fish"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Outdoor Alabama (ADCNR) — Resident Freshwater Fishing Licenses",
+              "url": "https://www.outdooralabama.com/freshwater-fishing-licenses/fw-rec-fishing-licenses-resident"
+            },
+            {
+              "title": "Outdoor Alabama (ADCNR) — Non-Resident Freshwater Fishing Licenses",
+              "url": "https://www.outdooralabama.com/freshwater-fishing-lic/fw-fish--nr"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Alabama age, senior, and saltwater registration rules",
+          "intro": "Key exemptions and mandatory free registrations on Alabama waters (ADCNR).",
+          "columns": [
+            "Group or activity",
+            "Base licence required?",
+            "Additional requirement",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Youth under age 16 (res & non-res)",
+              "No",
+              "None",
+              "Follow all creel and size limits"
+            ],
+            [
+              "Alabama residents age 65+",
+              "No (exempt)",
+              "Free Saltwater Angler Registration (for saltwater) + $10 Reef Fish Endorsement (for reef fish)",
+              "Optional $35 Senior Lifetime Hunt/Fish available"
+            ],
+            [
+              "Alabama residents age 64",
+              "Resident 64 Lifetime option",
+              "Same cost as 1 annual licence",
+              "Converts to lifetime privilege at age 64"
+            ],
+            [
+              "Non-residents age 65+",
+              "Yes (full rate)",
+              "$10 Reef Fish Endorsement if targeting reef fish",
+              "No non-resident senior or disabled discount"
+            ],
+            [
+              "Cast netting, flounder gigging, recreational crab traps",
+              "Yes — Saltwater License",
+              "Same saltwater rates",
+              "Applies in saltwater areas"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Outdoor Alabama (ADCNR) — Resident Freshwater Fishing Licenses",
+              "url": "https://www.outdooralabama.com/freshwater-fishing-licenses/fw-rec-fishing-licenses-resident"
+            },
+            {
+              "title": "Outdoor Alabama (ADCNR) — Non-Resident Freshwater Fishing Licenses",
+              "url": "https://www.outdooralabama.com/freshwater-fishing-lic/fw-fish--nr"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Single 1-to-7-day freshwater trip (Lake Guntersville, Pickwick, Eufaula)",
+            "permit": "Non-resident Freshwater 7-Day Trip ($38.05): saves $30.15 vs the $68.20 annual licence.",
+            "authority": "Outdoor Alabama Non-Resident FW",
+            "source": "https://www.outdooralabama.com/freshwater-fishing-lic/fw-fish--nr",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "2+ freshwater trips before August 31",
+            "permit": "Non-resident Freshwater Annual ($68.20 most states): beats two 7-day trips ($76.10).",
+            "authority": "Outdoor Alabama Non-Resident FW",
+            "source": "https://www.outdooralabama.com/freshwater-fishing-lic/fw-fish--nr",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Single Gulf Coast saltwater trip (Orange Beach / Gulf Shores / Mobile Bay)",
+            "permit": "Non-resident Saltwater 7-Day Trip ($35.65 most states; $30.20 FL; $33.75 LA) + $10 Reef Fish Endorsement if fishing offshore reef species.",
+            "authority": "Outdoor Alabama Saltwater",
+            "source": "https://www.outdooralabama.com/licenses/saltwater-recreational-licenses",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "2+ Gulf Coast trips before August 31",
+            "permit": "Non-resident Saltwater Annual ($64.90 most states; $48.20 FL): beats two 7-day trips ($71.30 / $60.40).",
+            "authority": "Outdoor Alabama Saltwater",
+            "source": "https://www.outdooralabama.com/licenses/saltwater-recreational-licenses",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Alabama Free Fishing Day (June 13, 2026)",
+            "permit": "Free for residents and non-residents in fresh and salt water (Reef Fish Endorsement also waived; State Public Fishing Lakes and park/pier gate fees still apply).",
+            "authority": "Outdoor Alabama Free Fishing Day",
+            "source": "https://www.outdooralabama.com/fishing/free-fishing-day",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Check whether your water is above or below ADCNR's saltwater/freshwater licence boundary before buying (freshwater and saltwater are separate licences).",
+          "Add the $10 Gulf Reef Fish Endorsement if targeting red snapper, grouper, amberjack, or triggerfish—mandatory for all anglers age 16+ with zero exemptions.",
+          "Remember all Alabama annual licences expire August 31, not December 31 or 365 days from purchase.",
+          "Check reciprocal home-state pricing if you live in Louisiana, Mississippi, Florida, Georgia, or Tennessee.",
+          "Alabama residents 65+ fishing saltwater still need to complete the free Saltwater Angler Registration.",
+          "Review Alabama-Mississippi-Tennessee border reciprocity rules if fishing Pickwick Lake or border rivers."
+        ],
+        "title": "Which Alabama fishing licence fits your trip?",
+        "intro": "Break-even licence choices for Alabama residents and visitors, sourced from Alabama Department of Conservation and Natural Resources."
+      },
+      "faq": [
+        {
+          "q": "How much is an Alabama fishing license for residents and non-residents?",
+          "a": "Alabama residents pay $17.45 for annual freshwater or $30.05 for annual saltwater ($12.35 7-day saltwater). Non-residents from most states pay $68.20 annual ($38.05 7-day) for freshwater and $64.90 annual ($35.65 7-day) for saltwater, with reciprocal rates for neighbouring states like Louisiana, Mississippi, and Florida."
+        },
+        {
+          "q": "When do Alabama fishing licenses expire?",
+          "a": "All Alabama annual recreational fishing licences expire on August 31 each year, regardless of the date purchased."
+        },
+        {
+          "q": "What is the Alabama Gulf Reef Fish Endorsement?",
+          "a": "The $10 annual ($220 lifetime) Gulf Reef Fish Endorsement is mandatory for every angler age 16 and older targeting or possessing Gulf reef fish such as red snapper, grouper, amberjack, and triggerfish. There are no exemptions—seniors 65+, lifetime licence holders, and disabled veterans must hold it."
+        },
+        {
+          "q": "Do I need separate freshwater and saltwater fishing licenses in Alabama?",
+          "a": "Yes. Alabama issues separate freshwater and saltwater recreational fishing licences based on ADCNR's official saltwater/freshwater boundary line."
+        },
+        {
+          "q": "At what age do you need a fishing license in Alabama?",
+          "a": "Age 16. Youth under 16 (both residents and non-residents) fish free. Alabama residents age 65 and older are exempt from annual base licences (though free Saltwater Angler Registration and the $10 Reef Fish Endorsement still apply where relevant)."
+        },
+        {
+          "q": "Do non-resident seniors get a free or discounted fishing license in Alabama?",
+          "a": "No. Alabama law provides no age-65+ exemption or disabled discount for non-residents."
+        },
+        {
+          "q": "Why do Alabama non-resident saltwater fees differ for Louisiana and Florida residents?",
+          "a": "Alabama enforces statutory reciprocal fees: Florida residents pay $48.20 annual / $30.20 7-day saltwater, Louisiana residents pay $129.20 annual / $33.75 7-day saltwater, and residents of all other states pay $64.90 annual / $35.65 7-day."
+        },
+        {
+          "q": "Is Alabama Free Fishing Day open to non-residents?",
+          "a": "Yes. On ADCNR's annual Free Fishing Day (Saturday, June 13, 2026), both residents and non-residents may fish fresh and salt water without a licence or Reef Fish Endorsement (State Public Fishing Lake permits and park/pier gate fees still apply)."
+        }
+      ]
     },
     {
       "id": "us-alaska",
@@ -10273,7 +10531,8 @@
           "currency": "USD",
           "water": "freshwater",
           "compare": "short",
-          "tripDays": 1
+          "tripDays": 1,
+          "extraDay": 9.13
         },
         {
           "name": "Non-resident additional day",
@@ -11461,7 +11720,7 @@
         "url": "https://georgiawildlife.com/licenses-permits-passes/choose"
       },
       "buyUrl": "https://gooutdoorsgeorgia.com/",
-      "summary": "Anglers age 16 and older need a Georgia fishing licence for fresh and salt water; youth age 15 and under fish free. Georgia DNR annual fishing licences run 365 days from purchase and cost $15 for residents 16–64 ($4 senior 65+, $5 for 1-day + $1/additional day) and $50 for non-residents ($10 for 1-day + $3.50/additional day), plus a $3 transaction fee. Saltwater requires the free annual SIP permit, and mountain trout requires a paid Trout License.",
+      "summary": "Anglers age 16 and older need a Georgia fishing licence for fresh and salt water; youth age 15 and under fish free. Georgia DNR annual fishing licences run 365 days from purchase and cost $15 for residents 16–64 ($4 senior 65+, $5 for 1-day + $1/additional day) and $50 for non-residents ($10 for 1-day + $3.50/additional day), plus a $3 transaction fee. Saltwater requires the free annual SIP permit, and mountain trout requires a Trout License ($10 resident / $25 non-resident annual; $5 / $10 1-day).",
       "whoNeedsOne": [
         "Non-residents aged 16 or older.",
         "People who actively help an angler, such as by baiting a hook or netting a fish."
@@ -11510,8 +11769,8 @@
         },
         {
           "name": "Trout licence",
-          "when": "Required for mountain trout fishing from age 16.",
-          "price": null,
+          "when": "Required from age 16 for mountain trout: $10 resident / $25 non-resident annual ($5 resident / $10 non-resident 1-day).",
+          "price": 25,
           "currency": "USD"
         }
       ],
@@ -11534,10 +11793,14 @@
         {
           "title": "Georgia DNR WRD — Free Fishing Days",
           "url": "https://georgiawildlife.com/nfbw"
+        },
+        {
+          "title": "Georgia DNR WRD — 2026 Recreational Fishing License Fees (eRegulations)",
+          "url": "https://www.eregulations.com/georgia/fishing/recreational-fishing-license-fees"
         }
       ],
       "checked": "2026-12-06",
-      "checkOfficial": "Confirm the trout licence price and charter coverage.",
+      "checkOfficial": "Confirm charter coverage and mountain trout stream season rules before fishing.",
       "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
@@ -11625,7 +11888,7 @@
             [
               "Mountain Trout License",
               "Age 16+ fishing for or possessing mountain trout",
-              "Paid add-on (confirm on GoOutdoorsGeorgia)",
+              "$10.00 res / $25.00 non-res annual ($5 / $10 1-day; +$1 / +$2 add-day)",
               "Included in Sportsman's & Optional Youth"
             ]
           ],
@@ -11658,7 +11921,7 @@
             ],
             [
               "Mountain Trout License",
-              "Paid add-on",
+              "$10.00 res / $25.00 non-res annual ($5 / $10 1-day; +$1 / +$2 add-day)",
               "Required age 16+ to fish for or possess mountain trout; basic fishing licence is prerequisite (included in Sportsman's & Optional Youth)"
             ],
             [
@@ -11748,7 +12011,7 @@
         },
         {
           "q": "Do I need a trout license in Georgia?",
-          "a": "Yes. Anglers age 16 and older need a paid Trout License in addition to a basic fishing licence to fish for or possess mountain trout in Georgia (trout privileges are already included with Sportsman's and Optional Youth licences)."
+          "a": "Yes. Anglers age 16 and older need a Trout License in addition to a basic fishing licence to fish for or possess mountain trout in Georgia: $10 annual ($5 1-day + $1/additional day) for residents, or $25 annual ($10 1-day + $2/additional day) for non-residents. Trout privileges are already included with Sportsman's and Optional Youth licences."
         },
         {
           "q": "How long is a Georgia annual fishing license valid?",
@@ -11877,18 +12140,21 @@
         "url": "https://idfg.idaho.gov/licenses/fees-nonresident"
       },
       "buyUrl": "https://gooutdoorsidaho.com/",
-      "summary": "Anglers aged 14 or older need a licence. Unlicensed visiting children must fish with a licence holder and share that person's catch limit.",
+      "summary": "Anglers age 14 and older need an Idaho fishing licence; resident youth under 14 fish free with their own limit, while non-resident youth under 14 fish free only under an accompanying licensed adult's limit (or buy a $23.75 Junior licence for their own limit). Idaho Fish and Game (IDFG) annual licences run the calendar year and cost $30.50 for residents ($25.75 Price-Lock; $13.50 daily) or $108 for non-residents ($22.75 first day + $7/consecutive day; $44.75 3-day salmon/steelhead). Annual licences also include a Depredation Management/Access fee.",
       "whoNeedsOne": [
-        "Residents and non-residents aged 14 or older."
+        "Residents and non-residents aged 14 or older (junior licences cover ages 14–17; adult licences start at age 18).",
+        "Non-resident children under 14 who want their own separate daily bag limit must buy the $23.75 Junior Fishing License."
       ],
       "exemptions": [
-        "Non-residents under 14 with a licensed companion; their catch counts toward the companion's limit."
+        "Idaho resident children under age 14 fish free with their own daily bag limit.",
+        "Non-resident children under age 14 fish free when accompanied by a licensed adult, sharing that adult's daily bag limit.",
+        "Idaho Free Fishing Day (second Saturday in June; June 13, 2026 and June 12, 2027) waives the fishing licence statewide."
       ],
       "options": [
         {
-          "name": "Non-resident daily",
+          "name": "Non-resident daily (first day)",
           "who": "non-resident",
-          "duration": "First day",
+          "duration": "1 day (+ $7/consecutive day)",
           "price": 22.75,
           "currency": "USD",
           "water": "freshwater",
@@ -11897,18 +12163,27 @@
           "extraDay": 7
         },
         {
-          "name": "Non-resident additional day",
+          "name": "Non-resident additional consecutive day",
           "who": "non-resident",
-          "duration": "Per consecutive day bought at the same time",
+          "duration": "Per consecutive day at initial purchase",
           "price": 7,
           "currency": "USD",
           "water": "freshwater",
           "supplementOnly": true
         },
         {
+          "name": "Non-resident 3-day salmon/steelhead",
+          "who": "non-resident",
+          "duration": "3 days (incl. salmon/steelhead permit)",
+          "price": 44.75,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 3
+        },
+        {
           "name": "Non-resident annual adult",
           "who": "non-resident",
-          "duration": "Annual",
+          "duration": "Calendar year",
           "price": 108,
           "currency": "USD",
           "water": "freshwater",
@@ -11916,51 +12191,74 @@
           "tripDays": 365
         },
         {
-          "name": "Non-resident salmon/steelhead 3-day",
+          "name": "Non-resident junior (ages 14–17)",
           "who": "non-resident",
-          "duration": "3 days",
-          "price": 44.75,
+          "duration": "Calendar year",
+          "price": 23.75,
           "currency": "USD",
-          "water": "freshwater"
+          "water": "freshwater",
+          "tripDays": 365
+        },
+        {
+          "name": "Resident annual adult",
+          "who": "resident",
+          "duration": "Calendar year",
+          "price": 30.5,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 365
         }
       ],
       "extras": [
         {
-          "name": "Salmon or steelhead permit",
-          "when": "Required for the relevant ocean-run species, including named hatchery fisheries; the special 3-day product includes coverage.",
+          "name": "Salmon or Steelhead Permit",
+          "when": "Required in addition to a base licence to fish for Chinook, coho, or steelhead ($15.25 resident / $28.25 non-resident; included in 3-day salmon/steelhead licence).",
           "price": 28.25,
           "currency": "USD"
         },
         {
-          "name": "Depredation Management/Access fee",
-          "when": "Added to annual fishing licences.",
+          "name": "Two-Pole Permit",
+          "when": "Required to fish two rods simultaneously on designated Idaho waters ($15.00 resident / $17.00 non-resident).",
+          "price": 17,
+          "currency": "USD"
+        },
+        {
+          "name": "Depredation Management / Access Fee",
+          "when": "Applied to all annual hunting, fishing, or trapping licences ($5 resident / $10 non-resident).",
           "price": 10,
-          "currency": "USD",
-          "withCompare": [
-            "annual"
-          ]
+          "currency": "USD"
         }
       ],
-      "saltwater": null,
+      "saltwater": "Landlocked state; all Idaho fishing is freshwater (including ocean-run salmon and steelhead in the Snake, Salmon, and Clearwater basins).",
       "guidedTrips": null,
       "keyRules": [
-        "Carry required salmon or steelhead licences and permits.",
-        "Tribal reservations can require separate licences and rules."
+        "Idaho requires fishing licences starting at age 14 (not 16).",
+        "Non-resident daily licences ($22.75 first day) allow adding consecutive days for $7 each only at the time of initial purchase.",
+        "Annual licences run January 1 through December 31 and carry a state Depredation Management/Access fee.",
+        "Two-pole fishing requires a paid Two-Pole Permit ($15 resident / $17 non-resident) and is valid only on waters where two poles are allowed."
       ],
-      "howToBuy": "Use Go Outdoors Idaho, licence vendors, Fish and Game offices, or 1-800-554-8685. Online and phone fees apply.",
+      "howToBuy": "Buy online at GoOutdoorsIdaho.com, at IDFG regional offices, or at authorized Idaho licence vendors.",
       "sources": [
         {
-          "title": "Non-resident licence prices",
+          "title": "IDFG — Resident License & Permit Fees",
+          "url": "https://idfg.idaho.gov/licenses/fees-resident"
+        },
+        {
+          "title": "IDFG — Nonresident License & Permit Fees",
           "url": "https://idfg.idaho.gov/licenses/fees-nonresident"
         },
         {
-          "title": "2025–2027 fishing rules",
+          "title": "IDFG — 2025–2027 Idaho Fishing Seasons and Rules PDF",
           "url": "https://idfg.idaho.gov/sites/default/files/seasons-rules-fishing-2025-2027.pdf"
+        },
+        {
+          "title": "IDFG — Free Fishing Day",
+          "url": "https://idfg.idaho.gov/fish/free-fishing-day"
         }
       ],
-      "checked": "2026-11-22",
-      "checkOfficial": "Confirm the current water-specific rules and any salmon or steelhead permit before the trip.",
-      "contentModified": "2026-11-22",
+      "checked": "2026-12-06",
+      "checkOfficial": "Confirm IDFG salmon/steelhead season openers, barbless hook rules, and Depredation Access fee at checkout.",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "The second Saturday in June each year",
@@ -11970,7 +12268,206 @@
         "notes": "No fishing license required. Creel limits, opening dates and tackle restrictions remain in effect.",
         "source": "https://idfg.idaho.gov/fish/free-fishing-day",
         "checked": "2026-11-22"
-      }
+      },
+      "title": "Idaho Fishing License Cost: 2026 IDFG Fees & Permits",
+      "description": "2026 Idaho fishing license fees (IDFG): resident $30.50 ($13.50 daily), non-resident $108 annual ($22.75 1-day + $7/add-day, $44.75 3-day salmon/steelhead), ages 14+.",
+      "feeTables": [
+        {
+          "title": "2026 Idaho fishing license fees (IDFG)",
+          "intro": "Official Idaho Department of Fish and Game licence fees (idfg.idaho.gov). Annual licences run the calendar year and are subject to an annual Depredation Management/Access fee.",
+          "columns": [
+            "Licence",
+            "Resident fee (Price-Lock)",
+            "Non-resident fee",
+            "Valid period"
+          ],
+          "rows": [
+            [
+              "Annual Adult Fishing (18+)",
+              "$30.50 ($25.75)",
+              "$108.00",
+              "Calendar year"
+            ],
+            [
+              "3-Year Adult Fishing",
+              "$88.00 ($73.75)",
+              "$320.50",
+              "3 calendar years"
+            ],
+            [
+              "Annual Combination Hunt & Fish (Adult)",
+              "$38.75 ($33.50)",
+              "$264.00",
+              "Calendar year"
+            ],
+            [
+              "Junior Fishing (ages 14–17)",
+              "$16.00 ($13.75)",
+              "$23.75",
+              "Calendar year"
+            ],
+            [
+              "Senior Combo Hunt & Fish (65+)",
+              "$13.75 ($11.75)",
+              "N/A",
+              "Calendar year (6+ mo ID residency)"
+            ],
+            [
+              "Daily Fishing (first day)",
+              "$13.50 ($11.50)",
+              "$22.75",
+              "1 day (+ $7/consecutive day non-res)"
+            ],
+            [
+              "3-Day Salmon/Steelhead License",
+              "N/A",
+              "$44.75",
+              "3 consecutive days (incl. permit)"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "IDFG — Resident License & Permit Fees",
+              "url": "https://idfg.idaho.gov/licenses/fees-resident"
+            },
+            {
+              "title": "IDFG — Nonresident License & Permit Fees",
+              "url": "https://idfg.idaho.gov/licenses/fees-nonresident"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Idaho fishing permits & add-ons (IDFG)",
+          "intro": "Permits required for anadromous fish or two-pole fishing on eligible Idaho waters (idfg.idaho.gov).",
+          "columns": [
+            "Permit or fee",
+            "Resident fee",
+            "Non-resident fee",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Salmon or Steelhead Permit",
+              "$15.25 ($12.75 Price-Lock)",
+              "$28.25",
+              "Required on top of base licence to fish for salmon or steelhead"
+            ],
+            [
+              "Two-Pole Permit",
+              "$15.00 ($13.75 Price-Lock)",
+              "$17.00",
+              "Allows 2 rods on designated waters only"
+            ],
+            [
+              "Non-Resident Hunting License bonus",
+              "N/A",
+              "$185.00",
+              "Includes a 3-day fishing licence automatically"
+            ],
+            [
+              "Free Fishing Day",
+              "Free",
+              "Free",
+              "Second Saturday in June (June 13, 2026; June 12, 2027)"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "IDFG — Resident License & Permit Fees",
+              "url": "https://idfg.idaho.gov/licenses/fees-resident"
+            },
+            {
+              "title": "IDFG — Nonresident License & Permit Fees",
+              "url": "https://idfg.idaho.gov/licenses/fees-nonresident"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "3-day non-resident trout trip (South Fork Snake, Henry's Fork, Silver Creek)",
+            "permit": "Daily ($22.75) + 2 consecutive days ($14.00) = $36.75 when bought together in one checkout.",
+            "authority": "IDFG Nonresident Fees",
+            "source": "https://idfg.idaho.gov/licenses/fees-nonresident",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "7-day non-resident trout trip",
+            "permit": "Daily ($22.75) + 6 consecutive days ($42.00) = $64.75 — saves $43.25 vs the $108 annual licence.",
+            "authority": "IDFG Nonresident Fees",
+            "source": "https://idfg.idaho.gov/licenses/fees-nonresident",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "3-day non-resident Clearwater or Salmon River steelhead/salmon trip",
+            "permit": "Non-resident 3-Day Salmon/Steelhead License ($44.75): bundles the 3-day fishing licence and salmon/steelhead permit (saving $20.25 vs daily stack + $28.25 permit).",
+            "authority": "IDFG Nonresident Fees",
+            "source": "https://idfg.idaho.gov/licenses/fees-nonresident",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "14+ non-resident days or 3+ trips in a year",
+            "permit": "Non-resident Annual ($108 + Depredation fee): beats 14 stacked consecutive days ($113.75).",
+            "authority": "IDFG Nonresident Fees",
+            "source": "https://idfg.idaho.gov/licenses/fees-nonresident",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Visiting youth under 14 wanting their own fish limit",
+            "permit": "Buy the $23.75 Non-resident Junior Fishing License; otherwise youth under 14 fish free under an accompanying licensed adult's limit.",
+            "authority": "IDFG Nonresident Fees",
+            "source": "https://idfg.idaho.gov/licenses/fees-nonresident",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Buy all consecutive days of a non-resident daily trip in one transaction so extra days cost $7 instead of $22.75.",
+          "Choose the $44.75 Non-resident 3-Day Salmon/Steelhead License for short anadromous trips—it includes the permit.",
+          "Remember Idaho's licensing age starts at 14; check whether visiting youth under 14 will share an adult's limit or need the $23.75 Junior licence.",
+          "Add the Two-Pole Permit ($15 resident / $17 non-resident) only if your target lake or river allows two-pole fishing.",
+          "Verify IDFG barbless hook and single-hook rules on Idaho salmon, steelhead, and catch-and-release trout rivers.",
+          "Check Idaho Invasive Species Fund sticker requirements before launching any motorized or non-motorized boat."
+        ],
+        "title": "Which Idaho fishing licence fits your trip?",
+        "intro": "Break-even licence choices for Idaho residents and visitors, sourced from Idaho Department of Fish and Game."
+      },
+      "faq": [
+        {
+          "q": "How much is an Idaho fishing license for residents and non-residents?",
+          "a": "IDFG annual adult fishing licences cost $30.50 for residents ($25.75 Price-Lock) and $108 for non-residents (plus the annual Depredation Management/Access fee). Daily licences cost $13.50 for residents or $22.75 for non-residents on day 1 plus $7 for each consecutive day bought at the same time."
+        },
+        {
+          "q": "At what age do you need a fishing license in Idaho?",
+          "a": "Age 14. Resident children under 14 fish free with their own bag limit. Non-resident children under 14 fish free under an accompanying licensed adult's bag limit, or may buy a $23.75 Junior licence to keep their own limit."
+        },
+        {
+          "q": "What does Idaho's 3-Day Salmon/Steelhead License include?",
+          "a": "The $44.75 Non-resident 3-Day Salmon/Steelhead License includes both a 3-day general fishing licence and salmon/steelhead fishing privileges—saving over $20 compared with buying daily licences plus a $28.25 permit."
+        },
+        {
+          "q": "How does Idaho's consecutive-day non-resident fishing license work?",
+          "a": "The first day costs $22.75, and each consecutive additional day costs $7.00 only when purchased together in the initial transaction (for example, 3 consecutive days cost $36.75 and 7 days cost $64.75)."
+        },
+        {
+          "q": "How much is an Idaho Two-Pole Permit?",
+          "a": "An Idaho Two-Pole Permit costs $15.00 for residents ($13.75 Price-Lock) and $17.00 for non-residents. It allows two rods only on designated Idaho waters."
+        },
+        {
+          "q": "When do Idaho annual fishing licenses expire?",
+          "a": "Idaho annual fishing licences run the calendar year and expire on December 31."
+        },
+        {
+          "q": "Does a non-resident Idaho hunting license include fishing?",
+          "a": "Yes. Per IDFG's fee schedule, a Non-resident Adult Hunting License ($185) and Junior Mentored Hunting License ($91.75) each include a 3-day fishing licence."
+        },
+        {
+          "q": "When is Idaho Free Fishing Day?",
+          "a": "Idaho Free Fishing Day is the second Saturday in June every year (June 13, 2026 and June 12, 2027). No fishing licence is required, though all creel limits, seasons, and tackle rules apply."
+        }
+      ]
     },
     {
       "id": "us-illinois",
@@ -11982,14 +12479,15 @@
         "url": "https://dnr.illinois.gov/lpr/non-residentlicensespermitsfees.html"
       },
       "buyUrl": "https://www.exploremoreil.com/",
-      "summary": "Visitors aged 16 or older generally need a sport fishing licence. Trout and Lake Michigan salmon fishing can require separate stamps.",
+      "summary": "Anglers age 16 and older need an Illinois Sport Fishing License; youth under 16 fish free without a licence or stamps. Illinois Department of Natural Resources (IDNR) 2026–27 annual licences run April 1 through March 31 and cost $15 for residents ($7.75 ages 65–74; $1.50 ages 75+; $5.50 24-hour or First-Time licence) or $31.50 for non-residents ($10.50 24-hour, $15.50 3-day), including agent fees. Inland trout and Lake Michigan salmon/trout each require a $6.50 stamp ($0.50 for residents 75+).",
       "whoNeedsOne": [
-        "Non-residents aged 16 or older, unless an exemption or boundary-water agreement applies."
+        "Illinois residents (30+ days residency) and non-residents aged 16 or older.",
+        "Licensed anglers fishing for trout in inland waters need an Inland Trout Stamp ($6.50), and those taking salmon or trout from Lake Michigan need a Lake Michigan Salmon Stamp ($6.50)."
       ],
       "exemptions": [
-        "Children under 16.",
-        "Licensed fee-fishing areas.",
-        "Free fishing days in 2026: June 19–22."
+        "Residents and non-residents under age 16 need no fishing licence, Inland Trout Stamp, or Lake Michigan Salmon Stamp.",
+        "Illinois residents declared legally blind or disabled, and Illinois residents on active military duty home on leave, fish free.",
+        "Illinois Free Fishing Days (third weekend in June; June 19–22, 2026) waive licences and trout/salmon stamps for everyone."
       ],
       "options": [
         {
@@ -12014,52 +12512,76 @@
         {
           "name": "Non-resident annual",
           "who": "non-resident",
-          "duration": "Annual",
+          "duration": "April 1 through March 31",
           "price": 31.5,
           "currency": "USD",
           "water": "freshwater",
           "compare": "annual",
+          "tripDays": 365
+        },
+        {
+          "name": "Resident 24-hour",
+          "who": "resident",
+          "duration": "24 hours",
+          "price": 5.5,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 1
+        },
+        {
+          "name": "Resident annual (ages 16–64)",
+          "who": "resident",
+          "duration": "April 1 through March 31",
+          "price": 15,
+          "currency": "USD",
+          "water": "freshwater",
           "tripDays": 365
         }
       ],
       "extras": [
         {
           "name": "Inland Trout Stamp",
-          "when": "Required for trout outside Lake Michigan unless exempt.",
+          "when": "Required for licensed anglers fishing for trout in Illinois waters other than Lake Michigan ($6.50; $0.50 for residents 75+).",
           "price": 6.5,
           "currency": "USD"
         },
         {
           "name": "Lake Michigan Salmon Stamp",
-          "when": "Required for trout or salmon in Lake Michigan unless exempt.",
+          "when": "Required for licensed anglers taking salmon or trout in Illinois waters of Lake Michigan ($6.50; $0.50 for residents 75+).",
           "price": 6.5,
           "currency": "USD"
         }
       ],
-      "saltwater": null,
+      "saltwater": "Landlocked freshwater state, including Illinois waters of Lake Michigan (where a $6.50 Lake Michigan Salmon Stamp is required for salmon and trout).",
       "guidedTrips": null,
       "keyRules": [
-        "A short-term licence does not remove applicable trout or salmon stamp duties.",
-        "Keep fishing poles and tip-ups under observation."
+        "Annual Illinois fishing licences run April 1 through March 31 of the following year (3-year licences expire March 31 of the second year after purchase).",
+        "Published IDNR prices already include the vendor/agent fee.",
+        "Illinois offers a $5.50 First-Time Sport Fishing License for residents who have not held an Illinois resident fishing licence in the past.",
+        "Anglers exempt from a fishing licence (such as youth under 16) do not need an Inland Trout Stamp or Lake Michigan Salmon Stamp."
       ],
-      "howToBuy": "Buy through the online links on the IDNR licence page or an authorised vendor.",
+      "howToBuy": "Buy online at ExploreMoreIL.com or at authorized IDNR license vendors statewide. Replacement licences cost $3.",
       "sources": [
         {
-          "title": "Non-resident licences and fees",
-          "url": "https://dnr.illinois.gov/lpr/non-residentlicensespermitsfees.html"
-        },
-        {
-          "title": "2026 Illinois fishing regulations",
+          "title": "IDNR — 2026–2027 Illinois Fishing Information PDF (Fees & Stamps p. 6)",
           "url": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/publications/documents/00000953.pdf"
         },
         {
-          "title": "Trout and salmon stamp rules",
-          "url": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/publications/documents/00000924.pdf"
+          "title": "IDNR — Resident Licenses & Permit Fees",
+          "url": "https://dnr.illinois.gov/lpr/residentlicensespermitsfees.html"
+        },
+        {
+          "title": "IDNR — Non-Resident Licenses & Permit Fees",
+          "url": "https://dnr.illinois.gov/lpr/non-residentlicensespermitsfees.html"
+        },
+        {
+          "title": "IDNR — Illinois Free Fishing Days",
+          "url": "https://dnr.illinois.gov/calendar/page.illinois-free-fishing-days.html"
         }
       ],
-      "checked": "2026-11-22",
-      "checkOfficial": "Use the authority page to confirm the current online purchase link. Confirm whether a guided trip covers the client's licence.",
-      "contentModified": "2026-11-19",
+      "checked": "2026-12-06",
+      "checkOfficial": "Check Illinois Catchable Trout spring/fall openers and Lake Michigan charter rules before fishing.",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "",
@@ -12069,7 +12591,218 @@
         "notes": "Anyone can fish without a fishing license, salmon stamp or inland trout stamp. Local regulations apply.",
         "source": "https://dnr.illinois.gov/calendar/page.illinois-free-fishing-days.html",
         "checked": "2026-11-22"
-      }
+      },
+      "title": "Illinois Fishing License Cost: 2026 IDNR Fees & Stamps",
+      "description": "2026-27 Illinois fishing license fees (IDNR): resident $15 ($7.75 ages 65–74, $1.50 75+), non-resident $31.50 annual ($10.50 24-hr, $15.50 3-day), trout & salmon stamps $6.50.",
+      "feeTables": [
+        {
+          "title": "2026–2027 Illinois fishing license fees (IDNR)",
+          "intro": "Official Illinois Department of Natural Resources fees (2026–2027 Illinois Fishing Information PDF, p. 6). Prices include agent fees; annual licences run April 1, 2026 through March 31, 2027.",
+          "columns": [
+            "Licence",
+            "Who qualifies",
+            "2026–27 fee (incl. agent fee)",
+            "Valid period"
+          ],
+          "rows": [
+            [
+              "Resident Annual Sport Fishing",
+              "IL residents age 16–64 (30+ days residency)",
+              "$15.00",
+              "Apr 1–Mar 31"
+            ],
+            [
+              "Resident Senior (ages 65–74)",
+              "IL residents age 65–74",
+              "$7.75",
+              "Apr 1–Mar 31"
+            ],
+            [
+              "Resident Super Senior (age 75+)",
+              "IL residents age 75 and older",
+              "$1.50",
+              "Apr 1–Mar 31"
+            ],
+            [
+              "Resident 3-Year Sport Fishing",
+              "IL residents (65–74: $22.25; 75+: $3.50)",
+              "$44.00",
+              "Through Mar 31 of 2nd year after"
+            ],
+            [
+              "Resident 24-Hour / First-Time Fishing",
+              "IL residents age 16+",
+              "$5.50",
+              "24 hours / 1st-time annual"
+            ],
+            [
+              "Resident Sportsmen's Combo (Hunt & Fish)",
+              "IL residents age 16–64 (65+: $13.50)",
+              "$26.50",
+              "Apr 1–Mar 31"
+            ],
+            [
+              "Resident Lifetime Sport Fishing",
+              "IL residents (application)",
+              "$435.00",
+              "Lifetime"
+            ],
+            [
+              "Non-Resident 24-Hour Sport Fishing",
+              "Visitors age 16+",
+              "$10.50",
+              "24 hours"
+            ],
+            [
+              "Non-Resident 3-Day Sport Fishing",
+              "Visitors age 16+",
+              "$15.50",
+              "3 consecutive days"
+            ],
+            [
+              "Non-Resident Annual Sport Fishing",
+              "Visitors age 16+",
+              "$31.50",
+              "Apr 1–Mar 31"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "IDNR — 2026–2027 Illinois Fishing Information PDF (Fees & Stamps p. 6)",
+              "url": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/publications/documents/00000953.pdf"
+            },
+            {
+              "title": "IDNR — Resident Licenses & Permit Fees",
+              "url": "https://dnr.illinois.gov/lpr/residentlicensespermitsfees.html"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Illinois trout and Lake Michigan salmon stamps (IDNR)",
+          "intro": "Two separate stamps apply to Illinois trout and Lake Michigan salmonid fisheries (2026–27 Fishing Information PDF, p. 6).",
+          "columns": [
+            "Stamp",
+            "Where required",
+            "Standard fee",
+            "Resident 75+ fee"
+          ],
+          "rows": [
+            [
+              "Lake Michigan Salmon Stamp",
+              "Taking salmon or trout in Illinois waters of Lake Michigan",
+              "$6.50",
+              "$0.50"
+            ],
+            [
+              "Inland Trout Stamp",
+              "Taking trout in Illinois inland waters outside Lake Michigan (Catchable Trout Program)",
+              "$6.50",
+              "$0.50"
+            ],
+            [
+              "Exempt anglers (under 16, Free Fishing Days)",
+              "Exempt from base licence",
+              "No stamp required",
+              "No stamp required"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "IDNR — 2026–2027 Illinois Fishing Information PDF (Fees & Stamps p. 6)",
+              "url": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/publications/documents/00000953.pdf"
+            },
+            {
+              "title": "IDNR — Resident Licenses & Permit Fees",
+              "url": "https://dnr.illinois.gov/lpr/residentlicensespermitsfees.html"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "1-day non-resident trip",
+            "permit": "Non-resident 24-Hour ($10.50): covers 24 consecutive hours (+ $6.50 stamp if targeting Lake Michigan salmon/trout or inland trout).",
+            "authority": "IDNR 2026–27 Fishing PDF p. 6",
+            "source": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/publications/documents/00000953.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "2 to 3 non-resident days",
+            "permit": "Non-resident 3-Day ($15.50): beats two 24-hour licences ($21.00) by $5.50.",
+            "authority": "IDNR 2026–27 Fishing PDF p. 6",
+            "source": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/publications/documents/00000953.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "4+ non-resident days or 2 weekend trips",
+            "permit": "Non-resident Annual ($31.50): nearly identical to two 3-day passes ($31.00) and runs through March 31.",
+            "authority": "IDNR 2026–27 Fishing PDF p. 6",
+            "source": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/publications/documents/00000953.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Lake Michigan charter or shore salmon/trout",
+            "permit": "Base Illinois licence + $6.50 Lake Michigan Salmon Stamp (not the Inland Trout Stamp).",
+            "authority": "IDNR 2026–27 Fishing PDF p. 6",
+            "source": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/publications/documents/00000953.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Illinois Free Fishing Days (June 19–22, 2026)",
+            "permit": "Four-day free event open to residents and non-residents — waives licences, Inland Trout Stamp, and Lake Michigan Salmon Stamp.",
+            "authority": "IDNR Free Fishing Days",
+            "source": "https://dnr.illinois.gov/calendar/page.illinois-free-fishing-days.html",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Buy online at exploremoreil.com; published IDNR fees already include the agent fee.",
+          "For visitors fishing 2–3 days, choose the $15.50 3-Day licence instead of multiple $10.50 24-hour licences; for 2+ trips, buy the $31.50 annual.",
+          "Buy the $6.50 Lake Michigan Salmon Stamp for Lake Michigan salmon/trout, or the $6.50 Inland Trout Stamp for inland stocked trout lakes and streams.",
+          "Remember Illinois annual licences expire March 31 (not December 31).",
+          "Check border-water reciprocal agreements if fishing the Mississippi, Wabash, or Ohio rivers.",
+          "Illinois residents 65–74 ($7.75) and 75+ ($1.50) qualify for steep senior discounts (and $0.50 stamps at 75+)."
+        ],
+        "title": "Which Illinois fishing licence fits your trip?",
+        "intro": "Break-even licence choices for Illinois residents and visitors, sourced from Illinois Department of Natural Resources."
+      },
+      "faq": [
+        {
+          "q": "How much is an Illinois fishing license for residents and non-residents?",
+          "a": "IDNR annual licences cost $15.00 for Illinois residents ages 16–64 ($7.75 ages 65–74; $1.50 ages 75+) and $31.50 for non-residents. Short-term licences cost $5.50 (resident 24-hour), $10.50 (non-resident 24-hour), and $15.50 (non-resident 3-day), agent fees included."
+        },
+        {
+          "q": "When do Illinois fishing licenses expire?",
+          "a": "Illinois annual fishing licences run from April 1 through March 31 of the following year (2026 licences expire March 31, 2027)."
+        },
+        {
+          "q": "What is the difference between the Illinois Inland Trout Stamp and Lake Michigan Salmon Stamp?",
+          "a": "Both stamps cost $6.50 ($0.50 for Illinois residents 75+). The Lake Michigan Salmon Stamp is required to take salmon or trout from Illinois waters of Lake Michigan; the Inland Trout Stamp is required to take trout from Illinois inland waters outside Lake Michigan."
+        },
+        {
+          "q": "At what age do you need a fishing license in Illinois?",
+          "a": "Age 16. Both resident and non-resident anglers under age 16 fish free and do not need a trout or salmon stamp."
+        },
+        {
+          "q": "Do seniors fish free in Illinois?",
+          "a": "Not completely free, but Illinois residents get sharply reduced senior rates: $7.75 annual for ages 65–74 and $1.50 annual for ages 75+ (with $0.50 stamps at 75+). Non-resident seniors pay standard non-resident rates."
+        },
+        {
+          "q": "How does Illinois's 24-hour non-resident fishing license work?",
+          "a": "The $10.50 Non-Resident 24-Hour Sport Fishing License is valid for 24 consecutive hours from the selected start time. If you fish 2 or 3 days, the $15.50 3-Day licence saves $5.50 to $16.00."
+        },
+        {
+          "q": "What is the Illinois First-Time Sport Fishing License?",
+          "a": "IDNR offers a $5.50 First-Time Sport Fishing License for eligible Illinois residents who have not previously held a Resident Sport Fishing License."
+        },
+        {
+          "q": "Can non-residents fish on Illinois Free Fishing Days?",
+          "a": "Yes. During Illinois Free Fishing Days (four days on the third weekend in June; June 19–22, 2026), anyone—resident or non-resident—can fish without a fishing licence, Lake Michigan Salmon Stamp, or Inland Trout Stamp."
+        }
+      ]
     },
     {
       "id": "us-indiana",
@@ -12081,16 +12814,19 @@
         "url": "https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/license-fees/"
       },
       "buyUrl": "https://www.gooutdoorsin.com/",
-      "summary": "Adult visitors need a fishing licence. The one-day licence includes trout and salmon privileges, but longer licences can need an added stamp.",
+      "summary": "Anglers age 18 and older need an Indiana fishing licence; both resident and non-resident youth age 17 and under fish free without a licence or stamp. Indiana DNR annual licences run April 1 through March 31 and cost $23 for residents ($10 1-day incl. trout/salmon; $3 annual or $23 lifetime for residents 64+ born after Mar 31, 1943; exempt if born before Apr 1, 1943) or $60 for non-residents ($15 1-day incl. trout/salmon, $35 7-day). The Trout/Salmon Stamp costs $11.",
       "whoNeedsOne": [
-        "Non-residents aged 18 or older, unless exempt."
+        "Residents and non-residents aged 18 or older (Indiana's licensing age starts at 18, higher than most states).",
+        "Anglers age 18+ fishing for or possessing trout or salmon need an $11 Trout/Salmon Stamp Privilege unless holding a 1-day or resident Senior Fishing licence (which include it)."
       ],
       "exemptions": [
-        "Non-residents aged 17 or younger."
+        "Youth under age 18 (resident and non-resident) need no fishing licence or Trout/Salmon Stamp.",
+        "Indiana residents born before April 1, 1943 are completely exempt from needing a fishing licence or Trout/Salmon Stamp.",
+        "Indiana Free Fishing Days (2026: May 10, June 6–7, and September 26) waive fishing licences and stamps for Indiana residents only."
       ],
       "options": [
         {
-          "name": "Non-resident 1-day, including trout/salmon",
+          "name": "Non-resident 1-day (incl. trout/salmon)",
           "who": "non-resident",
           "duration": "1 calendar day",
           "price": 15,
@@ -12111,46 +12847,66 @@
         {
           "name": "Non-resident annual",
           "who": "non-resident",
-          "duration": "April 1, 2026–March 31, 2027",
+          "duration": "April 1 through March 31",
           "price": 60,
           "currency": "USD",
           "water": "freshwater",
           "compare": "annual",
+          "tripDays": 365
+        },
+        {
+          "name": "Resident 1-day (incl. trout/salmon)",
+          "who": "resident",
+          "duration": "1 calendar day",
+          "price": 10,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 1
+        },
+        {
+          "name": "Resident annual",
+          "who": "resident",
+          "duration": "April 1 through March 31",
+          "price": 23,
+          "currency": "USD",
+          "water": "freshwater",
           "tripDays": 365
         }
       ],
       "extras": [
         {
           "name": "Trout/Salmon Stamp Privilege",
-          "when": "Required for trout or salmon privileges with a licence that does not include them.",
+          "when": "Required for anglers age 18+ fishing for or possessing trout/salmon on annual or 7-day licences (already included in 1-day and resident Senior 64+ licences).",
           "price": 11,
           "currency": "USD"
         }
       ],
-      "saltwater": null,
+      "saltwater": "Landlocked freshwater state, including Indiana waters of Lake Michigan and its salmon/steelhead tributaries.",
       "guidedTrips": null,
       "keyRules": [
-        "Annual licences and stamp privileges expire March 31.",
-        "The seven-day licence excludes trout and salmon privileges unless the stamp is added."
+        "Indiana annual licences and stamps run April 1 through March 31 of the following year (2026 licences run April 1, 2026–March 31, 2027).",
+        "Youth under 18 (both residents and non-residents) fish completely free with no licence or Trout/Salmon Stamp required.",
+        "One-day licences ($10 resident / $15 non-resident) automatically include Trout/Salmon privileges; 7-day and annual licences require adding the $11 Trout/Salmon Stamp.",
+        "Indiana residency requires 60 continuous days living in Indiana before purchase; Free Fishing Days apply to Indiana residents only."
       ],
-      "howToBuy": "Use Indiana's online outdoor licence system or a licence retailer.",
+      "howToBuy": "Buy online at GoOutdoorsIN.com or at authorized Indiana DNR retailers. Free reprints within 5 days ($3 reprint fee afterward).",
       "sources": [
         {
-          "title": "Licence fees",
+          "title": "Indiana DNR — Official 2026 License Fees (Updated Sept 4, 2026)",
           "url": "https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/license-fees/"
         },
         {
-          "title": "Indiana Outdoor Licensing questions",
+          "title": "Indiana DNR — Online License FAQ & Residency Rules",
           "url": "https://secure.in.gov/ai/appfiles/dnr-license/faq.html"
         },
         {
-          "title": "Licence terms",
-          "url": "https://www.in.gov/nrc/files/LSA24-165_Final-Rule.pdf"
+          "title": "Indiana DNR — Free Fishing Days",
+          "url": "https://www.in.gov/dnr/fishfree"
         }
       ],
-      "checked": "2026-11-22",
-      "checkOfficial": "Confirm whether a guided trip covers the client's licence.",
-      "contentModified": "2026-11-15",
+      "checked": "2026-12-06",
+      "checkOfficial": "Check Indiana DNR Lake Michigan tributary steelhead/salmon rules and Ohio River reciprocal agreements before fishing.",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "",
@@ -12160,7 +12916,224 @@
         "notes": "Indiana residents need no fishing license or trout/salmon stamp. Seasons, bag and size limits apply.",
         "source": "https://www.in.gov/dnr/fishfree",
         "checked": "2026-11-22"
-      }
+      },
+      "title": "Indiana Fishing License Cost: 2026 DNR Fees & Stamps",
+      "description": "2026-27 Indiana fishing license fees (IN DNR): resident $23 ($10 1-day, $3 senior 64+), non-resident $60 annual ($15 1-day, $35 7-day), $11 Trout/Salmon Stamp, ages 18+.",
+      "feeTables": [
+        {
+          "title": "2026–2027 Indiana fishing license fees (IN DNR)",
+          "intro": "Official Indiana Department of Natural Resources fee schedule (updated September 4, 2026). Annual licences and stamps run April 1, 2026 through March 31, 2027.",
+          "columns": [
+            "Licence",
+            "Who qualifies",
+            "2026–27 fee",
+            "Trout/Salmon included?"
+          ],
+          "rows": [
+            [
+              "Resident Annual Fishing",
+              "IN residents age 18–63 (60+ days residency)",
+              "$23.00",
+              "No (add $11 Stamp)"
+            ],
+            [
+              "Resident Hunting & Fishing Combo",
+              "IN residents age 18+",
+              "$32.00",
+              "No (add $11 Stamp)"
+            ],
+            [
+              "Resident 1-Day Fishing",
+              "IN residents age 18+",
+              "$10.00",
+              "Yes (included)"
+            ],
+            [
+              "Resident Annual Senior Fishing (64+)",
+              "IN residents age 64+ born after Mar 31, 1943",
+              "$3.00",
+              "Yes (included)"
+            ],
+            [
+              "Resident Senior Fish-for-Life (64+)",
+              "IN residents age 64+ born after Mar 31, 1943",
+              "$23.00",
+              "Yes (included)"
+            ],
+            [
+              "Resident Born Before April 1, 1943",
+              "IN residents born before Apr 1, 1943",
+              "Free (exempt; $3 voluntary)",
+              "Exempt"
+            ],
+            [
+              "Non-Resident Annual Fishing",
+              "Visitors age 18+",
+              "$60.00",
+              "No (add $11 Stamp)"
+            ],
+            [
+              "Non-Resident 1-Day Fishing",
+              "Visitors age 18+",
+              "$15.00",
+              "Yes (included)"
+            ],
+            [
+              "Non-Resident 7-Day Fishing",
+              "Visitors age 18+",
+              "$35.00",
+              "No (add $11 Stamp)"
+            ],
+            [
+              "Trout/Salmon Stamp Privilege",
+              "Anglers age 18+ on annual or 7-day licences",
+              "$11.00",
+              "Add-on"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Indiana DNR — Official 2026 License Fees (Updated Sept 4, 2026)",
+              "url": "https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/license-fees/"
+            },
+            {
+              "title": "Indiana DNR — Online License FAQ & Residency Rules",
+              "url": "https://secure.in.gov/ai/appfiles/dnr-license/faq.html"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Indiana youth, senior, and Free Fishing Day rules",
+          "intro": "Key Indiana exemptions and residency rules (Indiana DNR License Fees & FAQ).",
+          "columns": [
+            "Rule",
+            "Details",
+            "Applies to non-residents?",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Youth exemption",
+              "Anglers under age 18 need no fishing licence or Trout/Salmon Stamp",
+              "Yes (under 18 fish free)",
+              "IN DNR"
+            ],
+            [
+              "Senior discount / exemption",
+              "Age 64+ born after Mar 31, 1943 pay $3 annual or $23 Fish-for-Life; born before Apr 1, 1943 are exempt",
+              "No (Indiana residents only)",
+              "IN DNR"
+            ],
+            [
+              "Free Fishing Days (2026: May 10, June 6–7, Sept 26)",
+              "No fishing licence or Trout/Salmon Stamp required",
+              "No (Indiana residents only)",
+              "IN DNR"
+            ],
+            [
+              "Residency rule",
+              "60 continuous days living in Indiana before purchase",
+              "All others buy non-resident",
+              "IN DNR FAQ"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Indiana DNR — Official 2026 License Fees (Updated Sept 4, 2026)",
+              "url": "https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/license-fees/"
+            },
+            {
+              "title": "Indiana DNR — Online License FAQ & Residency Rules",
+              "url": "https://secure.in.gov/ai/appfiles/dnr-license/faq.html"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "1-day non-resident Lake Michigan or tributary trip (trout/salmon)",
+            "permit": "Non-resident 1-Day ($15): already includes Trout/Salmon privileges—no separate $11 stamp needed.",
+            "authority": "IN DNR License Fees",
+            "source": "https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/license-fees/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "2-day non-resident trip (warmwater or trout/salmon)",
+            "permit": "Two 1-Day licences ($30 total, trout/salmon included): beats the $35 7-Day licence (and saves $16 if fishing trout/salmon vs $35 + $11).",
+            "authority": "IN DNR License Fees",
+            "source": "https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/license-fees/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "3 to 7 non-resident warmwater days",
+            "permit": "Non-resident 7-Day ($35): beats three 1-day licences ($45); add $11 Trout/Salmon Stamp ($46 total) for 4–7 days of salmon/steelhead.",
+            "authority": "IN DNR License Fees",
+            "source": "https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/license-fees/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "2+ week-long non-resident trips in a licence year",
+            "permit": "Non-resident Annual ($60; +$11 Stamp if targeting trout/salmon): beats two 7-day passes ($70) and runs April 1–March 31.",
+            "authority": "IN DNR License Fees",
+            "source": "https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/license-fees/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Family fishing with teenagers under 18",
+            "permit": "All youth age 17 and under (residents and visitors) fish free with no licence or Trout/Salmon Stamp.",
+            "authority": "IN DNR License Fees",
+            "source": "https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/license-fees/",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Remember Indiana starts fishing licences at age 18—visiting teens age 17 and under fish completely free.",
+          "For 1- or 2-day Lake Michigan salmon/steelhead trips, buy $15 Non-Resident 1-Day licences because they already include the Trout/Salmon Stamp.",
+          "Add the $11 Trout/Salmon Stamp Privilege when fishing for trout, salmon, or steelhead on a 7-day or annual licence.",
+          "Note that Indiana annual licences run April 1 through March 31 (not calendar year).",
+          "Do not plan a visitor trip around Indiana Free Fishing Days—those days apply to Indiana residents only.",
+          "Indiana residents age 64+ born after March 31, 1943 save immediately with the $3 Annual Senior or $23 Senior Fish-for-Life licence (both include trout/salmon)."
+        ],
+        "title": "Which Indiana fishing licence fits your trip?",
+        "intro": "Break-even licence choices for Indiana residents and visitors, sourced from Indiana Department of Natural Resources, Division of Fish and Wildlife."
+      },
+      "faq": [
+        {
+          "q": "How much is an Indiana fishing license for residents and non-residents?",
+          "a": "Indiana DNR annual fishing licences cost $23 for residents ($10 1-day; $3 annual or $23 lifetime for resident seniors 64+) and $60 for non-residents ($15 1-day, $35 7-day). The Trout/Salmon Stamp Privilege adds $11 on annual and 7-day licences."
+        },
+        {
+          "q": "At what age do you need a fishing license in Indiana?",
+          "a": "Age 18. Both Indiana residents and out-of-state visitors age 17 and under fish free with no licence or Trout/Salmon Stamp required."
+        },
+        {
+          "q": "Does an Indiana 1-day fishing license include the Trout/Salmon Stamp?",
+          "a": "Yes. Both the $10 Resident 1-Day and $15 Non-Resident 1-Day fishing licences automatically include Trout/Salmon privileges. Annual and 7-day licences require adding the separate $11 Trout/Salmon Stamp."
+        },
+        {
+          "q": "When do Indiana annual fishing licenses expire?",
+          "a": "All Indiana annual fishing licences and stamps are valid from April 1 of the current year through March 31 of the following year."
+        },
+        {
+          "q": "Do seniors fish free in Indiana?",
+          "a": "Indiana residents born before April 1, 1943 are exempt from needing a fishing licence. Indiana residents age 64 and older born after March 31, 1943 buy a $3 Annual Senior Fishing licence or a $23 Senior Fish-for-Life licence (both include Trout/Salmon privileges). Non-resident seniors pay standard non-resident rates."
+        },
+        {
+          "q": "Can non-residents fish on Indiana Free Fishing Days?",
+          "a": "No. Indiana's Free Fishing Days (May 10, June 6–7, and September 26 in 2026) waive licences and stamps for Indiana residents only."
+        },
+        {
+          "q": "For a 2-day Indiana trip, should a visitor buy two 1-day licenses or a 7-day license?",
+          "a": "Two 1-day licences ($30 total, trout/salmon included) are cheaper than the $35 7-day licence (and $16 cheaper if fishing for trout or salmon, since the 7-day licence requires an $11 stamp)."
+        },
+        {
+          "q": "How long must you live in Indiana to buy a resident fishing license?",
+          "a": "Per Indiana DNR, a resident must have lived in Indiana continuously for 60 days immediately preceding the date of purchase."
+        }
+      ]
     },
     {
       "id": "us-iowa",
@@ -15076,70 +16049,98 @@
         "url": "https://mdc.mo.gov/permits/fishing-permits"
       },
       "buyUrl": "https://mdc-web.s3licensing.com/",
-      "summary": "Anglers aged 16 or older generally need a fishing permit. Children and exempt seniors can still need a trout permit or a daily trout-park tag.",
+      "summary": "Anglers ages 16 through 64 need a Missouri fishing permit; youth 15 and under and Missouri residents age 65 and older fish free (non-residents 65+ still need a permit). Missouri Department of Conservation (MDC) annual permits run from purchase through the last day of February and cost $14 for residents or $57 for non-residents, with a $9 Daily Fishing Permit for both residents and non-residents and zero online or vendor surcharges. Keeping trout requires a Trout Permit ($12 resident / $24 non-resident; $6 youth) or a $5 daily tag ($3 youth) in Missouri's four trout parks.",
       "whoNeedsOne": [
-        "Anglers aged 16 or older, unless permit-exempt."
+        "Missouri residents aged 16–64 and all non-residents aged 16 or older (no senior exemption for non-residents).",
+        "Anglers of any age keeping trout outside trout parks—or fishing Lake Taneycomo upstream of US-65 or winter trout-park catch-and-release—need a Trout Permit."
       ],
       "exemptions": [
-        "Children aged 15 or younger; trout permits and tags can still apply.",
-        "Missouri residents aged 65 or older; trout requirements remain.",
-        "Free fishing days in 2026: June 6–7."
+        "Youth aged 15 or younger (resident and non-resident) need no base fishing permit (still need a $6 Trout Permit or $3 daily trout-park tag when applicable).",
+        "Missouri residents aged 65 or older are exempt from the base fishing permit (carry proof of age and Missouri residency).",
+        "Free Fishing Days (the Saturday and Sunday after the first Monday in June) waive fishing permits, trout permits, and daily trout-park tags for everyone."
       ],
       "options": [
         {
           "name": "Daily fishing permit",
           "who": "any",
-          "duration": "1 day; multiple days available",
+          "duration": "1 day (multiple days available)",
           "price": 9,
           "currency": "USD",
           "water": "freshwater",
           "compare": "short",
           "tripDays": 1,
           "extraDay": 9
+        },
+        {
+          "name": "Resident annual fishing permit",
+          "who": "resident",
+          "duration": "Through last day of February",
+          "price": 14,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 365
+        },
+        {
+          "name": "Non-resident annual fishing permit",
+          "who": "non-resident",
+          "duration": "Through last day of February",
+          "price": 57,
+          "currency": "USD",
+          "water": "freshwater",
+          "compare": "annual",
+          "tripDays": 365
         }
       ],
       "extras": [
         {
-          "name": "Non-resident trout permit",
-          "when": "Required to possess trout outside trout parks, for winter trout-park fishing, and all fishing in upper Lake Taneycomo.",
+          "name": "Trout Permit",
+          "when": "Required to possess trout outside trout parks, for all fishing in Lake Taneycomo above US-65, and for winter catch-and-release in trout parks ($12 res / $24 non-res; $6 ages 15 & under).",
           "price": 24,
           "currency": "USD"
         },
         {
-          "name": "Daily trout-park tag",
-          "when": "Required in trout parks when the daily-tag rules apply.",
-          "price": null,
+          "name": "Daily Trout Tag (Trout Parks)",
+          "when": "Required March 1–Oct 31 at Bennett Spring, Montauk, Roaring River, and Maramec Spring ($5 adult 16+, $3 youth 15 & under; sold on site).",
+          "price": 5,
+          "currency": "USD"
+        },
+        {
+          "name": "White River Border Lakes Permit",
+          "when": "Allows MO and AR residents with a home-state licence to fish Bull Shoals, Norfork, and Table Rock border waters (excl. trout) without a non-resident permit.",
+          "price": 10,
           "currency": "USD"
         }
       ],
-      "saltwater": null,
+      "saltwater": "Landlocked state; all Missouri fishing is freshwater.",
       "guidedTrips": null,
       "keyRules": [
-        "Upper Lake Taneycomo requires a trout permit even without trout harvest.",
-        "A general permit exemption does not remove required trout permits or tags."
+        "Annual Missouri fishing permits expire the last day of February each year (2026 permits run through February 28, 2027).",
+        "Zero surcharges online at mdc.mo.gov/buypermits or over the counter at vendors ($1 surcharge by phone only).",
+        "Missouri's four trout parks (Bennett Spring, Montauk, Roaring River, Maramec Spring) require a $5/$3 Daily Trout Tag March 1–Oct 31 (4-trout daily limit) and a state Trout Permit for winter fly-only catch-and-release.",
+        "Free MO Fishing mobile app displays valid electronic permits and allows free home reprints."
       ],
-      "howToBuy": "Use the Buy Permit link on the department's permit page.",
+      "howToBuy": "Buy with zero surcharge online at mdc.mo.gov/buypermits, in the MO Fishing mobile app, or over the counter at permit vendors ($1 surcharge by phone at 800-392-4115). Daily trout-park tags are purchased at the park.",
       "sources": [
         {
-          "title": "Fishing permits",
+          "title": "MDC — 2026 Summary of Missouri Fishing Regulations PDF (Permits p. 4–7)",
+          "url": "https://mdc.mo.gov/sites/default/files/2026-02/Fishing%20Summ%202026_508.pdf"
+        },
+        {
+          "title": "MDC — Missouri Fishing Permits & Prices",
           "url": "https://mdc.mo.gov/permits/fishing-permits"
         },
         {
-          "title": "Daily fishing permit",
-          "url": "https://mdc.mo.gov/fishing/permits/daily-fishing-permit"
+          "title": "MDC — Missouri Trout Parks Rules & Daily Tag Prices",
+          "url": "https://mdc.mo.gov/fishing/species/trout/trout-parks"
         },
         {
-          "title": "Permit exemptions",
-          "url": "https://mdc.mo.gov/permits/permit-exemptions"
-        },
-        {
-          "title": "2026 fishing guide",
-          "url": "https://mdc.mo.gov/sites/default/files/2026-02/Fishing%20Summ%202026_508.pdf"
+          "title": "MDC — Free Fishing Days",
+          "url": "https://mdc.mo.gov/fishing/get-started-fishing/free-fishing-days"
         }
       ],
-      "checked": "2026-11-23",
-      "checkOfficial": "Confirm the non-resident annual permit price, trout-park tag fees, and guide coverage.",
-      "contentModified": "2026-11-15",
+      "checked": "2026-12-06",
+      "checkOfficial": "Check MDC special length limits on large lakes and Ozark stream black bass seasons (May 23–Feb 28) before fishing.",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "The Saturday and Sunday following the first Monday in June each year.",
@@ -15149,7 +16150,212 @@
         "notes": "No fishing permit, trout permit or daily tag needed. Size and daily limits apply. County, city or private areas may still require fees or permits.",
         "source": "https://mdc.mo.gov/fishing/get-started-fishing/free-fishing-days",
         "checked": "2026-11-23"
-      }
+      },
+      "title": "Missouri Fishing Permit Cost: 2026 MDC Fees & Trout Tags",
+      "description": "2026 Missouri fishing permit fees (MDC): resident $14, non-resident $57, daily $9 (res/non-res), trout permit $12/$24, trout park tag $5/$3; no online surcharge.",
+      "feeTables": [
+        {
+          "title": "2026 Missouri fishing permit fees (MDC)",
+          "intro": "Official Missouri Department of Conservation fees (2026 Summary of Missouri Fishing Regulations, pp. 5–7). Annual permits run through February 28, 2027, with zero online or vendor surcharges.",
+          "columns": [
+            "Permit",
+            "Who qualifies",
+            "2026 fee",
+            "Valid period"
+          ],
+          "rows": [
+            [
+              "Resident Annual Fishing Permit",
+              "MO residents age 16–64",
+              "$14.00",
+              "Through Feb 28, 2027"
+            ],
+            [
+              "Non-Resident Annual Fishing Permit",
+              "Out-of-state visitors age 16+",
+              "$57.00",
+              "Through Feb 28, 2027"
+            ],
+            [
+              "Daily Fishing Permit",
+              "Residents & non-residents age 16+ (buy multiple days at once)",
+              "$9.00 / day",
+              "Selected date(s)"
+            ],
+            [
+              "Resident Trout Permit",
+              "MO residents 16+ ($6 for age 15 & under)",
+              "$12.00 ($6 youth)",
+              "Through Feb 28, 2027"
+            ],
+            [
+              "Non-Resident Trout Permit",
+              "Visitors 16+ ($6 for age 15 & under)",
+              "$24.00 ($6 youth)",
+              "Through Feb 28, 2027"
+            ],
+            [
+              "Daily Trout Tag (4 Trout Parks)",
+              "Mar 1–Oct 31 at Bennett Spring, Montauk, Roaring River, Maramec Spring",
+              "$5.00 (16+) / $3.00 (15 & under)",
+              "1 day (bought at park)"
+            ],
+            [
+              "White River Border Lakes Permit",
+              "MO & AR residents with home licence (Bull Shoals, Norfork, Table Rock; excl. trout)",
+              "$10.00",
+              "Through Feb 28, 2027"
+            ],
+            [
+              "Resident Lifetime Fishing Permit",
+              "MO residents (includes Trout Permit; mail/form application)",
+              "$40.50 (60+) to $465.50 (16–29)",
+              "Lifetime"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "MDC — 2026 Summary of Missouri Fishing Regulations PDF (Permits p. 4–7)",
+              "url": "https://mdc.mo.gov/sites/default/files/2026-02/Fishing%20Summ%202026_508.pdf"
+            },
+            {
+              "title": "MDC — Missouri Fishing Permits & Prices",
+              "url": "https://mdc.mo.gov/permits/fishing-permits"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Missouri trout permit vs daily trout-park tag rules",
+          "intro": "Missouri splits trout permissions between state Trout Permits and on-site Daily Trout Tags depending on water and season (MDC 2026 Summary & Trout Parks).",
+          "columns": [
+            "Where and when",
+            "Required trout credential",
+            "Base fishing permit needed?",
+            "Limit / gear note"
+          ],
+          "rows": [
+            [
+              "Trout Parks (Mar 1–Oct 31)",
+              "Daily Trout Tag ($5 adult / $3 youth 15 & under) bought at park",
+              "Yes (unless exempt under 16 or MO 65+)",
+              "4 trout daily; stop fishing for all species at 8 in possession"
+            ],
+            [
+              "Trout Parks winter catch-and-release (2nd Fri Nov–2nd Mon Feb)",
+              "State Trout Permit ($12 res / $24 non-res / $6 youth)",
+              "Yes (unless exempt)",
+              "Flies only; catch-and-release only"
+            ],
+            [
+              "Lake Taneycomo upstream of US-65 bridge",
+              "State Trout Permit year-round for all fishing (even if releasing)",
+              "Yes (unless exempt)",
+              "Required for all anglers including youth ($6)"
+            ],
+            [
+              "Other Missouri trout streams & lakes (e.g., Current, Eleven Point, North Fork)",
+              "State Trout Permit required to possess trout",
+              "Yes (unless exempt)",
+              "Check Blue/Red/White Ribbon special lure and length rules"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "MDC — 2026 Summary of Missouri Fishing Regulations PDF (Permits p. 4–7)",
+              "url": "https://mdc.mo.gov/sites/default/files/2026-02/Fishing%20Summ%202026_508.pdf"
+            },
+            {
+              "title": "MDC — Missouri Fishing Permits & Prices",
+              "url": "https://mdc.mo.gov/permits/fishing-permits"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "1 to 6 non-resident days",
+            "permit": "Daily Fishing Permit ($9/day): 3 days cost $27 and 6 days cost $54, both cheaper than the $57 annual permit.",
+            "authority": "MDC 2026 Fishing Summary p. 6",
+            "source": "https://mdc.mo.gov/sites/default/files/2026-02/Fishing%20Summ%202026_508.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "7+ non-resident days in a licence year",
+            "permit": "Non-resident Annual Fishing Permit ($57): beats 7 daily permits ($63) and runs through February 28.",
+            "authority": "MDC 2026 Fishing Summary p. 6",
+            "source": "https://mdc.mo.gov/sites/default/files/2026-02/Fishing%20Summ%202026_508.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Resident 2+ days",
+            "permit": "Resident Annual Fishing Permit ($14): beats two $9 daily permits ($18).",
+            "authority": "MDC 2026 Fishing Summary p. 6",
+            "source": "https://mdc.mo.gov/sites/default/files/2026-02/Fishing%20Summ%202026_508.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Lake Taneycomo tailwater (above US-65)",
+            "permit": "Base Fishing Permit + Trout Permit ($12 res / $24 non-res / $6 youth) required year-round for all fishing above the US-65 bridge.",
+            "authority": "MDC 2026 Fishing Summary p. 6–7",
+            "source": "https://mdc.mo.gov/sites/default/files/2026-02/Fishing%20Summ%202026_508.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Free Fishing Days (June 6–7, 2026)",
+            "permit": "Free for residents and non-residents — no fishing permit, trout permit, or daily trout-park tag needed on public waters.",
+            "authority": "MDC Free Fishing Days",
+            "source": "https://mdc.mo.gov/fishing/get-started-fishing/free-fishing-days",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Buy online at mdc.mo.gov/buypermits or in the free MO Fishing app with zero surcharge (avoid the $1 phone surcharge).",
+          "For visitors fishing 6 days or fewer in a year, buy $9 Daily Fishing Permits instead of the $57 annual permit.",
+          "Buy a $5 ($3 youth) Daily Trout Tag at the park lodge if fishing Bennett Spring, Montauk, Roaring River, or Maramec Spring between March 1 and October 31.",
+          "Buy a state Trout Permit ($12 res / $24 non-res / $6 youth) before fishing Lake Taneycomo upstream of US-65, keeping trout outside trout parks, or fishing winter catch-and-release trout parks.",
+          "Remember Missouri annual permits expire on the last day of February (not December 31).",
+          "Carry photo ID with your permit; Missouri residents 65+ carry proof of age and Missouri residency."
+        ],
+        "title": "Which Missouri fishing licence fits your trip?",
+        "intro": "Break-even licence choices for Missouri residents and visitors, sourced from Missouri Department of Conservation."
+      },
+      "faq": [
+        {
+          "q": "How much is a Missouri fishing permit for residents and non-residents?",
+          "a": "MDC annual fishing permits cost $14 for Missouri residents (ages 16–64) and $57 for non-residents (ages 16+). Both residents and non-residents can buy a $9 Daily Fishing Permit per day, with zero online or vendor surcharges."
+        },
+        {
+          "q": "When do Missouri annual fishing permits expire?",
+          "a": "Missouri annual fishing permits run from the date of purchase through the last day of February of the following year (2026 permits expire February 28, 2027)."
+        },
+        {
+          "q": "Do seniors need a fishing permit in Missouri?",
+          "a": "Missouri residents age 65 and older are exempt from needing a base fishing permit (carry proof of age and Missouri residency), though trout permits or daily trout-park tags still apply where required. Non-resident seniors age 65+ must purchase a non-resident permit."
+        },
+        {
+          "q": "What is the difference between a Missouri Trout Permit and a Daily Trout Tag?",
+          "a": "A Daily Trout Tag ($5 for ages 16+, $3 for ages 15 and under) is bought on site and required March 1–October 31 inside Missouri's four trout parks. A state Trout Permit ($12 resident, $24 non-resident, $6 youth) is required to possess trout outside trout parks, to fish Lake Taneycomo upstream of US-65 year-round, and for winter catch-and-release in the trout parks."
+        },
+        {
+          "q": "Do children under 16 need a trout permit in Missouri?",
+          "a": "Youth age 15 and under need no base fishing permit, but they still need a $6 Youth Trout Permit to possess trout outside trout parks (or fish Lake Taneycomo above US-65) and a $3 Daily Trout Tag inside trout parks during March 1–October 31."
+        },
+        {
+          "q": "Does Missouri charge an online fee for fishing permits?",
+          "a": "No. MDC charges zero surcharges for permits purchased online at mdc.mo.gov/buypermits or over the counter at permit vendors. Only telephone orders incur a $1 surcharge."
+        },
+        {
+          "q": "When is the break-even point for a Missouri non-resident annual permit?",
+          "a": "At 7 days. Six daily permits cost $54 ($9 each), while seven daily permits cost $63—making the $57 non-resident annual permit cheaper starting on day 7."
+        },
+        {
+          "q": "Can non-residents fish on Missouri Free Fishing Days?",
+          "a": "Yes. Missouri's Free Fishing Days (the Saturday and Sunday after the first Monday in June; June 6–7, 2026) allow both residents and non-residents to fish without a fishing permit, trout permit, or daily trout-park tag on public waters."
+        }
+      ]
     },
     {
       "id": "us-montana",
@@ -15161,7 +16367,7 @@
         "url": "https://fwp.mt.gov/buyandapply/fishinglicenses"
       },
       "buyUrl": "https://ols.fwp.mt.gov/",
-      "summary": "Anglers age 12 and older need three items to fish Montana state waters: a Conservation License ($8 resident / $10 non-resident), an Angler AIS Prevention Pass ($2 resident / $7.50 non-resident) and a Base Fishing License. All-in Montana FWP totals are $31 for a resident season ($15 for 2 days) and $117.50 for a non-resident season ($73.50 for 5 days, $31.50 for 1 day). Youth 11 and under fish free.",
+      "summary": "Anglers age 12 and older need three items to fish Montana state waters: a Conservation License ($8 resident / $10 non-resident), an Angler AIS Prevention Pass ($2 resident / $7.50 non-resident) and a Base Fishing License. Counter base totals are $31 for a resident season ($15 for 2 days) and $117.50 for a non-resident season ($73.50 for 5 days, $31.50 for 1 day); Montana FWP's Online Licensing Service adds a 2.9% + $0.30 per-transaction service fee. Youth 11 and under fish free.",
       "whoNeedsOne": [
         "Residents and non-residents aged 12 or older."
       ],
@@ -15227,7 +16433,7 @@
         "A fishing licence cannot be transferred or refunded.",
         "Children still must obey all catch limits and fishing rules."
       ],
-      "howToBuy": "Use FWP's online licence purchase service.",
+      "howToBuy": "Buy through Montana FWP's Online Licensing Service (ols.fwp.mt.gov; adds a 2.9% + $0.30 per-transaction service fee), at an FWP office, or from a licensed Montana provider.",
       "sources": [
         {
           "title": "Montana FWP — Fishing Licenses & Permits",
@@ -15261,7 +16467,7 @@
       "feeTables": [
         {
           "title": "Montana fishing license fees and mandatory add-ons (FWP)",
-          "intro": "Official fees from Montana Fish, Wildlife & Parks (FWP). Every angler age 12+ must hold a Conservation License AND an Angler AIS Prevention Pass (AISPP) in addition to the Base Fishing License. The licence year runs March 1 through the last day of February.",
+          "intro": "Official Montana Fish, Wildlife and Parks base fees for the March 1 through end of February licence year. Totals reflect counter agency prices; Montana FWP's online licensing portal adds a 2.9% + $0.30 service fee per transaction.",
           "columns": [
             "Item or package",
             "Who qualifies",
@@ -15431,7 +16637,7 @@
       "faq": [
         {
           "q": "How much does a Montana fishing license really cost for non-residents?",
-          "a": "Montana requires three items for visitors age 12+: a $10 Conservation License, a $7.50 Angler AIS Prevention Pass and a Base Fishing License ($14 1-day, $56 5-day or $100 full season). True all-in visitor totals are $31.50 for 1 day, $73.50 for 5 days and $117.50 for the full season."
+          "a": "Counter base totals (combining the mandatory Conservation License, Angler AIS Pass, and Base Fishing License) are $31 for a Montana resident full season ($15 for 2 days) and $117.50 for a non-resident full season ($73.50 for 5 days, $31.50 for 1 day). Buying online through FWP's Online Licensing Service adds a 2.9% + $0.30 per-transaction service fee."
         },
         {
           "q": "At what age do you need a fishing license in Montana?",
@@ -16607,17 +17813,19 @@
         "url": "https://dep.nj.gov/njfw/fishing/freshwater/buy-a-license/"
       },
       "buyUrl": "https://nj.aspirafocus.com/internetsales",
-      "summary": "Visitors aged 16 or older need a freshwater licence, including on private waters. Saltwater uses an annual registry instead of a general fishing licence.",
+      "summary": "Anglers age 16 and older need a New Jersey freshwater fishing licence (residents 70 and older fish free with ID; non-residents 70+ still need a licence). NJDEP Fish and Wildlife licences run through December 31 and cost $22.50 for residents ages 16–64 ($12.50 ages 65–69) or $34 for non-residents ($9 for 2 days, $19.50 for 7 days), plus a Trout Stamp ($10.50 resident / $20 non-resident) to fish for trout or salmon. Saltwater requires no paid licence, only the free annual NJ Saltwater Recreational Registry.",
       "whoNeedsOne": [
-        "Non-residents aged 16 or older in freshwater."
+        "New Jersey residents aged 16–69 and all non-residents aged 16 or older fishing fresh waters (including privately owned waters).",
+        "All anglers aged 16 or older fishing New Jersey marine/tidal waters must register free every year in the NJ Saltwater Recreational Registry (NJSRRP)."
       ],
       "exemptions": [
-        "Children under 16.",
-        "New Jersey residents aged 70 or older need no freshwater licence or trout stamp; visiting seniors do."
+        "Youth under age 16 need no freshwater licence, trout stamp, or saltwater registration.",
+        "New Jersey residents aged 70 or older need no freshwater fishing licence or Trout Stamp (a valid driver's licence or official ID with DOB serves as the licence).",
+        "Farmers and immediate family members living on the farm need no licence to fish on their own farm."
       ],
       "options": [
         {
-          "name": "Non-resident 2-day",
+          "name": "Non-resident 2-day vacation",
           "who": "non-resident",
           "duration": "2 days",
           "price": 9,
@@ -16627,7 +17835,7 @@
           "tripDays": 2
         },
         {
-          "name": "Non-resident 7-day",
+          "name": "Non-resident 7-day vacation",
           "who": "non-resident",
           "duration": "7 days",
           "price": 19.5,
@@ -16636,7 +17844,7 @@
           "tripDays": 7
         },
         {
-          "name": "Non-resident annual",
+          "name": "Non-resident annual freshwater",
           "who": "non-resident",
           "duration": "Through December 31",
           "price": 34,
@@ -16644,42 +17852,57 @@
           "water": "freshwater",
           "compare": "annual",
           "tripDays": 365
+        },
+        {
+          "name": "Resident annual freshwater (ages 16–64)",
+          "who": "resident",
+          "duration": "Through December 31",
+          "price": 22.5,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 365
         }
       ],
       "extras": [
         {
-          "name": "Non-resident trout stamp",
-          "when": "Required from age 16 to fish for or possess trout or salmon, even when all fish are released.",
+          "name": "Trout Stamp",
+          "when": "Required for residents ages 16–69 ($10.50) and non-residents age 16+ ($20) to fish for or possess trout or salmon in fresh water (even catch-and-release).",
           "price": 20,
           "currency": "USD"
         },
         {
-          "name": "Saltwater Recreational Registry",
-          "when": "Annual saltwater registration unless exempt.",
-          "price": null,
+          "name": "NJ Saltwater Recreational Registry",
+          "when": "Free mandatory annual registration for anglers age 16+ fishing New Jersey marine waters.",
+          "price": 0,
           "currency": "USD"
         }
       ],
-      "saltwater": "No general marine fishing licence is required, but the Saltwater Recreational Registry applies.",
+      "saltwater": "No paid saltwater fishing licence exists in New Jersey. Anglers age 16 and older must complete the free annual NJ Saltwater Recreational Registry before fishing coastal or tidal marine waters.",
       "guidedTrips": "Anglers who fish only on registry-enrolled party or charter vessels have a saltwater registration exemption.",
       "keyRules": [
-        "Display the freshwater licence visibly on outer clothing.",
-        "Annual freshwater licences and trout stamps expire December 31."
+        "Freshwater licences and Trout Stamps expire December 31 each calendar year.",
+        "New Jersey requires your freshwater fishing licence to be visibly displayed on outer clothing while fishing.",
+        "A Trout Stamp is required whenever targeting trout or salmon in fresh water—even if you practice strict catch-and-release.",
+        "Six consecutive months of established New Jersey residency are required to qualify for resident licence rates."
       ],
-      "howToBuy": "Use NJ Fish and Wildlife's online licence system or a licence agent.",
+      "howToBuy": "Buy freshwater licences and Trout Stamps online at nj.aspirafocus.com/internetsales or at NJ licence agents. Register free for saltwater fishing through the NJDEP Saltwater Recreational Registry.",
       "sources": [
         {
-          "title": "Freshwater licences",
+          "title": "NJDEP Fish & Wildlife — Freshwater Fishing License & Stamp Fees",
           "url": "https://dep.nj.gov/njfw/fishing/freshwater/buy-a-license/"
         },
         {
-          "title": "Saltwater registry questions",
+          "title": "NJDEP Fish & Wildlife — Saltwater Recreational Registry FAQ",
           "url": "https://dep.nj.gov/njfw/fishing/marine/saltwater-registry/faq/"
+        },
+        {
+          "title": "NJDEP Fish & Wildlife — 2026 Freshwater Fishing Digest",
+          "url": "https://dep.nj.gov/wp-content/uploads/njfw/digest-freshwater-fishing-2026-segment-36-42.pdf"
         }
       ],
-      "checked": "2026-11-24",
-      "checkOfficial": "Confirm the current saltwater registry fee and any species or shellfish permits. Use the authority page to confirm the current online purchase link.",
-      "contentModified": "2026-11-19",
+      "checked": "2026-12-06",
+      "checkOfficial": "Check NJDEP spring trout stocking closure dates and marine seasonal rules (striped bass, summer flounder, tautog) before fishing.",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "Two days each year: one in National Fishing and Boating Week (June) and one on National Hunting and Fishing Day (September).",
@@ -16689,7 +17912,212 @@
         "notes": "Public fresh waters only. No licence or trout stamp needed. Size and daily catch limits apply.",
         "source": "https://dep.nj.gov/wp-content/uploads/njfw/digest-freshwater-fishing-2026-segment-36-42.pdf",
         "checked": "2026-11-24"
-      }
+      },
+      "title": "New Jersey Fishing License Cost: 2026 Fees & Saltwater",
+      "description": "2026 New Jersey fishing license fees (NJDEP): resident $22.50 ($12.50 ages 65–69, 70+ free), non-resident $34 annual ($9 2-day, $19.50 7-day), trout stamp $10.50/$20, free saltwater registry.",
+      "feeTables": [
+        {
+          "title": "2026 New Jersey freshwater fishing license & stamp fees (NJDEP)",
+          "intro": "Official NJDEP Fish and Wildlife fees (valid date of purchase through December 31). All freshwater licences must be visibly displayed on outer clothing.",
+          "columns": [
+            "Licence or stamp",
+            "Who qualifies",
+            "2026 fee",
+            "Valid period"
+          ],
+          "rows": [
+            [
+              "Resident Fishing",
+              "NJ residents age 16–64 (6+ months residency)",
+              "$22.50",
+              "Through Dec 31"
+            ],
+            [
+              "Senior Resident Fishing",
+              "NJ residents age 65–69",
+              "$12.50",
+              "Through Dec 31"
+            ],
+            [
+              "Resident Age 70+",
+              "NJ residents age 70+ (driver's licence/ID serves as licence)",
+              "Free",
+              "No licence or trout stamp required"
+            ],
+            [
+              "Resident Trout Stamp",
+              "NJ residents age 16–69 targeting or keeping trout/salmon",
+              "$10.50",
+              "Through Dec 31"
+            ],
+            [
+              "Non-Resident Annual Fishing",
+              "Out-of-state visitors age 16+",
+              "$34.00",
+              "Through Dec 31"
+            ],
+            [
+              "Non-Resident 2-Day Vacation",
+              "Out-of-state visitors age 16+",
+              "$9.00",
+              "2 consecutive days"
+            ],
+            [
+              "Non-Resident 7-Day Vacation",
+              "Out-of-state visitors age 16+",
+              "$19.50",
+              "7 consecutive days"
+            ],
+            [
+              "Non-Resident Trout Stamp",
+              "Visitors age 16+ targeting or keeping trout/salmon",
+              "$20.00",
+              "Through Dec 31"
+            ],
+            [
+              "NJ Saltwater Recreational Registry",
+              "All saltwater anglers age 16+ (residents & visitors)",
+              "Free (mandatory)",
+              "Calendar year (renew annually)"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "NJDEP Fish & Wildlife — Freshwater Fishing License & Stamp Fees",
+              "url": "https://dep.nj.gov/njfw/fishing/freshwater/buy-a-license/"
+            },
+            {
+              "title": "NJDEP Fish & Wildlife — Saltwater Recreational Registry FAQ",
+              "url": "https://dep.nj.gov/njfw/fishing/marine/saltwater-registry/faq/"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "New Jersey freshwater vs saltwater licensing rules",
+          "intro": "New Jersey separates inland freshwater licensing from marine coastal registration.",
+          "columns": [
+            "Water type",
+            "Required credential (age 16+)",
+            "Cost",
+            "Key rule"
+          ],
+          "rows": [
+            [
+              "Freshwater (lakes, rivers, ponds, private ponds)",
+              "NJ Freshwater Fishing License (+ Trout Stamp for trout/salmon)",
+              "$22.50 res / $34 non-res annual (+ $10.50 / $20 trout)",
+              "Must display licence visibly on outer clothing"
+            ],
+            [
+              "Marine / saltwater (ocean, bays, surf, tidal rivers)",
+              "NJ Saltwater Recreational Registry (NJSRRP)",
+              "Free",
+              "Must renew registration every calendar year"
+            ],
+            [
+              "Free Fishing Days (freshwater)",
+              "Waives freshwater licence & Trout Stamp on public fresh waters",
+              "Free (2026: June 6 & Sept 26)",
+              "Size and bag limits still apply"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "NJDEP Fish & Wildlife — Freshwater Fishing License & Stamp Fees",
+              "url": "https://dep.nj.gov/njfw/fishing/freshwater/buy-a-license/"
+            },
+            {
+              "title": "NJDEP Fish & Wildlife — Saltwater Recreational Registry FAQ",
+              "url": "https://dep.nj.gov/njfw/fishing/marine/saltwater-registry/faq/"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "Saltwater surf, bay, or party-boat trip (striped bass, fluke, tautog)",
+            "permit": "Free NJ Saltwater Recreational Registry (renew annually online before fishing; no paid saltwater licence in NJ).",
+            "authority": "NJDEP Saltwater Registry FAQ",
+            "source": "https://dep.nj.gov/njfw/fishing/marine/saltwater-registry/faq/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "2-day non-resident freshwater trip (no trout)",
+            "permit": "Non-resident 2-Day Vacation ($9): saves $25 vs the $34 annual licence.",
+            "authority": "NJDEP Buy a License",
+            "source": "https://dep.nj.gov/njfw/fishing/freshwater/buy-a-license/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "3 to 7 non-resident freshwater days",
+            "permit": "Non-resident 7-Day Vacation ($19.50): beats three 2-day licences ($27); add $20 Trout Stamp if targeting trout.",
+            "authority": "NJDEP Buy a License",
+            "source": "https://dep.nj.gov/njfw/fishing/freshwater/buy-a-license/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "2+ week-long non-resident freshwater trips",
+            "permit": "Non-resident Annual ($34): beats two 7-day licences ($39) and covers the full calendar year.",
+            "authority": "NJDEP Buy a License",
+            "source": "https://dep.nj.gov/njfw/fishing/freshwater/buy-a-license/",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "NJ resident age 70+ fishing freshwater trout",
+            "permit": "Free — carry a valid NJ driver's licence or official ID showing date of birth; no licence or trout stamp required.",
+            "authority": "NJDEP Buy a License",
+            "source": "https://dep.nj.gov/njfw/fishing/freshwater/buy-a-license/",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "For coastal surf, jetty, bay, or boat fishing (striped bass, summer flounder, tautog), complete the free annual NJ Saltwater Recreational Registry—no paid licence is needed.",
+          "Buy freshwater licences online at nj.aspirafocus.com/internetsales and pin or display the licence visibly on outer clothing.",
+          "Add the Trout Stamp ($10.50 resident / $20 non-resident) whenever fishing for trout or salmon in fresh water, even catch-and-release.",
+          "Remember NJ freshwater licences expire December 31 regardless of purchase date.",
+          "Check spring pre-season trout stocking closures before fishing stocked NJ trout waters in March and April.",
+          "Carry photo ID if you are an NJ resident age 70+ using the senior exemption."
+        ],
+        "title": "Which New Jersey fishing licence fits your trip?",
+        "intro": "Break-even licence choices for New Jersey residents and visitors, sourced from New Jersey Department of Environmental Protection, Fish and Wildlife."
+      },
+      "faq": [
+        {
+          "q": "How much is a New Jersey fishing license?",
+          "a": "New Jersey freshwater fishing licences cost $22.50 for residents ages 16–64 ($12.50 for ages 65–69; free at 70+) and $34 for non-residents annual ($9 for 2 days, $19.50 for 7 days). Trout Stamps add $10.50 for residents or $20 for non-residents."
+        },
+        {
+          "q": "Do I need a saltwater fishing license in New Jersey?",
+          "a": "New Jersey has no paid saltwater fishing licence, but anglers age 16 and older must register free every calendar year with the NJ Saltwater Recreational Registry (NJSRRP) before fishing marine waters."
+        },
+        {
+          "q": "Do I need a New Jersey Trout Stamp for catch-and-release trout fishing?",
+          "a": "Yes. NJDEP requires a valid Trout Stamp ($10.50 resident ages 16–69; $20 non-resident age 16+) to fish for or possess trout or salmon in New Jersey fresh waters, whether or not you keep any fish."
+        },
+        {
+          "q": "Do I have to wear my New Jersey fishing license visibly?",
+          "a": "Yes. NJDEP rules require freshwater fishing licences to be visibly displayed on your outer clothing while fishing."
+        },
+        {
+          "q": "At what age do seniors fish free in New Jersey?",
+          "a": "New Jersey residents age 70 and older fish free in fresh water with no licence or Trout Stamp required (carry a driver's licence or official ID showing date of birth). Residents ages 65–69 pay the discounted $12.50 senior fee. Non-resident seniors pay standard non-resident rates."
+        },
+        {
+          "q": "When do New Jersey fishing licenses expire?",
+          "a": "All annual New Jersey freshwater fishing licences and Trout Stamps expire on December 31 of the calendar year in which they are issued."
+        },
+        {
+          "q": "Do you need a license to fish private ponds in New Jersey?",
+          "a": "Yes. NJDEP requires a valid freshwater fishing licence to fish privately owned fresh waters as well as public waters (only farmers and immediate family living on the farm are exempt on their own farm)."
+        },
+        {
+          "q": "When are New Jersey Free Fishing Days?",
+          "a": "New Jersey designates two Free Fishing Days each year (June 6 and September 26 in 2026), waiving freshwater licences and Trout Stamps on public fresh waters while size and bag limits remain in effect."
+        }
+      ]
     },
     {
       "id": "us-new-mexico",
@@ -18850,16 +20278,19 @@
         "url": "https://myodfw.com/articles/how-buy-oregon-fishing-license"
       },
       "buyUrl": "https://odfw.huntfishoregon.com/login",
-      "summary": "Anglers aged 12 or older need a fishing licence. In 2026, most ocean finfish trips also need the new Ocean Endorsement.",
+      "summary": "Anglers age 12 and older need an Oregon fishing licence; children under 12 fish free without a base licence, though species tags still apply to all ages. Oregon Department of Fish and Wildlife (ODFW) 2026 annual angling licences run the calendar year and cost $50 for residents ($34 resident senior 70+) or $138 for non-residents ($29 1-day with shellfish, $48 2-day, $68 3-day, $117 non-resident 7-day). Youth ages 12–17 pay $10. Salmon, steelhead, sturgeon, and halibut require a Combined Angling Tag ($69 resident / $89 non-resident), and 2026 ocean finfish angling requires the Ocean Endorsement ($9 annual / $4 daily).",
       "whoNeedsOne": [
-        "Residents and non-residents aged 12 or older."
+        "Residents and non-residents aged 18 or older need an adult angling licence; youth aged 12–17 need a $10 Youth License.",
+        "All anglers regardless of age need a Combined Angling Tag for salmon, steelhead, sturgeon, or Pacific halibut, and a Columbia River Basin Endorsement for Columbia Basin salmon, steelhead, or sturgeon."
       ],
       "exemptions": [
-        "Children under 12 need no base angling licence; species tags can still apply."
+        "Children under age 12 need no base angling or shellfish licence (species tags and Columbia River Basin Endorsement still apply; free upon request for youth under 12).",
+        "Oregon resident landowners angling on their own land need no base licence except for salmon, steelhead, sturgeon, or halibut.",
+        "Free Fishing Weekends waive licences, tags, and endorsements for residents and non-residents alike."
       ],
       "options": [
         {
-          "name": "One-day angling and shellfish",
+          "name": "One-day angling and shellfish combo",
           "who": "any",
           "duration": "1 day",
           "price": 29,
@@ -18867,6 +20298,15 @@
           "water": "both",
           "compare": "short",
           "tripDays": 1
+        },
+        {
+          "name": "Two-day angling",
+          "who": "any",
+          "duration": "2 days",
+          "price": 48,
+          "currency": "USD",
+          "water": "both",
+          "tripDays": 2
         },
         {
           "name": "Three-day angling",
@@ -18878,6 +20318,24 @@
           "tripDays": 3
         },
         {
+          "name": "Non-resident 7-day angling",
+          "who": "non-resident",
+          "duration": "7 days",
+          "price": 117,
+          "currency": "USD",
+          "water": "both",
+          "tripDays": 7
+        },
+        {
+          "name": "Resident annual angling",
+          "who": "resident",
+          "duration": "Calendar year",
+          "price": 50,
+          "currency": "USD",
+          "water": "both",
+          "tripDays": 365
+        },
+        {
           "name": "Non-resident annual angling",
           "who": "non-resident",
           "duration": "Calendar year",
@@ -18886,52 +20344,73 @@
           "water": "both",
           "compare": "annual",
           "tripDays": 365
+        },
+        {
+          "name": "Youth licence (ages 12–17)",
+          "who": "any",
+          "duration": "Calendar year",
+          "price": 10,
+          "currency": "USD",
+          "water": "both",
+          "tripDays": 365
         }
       ],
       "extras": [
         {
-          "name": "Annual Ocean Endorsement",
-          "when": "Required for ocean finfish fishing, with salmon/steelhead-only and other stated exemptions.",
+          "name": "Ocean Endorsement (annual / daily)",
+          "when": "New for 2026: required for ocean finfish angling from beaches, jetties, or boats (exempt if fishing only salmon/steelhead or shellfish).",
           "price": 9,
           "currency": "USD"
         },
         {
-          "name": "Non-resident Combined Angling Tag",
-          "when": "Required for the covered salmon, steelhead, sturgeon and halibut activities; daily-licence provisions differ.",
+          "name": "Combined Angling Tag",
+          "when": "Required for all ages to angle for salmon, steelhead, sturgeon, or Pacific halibut ($69 resident, $89 non-resident, $5 youth).",
           "price": 89,
           "currency": "USD"
         },
         {
           "name": "Columbia River Basin Endorsement",
-          "when": "Required for covered salmon, steelhead and sturgeon trips in the basin.",
-          "price": null,
+          "when": "Required for salmon, steelhead, or sturgeon in the Columbia River and all its Oregon tributaries ($9.75 with licence, $11.75 separate, $1/day with daily licence).",
+          "price": 9.75,
+          "currency": "USD"
+        },
+        {
+          "name": "Two-Rod Validation",
+          "when": "Optional for 2 rods on standing lakes/reservoirs or 5 lines ice fishing (prohibited on the Columbia River).",
+          "price": 34,
           "currency": "USD"
         }
       ],
-      "saltwater": "The base angling licence covers finfish in both water types. Shellfish have separate coverage, and the Ocean Endorsement can apply.",
+      "saltwater": "One Oregon angling licence covers fresh and marine waters; 2026 adds the Ocean Endorsement ($9 annual / $4 daily) for ocean finfish beyond jetties, beaches, and Buoy 10. Crabbing and clamming need a Shellfish License ($13 resident / $37 non-resident annual; $25 non-resident 3-day; included in the $29 1-day combo).",
       "guidedTrips": null,
       "keyRules": [
-        "Ocean fishing from beaches and jetties can require the endorsement.",
-        "Keeping other marine finfish removes the salmon/steelhead-only endorsement exemption."
+        "Annual angling licences run January 1 through December 31.",
+        "Combined Angling Tags are required even for catch-and-release fishing for salmon, steelhead, sturgeon, and Pacific halibut.",
+        "Ocean Endorsement ($9 annual / $4 daily) is required starting January 1, 2026 for ocean finfish, unless fishing solely for salmon/steelhead or shellfish.",
+        "Non-motorized watercraft (drift boats, rafts, paddleboards, kayaks 10 ft+) need a Waterway Access Permit ($8/7-day, $22/annual, $37/2-year)."
       ],
-      "howToBuy": "Use Hunt Fish Oregon, the MyODFW app, licence agents, or ODFW sales offices.",
+      "howToBuy": "Buy online at MyODFW.com (odfw.huntfishoregon.com/login), in the MyODFW app, at ODFW offices, or from authorized Oregon license agents. Daily paper licences support guest checkout.",
       "sources": [
         {
-          "title": "Buy an Oregon fishing licence",
-          "url": "https://myodfw.com/articles/how-buy-oregon-fishing-license"
-        },
-        {
-          "title": "2026 fishing regulations",
+          "title": "ODFW — 2026 Oregon Sport Fishing Regulations (Fees p. 7–8)",
           "url": "https://myodfw.com/sites/default/files/2025-11/26_Fish_regs.pdf"
         },
         {
-          "title": "Ocean Endorsement",
+          "title": "ODFW — How to Buy an Oregon Fishing License",
+          "url": "https://myodfw.com/articles/how-buy-oregon-fishing-license"
+        },
+        {
+          "title": "ODFW — 2026 Ocean Endorsement Rules & Fees",
           "url": "https://myodfw.com/articles/ocean-endorsement"
+        },
+        {
+          "title": "ODFW — 2026 Free Fishing Days",
+          "url": "https://myodfw.com/articles/2026-free-fishing-days-and-events"
         }
       ],
-      "checked": "2026-11-25",
-      "checkOfficial": "Confirm tagging, regional steelhead fees, Columbia endorsement prices, and charter requirements for the selected licence.",
-      "contentModified": "2026-11-15",
+      "checked": "2026-12-06",
+      "checkOfficial": "Check ODFW in-season emergency rules for salmon, steelhead, and Pacific halibut quota days before fishing.",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "Free Fishing Weekends set each year; the first weekend in June is the traditional one. 2026 also had Presidents' Day and Thanksgiving weekends.",
@@ -18941,7 +20420,255 @@
         "notes": "No licence, tag, endorsement or validation needed to fish, crab or clam. Closures, bag limits and all other regulations apply.",
         "source": "https://myodfw.com/articles/2026-free-fishing-days-and-events",
         "checked": "2026-11-22"
-      }
+      },
+      "title": "Oregon Fishing License Cost: 2026 ODFW Fees & Tags",
+      "description": "2026 Oregon fishing license fees (ODFW): resident $50, non-resident $138, 1-day $29, 3-day $68, 7-day $117, Combined Angling Tag $69/$89, and $9 Ocean Endorsement.",
+      "feeTables": [
+        {
+          "title": "2026 Oregon fishing license fees (ODFW)",
+          "intro": "Official 2026 Oregon Department of Fish and Wildlife licence fees (2026 Sport Fishing Regulations, p. 7). Annual licences run the calendar year (January 1 through December 31).",
+          "columns": [
+            "Licence",
+            "Who qualifies",
+            "2026 fee",
+            "Valid period"
+          ],
+          "rows": [
+            [
+              "Resident Annual Angling",
+              "OR residents age 18+",
+              "$50.00",
+              "Calendar year"
+            ],
+            [
+              "Resident Combination (Angling & Hunting)",
+              "OR residents age 18+",
+              "$86.00",
+              "Calendar year"
+            ],
+            [
+              "Resident Senior Angling (70+)",
+              "OR residents 70+ with 5+ years residency",
+              "$34.00",
+              "Calendar year"
+            ],
+            [
+              "Resident Pioneer Combination (65+)",
+              "OR residents 65+ with 50+ years residency (incl. Columbia Basin Endorsement)",
+              "$10.00",
+              "Calendar year"
+            ],
+            [
+              "Non-Resident Annual Angling",
+              "Out-of-state visitors age 18+",
+              "$138.00",
+              "Calendar year"
+            ],
+            [
+              "Non-Resident 7-Day Angling",
+              "Out-of-state visitors age 18+",
+              "$117.00",
+              "7 consecutive days"
+            ],
+            [
+              "1-Day Angling & Shellfish Combo",
+              "Residents & non-residents age 18+",
+              "$29.00",
+              "1 day"
+            ],
+            [
+              "2-Day Angling",
+              "Residents & non-residents age 18+",
+              "$48.00",
+              "2 consecutive days"
+            ],
+            [
+              "3-Day Angling",
+              "Residents & non-residents age 18+",
+              "$68.00",
+              "3 consecutive days"
+            ],
+            [
+              "Youth License (ages 12–17)",
+              "Resident & non-resident youth (incl. angling, hunting, shellfish, Columbia & Ocean endorsements)",
+              "$10.00",
+              "Calendar year"
+            ],
+            [
+              "Annual Shellfish License",
+              "Crab, clams, mussels (12+)",
+              "$13.00 res / $37.00 non-res ($25 3-day non-res)",
+              "Calendar year / 3 days"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "ODFW — 2026 Oregon Sport Fishing Regulations (Fees p. 7–8)",
+              "url": "https://myodfw.com/sites/default/files/2025-11/26_Fish_regs.pdf"
+            },
+            {
+              "title": "ODFW — How to Buy an Oregon Fishing License",
+              "url": "https://myodfw.com/articles/how-buy-oregon-fishing-license"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "2026 Oregon tags, endorsements, and validations",
+          "intro": "Add-ons required on top of your base Oregon angling licence for salmon, steelhead, sturgeon, halibut, ocean finfish, or two-rod fishing (2026 Regulations, p. 7–8).",
+          "columns": [
+            "Tag or endorsement",
+            "When required",
+            "Resident fee",
+            "Non-resident fee"
+          ],
+          "rows": [
+            [
+              "Adult Combined Angling Tag",
+              "Required (all ages) to fish for salmon, steelhead, sturgeon, or Pacific halibut (up to 20 adult salmon/steelhead)",
+              "$69.00",
+              "$89.00"
+            ],
+            [
+              "Youth Combined Angling Tag",
+              "Youth under 18 fishing for salmon, steelhead, sturgeon, or halibut",
+              "$5.00",
+              "$5.00"
+            ],
+            [
+              "Ocean Endorsement (Annual / Daily)",
+              "New 2026: ocean finfish past jetties, beaches, and Buoy 10 (exempt for salmon/steelhead-only or shellfish)",
+              "$9.00 / $4.00",
+              "$9.00 / $4.00"
+            ],
+            [
+              "Columbia River Basin Endorsement",
+              "Salmon, steelhead, or sturgeon in Columbia River & all tributaries ($1/day on daily licences)",
+              "$9.75 ($11.75 sep.)",
+              "$9.75 ($11.75 sep.)"
+            ],
+            [
+              "Hatchery Salmon/Steelhead Harvest Tag",
+              "Optional additional hatchery harvest tag",
+              "$43.00",
+              "$43.00"
+            ],
+            [
+              "Two-Rod Validation",
+              "2 rods on standing lakes/reservoirs (5 lines ice fishing); banned on Columbia River",
+              "$34.00",
+              "$34.00"
+            ],
+            [
+              "Rogue-South Coast Steelhead Validation / Wild Tag",
+              "Dec 1–Apr 30 Rogue-South Coast steelhead ($4/$8 validation; $20/$40 wild tag)",
+              "$4.00 / $20.00",
+              "$8.00 / $40.00"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "ODFW — 2026 Oregon Sport Fishing Regulations (Fees p. 7–8)",
+              "url": "https://myodfw.com/sites/default/files/2025-11/26_Fish_regs.pdf"
+            },
+            {
+              "title": "ODFW — How to Buy an Oregon Fishing License",
+              "url": "https://myodfw.com/articles/how-buy-oregon-fishing-license"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "1 day freshwater, beach, or crabbing",
+            "permit": "1-Day Angling & Shellfish Combo ($29) + $4 Daily Ocean Endorsement if keeping ocean bottomfish or halibut ($1/day Columbia Endorsement if targeting Columbia salmon/steelhead).",
+            "authority": "ODFW 2026 Regulations p. 7",
+            "source": "https://myodfw.com/sites/default/files/2025-11/26_Fish_regs.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "3-day non-resident trout trip",
+            "permit": "3-Day Angling ($68): beats three 1-day combos ($87) by $19.",
+            "authority": "ODFW 2026 Regulations p. 7",
+            "source": "https://myodfw.com/sites/default/files/2025-11/26_Fish_regs.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "5 to 7 non-resident days",
+            "permit": "Non-resident 7-Day Angling ($117): beats two 3-day licences ($136) and saves $21 vs the $138 annual.",
+            "authority": "ODFW 2026 Regulations p. 7",
+            "source": "https://myodfw.com/sites/default/files/2025-11/26_Fish_regs.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "8+ non-resident days or 2 trips in a year",
+            "permit": "Non-resident Annual Angling ($138): beats a 7-day + 1-day ($146) or two 3-day trips ($136 + tags).",
+            "authority": "ODFW 2026 Regulations p. 7",
+            "source": "https://myodfw.com/sites/default/files/2025-11/26_Fish_regs.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Buoy 10 / Columbia River salmon",
+            "permit": "Daily and multi-day angling licences ($29/$48/$68/$117) already include the Combined Angling Tag; add the Columbia River Basin Endorsement ($1/day with daily licence or $9.75 annual). Annual licence holders add the $69 resident / $89 non-resident Combined Angling Tag.",
+            "authority": "ODFW 2026 Regulations p. 6–8",
+            "source": "https://myodfw.com/sites/default/files/2025-11/26_Fish_regs.pdf",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Oregon Free Fishing Weekends",
+            "permit": "Free for residents and non-residents (2026: Feb 14–15, June 6–7, Nov 27–28) — no licence, tag, or endorsement required; bag limits and closures still apply.",
+            "authority": "ODFW Free Fishing Days",
+            "source": "https://myodfw.com/articles/2026-free-fishing-days-and-events",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Buy online at odfw.huntfishoregon.com/login or via the MyODFW app (guest checkout works for daily paper licences).",
+          "Add the 2026 Ocean Endorsement ($9 annual / $4 daily) if fishing ocean beaches, jetties, or boats for rockfish, lingcod, halibut, or tuna.",
+          "Add the Combined Angling Tag ($69 res / $89 non-res; $5 youth) before targeting salmon, steelhead, sturgeon, or Pacific halibut.",
+          "Add the Columbia River Basin Endorsement ($9.75 with licence or $1/day) when fishing the Columbia River or any tributary (Willamette, Deschutes, Sandy, Clackamas, John Day) for salmon, steelhead, or sturgeon.",
+          "Buy a separate Shellfish License ($13 res / $37 non-res annual; $25 non-res 3-day) for Dungeness crab or razor clams unless using the $29 1-day combo.",
+          "Obtain an Oregon Waterway Access Permit ($8/7-day or $22/annual) if floating a drift boat, raft, kayak, or paddleboard."
+        ],
+        "title": "Which Oregon fishing licence fits your trip?",
+        "intro": "Break-even licence choices for Oregon residents and visitors, sourced from Oregon Department of Fish and Wildlife."
+      },
+      "faq": [
+        {
+          "q": "How much is an Oregon fishing license for residents and non-residents in 2026?",
+          "a": "In 2026, Oregon annual angling licences cost $50 for residents ($34 for resident seniors 70+ with 5+ years residency) and $138 for non-residents. Short-term licences cost $29 for 1 day (includes shellfish), $48 for 2 days, $68 for 3 days, or $117 for a non-resident 7-day licence. Youth ages 12–17 pay $10."
+        },
+        {
+          "q": "What is Oregon's new 2026 Ocean Endorsement?",
+          "a": "Starting January 1, 2026, Oregon requires an Ocean Endorsement ($9 annual or $4 daily, same price for residents and non-residents) to fish for marine finfish from ocean beaches, jetties, or boats past Buoy 10. It is not required if fishing solely for salmon/steelhead or shellfish, and is included free on Youth, resident Pioneer, and Disabled Veteran licences."
+        },
+        {
+          "q": "Do I need a Combined Angling Tag for salmon or steelhead in Oregon?",
+          "a": "Yes. All anglers regardless of age must carry a Combined Angling Tag ($69 resident, $89 non-resident, $5 youth) to fish—even catch-and-release—for salmon, steelhead, sturgeon, or Pacific halibut on annual licences."
+        },
+        {
+          "q": "When is the Oregon Columbia River Basin Endorsement required?",
+          "a": "All anglers regardless of age need a Columbia River Basin Endorsement ($9.75 when bought with a licence, $11.75 separately, or $1/day with a daily licence; free on request for youth under 12 and Youth licence holders) to fish for salmon, steelhead, or sturgeon in the Columbia River from Buoy 10 upstream and all tributaries."
+        },
+        {
+          "q": "At what age do you need a fishing license in Oregon?",
+          "a": "Children under age 12 need no base angling or shellfish licence (though species tags still apply). Youth ages 12–17 buy the $10 Youth License, which includes angling, hunting, shellfish, the Columbia River Basin Endorsement, and the Ocean Endorsement. Adult prices start at age 18."
+        },
+        {
+          "q": "Does an Oregon fishing license work on the Washington side of the Columbia River?",
+          "a": "Yes for Oregon and Washington residents on the concurrent Columbia River boundary and within 3 miles of shore between Cape Falcon, OR and Leadbetter Point, WA. Anglers who are not Washington residents need a valid Oregon licence when landing fish by boat in Oregon."
+        },
+        {
+          "q": "Does Oregon have a separate saltwater fishing license?",
+          "a": "No separate marine angling licence is needed—your Oregon angling licence covers both fresh and salt water. However, ocean finfish trips now require the 2026 Ocean Endorsement ($9 annual / $4 daily), and crabbing or clamming requires a Shellfish License."
+        },
+        {
+          "q": "Are non-residents allowed to fish on Oregon Free Fishing Weekends?",
+          "a": "Yes. On ODFW Free Fishing Weekends (in 2026: February 14–15, June 6–7, and November 27–28), both residents and non-residents may fish, crab, and clam without a licence, tag, or endorsement. All bag limits, size limits, and area closures still apply."
+        }
+      ]
     },
     {
       "id": "us-pennsylvania",
@@ -20115,21 +21842,24 @@
         "url": "https://www.tn.gov/twra/license-sales.html"
       },
       "buyUrl": "https://gooutdoorstennessee.com/",
-      "summary": "Visitors aged 13 or older need a fishing licence. Adult visitors who target trout need an all-species licence, not the cheaper no-trout option.",
+      "summary": "Anglers age 13 and older need a Tennessee fishing licence; youth age 12 and under fish free. Tennessee Wildlife Resources Agency (TWRA) annual licences run 365 days from purchase. Residents ages 16–64 buy the $33 Hunting & Fishing Combination ($21 Annual Trout Supplemental; $6 1-day no trout, $11 1-day all species; $4 annual senior 65+). Non-residents ages 16+ pay $49 annual no trout or $98 annual all species (3-day $20 / $40; 10-day $30 / $61); junior ages 13–15 pay $9 resident or $10 non-resident.",
       "whoNeedsOne": [
-        "Non-residents aged 13 or older, unless exempt."
+        "Residents and non-residents aged 13 or older (junior licences cover ages 13–15; adult licences start at age 16).",
+        "Anglers fishing designated state trout waters need either an All-Species licence or a Trout Supplemental licence (not needed inside Great Smoky Mountains National Park)."
       ],
       "exemptions": [
-        "Children aged 12 or younger need no base licence; special permits can still apply."
+        "Youth aged 12 or younger (resident and non-resident) need no fishing licence or trout supplemental licence.",
+        "Residents and non-residents fish free on Tennessee's annual Free Fishing Day (first Saturday after the first Monday in June; youth 15 and under get the full Free Fishing Week)."
       ],
       "options": [
         {
-          "name": "Non-resident junior hunt/fish, ages 13–15",
+          "name": "Non-resident junior hunt/fish (ages 13–15)",
           "who": "non-resident",
           "duration": "365 days",
           "price": 10,
           "currency": "USD",
-          "water": "freshwater"
+          "water": "freshwater",
+          "tripDays": 365
         },
         {
           "name": "Non-resident 3-day, no trout",
@@ -20142,7 +21872,7 @@
           "tripDays": 3
         },
         {
-          "name": "Non-resident 3-day, all species",
+          "name": "Non-resident 3-day, all species (incl. trout)",
           "who": "non-resident",
           "duration": "3 days",
           "price": 40,
@@ -20160,7 +21890,7 @@
           "tripDays": 10
         },
         {
-          "name": "Non-resident 10-day, all species",
+          "name": "Non-resident 10-day, all species (incl. trout)",
           "who": "non-resident",
           "duration": "10 days",
           "price": 61,
@@ -20179,10 +21909,19 @@
           "tripDays": 365
         },
         {
-          "name": "Non-resident annual, all species",
+          "name": "Non-resident annual, all species (incl. trout)",
           "who": "non-resident",
           "duration": "365 days",
           "price": 98,
+          "currency": "USD",
+          "water": "freshwater",
+          "tripDays": 365
+        },
+        {
+          "name": "Resident combo hunt/fish (ages 16–64)",
+          "who": "resident",
+          "duration": "365 days",
+          "price": 33,
           "currency": "USD",
           "water": "freshwater",
           "tripDays": 365
@@ -20190,36 +21929,50 @@
       ],
       "extras": [
         {
-          "name": "Tellico-Citico trout permit",
-          "when": "Required for all ages March 1–August 15 in the specified waters; daily permit.",
+          "name": "Resident Annual Trout Supplemental",
+          "when": "Required for residents ages 16–64 fishing for trout with a base Combo, County, or 1-Day No Trout licence (included in Junior, Senior, and Sportsman licences).",
+          "price": 21,
+          "currency": "USD"
+        },
+        {
+          "name": "South Holston Reservoir VA License",
+          "when": "Required for licensed TN residents ages 13+ fishing the Virginia portion of South Holston Reservoir.",
+          "price": 20,
+          "currency": "USD"
+        },
+        {
+          "name": "Tellico-Citico Daily Trout Permit",
+          "when": "Required in addition to a valid fishing/trout licence on Tellico River and Citico Creek.",
           "price": 6,
           "currency": "USD"
         }
       ],
-      "saltwater": null,
+      "saltwater": "Landlocked state; all Tennessee fishing is freshwater.",
       "guidedTrips": null,
       "keyRules": [
-        "Special-water permits do not replace the base licence.",
-        "Processing fees apply to purchases."
+        "Annual licences run 365 days from the date of purchase.",
+        "Tennessee's licensing age starts at 13 (not 16): ages 13–15 buy Junior licences ($9 resident / $10 non-resident).",
+        "No trout supplemental licence is required inside Great Smoky Mountains National Park — any valid TN or NC fishing licence covers park streams.",
+        "Non-residents born in Tennessee may apply for Native Tennessean annual licences at resident prices."
       ],
-      "howToBuy": "Use Go Outdoors Tennessee, a TWRA licence agent, or a regional office.",
+      "howToBuy": "Buy online at GoOutdoorsTennessee.com, in the TWRA On the Go mobile app, or at authorized Tennessee licence agents. Online orders carry a small portal processing fee; reprints are free online.",
       "sources": [
         {
-          "title": "TWRA licence types and fees",
-          "url": "https://www.tn.gov/twra/license-sales.html"
+          "title": "TWRA — 2026 Tennessee Fishing License Fees (eRegulations)",
+          "url": "https://www.eregulations.com/tennessee/fishing/license-fees"
         },
         {
-          "title": "Official licence-fee rules",
-          "url": "https://publications.tnsosfiles.com/rules/1660/1660-01/1660-01-28.20230619.pdf"
+          "title": "TWRA — Tennessee License Information & Exemptions (eRegulations)",
+          "url": "https://www.eregulations.com/tennessee/fishing/license-information"
         },
         {
-          "title": "Withdrawal of 2025 fee increase",
-          "url": "https://www.extglb.tn.gov/twra/news/2025/6/21/twra-withdraws-license-fee-increase-legislature-commits-to-alternative-funding.html"
+          "title": "TWRA — License Sales Portal",
+          "url": "https://gooutdoorstennessee.com/"
         }
       ],
-      "checked": "2026-11-26",
-      "checkOfficial": "Confirm special-water permits and guide coverage. Check the purchase service for the effective date of future fee changes.",
-      "contentModified": "2026-11-15",
+      "checked": "2026-12-06",
+      "checkOfficial": "Confirm special area permits (Tellico-Citico, Gatlinburg city trout permit, and South Holston tailwater schedules) before fishing.",
+      "contentModified": "2026-12-06",
       "freeDays": {
         "has": "yes",
         "rule": "",
@@ -20229,7 +21982,236 @@
         "notes": "Public waters only.",
         "source": "https://license.gooutdoorstennessee.com/Event/ViewEvent.aspx?id=61594",
         "checked": "2026-11-22"
-      }
+      },
+      "title": "Tennessee Fishing License Cost: 2026 TWRA Fees & Trout",
+      "description": "2026 Tennessee fishing license fees (TWRA): resident $33 combo ($21 trout), non-resident $49 annual ($98 all-species), 3-day $20/$40, 10-day $30/$61, ages 13+.",
+      "feeTables": [
+        {
+          "title": "2026 Tennessee fishing license fees (TWRA)",
+          "intro": "Official Tennessee Wildlife Resources Agency fees published in the 2026 Tennessee Fishing Guide (eRegulations). Annual licences are valid 365 days from purchase; youth age 12 and under fish free.",
+          "columns": [
+            "Licence",
+            "Who qualifies",
+            "2026 fee",
+            "Trout included?"
+          ],
+          "rows": [
+            [
+              "Resident Combo Hunt/Fish",
+              "TN residents age 16–64",
+              "$33.00",
+              "No (add $21 Trout Supplemental)"
+            ],
+            [
+              "Resident Annual Trout Supplemental",
+              "TN residents age 16–64 with base licence",
+              "$21.00",
+              "Yes (add-on)"
+            ],
+            [
+              "Resident 1-Day Fishing (No Trout)",
+              "TN residents age 13–64",
+              "$6.00",
+              "No"
+            ],
+            [
+              "Resident 1-Day Fishing (All Species)",
+              "TN residents age 16–64",
+              "$11.00",
+              "Yes"
+            ],
+            [
+              "Resident County of Residence (Natural Bait)",
+              "TN residents 13+, home county, no minnows/artificials",
+              "$10.00",
+              "No (add Trout Supplemental)"
+            ],
+            [
+              "Resident Junior Hunt/Fish/Trap",
+              "TN residents age 13–15",
+              "$9.00",
+              "Yes (no supplemental needed)"
+            ],
+            [
+              "Resident Senior Citizen (65+)",
+              "TN residents age 65+ ($4 annual / $49 permanent)",
+              "$4.00 / $49.00",
+              "Yes"
+            ],
+            [
+              "Non-Resident 3-Day (No Trout / All Species)",
+              "Visitors age 16+",
+              "$20.00 / $40.00",
+              "No ($20) / Yes ($40)"
+            ],
+            [
+              "Non-Resident 10-Day (No Trout / All Species)",
+              "Visitors age 16+",
+              "$30.00 / $61.00",
+              "No ($30) / Yes ($61)"
+            ],
+            [
+              "Non-Resident Annual (No Trout / All Species)",
+              "Visitors age 16+ (365 days)",
+              "$49.00 / $98.00",
+              "No ($49) / Yes ($98)"
+            ],
+            [
+              "Non-Resident Junior Hunt/Fish",
+              "Visiting youth age 13–15",
+              "$10.00",
+              "Yes"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "TWRA — 2026 Tennessee Fishing License Fees (eRegulations)",
+              "url": "https://www.eregulations.com/tennessee/fishing/license-fees"
+            },
+            {
+              "title": "TWRA — Tennessee License Information & Exemptions (eRegulations)",
+              "url": "https://www.eregulations.com/tennessee/fishing/license-information"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Tennessee special trout, park, and border-water rules",
+          "intro": "Key exceptions for Great Smoky Mountains National Park, tailwaters, and border reservoirs.",
+          "columns": [
+            "Water or permit",
+            "Rule",
+            "Cost / requirement",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Great Smoky Mountains National Park",
+              "Any valid TN or NC fishing licence works throughout the park; no TN trout supplemental required",
+              "Standard TN or NC base licence ($20 3-day no-trout works)",
+              "NPS / TWRA"
+            ],
+            [
+              "South Holston Reservoir (VA portion)",
+              "TN residents 13+ fishing Virginia side need the reciprocal VA permit sold by TWRA",
+              "$20.00",
+              "TWRA"
+            ],
+            [
+              "Tellico River & Citico Creek",
+              "Special daily permit required in addition to base fishing + trout licence",
+              "$6.00 / day",
+              "TWRA"
+            ],
+            [
+              "Native Tennessean Annual",
+              "Non-residents born in Tennessee qualify for resident annual prices by application",
+              "Resident rate ($33 base)",
+              "TWRA"
+            ],
+            [
+              "Free Fishing Day & Youth Week",
+              "Public waters; youth 15 and under fish free for the full week starting Free Fishing Day",
+              "Free (2026: June 6; youth June 6–12)",
+              "TWRA"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "TWRA — 2026 Tennessee Fishing License Fees (eRegulations)",
+              "url": "https://www.eregulations.com/tennessee/fishing/license-fees"
+            },
+            {
+              "title": "TWRA — Tennessee License Information & Exemptions (eRegulations)",
+              "url": "https://www.eregulations.com/tennessee/fishing/license-information"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "rows": [
+          {
+            "trip": "3-day bass, crappie, or Smoky Mountains trip",
+            "permit": "Non-resident 3-Day No Trout ($20): covers warmwater reservoirs and Great Smoky Mountains National Park streams without paying the $40 All-Species rate.",
+            "authority": "TWRA 2026 License Fees",
+            "source": "https://www.eregulations.com/tennessee/fishing/license-fees",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "3-day tailwater trout trip (Clinch, Caney Fork, South Holston)",
+            "permit": "Non-resident 3-Day All Species ($40): includes state trout privileges.",
+            "authority": "TWRA 2026 License Fees",
+            "source": "https://www.eregulations.com/tennessee/fishing/license-fees",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "4 to 10 days (warmwater vs trout)",
+            "permit": "Non-resident 10-Day No Trout ($30) or 10-Day All Species ($61): beats two 3-day passes ($40 / $80).",
+            "authority": "TWRA 2026 License Fees",
+            "source": "https://www.eregulations.com/tennessee/fishing/license-fees",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "2+ trout trips in 365 days",
+            "permit": "Non-resident Annual All Species ($98): beats two 10-day passes ($122) or three 3-day passes ($120) and runs 365 days from purchase.",
+            "authority": "TWRA 2026 License Fees",
+            "source": "https://www.eregulations.com/tennessee/fishing/license-fees",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Visiting teenager (ages 13–15)",
+            "permit": "Non-resident Junior Annual Hunt/Fish ($10): valid 365 days — far cheaper than adult 3-day licences.",
+            "authority": "TWRA 2026 License Fees",
+            "source": "https://www.eregulations.com/tennessee/fishing/license-fees",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Buy online at gooutdoorstennessee.com or in the TWRA On the Go app; print or store digitally for free.",
+          "Remember Tennessee starts licensing at age 13 (ages 13–15 buy the $9 resident / $10 non-resident Junior licence).",
+          "Choose No Trout ($20 / $30 / $49) if fishing warmwater reservoirs or Great Smoky Mountains National Park only; choose All Species ($40 / $61 / $98) for Tennessee tailwaters and stocked trout streams.",
+          "Check TVA dam generation schedules before wading tailwaters like the Clinch, Caney Fork, Hiwassee, Watauga, or South Holston.",
+          "Add the $20 South Holston VA licence if you are a Tennessee resident crossing into the Virginia side of South Holston Reservoir.",
+          "If you were born in Tennessee but live out of state, apply for the Native Tennessean licence to pay resident annual fees."
+        ],
+        "title": "Which Tennessee fishing licence fits your trip?",
+        "intro": "Break-even licence choices for Tennessee residents and visitors, sourced from Tennessee Wildlife Resources Agency."
+      },
+      "faq": [
+        {
+          "q": "How much is a Tennessee fishing license for residents and non-residents?",
+          "a": "Tennessee resident annual Combo Hunt/Fish licences cost $33 (ages 16–64), plus $21 for the Annual Trout Supplemental ($4 annual or $49 permanent for seniors 65+). Non-resident licences cost $20 (3-day), $30 (10-day), or $49 (annual) without trout, and $40 (3-day), $61 (10-day), or $98 (annual) for all species including trout."
+        },
+        {
+          "q": "At what age do you need a fishing license in Tennessee?",
+          "a": "Age 13. Youth age 12 and under fish free. Anglers ages 13–15 need a Junior licence ($9 resident / $10 non-resident), and adult prices begin at age 16."
+        },
+        {
+          "q": "Do I need a Tennessee trout license in Great Smoky Mountains National Park?",
+          "a": "No. Inside Great Smoky Mountains National Park, any valid Tennessee or North Carolina fishing licence (including a non-trout licence) is sufficient—no Tennessee trout supplemental licence is required. Outside the park on state trout tailwaters and streams, you do need trout privileges."
+        },
+        {
+          "q": "How long is a Tennessee annual fishing license valid?",
+          "a": "Tennessee annual fishing licences are valid for 365 days from the date of purchase, not a fixed calendar year."
+        },
+        {
+          "q": "Can a non-resident buy a 1-day fishing license in Tennessee?",
+          "a": "No. One-day fishing licences ($6 no trout / $11 all species) are offered to Tennessee residents only. The shortest non-resident option is the 3-day licence ($20 no trout / $40 all species)."
+        },
+        {
+          "q": "Do seniors need a fishing license in Tennessee?",
+          "a": "Tennessee residents age 65 and older can buy a $4 Annual Senior Citizen or $49 Permanent Senior Citizen Hunt/Fish/Trap licence. Non-resident seniors pay standard non-resident rates."
+        },
+        {
+          "q": "What is Tennessee's Native Tennessean license?",
+          "a": "Non-residents who were born in Tennessee may apply through TWRA for Native Tennessean annual hunting and fishing licences at Tennessee resident prices."
+        },
+        {
+          "q": "Can non-residents fish free on Tennessee Free Fishing Day?",
+          "a": "Yes. Tennessee's Bobby Wilson Free Fishing Day (June 6, 2026) is open to both residents and non-residents on public waters, and youth age 15 and under fish free throughout the following week."
+        }
+      ]
     },
     {
       "id": "us-texas",
