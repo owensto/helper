@@ -242,10 +242,10 @@ install_preview_cards(pages)
 FOOTER = FOOTER.replace("Illustrations are not navigation charts.", "Go prepared. Leave the water better.")
 from fishing_lingo import install as install_fishing_lingo
 install_fishing_lingo(pages, ROOT, add, intro, bread, CONFIG['siteUrl'])
-install_shorts(pages, ROOT)
 from clean_copy import install as install_clean_copy, clean_chrome
 from licenses import install as install_licenses
 print('licences', install_licenses(pages, ROOT, add, TRIPS))
+install_shorts(pages, ROOT)
 from tide_stations import install as install_tide_stations
 print('tide stations', install_tide_stations(pages, ROOT, add, TRIPS))
 from home_conditions import install as install_home_conditions

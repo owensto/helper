@@ -9,8 +9,8 @@ from licenses import cheapest
 
 records = json.loads((ROOT / 'src/licenses.json').read_text())['jurisdictions']
 by_id = {r['id']: r for r in records}
-for key, expected in [('us-georgia', 10), ('us-idaho', 22.75), ('us-nevada', 15)]:
+for key, expected in [('us-georgia', 10), ('us-idaho', 22.75), ('us-nevada', 18)]:
     assert cheapest(by_id[key])['price'] == expected, key
 assert cheapest({'options': [{'who': 'non-resident', 'price': 7, 'supplementOnly': True}]}) is None
-assert len(by_id['us-idaho']['options']) == 4
+assert len(by_id['us-idaho']['options']) == 6
 print('Visitor starting prices exclude additional-day supplements.')

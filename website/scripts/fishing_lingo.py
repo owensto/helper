@@ -52,16 +52,16 @@ def install(pages, root, add, intro, bread, origin=''):
     body += '</div></details><nav class="lingo-continents" aria-label="Filter by continent"><button type="button" data-continent="" aria-pressed="true">All waters</button>'
     body += ''.join(f'<button type="button" data-continent="{E(c,quote=True)}" aria-pressed="false">{E(c)}</button>' for c in CONTINENTS)
     body += '</nav></section>'
-    featured = [('gulf-coast','Inshore slam','01 / THE COASTAL CLASSIC'),('florida','Inshore grand slam','02 / THE FLORIDA FWC SLAM'),('seychelles','Flats slam / Alphonse slam','03 / THE ISLAND CHALLENGE')]
+    featured = [('gulf-coast','Inshore slam','01 / THE COASTAL CLASSIC'),('florida','Inshore grand slam','02 / THE FLORIDA FWC SLAM'),('international-billfish','Billfish grand slam','03 / THE IGFA GRAND SLAM')]
     body += '<section class="lingo-slams" id="slams"><div class="lingo-section-head"><div><span class="eyebrow">THREE FISH. ONE VERY GOOD DAY.</span><h2>Meet the slams.</h2></div><p>A slam is a set of different fish.<br>The place sets the lineup. The rules set the clock.</p></div><div class="slam-grid">'
     short_names={'Red drum':'Redfish','Spotted seatrout':'Trout','Atlantic bonefish':'Bonefish','Atlantic tarpon':'Tarpon','Yellowmargin triggerfish':'Triggerfish','Giant trevally':'Giant trevally'}
     for rid, name, label in featured:
         t = next(t for t in region_by_id[rid]['terms'] if t['term'] == name)
-        title = 'Island slam' if rid == 'seychelles' else name
+        title = name
         body += f'<a class="slam-card" href="#{rid}-{slug(name)}"><span class="eyebrow">{label}</span><h3>{E(title)}</h3><div class="slam-fish">'
         for fish in t['species'][:3]:
             body += f'<span>{fish_icon(fish)}<b>{E(short_names.get(fish,fish))}</b></span>'
-        body += f'</div><div class="slam-bottom"><span>{"Seychelles" if rid == "seychelles" else "Gulf Coast & Lowcountry" if rid == "gulf-coast" else "Florida coastal waters"}</span><span aria-hidden="true">↗</span></div></a>'
+        body += f'</div><div class="slam-bottom"><span>{"Worldwide IGFA waters" if rid == "international-billfish" else "Gulf Coast & Lowcountry" if rid == "gulf-coast" else "Florida coastal waters"}</span><span aria-hidden="true">↗</span></div></a>'
     body += '</div><p class="slam-note">Some slams take one day; others take a trip or a lifetime. Each term below explains its own rules.</p></section>'
     body += f'<section class="lingo-reference" id="lingo-results" aria-label="Fishing terms"><div class="lingo-results-heading"><h2>The local language.</h2><p id="lingo-count" role="status" aria-live="polite">{count} terms / all waters</p></div><nav class="lingo-alphabet" aria-label="Terms A to Z"><button type="button" data-letter="" aria-pressed="true">All</button>'
     letters={t['term'][0].upper() for _,t in terms}
@@ -102,7 +102,7 @@ def install(pages, root, add, intro, bread, origin=''):
         digest=hashlib.sha256((root/'public/assets'/name).read_bytes()).hexdigest()[:12]
         return '/assets/'+name+'?v='+digest
     pages[PATH]['atlasAssets']='<link rel="stylesheet" href="'+asset('lingo.css')+'"><script defer src="'+asset('lingo.js')+'"></script>'
-    pages[PATH]['modified']='2026-11-15'
+    pages[PATH]['modified']='2026-12-06'
     link='<div class="wrap"><p class="lingo-link"><a class="link" href="/fishing-lingo/">Fishing lingo by region: slams, nicknames and local terms ↗</a></p></div>'
     for path in ['/glossary/','/local-classics/']+['/trip-types/'+s+'/' for s in ('keys-grand-slam','texas-slam','lowcountry-inshore-grand-slam','ascension-bay-grand-slam')]:
         if path in pages: pages[path]['body'] += link
