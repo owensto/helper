@@ -4121,12 +4121,23 @@
       "scientificName": null,
       "taxonType": "group",
       "regions": [
-        "Greece"
+        "Australia",
+        "Greece",
+        "Mexico",
+        "United States"
       ],
       "localNames": [],
-      "waterTypes": [],
+      "waterTypes": [
+        "Saltwater"
+      ],
       "sourceUrls": [
-        "https://seazetheday.gr/fishing-trips-in-chania-and-kissamos-learn-how-to-fish/"
+        "https://myfwc.com/wildlifehabitats/profiles/saltwater/jacks/greater-amberjack/",
+        "https://myfwc.com/wildlifehabitats/profiles/saltwater/jacks/almaco-jack/",
+        "https://myfwc.com/wildlifehabitats/profiles/saltwater/jacks/lesser-amberjack/",
+        "https://myfwc.com/wildlifehabitats/profiles/saltwater/jacks/banded-rudderfish/",
+        "https://myfwc.com/fishing/saltwater/recreational/amberjack/",
+        "https://www.fisheries.noaa.gov/species/greater-amberjack",
+        "https://www.fishbase.se/summary/Seriola-dumerili.html"
       ],
       "seasons": [],
       "seasonStatus": "unverified",
@@ -4134,13 +4145,192 @@
       "methodStatus": "unverified",
       "regulationNotes": [
         {
-          "region": "Global",
-          "agency": "FAOLEX",
-          "url": "https://www.fao.org/faolex/en/",
-          "note": "Identify the exact species before checking local rules."
+          "region": "Florida Gulf & Atlantic",
+          "agency": "Florida Fish and Wildlife Conservation Commission (FWC)",
+          "url": "https://myfwc.com/fishing/saltwater/recreational/amberjack/",
+          "note": "Greater amberjack: Gulf 34 in fork length (FL), 1/person, 2026 season Sept 1–Oct 13; Atlantic 28 in FL, 1/person, closed April. Lesser amberjack & banded rudderfish: 14–22 in FL slot, 5/person aggregate. Reef fish gear rules apply."
+        },
+        {
+          "region": "United States Federal Waters",
+          "agency": "NOAA Fisheries",
+          "url": "https://www.fisheries.noaa.gov/species/greater-amberjack",
+          "note": "South Atlantic stock is not overfished; Gulf stock is overfished under a rebuilding plan. Always identify exact Seriola species before harvest."
         }
       ],
-      "referenceRole": "Broad name; species identification required"
+      "referenceRole": "Broad name; species identification required",
+      "searchAnswer": {
+        "title": "Amberjack ID: Greater vs Almaco, Lesser & Rudderfish",
+        "description": "How to tell greater amberjack, almaco jack, lesser amberjack, and banded rudderfish apart by body depth, fin shape, gill rakers, and 2026 Florida FWC/NOAA rules.",
+        "question": "How do you tell greater amberjack from almaco jack, lesser amberjack, and banded rudderfish?",
+        "answer": "Check body depth, fin shape, anal-fin length, and gill rakers (FWC). Greater amberjack grow largest (up to 60 in) with 11–19 gill rakers and an anal fin about two-thirds the second dorsal length. Almaco jack are deeper-bodied with high, elongated front dorsal and anal fins. Lesser amberjack stay under 20 in with a larger eye and 21–24 gill rakers; banded rudderfish have an anal fin half the second dorsal length and white tail tips.",
+        "updated": "2026-12-06",
+        "facts": [
+          [
+            "Greater amberjack (Seriola dumerili)",
+            "Largest Seriola (FWC: up to 60 in / 176 lb; FishBase max 190 cm TL / 80.6 kg); 11–19 gill rakers per arch; anal fin ~2/3 length of second dorsal; no scutes."
+          ],
+          [
+            "Almaco jack (Seriola rivoliana)",
+            "Deep-bodied and laterally compressed with distinctly high, elongated front dorsal and anal fin lobes; common to 35 in / 10 lb (FWC)."
+          ],
+          [
+            "Lesser amberjack (Seriola fasciata)",
+            "Smallest amberjack (usually under 20 in / 10 lb); proportionately larger eye, deeper body than greater amberjack, and 21–24 gill rakers per arch (FWC)."
+          ],
+          [
+            "Banded rudderfish (Seriola zonata)",
+            "Slender body, usually under 24 in / 10 lb; anal fin is half the length of the second dorsal fin; tail has white tips (FWC)."
+          ],
+          [
+            "2026 Florida Gulf & Atlantic rules",
+            "Greater amberjack: Gulf 34 in FL, 1/person (Sept 1–Oct 13, 2026); Atlantic 28 in FL, 1/person (closed April). Lesser amberjack & banded rudderfish: 14–22 in FL slot, 5 aggregate (FWC)."
+          ]
+        ],
+        "factSources": [
+          "https://myfwc.com/wildlifehabitats/profiles/saltwater/jacks/greater-amberjack/",
+          "https://myfwc.com/wildlifehabitats/profiles/saltwater/jacks/almaco-jack/",
+          "https://myfwc.com/wildlifehabitats/profiles/saltwater/jacks/lesser-amberjack/",
+          "https://myfwc.com/wildlifehabitats/profiles/saltwater/jacks/banded-rudderfish/",
+          "https://myfwc.com/fishing/saltwater/recreational/amberjack/"
+        ],
+        "tables": [
+          {
+            "question": "Four amberjack species compared: field identification (FWC)",
+            "columns": [
+              "Species",
+              "Typical size",
+              "Body & fin shape",
+              "Key diagnostic mark"
+            ],
+            "rows": [
+              [
+                "Greater amberjack (Seriola dumerili)",
+                "Common ~40 in (<40 lb); up to 60 in / 176 lb",
+                "Elongated, robust; anal fin ~2/3 of 2nd dorsal",
+                "11–19 gill rakers; dark nose-to-dorsal stripe lights up when feeding"
+              ],
+              [
+                "Almaco jack (Seriola rivoliana)",
+                "Common to 35 in (10 lb)",
+                "Deep, compressed body; high, elongated front dorsal & anal lobes",
+                "Taller sickle-like dorsal and anal front lobes; anal fin ~2/3 of 2nd dorsal"
+              ],
+              [
+                "Lesser amberjack (Seriola fasciata)",
+                "Usually under 20 in (10 lb)",
+                "Deeper body than greater amberjack; deeper habitat (180–410 ft)",
+                "21–24 gill rakers; proportionately larger eye; split/wavy juvenile bars"
+              ],
+              [
+                "Banded rudderfish (Seriola zonata)",
+                "Usually under 24 in (10 lb)",
+                "Slender body; shallower hard-bottom reefs",
+                "Anal fin is 1/2 length of 2nd dorsal; white tips on tail; juveniles have 6 dark bars"
+              ]
+            ],
+            "source": "https://myfwc.com/wildlifehabitats/profiles/saltwater/jacks/greater-amberjack/"
+          },
+          {
+            "question": "2026 Florida & federal amberjack recreational rules (FWC)",
+            "columns": [
+              "Species & water",
+              "Size limit (fork length)",
+              "Daily bag limit",
+              "Season & gear notes"
+            ],
+            "rows": [
+              [
+                "Greater amberjack — Gulf (state & federal)",
+                "34 in FL minimum",
+                "1 per person",
+                "Open Sept 1 – Oct 13, 2026; reef fish gear rules apply"
+              ],
+              [
+                "Greater amberjack — Atlantic (state & federal)",
+                "28 in FL minimum",
+                "1 per person",
+                "Open Jan–Mar & May–Dec; closed April; reef fish gear rules"
+              ],
+              [
+                "Lesser amberjack & banded rudderfish — FL state",
+                "14 in – 22 in FL slot",
+                "5 per person aggregate",
+                "Both Gulf & Atlantic state waters; reef fish gear rules"
+              ],
+              [
+                "Almaco jack — FL state waters",
+                "Unregulated species",
+                "2 fish or 100 lb default limit",
+                "Verify federal snapper-grouper aggregate rules offshore"
+              ]
+            ],
+            "source": "https://myfwc.com/fishing/saltwater/recreational/amberjack/"
+          }
+        ],
+        "sections": [
+          {
+            "question": "Why exact amberjack identification matters on the boat",
+            "answer": "Four Seriola jacks share offshore wrecks, reefs, and weed lines in the Atlantic and Gulf, yet their legal size limits differ by up to 20 inches. Keeping a 19-inch greater amberjack mistaking it for a lesser amberjack or banded rudderfish violates both state and federal law. Check the anal-fin ratio, the height of the second dorsal lobe, and the gill-raker count before boxing any small jack, and keep a rigged descending device or venting tool ready when fishing reef structure.",
+            "source": "https://myfwc.com/fishing/saltwater/recreational/amberjack/"
+          }
+        ],
+        "faq": [
+          [
+            "How do you tell a greater amberjack from an almaco jack?",
+            "Look at body depth and the front of the second dorsal and anal fins. Almaco jack (Seriola rivoliana) have a noticeably deeper, more compressed body and high, elongated front lobes on both the second dorsal and anal fins. Greater amberjack are longer and less compressed with lower front fin lobes (FWC)."
+          ],
+          [
+            "How do you tell a greater amberjack from a lesser amberjack?",
+            "Count the gill rakers on the first gill arch and check eye size. Greater amberjack have 11–19 gill rakers, while lesser amberjack have 21–24 gill rakers, a proportionately larger eye, and a deeper body, usually staying under 20 inches (FWC)."
+          ],
+          [
+            "How do you identify a banded rudderfish?",
+            "Banded rudderfish (Seriola zonata) have a slender body, white tips on the tail, and an anal fin that is only half the length of the second dorsal fin—shorter than the two-thirds ratio seen in greater, lesser, and almaco jacks (FWC)."
+          ],
+          [
+            "What is the size limit for greater amberjack in Florida?",
+            "In 2026, Florida FWC sets greater amberjack at 34 inches fork length (1 per person; Gulf season Sept 1–Oct 13, 2026) in Gulf state and federal waters, and 28 inches fork length (1 per person; closed April) in Atlantic state and federal waters."
+          ],
+          [
+            "Do reef fish gear rules apply when fishing for amberjack?",
+            "Yes. In Florida state and federal waters, targeting reef fish including amberjacks requires non-stainless steel circle hooks with natural bait (non-offset in Gulf state waters and north of 28° N in the Atlantic), a dehooking device, and a rigged descending device or venting tool (FWC)."
+          ],
+          [
+            "What is the maximum size of a greater amberjack?",
+            "FWC notes greater amberjack reach up to 60 inches and 176 pounds (commonly around 40 inches and under 40 pounds), and FishBase records a maximum total length of 190 cm and 80.6 kg."
+          ]
+        ],
+        "sources": [
+          [
+            "Florida FWC — Greater Amberjack Profile",
+            "https://myfwc.com/wildlifehabitats/profiles/saltwater/jacks/greater-amberjack/"
+          ],
+          [
+            "Florida FWC — Almaco Jack Profile",
+            "https://myfwc.com/wildlifehabitats/profiles/saltwater/jacks/almaco-jack/"
+          ],
+          [
+            "Florida FWC — Lesser Amberjack Profile",
+            "https://myfwc.com/wildlifehabitats/profiles/saltwater/jacks/lesser-amberjack/"
+          ],
+          [
+            "Florida FWC — Banded Rudderfish Profile",
+            "https://myfwc.com/wildlifehabitats/profiles/saltwater/jacks/banded-rudderfish/"
+          ],
+          [
+            "Florida FWC — 2026 Amberjack Recreational Regulations",
+            "https://myfwc.com/fishing/saltwater/recreational/amberjack/"
+          ],
+          [
+            "NOAA Fisheries — Greater Amberjack",
+            "https://www.fisheries.noaa.gov/species/greater-amberjack"
+          ],
+          [
+            "FishBase — Seriola dumerili",
+            "https://www.fishbase.se/summary/Seriola-dumerili.html"
+          ]
+        ]
+      }
     },
     {
       "id": "american-conger",
@@ -12973,7 +13163,10 @@
         }
       ],
       "sourceUrls": [
-        "https://www.fishbase.se/summary/408"
+        "https://dnr.maryland.gov/fisheries/pages/fish-facts.aspx?fishname=Atlantic%20Croaker",
+        "https://myfwc.com/wildlifehabitats/profiles/saltwater/drums/atlantic-croaker/",
+        "https://myfwc.com/wildlifehabitats/profiles/saltwater/drums/spot/",
+        "https://www.fishbase.se/summary/Micropogonias-undulatus.html"
       ],
       "seasons": [],
       "seasonStatus": "unverified",
@@ -12981,13 +13174,138 @@
       "methodStatus": "unverified",
       "regulationNotes": [
         {
-          "region": "United States marine waters",
-          "agency": "NOAA Fisheries",
-          "url": "https://www.fisheries.noaa.gov/topic/resources-fishing",
-          "note": "Check the rules for the exact water, date, licence and fish identification. This link does not establish an open season."
+          "region": "Atlantic & Gulf Coasts",
+          "agency": "Maryland DNR / Florida FWC",
+          "url": "https://myfwc.com/wildlifehabitats/profiles/saltwater/drums/atlantic-croaker/",
+          "note": "Check state coastal size and bag limits from Massachusetts to Florida and across the Gulf; separate from spot (Leiostomus xanthurus) before harvest."
         }
       ],
-      "referenceRole": "game fish"
+      "referenceRole": "game fish",
+      "searchAnswer": {
+        "title": "Atlantic Croaker ID: Croaker vs Spot & Key Marks",
+        "description": "How to identify Atlantic croaker (Micropogonias undulatus) by its 3–5 pairs of chin barbels, serrated cheek bone, wavy bars, and tail shape vs spot.",
+        "question": "How do you identify an Atlantic croaker and tell it from a spot?",
+        "answer": "Check the chin, cheek bone (preopercle), and tail (Maryland DNR; FWC). Atlantic croaker (Micropogonias undulatus) have 3–5 pairs of small barbels and 5 pores on the chin, a strongly serrated preopercle bone on the cheek, wavy brassy bars along the upper sides, and a double-concave tail. Spot (Leiostomus xanthurus) lack chin barbels, have a smooth preopercle, a distinct dark spot behind the gill cover, and a forked tail.",
+        "updated": "2026-12-06",
+        "facts": [
+          [
+            "Chin barbels & pores",
+            "3–5 pairs of small barbels and 5 pores on the lower jaw/chin (Maryland DNR; FWC)."
+          ],
+          [
+            "Cheek bone (preopercle)",
+            "Strongly serrated preopercle bone on the cheek, distinguishing croaker from spot which has a smooth preopercle (FWC)."
+          ],
+          [
+            "Dorsal fin & tail shape",
+            "Deeply notched dorsal fin (10 spines front; 1 spine + 26–30 soft rays rear) and a double-concave caudal fin (Maryland DNR)."
+          ],
+          [
+            "Color & size",
+            "Silvery-gray or bronze (turning bronze/yellow when spawning) with wavy brassy bars; FWC lists up to 20 in (4 lb; FL record 4 lb 15 oz) and FishBase max 55.0 cm TL / 2.6 kg."
+          ],
+          [
+            "Distribution & migration",
+            "Western Atlantic from Massachusetts to Florida and across the Gulf of Mexico (uncommon north of NJ); move into bays/estuaries spring–fall and offshore in winter (MD DNR; FWC)."
+          ]
+        ],
+        "factSources": [
+          "https://dnr.maryland.gov/fisheries/pages/fish-facts.aspx?fishname=Atlantic%20Croaker",
+          "https://myfwc.com/wildlifehabitats/profiles/saltwater/drums/atlantic-croaker/",
+          "https://dnr.maryland.gov/fisheries/pages/fish-facts.aspx?fishname=Atlantic%20Croaker",
+          "https://myfwc.com/wildlifehabitats/profiles/saltwater/drums/atlantic-croaker/",
+          "https://dnr.maryland.gov/fisheries/pages/fish-facts.aspx?fishname=Atlantic%20Croaker"
+        ],
+        "tables": [
+          {
+            "question": "Atlantic croaker vs spot: coastal ID comparison (FWC & MD DNR)",
+            "columns": [
+              "Feature",
+              "Atlantic croaker (Micropogonias undulatus)",
+              "Spot (Leiostomus xanthurus)"
+            ],
+            "rows": [
+              [
+                "Chin barbels",
+                "3–5 pairs of small barbels + 5 pores on lower jaw",
+                "No chin barbels"
+              ],
+              [
+                "Preopercle (cheek bone)",
+                "Strongly serrated edge",
+                "Smooth edge"
+              ],
+              [
+                "Tail (caudal fin) shape",
+                "Double-concave (middle slightly pointed)",
+                "Forked tail (only FL drum with forked tail)"
+              ],
+              [
+                "Side markings",
+                "Wavy brassy spots/bars on upper sides; no shoulder spot",
+                "Distinct dark spot behind gill cover + 12–15 diagonal lines"
+              ],
+              [
+                "Typical max size (FWC)",
+                "Up to 20 in (4 lb; FishBase max 55 cm / 2.6 kg)",
+                "Up to 14 in"
+              ]
+            ],
+            "source": "https://myfwc.com/wildlifehabitats/profiles/saltwater/drums/atlantic-croaker/"
+          }
+        ],
+        "sections": [
+          {
+            "question": "Seasonal movement and habitat",
+            "answer": "According to Florida FWC and FishBase, adult Atlantic croaker live over mud and sandy-mud bottoms. Older fish (2 to 3 years) spend winter in deeper offshore waters and move into coastal bays and estuaries during spring, summer, and fall, spawning offshore in autumn.",
+            "source": "https://myfwc.com/wildlifehabitats/profiles/saltwater/drums/atlantic-croaker/"
+          }
+        ],
+        "faq": [
+          [
+            "How do you tell an Atlantic croaker from a spot?",
+            "Look at the chin, cheek bone, shoulder, and tail. Atlantic croaker have small barbels on the lower jaw, a strongly serrated cheek bone (preopercle), and a double-concave tail. Spot have no chin barbels, a smooth cheek bone, a dark spot behind the gill cover, and a forked tail (FWC; Maryland DNR)."
+          ],
+          [
+            "What is another common name for Atlantic croaker?",
+            "Maryland DNR lists \"hardhead\" as a well-known local name for Atlantic croaker in the Chesapeake Bay region."
+          ],
+          [
+            "Where are Atlantic croaker found?",
+            "Maryland DNR notes Atlantic croaker occur in the western Atlantic from Massachusetts to Florida and throughout the Gulf of Mexico, though they are uncommon north of New Jersey."
+          ],
+          [
+            "How big do Atlantic croaker grow?",
+            "Florida FWC lists up to 20 inches and 4 pounds (with a Florida state record of 4 lb 15 oz near St. Lucie), Maryland DNR notes up to 50 cm (1.6 ft) in Chesapeake Bay, and FishBase lists a maximum of 55.0 cm TL and 2.6 kg."
+          ],
+          [
+            "How long do Atlantic croaker live?",
+            "Florida FWC notes longevity of 2 to 4 years, and FishBase lists a maximum reported age of 5 years."
+          ],
+          [
+            "When do Atlantic croaker move into bays and estuaries?",
+            "Florida FWC notes older fish inhabit deeper offshore waters in winter and move into bays and estuaries during spring, summer, and fall, spawning offshore in fall."
+          ]
+        ],
+        "sources": [
+          [
+            "Maryland DNR — Atlantic Croaker Fish Facts",
+            "https://dnr.maryland.gov/fisheries/pages/fish-facts.aspx?fishname=Atlantic%20Croaker"
+          ],
+          [
+            "Florida FWC — Atlantic Croaker Profile",
+            "https://myfwc.com/wildlifehabitats/profiles/saltwater/drums/atlantic-croaker/"
+          ],
+          [
+            "Florida FWC — Spot Profile",
+            "https://myfwc.com/wildlifehabitats/profiles/saltwater/drums/spot/"
+          ],
+          [
+            "FishBase — Micropogonias undulatus",
+            "https://www.fishbase.se/summary/Micropogonias-undulatus.html"
+          ]
+        ]
+      }
     },
     {
       "id": "atlantic-goliath-grouper",
@@ -33502,7 +33820,9 @@
         }
       ],
       "sourceUrls": [
-        "https://www.fishbase.se/summary/3979"
+        "https://wdfw.wa.gov/species-habitats/species/sebastes-melanops",
+        "https://www.adfg.alaska.gov/index.cfm?adfg=blackrockfish.main",
+        "https://www.fishbase.se/summary/Sebastes-melanops.html"
       ],
       "seasons": [],
       "seasonStatus": "unverified",
@@ -33510,25 +33830,160 @@
       "methodStatus": "unverified",
       "regulationNotes": [
         {
-          "region": "Alaska",
-          "agency": "Alaska Department of Fish and Game",
-          "url": "https://www.adfg.alaska.gov/index.cfm?adfg=fishregulations.sport",
-          "note": "Check the current area rules, emergency orders and fish identification before the trip."
-        },
-        {
-          "region": "Canada",
-          "agency": "Fisheries and Oceans Canada",
-          "url": "https://www.dfo-mpo.gc.ca/fisheries-peches/recreational-recreative/index-eng.html",
-          "note": "Check the rules for the exact water, date, licence and fish identification. This link does not establish an open season."
-        },
-        {
-          "region": "United States marine waters",
-          "agency": "NOAA Fisheries",
-          "url": "https://www.fisheries.noaa.gov/topic/resources-fishing",
-          "note": "Check the rules for the exact water, date, licence and fish identification. This link does not establish an open season."
+          "region": "Washington & Alaska",
+          "agency": "WDFW / ADF&G",
+          "url": "https://wdfw.wa.gov/species-habitats/species/sebastes-melanops",
+          "note": "Separate pelagic black rockfish from yelloweye, canary, blue, deacon, and widow rockfish; check coastal sub-area bag limits, depth rules, and descending-device requirements."
         }
       ],
-      "referenceRole": "game fish"
+      "referenceRole": "game fish",
+      "searchAnswer": {
+        "title": "Black Rockfish ID: Black vs Blue, Deacon & Widow",
+        "description": "How to identify black rockfish (Sebastes melanops) by mouth length past the eye, dorsal fin spotting, and head spines vs blue, deacon, widow, and yellowtail rockfish.",
+        "question": "How do you tell a black rockfish from blue, deacon, widow, and yellowtail rockfish?",
+        "answer": "Check mouth size, dorsal-fin spotting, and body color (WDFW). Black rockfish (Sebastes melanops) have a mottled gray-and-black body fading to near-white on the belly, a large mouth extending past the rear of the eye, 8 weak head spines, no symphyseal knob on the lower jaw, and a black spot on the rear spiny dorsal fin in younger fish. Blue, deacon, and widow rockfish have smaller mouths that do not reach past the eye, while yellowtail rockfish have dusky yellow fins and a green-brown body.",
+        "updated": "2026-12-06",
+        "facts": [
+          [
+            "Mouth & jaw check",
+            "Large mouth extending past the eye; lacks a symphyseal knob on the lower jaw; 8 weak head spines (WDFW)."
+          ],
+          [
+            "Color & dorsal fin",
+            "Mottled gray-to-black back fading to speckled sides and nearly white belly; black spot on rear of spiny dorsal fin disappears with age; dark stripes may cross gill cover from eye (WDFW)."
+          ],
+          [
+            "Dorsal & anal fin counts",
+            "13–14 dorsal spines, 13–16 dorsal soft rays, 3 anal spines, 7–9 anal soft rays (FishBase)."
+          ],
+          [
+            "Size & longevity",
+            "WDFW lists up to 69 cm (27.6 in) and 6 kg (13.3 lb); FishBase records max reported age of 50 years (maturity ~30–42 cm)."
+          ],
+          [
+            "Regional names",
+            "Commonly called \"black bass\" in Alaska and British Columbia (FishBase), though it is a Pacific marine rockfish (Sebastes), not a freshwater bass."
+          ]
+        ],
+        "factSources": [
+          "https://wdfw.wa.gov/species-habitats/species/sebastes-melanops",
+          "https://wdfw.wa.gov/species-habitats/species/sebastes-melanops",
+          "https://www.fishbase.se/summary/Sebastes-melanops.html",
+          "https://wdfw.wa.gov/species-habitats/species/sebastes-melanops",
+          "https://www.fishbase.se/summary/Sebastes-melanops.html"
+        ],
+        "tables": [
+          {
+            "question": "Black rockfish vs similar Pacific rockfish (WDFW)",
+            "columns": [
+              "Species",
+              "Mouth length vs eye",
+              "Color & fin marks"
+            ],
+            "rows": [
+              [
+                "Black rockfish (Sebastes melanops)",
+                "Large mouth extends past the eye",
+                "Mottled gray/black fading to near-white belly; black spot on rear spiny dorsal in younger fish"
+              ],
+              [
+                "Blue rockfish",
+                "Small mouth does not extend past eye",
+                "Distinctly mottled body pattern; lacks spotting on dorsal fin"
+              ],
+              [
+                "Deacon rockfish",
+                "Small mouth does not extend past eye",
+                "Lacks spotting on dorsal fin"
+              ],
+              [
+                "Widow rockfish",
+                "Small mouth does not extend past eye",
+                "Dusky brown body coloration"
+              ],
+              [
+                "Yellowtail rockfish",
+                "Large mouth",
+                "Green-brown body with dusky yellow fins"
+              ]
+            ],
+            "source": "https://wdfw.wa.gov/species-habitats/species/sebastes-melanops"
+          },
+          {
+            "question": "Black rockfish biological facts (WDFW & FishBase)",
+            "columns": [
+              "Trait",
+              "Verified value"
+            ],
+            "rows": [
+              [
+                "Maximum size (WDFW)",
+                "Up to 69 cm (27.6 in) and 6 kg (13.3 lb)"
+              ],
+              [
+                "Maximum age (FishBase)",
+                "50 years (maturity at 30–42 cm)"
+              ],
+              [
+                "Fin counts (FishBase)",
+                "13–14 dorsal spines, 13–16 dorsal soft rays; 3 anal spines, 7–9 anal soft rays"
+              ],
+              [
+                "Pacific range",
+                "Alaska, British Columbia, Washington, Oregon, California, and Mexico (FishBase)"
+              ]
+            ],
+            "source": "https://www.fishbase.se/summary/Sebastes-melanops.html"
+          }
+        ],
+        "sections": [
+          {
+            "question": "Handling Pacific rockfish and barotrauma",
+            "answer": "Because rockfish live up to 50 years and suffer swim-bladder expansion (barotrauma) when pulled from depth, verify state descending-device requirements, depth restrictions, and non-pelagic rockfish closures before fishing along the Alaska, British Columbia, Washington, Oregon, or California coast.",
+            "source": "https://wdfw.wa.gov/species-habitats/species/sebastes-melanops"
+          }
+        ],
+        "faq": [
+          [
+            "How do you tell a black rockfish from a blue or deacon rockfish?",
+            "Check the back corner of the jaw against the eye. A black rockfish has a large mouth extending past the eye (and younger fish show a black spot on the rear spiny dorsal fin). Blue and deacon rockfish have smaller mouths that do not reach past the eye and lack dorsal-fin spotting (WDFW)."
+          ],
+          [
+            "How do you tell a black rockfish from a yellowtail rockfish?",
+            "Yellowtail rockfish have dusky yellow fins and a green-brown body, while black rockfish are mottled gray and black fading to near-white on the belly without yellow fins (WDFW)."
+          ],
+          [
+            "How do you tell a black rockfish from a widow rockfish?",
+            "Widow rockfish have a dusky brown body and a small mouth that does not extend past the eye, unlike the black rockfish’s large mouth and mottled gray-black sides (WDFW)."
+          ],
+          [
+            "How big do black rockfish grow?",
+            "WDFW reports black rockfish grow up to 69 cm (27.6 inches) in length and 6 kg (13.3 pounds)."
+          ],
+          [
+            "How old can a black rockfish live?",
+            "FishBase records a maximum reported age of 50 years for Sebastes melanops, with maturity around 30 to 42 cm."
+          ],
+          [
+            "Why do anglers in Alaska and British Columbia call black rockfish \"black bass\"?",
+            "\"Black bass\" is an old regional nickname recorded in Alaska and BC (FishBase), even though Sebastes melanops is a marine Pacific rockfish unrelated to freshwater largemouth or smallmouth bass."
+          ]
+        ],
+        "sources": [
+          [
+            "Washington Dept. of Fish & Wildlife — Black Rockfish",
+            "https://wdfw.wa.gov/species-habitats/species/sebastes-melanops"
+          ],
+          [
+            "Alaska Dept. of Fish & Game — Black Rockfish Profile",
+            "https://www.adfg.alaska.gov/index.cfm?adfg=blackrockfish.main"
+          ],
+          [
+            "FishBase — Sebastes melanops (Black Rockfish)",
+            "https://www.fishbase.se/summary/Sebastes-melanops.html"
+          ]
+        ]
+      }
     },
     {
       "id": "black-seabass",
@@ -53802,12 +54257,23 @@
       "scientificName": null,
       "taxonType": "group",
       "regions": [
+        "Australia",
+        "United Kingdom",
         "United States"
       ],
       "localNames": [],
-      "waterTypes": [],
+      "waterTypes": [
+        "Freshwater",
+        "Brackish",
+        "Saltwater"
+      ],
       "sourceUrls": [
-        "https://comptroller.aem.tn.extglb.tn.gov/tourism/news/2021/6/15/celebrate-dad-with-the-ultimate-tennessee-getaway.html"
+        "https://myfwc.com/wildlifehabitats/profiles/freshwater/bluegill/",
+        "https://myfwc.com/wildlifehabitats/profiles/freshwater/redear-sunfish/",
+        "https://www.fishbase.se/summary/Lepomis-macrochirus.html",
+        "https://www.fishbase.se/summary/Abramis-brama.html",
+        "https://www.fishbase.se/summary/Acanthopagrus-australis.html",
+        "https://www.fishbase.se/summary/Acanthopagrus-butcheri.html"
       ],
       "seasons": [],
       "seasonStatus": "unverified",
@@ -53815,13 +54281,153 @@
       "methodStatus": "unverified",
       "regulationNotes": [
         {
-          "region": "Global",
-          "agency": "FAOLEX",
-          "url": "https://www.fao.org/faolex/en/",
-          "note": "Identify the exact species before checking local rules."
+          "region": "United States",
+          "agency": "Florida Fish and Wildlife Conservation Commission (FWC)",
+          "url": "https://myfwc.com/wildlifehabitats/profiles/freshwater/bluegill/",
+          "note": "In the US South, \"bream\" refers to freshwater sunfish (Lepomis) such as bluegill and redear sunfish; check state panfish bag limits."
+        },
+        {
+          "region": "Europe & Australia",
+          "agency": "FishBase",
+          "url": "https://www.fishbase.se/summary/Abramis-brama.html",
+          "note": "European freshwater bream (Abramis brama, Cyprinidae) and Australian estuarine bream (Acanthopagrus spp., Sparidae) are completely different families with separate local size and bag limits."
         }
       ],
-      "referenceRole": "Broad name; species identification required"
+      "referenceRole": "Broad name; species identification required",
+      "searchAnswer": {
+        "title": "What Is a Bream Fish? US, UK & Australian Species Guide",
+        "description": "Bream means three unrelated fish families: US freshwater sunfish (bluegill & redear), European freshwater bream (Abramis brama), and Australian saltwater bream (Acanthopagrus).",
+        "question": "What fish is called a bream in the US, Europe, and Australia?",
+        "answer": "\"Bream\" is a regional common name for three completely different fish families. In the southern United States, bream means freshwater sunfish (Centrarchidae) such as bluegill (Lepomis macrochirus) and redear sunfish (L. microlophus). In the UK and Europe, bream means the freshwater carp-family species Abramis brama. In Australia, bream means marine and estuarine seabreams (Sparidae), especially yellowfin bream (Acanthopagrus australis) and southern black bream (A. butcheri).",
+        "updated": "2026-12-06",
+        "facts": [
+          [
+            "US \"bream\" (bluegill & redear sunfish)",
+            "Freshwater sunfish (Centrarchidae): bluegill have a dark opercular ear flap and dorsal blotch (max 41 cm TL / 2.2 kg, FishBase); redear sunfish have a bright red edge on the gill cover (FWC)."
+          ],
+          [
+            "European freshwater bream (Abramis brama)",
+            "Freshwater cyprinid (Cyprinidae): 3 dorsal spines, 9–10 dorsal rays, long anal fin with 23–30 soft rays; max 82.0 cm TL / 6.0 kg / 23 years (FishBase)."
+          ],
+          [
+            "Australian yellowfin bream (Acanthopagrus australis)",
+            "Marine & brackish seabream (Sparidae) endemic to eastern Australia from Townsville (QLD) to Gippsland Lakes (VIC); max 66.0 cm SL / 4.5 kg / 14 years (FishBase)."
+          ],
+          [
+            "Australian black bream (Acanthopagrus butcheri)",
+            "Marine & brackish seabream endemic to southern Australia; 10–13 dorsal spines, 8–10 anal soft rays; max 60.0 cm TL / 4.0 kg / 29 years (FishBase)."
+          ]
+        ],
+        "factSources": [
+          "https://myfwc.com/wildlifehabitats/profiles/freshwater/redear-sunfish/",
+          "https://www.fishbase.se/summary/Abramis-brama.html",
+          "https://www.fishbase.se/summary/Acanthopagrus-australis.html",
+          "https://www.fishbase.se/summary/Acanthopagrus-butcheri.html"
+        ],
+        "tables": [
+          {
+            "question": "Bream across three continents: family, water type, and max size",
+            "columns": [
+              "Region & common name",
+              "Scientific name & family",
+              "Water type",
+              "Key ID mark & max size (FishBase / FWC)"
+            ],
+            "rows": [
+              [
+                "US South — Bluegill (\"bream\")",
+                "Lepomis macrochirus (Centrarchidae)",
+                "Freshwater",
+                "Dark ear flap + black blotch at rear dorsal base; max 41 cm TL, 2.2 kg"
+              ],
+              [
+                "US South — Redear sunfish (\"shellcracker bream\")",
+                "Lepomis microlophus (Centrarchidae)",
+                "Freshwater",
+                "Bright red mark on rear edge of gill cover; FL state record 4.86 lb (FWC)"
+              ],
+              [
+                "UK & Europe — Freshwater bream",
+                "Abramis brama (Cyprinidae)",
+                "Freshwater",
+                "Deep bronze-silver body, long anal fin (23–30 rays); max 82 cm TL, 6.0 kg"
+              ],
+              [
+                "Eastern Australia — Yellowfin bream",
+                "Acanthopagrus australis (Sparidae)",
+                "Marine & brackish",
+                "Endemic QLD to VIC estuaries; max 66 cm SL, 4.5 kg, 14 years"
+              ],
+              [
+                "Southern Australia — Black bream",
+                "Acanthopagrus butcheri (Sparidae)",
+                "Marine & brackish",
+                "Endemic southern Australia; dusky/green-black fins; max 60 cm TL, 4.0 kg, 29 years"
+              ]
+            ],
+            "source": "https://www.fishbase.se/summary/Abramis-brama.html"
+          }
+        ],
+        "sections": [
+          {
+            "question": "How to check the right regulations for \"bream\"",
+            "answer": "Because \"bream\" covers freshwater panfish in the US, coarse fish in Europe, and saltwater estuarine porgies in Australia, never rely on a generic \"bream\" rule. Look up your exact target species—such as bluegill or redear sunfish in US state freshwater guides, freshwater bream under UK Environment Agency close-season rules, or yellowfin and black bream under Queensland, NSW, Victoria, South Australia, Tasmania, or Western Australia marine limits.",
+            "source": "https://www.fishbase.se/summary/Abramis-brama.html"
+          }
+        ],
+        "faq": [
+          [
+            "Are bluegill and bream the same fish?",
+            "In the southern United States, anglers use \"bream\" (often pronounced \"brim\") as an umbrella term for freshwater sunfish including bluegill (Lepomis macrochirus) and redear sunfish (Lepomis microlophus). Technically, bluegill is one specific species within that group."
+          ],
+          [
+            "How do you tell a bluegill from a redear sunfish (shellcracker)?",
+            "Look at the rear edge of the gill cover (operculum). Bluegill have a solid dark blue or black ear flap and a dark blotch at the rear base of the dorsal fin, while redear sunfish have a bright red mark along the back edge of the gill cover (FWC)."
+          ],
+          [
+            "Is European bream the same species as American bream?",
+            "No. European freshwater bream (Abramis brama) belongs to the carp and minnow family (Cyprinidae) and reaches up to 82 cm and 6 kg, whereas US \"bream\" are North American sunfish in the family Centrarchidae (FishBase)."
+          ],
+          [
+            "Are Australian bream saltwater or freshwater fish?",
+            "Australian yellowfin bream (Acanthopagrus australis) and southern black bream (Acanthopagrus butcheri) are marine and brackish seabreams (family Sparidae) that live in estuaries, coastal rivers, and creeks (FishBase)."
+          ],
+          [
+            "How big do freshwater bream grow in Europe?",
+            "FishBase lists a maximum total length of 82.0 cm, a maximum published weight of 6.0 kg, and a maximum reported age of 23 years for Abramis brama (common length 25 cm)."
+          ],
+          [
+            "How old can Australian black bream live?",
+            "Southern black bream (Acanthopagrus butcheri) are slow-growing and long-lived, reaching a maximum reported age of 29 years and maximum length of 60 cm TL (FishBase)."
+          ]
+        ],
+        "sources": [
+          [
+            "Florida FWC — Bluegill Profile",
+            "https://myfwc.com/wildlifehabitats/profiles/freshwater/bluegill/"
+          ],
+          [
+            "Florida FWC — Redear Sunfish Profile",
+            "https://myfwc.com/wildlifehabitats/profiles/freshwater/redear-sunfish/"
+          ],
+          [
+            "FishBase — Lepomis macrochirus (Bluegill)",
+            "https://www.fishbase.se/summary/Lepomis-macrochirus.html"
+          ],
+          [
+            "FishBase — Abramis brama (Freshwater Bream)",
+            "https://www.fishbase.se/summary/Abramis-brama.html"
+          ],
+          [
+            "FishBase — Acanthopagrus australis (Yellowfin Bream)",
+            "https://www.fishbase.se/summary/Acanthopagrus-australis.html"
+          ],
+          [
+            "FishBase — Acanthopagrus butcheri (Southern Black Bream)",
+            "https://www.fishbase.se/summary/Acanthopagrus-butcheri.html"
+          ]
+        ]
+      }
     },
     {
       "id": "brill",
@@ -62922,7 +63528,9 @@
         }
       ],
       "sourceUrls": [
-        "https://www.fishbase.se/summary/2712"
+        "https://dnr.maryland.gov/fisheries/pages/fish-facts.aspx?fishname=Chain%20Pickerel",
+        "https://dwr.virginia.gov/wildlife/information/chain-pickerel/",
+        "https://www.fishbase.se/summary/Esox-niger.html"
       ],
       "seasons": [],
       "seasonStatus": "unverified",
@@ -62930,19 +63538,155 @@
       "methodStatus": "unverified",
       "regulationNotes": [
         {
-          "region": "Canada",
-          "agency": "Fisheries and Oceans Canada",
-          "url": "https://www.dfo-mpo.gc.ca/fisheries-peches/recreational-recreative/index-eng.html",
-          "note": "Check the rules for the exact water, date, licence and fish identification. This link does not establish an open season."
-        },
-        {
-          "region": "United States marine waters",
-          "agency": "NOAA Fisheries",
-          "url": "https://www.fisheries.noaa.gov/topic/resources-fishing",
-          "note": "Check the rules for the exact water, date, licence and fish identification. This link does not establish an open season."
+          "region": "Maryland & Virginia",
+          "agency": "Maryland DNR / Virginia DWR",
+          "url": "https://dnr.maryland.gov/fisheries/pages/fish-facts.aspx?fishname=Chain%20Pickerel",
+          "note": "Distinguish chain pickerel from northern pike and muskellunge where ranges overlap; verify state size and creel limits."
         }
       ],
-      "referenceRole": "game fish"
+      "referenceRole": "game fish",
+      "searchAnswer": {
+        "title": "Chain Pickerel ID: How to Tell From Northern Pike",
+        "description": "How to identify chain pickerel (Esox niger) using the dark bar under the eye, chain-like green pattern, and fully scaled cheek and gill cover vs northern pike.",
+        "question": "How do you tell a chain pickerel from a northern pike or muskellunge?",
+        "answer": "Check three features on the head and sides (Maryland DNR; Virginia DWR). Chain pickerel (Esox niger) have a prominent dark vertical bar (\"teardrop\") below each eye, a chain-like network of dark markings over a lighter green body, and scales covering both the entire cheek and entire gill cover (operculum). Northern pike lack the subocular bar and have scales only on the upper half of the gill cover.",
+        "updated": "2026-12-06",
+        "facts": [
+          [
+            "Scientific name & family",
+            "Esox niger, pike family (Esocidae); native across eastern North America including Chesapeake and Albemarle watersheds (VA DWR)."
+          ],
+          [
+            "Head & eye mark",
+            "Conspicuous dark vertical bar (slash) beneath each yellow-pupiled eye; long, duck-like snout with sharp teeth (MD DNR; VA DWR)."
+          ],
+          [
+            "Cheek & gill-cover scales",
+            "Fully scaled on both the entire cheek and the entire gill cover (operculum), separating pickerel from northern pike and muskellunge (MD DNR; VA DWR)."
+          ],
+          [
+            "Body pattern & fin placement",
+            "Prominent dark chain-like markings on lighter green sides; single large dorsal fin set far back near the deeply forked tail (MD DNR; VA DWR)."
+          ],
+          [
+            "Size & lifespan",
+            "FishBase max length 99.0 cm TL (39 in), max published weight 4.3 kg (9.5 lb), common 41.9 cm; Virginia DWR notes fish exceed 20 in and live about 10 years."
+          ]
+        ],
+        "factSources": [
+          "https://dwr.virginia.gov/wildlife/information/chain-pickerel/",
+          "https://dnr.maryland.gov/fisheries/pages/fish-facts.aspx?fishname=Chain%20Pickerel",
+          "https://dnr.maryland.gov/fisheries/pages/fish-facts.aspx?fishname=Chain%20Pickerel",
+          "https://dwr.virginia.gov/wildlife/information/chain-pickerel/",
+          "https://www.fishbase.se/summary/Esox-niger.html"
+        ],
+        "tables": [
+          {
+            "question": "Chain pickerel vs northern pike: field identification check",
+            "columns": [
+              "Feature",
+              "Chain pickerel (Esox niger)",
+              "Northern pike (Esox lucius)"
+            ],
+            "rows": [
+              [
+                "Dark bar below eye",
+                "Conspicuous dark vertical bar below each eye",
+                "No dark vertical bar below the eye"
+              ],
+              [
+                "Cheek & gill-cover scales",
+                "Fully scaled on both cheek and entire gill cover",
+                "Full cheek scales; only upper half of gill cover scaled"
+              ],
+              [
+                "Side pattern",
+                "Dark chain-like network on lighter green sides",
+                "Light bean-shaped spots on a dark green background"
+              ],
+              [
+                "Max size (FishBase)",
+                "99.0 cm TL, 4.3 kg (common ~42 cm)",
+                "Larger maximum length and weight across northern range"
+              ]
+            ],
+            "source": "https://dnr.maryland.gov/fisheries/pages/fish-facts.aspx?fishname=Chain%20Pickerel"
+          },
+          {
+            "question": "Chain pickerel quick facts & anatomy (FishBase, MD DNR, VA DWR)",
+            "columns": [
+              "Trait",
+              "Verified value"
+            ],
+            "rows": [
+              [
+                "Dorsal & anal soft rays",
+                "0 spines; 17–21 dorsal soft rays; 11–13 anal soft rays (FishBase)"
+              ],
+              [
+                "Typical adult size",
+                "Common length 41.9 cm (16.5 in); exceeds 20 in in Virginia waters"
+              ],
+              [
+                "Lifespan",
+                "About 9–10 years (FishBase 9 yrs; VA DWR ~10 yrs)"
+              ],
+              [
+                "Preferred habitat",
+                "Undercut banks, downed logs, and aquatic cover adjacent to open water (VA DWR)"
+              ]
+            ],
+            "source": "https://www.fishbase.se/summary/Esox-niger.html"
+          }
+        ],
+        "sections": [
+          {
+            "question": "Where chain pickerel ambush prey",
+            "answer": "Virginia DWR notes that chain pickerel conceal themselves in undercut banks, submerged weed edges, and downed logs bordering open water. They use their rear-set dorsal fin and deeply forked tail for rapid bursts of speed. Because their jaws hold rows of sharp teeth, use pliers or a jaw spreader when unhooking fish.",
+            "source": "https://dwr.virginia.gov/wildlife/information/chain-pickerel/"
+          }
+        ],
+        "faq": [
+          [
+            "How do you identify a chain pickerel quickly?",
+            "Look for the dark vertical bar straight below the eye, the dark chain-link pattern on green sides, and scales covering both the entire cheek and entire gill cover (Maryland DNR; Virginia DWR)."
+          ],
+          [
+            "Do chain pickerel have scales on their gill covers?",
+            "Yes. Chain pickerel are fully scaled on both the cheek and the entire gill cover (operculum), whereas northern pike have scales only on the upper half of the gill cover (Maryland DNR)."
+          ],
+          [
+            "How big do chain pickerel get?",
+            "FishBase records a maximum length of 99.0 cm (39 inches) and 4.3 kg (9.5 lb), with a common length around 41.9 cm (16.5 inches). Virginia DWR notes adult chain pickerel commonly exceed 20 inches."
+          ],
+          [
+            "How long do chain pickerel live?",
+            "Virginia DWR reports a lifespan of about 10 years, and FishBase records a maximum reported age of 9 years."
+          ],
+          [
+            "What other names are used for chain pickerel?",
+            "Maryland DNR lists \"chainsides\", \"jackpike\", and \"pike\" as regional names; in Quebec French it is called brochet maillé (FishBase)."
+          ],
+          [
+            "Do chain pickerel have sharp teeth?",
+            "Yes. Like northern pike and muskellunge in family Esocidae, chain pickerel have a long duck-like snout lined with sharp teeth (Maryland DNR)."
+          ]
+        ],
+        "sources": [
+          [
+            "Maryland DNR — Chain Pickerel Fish Facts",
+            "https://dnr.maryland.gov/fisheries/pages/fish-facts.aspx?fishname=Chain%20Pickerel"
+          ],
+          [
+            "Virginia DWR — Chain Pickerel Wildlife Information",
+            "https://dwr.virginia.gov/wildlife/information/chain-pickerel/"
+          ],
+          [
+            "FishBase — Esox niger (Chain Pickerel)",
+            "https://www.fishbase.se/summary/Esox-niger.html"
+          ]
+        ]
+      }
     },
     {
       "id": "chameleon-rockfish",
@@ -249409,12 +250153,21 @@
       "scientificName": null,
       "taxonType": "group",
       "regions": [
-        "Kiribati"
+        "Australia",
+        "Brazil",
+        "Mexico",
+        "United States"
       ],
       "localNames": [],
-      "waterTypes": [],
+      "waterTypes": [
+        "Saltwater"
+      ],
       "sourceUrls": [
-        "https://www.sportquestholidays.com/destinations/christmas-island-fishing/"
+        "https://myfwc.com/fishing/saltwater/recreational/triggerfish/",
+        "https://www.fisheries.noaa.gov/species/gray-triggerfish",
+        "https://www.fishbase.se/summary/Balistes-capriscus.html",
+        "https://www.fishbase.se/summary/Balistes-vetula.html",
+        "https://myfwc.com/fishing/saltwater/recreational/gear-rules/"
       ],
       "seasons": [],
       "seasonStatus": "unverified",
@@ -249422,13 +250175,166 @@
       "methodStatus": "unverified",
       "regulationNotes": [
         {
-          "region": "Global",
-          "agency": "FAOLEX",
-          "url": "https://www.fao.org/faolex/en/",
-          "note": "Identify the exact species before checking local rules."
+          "region": "Florida Gulf & Atlantic",
+          "agency": "Florida Fish and Wildlife Conservation Commission (FWC)",
+          "url": "https://myfwc.com/fishing/saltwater/recreational/triggerfish/",
+          "note": "Gray triggerfish: Gulf 15 in FL, 1/person, open Mar 1–May 31 & Aug 1–Dec 31; Atlantic 12 in FL, 10/person (within 20-fish aggregate in federal waters), open year-round. Queen triggerfish are managed as marine life species and must be kept alive until landed."
+        },
+        {
+          "region": "United States Federal Waters",
+          "agency": "NOAA Fisheries",
+          "url": "https://www.fisheries.noaa.gov/species/gray-triggerfish",
+          "note": "Gulf stock is not overfished and not subject to overfishing; South Atlantic stock is unassessed with management measures in place."
         }
       ],
-      "referenceRole": "Broad name; species identification required"
+      "referenceRole": "Broad name; species identification required",
+      "searchAnswer": {
+        "title": "Triggerfish ID & Rules: Gray vs Queen Triggerfish",
+        "description": "How to tell gray triggerfish (Balistes capriscus) from queen triggerfish (Balistes vetula), plus verified Florida FWC and NOAA Gulf vs Atlantic size, bag, and season rules.",
+        "question": "How do you identify gray vs queen triggerfish and what are the US recreational rules?",
+        "answer": "Triggerfish (Balistidae) have tall, compressed bodies, plate-like scales, small mouths with strong teeth, and 3 dorsal spines where the first locks upright. Gray triggerfish (Balistes capriscus) are gray-olive with light blue spots and 26–29 dorsal soft rays; queen triggerfish (Balistes vetula) show two curved bright blue bands on the head and an orange-yellow lower head and belly. In Florida, Gulf gray triggerfish require 15 in FL (1/person; Mar 1–May 31 and Aug 1–Dec 31) while Atlantic fish require 12 in FL (10/person, year-round); queen triggerfish must be kept alive as a marine life species.",
+        "updated": "2026-12-06",
+        "facts": [
+          [
+            "Gray triggerfish (Balistes capriscus)",
+            "3 dorsal spines, 26–29 dorsal soft rays, 23–26 anal soft rays; max 66.0 cm TL / 6.2 kg; max age 15 years; common 44 cm TL (FishBase)."
+          ],
+          [
+            "Queen triggerfish (Balistes vetula)",
+            "3 dorsal spines, 29–32 dorsal soft rays, 27–29 anal soft rays; two broad curved bright blue bands from snout past head, orange-yellow lower head/abdomen; max 60.0 cm TL / 5.4 kg (FishBase)."
+          ],
+          [
+            "Florida Gulf gray triggerfish rules",
+            "15 in fork length minimum, 1 per person daily bag limit, open March 1–May 31 and August 1–December 31 (potential federal quota closures) (FWC)."
+          ],
+          [
+            "Florida Atlantic gray triggerfish rules",
+            "12 in fork length minimum, 10 per person daily bag limit (within 20-fish other snapper-grouper aggregate in federal waters), open year-round (FWC)."
+          ],
+          [
+            "Queen triggerfish & reef gear",
+            "In Florida, queen triggerfish are managed as marine life species and must be kept alive until landed; reef fish gear rules and the State Reef Fish Angler designation apply (FWC)."
+          ]
+        ],
+        "factSources": [
+          "https://www.fishbase.se/summary/Balistes-capriscus.html",
+          "https://www.fishbase.se/summary/Balistes-vetula.html",
+          "https://myfwc.com/fishing/saltwater/recreational/triggerfish/",
+          "https://myfwc.com/fishing/saltwater/recreational/triggerfish/",
+          "https://myfwc.com/fishing/saltwater/recreational/gear-rules/"
+        ],
+        "tables": [
+          {
+            "question": "Gray triggerfish vs queen triggerfish: identification (FishBase & FWC)",
+            "columns": [
+              "Species",
+              "Color & pattern",
+              "Dorsal & anal soft rays",
+              "Max size & age (FishBase)"
+            ],
+            "rows": [
+              [
+                "Gray triggerfish (Balistes capriscus)",
+                "Gray to olive with 3 faint dark bars, pale chin band, small light blue spots",
+                "3 dorsal spines; 26–29 dorsal / 23–26 anal rays",
+                "66.0 cm TL, 6.2 kg, 15 years"
+              ],
+              [
+                "Queen triggerfish (Balistes vetula)",
+                "Greenish/bluish gray back, orange-yellow lower head & belly, two curved bright blue bands on face",
+                "3 dorsal spines; 29–32 dorsal / 27–29 anal rays",
+                "60.0 cm TL, 5.4 kg, 23 years"
+              ]
+            ],
+            "source": "https://www.fishbase.se/summary/Balistes-capriscus.html"
+          },
+          {
+            "question": "Florida & federal gray triggerfish regulations (FWC)",
+            "columns": [
+              "Zone",
+              "Minimum size",
+              "Daily bag limit",
+              "Season & special rules"
+            ],
+            "rows": [
+              [
+                "Gulf state & federal waters",
+                "15 in fork length",
+                "1 per person (in 20-fish federal aggregate)",
+                "Open Mar 1–May 31 & Aug 1–Dec 31; check federal quota closures"
+              ],
+              [
+                "Atlantic state & federal waters",
+                "12 in fork length",
+                "10 per person (in 20-fish federal aggregate)",
+                "Open year-round; Biscayne National Park has special rules"
+              ],
+              [
+                "Queen triggerfish (Florida)",
+                "Marine life species rules",
+                "Marine life limits apply",
+                "Must be kept alive until landed (FWC)"
+              ]
+            ],
+            "source": "https://myfwc.com/fishing/saltwater/recreational/triggerfish/"
+          }
+        ],
+        "sections": [
+          {
+            "question": "Reef fish gear and State Reef Fish Angler requirement",
+            "answer": "Gray triggerfish live on hard-bottom reefs, ledges, and wrecks alongside snappers and groupers. In Florida, anglers targeting or harvesting reef fish from a private vessel must hold the free annual State Reef Fish Angler designation and carry required reef fish gear: non-stainless steel circle hooks (when using natural bait), a dehooking device, and a rigged descending device or venting tool.",
+            "source": "https://myfwc.com/fishing/saltwater/recreational/gear-rules/"
+          }
+        ],
+        "faq": [
+          [
+            "What is the size and bag limit for gray triggerfish in Florida?",
+            "In Gulf state and federal waters, the minimum is 15 inches fork length with a 1-fish daily bag limit (open March 1–May 31 and August 1–December 31). In Atlantic waters, the minimum is 12 inches fork length with a 10-fish daily bag limit year-round (FWC)."
+          ],
+          [
+            "Can you harvest queen triggerfish for food in Florida?",
+            "Florida FWC manages queen triggerfish as a marine life species, meaning they must be kept alive until landed rather than harvested as dead reef fish."
+          ],
+          [
+            "How do you tell a gray triggerfish from a queen triggerfish?",
+            "Queen triggerfish have two bold, curved bright blue bands running across the face and an orange-yellow lower head and abdomen, plus 29–32 dorsal soft rays. Gray triggerfish are gray-olive with subtle dark bars, small blue spots, and 26–29 dorsal soft rays (FishBase)."
+          ],
+          [
+            "Why is it called a triggerfish?",
+            "Triggerfish have three dorsal spines in the first dorsal fin; the large first spine locks upright and releases when the smaller second spine behind it is depressed."
+          ],
+          [
+            "Are gray triggerfish overfished in the United States?",
+            "NOAA Fisheries reports that the Gulf stock of gray triggerfish is not overfished and not subject to overfishing, while the South Atlantic stock has not been formally assessed and is managed under federal reef fish measures."
+          ],
+          [
+            "Do you need a State Reef Fish Angler designation for triggerfish in Florida?",
+            "Yes, when fishing for or harvesting gray triggerfish from a private vessel in Florida Atlantic or Gulf waters; the designation is free and renewed annually through FWC."
+          ]
+        ],
+        "sources": [
+          [
+            "Florida FWC — Gray Triggerfish Regulations",
+            "https://myfwc.com/fishing/saltwater/recreational/triggerfish/"
+          ],
+          [
+            "NOAA Fisheries — Gray Triggerfish",
+            "https://www.fisheries.noaa.gov/species/gray-triggerfish"
+          ],
+          [
+            "FishBase — Balistes capriscus (Gray Triggerfish)",
+            "https://www.fishbase.se/summary/Balistes-capriscus.html"
+          ],
+          [
+            "FishBase — Balistes vetula (Queen Triggerfish)",
+            "https://www.fishbase.se/summary/Balistes-vetula.html"
+          ],
+          [
+            "Florida FWC — Reef Fish Gear Rules",
+            "https://myfwc.com/fishing/saltwater/recreational/gear-rules/"
+          ]
+        ]
+      }
     },
     {
       "id": "trout",

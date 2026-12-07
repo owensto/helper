@@ -123,6 +123,20 @@ MAX_1206_C7 = {
 }
 ANSWER_PAGES += [path for paths in MAX_1206_C7.values() for path in paths]
 
+# MAX 2026-12-06 cycle 8 (Neon lead): 4 major international/CA/AU licences, 6 head-term species, 6 US state fishing hubs, 4 core environments.
+MAX_1206_C8 = {
+    'Fishing licences': ['/fishing-licenses/' + j + '/' for j in ('ca-nova-scotia', 'ca-northwest-territories', 'au-northern-territory', 'se-sweden')],
+    'Fish and local names': ['/species/' + f + '/' for f in ('amberjack', 'triggerfish', 'bream', 'chain-pickerel', 'atlantic-croaker', 'black-rockfish')],
+    'Waters and trip guides': [
+        '/north-america/united-states/new-york/', '/north-america/united-states/colorado/',
+        '/north-america/united-states/wisconsin/', '/north-america/united-states/oregon/',
+        '/north-america/united-states/maine/', '/north-america/united-states/ohio/',
+        '/environments/reef-bottom/', '/environments/alpine-lakes/',
+        '/environments/spring-fed/', '/environments/rocky-shores-kelp/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1206_C8.values() for path in paths]
+
 
 def feeds(dist, pages, root, origin):
     if not origin:
@@ -162,6 +176,8 @@ def feeds(dist, pages, root, origin):
     for topic, paths in MAX_1206_C6B.items():
         topics[topic] += paths
     for topic, paths in MAX_1206_C7.items():
+        topics[topic] += paths
+    for topic, paths in MAX_1206_C8.items():
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
     topics['Tide charts'] = ['/tides/'] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)

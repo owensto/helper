@@ -1821,25 +1821,47 @@
         "url": "https://www.gov.nt.ca/ecc/en/services/get-fishing-licence"
       },
       "buyUrl": "https://services.nwt-tno.ca/",
-      "summary": "Visitors generally need an NWT sport fishing licence. Great Bear Lake and the Inuvialuit Settlement Region require additional authorization.",
+      "summary": "Anglers in the Northwest Territories need an NWT Sport Fishing Licence unless they are a Canadian resident under age 16 or age 65 and older (F4/F5 free with a valid NWT or Canadian address). With 5% GST included, seasonal licences (valid through March 31) cost $12.93 CAD for NWT residents (F1), $25.86 for Resident Canadians (F2), and $51.73 for Non-Residents 16+ (F3); 3-day passes cost $19.39 (Canadian) or $38.80 (Non-Resident), and 1-day passes cost $12.93. Barbless hooks are mandatory across the NWT, and Great Bear Lake requires an extra $12.93 M1 authorization for all ages.",
       "whoNeedsOne": [
-        "Visiting anglers who do not meet an age or other exemption."
+        "NWT residents (valid NWT address for at least 3 months prior to licence date) ages 16–64.",
+        "Resident Canadians (Canadian citizens or permanent residents with a valid Canadian address) ages 16–64.",
+        "Non-residents (non-Canadians) age 16 and older; non-residents age 16 or younger fishing without a licence must be accompanied by a valid licence holder.",
+        "Every angler of any age or residency fishing Great Bear Lake Special Management Area needs an M1 authorization ($12.93), and every angler in the Inuvialuit Settlement Region needs an I1 authorization (free)."
       ],
       "exemptions": [
-        "Canadian residents under 16 or aged 65 and older qualify for the stated age exemptions.",
-        "Foreign children under 16 can fish with a valid licence holder; confirm special-area conditions."
+        "Canadian residents with a valid NWT or Canadian address who are age 16 or younger (Class F5) or age 65 and older (Class F4) qualify for free sport fishing (special management areas and National Parks still require separate authorizations).",
+        "Beneficiaries (Class F8) receive a free licence via regional offices with documentation.",
+        "Non-residents age 16 or younger may fish when accompanied by a person holding a valid NWT Sport Fishing Licence (check special-area rules)."
       ],
       "options": [
         {
-          "name": "Canadian visitor season",
+          "name": "NWT Resident season (Class F1)",
+          "who": "resident",
+          "duration": "Season through March 31",
+          "price": 12.93,
+          "currency": "CAD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident Canadian season (Class F2)",
           "who": "non-resident",
-          "duration": "Until March 31",
+          "duration": "Season through March 31",
           "price": 25.86,
           "currency": "CAD",
           "water": "freshwater"
         },
         {
-          "name": "Canadian visitor 3-day",
+          "name": "Non-resident season, age 16+ (Class F3)",
+          "who": "non-resident",
+          "duration": "Season through March 31",
+          "price": 51.73,
+          "currency": "CAD",
+          "water": "freshwater",
+          "compare": "annual",
+          "tripDays": 365
+        },
+        {
+          "name": "3-day Resident Canadian (Class F6)",
           "who": "non-resident",
           "duration": "3 days",
           "price": 19.39,
@@ -1847,15 +1869,7 @@
           "water": "freshwater"
         },
         {
-          "name": "Foreign visitor season",
-          "who": "non-resident",
-          "duration": "Until March 31",
-          "price": 51.73,
-          "currency": "CAD",
-          "water": "freshwater"
-        },
-        {
-          "name": "Foreign visitor 3-day",
+          "name": "3-day Non-resident (Class F7)",
           "who": "non-resident",
           "duration": "3 days",
           "price": 38.8,
@@ -1863,36 +1877,41 @@
           "water": "freshwater"
         },
         {
-          "name": "Visitor 1-day",
+          "name": "1-day Resident Canadian (Class F9)",
           "who": "non-resident",
           "duration": "1 day",
           "price": 12.93,
           "currency": "CAD",
           "water": "freshwater"
+        },
+        {
+          "name": "1-day Non-resident (Class F10)",
+          "who": "non-resident",
+          "duration": "1 day",
+          "price": 12.93,
+          "currency": "CAD",
+          "water": "freshwater",
+          "compare": "short",
+          "tripDays": 1,
+          "extraDay": 12.93
         }
       ],
       "extras": [
         {
-          "name": "Great Bear Lake authorization",
-          "when": "Required in addition to the standard licence, regardless of age or residency.",
+          "name": "Great Bear Lake Special Management Area (Class M1)",
+          "when": "Required for any person (all ages and residencies) in addition to a standard licence.",
           "price": 12.93,
           "currency": "CAD"
         },
         {
-          "name": "Inuvialuit Settlement Region authorization",
-          "when": "Required in addition to the standard licence, regardless of age or residency.",
+          "name": "Inuvialuit Settlement Region (Class I1)",
+          "when": "Required for any person (all ages and residencies) in addition to a standard licence.",
           "price": 0,
           "currency": "CAD"
         },
         {
-          "name": "National park permit",
-          "when": "An NWT licence is not valid in a national park.",
-          "price": null,
-          "currency": "CAD"
-        },
-        {
-          "name": "Edéhzhíe National Wildlife Area permit",
-          "when": "Required in addition to an NWT sport fishing licence inside the wildlife area.",
+          "name": "Edéhzhíe National Wildlife Area Permit",
+          "when": "Required in addition to an NWT licence; request from CWSPermitNorth@ec.gc.ca.",
           "price": null,
           "currency": "CAD"
         }
@@ -1900,20 +1919,245 @@
       "saltwater": null,
       "guidedTrips": null,
       "keyRules": [
-        "Carry the licence.",
-        "Use barbless hooks.",
-        "Stay within daily and possession limits."
+        "Barbless hooks are mandatory for all sport fishing in the Northwest Territories.",
+        "Carry your sport fishing licence with you at all times while fishing.",
+        "All annual NWT sport fishing licences expire on March 31 each year.",
+        "NWT sport fishing licences are not valid inside National Parks, National Park Reserves, or National Historic Sites (separate Parks Canada permits apply).",
+        "Great Bear Lake (M1, $12.93) and Inuvialuit Settlement Region (I1, free) authorizations are required for every angler regardless of age or residency."
       ],
-      "howToBuy": "Buy through NWT eServices or a participating licence outlet.",
+      "howToBuy": "Buy online through the NWT eServices portal (services.nwt-tno.ca) or in person at authorized NWT private licence vendors. Beneficiary licences (Class F8) are issued through regional ECC offices.",
       "sources": [
         {
-          "title": "Northwest Territories fishing licences",
+          "title": "GNWT Environment and Climate Change — Get a Fishing Licence & 2026 Fees",
           "url": "https://www.gov.nt.ca/ecc/en/services/get-fishing-licence"
+        },
+        {
+          "title": "NWT eServices Online Licensing Portal",
+          "url": "https://services.nwt-tno.ca/"
         }
       ],
-      "checked": "2026-11-28",
+      "checked": "2026-12-06",
       "checkOfficial": "Listed fees include GST. Confirm the youth boundary with the department: its page uses inconsistent wording around age 16. Saltwater coverage and guide-client exemptions were not confirmed.",
-      "contentModified": "2026-11-19"
+      "contentModified": "2026-12-06",
+      "title": "Northwest Territories Fishing License: 2026 NWT Fees",
+      "description": "2026 NWT sport fishing licence fees (incl. 5% GST): NWT resident $12.93, Canadian $25.86, non-resident $51.73, 1-day $12.93, Great Bear Lake M1 $12.93. Barbless hooks mandatory.",
+      "feeTables": [
+        {
+          "title": "2026 Northwest Territories Sport Fishing Licence fees (with 5% GST)",
+          "intro": "Official Government of the Northwest Territories (Department of Environment and Climate Change) fee table. All seasonal licences expire on March 31.",
+          "columns": [
+            "Class & type",
+            "Base fee (CAD)",
+            "5% GST",
+            "Total fee (CAD)",
+            "Validity"
+          ],
+          "rows": [
+            [
+              "F1 — NWT Resident (3+ months address)",
+              "$12.31",
+              "$0.62",
+              "$12.93",
+              "Season (through March 31)"
+            ],
+            [
+              "F2 — Resident Canadian",
+              "$24.63",
+              "$1.23",
+              "$25.86",
+              "Season (through March 31)"
+            ],
+            [
+              "F3 — Non-Resident (age 16+)",
+              "$49.27",
+              "$2.46",
+              "$51.73",
+              "Season (through March 31)"
+            ],
+            [
+              "F4 — Canadian Senior (age 65+)",
+              "Free",
+              "$0.00",
+              "Free",
+              "Season (valid NWT/CA address)"
+            ],
+            [
+              "F5 — Canadian Youth (age 16 and under)",
+              "Free",
+              "$0.00",
+              "Free",
+              "Season (valid NWT/CA address)"
+            ],
+            [
+              "F6 — 3-Day Resident Canadian",
+              "$18.47",
+              "$0.92",
+              "$19.39",
+              "3 days"
+            ],
+            [
+              "F7 — 3-Day Non-Resident",
+              "$36.95",
+              "$1.85",
+              "$38.80",
+              "3 days"
+            ],
+            [
+              "F9 — 1-Day Resident Canadian",
+              "$12.31",
+              "$0.62",
+              "$12.93",
+              "1 day"
+            ],
+            [
+              "F10 — 1-Day Non-Resident",
+              "$12.31",
+              "$0.62",
+              "$12.93",
+              "1 day"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "GNWT ECC — Get a Fishing Licence",
+              "url": "https://www.gov.nt.ca/ecc/en/services/get-fishing-licence"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "NWT Special Management Area & federal permit add-ons",
+          "intro": "Required on top of a standard NWT Sport Fishing Licence (and required regardless of age or residency unless noted).",
+          "columns": [
+            "Area / Permit",
+            "Who needs it",
+            "Total fee (CAD)",
+            "Where to get it"
+          ],
+          "rows": [
+            [
+              "M1 — Great Bear Lake Special Management Area",
+              "Every angler (all ages & residencies)",
+              "$12.93 ($12.31 + $0.62 GST)",
+              "NWT eServices / licence vendor"
+            ],
+            [
+              "I1 — Inuvialuit Settlement Region",
+              "Every angler (all ages & residencies)",
+              "Free",
+              "NWT eServices / licence vendor"
+            ],
+            [
+              "F8 — Beneficiary Licence",
+              "Eligible beneficiaries (with documentation)",
+              "Free",
+              "Regional ECC office (not online)"
+            ],
+            [
+              "Edéhzhíe National Wildlife Area Permit",
+              "All anglers inside boundary (+ NWT licence)",
+              "Confirm with CWS",
+              "Email CWSPermitNorth@ec.gc.ca"
+            ],
+            [
+              "National Parks / Park Reserves",
+              "All anglers inside federal park boundaries",
+              "Parks Canada fee",
+              "Parks Canada (NWT licence not valid)"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "GNWT ECC — Get a Fishing Licence (Special Management Areas)",
+              "url": "https://www.gov.nt.ca/ecc/en/services/get-fishing-licence"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which Northwest Territories fishing licence fits your trip?",
+        "intro": "Compare 1-day, 3-day, and full-season NWT rates plus mandatory Special Management Area validations before booking a fly-in trip to Great Slave Lake or Great Bear Lake.",
+        "rows": [
+          {
+            "trip": "1-day or 2-day non-Canadian visitor trip",
+            "permit": "1-Day Non-Resident F10 ($12.93/day; $25.86 for two days): beats the $38.80 3-day licence.",
+            "authority": "GNWT ECC",
+            "source": "https://www.gov.nt.ca/ecc/en/services/get-fishing-licence",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "3-day non-Canadian visitor trip",
+            "permit": "3-Day Non-Resident F7 ($38.80): exact break-even vs three F10 passes ($38.79) on one single permit.",
+            "authority": "GNWT ECC",
+            "source": "https://www.gov.nt.ca/ecc/en/services/get-fishing-licence",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "4+ days non-Canadian visitor trip (typical 5- to 7-day lodge week)",
+            "permit": "Season Non-Resident F3 ($51.73): matches four 1-day passes ($51.72) and covers the entire season through March 31.",
+            "authority": "GNWT ECC",
+            "source": "https://www.gov.nt.ca/ecc/en/services/get-fishing-licence",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Canadian visitor (from another province) fishing 3+ days",
+            "permit": "3-Day Canadian F6 ($19.39) beats two 1-day F9 passes ($25.86) by $6.47; for 4+ days, Season Canadian F2 ($25.86) costs only $6.47 more.",
+            "authority": "GNWT ECC",
+            "source": "https://www.gov.nt.ca/ecc/en/services/get-fishing-licence",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Great Bear Lake lodge or expedition trip",
+            "permit": "Add Class M1 Great Bear Lake Authorization ($12.93) on top of your F1/F2/F3/F6/F7 licence — required for every angler regardless of age.",
+            "authority": "GNWT ECC",
+            "source": "https://www.gov.nt.ca/ecc/en/services/get-fishing-licence",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Pinch all hook barbs flat — barbless hooks are mandatory for all sport fishing in the Northwest Territories.",
+          "If visiting from outside Canada for 4+ days, buy the .73 seasonal F3 licence instead of stacking 1-day or 3-day passes.",
+          "Add the mandatory Class M1 authorization (.93) for Great Bear Lake or free Class I1 for the Inuvialuit Settlement Region (required for all ages).",
+          "Carry your NWT Sport Fishing Licence at all times; all seasonal licences expire on March 31.",
+          "Confirm whether your trip enters a federal National Park or Edéhzhíe National Wildlife Area, which require separate permits.",
+          "Check daily catch and possession limits in the current GNWT Sport Fishing Guide before heading into remote waters."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Northwest Territories fishing licence for non-residents?",
+          "a": "With 5% GST included, a non-resident (non-Canadian) NWT Sport Fishing Licence costs $12.93 CAD for 1 day (F10), $38.80 for 3 days (F7), or $51.73 for the full season through March 31 (F3). Visiting Canadian residents from other provinces pay $12.93 (1-day), $19.39 (3-day), or $25.86 (season)."
+        },
+        {
+          "q": "Are barbless hooks mandatory in the Northwest Territories?",
+          "a": "Yes. GNWT Environment and Climate Change states that barbless hooks are mandatory for all sport fishing in the Northwest Territories."
+        },
+        {
+          "q": "Do you need a special permit to fish Great Bear Lake?",
+          "a": "Yes. Every angler fishing the Great Bear Lake Special Management Area needs both a standard NWT Sport Fishing Licence and a Class M1 authorization ($12.93 CAD including GST), regardless of age or residency."
+        },
+        {
+          "q": "Who fishes free in the Northwest Territories?",
+          "a": "Anglers with a valid NWT or Canadian address who are age 16 or younger (Class F5) or age 65 and older (Class F4) qualify for free sport fishing. Beneficiaries (Class F8) also receive a free licence via regional offices. Special management areas and National Parks still require separate authorizations."
+        },
+        {
+          "q": "Do visiting non-Canadian children under 16 need an NWT fishing licence?",
+          "a": "GNWT states that non-residents age 16 or younger must be accompanied by a person holding a valid NWT Sport Fishing Licence. Special Management Areas (such as Great Bear Lake M1 and Inuvialuit I1) still require authorization for all ages."
+        },
+        {
+          "q": "When do Northwest Territories fishing licences expire?",
+          "a": "All annual (seasonal) NWT sport fishing licences expire on March 31 each year."
+        },
+        {
+          "q": "How long do you have to live in the NWT to qualify as a resident angler?",
+          "a": "You must have a valid NWT address for at least 3 months prior to the licence date to qualify for the $12.93 Class F1 NWT Resident licence."
+        },
+        {
+          "q": "Does an NWT fishing licence cover National Parks like Nahanni or Wood Buffalo?",
+          "a": "No. NWT Sport Fishing Licences are not valid inside federal National Parks, National Park Reserves, or National Historic Sites, where separate Parks Canada fishing permits apply."
+        }
+      ]
     },
     {
       "id": "ca-nova-scotia",
@@ -1925,37 +2169,69 @@
         "url": "https://www.novascotia.ca/apply-general-fishing-licence-sportfishing"
       },
       "buyUrl": "https://sportfishing.novascotia.ca/",
-      "summary": "Anglers aged 16 and older need a general licence for freshwater species other than salmon. Atlantic salmon requires a separate licence.",
+      "summary": "Freshwater anglers age 16 and older need a Nova Scotia General Fishing Licence ($27.41 residents 18–64, $6.74 resident seniors 65+, $34.55 non-residents 18+, $13.04 1-day; no cost for ages 16–17 and qualifying anglers with a disability). Children 15 and under need no licence. Atlantic salmon in fresh water requires a separate Salmon Fishing Licence ($41.68 resident, $156.08 non-resident season, $63.15 non-resident 7-day, $29.79 1-day). No provincial licence is required in tidal or salt water.",
       "whoNeedsOne": [
-        "Resident and visiting freshwater anglers aged 16 and older."
+        "Residents and non-residents age 16 and older fishing Nova Scotia fresh waters for species other than Atlantic salmon need a General Fishing Licence.",
+        "Residents and non-residents age 16 and older angling for Atlantic salmon in fresh water need a separate Salmon Fishing Licence (not valid for other species)."
       ],
       "exemptions": [
-        "Children aged 15 and younger need no general licence.",
-        "Anglers aged 16 or 17 receive a free general licence.",
-        "The 2026 general-licence-free weekends were February 14–16 and June 6–7. Salmon licensing and all other fishing rules still applied."
+        "Children age 15 and younger do not need a General or Salmon Fishing Licence in Nova Scotia.",
+        "Residents and non-residents ages 16 and 17 qualify for a General or Salmon Fishing Licence at no cost (must still apply and hold the licence).",
+        "Residents and non-residents age 18 and older with a qualifying disability may obtain a General or Salmon Fishing Licence at no cost.",
+        "No provincial fishing licence is required to fish in tidal or salt water (federal and provincial rules still apply).",
+        "General-licence-free sportfishing weekends in 2026 were February 14–16 and June 6–7 (salmon licensing and all fishing rules still applied)."
       ],
       "options": [
+        {
+          "name": "Resident general season, age 18–64",
+          "who": "resident",
+          "duration": "April 1 to March 31",
+          "price": 27.41,
+          "currency": "CAD",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident senior general season, age 65+",
+          "who": "resident",
+          "duration": "April 1 to March 31",
+          "price": 6.74,
+          "currency": "CAD",
+          "water": "freshwater"
+        },
         {
           "name": "Visitor general season, age 18+",
           "who": "non-resident",
           "duration": "April 1 to March 31",
           "price": 34.55,
           "currency": "CAD",
-          "water": "freshwater"
+          "water": "freshwater",
+          "compare": "annual",
+          "tripDays": 365
         },
         {
           "name": "General 1-day, age 18+",
           "who": "any",
-          "duration": "1 day",
+          "duration": "1 selected day",
           "price": 13.04,
+          "currency": "CAD",
+          "water": "freshwater",
+          "compare": "short",
+          "tripDays": 1,
+          "extraDay": 13.04
+        },
+        {
+          "name": "General season or 1-day, age 16–17",
+          "who": "any",
+          "duration": "April 1 to March 31",
+          "price": 0,
           "currency": "CAD",
           "water": "freshwater"
         },
         {
-          "name": "General season, age 16–17",
-          "who": "any",
-          "duration": "April 1 to March 31",
-          "price": 0,
+          "name": "Resident Atlantic salmon season, age 18+",
+          "who": "resident",
+          "duration": "2026 salmon season, June 1–October 31",
+          "price": 41.68,
           "currency": "CAD",
           "water": "freshwater"
         },
@@ -1970,7 +2246,7 @@
         {
           "name": "Visitor Atlantic salmon 7-day, age 18+",
           "who": "non-resident",
-          "duration": "7 consecutive days within the open season",
+          "duration": "7 consecutive days in season",
           "price": 63.15,
           "currency": "CAD",
           "water": "freshwater"
@@ -1978,7 +2254,7 @@
         {
           "name": "Atlantic salmon 1-day, age 18+",
           "who": "any",
-          "duration": "1 day within the open season",
+          "duration": "1 selected day in season",
           "price": 29.79,
           "currency": "CAD",
           "water": "freshwater"
@@ -1995,11 +2271,13 @@
       "saltwater": "No general fishing licence is required in tidal or salt water. Federal and provincial rules still apply.",
       "guidedTrips": null,
       "keyRules": [
-        "Carry a paper or phone copy of the licence.",
-        "Submit the general licence report card within seven days after the season ends, even with no catch.",
-        "The general licence does not authorize fishing in national parks."
+        "Carry a printed paper copy or phone copy of your licence while fishing.",
+        "Submit your General or Salmon Fishing Licence Report Card within 7 days of the end of the fishing season, even if you caught no fish.",
+        "General and Salmon licences do not authorize fishing in national parks (such as Cape Breton Highlands or Kejimkujik), nature reserves, or private fishponds.",
+        "Residency requires living in Nova Scotia for at least 2 months immediately before applying, being born in Nova Scotia and owning real estate there, or qualifying as stationed diplomatic/RCMP/Canadian Armed Forces personnel.",
+        "Lost licences can be replaced for $5.70 at a local Department of Natural Resources and Renewables office."
       ],
-      "howToBuy": "Apply online through the official licence service or buy from a licence vendor.",
+      "howToBuy": "Apply online through sportfishing.novascotia.ca (credit card, Visa Debit, or Debit Mastercard; emailed immediately upon approval) or purchase from an authorized Nova Scotia licence vendor.",
       "sources": [
         {
           "title": "General fishing licence requirements and fees",
@@ -2022,9 +2300,224 @@
           "url": "https://novascotia.ca/just/regulations/regs/wifish.htm"
         }
       ],
-      "checked": "2026-11-27",
+      "checked": "2026-12-06",
       "checkOfficial": "Confirm the next salmon season and final payment total before purchase. The 2026 salmon dates have passed.",
-      "contentModified": "2026-11-19"
+      "contentModified": "2026-12-06",
+      "title": "Nova Scotia Fishing License: 2026 General & Salmon Fees",
+      "description": "2026 Nova Scotia fishing license fees: General $27.41 resident, $6.74 senior 65+, $34.55 non-resident, $13.04 1-day; Atlantic salmon separate; tidal waters free.",
+      "feeTables": [
+        {
+          "title": "2026 Nova Scotia General Fishing Licence fees (freshwater, non-salmon)",
+          "intro": "Official Government of Nova Scotia fee schedule for inland species other than Atlantic salmon (trout, smallmouth bass, chain pickerel, perch). Seasonal licences run April 1 through March 31.",
+          "columns": [
+            "Licence type",
+            "Eligibility",
+            "Fee (CAD)",
+            "Validity"
+          ],
+          "rows": [
+            [
+              "Resident General Seasonal",
+              "Nova Scotia residents age 18–64",
+              "$27.41",
+              "April 1 – March 31"
+            ],
+            [
+              "Resident Senior Seasonal",
+              "Nova Scotia residents age 65+",
+              "$6.74",
+              "April 1 – March 31"
+            ],
+            [
+              "Non-Resident General Seasonal",
+              "Visitors age 18+",
+              "$34.55",
+              "April 1 – March 31"
+            ],
+            [
+              "General 1-Day Licence",
+              "Residents & non-residents age 18+",
+              "$13.04",
+              "1 chosen calendar day"
+            ],
+            [
+              "Youth General (Seasonal or 1-Day)",
+              "Residents & non-residents age 16–17",
+              "No cost",
+              "April 1 – March 31 (or 1 day)"
+            ],
+            [
+              "Disability General Seasonal",
+              "Residents & non-residents age 18+ with disability",
+              "No cost",
+              "April 1 – March 31"
+            ],
+            [
+              "Children under 16",
+              "Residents & non-residents age 15 and under",
+              "No licence needed",
+              "Year-round open seasons"
+            ],
+            [
+              "Replacement Licence",
+              "Lost licence via DNRR office",
+              "$5.70",
+              "Remainder of season"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Government of Nova Scotia — Apply for a General Fishing Licence",
+              "url": "https://www.novascotia.ca/apply-general-fishing-licence-sportfishing"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "2026 Nova Scotia Atlantic Salmon Fishing Licence fees",
+          "intro": "Required separately to angle for Atlantic salmon in Nova Scotia fresh water; does not cover non-salmon species. The 2026 seasonal validity ran June 1 through October 31 (annual season dates are set by Fisheries and Oceans Canada).",
+          "columns": [
+            "Salmon licence type",
+            "Eligibility",
+            "Fee (CAD)",
+            "Validity"
+          ],
+          "rows": [
+            [
+              "Resident Salmon Seasonal",
+              "Nova Scotia residents age 18+",
+              "$41.68",
+              "Open salmon season (2026: Jun 1 – Oct 31)"
+            ],
+            [
+              "Non-Resident Salmon Seasonal",
+              "Visitors age 18+",
+              "$156.08",
+              "Open salmon season (2026: Jun 1 – Oct 31)"
+            ],
+            [
+              "Non-Resident Salmon 7-Day",
+              "Visitors age 18+",
+              "$63.15",
+              "7 consecutive days within open season"
+            ],
+            [
+              "Salmon 1-Day Licence",
+              "Residents & non-residents age 18+",
+              "$29.79",
+              "1 chosen day within open season"
+            ],
+            [
+              "Youth Salmon Seasonal",
+              "Residents & non-residents age 16–17",
+              "No cost",
+              "Open salmon season"
+            ],
+            [
+              "Disability Salmon Seasonal",
+              "Residents & non-residents age 18+ with disability",
+              "No cost",
+              "Open salmon season"
+            ],
+            [
+              "Replacement Licence",
+              "Lost licence via DNRR office",
+              "$5.70",
+              "Remainder of season"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Government of Nova Scotia — Apply for a Salmon Fishing Licence",
+              "url": "https://www.novascotia.ca/apply-salmon-fishing-licence-sportfishing"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which Nova Scotia fishing licence fits your trip?",
+        "intro": "Non-resident 1-day general licences cost $13.04 while a full-season non-resident general licence costs $34.55, making the seasonal licence cheaper starting on day three.",
+        "rows": [
+          {
+            "trip": "1-day or 2-day visitor freshwater trip (non-salmon)",
+            "permit": "General 1-Day Licence ($13.04 per day; $26.08 for two days): beats the $34.55 non-resident seasonal licence.",
+            "authority": "Government of Nova Scotia",
+            "source": "https://www.novascotia.ca/apply-general-fishing-licence-sportfishing",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "3+ days visitor freshwater trip (trout, bass, pickerel)",
+            "permit": "Non-Resident General Seasonal ($34.55 CAD): saves $4.57 compared with three 1-day licences ($39.12) and runs April 1 through March 31.",
+            "authority": "Government of Nova Scotia",
+            "source": "https://www.novascotia.ca/apply-general-fishing-licence-sportfishing",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Visitor Atlantic salmon trip (3–7 days)",
+            "permit": "Non-Resident Salmon 7-Day ($63.15 CAD): beats three 1-day salmon licences ($89.37) by $26.22; for 3+ separate weeks, the $156.08 seasonal pass is cheaper.",
+            "authority": "Government of Nova Scotia",
+            "source": "https://www.novascotia.ca/apply-salmon-fishing-licence-sportfishing",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Tidal or saltwater coastal fishing (striped bass, mackerel, pollock)",
+            "permit": "No provincial fishing licence required in Nova Scotia tidal or salt water; follow DFO and provincial bag, size, and season limits.",
+            "authority": "Government of Nova Scotia",
+            "source": "https://www.novascotia.ca/apply-general-fishing-licence-sportfishing",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Fishing inside Cape Breton Highlands or Kejimkujik National Park",
+            "permit": "Provincial licences are not valid inside national parks; buy a separate Parks Canada fishing permit.",
+            "authority": "Government of Nova Scotia",
+            "source": "https://www.novascotia.ca/apply-general-fishing-licence-sportfishing",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Confirm whether you are fishing fresh water (licence required age 16+) or tidal/salt water (no provincial licence needed).",
+          "For Atlantic salmon in fresh water, buy the separate Salmon Fishing Licence — a General licence does not cover salmon.",
+          "If fishing 3 or more freshwater days as a visitor, choose the .55 seasonal General licence over .04 daily passes.",
+          "Register youth ages 16–17 online for their no-cost General or Salmon licence before heading to the river.",
+          "Keep a printed copy or phone copy of your licence with you while fishing; national parks require a separate Parks Canada permit.",
+          "Submit your General or Salmon Fishing Licence Report Card within 7 days of the season end, even if you caught no fish."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Nova Scotia fishing license in 2026?",
+          "a": "A 2026 Nova Scotia General Fishing Licence costs $27.41 CAD for residents age 18–64, $6.74 for resident seniors 65+, $34.55 for non-residents 18+, and $13.04 for a 1-day licence. Ages 16–17 and qualifying anglers with a disability receive a licence at no cost, and children 15 and under need no licence."
+        },
+        {
+          "q": "Do you need a fishing licence for saltwater or tidal waters in Nova Scotia?",
+          "a": "No. Nova Scotia does not require a General or Salmon Fishing Licence in tidal or salt water. Federal (DFO) and provincial seasons, size limits, gear rules, and bag limits still apply."
+        },
+        {
+          "q": "Does a Nova Scotia General Fishing Licence cover Atlantic salmon?",
+          "a": "No. Angling for Atlantic salmon in Nova Scotia fresh waters requires a separate Salmon Fishing Licence ($41.68 resident, $156.08 non-resident season, $63.15 non-resident 7-day, or $29.79 1-day). Conversely, a Salmon Fishing Licence is not valid for non-salmon species."
+        },
+        {
+          "q": "What age do you need a fishing licence in Nova Scotia?",
+          "a": "Age 16. Children age 15 and younger do not need a fishing licence. Youth ages 16 and 17 must apply for a licence, but both General and Salmon licences are issued at no cost for ages 16–17."
+        },
+        {
+          "q": "When do Nova Scotia fishing licences expire?",
+          "a": "General seasonal licences run from April 1 through March 31 of the following year. Salmon seasonal licences run for the DFO-set open salmon season (June 1 through October 31 in 2026)."
+        },
+        {
+          "q": "Do you have to file a catch report card in Nova Scotia?",
+          "a": "Yes. Both General and Salmon Fishing Licence holders must submit their Licence Report Card within 7 days of the end of the fishing season, even if they caught no fish."
+        },
+        {
+          "q": "How long must you live in Nova Scotia to buy a resident fishing licence?",
+          "a": "At least 2 months immediately before applying. You also qualify as a resident if you were born in Nova Scotia and own real estate in the province, or if you are stationed in Nova Scotia as a foreign diplomat, RCMP member, or Canadian Armed Forces member."
+        },
+        {
+          "q": "Are Nova Scotia fishing licences valid in national parks?",
+          "a": "No. Provincial General and Salmon Fishing Licences do not cover national parks, nature reserves, privately owned fishponds, or rearing ponds."
+        }
+      ]
     },
     {
       "id": "ca-nunavut",
@@ -8215,13 +8708,14 @@
         "url": "https://www.lansstyrelsen.se/ostergotland/djur/fiske.html"
       },
       "buyUrl": null,
-      "summary": "Ordinary hand-held rod fishing is free along the coast and in the five specified large lakes. Most other waters require the fishing-right holder's permit; public access to the land does not provide that fishing permission.",
+      "summary": "Sweden has no national fishing licence. Under Swedish fisheries law, ordinary hand-held rod fishing (handredskap) is free without a permit along the entire Swedish coast and in Sweden’s five largest lakes—Vänern, Vättern, Mälaren, Hjälmaren, and Storsjön in Jämtland—with identical hand-tackle rights for foreign visitors and Swedish citizens. All other inland lakes, rivers, and streams require permission from the fishing-right holder, usually a local fishing card (fiskekort). Sweden’s Right of Public Access (Allemansrätten) does not include the right to fish.",
       "whoNeedsOne": [
-        "Anglers in other lakes, rivers and streams need the fishing-right holder's permission, usually a local fishing card."
+        "Anglers fishing any inland lake, river, or stream outside the five free great lakes need permission from the fishing-right holder—typically a water-specific local fishing card (fiskekort).",
+        "Non-hand-tackle recreational gear outside private fishing rights requires permanent residency in Sweden (per Havs- och vattenmyndigheten)."
       ],
       "exemptions": [
-        "Hand-held tackle needs no fishing card along the coast or in Vänern, Vättern, Mälaren, Hjälmaren and Storsjön in Jämtland.",
-        "Foreign visitors have the same hand-held tackle rights as Swedish citizens."
+        "Hand-held rod fishing (handredskap) is free with no fiskekort along the entire Swedish coast and in Vänern, Vättern, Mälaren, Hjälmaren, and Storsjön in Jämtland.",
+        "Foreign visitors have the exact same hand-held tackle fishing rights as Swedish citizens (Havs- och vattenmyndigheten)."
       ],
       "options": [],
       "extras": [
@@ -8235,11 +8729,12 @@
       "saltwater": "Ordinary hand-held rod fishing along the coast needs no fishing card. Species, gear, closed-area and reporting rules still apply.",
       "guidedTrips": null,
       "keyRules": [
-        "Check the area's rules in Svenska fiskeregler.",
-        "Do not use live fish as bait.",
-        "Do not fish in closed areas or during the applicable closed season."
+        "Free hand-held rod fishing on the coast and the five great lakes does not exempt anglers from minimum sizes, closed seasons, protected spawning zones (fredningsområden), or gear limits.",
+        "Check local species limits, closed areas, and gear rules on the official Swedish rules map (svenskafiskeregler.se) before fishing.",
+        "Sweden’s Right of Public Access (Allemansrätten) allows respectful shore access across nature, not permission to fish.",
+        "Do not use live fish as bait, and confirm whether trolling or multi-rod methods require a separate permit on each water."
       ],
-      "howToBuy": "Rod fishing is free on the coast and in Vanern, Vattern, Malaren, Hjalmaren and Storsjon. Elsewhere buy the fishing card (fiskekort) for that water from the fishing-right holder, or ask the holder for permission.",
+      "howToBuy": "No permit is needed for hand-held rod fishing on the coast or in Vänern, Vättern, Mälaren, Hjälmaren, or Storsjön. For all other inland waters, buy the local fiskekort from the fishing-right holder or local Fishery Conservation Area Association (Fiskevårdsområdesförening).",
       "sources": [
         {
           "title": "Fishing permissions and visitor rules",
@@ -8254,10 +8749,167 @@
           "url": "https://www.lansstyrelsen.se/gotland/djur/fiske.html"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-06",
       "checkOfficial": "Confirm local permit fees, sea catch-report duties, boat methods and guide arrangements.",
-      "contentModified": "2026-11-20",
-      "licenceNeeded": "local"
+      "contentModified": "2026-12-06",
+      "licenceNeeded": "local",
+      "title": "Sweden Fishing License: Free Waters vs Fiskekort Rules",
+      "description": "Sweden has no national fishing license: hand-held rod fishing is free along the coast and in 5 great lakes (Vänern, Vättern, Mälaren, Hjälmaren, Storsjön); inland waters need a fiskekort.",
+      "feeTables": [
+        {
+          "title": "Sweden fishing permit rules: free waters vs local fiskekort",
+          "intro": "Official permit framework from Sweden’s County Administrative Boards (Länsstyrelsen) and the Swedish Agency for Marine and Water Management (Havs- och vattenmyndigheten).",
+          "columns": [
+            "Water type",
+            "Fiskekort required?",
+            "Foreign visitor rights",
+            "Rules that still apply"
+          ],
+          "rows": [
+            [
+              "Entire Swedish coast (Baltic, Kattegat, Skagerrak)",
+              "No (free for hand-held rod)",
+              "Same hand-tackle rights as Swedish citizens",
+              "Minimum sizes, closed areas, gear & species rules"
+            ],
+            [
+              "Five great lakes: Vänern, Vättern, Mälaren, Hjälmaren, Storsjön (Jämtland)",
+              "No (free for hand-held rod)",
+              "Same hand-tackle rights as Swedish citizens",
+              "Lake-specific salmon/trout/char sizes, trolling & closed-zone rules"
+            ],
+            [
+              "All other inland lakes, rivers, and streams",
+              "Yes — local fiskekort or owner permission",
+              "Buy the water-specific fiskekort",
+              "Local association rules + national fisheries law"
+            ],
+            [
+              "Passive or non-hand-tackle gear (without private right)",
+              "Restricted",
+              "Requires permanent residency in Sweden",
+              "Strict national gear & marking rules (HaV)"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Länsstyrelsen Östergötland — Fiske (Where and how you may fish)",
+              "url": "https://www.lansstyrelsen.se/ostergotland/djur/fiske.html"
+            },
+            {
+              "title": "Havs- och vattenmyndigheten — Recreational Fishing Legislation",
+              "url": "https://www.havochvatten.se/vagledning-foreskrifter-och-lagar/lagstiftning-direktiv-och-forordningar/lagstiftning-som-ror-fritidsfisket.html"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "Where to verify official Swedish fishing rules by water",
+          "intro": "Even in Sweden’s free coastal and great-lake waters, anglers must check protected zones (fredningsområden), seasonal closures, and species limits before casting.",
+          "columns": [
+            "Topic",
+            "Official rule or resource"
+          ],
+          "rows": [
+            [
+              "Area closures, minimum sizes & gear map",
+              "Check svenskafiskeregler.se (linked by Havs- och vattenmyndigheten) to search regulations by map location."
+            ],
+            [
+              "Right of Public Access (Allemansrätten)",
+              "Grants responsible access to nature, NOT the right to fish; private inland waters still require a fiskekort."
+            ],
+            [
+              "Regional county notices",
+              "Each Swedish County Administrative Board (Länsstyrelsen) publishes regional conservation closures and local rules."
+            ],
+            [
+              "Live bait restriction",
+              "Do not use live fish as bait; follow all local catch-and-release and hook rules set by the water authority."
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Havs- och vattenmyndigheten — Recreational Fishing Legislation",
+              "url": "https://www.havochvatten.se/vagledning-foreskrifter-och-lagar/lagstiftning-direktiv-och-forordningar/lagstiftning-som-ror-fritidsfisket.html"
+            },
+            {
+              "title": "Länsstyrelsen Gotland — Fiske",
+              "url": "https://www.lansstyrelsen.se/gotland/djur/fiske.html"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Which fishing permission fits your Sweden trip?",
+        "intro": "Because Sweden divides waters between free public hand-tackle zones and private fishing-right waters, your permit depends entirely on which lake, river, or coastline you fish.",
+        "rows": [
+          {
+            "trip": "Coastal pike, sea trout, or archipelago casting",
+            "permit": "No fiskekort required for ordinary hand-held rod tackle; check seasonal closures and river-mouth protection zones on svenskafiskeregler.se.",
+            "authority": "Länsstyrelsen / HaV",
+            "source": "https://www.lansstyrelsen.se/ostergotland/djur/fiske.html",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Lake Vättern, Vänern, Mälaren, Hjälmaren, or Storsjön",
+            "permit": "No fiskekort required for hand-held rod fishing; confirm specific size limits, trolling rules, and protected zones for that lake.",
+            "authority": "Länsstyrelsen / HaV",
+            "source": "https://www.lansstyrelsen.se/ostergotland/djur/fiske.html",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Inland forest lakes, Lapland rivers, or trout/grayling streams",
+            "permit": "Buy a local fiskekort for that specific water or Fishery Conservation Area (FVO) before casting; Allemansrätten does not cover fishing.",
+            "authority": "Länsstyrelsen / HaV",
+            "source": "https://www.havochvatten.se/vagledning-foreskrifter-och-lagar/lagstiftning-direktiv-och-forordningar/lagstiftning-som-ror-fritidsfisket.html",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Verify whether your water is free for hand-held rod tackle (Swedish coast or Vänern, Vättern, Mälaren, Hjälmaren, Storsjön) or requires a local fiskekort.",
+          "Do not rely on Allemansrätten for fishing rights — buy a water-specific fiskekort for all other inland lakes, rivers, and streams.",
+          "Check minimum sizes, seasonal closures, and protected spawning zones (fredningsområden) on svenskafiskeregler.se.",
+          "Confirm whether trolling or multi-rod boat setups require extra local permission beyond hand-held rod tackle.",
+          "Never use live fish as bait in Swedish waters.",
+          "Keep your digital or paper fiskekort accessible on your phone when fishing private or FVO-managed inland waters."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do you need a fishing license in Sweden?",
+          "a": "Sweden has no national fishing license. Hand-held rod fishing is free along the entire Swedish coast and in the five great lakes (Vänern, Vättern, Mälaren, Hjälmaren, and Storsjön in Jämtland). All other inland lakes, rivers, and streams require a local fishing card (fiskekort) or permission from the fishing-right holder."
+        },
+        {
+          "q": "Can foreign tourists fish for free in Sweden?",
+          "a": "Yes, in the free-fishing waters. Havs- och vattenmyndigheten states that foreign citizens have the same rules as Swedish citizens for hand-held tackle fishing along the coast and in the five great lakes. Inland waters outside those areas still require a local fiskekort."
+        },
+        {
+          "q": "Which five Swedish lakes allow free rod fishing?",
+          "a": "Vänern, Vättern, Mälaren, Hjälmaren, and Storsjön (in Jämtland) allow free hand-held rod fishing without a fiskekort. Regional size limits, closed seasons, and protected areas still apply."
+        },
+        {
+          "q": "Does Sweden’s Right of Public Access (Allemansrätten) allow free fishing?",
+          "a": "No. Allemansrätten lets you walk and camp responsibly in nature, but it does not grant permission to fish in private inland lakes, rivers, or streams."
+        },
+        {
+          "q": "Where do you check Swedish fishing seasons, minimum sizes, and closed zones?",
+          "a": "Havs- och vattenmyndigheten points anglers to svenskafiskeregler.se, where you can search official regulations, protected areas (fredningsområden), and gear rules by map location."
+        },
+        {
+          "q": "Can foreign visitors use nets or non-hand-tackle recreational gear in Sweden?",
+          "a": "No, unless backed by a private fishing right. Havs- och vattenmyndigheten states that recreational fishing beyond hand-held tackle without private fishing rights requires permanent residency in Sweden."
+        },
+        {
+          "q": "Can you use live fish as bait in Sweden?",
+          "a": "No. Do not use live fish as bait, and confirm all gear restrictions for your specific lake or river before fishing."
+        },
+        {
+          "q": "Do you need a fiskekort for Lake Vättern?",
+          "a": "No fiskekort is required for ordinary hand-held rod fishing on Lake Vättern, as it is one of Sweden’s five great lakes. You must still follow Lake Vättern’s minimum sizes, bag limits, gear rules, and protected-area closures."
+        }
+      ]
     },
     {
       "id": "ch-switzerland",
@@ -26866,9 +27518,16 @@
         "url": "https://nt.gov.au/marine/recreational-fishing/rules/about-recreational-fishing"
       },
       "buyUrl": null,
-      "summary": "The Northern Territory has no general recreational fishing licence. Some Aboriginal waters require a permit or registration, even when no fishing licence is needed.",
-      "whoNeedsOne": [],
-      "exemptions": [],
+      "summary": "You do not need a general recreational fishing licence to fish freshwater or saltwater in Australia’s Northern Territory. However, Commonwealth and Northern Territory law requires a written permit to enter Aboriginal land, and following the 2008 High Court of Australia ruling, recreational fishers must obtain a permit or register for certain intertidal waters overlying Aboriginal land through the Northern Land Council (NLC), Tiwi Land Council, or Anindilyakwa Land Council.",
+      "whoNeedsOne": [
+        "No general recreational fishing licence is required for residents or visitors fishing public fresh or salt waters in the Northern Territory.",
+        "Anglers entering Aboriginal land or accessing intertidal waters overlying Aboriginal land without a long-term open access agreement need a permit or registration from the relevant land council.",
+        "Commercial fishing tour operators must hold an NT Fishing Tour Operator licence (recreational catch limits still apply to clients)."
+      ],
+      "exemptions": [
+        "All recreational anglers (residents and international visitors) are exempt from general recreational fishing licence fees in the Northern Territory.",
+        "Tidal waters where a long-term access agreement has been reached do not require Northern Land Council water registration (verify current open-access zones on nlc.org.au before launching)."
+      ],
       "options": [],
       "extras": [
         {
@@ -26881,10 +27540,13 @@
       "saltwater": "No general recreational licence applies to saltwater fishing.",
       "guidedTrips": "Fishing tour operators need a licence. Recreational catch rules still apply to their clients.",
       "keyRules": [
-        "Release protected fish.",
-        "Do not sell or barter recreational catch."
+        "No general recreational fishing licence is needed, but all NT size limits, possession limits, and seasonal closures apply across both public waters and Aboriginal land.",
+        "Following the 2008 High Court of Australia decision, permission is required to enter intertidal waters (between low and high tide) overlying Aboriginal land unless a long-term access agreement applies.",
+        "On March 1, 2021, the Northern Land Council introduced registration rules for accessing certain waters overlying Aboriginal land; Tiwi and Anindilyakwa land councils manage permits for their islands.",
+        "On Aboriginal land, obey temporary cultural ceremony closures, stay clear of sacred sites and no-fishing zones, follow local alcohol restrictions, and never clean or dispose of fish near an Aboriginal community.",
+        "Do not sell, trade, or barter recreationally caught fish, and release protected species."
       ],
-      "howToBuy": "No recreational fishing licence is needed. For tidal waters over Aboriginal land, register or get a permit from the Northern Land Council (1800 645 299); Tiwi and Anindilyakwa land councils cover their islands.",
+      "howToBuy": "No general fishing licence purchase is needed. Before fishing rivers, estuaries, or intertidal waters bordering Aboriginal land, check access maps and apply for permits or registration online through the Northern Land Council (nlc.org.au/permits or 1800 645 299), or contact the Tiwi or Anindilyakwa land councils for island waters.",
       "sources": [
         {
           "title": "Recreational fishing rules",
@@ -26907,9 +27569,183 @@
           "url": "https://www.nlc.org.au/permits"
         }
       ],
-      "checked": "2026-11-20",
-      "contentModified": "2026-11-20",
-      "licenceNeeded": "no"
+      "checked": "2026-12-06",
+      "contentModified": "2026-12-06",
+      "licenceNeeded": "no",
+      "title": "Northern Territory Fishing License: Rules & Permits",
+      "description": "No general recreational fishing licence is required in Australia’s Northern Territory, but Aboriginal land and intertidal access permits apply via NLC, Tiwi, or Anindilyakwa land councils.",
+      "feeTables": [
+        {
+          "title": "Northern Territory recreational fishing licence & access permit summary",
+          "intro": "Official Northern Territory Government and Northern Land Council permit rules for freshwater, estuary, and coastal fishing.",
+          "columns": [
+            "Water / Access type",
+            "General fishing licence?",
+            "Access permit / registration",
+            "Issuing authority"
+          ],
+          "rows": [
+            [
+              "Public NT freshwater & saltwater",
+              "None required ($0)",
+              "None required",
+              "Northern Territory Government"
+            ],
+            [
+              "Intertidal waters with long-term access agreement",
+              "None required ($0)",
+              "No NLC registration required (check map)",
+              "NT Gov / Northern Land Council"
+            ],
+            [
+              "Other intertidal waters over Aboriginal land",
+              "None required ($0)",
+              "Permit or registration required (since Mar 1, 2021)",
+              "Northern Land Council (nlc.org.au)"
+            ],
+            [
+              "Entry onto Aboriginal land (shore access / camps)",
+              "None required ($0)",
+              "Written land access permit required by law",
+              "NLC, Tiwi, or Anindilyakwa Land Council"
+            ],
+            [
+              "Guided fishing charter / tour",
+              "None for clients ($0)",
+              "Operator must hold Fishing Tour Operator licence",
+              "NT Government (clients follow rec limits)"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "NT Government — Fishing on Aboriginal Land",
+              "url": "https://nt.gov.au/marine/fishing-on-aboriginal-land"
+            },
+            {
+              "title": "NT Government — Rules for Fishing on Aboriginal Land",
+              "url": "https://nt.gov.au/marine/fishing-on-aboriginal-land/rules-for-fishing-on-aboriginal-land"
+            },
+            {
+              "title": "Northern Land Council — Access Permits",
+              "url": "https://www.nlc.org.au/permits"
+            }
+          ],
+          "checked": "2026-12-06"
+        },
+        {
+          "title": "NT Aboriginal-land fishing code of conduct (mandatory rules)",
+          "intro": "NT Government code-of-conduct requirements that apply whenever fishing waters on or overlying Aboriginal land.",
+          "columns": [
+            "Rule area",
+            "Official NT requirement"
+          ],
+          "rows": [
+            [
+              "Catch limits & closures",
+              "All NT possession limits, size limits, and closures apply on Aboriginal land just as elsewhere in the NT."
+            ],
+            [
+              "Cultural & sacred areas",
+              "Do not enter identified sacred sites or no-fishing zones; areas may close temporarily for cultural ceremonies with little notice."
+            ],
+            [
+              "Fish cleaning & rubbish",
+              "Do not clean or dispose of fish near an Aboriginal community; remove all rubbish to avoid trapping birds and aquatic life."
+            ],
+            [
+              "Alcohol & conduct",
+              "Follow local alcohol restrictions for the area and be courteous to Traditional Owners and other water users."
+            ],
+            [
+              "Sale of catch",
+              "Never sell or barter recreationally caught fish; release protected species."
+            ]
+          ],
+          "sources": [
+            {
+              "title": "NT Government — Rules for Fishing on Aboriginal Land",
+              "url": "https://nt.gov.au/marine/fishing-on-aboriginal-land/rules-for-fishing-on-aboriginal-land"
+            }
+          ],
+          "checked": "2026-12-06"
+        }
+      ],
+      "tripPlanning": {
+        "title": "What permits do you need for a Northern Territory fishing trip?",
+        "intro": "Even without a state fishing licence, checking Aboriginal land and intertidal access boundaries before launching is essential across Top End rivers and islands.",
+        "rows": [
+          {
+            "trip": "Darwin Harbour, public boat ramps, or open offshore waters",
+            "permit": "No recreational fishing licence and no land-council permit needed; follow NT size, possession, and protected-species rules.",
+            "authority": "Northern Territory Government",
+            "source": "https://nt.gov.au/marine/recreational-fishing/rules/about-recreational-fishing",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Top End tidal rivers & intertidal flats (Daly, McArthur, Bynoe, Gove)",
+            "permit": "Check whether the tidal water has a long-term open access agreement or requires NLC registration/permit under the March 1, 2021 rules.",
+            "authority": "NT Gov / Northern Land Council",
+            "source": "https://nt.gov.au/marine/fishing-on-aboriginal-land",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Tiwi Islands or Groote Eylandt fishing trip",
+            "permit": "Contact the Tiwi Land Council or Anindilyakwa Land Council for island entry and fishing-access permits before travel.",
+            "authority": "Northern Territory Government",
+            "source": "https://nt.gov.au/marine/fishing-on-aboriginal-land",
+            "checked": "2026-12-06"
+          },
+          {
+            "trip": "Guided barramundi or bluewater charter",
+            "permit": "No client fishing licence required; confirm your operator holds an NT Fishing Tour Operator licence and verify who arranges Aboriginal land permits.",
+            "authority": "Northern Territory Government",
+            "source": "https://nt.gov.au/marine/commercial-fishing/fishing-tour-operators/fishing-tour-operator-licence",
+            "checked": "2026-12-06"
+          }
+        ],
+        "checklist": [
+          "Confirm no general recreational fishing licence is required for public NT freshwater or saltwater fishing.",
+          "Check Northern Land Council access maps before launching into intertidal waters overlying Aboriginal land.",
+          "Apply online at nlc.org.au/permits (or Tiwi / Anindilyakwa land councils for island trips) well ahead of travel.",
+          "Verify current NT size limits, possession limits, and seasonal river closures on nt.gov.au before casting.",
+          "Follow the NT Aboriginal-land code of conduct: avoid sacred sites, respect temporary ceremony closures, and never clean fish near communities.",
+          "Confirm any fishing tour operator holds an NT Fishing Tour Operator licence and release all protected species."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do you need a fishing licence in the Northern Territory, Australia?",
+          "a": "No. The Northern Territory does not require a general recreational fishing licence for either freshwater or saltwater angling. You must still follow NT size limits, possession limits, closures, and Aboriginal land access rules."
+        },
+        {
+          "q": "When do you need a permit to fish in the Northern Territory?",
+          "a": "You need a written permit under Commonwealth and NT law to enter Aboriginal land, and following the 2008 High Court ruling and March 1, 2021 Northern Land Council rules, you must register or hold a permit to fish certain intertidal waters overlying Aboriginal land where no long-term access agreement exists."
+        },
+        {
+          "q": "What is the intertidal zone in Northern Territory fishing rules?",
+          "a": "The NT Government defines the intertidal zone as the area that is above water at low tide and underwater at high tide. Where that zone overlies Aboriginal land without a long-term access agreement, permission or registration is required."
+        },
+        {
+          "q": "Which land council issues fishing access permits in the Top End?",
+          "a": "The Northern Land Council (nlc.org.au/permits, phone 1800 645 299) administers permits and water registration for mainland Top End Aboriginal land, while the Tiwi Land Council and Anindilyakwa Land Council cover their respective islands."
+        },
+        {
+          "q": "Do international tourists need a licence to fish for barramundi in the NT?",
+          "a": "No general recreational fishing licence is required for tourists. Visitors must obey all NT fishing regulations and hold any required Aboriginal land, intertidal, or park access permits."
+        },
+        {
+          "q": "Do clients on a guided NT fishing charter need a licence?",
+          "a": "No. Clients do not need a recreational fishing licence, though the operator must hold an NT Fishing Tour Operator licence and all recreational catch rules still apply to clients."
+        },
+        {
+          "q": "Can you clean fish near an Aboriginal community in the NT?",
+          "a": "No. The NT Government code of conduct for fishing on Aboriginal land states that anglers must not clean or dispose of fish near an Aboriginal community and must remove all rubbish."
+        },
+        {
+          "q": "Can recreational anglers sell or barter fish caught in the Northern Territory?",
+          "a": "No. NT recreational fishing rules prohibit selling or bartering recreationally caught fish."
+        }
+      ]
     },
     {
       "id": "au-queensland",
