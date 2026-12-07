@@ -232,6 +232,21 @@
       "title": "Tautog Common Names — FishBase",
       "url": "https://www.fishbase.se/ComNames/CommonNamesList.php?ID=458",
       "checked": "2026-12-06"
+    },
+    "noaa-wahoo": {
+      "title": "NOAA Fisheries: Pacific wahoo",
+      "url": "https://www.fisheries.noaa.gov/species/pacific-wahoo",
+      "checked": "2026-12-06"
+    },
+    "mi-dnr-lake-trout": {
+      "title": "Michigan DNR: lake trout",
+      "url": "https://www.michigan.gov/dnr/education/michigan-species/fish-species/lake-trout",
+      "checked": "2026-12-06"
+    },
+    "fws-arapaima": {
+      "title": "U.S. Fish and Wildlife Service: arapaima",
+      "url": "https://www.fws.gov/species/arapaima-arapaima-gigas",
+      "checked": "2026-12-06"
     }
   },
   "regions": [
@@ -618,6 +633,17 @@
           "example": "The next bite could be a king."
         },
         {
+          "term": "Laker",
+          "meaning": "A lake trout.",
+          "species": [
+            "Lake trout"
+          ],
+          "sources": [
+            "mi-dnr-lake-trout"
+          ],
+          "example": "That deep bite feels like a laker."
+        },
+        {
           "term": "Skamania",
           "meaning": "A summer-run strain of steelhead that supports the midsummer Lake Michigan tributary fishery.",
           "species": [
@@ -904,6 +930,17 @@
       "intro": "The Amazon has peacock names of its own. Farther south, the golden dorado earns the name tiger of the rivers.",
       "terms": [
         {
+          "term": "Pirarucu",
+          "meaning": "Another name for arapaima, the giant fish of the Amazon.",
+          "species": [
+            "Arapaima"
+          ],
+          "sources": [
+            "fws-arapaima"
+          ],
+          "example": "A pirarucu just came up for air."
+        },
+        {
           "term": "South American royal slam",
           "meaning": "The IGFA lifetime set: arawana, dorado, payara, peacock bass, redtail catfish, sorubim, and trahira. One angler must catch the set under IGFA rules.",
           "species": [
@@ -1150,6 +1187,17 @@
           "example": "That kahala came out of deep water."
         },
         {
+          "term": "Ono",
+          "meaning": "The Hawaiian name for wahoo.",
+          "species": [
+            "Wahoo"
+          ],
+          "sources": [
+            "noaa-wahoo"
+          ],
+          "example": "That ono made the reel sing."
+        },
+        {
           "term": "Pāpio",
           "meaning": "The local name for jacks under 10 pounds; the larger fish are called ulua.",
           "species": [
@@ -1331,7 +1379,7 @@
           "regional_notes": [
             {
               "region": "central-america",
-              "meaning": "Three different billfish species caught in one day. Off Quepos, a usual combination is sailfish, blue marlin, and black or striped marlin."
+              "meaning": "Three different billfish species caught by one angler in one day."
             }
           ],
           "example": "Three different billfish today. That’s a grand slam."

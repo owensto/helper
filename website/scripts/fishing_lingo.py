@@ -59,7 +59,9 @@ def install(pages, root, add, intro, bread, origin=''):
         t = next(t for t in region_by_id[rid]['terms'] if t['term'] == name)
         title = name
         body += f'<a class="slam-card" href="#{rid}-{slug(name)}"><span class="eyebrow">{label}</span><h3>{E(title)}</h3><div class="slam-fish">'
-        for fish in t['species'][:3]:
+        # Atlantic and Pacific blue marlin cannot share one day: show one real one-day set.
+        lineup = ['Atlantic blue marlin', 'White marlin', 'Atlantic sailfish'] if rid == 'international-billfish' else t['species'][:3]
+        for fish in lineup:
             body += f'<span>{fish_icon(fish)}<b>{E(short_names.get(fish,fish))}</b></span>'
         body += f'</div><div class="slam-bottom"><span>{"Worldwide IGFA waters" if rid == "international-billfish" else "Gulf Coast & Lowcountry" if rid == "gulf-coast" else "Florida coastal waters"}</span><span aria-hidden="true">↗</span></div></a>'
     body += '</div><p class="slam-note">Some slams take one day; others take a trip or a lifetime. Each term below explains its own rules.</p></section>'

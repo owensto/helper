@@ -262,6 +262,10 @@ def recovery_links(pages):
             assert count == 1, source
     # Home page routes to rebuilt and upgraded guides with agency tables.
     home_species = [
+        ('/species/skipjack-tuna/', 'Skipjack tuna', 'size, range and how to tell it from little tunny and bonito'),
+        ('/species/little-tunny/', 'Little tunny (false albacore)', 'spots, back pattern and Atlantic bonito comparison'),
+        ('/species/spotted-gar/', 'Spotted gar', 'how to tell four gars apart, size and toxic roe'),
+        ('/species/pacific-chub-mackerel/', 'Chub mackerel', 'Pacific mackerel ID, size and California range'),
         ('/species/shoal-bass/', 'Shoal bass', 'Georgia, Florida and Alabama limits, and river bass ID'),
         ('/species/gummy-shark/', 'Gummy shark', '45 cm size limit and Victoria / South Australia bag rules'),
         ('/species/swordfish/', 'Swordfish', 'ocean stocks, 47-inch NOAA LJFL minimum and catch limits'),
