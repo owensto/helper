@@ -484,6 +484,8 @@ CRAWL_LINKS = [
 
     ('/fishing-licenses/au-victoria/', '/species/gummy-shark/', 'gummy shark Victoria 45 cm limit and bag rules',
      'Confirm the partial-length measurement and two-fish bag limit in our {link}.'),
+    ('/fishing-licenses/au-tasmania/', '/species/gummy-shark/', 'gummy shark Tasmania size and bag limits',
+     'For a shark trip, check the 75 cm whole-length rule and the two-fish combined bag in our {link}.'),
     ('/fishing-licenses/au-victoria/', '/species/copper-shark/', 'copper shark (bronze whaler) ID and state rules',
      'Coastal anglers distinguishing whaler sharks across southern Australia can check the {link}.'),
     ('/fishing-licenses/au-victoria/', '/tools/fishing-calendar/', 'lunar fishing calendar for spring and neap tides',
