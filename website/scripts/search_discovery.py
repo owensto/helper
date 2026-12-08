@@ -25,12 +25,46 @@ def metadata(path, page, origin):
 
 
 ANSWER_TRIPS = [
+    '/north-america/united-states/alabama/lake-guntersville-lake-and-reservoir-bass/',
+    '/north-america/united-states/ohio/ohio-river-cincinnati-reach-catfish-fishing/',
+    '/north-america/united-states/alaska/yakutat-bay-saltwater-bottom-fishing/',
     '/north-america/united-states/maine/kennebec-river-upper-reach-river-trout-and-grayling/',
     '/north-america/united-states/michigan/manistee-river-tippy-dam-reach-steelhead-and-anadromous-trout/',
     '/north-america/united-states/south-dakota/waubay-lake-ice-fishing/',
     '/trips/eglinton-river/',
 ]
 ANSWER_PAGES = [
+    '/fishing-licenses/sr-national/',
+    '/fishing-licenses/mc-monaco/',
+    '/fishing-licenses/pl-poland/',
+    '/fishing-licenses/cl-national/',
+    '/fishing-licenses/sg/',
+    '/fishing-licenses/ae/',
+    '/species/freshwater-bream/',
+    '/species/warsaw-grouper/',
+    '/species/yellowedge-grouper/',
+    '/species/shortnose-spurdog/',
+    '/species/indian-mottled-eel/',
+    '/species/longface-emperor/',
+    '/species/whiting/',
+    '/species/greenland-halibut/',
+    '/species/king-george-whiting/',
+    '/species/grass-carp/',
+    '/species/lane-snapper/',
+    '/species/roach/',
+    '/countries/',
+    '/play/',
+    '/north-america/united-states/regions/southeast/',
+    '/north-america/united-states/regions/northeast/',
+    '/north-america/united-states/regions/great-lakes-upper-midwest/',
+    '/north-america/united-states/regions/south-central-gulf/',
+    '/north-america/united-states/regions/rockies/',
+    '/north-america/united-states/regions/mid-atlantic/',
+    '/north-america/united-states/regions/pacific-desert-southwest/',
+    '/north-america/united-states/regions/great-plains/',
+    '/north-america/canada/regions/central-canada/',
+    '/north-america/canada/regions/atlantic-canada/',
+    '/north-america/canada/regions/prairie-canada/',
     '/fishing-licenses/non-resident-prices/', '/fishing-licenses/free-fishing-days/', '/fishing-licenses/ca-british-columbia/',
     '/tools/fishing-calendar/', '/guides/minnesota-ice-fishing-packing-list/', '/guides/minnesota-fish-house-rental-checklist/',
     '/trip-types/ice-fishing/', '/trip-types/sight-fishing/', '/trip-types/buoy-10-salmon/', '/guides/first-tarpon-fishing-trip/',
@@ -248,6 +282,52 @@ MAX_1207_C7 = {
     ],
 }
 ANSWER_PAGES += [path for paths in MAX_1207_C7.values() for path in paths]
+MAX_1207_C8 = {
+    'Fishing licences': [
+        '/fishing-licenses/sr-national/',
+        '/fishing-licenses/mc-monaco/',
+        '/fishing-licenses/pl-poland/',
+        '/fishing-licenses/cl-national/',
+        '/fishing-licenses/sg/',
+        '/fishing-licenses/ae/',
+    ],
+    'Fish and local names': [
+        '/species/freshwater-bream/',
+        '/species/warsaw-grouper/',
+        '/species/yellowedge-grouper/',
+        '/species/shortnose-spurdog/',
+        '/species/indian-mottled-eel/',
+        '/species/longface-emperor/',
+        '/species/whiting/',
+        '/species/greenland-halibut/',
+        '/species/king-george-whiting/',
+        '/species/grass-carp/',
+        '/species/lane-snapper/',
+        '/species/roach/',
+    ],
+    'Waters and trip guides': [
+        '/guides/',
+        '/countries/',
+        '/fishing-lingo/',
+        '/play/',
+        '/north-america/united-states/alabama/lake-guntersville-lake-and-reservoir-bass/',
+        '/north-america/united-states/ohio/ohio-river-cincinnati-reach-catfish-fishing/',
+        '/north-america/united-states/alaska/yakutat-bay-saltwater-bottom-fishing/',
+        '/north-america/united-states/regions/southeast/',
+        '/north-america/united-states/regions/northeast/',
+        '/north-america/united-states/regions/great-lakes-upper-midwest/',
+        '/north-america/united-states/regions/south-central-gulf/',
+        '/north-america/united-states/regions/rockies/',
+        '/north-america/united-states/regions/mid-atlantic/',
+        '/north-america/united-states/regions/pacific-desert-southwest/',
+        '/north-america/united-states/regions/alaska/',
+        '/north-america/united-states/regions/great-plains/',
+        '/north-america/canada/regions/central-canada/',
+        '/north-america/canada/regions/atlantic-canada/',
+        '/north-america/canada/regions/prairie-canada/',
+    ],
+}
+
 MAX_1207_PM = {
     'Fishing licences': ['/fishing-licenses/' + j + '/' for j in ('sb', 'mh', 'tr-turkey', 'vu', 'ma', 'vn', 'zm', 'ki', 'fm')],
     'Waters and trip guides': [
@@ -322,6 +402,8 @@ def feeds(dist, pages, root, origin):
     for topic, paths in MAX_1207_C7.items():
         topics[topic] += paths
     for topic, paths in MAX_1207_PM.items():
+        topics[topic] += paths
+    for topic, paths in MAX_1207_C8.items():
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
     topics['Tide charts'] = ['/tides/'] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)

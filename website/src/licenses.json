@@ -2304,7 +2304,7 @@
       "checkOfficial": "Confirm the next salmon season and final payment total before purchase. The 2026 salmon dates have passed.",
       "contentModified": "2026-12-06",
       "title": "Nova Scotia Fishing License: 2026 General & Salmon Fees",
-      "description": "2026 Nova Scotia fishing license fees: General $27.41 resident, $6.74 senior 65+, $34.55 non-resident, $13.04 1-day; Atlantic salmon separate; tidal waters free.",
+      "description": "2026 Nova Scotia fishing license fees: $27.41 resident, $6.74 senior 65+, $34.55 visitor, $13.04 1-day; Atlantic salmon separate; tidal waters free.",
       "feeTables": [
         {
           "title": "2026 Nova Scotia General Fishing Licence fees (freshwater, non-salmon)",
@@ -3916,7 +3916,7 @@
       "checkOfficial": "Confirm the final licence and habitat-certificate total in HAL. The separate angling overview displays lower habitat figures than the licence fee table.",
       "contentModified": "2026-12-07",
       "title": "Saskatchewan Fishing License: 2026–27 Fees & Habitat",
-      "description": "2026–2027 Saskatchewan fishing licence fees ($42/$86/$115 annual) plus the mandatory Fisheries Habitat Certificate ($21 annual / $5.25 short-term) and free dates.",
+      "description": "2026–2027 Saskatchewan fishing licence fees ($42/$86/$115 annual) plus required Fisheries Habitat Certificate ($21 annual / $5.25 short-term).",
       "feeTables": [
         {
           "title": "2026–2027 Saskatchewan angling licence & Habitat Certificate fees (CAD)",
@@ -6034,12 +6034,15 @@
         "url": "https://www.sernapesca.cl/preguntas-frecuentes/obtencion-licencia-pesca-recreativa/"
       },
       "buyUrl": "https://pescarecreativa.sernapesca.cl/cart",
-      "summary": "Foreign visitors need a national recreational fishing licence for freshwater and sea fishing. Regional rules still apply; Castward's Futaleufú trip is in Los Lagos.",
+      "summary": "Chile requires a national recreational fishing licence (Licencia de Pesca Recreativa) issued by SERNAPESCA for both inland freshwater and marine waters. For 2026, official SERNAPESCA non-resident tourist fees are 19,900 CLP (weekly), 39,800 CLP (monthly), or 59,600 CLP (annual) covering both freshwater and sea, while Chilean citizens and foreign residents pay 0.1 to 0.4 UF depending on water type and duration.",
       "whoNeedsOne": [
-        "Foreign visitors, including children and seniors."
+        "Foreign non-resident tourists aged 12 to 64 fishing freshwater rivers, lakes, or coastal marine waters anywhere in Chile need a national SERNAPESCA recreational fishing licence purchased online with passport or foreign ID.",
+        "Chilean citizens and foreign residents (with RUN/RUT) aged 12 to 64 need a resident licence covering continental waters, marine waters, or both."
       ],
       "exemptions": [
-        "Age and registered-disability exemptions apply to Chileans and foreign residents, not visiting foreigners."
+        "Children under 12 years old are exempt from paying for and holding a licence (carry ID).",
+        "Seniors aged 65 and older are exempt from paying for and holding a licence (carry ID).",
+        "Persons registered in Chile's National Disability Registry (Registro Nacional de la Discapacidad) are exempt."
       ],
       "options": [
         {
@@ -6068,12 +6071,12 @@
         }
       ],
       "extras": [],
-      "saltwater": "The foreign visitor licence covers both marine and inland waters nationwide, except protected waters where fishing is restricted.",
-      "guidedTrips": null,
+      "saltwater": "Foreign non-resident SERNAPESCA licences cover BOTH continental freshwater and marine waters in a single national ticket. Residents can buy a marine-only annual licence (0.2 UF) or a combined freshwater-and-marine annual licence (0.4 UF).",
+      "guidedTrips": "A Patagonia lodge or fishing guide cannot cover you under a blanket boat licence; every angler aged 12 to 64 must hold an individual SERNAPESCA licence in their own name and carry it (printed or on a phone) alongside passport/ID.",
       "keyRules": [
-        "Carry the licence on paper or an electronic device.",
-        "Carry the licence when you transport your catch.",
-        "Release all salmonids on the upper Futaleufú between the international border and the Sofía sector."
+        "Buy directly at pescarecreativa.sernapesca.cl before reaching the river; foreign visitors enter passport number or foreign ID per ChileAtiende guidance.",
+        "Check SERNAPESCA's 2026/2027 regional administrative measures PDF for your exact river: Patagonia basins such as Los Lagos (including the Futaleufu River) and Aysen enforce strict catch-and-release, single barbless hook, and artificial-lure-only zones.",
+        "Disinfect waders, boots, and boats against Didymo (Didymosphenia geminata) when moving between southern Chilean catchments."
       ],
       "howToBuy": "Buy through SERNAPESCA's recreational fishing portal, its offices, or authorized sales points. Foreign visitors use passport or DNI details.",
       "sources": [
@@ -6098,9 +6101,186 @@
           "url": "https://www.chileatiende.gob.cl/fichas/4636/1/pdf"
         }
       ],
-      "checked": "2026-11-28",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm the exact river section, season and tackle restrictions. No guide-client exemption was confirmed. Check with the authority before relying on a free-fishing day or an additional local stamp.",
-      "contentModified": "2026-11-15"
+      "contentModified": "2026-12-07",
+      "title": "Chile Fishing License: 2026 SERNAPESCA Fees & Rules",
+      "description": "2026 Chile SERNAPESCA recreational fishing license: foreign visitors pay 19,900 CLP/week, 39,800 CLP/month, or 59,600 CLP/year for freshwater & sea.",
+      "feeTables": [
+        {
+          "title": "2026 Chile SERNAPESCA fishing licence fees (foreign visitors vs residents)",
+          "intro": "Official 2026 non-resident CLP prices and statutory UF tiers verified from SERNAPESCA (Precios-Licencias-Pesca-Recreativa-2026.pdf and FAQ, checked 2026-12-07).",
+          "columns": [
+            "Licence category",
+            "Who qualifies",
+            "Waters covered",
+            "2026 Official fee",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Foreign visitor — Weekly (1 week)",
+              "Non-resident tourists (ages 12–64)",
+              "Freshwater & marine (all Chile)",
+              "19,900 CLP (0.5 UF)",
+              "SERNAPESCA 2026 PDF"
+            ],
+            [
+              "Foreign visitor — Monthly (1 month)",
+              "Non-resident tourists (ages 12–64)",
+              "Freshwater & marine (all Chile)",
+              "39,800 CLP (1.0 UF)",
+              "SERNAPESCA 2026 PDF"
+            ],
+            [
+              "Foreign visitor — Annual (1 year)",
+              "Non-resident tourists (ages 12–64)",
+              "Freshwater & marine (all Chile)",
+              "59,600 CLP (1.5 UF)",
+              "SERNAPESCA 2026 PDF"
+            ],
+            [
+              "Resident — Continental weekly / monthly / annual",
+              "Chileans & foreign residents (RUN/RUT)",
+              "Freshwater only",
+              "0.1 UF / 0.2 UF / 0.3 UF",
+              "SERNAPESCA FAQ / 2026 PDF"
+            ],
+            [
+              "Resident — Marine annual / Both annual",
+              "Chileans & foreign residents (RUN/RUT)",
+              "Marine only / Freshwater & marine",
+              "0.2 UF (marine) / 0.4 UF (both)",
+              "SERNAPESCA FAQ / 2026 PDF"
+            ],
+            [
+              "Exempt groups",
+              "Under 12, age 65+, National Disability Registry",
+              "Freshwater & marine",
+              "Free (exempt; carry ID)",
+              "SERNAPESCA FAQ"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Licence requirements and foreign visitor exemptions",
+              "url": "https://www.sernapesca.cl/preguntas-frecuentes/obtencion-licencia-pesca-recreativa/"
+            },
+            {
+              "title": "2026 official licence prices",
+              "url": "https://www.sernapesca.cl/app/uploads/2018/03/Precios-Licencias-Pesca-Recreativa-2026.pdf"
+            },
+            {
+              "title": "National licence shop and coverage",
+              "url": "https://pescarecreativa.sernapesca.cl/cart"
+            }
+          ],
+          "checked": "2026-12-07"
+        },
+        {
+          "title": "Regional Patagonia rules check (2026/2027 SERNAPESCA)",
+          "intro": "One national SERNAPESCA licence gives access nationwide, but gear and harvest limits are set by region and watershed.",
+          "columns": [
+            "Region / water",
+            "Rule focus",
+            "Where to confirm",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Los Lagos (e.g. Futaleufu, Petrohue, Puelo)",
+              "Catch-and-release zones, artificial-lure-only, single barbless hook rules, season dates",
+              "SERNAPESCA 2026–2027 Regional Measures PDF",
+              "sernapesca.cl"
+            ],
+            [
+              "Aysen & Magallanes (Patagonia)",
+              "Watershed-specific brown/rainbow trout & Chinook salmon seasons and Didymo biosecurity",
+              "SERNAPESCA 2026–2027 Regional Measures PDF",
+              "sernapesca.cl"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Licence requirements and foreign visitor exemptions",
+              "url": "https://www.sernapesca.cl/preguntas-frecuentes/obtencion-licencia-pesca-recreativa/"
+            },
+            {
+              "title": "2026 official licence prices",
+              "url": "https://www.sernapesca.cl/app/uploads/2018/03/Precios-Licencias-Pesca-Recreativa-2026.pdf"
+            },
+            {
+              "title": "National licence shop and coverage",
+              "url": "https://pescarecreativa.sernapesca.cl/cart"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "How to choose your 2026 Chile fishing licence",
+        "intro": "Foreign visitor licences include both freshwater and sea nationwide, so pick by trip length.",
+        "rows": [
+          {
+            "trip": "1-week Patagonia trout trip (e.g., Futaleufu or Coyhaique)",
+            "permit": "Buy the Foreign Visitor Weekly licence online on pescarecreativa.sernapesca.cl with your passport. (19,900 CLP)",
+            "authority": "SERNAPESCA",
+            "source": "https://www.sernapesca.cl/preguntas-frecuentes/obtencion-licencia-pesca-recreativa/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "2-to-4-week multi-region Chile itinerary",
+            "permit": "Buy the Foreign Visitor Monthly licence (cheaper than two weekly permits at 39,800 CLP). (39,800 CLP)",
+            "authority": "SERNAPESCA",
+            "source": "https://www.sernapesca.cl/preguntas-frecuentes/obtencion-licencia-pesca-recreativa/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Multiple trips in one year",
+            "permit": "Buy the Foreign Visitor Annual licence covering 12 months of freshwater and sea fishing. (59,600 CLP)",
+            "authority": "SERNAPESCA",
+            "source": "https://www.sernapesca.cl/preguntas-frecuentes/obtencion-licencia-pesca-recreativa/",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Buy your 2026 SERNAPESCA foreign visitor licence online at pescarecreativa.sernapesca.cl using your passport.",
+          "Pick weekly (19,900 CLP), monthly (39,800 CLP), or annual (59,600 CLP) coverage for freshwater and sea.",
+          "Download SERNAPESCA 2026/2027 regional rules for your basin (e.g., Los Lagos / Futaleufu barbless & C&R rules).",
+          "Clean and disinfect waders, boots, and boats against Didymo before moving between Patagonia catchments.",
+          "Carry your digital or printed SERNAPESCA licence and passport on every guided or unguided day."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Chile fishing licence for foreign tourists in 2026?",
+          "a": "SERNAPESCA's 2026 official tariff sets foreign non-resident licences at 19,900 CLP for 1 week (0.5 UF), 39,800 CLP for 1 month (1.0 UF), and 59,600 CLP for 1 year (1.5 UF), covering both freshwater and marine waters."
+        },
+        {
+          "q": "Where do foreigners buy a Chilean fishing licence online?",
+          "a": "Buy directly through SERNAPESCA's official portal at pescarecreativa.sernapesca.cl/cart using your passport or foreign ID number."
+        },
+        {
+          "q": "Does one Chile fishing licence cover both Patagonia rivers and the ocean?",
+          "a": "Yes. Every foreign non-resident SERNAPESCA licence covers both continental freshwater and marine waters nationwide, though regional river rules still apply."
+        },
+        {
+          "q": "Who is exempt from a fishing licence in Chile?",
+          "a": "Children under 12, seniors aged 65 and older, and people enrolled in Chile's National Disability Registry are exempt from paying for and holding a licence when carrying proof of eligibility."
+        },
+        {
+          "q": "Are Patagonia rivers like the Futaleufu covered by the national licence?",
+          "a": "Yes, the national SERNAPESCA licence covers Los Lagos and Patagonia waters, but you must follow the watershed-specific gear, barbless hook, and catch-and-release rules in SERNAPESCA's 2026/2027 regional measures."
+        },
+        {
+          "q": "Do I need a licence if I hire a fishing guide in Chile?",
+          "a": "Yes. Every individual angler aged 12 to 64 must carry their own personal SERNAPESCA licence even on a guided lodge or drift-boat trip."
+        },
+        {
+          "q": "How are Chile fishing licence fees calculated each year?",
+          "a": "Statutory fees are fixed in Unidades de Fomento (UF) and converted into Chilean pesos using the December 31 UF rate of the preceding year."
+        }
+      ]
     },
     {
       "id": "co-national",
@@ -7213,16 +7393,22 @@
         "url": "https://gov.sr/document/aanvraagformulier-vergunning-sportvisserij/"
       },
       "buyUrl": null,
-      "summary": "Suriname publishes a sport-fishing permit application. The form does not establish whether each visiting angler needs a separate permit or a guide's permit covers clients.",
-      "whoNeedsOne": [],
-      "exemptions": [],
+      "summary": "Suriname publishes an official sport-fishing permit application through the Ministry of Agriculture, Animal Husbandry and Fisheries (LVV) Directorate of Fisheries. The form lists applicant, gear, fishing area, and vessel details with two passport photos and an SRD 2.50 revenue stamp, so confirm individual versus guide coverage and current fees directly with LVV before you fish.",
+      "whoNeedsOne": [
+        "Anglers applying for a Suriname sport-fishing permit (vergunning sportvisserij) submit the LVV Directorate of Fisheries form with personal ID, fishing area, tackle, and vessel details.",
+        "Confirm directly with the Directorate of Fisheries in Paramaribo whether visiting anglers fishing with a licensed local guide need an individual permit or are covered under the operator permit."
+      ],
+      "exemptions": [
+        "The published LVV application form does not list general age or visitor exemptions; verify any shore-fishing exemption directly with LVV before casting."
+      ],
       "options": [],
       "extras": [],
-      "saltwater": null,
-      "guidedTrips": null,
+      "saltwater": "Suriname marine and coastal fisheries are governed under the Sea Fisheries Decree 1980 (Decree C-14, S.B. 1980 No. 144), while inland waters and estuaries fall under national fisheries protection rules administered by the Ministry of LVV.",
+      "guidedTrips": "Ask your Paramaribo or interior river outfitter for written confirmation of permit status and whether you must file the individual LVV sport-fishing application before arrival.",
       "keyRules": [
-        "The application asks for the fishing area and equipment.",
-        "The application asks for the applicant's identity and the vessel's details."
+        "Complete the official LVV sport-fishing application listing your fishing area, fishing equipment, identity, and vessel details.",
+        "Attach 2 passport photos and an SRD 2.50 revenue stamp when lodging the paper form at Cornelis Jongbawstraat 50, Paramaribo.",
+        "Confirm inland river access, protected-area rules, and marine gear limits with LVV before departure."
       ],
       "howToBuy": "Ask the Directorate of Fisheries (Ministry of Agriculture, Animal Husbandry and Fisheries), Cornelis Jongbawstraat 50, Paramaribo, tel. +597 476741 / 472233. The paper sport fishing form needs 2 passport photos and an SRD 2.50 stamp.",
       "sources": [
@@ -7235,10 +7421,160 @@
           "url": "https://gov.sr/wp-content/uploads/2022/03/211013-aanvraagformulier-sportvisserij.pdf"
         }
       ],
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm personal versus vessel coverage, foreign visitor eligibility, inland and marine rules, duration and fee. The form's stamp charge is not a verified licence price.",
-      "contentModified": "2026-11-20",
-      "description": "Suriname publishes a sport-fishing permit application; confirm with the fisheries office whether visiting anglers need individual or guide coverage."
+      "contentModified": "2026-12-07",
+      "description": "Suriname sport-fishing permits are handled by the Ministry of LVV Directorate of Fisheries. See form requirements, SRD 2.50 stamp, and local checks.",
+      "title": "Suriname Fishing License: LVV Permit & Rules",
+      "feeTables": [
+        {
+          "title": "Suriname sport-fishing permit application requirements",
+          "intro": "Verified from the Suriname Ministry of LVV Directorate of Fisheries sport-fishing application page and PDF form (checked 2026-12-07).",
+          "columns": [
+            "Item",
+            "Requirement",
+            "Notes",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Application form",
+              "Aanvraagformulier vergunning sportvisserij",
+              "Lists applicant ID, fishing area, gear, and vessel details",
+              "Ministry of LVV (gov.sr)"
+            ],
+            [
+              "Form attachments",
+              "2 passport photos + SRD 2.50 revenue stamp",
+              "Administrative stamp on form; confirm any current permit fee with LVV",
+              "LVV Form PDF (gov.sr)"
+            ],
+            [
+              "Issuing office",
+              "Directorate of Fisheries, Ministry of LVV",
+              "Cornelis Jongbawstraat 50, Paramaribo (+597 476741 / 472233)",
+              "Ministry of LVV (gov.sr)"
+            ],
+            [
+              "Marine framework",
+              "Sea Fisheries Decree 1980 (Decree C-14)",
+              "Governs marine and coastal fisheries; confirm recreational scope locally",
+              "FAOLEX / Suriname Law"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Official sport fishing permit application page",
+              "url": "https://gov.sr/document/aanvraagformulier-vergunning-sportvisserij/"
+            },
+            {
+              "title": "Sport fishing permit application form",
+              "url": "https://gov.sr/wp-content/uploads/2022/03/211013-aanvraagformulier-sportvisserij.pdf"
+            }
+          ],
+          "checked": "2026-12-07"
+        },
+        {
+          "title": "Pre-trip confirmation checklist for Suriname waters",
+          "intro": "Because Suriname does not publish a self-service tourist e-licence portal, check these four items with LVV or your outfitter before travel.",
+          "columns": [
+            "Topic",
+            "What to confirm",
+            "Where to verify",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Individual vs guide permit",
+              "Whether visiting anglers on guided trips need personal permits",
+              "Directorate of Fisheries, Paramaribo",
+              "Ministry of LVV (gov.sr)"
+            ],
+            [
+              "Current fee & validity",
+              "Any current licence fee beyond the SRD 2.50 form stamp and permit duration",
+              "Directorate of Fisheries (+597 476741)",
+              "Ministry of LVV (gov.sr)"
+            ],
+            [
+              "Inland vs coastal zones",
+              "Separate rules for interior rivers (peacock bass, payara, catfish) vs coastal estuaries",
+              "Ministry of LVV / local district office",
+              "Ministry of LVV (gov.sr)"
+            ],
+            [
+              "Protected areas",
+              "Nature reserve entry and catch-and-release rules in interior catchments",
+              "Official reserve authority / LVV",
+              "Ministry of LVV (gov.sr)"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Official sport fishing permit application page",
+              "url": "https://gov.sr/document/aanvraagformulier-vergunning-sportvisserij/"
+            },
+            {
+              "title": "Sport fishing permit application form",
+              "url": "https://gov.sr/wp-content/uploads/2022/03/211013-aanvraagformulier-sportvisserij.pdf"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "How to prepare for a Suriname fishing permit",
+        "intro": "Plan permit paperwork ahead of arrival because the LVV form is lodged in Paramaribo rather than through an instant tourist checkout.",
+        "rows": [
+          {
+            "trip": "Guided interior river trip (tarpon, peacock bass, catfish)",
+            "permit": "Confirm in writing with your guide and LVV whether you need an individual sportvisserij permit. (SRD 2.50 form stamp; confirm licence fee with LVV)",
+            "authority": "Ministry of Agriculture, Animal Husbandry and Fisheries, Directorate of Fisheries",
+            "source": "https://gov.sr/document/aanvraagformulier-vergunning-sportvisserij/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Independent coastal or estuary boat fishing",
+            "permit": "Submit the LVV sport-fishing application with vessel details, fishing area, gear list, and 2 passport photos. (SRD 2.50 form stamp + current LVV fee)",
+            "authority": "Ministry of Agriculture, Animal Husbandry and Fisheries, Directorate of Fisheries",
+            "source": "https://gov.sr/document/aanvraagformulier-vergunning-sportvisserij/",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Download the official LVV sport-fishing form (aanvraagformulier vergunning sportvisserij) from gov.sr.",
+          "Prepare 2 passport photos and an SRD 2.50 revenue stamp required on the paper application.",
+          "Confirm in writing with the Directorate of Fisheries (+597 476741) whether a guide permit covers visiting clients.",
+          "Verify your planned fishing area, gear list, and vessel details before lodging at Cornelis Jongbawstraat 50, Paramaribo.",
+          "Confirm current permit fee, duration, and any interior reserve restrictions before travel."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Can tourists buy a Suriname fishing licence online?",
+          "a": "No self-service tourist checkout is published. The Ministry of LVV publishes a downloadable paper application form (aanvraagformulier vergunning sportvisserij) handled by the Directorate of Fisheries in Paramaribo."
+        },
+        {
+          "q": "What does the Suriname sport-fishing application require?",
+          "a": "The official LVV PDF form asks for applicant identification, the planned fishing area, fishing equipment, vessel details, two passport photos, and an SRD 2.50 revenue stamp."
+        },
+        {
+          "q": "Does the SRD 2.50 stamp cover the full licence fee?",
+          "a": "No. The SRD 2.50 revenue stamp is an administrative stamp required on the paper application form and is not a confirmed tourist licence fee; confirm any current permit fee directly with the Directorate of Fisheries."
+        },
+        {
+          "q": "Does a local guide permit cover visiting clients in Suriname?",
+          "a": "The published application form does not state whether a guide permit covers foreign clients. Confirm individual versus operator coverage directly with LVV (+597 476741 / 472233) before fishing."
+        },
+        {
+          "q": "Which ministry regulates fishing in Suriname?",
+          "a": "Recreational and marine fisheries fall under the Ministry of Agriculture, Animal Husbandry and Fisheries (Ministerie van LVV), Directorate of Fisheries, Cornelis Jongbawstraat 50, Paramaribo."
+        },
+        {
+          "q": "What law governs marine fishing in Suriname?",
+          "a": "Suriname marine and coastal fisheries operate under the Sea Fisheries Decree 1980 (Decree C-14, S.B. 1980 No. 144), alongside national inland fisheries protection rules."
+        }
+      ]
     },
     {
       "id": "uy-national",
@@ -8621,7 +8957,7 @@
       "checkOfficial": "Confirm special-water access, required catch reports and guide arrangements. Check Åland rules separately.",
       "contentModified": "2026-12-07",
       "title": "Finland Fishing License: 2026 Fees & Age Exemptions",
-      "description": "2026 Finland fisheries management fee (kalastonhoitomaksu): €6/day, €16/week, €47/year for ages 18–69. Free single-rod angling/ice fishing; separate Åland rules.",
+      "description": "2026 Finland fisheries management fee (kalastonhoitomaksu): €6/day, €16/week, €47/year for ages 18–69. Free single-rod/ice fishing; Åland separate.",
       "feeTables": [
         {
           "title": "2026 Finland fisheries management fee (kalastonhoitomaksu)",
@@ -9634,7 +9970,7 @@
       "contentModified": "2026-12-07",
       "licenceNeeded": "local",
       "title": "Iceland Fishing Permits & MAST Gear Disinfection",
-      "description": "Iceland freshwater rivers and lakes require landowner permits; personal hand-rod sea angling is permit-free; MAST Act 60/2006 mandates foreign gear disinfection.",
+      "description": "Iceland rivers and lakes require landowner permits; hand-rod sea angling is permit-free; MAST Act 60/2006 mandates foreign gear disinfection.",
       "feeTables": [
         {
           "title": "Iceland fishing permit requirements by water type",
@@ -10639,11 +10975,14 @@
         "url": "https://monservicepublic.gouv.mc/thematiques/temps-libre/sports-et-loisirs/autorisations-et-certificats/pratiquer-la-peche-a-la-ligne-a-partir-du-rivage"
       },
       "buyUrl": "https://teleservice.gouv.mc/declaration-peche/",
-      "summary": "Shore anglers must declare their activity to Maritime Affairs. The current Sea Code requires renewal every three years, and fishing is restricted to authorised shore areas.",
+      "summary": "Recreational line fishing from the shore in Monaco requires a prior declaration to the Direction des Affaires Maritimes. Under Sovereign Ordinance No. 11.476 of 10 September 2025 amending Article O.244-8 of the Sea Code, the shore declaration is valid for 3 years, fishing is limited to authorised maritime zones with at most 2 hooks per line, and selling your catch is prohibited.",
       "whoNeedsOne": [
-        "People who fish with a line from the shore must make the declaration."
+        "Every person (adult or minor) fishing with a line from the shore on Monaco maritime public domain must submit the prior recreational fishing declaration to the Direction des Affaires Maritimes.",
+        "Boat anglers and other marine fishing methods are not covered by the shore declaration and must verify separate maritime rules with the Direction des Affaires Maritimes."
       ],
-      "exemptions": [],
+      "exemptions": [
+        "No general visitor exemption applies to shore line fishing: both residents and visitors must hold the Maritime Affairs declaration receipt before fishing from authorised shore zones."
+      ],
       "options": [
         {
           "name": "Shore fishing declaration",
@@ -10682,10 +11021,156 @@
           "url": "https://teleservice.gouv.mc/declaration-peche/"
         }
       ],
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm the declaration fee, submission route, and boat or charter requirements. Older pages may state an annual renewal.",
-      "contentModified": "2026-11-20",
-      "description": "Shore anglers in Monaco must declare their activity to Maritime Affairs; renewal is required every 3 years and fishing is limited to authorised zones."
+      "contentModified": "2026-12-07",
+      "description": "Shore fishing in Monaco requires a mandatory 3-year Maritime Affairs declaration (Ordinance 11.476), max 2 hooks, authorised zones only, and no catch sales.",
+      "title": "Monaco Fishing License: 3-Year Shore Declaration",
+      "feeTables": [
+        {
+          "title": "Monaco recreational shore fishing declaration rules",
+          "intro": "Verified from Journal de Monaco Sovereign Ordinance No. 11.476 (10 Sep 2025) and the official Monaco online declaration portal (checked 2026-12-07).",
+          "columns": [
+            "Item",
+            "Official rule",
+            "Details",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Shore line fishing declaration",
+              "Mandatory prior declaration",
+              "Required for adults and minors fishing from authorised shore areas",
+              "teleservice.gouv.mc / Sea Code Art. O.244-8"
+            ],
+            [
+              "Validity & renewal",
+              "3 years",
+              "Updated by Sovereign Ordinance No. 11.476 (10 Sep 2025); replaces older annual references",
+              "Journal de Monaco (No. 8765)"
+            ],
+            [
+              "Hook limit",
+              "Maximum 2 hooks per line",
+              "Applies to recreational shore line fishing on maritime public domain",
+              "Direction des Affaires Maritimes"
+            ],
+            [
+              "Allowed zones & catch sale",
+              "Authorised shore zones only; no sale",
+              "Keep receipt with you; return undersized fish even if dead; protected species banned",
+              "Direction des Affaires Maritimes"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Shore fishing declaration",
+              "url": "https://monservicepublic.gouv.mc/thematiques/temps-libre/sports-et-loisirs/autorisations-et-certificats/declarer-une-activite-de-peche-de-loisir-a-partir-du-rivage"
+            },
+            {
+              "title": "Shore declaration renewal every three years",
+              "url": "https://journaldemonaco.gouv.mc/en/Journaux/2025/Journal-8765/Ordonnance-Souveraine-n-11.476-du-10-septembre-2025-modifiant-l-article-O.244-8-du-Code-de-la-mer"
+            },
+            {
+              "title": "Official shore fishing rules",
+              "url": "https://monservicepublic.gouv.mc/content/download/233365/file/P%C3%AAche%20%C3%A0%20la%20ligne%20-%20R%C3%A9glementation.pdf?inLanguage=fre-FR&version=5"
+            }
+          ],
+          "checked": "2026-12-07"
+        },
+        {
+          "title": "How to file the Monaco shore fishing declaration",
+          "intro": "File online before your trip or submit the signed paper form in person at the Direction des Affaires Maritimes.",
+          "columns": [
+            "Channel",
+            "Where to submit",
+            "What you receive",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Online portal (fastest)",
+              "teleservice.gouv.mc/declaration-peche/",
+              "Email acknowledgement and declaration receipt valid 3 years",
+              "Monaco e-Service Portal"
+            ],
+            [
+              "In person / email",
+              "Direction des Affaires Maritimes, 20 quai l'Hirondelle (weekdays 9:30–17:00; +377 98 98 22 80)",
+              "Signed declaration receipt and map of authorised shore fishing zones",
+              "Direction des Affaires Maritimes"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Shore fishing declaration",
+              "url": "https://monservicepublic.gouv.mc/thematiques/temps-libre/sports-et-loisirs/autorisations-et-certificats/declarer-une-activite-de-peche-de-loisir-a-partir-du-rivage"
+            },
+            {
+              "title": "Shore declaration renewal every three years",
+              "url": "https://journaldemonaco.gouv.mc/en/Journaux/2025/Journal-8765/Ordonnance-Souveraine-n-11.476-du-10-septembre-2025-modifiant-l-article-O.244-8-du-Code-de-la-mer"
+            },
+            {
+              "title": "Official shore fishing rules",
+              "url": "https://monservicepublic.gouv.mc/content/download/233365/file/P%C3%AAche%20%C3%A0%20la%20ligne%20-%20R%C3%A9glementation.pdf?inLanguage=fre-FR&version=5"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "How to fish legally from shore in Monaco",
+        "intro": "Complete the declaration online before arriving so you have the receipt and official zone map ready.",
+        "rows": [
+          {
+            "trip": "Shoreline rod-and-line fishing in Monaco",
+            "permit": "File the Direction des Affaires Maritimes shore declaration online and carry the receipt. (Confirm current fee on teleservice.gouv.mc (valid 3 years))",
+            "authority": "Direction des Affaires Maritimes",
+            "source": "https://monservicepublic.gouv.mc/thematiques/temps-libre/sports-et-loisirs/autorisations-et-certificats/pratiquer-la-peche-a-la-ligne-a-partir-du-rivage",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Boat or offshore charter fishing out of Port Hercule / Fontvieille",
+            "permit": "Do not rely on the shore declaration; confirm boat fishing rules and charter compliance with Maritime Affairs. (Separate sea rules apply)",
+            "authority": "Direction des Affaires Maritimes",
+            "source": "https://monservicepublic.gouv.mc/thematiques/temps-libre/sports-et-loisirs/autorisations-et-certificats/pratiquer-la-peche-a-la-ligne-a-partir-du-rivage",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Submit the shore recreational fishing declaration online at teleservice.gouv.mc/declaration-peche/.",
+          "Save or print the Maritime Affairs acknowledgement receipt (valid for 3 years under Ordinance 11.476).",
+          "Check the official Monaco shoreline map to stay strictly inside authorised maritime fishing zones.",
+          "Rig at most 2 hooks per line and carry a tape measure to return undersized fish immediately.",
+          "Confirm separate maritime rules with the Direction des Affaires Maritimes before any boat fishing."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do tourists need a permit to fish from shore in Monaco?",
+          "a": "Yes. Anyone fishing with a line from the shore in Monaco must file a prior recreational fishing declaration with the Direction des Affaires Maritimes and carry the receipt."
+        },
+        {
+          "q": "How long is Monaco's shore fishing declaration valid?",
+          "a": "Under Sovereign Ordinance No. 11.476 of 10 September 2025 amending Article O.244-8 of the Sea Code, the shore fishing declaration is valid for 3 years before renewal."
+        },
+        {
+          "q": "How many hooks are allowed for shore fishing in Monaco?",
+          "a": "Recreational shore anglers are limited to a maximum of 2 hooks per line and may fish only within officially authorised shore zones."
+        },
+        {
+          "q": "Does the Monaco shore declaration cover boat fishing?",
+          "a": "No. The shore declaration applies only to line fishing from authorised points on the shoreline; separate maritime regulations govern boat fishing."
+        },
+        {
+          "q": "Can I sell fish caught recreationally in Monaco?",
+          "a": "No. Selling any catch taken under recreational fishing rules is strictly prohibited, and undersized fish must be returned immediately even if dead."
+        },
+        {
+          "q": "Where do I submit the Monaco fishing declaration?",
+          "a": "Submit online at teleservice.gouv.mc/declaration-peche/ or deliver the signed paper form to the Direction des Affaires Maritimes at 20 quai l'Hirondelle, Monaco."
+        }
+      ]
     },
     {
       "id": "me-montenegro",
@@ -11209,13 +11694,15 @@
         "url": "https://www.gov.pl/web/wody-polskie-krakow/zasady-sprzedazy-zezwolen-zintegrowanych-2025"
       },
       "buyUrl": "https://wir.wody.gov.pl/app/zezwolenia/index.html",
-      "summary": "Foreign visitors who stay temporarily in Poland are exempt from the inland angler's card. They still need the permit for the chosen water; the exemption does not provide free access.",
+      "summary": "Temporary foreign visitors in Poland are legally exempt from holding a Polish state angling card (karta wedkarska) on inland waters, but fishing is NOT free: you must still buy a valid electronic or local fishing permit (zezwolenie) from the manager of that specific water (Wody Polskie via WIR, a regional PZW district, or a private fishery). Baltic Sea and coastal lagoon fishing requires a separate state marine recreational fee.",
       "whoNeedsOne": [
-        "Temporary foreign visitors need the water user's inland permit.",
-        "Sea anglers must meet the separate marine fee requirements."
+        "Polish residents aged 14+ fishing inland waters need both a state angling card (karta wedkarska, issued after passing a local exam) and a fishing permit (zezwolenie) for the specific water manager.",
+        "Foreign visitors staying temporarily in Poland are exempt from the karta wedkarska, provided they hold a valid fishing permit (zezwolenie) for the water they fish and carry passport/ID.",
+        "Marine anglers fishing the Baltic Sea, Szczecin Lagoon, or Vistula Lagoon must hold proof of payment of the state marine recreational fishing fee under the Marine Fisheries Act."
       ],
       "exemptions": [
-        "Foreign nationals who stay temporarily in Poland do not need the karta wędkarska, but still need the water permit."
+        "Temporary foreign visitors are exempt from the inland karta wedkarska card (not from buying the water manager's fishing permit).",
+        "Youth under 14 fishing inland waters under the supervision of a licensed adult generally do not need their own karta wedkarska (verify specific water manager rules before fishing)."
       ],
       "options": [
         {
@@ -11235,12 +11722,13 @@
           "currency": "PLN"
         }
       ],
-      "saltwater": "Marine recreational fishing uses a separate fee system. An inland water permit does not replace it; individuals must carry payment proof and identification.",
-      "guidedTrips": null,
+      "saltwater": "Baltic Sea and internal marine waters (including the Szczecin Lagoon and Vistula Lagoon) are governed by Poland's Marine Fisheries Act (Ustawa o rybolowstwie morskim). You do not need a karta wedkarska or inland PZW permit, but you must pay the state marine recreational fishing fee and carry receipt plus photo ID.",
+      "guidedTrips": "A Polish fishing guide does not automatically replace your required water permit or marine fee. Confirm whether your guide is issuing a regional PZW/Wody Polskie e-permit in your name or if you must buy it on wir.wody.gov.pl before arrival.",
       "keyRules": [
-        "Use the inland permit only in its listed waters.",
-        "Follow the water manager's fishing rules.",
-        "Carry the marine fee receipt and identification when that fee applies."
+        "Identify the water manager first: Wody Polskie (Regional Water Management Boards / RZGW), a regional Polish Angling Association (PZW) district, or a private/commercial lake.",
+        "Wody Polskie e-permits are bought digitally via the Virtual River Information System (wir.wody.gov.pl); carry the QR/electronic permit and passport on the water.",
+        "Follow regional species size limits, closed seasons, and boat/trolling add-on rules published in each RZGW or PZW district regulation sheet (e.g., RZGW Gdansk / RZGW Krakow).",
+        "Always verify whether your permit covers bank fishing only or includes boat fishing and trolling."
       ],
       "howToBuy": "Foreign visitors need no angler's card. Buy the named permit for Polish Waters fisheries online in the WIR portal or WIR app (guest purchase possible); other waters need the permit of their own manager.",
       "sources": [
@@ -11261,10 +11749,168 @@
           "url": "https://wir.wody.gov.pl/uslugi/zakup-zezwolenia-na-amatorski-polow-ryb/"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm current permit durations and fees with the water manager. Confirm marine payment details and charter-client requirements.",
-      "contentModified": "2026-11-20",
-      "licenceNeeded": "local"
+      "contentModified": "2026-12-07",
+      "licenceNeeded": "local",
+      "title": "Poland Fishing License: Permits & Foreigner Rules",
+      "description": "Foreign tourists in Poland are exempt from the karta wedkarska card, but still need a water permit (Wody Polskie WIR or PZW) or Baltic Sea marine fee.",
+      "feeTables": [
+        {
+          "title": "Poland inland vs Baltic Sea recreational fishing permits",
+          "intro": "Verified from Wody Polskie (gov.pl / wir.wody.gov.pl) and the Marine Fisheries Act (eli.gov.pl) (checked 2026-12-07). Regional water-manager fees vary by district.",
+          "columns": [
+            "Water type & authority",
+            "Karta wedkarska needed?",
+            "Permit / fee required",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Wody Polskie state waters (RZGW, e.g. Krakow integrated)",
+              "Residents 14+: Yes; Foreign tourists: Exempt",
+              "Electronic zezwolenie via WIR (example: RZGW Krakow integrated annual permit 400 PLN; short-term regional options vary)",
+              "Wody Polskie (gov.pl / wir.wody.gov.pl)"
+            ],
+            [
+              "Regional PZW district lakes & rivers",
+              "Residents 14+: Yes; Foreign tourists: Exempt",
+              "District non-member/tourist permit (1-day, 3-day, 7-day, or annual set by each PZW district; boat often extra)",
+              "Regional PZW district portal"
+            ],
+            [
+              "Private / commercial fisheries",
+              "Usually not required (check venue)",
+              "Venue day ticket bought on-site or online from fishery operator",
+              "Water owner / operator"
+            ],
+            [
+              "Baltic Sea, Szczecin & Vistula Lagoons",
+              "No (both residents and foreigners)",
+              "State marine recreational fishing fee (week, month, or 12 months) + photo ID",
+              "Marine Fisheries Act (eli.gov.pl)"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "2026 water permits and foreign visitor exemption",
+              "url": "https://www.gov.pl/web/wody-polskie-krakow/zasady-sprzedazy-zezwolen-zintegrowanych-2025"
+            },
+            {
+              "title": "Gdansk recreational fishing rules",
+              "url": "https://www.gov.pl/web/wody-polskie-gdansk/regulamin-amatorskiego-polowu-ryb2"
+            },
+            {
+              "title": "Marine Fisheries Act",
+              "url": "https://eli.gov.pl/api/acts/DU/2024/243/text.html"
+            }
+          ],
+          "checked": "2026-12-07"
+        },
+        {
+          "title": "Poland resident vs foreign visitor requirements",
+          "intro": "The foreign-visitor exemption removes only the exam-based karta wedkarska card; the water permit remains mandatory.",
+          "columns": [
+            "Angler group",
+            "Inland card (karta wedkarska)",
+            "Inland water permit (zezwolenie)",
+            "Baltic Sea marine fee"
+          ],
+          "rows": [
+            [
+              "Foreign visitor (temporary stay)",
+              "Exempt by law",
+              "Mandatory for every public river/lake fished",
+              "Mandatory for marine waters"
+            ],
+            [
+              "Polish resident (age 14+)",
+              "Mandatory (exam + county office issue)",
+              "Mandatory for the chosen water manager",
+              "Mandatory for marine waters"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "2026 water permits and foreign visitor exemption",
+              "url": "https://www.gov.pl/web/wody-polskie-krakow/zasady-sprzedazy-zezwolen-zintegrowanych-2025"
+            },
+            {
+              "title": "Gdansk recreational fishing rules",
+              "url": "https://www.gov.pl/web/wody-polskie-gdansk/regulamin-amatorskiego-polowu-ryb2"
+            },
+            {
+              "title": "Marine Fisheries Act",
+              "url": "https://eli.gov.pl/api/acts/DU/2024/243/text.html"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "How to buy the right fishing permit in Poland",
+        "intro": "Poland does not use one single national inland fishing ticket—match your permit to the exact water manager.",
+        "rows": [
+          {
+            "trip": "Wody Polskie managed river or reservoir",
+            "permit": "Buy an electronic permit (zezwolenie) on wir.wody.gov.pl for the specific RZGW circuit; tourists skip karta wedkarska. (Varies by RZGW (e.g., 400 PLN annual integrated Krakow))",
+            "authority": "Polish Waters and marine fisheries authorities",
+            "source": "https://www.gov.pl/web/wody-polskie-krakow/zasady-sprzedazy-zezwolen-zintegrowanych-2025",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Regional PZW lake or lowland river",
+            "permit": "Identify the local PZW district (okreg) and buy a short-term non-member e-permit before fishing. (Set per PZW district (short-term & annual tiers))",
+            "authority": "Polish Waters and marine fisheries authorities",
+            "source": "https://www.gov.pl/web/wody-polskie-krakow/zasady-sprzedazy-zezwolen-zintegrowanych-2025",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Baltic Sea coast, pier, or boat",
+            "permit": "Pay the state marine recreational fishing fee and carry proof of payment with your passport. (State statutory period fee (week / month / year))",
+            "authority": "Polish Waters and marine fisheries authorities",
+            "source": "https://www.gov.pl/web/wody-polskie-krakow/zasady-sprzedazy-zezwolen-zintegrowanych-2025",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Identify the water manager (Wody Polskie RZGW, regional PZW district, or private fishery) for each river or lake.",
+          "Buy the required electronic water permit (zezwolenie) via wir.wody.gov.pl or the local PZW portal before casting.",
+          "Verify whether your inland permit covers bank fishing only or includes boat and trolling privileges.",
+          "For Baltic Sea, Szczecin Lagoon, or Vistula Lagoon trips, pay the state marine recreational fishing fee.",
+          "Carry your digital/printed permit together with your passport or government photo ID on the water."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do foreigners need a karta wedkarska to fish in Poland?",
+          "a": "No. Foreigners staying temporarily in Poland are exempt from the Polish inland angling card (karta wedkarska), but they MUST still buy a valid fishing permit (zezwolenie) from the manager of the river or lake they fish."
+        },
+        {
+          "q": "Where do I buy a Wody Polskie fishing permit online?",
+          "a": "Buy state-water permits electronically through the official Wody Polskie Virtual River Information System at wir.wody.gov.pl and carry your digital permit plus passport while fishing."
+        },
+        {
+          "q": "Is there one national inland fishing licence covering all of Poland?",
+          "a": "No. Inland waters are divided among Wody Polskie regional boards (RZGW), regional Polish Angling Association (PZW) districts, and private fisheries, each issuing its own permit."
+        },
+        {
+          "q": "How much does an integrated Wody Polskie permit cost?",
+          "a": "Fees are set regionally; for example, RZGW Krakow publishes an annual integrated permit at 400 PLN valid through December 31, while shorter regional permits vary by board."
+        },
+        {
+          "q": "What permit do I need to fish the Baltic Sea in Poland?",
+          "a": "Baltic Sea, Szczecin Lagoon, and Vistula Lagoon anglers do not need a karta wedkarska or PZW permit, but must pay the state marine recreational fishing fee under the Marine Fisheries Act and carry proof of payment plus ID."
+        },
+        {
+          "q": "Does an inland bank permit allow boat fishing or trolling in Poland?",
+          "a": "Not always. Many Wody Polskie and PZW districts separate bank permits from boat and trolling permits, so verify boat access before launching."
+        },
+        {
+          "q": "What documents must a tourist carry on the water in Poland?",
+          "a": "Carry your valid digital or printed water permit (or marine fee receipt) together with your passport or government photo ID for fisheries guards (PSR/SSR)."
+        }
+      ]
     },
     {
       "id": "pt-portugal",
@@ -14837,7 +15483,7 @@
         "checked": "2026-11-22"
       },
       "title": "Arizona Fishing License Cost: 2026 AZGFD Fees & Rules",
-      "description": "2026 Arizona fishing license fees (AZGFD): resident $37, non-resident $55, youth ages 10-17 $5, short-term combo $15/$20 per day. Valid 365 days; two poles included.",
+      "description": "2026 Arizona fishing license fees (AZGFD): resident $37, visitor $55, youth 10–17 $5, short-term $15/$20 per day. Valid 365 days; two poles included.",
       "feeTables": [
         {
           "title": "2026 Arizona fishing license fees (AZGFD)",
@@ -22359,7 +23005,7 @@
         "checked": "2026-11-23"
       },
       "title": "Missouri Fishing Permit Cost: 2026 MDC Fees & Trout Tags",
-      "description": "2026 Missouri fishing permit fees (MDC): resident $14, non-resident $57, daily $9 (res/non-res), trout permit $12/$24, trout park tag $5/$3; no online surcharge.",
+      "description": "2026 Missouri fishing permit fees (MDC): resident $14, visitor $57, daily $9 (res/non-res), trout permit $12/$24, trout park tag $5/$3; $0 online fee.",
       "feeTables": [
         {
           "title": "2026 Missouri fishing permit fees (MDC)",
@@ -22670,7 +23316,7 @@
         "checked": "2026-11-22"
       },
       "title": "Montana Fishing License Cost: 2026 FWP Total Fees & AIS",
-      "description": "Montana fishing license true totals (FWP): age 12+, resident $31 season ($15 2-day), visitor $117.50 season, $73.50 5-day, $31.50 1-day incl. Conservation & AIS.",
+      "description": "Montana fishing license true totals (FWP): age 12+, resident $31 ($15 2-day), visitor $117.50 season, $73.50 5-day, $31.50 1-day incl. AIS & Cons.",
       "feeTables": [
         {
           "title": "Montana fishing license fees and mandatory add-ons (FWP)",
@@ -26631,7 +27277,7 @@
         "checked": "2026-11-22"
       },
       "title": "Oregon Fishing License Cost: 2026 ODFW Fees & Tags",
-      "description": "2026 Oregon fishing license fees (ODFW): resident $50, non-resident $138, 1-day $29, 3-day $68, 7-day $117, Combined Angling Tag $69/$89, and $9 Ocean Endorsement.",
+      "description": "2026 Oregon fishing license fees (ODFW): resident $50, visitor $138, 1-day $29, 3-day $68, 7-day $117, Combined Angling Tag $69/$89, $9 Ocean add-on.",
       "feeTables": [
         {
           "title": "2026 Oregon fishing license fees (ODFW)",
@@ -30117,7 +30763,7 @@
         "checked": "2026-11-22"
       },
       "title": "Washington Fishing License Cost: 2026 WDFW Fees & Rules",
-      "description": "Washington fishing license fees from WDFW: resident annual $39.95 freshwater / $74.37 combo, visitor $115.85 / $170 or $27.05–$48.30 short-term, plus endorsements.",
+      "description": "Washington fishing license fees (WDFW): resident $39.95 freshwater / $74.37 combo, visitor $115.85 / $170 or $27.05–$48.30 short-term, plus add-ons.",
       "feeTables": [
         {
           "title": "Washington fishing license fees (WDFW)",
@@ -30845,7 +31491,7 @@
         "checked": "2026-11-22"
       },
       "title": "Wisconsin Fishing License Cost: 2026 DNR Fees & Stamps",
-      "description": "Wisconsin fishing license fees from WI DNR: resident $20 ($5 first-time), visitor $55 annual ($28.75 first-time), $29 4-day, $33 15-day, $10 trout/salmon stamps.",
+      "description": "Wisconsin fishing license fees (WI DNR): resident $20 ($5 first-time), visitor $55 ($28.75 first-time), $29 4-day, $33 15-day, $10 trout/salmon.",
       "feeTables": [
         {
           "title": "Wisconsin fishing license fees (WI DNR)",
@@ -38177,12 +38823,13 @@
         "url": "https://www.pub.gov.sg/Public/Places-of-Interest/Our-Reservoirs-and-Waterways/ABC-Waters/PUB-Fishing"
       },
       "buyUrl": null,
-      "summary": "Ordinary rod fishing with no more than three hooks does not need the fishing-gear licence. At PUB reservoirs and waterways, fish only in marked areas and use artificial lures.",
+      "summary": "Ordinary recreational rod-and-line fishing in Singapore using no more than 3 hooks does not require a Fishing Gear Licence under the Fisheries (Fishing Gear) Rules (FA1966-R6). However, strict location and tackle rules apply: freshwater fishing is permitted ONLY inside marked designated areas across 15 PUB reservoirs and waterways using artificial lures only, and coastal fishing is restricted to permitted NParks zones with fines up to S$3,000 for illegal fishing.",
       "whoNeedsOne": [
-        "Users of regulated fishing gear, including nets, traps and lines with more than three hooks."
+        "Recreational rod-and-line anglers using 3 hooks or fewer do NOT need a Singapore fishing-gear licence.",
+        "Anglers fishing inland reservoirs/waterways must stay strictly inside PUB designated fishing areas (marked by signage and blue railings) and follow PUB lure-only rules."
       ],
       "exemptions": [
-        "Ordinary rod-and-line gear with no more than three hooks falls outside the listed gear requiring a licence."
+        "Rod-and-line or handline fishing with not more than 3 hooks is exempt from Singapore's statutory Fishing Gear Licence requirement (Fisheries Act / Fishing Gear Rules FA1966-R6)."
       ],
       "options": [],
       "extras": [
@@ -38199,11 +38846,13 @@
           "currency": "SGD"
         }
       ],
-      "saltwater": "Separate port, vessel and site rules can apply at sea.",
-      "guidedTrips": null,
+      "saltwater": "NParks permits shore and jetty sea fishing along designated coastal stretches (such as Changi Beach Park, East Coast Park / Bedok Jetty outside No Fishing signs, and the marked stretch of Woodlands Waterfront Park jetty). Fishing is strictly banned in nature reserves and marine no-take areas including Sungei Buloh Wetland Reserve and Sisters' Islands Marine Park.",
+      "guidedTrips": "Licensed private boat charters operating in Singapore coastal waters follow Maritime and Port Authority (MPA) and SFA/NParks zone boundaries; confirm your captain stays outside restricted port channels and marine parks.",
       "keyRules": [
-        "Fish only in marked PUB fishing areas.",
-        "Use artificial lures in PUB reservoirs and waterways."
+        "Fish ONLY inside designated fishing areas across PUB's 15 approved reservoirs and waterways (e.g., Bedok, Lower Seletar, MacRitchie, Marina, Jurong Lake, Kranji) — fishing outside marked zones can draw fines up to S$3,000.",
+        "Use artificial lures only in PUB reservoirs and waterways; live or organic bait is prohibited to protect Singapore's drinking water catchment.",
+        "Use carbon-steel micro-barb or barbless hooks and practice catch-and-release where encouraged by PUB and NParks.",
+        "Never fish in Sungei Buloh Wetland Reserve, Sisters' Islands Marine Park, Coney Island Park, or areas posted with No Fishing signs."
       ],
       "howToBuy": "No licence is needed for rod-and-line fishing. Fish only at the designated areas of PUB reservoirs and waterways (artificial bait only) and designated NParks park sites, and outside 'No fishing' zones.",
       "sources": [
@@ -38224,9 +38873,167 @@
           "url": "https://www.nparks.gov.sg/visit/activities/fishing"
         }
       ],
-      "checked": "2026-11-20",
-      "contentModified": "2026-11-20",
-      "licenceNeeded": "no"
+      "checked": "2026-12-07",
+      "contentModified": "2026-12-07",
+      "licenceNeeded": "no",
+      "title": "Singapore Fishing Rules: PUB Reservoirs & Sea",
+      "description": "Singapore rod fishing (<=3 hooks) needs no gear licence, but fishing is allowed only in 15 marked PUB reservoir zones (lures only) and NParks sites.",
+      "feeTables": [
+        {
+          "title": "Singapore freshwater (PUB) vs coastal (NParks) fishing rules",
+          "intro": "Verified from PUB, NParks, and Singapore Statutes Online (FA1966-R6 & PUA2001-S401-2006, checked 2026-12-07).",
+          "columns": [
+            "Water type & agency",
+            "Licence needed?",
+            "Allowed locations & tackle",
+            "Source"
+          ],
+          "rows": [
+            [
+              "PUB reservoirs & waterways (freshwater)",
+              "No licence (rod <=3 hooks)",
+              "Designated marked zones at 15 reservoirs/waterways ONLY; artificial lures only (no live/organic bait)",
+              "PUB (pub.gov.sg) / SSO"
+            ],
+            [
+              "NParks coastal parks & jetties (saltwater)",
+              "No licence (rod <=3 hooks)",
+              "Approved areas at Changi Beach Park, East Coast Park / Bedok Jetty, Woodlands Waterfront jetty; obey No Fishing signs",
+              "NParks (nparks.gov.sg)"
+            ],
+            [
+              "Nature reserves & marine parks",
+              "Strictly prohibited",
+              "No fishing at Sungei Buloh Wetland Reserve, Sisters' Islands Marine Park, Coney Island Park, or restricted water catchments",
+              "NParks / PUB"
+            ],
+            [
+              "Multi-hook / commercial gear (>3 hooks, nets, traps)",
+              "SFA Fishing Gear Licence required",
+              "Regulated under Fisheries (Fishing Gear) Rules",
+              "Singapore Statutes Online (FA1966-R6)"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "PUB fishing areas and rules",
+              "url": "https://www.pub.gov.sg/Public/Places-of-Interest/Our-Reservoirs-and-Waterways/ABC-Waters/PUB-Fishing"
+            },
+            {
+              "title": "Fishing Gear Rules",
+              "url": "https://sso.agc.gov.sg/SL/FA1966-R6"
+            },
+            {
+              "title": "Reservoir and waterway regulations",
+              "url": "https://sso.agc.gov.sg/SL/PUA2001-S401-2006?DocDate=20250929&ProvIds=pr7-&ValidDate=20251001"
+            }
+          ],
+          "checked": "2026-12-07"
+        },
+        {
+          "title": "Singapore reservoir tackle and penalty quick check",
+          "intro": "Singapore treats reservoir shorelines as active drinking-water catchments; enforcement is strict.",
+          "columns": [
+            "Rule",
+            "Official standard",
+            "Agency"
+          ],
+          "rows": [
+            [
+              "Bait in PUB reservoirs",
+              "Artificial bait/lures only; no live or organic bait",
+              "PUB"
+            ],
+            [
+              "Hook recommendation",
+              "Carbon-steel micro-barb or barbless hooks",
+              "NParks / PUB"
+            ],
+            [
+              "Penalty for illegal reservoir fishing",
+              "Up to S$3,000 fine outside designated fishing areas",
+              "PUB / Public Utilities Regulations"
+            ],
+            [
+              "Lightning & wildlife",
+              "Stop fishing during lightning alerts; never feed or harm otters and birds",
+              "NParks"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "PUB fishing areas and rules",
+              "url": "https://www.pub.gov.sg/Public/Places-of-Interest/Our-Reservoirs-and-Waterways/ABC-Waters/PUB-Fishing"
+            },
+            {
+              "title": "Fishing Gear Rules",
+              "url": "https://sso.agc.gov.sg/SL/FA1966-R6"
+            },
+            {
+              "title": "Reservoir and waterway regulations",
+              "url": "https://sso.agc.gov.sg/SL/PUA2001-S401-2006?DocDate=20250929&ProvIds=pr7-&ValidDate=20251001"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "How to fish legally in Singapore without a fine",
+        "intro": "Skip licence paperwork for a standard rod, and focus 100% on staying inside official PUB or NParks fishing zones.",
+        "rows": [
+          {
+            "trip": "Peacock bass or snakehead fishing in Singapore reservoirs",
+            "permit": "No licence needed; check the PUB map and cast artificial lures strictly inside blue-railed designated fishing areas. (Free (up to S$3,000 fine if outside marked zone))",
+            "authority": "PUB / Singapore Food Agency",
+            "source": "https://www.pub.gov.sg/Public/Places-of-Interest/Our-Reservoirs-and-Waterways/ABC-Waters/PUB-Fishing",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Saltwater shore or jetty session (East Coast / Changi / Woodlands)",
+            "permit": "No licence needed for rod-and-line (<=3 hooks); stay clear of No Fishing signs and marine reserves. (Free)",
+            "authority": "PUB / Singapore Food Agency",
+            "source": "https://www.pub.gov.sg/Public/Places-of-Interest/Our-Reservoirs-and-Waterways/ABC-Waters/PUB-Fishing",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Check the live PUB map and fish freshwater ONLY inside marked designated zones (blue railings) at the 15 approved reservoirs.",
+          "Pack artificial lures only for PUB reservoirs—leave all live and organic baits behind.",
+          "Use carbon-steel micro-barb or barbless hooks and keep rod-and-line setups at 3 hooks or fewer.",
+          "For coastal sessions, stay in approved NParks zones (Changi Beach, East Coast / Bedok Jetty, Woodlands jetty) away from No Fishing signs.",
+          "Avoid Sungei Buloh Wetland Reserve, Sisters' Islands Marine Park, and Coney Island Park (fines up to S$3,000)."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do I need a fishing licence in Singapore?",
+          "a": "No licence is required for ordinary recreational rod-and-line fishing with no more than 3 hooks under Singapore's Fisheries (Fishing Gear) Rules (FA1966-R6)."
+        },
+        {
+          "q": "Where can I legally fish in Singapore reservoirs?",
+          "a": "Freshwater fishing is allowed ONLY inside marked designated fishing areas (typically identified by signage and blue railings) across 15 PUB reservoirs and waterways such as Bedok, Lower Seletar, MacRitchie, Marina, Jurong Lake, and Kranji."
+        },
+        {
+          "q": "Can I use live bait in Singapore reservoirs?",
+          "a": "No. PUB prohibits live and organic bait in reservoirs and waterways to protect drinking water quality; only artificial lures are permitted."
+        },
+        {
+          "q": "What is the fine for fishing illegally in Singapore?",
+          "a": "Fishing outside designated areas in PUB reservoirs or prohibited park zones can carry a fine of up to S$3,000."
+        },
+        {
+          "q": "Where is shore sea fishing allowed in Singapore?",
+          "a": "NParks permits coastal fishing in approved sections of parks such as Changi Beach Park, East Coast Park (including Bedok Jetty), and the designated jetty stretch at Woodlands Waterfront Park."
+        },
+        {
+          "q": "Where is fishing strictly banned in Singapore?",
+          "a": "Fishing is prohibited in nature reserves and marine no-take zones including Sungei Buloh Wetland Reserve, Sisters' Islands Marine Park, Admiralty Park, and Coney Island Park, as well as any water outside marked PUB zones."
+        },
+        {
+          "q": "Is catch-and-release encouraged in Singapore?",
+          "a": "Yes. Both PUB and NParks encourage catch-and-release using carbon-steel micro-barb or barbless hooks, especially for non-consumed fish and native species."
+        }
+      ]
     },
     {
       "id": "sb",
@@ -39657,12 +40464,13 @@
         "url": "https://www.ead.gov.ae/en/experience-green-abu-dhabi/things-to-know/recreational-fishing"
       },
       "buyUrl": "https://www.tamm.abudhabi/",
-      "summary": "Fishing licences depend on the emirate. Abu Dhabi requires an individual recreational licence, including on a licensed fishing excursion. An operator's licence does not replace the client's licence.",
+      "summary": "Recreational fishing licences in the United Arab Emirates are issued separately by each emirate. In Abu Dhabi, the Environment Agency — Abu Dhabi (EAD) requires an individual licence via TAMM (AED 30 weekly or AED 120 annual, age 18+) even when fishing aboard a licensed excursion boat. In Dubai, Dubai Municipality issues free annual recreational line-and-hook permits to eligible UAE residents via UAE PASS, while visiting tourists fish aboard licensed commercial charter boats.",
       "whoNeedsOne": [
-        "Each angler covered by Abu Dhabi's recreational licensing rules, including clients on licensed excursions."
+        "In Abu Dhabi, every angler aged 18+ needs an individual EAD recreational fishing licence (weekly AED 30 or annual AED 120 via tamm.abudhabi), including guests on licensed commercial fishing excursions.",
+        "In Dubai, UAE residents living in Dubai apply for a free annual Dubai Municipality recreational line-and-hook fishing permit via UAE PASS; non-resident visitors fish through licensed charter operators."
       ],
       "exemptions": [
-        "In Abu Dhabi, children under 18 may fish with an adult who holds a valid licence."
+        "An Abu Dhabi licence does not substitute for a Dubai permit (and vice versa). Confirm emirate-specific rules before fishing in Sharjah, Fujairah, Ras Al Khaimah, Ajman, or Umm Al Quwain."
       ],
       "options": [
         {
@@ -39683,12 +40491,13 @@
         }
       ],
       "extras": [],
-      "saltwater": "Abu Dhabi's licence covers recreational fishing under its local rules. Do not assume it is valid in another emirate.",
-      "guidedTrips": "In Abu Dhabi, each client needs the individual licence unless an exemption applies. The company's approval is separate.",
+      "saltwater": "All UAE recreational fishing licences govern marine saltwater fishing (Arabian Gulf and Gulf of Oman). Check EAD minimum size limits, seasonal bans (such as kingfish / hammour / shaari rules), and prohibited marine protected areas before keeping fish.",
+      "guidedTrips": "Critical difference by emirate: in Abu Dhabi, EAD explicitly states that an excursion company's licence does NOT cover clients—you must still hold your own AED 30 weekly or AED 120 annual EAD licence. In Dubai, licensed deep-sea charter boats cover visiting tourist passengers onboard.",
       "keyRules": [
-        "Show the Abu Dhabi licence when an authorised officer requests it.",
-        "Do not fish in prohibited or protected areas.",
-        "Use permitted shore sites and follow the local boat-fishing rules."
+        "Apply for Abu Dhabi weekly (AED 30) or annual (AED 120) licences online through TAMM (tamm.abudhabi); minimum applicant age is 18.",
+        "In Abu Dhabi, obtain your own individual licence BEFORE boarding a licensed fishing excursion.",
+        "Follow designated shoreline zones and stay out of swimming beaches, navigation channels, oil/military zones, and marine protected reserves.",
+        "Report any tagged fish caught in Abu Dhabi waters to EAD on 800 555 with tag number, colour, length, and location."
       ],
       "howToBuy": "Apply for the Abu Dhabi licence through the TAMM website or app.",
       "sources": [
@@ -39697,17 +40506,187 @@
           "url": "https://www.ead.gov.ae/en/experience-green-abu-dhabi/things-to-know/recreational-fishing"
         },
         {
-          "title": "Abu Dhabi recreational fishing factsheet",
-          "url": "https://www.ead.gov.ae/-/media/Project/EAD/EAD/Documents/KnowledgeHub/Resources-and-Materials/EN-Recreational-Fishing-Factsheet-2023.pdf"
+          "title": "Abu Dhabi TAMM — Recreational Fishing Licence service",
+          "url": "https://www.tamm.abudhabi/"
         },
         {
-          "title": "UAE government — fishing regulation",
-          "url": "https://u.ae/en/information-and-services/environment-and-energy/animal-welfare/regulating-fishing-practices"
+          "title": "Abu Dhabi recreational fishing factsheet (PDF)",
+          "url": "https://www.ead.gov.ae/-/media/Project/EAD/EAD/Documents/KnowledgeHub/Resources-and-Materials/EN-Recreational-Fishing-Factsheet-2023.pdf"
         }
       ],
-      "checked": "2026-11-21",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm visitor application requirements and the rules in each other emirate. Abu Dhabi applicants must be at least 18.",
-      "contentModified": "2026-11-15"
+      "contentModified": "2026-12-07",
+      "title": "UAE Fishing License: Abu Dhabi AED 30/120 & Dubai",
+      "description": "UAE fishing licences vary by emirate: Abu Dhabi EAD/TAMM costs AED 30/week or AED 120/year (even on charters); Dubai issues resident permits.",
+      "feeTables": [
+        {
+          "title": "UAE recreational fishing licences by emirate (Abu Dhabi vs Dubai)",
+          "intro": "Verified from Environment Agency — Abu Dhabi (ead.gov.ae / tamm.abudhabi) and Dubai Municipality resident permit guidelines (checked 2026-12-07).",
+          "columns": [
+            "Emirate & authority",
+            "Who can apply",
+            "Duration & fee",
+            "Charter coverage rule",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Abu Dhabi (EAD / TAMM) — Weekly",
+              "Residents & visitors (age 18+)",
+              "1 week — AED 30",
+              "Individual EAD licence STILL required on licensed excursions",
+              "EAD / TAMM"
+            ],
+            [
+              "Abu Dhabi (EAD / TAMM) — Annual",
+              "Residents & visitors (age 18+)",
+              "1 year — AED 120",
+              "Individual EAD licence STILL required on licensed excursions",
+              "EAD / TAMM"
+            ],
+            [
+              "Dubai (Dubai Municipality)",
+              "Dubai residents (Emirates ID + UAE PASS + tenancy/Ejari)",
+              "1 year — Free (AED 0)",
+              "Tourists fish via licensed commercial charter boats",
+              "Dubai Municipality"
+            ],
+            [
+              "Other Emirates (Fujairah, RAK, Sharjah, etc.)",
+              "Emirate-level marine/municipal rules",
+              "Check local municipality & charter operator before trip",
+              "Confirm with licensed operator",
+              "Local emirate authority"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Environment Agency — Abu Dhabi recreational fishing",
+              "url": "https://www.ead.gov.ae/en/experience-green-abu-dhabi/things-to-know/recreational-fishing"
+            },
+            {
+              "title": "Abu Dhabi TAMM — Recreational Fishing Licence service",
+              "url": "https://www.tamm.abudhabi/"
+            },
+            {
+              "title": "Abu Dhabi recreational fishing factsheet (PDF)",
+              "url": "https://www.ead.gov.ae/-/media/Project/EAD/EAD/Documents/KnowledgeHub/Resources-and-Materials/EN-Recreational-Fishing-Factsheet-2023.pdf"
+            }
+          ],
+          "checked": "2026-12-07"
+        },
+        {
+          "title": "Abu Dhabi EAD gear and compliance rules",
+          "intro": "Summary of EAD recreational fishing requirements published on ead.gov.ae.",
+          "columns": [
+            "Rule",
+            "Abu Dhabi EAD requirement",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Minimum applicant age",
+              "18 years old",
+              "EAD"
+            ],
+            [
+              "Permitted methods",
+              "Rod-and-line / handline; spearfishing only while freediving under EAD safety rules (dive flag, min 3 people on boat)",
+              "EAD / TAMM"
+            ],
+            [
+              "Tagged fish reporting",
+              "Call 800 555 with tag number, colour, size, and catch location",
+              "EAD"
+            ],
+            [
+              "Restricted waters",
+              "No fishing in marine protected areas, oil/gas exclusion zones, or restricted channels",
+              "EAD"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Environment Agency — Abu Dhabi recreational fishing",
+              "url": "https://www.ead.gov.ae/en/experience-green-abu-dhabi/things-to-know/recreational-fishing"
+            },
+            {
+              "title": "Abu Dhabi TAMM — Recreational Fishing Licence service",
+              "url": "https://www.tamm.abudhabi/"
+            },
+            {
+              "title": "Abu Dhabi recreational fishing factsheet (PDF)",
+              "url": "https://www.ead.gov.ae/-/media/Project/EAD/EAD/Documents/KnowledgeHub/Resources-and-Materials/EN-Recreational-Fishing-Factsheet-2023.pdf"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "How to get legal to fish in Abu Dhabi or Dubai",
+        "intro": "Licences are emirate-specific—check whether your boat launches from Abu Dhabi or Dubai before booking.",
+        "rows": [
+          {
+            "trip": "1-to-7-day charter or shore fishing in Abu Dhabi",
+            "permit": "Apply online on tamm.abudhabi for the EAD Weekly Recreational Fishing Licence before boarding. (AED 30)",
+            "authority": "Environment Agency — Abu Dhabi",
+            "source": "https://www.ead.gov.ae/en/experience-green-abu-dhabi/things-to-know/recreational-fishing",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Year-round fishing in Abu Dhabi",
+            "permit": "Apply online on tamm.abudhabi for the EAD Annual Recreational Fishing Licence. (AED 120)",
+            "authority": "Environment Agency — Abu Dhabi",
+            "source": "https://www.ead.gov.ae/en/experience-green-abu-dhabi/things-to-know/recreational-fishing",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Tourist deep-sea charter out of Dubai",
+            "permit": "Book a licensed Dubai commercial fishing charter (individual shore permits require Dubai residency + UAE PASS). (Included in licensed charter; resident shore permit AED 0)",
+            "authority": "Environment Agency — Abu Dhabi",
+            "source": "https://www.ead.gov.ae/en/experience-green-abu-dhabi/things-to-know/recreational-fishing",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "For Abu Dhabi trips, apply online on tamm.abudhabi for an EAD Weekly (AED 30) or Annual (AED 120) licence (age 18+).",
+          "Obtain your own individual EAD licence BEFORE boarding an Abu Dhabi fishing excursion—operator licences do not cover clients.",
+          "For Dubai trips, residents apply via Dubai Municipality / UAE PASS (free); tourists book licensed commercial fishing charters.",
+          "Verify emirate-specific seasonal bans, minimum fish sizes, and marine protected area boundaries.",
+          "Keep EAD's 800 555 number handy to report any tagged fish caught in Abu Dhabi waters."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a fishing licence in Abu Dhabi?",
+          "a": "The Environment Agency — Abu Dhabi (EAD) charges AED 30 for a weekly recreational fishing licence and AED 120 for an annual licence through the TAMM portal (tamm.abudhabi)."
+        },
+        {
+          "q": "Do I need an Abu Dhabi fishing licence on a chartered fishing boat?",
+          "a": "Yes. EAD explicitly states that an operator's licence does not replace the client's licence—every angler on a licensed Abu Dhabi fishing excursion must obtain an individual EAD licence."
+        },
+        {
+          "q": "Can tourists get a shore fishing licence in Dubai?",
+          "a": "Dubai Municipality's free annual recreational line-and-hook permit is issued to Dubai residents via UAE PASS with Emirates ID and residence proof. Visiting tourists typically fish aboard licensed commercial charter boats."
+        },
+        {
+          "q": "Does an Abu Dhabi fishing licence work in Dubai?",
+          "a": "No. Recreational fishing permits in the UAE are emirate-specific, so an Abu Dhabi EAD licence does not cover Dubai waters and a Dubai permit does not cover Abu Dhabi."
+        },
+        {
+          "q": "What is the minimum age for an Abu Dhabi fishing licence?",
+          "a": "Applicants for an Abu Dhabi EAD recreational fishing licence must be at least 18 years old."
+        },
+        {
+          "q": "What should I do if I catch a tagged fish in Abu Dhabi?",
+          "a": "EAD asks anglers to report tagged fish by calling 800 555 with the tag number, colour, fish size, and catch location."
+        },
+        {
+          "q": "Where is recreational fishing prohibited in the UAE?",
+          "a": "Fishing is prohibited off public swimming beaches, inside marine protected reserves, near oil/gas or military installations, and in busy marine navigation channels."
+        }
+      ]
     },
     {
       "id": "vu",

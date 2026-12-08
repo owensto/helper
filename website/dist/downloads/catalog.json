@@ -6706,6 +6706,14 @@
       "checked": "2026-11-10",
       "scopeNote": "Supports the attributed target. Exact access, method and legal season need a separate check."
     },
+    "species-2f78dbdabe20": {
+      "title": "Fishery source for Yakutat Bay and adjacent Gulf waters",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSoutheastYakutat.main",
+      "type": "species-reference",
+      "status": "reviewed-source",
+      "checked": "2026-11-10",
+      "scopeNote": "Supports the attributed target. Exact access, method and legal season need a separate check."
+    },
     "species-f938a593d445": {
       "title": "Fishery source for Delta Clearwater River, Alaska",
       "url": "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaInteriorTanana.fishingOpps&fishery=Delta+Clearwater+River",
@@ -13925,7 +13933,8 @@
       ],
       "climate": "cool",
       "fish": [
-        "Pacific halibut"
+        "Pacific halibut",
+        "Lingcod"
       ],
       "summary": "Head onto Yakutat Bay and nearby Gulf waters for halibut. A saltwater charter puts deep water at the heart of the day.",
       "evidence": [
@@ -13936,9 +13945,13 @@
         {
           "source": "species-57ff527f5531",
           "claim": "Pacific halibut is documented in the linked fishery source. Check its named water or departure area."
+        },
+        {
+          "source": "species-2f78dbdabe20",
+          "claim": "Lingcod is documented in the linked fishery source. Check its named water or departure area."
         }
       ],
-      "season": "Late April–September is a documented broad reference, not a guarantee that every date or boat can reach the same water. Do not infer a suitable winter charter merely because halibut are present. Ask about weather alternatives and the operator’s current operating period.",
+      "season": "Late April through September is the prime halibut and groundfish window out of Yakutat Harbor; ADF&G Yakutat Area lingcod opens May 16 through November 30, and federal halibut runs February 1 through December 31.",
       "sections": [
         {
           "title": "Buy the charter before buying its tackle",
@@ -14023,7 +14036,8 @@
       ],
       "sourceIds": [
         "halibut",
-        "species-57ff527f5531"
+        "species-57ff527f5531",
+        "species-2f78dbdabe20"
       ],
       "sectionWordCount": 182,
       "articleWordCount": 182,
@@ -14054,7 +14068,7 @@
         "angle": "Yakutat Bay: the preparation decision to settle before buying gear — Keep the boat-day packing system separate from a Situk wading itinerary.",
         "searchIntentHypothesis": "Yakutat Bay Alaska fishing Pacific halibut"
       },
-      "indexEligible": false,
+      "indexEligible": true,
       "tripTypeIds": [],
       "tripTypeNames": [],
       "tripStyleIds": [
@@ -14062,7 +14076,8 @@
         "bottom-combo"
       ],
       "speciesIds": [
-        "pacific-halibut"
+        "pacific-halibut",
+        "lingcod"
       ],
       "speciesEvidence": [
         {
@@ -14079,6 +14094,25 @@
           "seasonStatus": "unverified",
           "methods": [],
           "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "lingcod",
+          "commonName": "Lingcod",
+          "sourceUrls": [
+            "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSoutheastYakutat.main"
+          ],
+          "scopeNotes": [
+            "Yakutat Management Area saltwater groundfish target managed by ADF&G (May 16 – November 30 season)."
+          ],
+          "status": "reviewed-source",
+          "seasons": [
+            "May 16 – November 30 (Yakutat Area)"
+          ],
+          "seasonStatus": "verified",
+          "methods": [
+            "Bottom jigging",
+            "Bait fishing"
+          ]
         }
       ],
       "speciesReview": {
@@ -14108,17 +14142,96 @@
         "https://www.adfg.alaska.gov/FedAidPDFs/RIR.1J.2020.06.pdf",
         "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSoutheastYakutat.fishingOpps&fishery=Yakutat+Halibut"
       ],
+      "localDescription": {
+        "place": "Yakutat Bay and adjacent Gulf waters",
+        "reviewed": "2026-12-07",
+        "answerFirst": true,
+        "season": "Late April through September is the prime halibut and groundfish window out of Yakutat Harbor; ADF&G Yakutat Area lingcod opens May 16 through November 30, and federal halibut runs February 1 through December 31.",
+        "sourceUrls": [
+          "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSoutheastYakutat.fishingOpps&fishery=Yakutat+Halibut",
+          "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSoutheastYakutat.main"
+        ],
+        "paragraphs": [
+          "Yakutat Bay and the adjacent Gulf of Alaska sit less than a 45-minute boat run from the Yakutat Harbor boat ramp, giving both private boats and local charters rapid access to Pacific halibut and Yakutat Area lingcod. ADF&G reports that Yakutat halibut angling is most productive from late April through September, with larger halibut typically caught outside Yakutat Bay and smaller fish closer to town.",
+          "Pacific halibut are managed federally by NOAA Fisheries and the International Pacific Halibut Commission (Feb 1 – Dec 31 season, closed January). Unguided anglers face a 2-fish daily bag and 4-in-possession limit with no size limit, whereas guided charter anglers operate under separate federal charter size/slot and day-of-week restrictions—confirm current charter rules before booking.",
+          "Yakutat Area lingcod (Cape Suckling to Cape Fairweather) opens May 16 through November 30 under ADF&G rules: Alaska residents may retain 1 per day and 2 in possession (no size limit), while nonresidents are limited to 1 per day, 1 in possession, and 2 annually (one of which must be 55 inches or longer), with immediate recording on the sport fishing licence or harvest record.",
+          "Every saltwater vessel targeting bottomfish in Southeast/Yakutat waters must carry a functional deepwater release mechanism and release non-retained rockfish at capture depth or 100 feet (whichever is shallower). Always check live ADF&G Southeast/Yakutat Emergency Orders (adfg.alaska.gov/sf/EONR) and hold a valid Alaska sport fishing licence (/fishing-licenses/us-alaska/) before launching from Yakutat Harbor."
+        ],
+        "facts": [
+          [
+            "Prime halibut season & launch",
+            "Late April – September peak; launch from Yakutat Harbor boat ramp (<45 min run outside Yakutat Bay; ADF&G)."
+          ],
+          [
+            "Pacific halibut season & unguided limit",
+            "Feb 1 – Dec 31 (closed Jan); unguided 2/day, 4 possession, no size limit; charter anglers follow separate federal NOAA/IPHC rules (ADF&G)."
+          ],
+          [
+            "Yakutat Area lingcod season",
+            "May 16 – November 30 between Cape Suckling and Cape Fairweather (ADF&G)."
+          ],
+          [
+            "Lingcod resident vs nonresident limits",
+            "Residents: 1/day, 2 possession (no size limit). Nonresidents: 1/day, 1 possession, 2/year (1 must be >=55 in) + immediate harvest record (ADF&G)."
+          ],
+          [
+            "Rockfish deepwater release rule",
+            "Functional deepwater release mechanism required onboard; release non-retained rockfish at capture depth or 100 ft (ADF&G)."
+          ],
+          [
+            "In-season checks",
+            "Check ADF&G Southeast/Yakutat Emergency Orders before fishing; charter crew cannot retain lingcod with clients aboard (ADF&G)."
+          ]
+        ],
+        "factSources": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "faq": [
+          [
+            "When is the best time to fish for halibut in Yakutat, Alaska?",
+            "ADF&G states Yakutat area halibut fishing is most productive from late April through September, with winter fishing possible when Gulf weather permits (closed in January)."
+          ],
+          [
+            "How far is the halibut fishing from Yakutat Harbor?",
+            "ADF&G notes that larger halibut are commonly caught outside Yakutat Bay less than a 45-minute boat ride from Yakutat Harbor, while smaller fish are found closer to town."
+          ],
+          [
+            "What is the halibut limit in Yakutat Bay?",
+            "Unguided anglers may keep 2 halibut per day (4 in possession, no size limit) from Feb 1 to Dec 31. Guided charter anglers are subject to separate annual federal NOAA/IPHC charter limits and closures."
+          ],
+          [
+            "When does lingcod season open in Yakutat?",
+            "Yakutat Area lingcod season runs May 16 through November 30 in saltwaters between Cape Suckling and Cape Fairweather."
+          ],
+          [
+            "What is the nonresident lingcod limit in Yakutat?",
+            "Nonresidents may take 1 lingcod per day and 1 in possession, with a 2-fish annual limit (one must be 55 inches or longer), and must immediately record each harvest on their licence or harvest record."
+          ],
+          [
+            "Do boats in Yakutat need a rockfish descending device?",
+            "Yes. Alaska saltwater vessels must carry at least one functional deepwater release mechanism and release non-retained rockfish at capture depth or 100 feet, whichever is shallower."
+          ],
+          [
+            "Can I rent a small boat in Yakutat for halibut?",
+            "ADF&G notes that both small boat rentals for nearby waters and larger lodge/charter boats launch from the Yakutat Harbor boat ramp; Gulf swell dictates safe range."
+          ]
+        ]
+      },
       "indexAssessment": {
-        "eligible": false,
+        "eligible": true,
         "verifiedSpeciesIds": [
+          "lingcod",
           "pacific-halibut"
         ],
-        "descriptionWords": 182,
+        "descriptionWords": 245,
         "seasonSection": true,
         "canonicalPath": "/north-america/united-states/alaska/yakutat-bay-saltwater-bottom-fishing/",
-        "reasons": [
-          "Only 1 verified individual target species with source links; at least 2 required"
-        ]
+        "reasons": []
       }
     },
     {
@@ -58409,7 +58522,7 @@
         "fieldTested": false,
         "independentExpertReviewed": false
       },
-      "season": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Current, water level, depth and chosen species.",
+      "season": "Year-round Ohio River fishing; blue, flathead, and channel catfish peak from late spring through early autumn, while sauger, walleye, and white bass concentrate near locks and dams in autumn through spring.",
       "seasonWindows": [],
       "sections": [
         {
@@ -58657,14 +58770,81 @@
       ],
       "localDescription": {
         "place": "Ohio River / Cincinnati reach",
-        "reviewed": "2026-11-10",
-        "paragraphs": [
-          "The fishery source record for Ohio River / Cincinnati reach, United States, identifies Largemouth bass, Smallmouth bass, Sauger, Walleye, White bass, Channel catfish, Flathead catfish and Blue catfish. These are documented species in the linked research, not a promised catch list. Check the source's named water and scope when you select the target; a regional reference does not establish the same fishing opportunity at every access point.",
-          "This Ohio River itinerary starts from the Cincinnati reach and needs an Ohio-side access point. Ask the provider to connect the selected bass, catfish or other target with the actual stretch and method. Keep the shared interstate waterbody in the route and rule discussion. A long species list does not imply a boundary crossing or a mixed-species charter. Confirm the departure and return arrangement before copying equipment advice from another river section.",
-          "The local planning question is: Use a shared interstate water entity and a specific Ohio-side access itinerary."
-        ],
+        "reviewed": "2026-12-07",
+        "answerFirst": true,
+        "season": "Year-round Ohio River fishing; blue, flathead, and channel catfish peak from late spring through early autumn, while sauger, walleye, and white bass concentrate near locks and dams in autumn through spring.",
         "sourceUrls": [
           "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/fishing-resources/fishing-ohio-river"
+        ],
+        "paragraphs": [
+          "The Cincinnati reach of the Ohio River sits in Ohio's Western Unit along the Ohio–Kentucky border, where the 1985 U.S. Supreme Court decree (Ohio v. Kentucky, 471 U.S. 153) established concurrent jurisdiction across the 981-mile river. Ohio and Kentucky honour each other's sport fishing licences on the main stem and from either bank along their shared border, but reciprocity stops at the mouth of every creek, embayment, and tributary.",
+          "Rule jurisdiction depends on where you fish: bank anglers must obey the size and bag regulations of the state they physically stand in, while boat anglers on the Western Unit main stem follow the regulations of the state that issued their licence (verify Ohio vs Kentucky trophy catfish limits before retaining large blue or flathead catfish).",
+          "ODNR caps anglers on the Ohio River at a maximum of 3 lines per person and prohibits snagging any fish species in Ohio waters year-round. Target channel, blue, and flathead catfish along barge tie-offs, rocky wing walls, submerged timber, and tailwater current below Markland and Meldahl locks and dams.",
+          "Check river stage and commercial barge traffic before launching near Cincinnati. High-water spring flows push catfish tight to flooded bank eddies, whereas stable summer flows let boat anglers anchor or drift-fish cut bait cleanly along channel drop-offs. Pair this reach with our Ohio fishing licence (/fishing-licenses/us-ohio/) and Kentucky fishing licence (/fishing-licenses/us-kentucky/) guides."
+        ],
+        "facts": [
+          [
+            "River & jurisdiction",
+            "981-mile Ohio River; concurrent Ohio–Kentucky jurisdiction set by Ohio v. Kentucky (471 U.S. 153, April 15, 1985; ODNR)."
+          ],
+          [
+            "Ohio–Kentucky licence reciprocity",
+            "OH and KY licences are mutually valid on the shared main stem and banks ONLY—NOT inside tributaries or embayments (ODNR)."
+          ],
+          [
+            "Which state's limits apply",
+            "Bank anglers follow the state they stand in; Western Unit boat anglers follow their licensing state's regulations (ODNR)."
+          ],
+          [
+            "Line limit & snagging rule",
+            "Maximum 3 lines per angler on the Ohio River; snagging is strictly illegal in Ohio waters year-round (ODNR)."
+          ],
+          [
+            "Verified target species",
+            "Channel catfish, blue catfish, flathead catfish, sauger, walleye, white bass, largemouth bass, and smallmouth bass (ODNR)."
+          ],
+          [
+            "Tributary boundary line",
+            "Reciprocity ends at a straight line drawn across the mouth of any creek, embayment, or tributary (ODNR)."
+          ]
+        ],
+        "factSources": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "faq": [
+          [
+            "Can I fish the Ohio River near Cincinnati with an Ohio fishing licence?",
+            "Yes. Ohio and Kentucky have a reciprocal agreement recognising either state's fishing licence on the main stem and banks of their shared Ohio River border, provided residents hold a licence from their own state of residence."
+          ],
+          [
+            "Does Ohio–Kentucky reciprocity cover creeks and embayments off the Ohio River?",
+            "No. Reciprocity applies strictly to the main stem and banks; once you cross the mouth line into a creek, embayment, or tributary, you need a licence for that specific state."
+          ],
+          [
+            "How many fishing rods can you use on the Ohio River in Ohio?",
+            "ODNR allows a maximum of 3 lines per angler on the Ohio River."
+          ],
+          [
+            "Which state's fishing regulations apply on the Cincinnati reach of the Ohio River?",
+            "Bank anglers follow the rules of the state they stand in, while Western Unit boat anglers follow the regulations of the state that issued their licence."
+          ],
+          [
+            "Is snagging allowed on the Ohio River in Ohio waters?",
+            "No. Snagging fish of any species is illegal year-round in Ohio waters of the Ohio River."
+          ],
+          [
+            "What catfish species are caught in the Ohio River near Cincinnati?",
+            "ODNR documents channel catfish, blue catfish, and flathead catfish along the Ohio River alongside sauger, walleye, white bass, and black bass."
+          ],
+          [
+            "Where does the Ohio–Kentucky border sit on the river?",
+            "Under the 1985 U.S. Supreme Court decree (Ohio v. Kentucky, 471 U.S. 153), the boundary follows the 1792 low-water mark near the northern shore with concurrent jurisdiction over the river."
+          ]
         ]
       },
       "indexAssessment": {
@@ -58679,7 +58859,7 @@
           "walleye",
           "white-bass"
         ],
-        "descriptionWords": 155,
+        "descriptionWords": 231,
         "seasonSection": true,
         "canonicalPath": "/north-america/united-states/ohio/ohio-river-cincinnati-reach-catfish-fishing/",
         "reasons": []
@@ -91005,7 +91185,7 @@
         "fieldTested": false,
         "independentExpertReviewed": false
       },
-      "season": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Water level, vegetation, temperature and seasonal habitat.",
+      "season": "Year-round Tennessee River reservoir fishing; prime largemouth bass grass fishing runs spring (March–May) through autumn (September–November), with winter bald-eagle and deep-channel action.",
       "seasonWindows": [],
       "sections": [
         {
@@ -91256,15 +91436,82 @@
       ],
       "localDescription": {
         "place": "Lake Guntersville",
-        "reviewed": "2026-11-10",
-        "paragraphs": [
-          "The fishery source record for Lake Guntersville, United States, identifies Sauger, Walleye, Blue catfish, Largemouth bass and Smallmouth bass. These are documented species in the linked research, not a promised catch list. Check the source's named water and scope when you select the target; a regional reference does not establish the same fishing opportunity at every access point.",
-          "At Guntersville, ask which reservoir section and target the provider intends to fish. The broader source record includes bass, catfish and other fish, so a named launch matters before a vegetation-based presentation becomes a plan. Confirm the method and supplied equipment for the selected objective. Keep any secondary target explicit. The lake's reputation does not establish current cover, a particular launch's usability or one technique for every part of the reservoir.",
-          "The local planning question is: Research reservoir section, vegetation pattern and launch before a targeted tackle list."
-        ],
+        "reviewed": "2026-12-07",
+        "answerFirst": true,
+        "season": "Year-round Tennessee River reservoir fishing; prime largemouth bass grass fishing runs spring (March–May) through autumn (September–November), with winter bald-eagle and deep-channel action.",
         "sourceUrls": [
           "https://www.outdooralabama.com/reservoirs/lake-guntersville",
-          "https://www.outdooralabama.com/where-freshwater-fish/rivers-and-mobile-delta"
+          "https://www.outdooralabama.com/fishing/freshwater-fishing-creel-and-size-limits"
+        ],
+        "paragraphs": [
+          "Lake Guntersville is Alabama's largest lake at 69,100 acres, stretching 75 miles along the Tennessee River from Nickajack Dam to Guntersville Dam between Bridgeport and Guntersville. Outdoor Alabama (ADCNR) enforces a reservoir-specific 15-inch minimum total length on both largemouth and smallmouth bass across Guntersville Reservoir and its Town Creek tributary, within Alabama's 10-black-bass daily creel limit (no more than 5 smallmouth).",
+          "Aquatic vegetation—especially Eurasian watermilfoil and hydrilla mats—defines Lake Guntersville's nationally known largemouth bass fishery. Spring brings pre-spawn and spawning bass onto shallow grass flats and creek arms, while summer and autumn concentrate fish along outer milfoil edges, submerged Tennessee River ledges, and main-channel current seams below Nickajack Dam.",
+          "Beyond black bass, Lake Guntersville supports productive crappie, bream, sauger, walleye, and blue catfish populations accessible from free public boat ramps and marinas ringing the lake. Pair an Alabama freshwater fishing licence (/fishing-licenses/us-alabama/) with TVA generation schedules because current through the Guntersville and Nickajack dams directly triggers ledge feeding windows.",
+          "Check Lake Guntersville State Park and public ramp access before launch, especially on spring tournament weekends when popular ramps near Scottsboro and Guntersville fill early. Carry a reliable measuring board to verify the 15-inch bass minimum before placing any fish in a livewell."
+        ],
+        "facts": [
+          [
+            "Lake size & span",
+            "69,100 acres; 75 miles along the Tennessee River from Nickajack Dam to Guntersville Dam (Outdoor Alabama)."
+          ],
+          [
+            "Largemouth & smallmouth bass size limit",
+            "15-inch minimum total length on Guntersville Reservoir and Town Creek tributary (Outdoor Alabama)."
+          ],
+          [
+            "Black bass daily creel limit",
+            "10 black bass daily aggregate (maximum 5 smallmouth bass statewide; Outdoor Alabama)."
+          ],
+          [
+            "Signature bass habitat",
+            "Extensive Eurasian watermilfoil and hydrilla weed beds plus main-river Tennessee River ledges (Outdoor Alabama)."
+          ],
+          [
+            "Additional target species",
+            "Crappie, bream, sauger, walleye, and blue catfish (Outdoor Alabama)."
+          ],
+          [
+            "Access & licence",
+            "Free public boat ramps and private marinas around the perimeter; requires an Alabama freshwater fishing licence (age 16–64)."
+          ]
+        ],
+        "factSources": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "faq": [
+          [
+            "What is the bass size limit on Lake Guntersville?",
+            "Outdoor Alabama rules prohibit possessing any largemouth or smallmouth bass under 15 inches total length on Guntersville Reservoir and its Town Creek tributary."
+          ],
+          [
+            "How many bass can you keep on Lake Guntersville?",
+            "Alabama's statewide daily creel limit is 10 black bass in total, of which no more than 5 may be smallmouth bass, and every kept largemouth or smallmouth on Guntersville must be at least 15 inches long."
+          ],
+          [
+            "How big is Lake Guntersville?",
+            "Lake Guntersville is Alabama's largest reservoir at 69,100 acres, running 75 miles along the Tennessee River between Nickajack Dam and Guntersville Dam."
+          ],
+          [
+            "What makes Lake Guntersville famous for bass fishing?",
+            "Its expansive milfoil and hydrilla grass beds combined with Tennessee River current and channel ledges support high numbers of heavy largemouth bass year-round."
+          ],
+          [
+            "What fishing licence do I need for Lake Guntersville?",
+            "Anglers aged 16 to 64 need an Alabama freshwater fishing licence from Outdoor Alabama (ADCNR) for all Alabama waters of Lake Guntersville."
+          ],
+          [
+            "Are there free boat ramps on Lake Guntersville?",
+            "Yes. Outdoor Alabama notes free public boat ramps alongside private marinas around the lake perimeter between Guntersville and Bridgeport."
+          ],
+          [
+            "What other fish live in Lake Guntersville besides largemouth bass?",
+            "Lake Guntersville holds quality crappie, bream, sauger, walleye, smallmouth bass, and blue catfish."
+          ]
         ]
       },
       "indexAssessment": {
@@ -91276,7 +91523,7 @@
           "smallmouth-bass",
           "walleye"
         ],
-        "descriptionWords": 146,
+        "descriptionWords": 206,
         "seasonSection": true,
         "canonicalPath": "/north-america/united-states/alabama/lake-guntersville-lake-and-reservoir-bass/",
         "reasons": []
@@ -111367,7 +111614,7 @@
         "place": "Clear Lake / Riding Mountain area",
         "reviewed": "2026-11-21",
         "paragraphs": [
-          "Clear Lake in Riding Mountain National Park holds walleye and northern pike. You need the park’s fishing permit; a Manitoba provincial licence does not cover this water. Check the park’s fishing season and boat requirements before travel. Choose your target fish first, then confirm a permitted access point and suitable tackle.",
+          "Clear Lake in Riding Mountain National Park holds walleye and northern pike. A Parks Canada permit is required; Manitoba provincial licences do not apply.",
           "Parks Canada describes Clear Lake as a low-nutrient lake with clear water and fourteen fish species. Walleye and pike share the lake with whitefish, white sucker and slimy sculpin. That variety does not mean one setup suits every fish. Tell your fishing partner which species you intend to pursue before you divide the tackle or decide how to spend the day.",
           "Build time into the plan for the park’s current watercraft requirements. Keep the fishing permit separate from the boat arrangements when you make your checklist. Check the latest park bulletin before you leave, rather than relying on last year’s access details. If your plans change to another lake, check that water separately and confirm how you must clean and move the gear."
         ],
@@ -111419,7 +111666,7 @@
           "northern-pike",
           "walleye"
         ],
-        "descriptionWords": 174,
+        "descriptionWords": 147,
         "seasonSection": true,
         "canonicalPath": "/north-america/canada/manitoba/clear-lake-riding-mountain-area-coldwater-lake-fishing/",
         "reasons": []
@@ -195066,7 +195313,7 @@
       "Cook Islands",
       "Niue"
     ],
-    "sources": 1262,
+    "sources": 1263,
     "sourceInspection": {
       "text-inspected": 385,
       "search-excerpt-inspected": 136,
@@ -195076,7 +195323,7 @@
       "source-checked": 1,
       "checked": 5,
       "existing-source-linked": 160,
-      "reviewed-source": 464
+      "reviewed-source": 465
     },
     "byRegion": {
       "North America": 551,

@@ -122,7 +122,7 @@ featured=[t for t in PLANNED if t.get('planId') in json.loads((ROOT/'src/release
 body+=cards(featured[:8])
 body+='<div class="section-head spaced"><div><span class="eyebrow">NOT DISCARDED IN THE MERGE</span><h2>Caribbean, Central America & broader guides.</h2></div></div>'+cards(extra)
 body+='<div class="spaced"><a class="btn" href="/trips/?region=North+America">Search all '+str(len(na))+' North American profiles ↗</a></div></div></section>'
-add('/north-america/','North America fishing: every U.S. state, Canada and Mexico | Fishing Atlas','507 U.S., Canadian and Mexican profiles plus 43 retained regional profiles, with state and province navigation, visible research depth and personalized preparation.',body,'continent')
+add('/north-america/','North America fishing: every U.S. state, Canada and Mexico | Fishing Atlas','Explore 500+ U.S., Canadian & Mexican fishing trips plus every state, provincial, and regional guide with verified 2026 agency licence and season rules.',body,'continent')
 # All populated continents get the same country -> editorial region -> trip -> planner workflow.
 conbody=bread('World atlas')+intro('CONTINENT BY CONTINENT','A worldwide library, built locally.','Six populated continental collections. The same research, preparation and publishing workflow applies to each; their coverage is not equally deep.')+'<section class="section library-section"><div class="wrap"><div class="country-grid">'
 for r in REGIONS:

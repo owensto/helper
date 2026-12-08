@@ -12,6 +12,22 @@ MODIFIED = '2026-12-06'
 
 # path -> (marker the answer block goes before, marker the detail block goes before; None = end of body)
 PLACES = {
+    '/guides/': ('<section class="section">', None),
+    '/countries/': ('<section class="section library-section">', None),
+    '/fishing-lingo/': ('<section class="lingo-filters"', None),
+    '/play/': ('<section class="cc-how">', '<section class="cc-real">'),
+    '/north-america/united-states/regions/southeast/': ('<section class="section library-section">', None),
+    '/north-america/united-states/regions/northeast/': ('<section class="section library-section">', None),
+    '/north-america/united-states/regions/great-lakes-upper-midwest/': ('<section class="section library-section">', None),
+    '/north-america/united-states/regions/south-central-gulf/': ('<section class="section library-section">', None),
+    '/north-america/united-states/regions/rockies/': ('<section class="section library-section">', None),
+    '/north-america/united-states/regions/mid-atlantic/': ('<section class="section library-section">', None),
+    '/north-america/united-states/regions/pacific-desert-southwest/': ('<section class="section library-section">', None),
+    '/north-america/united-states/regions/alaska/': ('<section class="section library-section">', None),
+    '/north-america/united-states/regions/great-plains/': ('<section class="section library-section">', None),
+    '/north-america/canada/regions/central-canada/': ('<section class="section library-section">', None),
+    '/north-america/canada/regions/atlantic-canada/': ('<section class="section library-section">', None),
+    '/north-america/canada/regions/prairie-canada/': ('<section class="section library-section">', None),
     '/continents/': ('<section class="section library-section">', '<section class="wrap prose-block" data-recovery-hub-children>'),
     '/environments/bayous-coastal-marsh/': ('<section class="section article-section">', '<section class="wrap prose-block" data-related-collections>'),
     '/north-america/united-states/massachusetts/': ('<section class="section library-section">', '<section class="wrap prose-block" data-related-collections>'),
@@ -253,12 +269,15 @@ def install(pages, root, asset_tag):
                 body = body[:tail] + sources + body[tail:]
         if detail_block:
             wrapped = '<div class="mx-block">' + detail_block + '</div>' if path.startswith('/tools/') else '<section class="wrap section mx-block">' + detail_block + '</section>'
-            if second == '</section>':
-                cut = body.rfind('</section>')
+            if second is None:
+                body = body + wrapped
             else:
-                cut = body.find(second)
-            assert cut >= 0, (path, second)
-            body = body[:cut] + wrapped + body[cut:]
+                if second == '</section>':
+                    cut = body.rfind('</section>')
+                else:
+                    cut = body.find(second)
+                assert cut >= 0, (path, second)
+                body = body[:cut] + wrapped + body[cut:]
         cut = body.find(first)
         assert cut >= 0, (path, first)
         body = body[:cut] + top + body[cut:]
