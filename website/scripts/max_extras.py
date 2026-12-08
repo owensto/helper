@@ -12,6 +12,11 @@ MODIFIED = '2026-12-06'
 
 # path -> (marker the answer block goes before, marker the detail block goes before; None = end of body)
 PLACES = {
+    '/trips/': ('<section class="wrap classics-row">', '<section class="wrap prose-block recovery-notes" data-recovery-crawl-links>'),
+    '/atlas/': ('<section class="wrap section">', None),
+    '/videos/': ('<section class="wrap section shorts-facts" aria-label="The facts behind each Short">', '<section class="wrap section watch-section" data-seo-skip aria-label="Watch">'),
+    '/species/': ('<section class="wrap field-reference">', '<section class="wrap prose-block recovery-notes" data-recovery-crawl-links>'),
+    '/glossary/': ('<section class="wrap field-reference">', '<section data-glossary-letter id="letter-other">'),
     '/guides/': ('<section class="section">', None),
     '/countries/': ('<section class="section library-section">', None),
     '/fishing-lingo/': ('<section class="lingo-filters"', None),

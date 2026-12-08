@@ -341,6 +341,46 @@ MAX_1207_PM = {
     ],
 }
 ANSWER_PAGES += [path for paths in MAX_1207_PM.values() for path in paths]
+MAX_1207_C9 = {
+    'Fishing licences': [
+        '/fishing-licenses/pa-national/',
+        '/fishing-licenses/cu-national/',
+        '/fishing-licenses/be-belgium/',
+        '/fishing-licenses/hu-hungary/',
+    ],
+    'Fish and local names': [
+        '/species/',
+        '/glossary/',
+        '/species/korean-seerfish/',
+        '/species/star-studded-grouper/',
+        '/species/macquarie-perch/',
+        '/species/white-grouper/',
+        '/species/blacktip-reef-shark/',
+        '/species/monterey-spanish-mackerel/',
+        '/species/ladyfish/',
+        '/species/nassau-grouper/',
+        '/species/scamp/',
+        '/species/sablefish/',
+        '/species/vermilion-rockfish/',
+        '/species/spot-croaker/',
+    ],
+    'Waters and trip guides': [
+        '/trips/',
+        '/atlas/',
+        '/videos/',
+        '/north-america/united-states/montana/gallatin-river-river-trout-and-grayling/',
+        '/north-america/united-states/alaska/nushagak-river-remote-lodge-and-expedition/',
+        '/north-america/united-states/alaska/kenai-river-river-salmon/',
+        '/north-america/united-states/alaska/homer-kachemak-bay-saltwater-bottom-fishing/',
+        '/north-america/united-states/florida/boca-grande-inshore-estuary-fishing/',
+        '/north-america/united-states/texas/lake-texoma-texas-base-lake-and-reservoir-bass/',
+        '/north-america/united-states/mississippi/grenada-lake-panfish-and-family-fishing/',
+        '/north-america/united-states/arkansas/white-river-below-bull-shoals-dam-river-trout-and-grayling/',
+        '/trips/keys-flats/',
+        '/trips/belize-permit/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1207_C9.values() for path in paths]
 
 
 
@@ -404,6 +444,8 @@ def feeds(dist, pages, root, origin):
     for topic, paths in MAX_1207_PM.items():
         topics[topic] += paths
     for topic, paths in MAX_1207_C8.items():
+        topics[topic] += paths
+    for topic, paths in MAX_1207_C9.items():
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
     topics['Tide charts'] = ['/tides/'] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)

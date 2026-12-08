@@ -207,7 +207,12 @@ def install(pages, root, add, trips):
                     {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}]}).replace('</', '<\\/') + '</script></div>')
         place = short + ', ' + s['state']
         title = next((x for x in (place + ' tide chart: tide times today and calendar', place + ' tide chart today and tide calendar', place + ' tide chart and tide calendar', place + ' tide chart and calendar') if len(x) <= 60), place + ' tide chart')
-        add(s['path'], title, short + ', ' + state + ' tides: high and low times today and for 7 days, a calendar to print and fishing times. NOAA station ' + s['id'] + '.', body, 'tool')
+        desc = next((x for x in (
+            short + ', ' + state + ' tides: high and low times today and for 7 days, a calendar to print and fishing times. NOAA station ' + s['id'] + '.',
+            short + ', ' + state + ' tides: high and low times for 7 days, printable calendar and fishing times. NOAA station ' + s['id'] + '.',
+            short + ', ' + s['state'] + ' tides: 7-day high/low times, printable calendar and fishing times. NOAA ' + s['id'] + '.',
+        ) if len(x) <= 158), short + ', ' + s['state'] + ' tide times and 45-day calendar. NOAA station ' + s['id'] + '.')
+        add(s['path'], title, desc, body, 'tool')
         pages[s['path']]['atlasAssets'] = assets
         pages[s['path']]['placeName'] = short
         pages[s['path']]['modified'] = today

@@ -172,7 +172,13 @@ def install(pages, root, origin, add, trips, types):
         if origin:
             faq['url'] = origin + path
         body += '<script type="application/ld+json">' + json.dumps(faq, ensure_ascii=False).replace('</', '<\\/') + '</script>'
-        add(path, kind['name'] + ': species, season and trip plan | Castward', kind['definition'].split('. ')[0] + '. Read the local meaning, sourced season, destination matches, and preparation plan.', body, 'trip-type')
+        lead = kind['definition'].split('. ')[0].rstrip('.')
+        desc = next((x for x in (
+            lead + '. Read the local meaning, sourced season, destination matches, and preparation plan.',
+            lead + '. Check the local meaning, official season, waters, and preparation plan.',
+            lead + '. Official season, waters, and trip plan.',
+        ) if len(x) <= 158), lead[:155].rstrip(' ,.;:') + '.')
+        add(path, kind['name'] + ': species, season and trip plan | Castward', desc, body, 'trip-type')
         pages[path]['modified'] = '2026-11-10'
 
     # Add evidence-scoped type links to canonical profiles without changing their tier.

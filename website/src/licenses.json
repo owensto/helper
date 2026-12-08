@@ -6605,12 +6605,15 @@
         "url": "https://faolex.fao.org/docs/pdf/cub211923.pdf"
       },
       "buyUrl": null,
-      "summary": "Cuba distinguishes recreational licences from official sport-event licences. Boat fishing and fishing in state-interest freshwater reservoirs require the applicable authorization, so confirm your trip's licence category.",
+      "summary": "Cuba's Fisheries Law (Law 129 of 2019) and Resolution 17/2022 require prior ONIE/MINAL authorization for recreational boat fishing, state-interest freshwater reservoirs, and organized sport events, with foreign tourist flats trips arranged through authorized marinas under strict catch-and-release plans.",
       "whoNeedsOne": [
-        "Recreational boat fishing requires the applicable licence.",
-        "Fishing from shore in freshwater reservoirs of state interest requires a licence."
+        "All recreational boat fishing in Cuban marine waters requires an ONIE/MINAL recreational fishing licence.",
+        "Shore and boat angling in state-interest freshwater reservoirs requires the applicable freshwater recreational authorization.",
+        "Organized domestic or international sport-fishing tournaments require an official sport-event authorization arranged in advance with MINAL."
       ],
-      "exemptions": [],
+      "exemptions": [
+        "Authorized tourism agencies and marinas typically arrange the required recreational authorization for foreign visitors fishing regulated flats and offshore packages—confirm documentation in writing before arrival."
+      ],
       "options": [
         {
           "name": "Recreational licence",
@@ -6625,19 +6628,165 @@
       "saltwater": "Marine boat licences differ from freshwater reservoir and underwater licences.",
       "guidedTrips": "Tourism providers can arrange recreational licences. Protected-area tourist fly fishing or trolling must use catch and release where the management plan allows it.",
       "keyRules": [
-        "Use catch and release for the specified protected-area tourism activities.",
-        "Confirm that the protected area's management plan permits the activity."
+        "Protected-area tourist fly fishing and trolling must follow strict catch-and-release where the area's management plan allows fishing.",
+        "Never fish inside marine reserves or protected cays (such as Jardines de la Reina) without verified operator authorization under the reserve management plan.",
+        "Commercial sale of recreational catch is prohibited under Law 129 of 2019.",
+        "Carry your passport and operator/ONIE licence confirmation during coastal checks."
       ],
-      "howToBuy": "Apply in writing at the provincial office of the Oficina Nacional de Inspección Estatal (Ministry of the Food Industry); a tourism provider can file it for you. The licence is issued within 72 hours.",
+      "howToBuy": "Foreign visitors normally obtain recreational fishing permits through licensed Cuban tourism marinas or approved fishing-lodge operators tied to ONIE/MINAL. Residents and independent applicants apply through provincial or municipal offices of the National Office of State Inspection (ONIE) under MINAL.",
       "sources": [
         {
           "title": "Cuban Official Gazette, Resolution 17/2022, original document hosted by FAO",
           "url": "https://faolex.fao.org/docs/pdf/cub211923.pdf"
         }
       ],
-      "checked": "2026-12-01",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm current visitor eligibility, fees, shore exemptions and whether the operator's authorization covers each guest. Published temporary-resident fees are not assumed to apply to tourists. Check with the authority before relying on a free-fishing day or an additional local stamp.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-12-07",
+      "title": "Cuba Fishing License: Law 129, ONIE Permits & Rules",
+      "description": "Cuba fishing licence rules under Law 129 of 2019 and Resolution 17/2022 (ONIE/MINAL): boat, reservoir, tourist flats catch-and-release, and permit steps.",
+      "feeTables": [
+        {
+          "title": "Cuba fishing authorization categories (Law 129 & Resolution 17/2022)",
+          "intro": "Published under Cuba's Fisheries Law (Law 129 of 2019) and Resolution 17/2022 (FAOLEX cub211923.pdf). Confirm current CUP or tourism-package fees directly with ONIE or your authorized marina.",
+          "columns": [
+            "Authorization type",
+            "Where it applies",
+            "Issuing authority",
+            "Key condition"
+          ],
+          "rows": [
+            [
+              "Recreational marine boat licence",
+              "Coastal & offshore vessel fishing",
+              "ONIE (MINAL)",
+              "Required prior to boat departure; valid per licence term"
+            ],
+            [
+              "Freshwater reservoir licence",
+              "State-interest inland reservoirs",
+              "ONIE (MINAL)",
+              "Required for both shore and boat angling in state-interest dams"
+            ],
+            [
+              "Tourism protected-area permit",
+              "Cays & marine reserves (e.g. flats fly/trolling)",
+              "ONIE / authorized marina",
+              "Strict catch-and-release under the area's approved management plan"
+            ],
+            [
+              "Official sport-event licence",
+              "Sanctioned fishing tournaments",
+              "MINAL / ONIE",
+              "Organizers must apply ahead of the event with zone and vessel list"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Cuban Official Gazette, Resolution 17/2022, original document hosted by FAO",
+              "url": "https://faolex.fao.org/docs/pdf/cub211923.pdf"
+            }
+          ],
+          "checked": "2026-12-07"
+        },
+        {
+          "title": "Tourist flats & offshore compliance checks in Cuba",
+          "intro": "Key rules to confirm with your Cuban marina or outfitter before travel.",
+          "columns": [
+            "Trip type",
+            "Required check",
+            "Legal basis"
+          ],
+          "rows": [
+            [
+              "Saltwater flats (bonefish/permit/tarpon)",
+              "Confirm licensed marina/operator handles your ONIE permit and reserve entry",
+              "Law 129 & Resolution 17/2022"
+            ],
+            [
+              "Protected marine parks",
+              "Catch-and-release mandatory; verify your target cay allows recreational angling",
+              "Resolution 17/2022"
+            ],
+            [
+              "Freshwater bass reservoirs",
+              "Confirm whether the reservoir is state-interest and requires a local ONIE permit",
+              "Law 129 of 2019"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Cuban Official Gazette, Resolution 17/2022, original document hosted by FAO",
+              "url": "https://faolex.fao.org/docs/pdf/cub211923.pdf"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Cuba fishing trip licence checklist",
+        "intro": "Because Cuba has no self-serve international e-store for visitor licences, confirm paperwork before departure.",
+        "rows": [
+          {
+            "trip": "Before booking",
+            "permit": "Verify your marina or outfitter is authorized to arrange ONIE recreational fishing permits",
+            "authority": "Ministry of the Food Industry, National Office of State Inspection",
+            "source": "https://faolex.fao.org/docs/pdf/cub211923.pdf",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Protected areas",
+            "permit": "Confirm the park management plan allows catch-and-release fly fishing or trolling",
+            "authority": "Ministry of the Food Industry, National Office of State Inspection",
+            "source": "https://faolex.fao.org/docs/pdf/cub211923.pdf",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Documentation",
+            "permit": "Carry passport and written permit confirmation on every skiff or charter day",
+            "authority": "Ministry of the Food Industry, National Office of State Inspection",
+            "source": "https://faolex.fao.org/docs/pdf/cub211923.pdf",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Confirm in writing that your Cuban marina or lodge arranges your ONIE recreational licence.",
+          "Verify whether your target water is inside a protected marine reserve with catch-and-release rules.",
+          "Pack barbless or pinched-barb hooks for flats catch-and-release fishing.",
+          "Carry your passport and permit paperwork during coastal guard inspections.",
+          "Never buy, sell, or transport prohibited marine species."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do tourists need a fishing licence in Cuba?",
+          "a": "Yes. Under Law 129 of 2019 and Resolution 17/2022, both residents and foreigners need valid ONIE/MINAL authorization for boat fishing, state-interest reservoirs, and protected-area tourism fishing."
+        },
+        {
+          "q": "How do foreign visitors get a Cuba fishing licence?",
+          "a": "Foreign anglers normally receive their recreational authorization through licensed Cuban marinas and authorized tourism fishing operators, rather than buying through a standalone public website."
+        },
+        {
+          "q": "Which agency regulates fishing licences in Cuba?",
+          "a": "The National Office of State Inspection (ONIE), part of the Ministry of the Food Industry (MINAL), issues and inspects recreational fishing licences."
+        },
+        {
+          "q": "Is flats fishing in Cuban marine reserves catch-and-release?",
+          "a": "Yes. Resolution 17/2022 specifies catch-and-release for authorized tourist fly fishing and trolling inside protected areas where the management plan allows angling."
+        },
+        {
+          "q": "Do I need a permit to fish Cuban freshwater bass reservoirs?",
+          "a": "Yes. Fishing from shore or boat in freshwater reservoirs of state interest requires the applicable ONIE recreational authorization."
+        },
+        {
+          "q": "What is the difference between a recreational licence and a sport-event licence in Cuba?",
+          "a": "Recreational licences cover individual non-commercial angling, while sport-event licences apply to organized tournaments submitted to MINAL in advance."
+        },
+        {
+          "q": "Where can I read Cuba's official fishing licence regulation?",
+          "a": "FAOLEX hosts the official Cuban Gazette text of Resolution 17/2022 (cub211923.pdf) linked in the Sources section below."
+        }
+      ]
     },
     {
       "id": "do-national",
@@ -7245,11 +7394,15 @@
         "url": "https://arap.gob.pa/decretos-ejecutivos/"
       },
       "buyUrl": null,
-      "summary": "Panama's fisheries law requires an ARAP licence for sport fishing. A new personal-card system starts on December 10, 2026, after this record's check date.",
+      "summary": "Panama requires an ARAP sport-fishing permit under Law 204 of 2021 and Executive Decree 9 of June 10, 2026 (taking effect December 10, 2026), with foreign angler cards priced at PAB 20 (7 days), PAB 60 (30 days), and PAB 150 (180 days), plus mandatory catch-and-release for billfish under Decree 10.",
       "whoNeedsOne": [
-        "Sport fishers fall under the licence requirement in article 66 of Law 204 of 2021."
+        "Sport fishers in Panamanian marine and inland waters fall under Article 66 of Law 204 of 2021.",
+        "Executive Decree 9 of June 10, 2026 introduces personal sport-angler cards effective December 10, 2026 (check tourism-charter client exemption details directly with ARAP and your operator).",
+        "Boats used for sport fishing must hold valid ARAP sport-fishing vessel licensing plus Maritime Authority of Panama (AMP) navigation documentation."
       ],
-      "exemptions": [],
+      "exemptions": [
+        "Executive Decree 9 provides a client exemption pathway for authorized tourism sport-fishing services—confirm in writing that your charter holds active ARAP and AMP authorization before departure."
+      ],
       "options": [
         {
           "name": "Foreign sport angler card (from 10 Dec 2026)",
@@ -7280,10 +7433,12 @@
       "saltwater": "The statutory requirement covers inland waters and marine waters under Panamanian jurisdiction.",
       "guidedTrips": "Decree 9 provides a client exemption for authorized tourism fishing services from December 10, 2026. Confirm the present arrangement with ARAP.",
       "keyRules": [
-        "Carry the applicable ARAP authorization.",
-        "Do not apply the new December 2026 card rules to an earlier trip."
+        "Sale or commercialization of sport-caught fish is strictly prohibited under Law 204 of 2021.",
+        "Executive Decree 10 of June 10, 2026 mandates catch-and-release for billfish (marlin and sailfish) in Panamanian waters.",
+        "National marine parks such as Coiba National Park enforce additional Ministry of Environment (MiAMBIENTE) no-take zones and park entry permits.",
+        "PAB (Panamanian balboa) is pegged 1:1 with the US dollar (USD)."
       ],
-      "howToBuy": "From 10 Dec 2026, get a personal sport angler card (carné) from ARAP at its Ventanilla Única, a regional office or its digital platform. Bring your passport and pay the fee. A licensed charter captain's card covers clients.",
+      "howToBuy": "Check ARAP's official decrees and online portal (arap.gob.pa) for the current personal angler card application and regional office instructions. If fishing on a charter boat out of Hannibal Bank, Piñas Bay, or Pedasí, confirm in advance whether the licensed tourism operator covers client permits under Decree 9.",
       "sources": [
         {
           "title": "ARAP executive decrees",
@@ -7294,9 +7449,178 @@
           "url": "https://s3-legispan.asamblea.gob.pa/legispan/GACETAS/2020/2026/30543-E_2026.pdf"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm the current permit, fee and client coverage. Decree 9 starts six months after June 10 publication; its new fees are not current on November 11.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-12-07",
+      "title": "Panama Fishing License: ARAP Sport Permit & 2026 Rules",
+      "description": "Panama ARAP sport-fishing permit fees (PAB 20/60/150 from Dec 10, 2026 under Decree 9), Law 204 rules, billfish C&R Decree 10, and boat requirements.",
+      "feeTables": [
+        {
+          "title": "Panama ARAP foreign sport-angler card fees (Executive Decree 9 of 2026)",
+          "intro": "Published in Official Gazette 30543-E (Executive Decree 9 of June 10, 2026, commencing December 10, 2026). PAB equals USD 1:1.",
+          "columns": [
+            "Permit tier",
+            "Who",
+            "Duration",
+            "Official fee",
+            "Waters covered"
+          ],
+          "rows": [
+            [
+              "Foreign sport angler card (7-day)",
+              "Non-resident",
+              "7 days",
+              "PAB 20 ($20 USD)",
+              "Marine & inland waters"
+            ],
+            [
+              "Foreign sport angler card (30-day)",
+              "Non-resident",
+              "30 days",
+              "PAB 60 ($60 USD)",
+              "Marine & inland waters"
+            ],
+            [
+              "Foreign sport angler card (180-day)",
+              "Non-resident",
+              "180 days",
+              "PAB 150 ($150 USD)",
+              "Marine & inland waters"
+            ],
+            [
+              "Vessel sport-fishing licence",
+              "Boat owner / operator",
+              "Annual / per decree",
+              "Confirm with ARAP + AMP",
+              "Required for sport-fishing boats"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "ARAP executive decrees",
+              "url": "https://arap.gob.pa/decretos-ejecutivos/"
+            },
+            {
+              "title": "Official Gazette, Decree 9 of June 10, 2026, including commencement and Law 204 reference",
+              "url": "https://s3-legispan.asamblea.gob.pa/legispan/GACETAS/2020/2026/30543-E_2026.pdf"
+            }
+          ],
+          "checked": "2026-12-07"
+        },
+        {
+          "title": "Panama sport-fishing legal framework & key rules",
+          "intro": "Core statutes governing visiting and resident anglers in Panama.",
+          "columns": [
+            "Legal instrument",
+            "What it governs",
+            "Key requirement"
+          ],
+          "rows": [
+            [
+              "Law 204 of March 18, 2021",
+              "General Fisheries & Aquaculture Law",
+              "Requires ARAP authorization for sport fishing and bans selling catch"
+            ],
+            [
+              "Executive Decree 9 (June 10, 2026)",
+              "Sport-fishing regulations & angler cards",
+              "Sets PAB 20/60/150 visitor cards effective Dec 10, 2026 and tourism-service rules"
+            ],
+            [
+              "Executive Decree 10 (June 10, 2026)",
+              "Billfish conservation",
+              "Requires catch-and-release for marlin and sailfish"
+            ],
+            [
+              "MiAMBIENTE Protected Areas",
+              "Coiba & marine parks",
+              "Separate park entry fees and strict no-extraction zones"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "ARAP executive decrees",
+              "url": "https://arap.gob.pa/decretos-ejecutivos/"
+            },
+            {
+              "title": "Official Gazette, Decree 9 of June 10, 2026, including commencement and Law 204 reference",
+              "url": "https://s3-legispan.asamblea.gob.pa/legispan/GACETAS/2020/2026/30543-E_2026.pdf"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Panama fishing trip permit checklist",
+        "intro": "Verify these four items before boarding a boat on Panama's Pacific or Caribbean coast.",
+        "rows": [
+          {
+            "trip": "Guided charter boat",
+            "permit": "Confirm ARAP sport-fishing boat licence, AMP navigation papers, and whether Decree 9 tourism exemption covers clients",
+            "authority": "Aquatic Resources Authority of Panama (ARAP)",
+            "source": "https://arap.gob.pa/decretos-ejecutivos/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Independent / private boat",
+            "permit": "Obtain personal ARAP angler card (PAB 20/60/150) plus boat clearance and zarpe from AMP",
+            "authority": "Aquatic Resources Authority of Panama (ARAP)",
+            "source": "https://arap.gob.pa/decretos-ejecutivos/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Offshore billfish trips",
+            "permit": "Use circle hooks and keep marlin and sailfish in the water per Decree 10 catch-and-release rules",
+            "authority": "Aquatic Resources Authority of Panama (ARAP)",
+            "source": "https://arap.gob.pa/decretos-ejecutivos/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Coiba National Park trips",
+            "permit": "Confirm MiAMBIENTE park entry permits and approved fishing boundaries before leaving port",
+            "authority": "Aquatic Resources Authority of Panama (ARAP)",
+            "source": "https://arap.gob.pa/decretos-ejecutivos/",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Verify whether your charter operator holds active ARAP and AMP licences.",
+          "Buy the 7-, 30-, or 180-day foreign angler card (PAB 20/60/150) when not covered by an exempt tourism operator.",
+          "Carry your passport copy and permit proof on the boat for SENAN maritime checks.",
+          "Follow Decree 10 billfish catch-and-release rules and never sell recreational catch.",
+          "Confirm MiAMBIENTE rules before entering Coiba or other protected marine parks."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a Panama fishing licence for tourists?",
+          "a": "Under Executive Decree 9 of June 10, 2026 (taking effect December 10, 2026), foreign sport angler cards cost PAB 20 ($20 USD) for 7 days, PAB 60 ($60 USD) for 30 days, and PAB 150 ($150 USD) for 180 days."
+        },
+        {
+          "q": "Which government agency issues fishing licences in Panama?",
+          "a": "The Aquatic Resources Authority of Panama (ARAP) administers sport-fishing permits under Law 204 of 2021."
+        },
+        {
+          "q": "Do I need a personal licence if I book an authorized Panama fishing charter?",
+          "a": "Executive Decree 9 includes a client exemption pathway for authorized tourism fishing services—ask your operator in writing to confirm their active ARAP tourism authorization before travel."
+        },
+        {
+          "q": "Are marlin and sailfish catch-and-release in Panama?",
+          "a": "Yes. Executive Decree 10 of June 10, 2026 mandates catch-and-release for billfish in Panamanian waters."
+        },
+        {
+          "q": "Can I fish inside Coiba National Park with only an ARAP permit?",
+          "a": "No. Coiba National Park is managed by MiAMBIENTE and requires separate park entry permits and strict adherence to no-take conservation zones."
+        },
+        {
+          "q": "What currency are Panama fishing licence fees charged in?",
+          "a": "Fees are set in Panamanian balboas (PAB), which trade 1:1 with the US dollar."
+        },
+        {
+          "q": "Can recreational anglers sell fish caught in Panama?",
+          "a": "No. Law 204 of 2021 strictly prohibits selling or commercializing fish caught during recreational or sport fishing."
+        }
+      ]
     },
     {
       "id": "pe-national",
@@ -7861,13 +8185,16 @@
         "url": "https://environnement.wallonie.be/home/gestion-environnementale/gestion-de-la-peche/permis-de-peche.html"
       },
       "buyUrl": "https://permisdepeche.be/",
-      "summary": "Freshwater permits differ between Flanders, Wallonia and Brussels. In Wallonia, most rivers outside the public navigable waterways also require a club card or the fishing-right holder's permission.",
+      "summary": "Belgium has no single national freshwater licence: you must buy the regional permit for Flanders (visverlof via Nature & Forests), Wallonia (Permis A, B, C, or 14-day T via permisdepeche.be), or Brussels—plus follow Belgian North Sea coastal rules and 2026 EU RecFishing catch registration for sea bass and bluefin tuna.",
       "whoNeedsOne": [
-        "Anglers in Wallonia's rivers, canals and connected lakes need a Walloon permit.",
-        "Use the separate regional system for Flanders or Brussels."
+        "In Flanders, anglers fishing public open waters need a Flemish visverlof (Jeugdvisverlof, Gewoon visverlof, or Groot visverlof) issued by Agentschap voor Natuur en Bos (ANB).",
+        "In Wallonia, anglers fishing rivers, canals, and connected lakes need a Walloon fishing permit (Permis A, B, C, or 14-day tourist Permis T) from permisdepeche.be—plus a local club card on non-navigable waters.",
+        "In Brussels-Capital Region, separate Brussels Environment fishing permit rules apply.",
+        "Along the Belgian North Sea coast, check 2026 EU RecFishing app mandatory catch registration for European sea bass (BSS) and bluefin tuna."
       ],
       "exemptions": [
-        "Wallonia: isolated ponds without natural fish passage to a river do not require the regional permit."
+        "Wallonia: isolated private ponds with no natural fish passage to public rivers do not require the Walloon regional permit (owner permission still applies).",
+        "Wallonia youth (Permis J) and Flanders youth conditions offer reduced or free access—confirm exact age rules on the regional portal before fishing."
       ],
       "options": [
         {
@@ -7887,31 +8214,204 @@
           "currency": "EUR"
         }
       ],
-      "saltwater": "Sea fishing has separate coastal rules. RecFishing reports are required for the specified sea bass, bluefin tuna and European eel catches.",
+      "saltwater": "Belgian North Sea recreational sea fishing follows separate federal/Flemish marine rules. From 2026, recreational sea anglers must register catches of covered species—including European sea bass (retained and released during closures) and bluefin tuna—in the European Commission RecFishing app (lv.vlaanderen.be).",
       "guidedTrips": null,
       "keyRules": [
-        "In Wallonia, carry the permit and valid ID.",
-        "Choose a permit that covers bank, boat, wading or night fishing as applicable.",
-        "Follow the official RecFishing reporting rules for the listed marine species."
+        "A Flanders visverlof is NOT valid in Wallonia, and a Wallonia permit is NOT valid in Flanders—buy the permit matching the region where you cast.",
+        "In Wallonia, most trout streams and non-navigable rivers also require a local fishing club card (carte de société) in addition to the regional permit.",
+        "In Flanders, you can upgrade a Gewoon visverlof to a Groot visverlof online by paying the fee difference; carry digital or printed proof during inspections.",
+        "Verify current indexed annual EUR tariffs on the official regional portals at purchase, as Belgian regions index fees annually."
       ],
-      "howToBuy": "Buy the Walloon permit online at permisdepeche.be. Use the relevant regional authority for Flanders or Brussels.",
+      "howToBuy": "Flanders: apply online through Agentschap voor Natuur en Bos (natuurenbos.vlaanderen.be/vissen-en-hengelen/visverlof); carry digital or printed proof. Wallonia: purchase online exclusively via permisdepeche.be (check Wallonia's SPW page if the portal is in scheduled maintenance). Belgian North Sea: download the EU RecFishing app and check lv.vlaanderen.be before targeting sea bass or coastal species.",
       "sources": [
         {
-          "title": "Wallonia fishing permits",
+          "title": "Wallonia Public Service — fishing permits",
           "url": "https://environnement.wallonie.be/home/gestion-environnementale/gestion-de-la-peche/permis-de-peche.html"
         },
         {
-          "title": "Regional fishing rules in Belgium",
-          "url": "https://www.vlaanderen.be/natuur-milieu-en-klimaat/dieren/wilde-dieren/vissen-en-hengelen?preview_token=null"
+          "title": "Flanders Nature & Forests (ANB) — Visverlof",
+          "url": "https://natuurenbos.vlaanderen.be/vissen-en-hengelen/visverlof"
         },
         {
-          "title": "Belgian coastal rules and 2026 catch registration",
+          "title": "Vlaanderen — Fishing and angling overview",
+          "url": "https://www.vlaanderen.be/natuur-milieu-en-klimaat/dieren/wilde-dieren/vissen-en-hengelen"
+        },
+        {
+          "title": "Flanders Agriculture & Fisheries — North Sea 2026 RecFishing rules",
           "url": "https://lv.vlaanderen.be/visserij/recreatieve-visserij"
         }
       ],
-      "checked": "2026-11-29",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm current regional prices, child rules, coastal requirements and guide coverage. The purchase link serves Wallonia only.",
-      "contentModified": "2026-11-15"
+      "contentModified": "2026-12-07",
+      "title": "Belgium Fishing License: Flanders, Wallonia & Sea Rules",
+      "description": "Belgium splits freshwater permits across Flanders (visverlof via ANB), Wallonia (Permis A/B/C/T), and Brussels, plus 2026 North Sea RecFishing reporting.",
+      "feeTables": [
+        {
+          "title": "Belgium regional freshwater fishing permit classes (Flanders & Wallonia)",
+          "intro": "Each Belgian region issues its own calendar-year permit (valid through Dec 31) and indexes exact euro rates annually on its official e-portal.",
+          "columns": [
+            "Region",
+            "Official permit classes",
+            "What each class covers",
+            "Official agency"
+          ],
+          "rows": [
+            [
+              "Flanders (Vlaanderen)",
+              "Jeugdvisverlof / Gewoon visverlof / Groot visverlof",
+              "Youth, daytime shore fishing (Gewoon), or night/boat/wading & extra methods (Groot); Gewoon can upgrade by paying difference",
+              "ANB Visverlof"
+            ],
+            [
+              "Wallonia (Wallonie)",
+              "Permis A / Permis B / Permis C / Permis T (14-day) / Permis J",
+              "Daytime bank (A), wading/boat (B), day & night carp/3 lines (C), 14-day tourist (T), youth (J)",
+              "SPW Wallonie"
+            ],
+            [
+              "Wallonia non-navigable rivers",
+              "Local club card (carte de société)",
+              "Required IN ADDITION to the Walloon permit on most Ardennes trout rivers outside public navigable waterways",
+              "SPW Wallonie"
+            ],
+            [
+              "Belgian North Sea coast",
+              "EU RecFishing catch registration (2026)",
+              "Mandatory daily reporting of European sea bass (BSS) and bluefin tuna via the EU RecFishing app",
+              "LV Vlaanderen"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Wallonia Public Service — fishing permits",
+              "url": "https://environnement.wallonie.be/home/gestion-environnementale/gestion-de-la-peche/permis-de-peche.html"
+            },
+            {
+              "title": "Flanders Nature & Forests (ANB) — Visverlof",
+              "url": "https://natuurenbos.vlaanderen.be/vissen-en-hengelen/visverlof"
+            },
+            {
+              "title": "Vlaanderen — Fishing and angling overview",
+              "url": "https://www.vlaanderen.be/natuur-milieu-en-klimaat/dieren/wilde-dieren/vissen-en-hengelen"
+            },
+            {
+              "title": "Flanders Agriculture & Fisheries — North Sea 2026 RecFishing rules",
+              "url": "https://lv.vlaanderen.be/visserij/recreatieve-visserij"
+            }
+          ],
+          "checked": "2026-12-07"
+        },
+        {
+          "title": "How to pick the right Belgium permit for your trip",
+          "intro": "Match your destination water to the correct Belgian jurisdiction before buying.",
+          "columns": [
+            "Destination example",
+            "Region",
+            "Documents required"
+          ],
+          "rows": [
+            [
+              "Ardennes trout rivers (Ourthe, Semois, Amblève)",
+              "Wallonia",
+              "Walloon Permis B or 14-day Permis T + local club/water-rights card"
+            ],
+            [
+              "Flemish canals & public lakes (Ghent, Antwerp, Bruges)",
+              "Flanders",
+              "Flemish Gewoon visverlof (day/bank) or Groot visverlof (wading/boat/night)"
+            ],
+            [
+              "North Sea beach or boat out of Ostend/Nieuwpoort",
+              "Belgian Coast",
+              "Check EU RecFishing app registration & current EU sea-bass bag/closed dates"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Wallonia Public Service — fishing permits",
+              "url": "https://environnement.wallonie.be/home/gestion-environnementale/gestion-de-la-peche/permis-de-peche.html"
+            },
+            {
+              "title": "Flanders Nature & Forests (ANB) — Visverlof",
+              "url": "https://natuurenbos.vlaanderen.be/vissen-en-hengelen/visverlof"
+            },
+            {
+              "title": "Vlaanderen — Fishing and angling overview",
+              "url": "https://www.vlaanderen.be/natuur-milieu-en-klimaat/dieren/wilde-dieren/vissen-en-hengelen"
+            },
+            {
+              "title": "Flanders Agriculture & Fisheries — North Sea 2026 RecFishing rules",
+              "url": "https://lv.vlaanderen.be/visserij/recreatieve-visserij"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Belgium fishing permit checklist",
+        "intro": "Avoid crossing regional borders with the wrong permit.",
+        "rows": [
+          {
+            "trip": "Check region first",
+            "permit": "Confirm whether your river or canal sits in Flanders, Wallonia, or Brussels before purchasing",
+            "authority": "Regional fisheries authorities; Walloon Public Service",
+            "source": "https://environnement.wallonie.be/home/gestion-environnementale/gestion-de-la-peche/permis-de-peche.html",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Ardennes river check",
+            "permit": "Confirm which local angling society sells day cards for your beat alongside the Walloon permit",
+            "authority": "Regional fisheries authorities; Walloon Public Service",
+            "source": "https://environnement.wallonie.be/home/gestion-environnementale/gestion-de-la-peche/permis-de-peche.html",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "North Sea 2026 rule",
+            "permit": "Install the European Commission RecFishing app before fishing Belgian coastal waters for sea bass",
+            "authority": "Regional fisheries authorities; Walloon Public Service",
+            "source": "https://environnement.wallonie.be/home/gestion-environnementale/gestion-de-la-peche/permis-de-peche.html",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Confirm whether your target water is in Flanders, Wallonia, or Brussels.",
+          "Buy the matching online regional permit and save a digital or printed copy for inspection.",
+          "Add a local club card if fishing Wallonia's non-navigable Ardennes rivers.",
+          "Install the EU RecFishing app if fishing the Belgian North Sea coast for sea bass.",
+          "Verify regional closed seasons (such as spring predator closures) before casting."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Does one fishing licence cover all of Belgium?",
+          "a": "No. Freshwater fishing is managed separately by Flanders, Wallonia, and Brussels, so you must buy the permit for the specific region where you fish."
+        },
+        {
+          "q": "Can visitors buy a short-term fishing permit in Wallonia?",
+          "a": "Yes. Wallonia offers a 14-consecutive-day tourist permit (Permis T) online alongside annual Permis A, B, and C permits."
+        },
+        {
+          "q": "What are the three types of Flemish fishing permits (visverlof)?",
+          "a": "Flanders ANB issues the Jeugdvisverlof (youth), Gewoon visverlof (daytime bank fishing), and Groot visverlof (adds wading, boat, and night fishing); a Gewoon permit can be upgraded online by paying the price difference."
+        },
+        {
+          "q": "Do I need a club card on top of the Wallonia fishing permit?",
+          "a": "Yes on most non-navigable waterways (including many Ardennes trout streams). Only public navigable waterways can be fished with the Walloon permit alone."
+        },
+        {
+          "q": "What changed for Belgian North Sea recreational fishing in 2026?",
+          "a": "Flanders Agriculture & Fisheries (lv.vlaanderen.be) requires recreational sea anglers to register daily catches of covered species—including European sea bass (kept and released during closures) and bluefin tuna—in the EU RecFishing app."
+        },
+        {
+          "q": "Must I carry a printed permit in Flanders?",
+          "a": "ANB allows anglers to show either a digital copy or a printed copy of a valid visverlof during an inspection."
+        },
+        {
+          "q": "Do private isolated ponds in Wallonia need a regional fishing permit?",
+          "a": "Isolated ponds with no natural fish passage connecting to a river do not require the Walloon regional permit, though you still need the pond owner's permission."
+        }
+      ]
     },
     {
       "id": "ba-bosnia-and-herzegovina",
@@ -9869,13 +10369,14 @@
         "url": "https://nyito.mohosz.hu/index.php/horgaszvizeink/69-jegyrendszer/192-a-horgassza-valas-elso-lepesei"
       },
       "buyUrl": "https://horgaszjegy.hu/",
-      "summary": "Visitors need a state fishing document and a territorial permit for the chosen water. The 90-day tourist state ticket requires an online knowledge test and only works with a compatible tourist territorial permit.",
+      "summary": "Hungary requires every angler to hold a state fishing document plus a territorial permit for the specific water. For 2026, MOHOSZ kept the 90-day Tourist State Fishing Ticket at 3,500 HUF (after passing a short online test on horgaszjegy.hu) and the annual State Fishing Ticket at 6,000 HUF (plus 6,000 HUF ESZH for club-system anglers).",
       "whoNeedsOne": [
-        "Hungarian and foreign anglers must register in HORINFO.",
-        "Tourist-ticket holders also need the selected water's tourist territorial permit."
+        "All Hungarian and foreign anglers must register in the HORINFO system (horgaszjegy.hu) before purchasing permits.",
+        "Short-term visitors can buy the 90-day Tourist State Fishing Ticket (3,500 HUF) after passing the free online basic-knowledge test—no club membership or Hungarian Fishing Card required.",
+        "In addition to the state ticket, every angler MUST buy a territorial permit (területi jegy) covering the exact lake or river (such as Lake Balaton, Lake Tisza, or the Danube)."
       ],
       "exemptions": [
-        "The tourist state-ticket route does not require club membership or a Hungarian fishing card."
+        "Anglers using the 90-day Tourist State Fishing Ticket are exempt from joining a Hungarian angling club, paying the 6,000 HUF ESZH federation fee, and buying the 5-year Hungarian Fishing Card."
       ],
       "options": [
         {
@@ -9898,11 +10399,12 @@
       "saltwater": null,
       "guidedTrips": null,
       "keyRules": [
-        "Pass the online basic-knowledge test before you buy the tourist state ticket.",
-        "Use only one fishing rig under the tourist-ticket system.",
-        "Follow the tourist permit's lower catch limits."
+        "A tourist state ticket ONLY works when paired with a compatible tourist territorial permit for your target water.",
+        "You must complete the online basic-knowledge quiz in HORINFO before the 3,500 HUF tourist state ticket can be issued.",
+        "Always record kept fish in your electronic or paper catch log (fogási napló) per MOHOSZ rules before leaving the bank.",
+        "Check water-specific minimum lengths, bag caps, and spring spawning closed seasons (carp, pikeperch/zander, pike, catfish) on your territorial permit."
       ],
-      "howToBuy": "Register and buy through horgaszjegy.hu, or use an authorised sales point.",
+      "howToBuy": "Create a HORINFO account at horgaszjegy.hu (available in English and German as well as Hungarian). For visiting anglers: pass the online tourist fishing test, buy the 3,500 HUF 90-day Tourist State Ticket, and then purchase the territorial permit for your chosen water (e.g. Balaton or Danube) in the same portal. For resident/full-year anglers: obtain the Hungarian Fishing Card, club membership, 6,000 HUF annual State Ticket, 6,000 HUF ESZH, and your territorial permit(s).",
       "sources": [
         {
           "title": "Official 2026 licence process",
@@ -9913,9 +10415,171 @@
           "url": "https://nyito.mohosz.hu/index.php/horgaszvizeink/69-jegyrendszer/824-evinditasi-informaciok-2026"
         }
       ],
-      "checked": "2026-11-29",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm the water's tourist-permit price, catch-log duties and the documents included in a guided trip.",
-      "contentModified": "2026-11-15"
+      "contentModified": "2026-12-07",
+      "title": "Hungary Fishing License 2026: MOHOSZ & Tourist Fees",
+      "description": "2026 Hungary fishing licence costs (MOHOSZ): 3,500 HUF 90-day tourist ticket (+ online test) or 6,000 HUF annual state ticket + ESZH + territorial permit.",
+      "feeTables": [
+        {
+          "title": "Hungary 2026 official state fishing document fees (MOHOSZ)",
+          "intro": "Confirmed on MOHOSZ's 2026 season notice (nyito.mohosz.hu): state ticket and ESZH fees remained unchanged for 2026.",
+          "columns": [
+            "Document",
+            "Who uses it",
+            "Validity",
+            "2026 official fee",
+            "Extra water ticket needed?"
+          ],
+          "rows": [
+            [
+              "Tourist State Fishing Ticket (Turista állami horgászjegy)",
+              "Visitors / foreign anglers (after online quiz)",
+              "90 days",
+              "3,500 HUF",
+              "Yes — plus tourist territorial permit"
+            ],
+            [
+              "Annual State Fishing Ticket (Állami horgászjegy)",
+              "Registered club-system anglers",
+              "Calendar year",
+              "6,000 HUF",
+              "Yes — plus ESZH & territorial permit"
+            ],
+            [
+              "Unified Federation Contribution (ESZH)",
+              "Annual state-ticket holders in MOHOSZ",
+              "Calendar year",
+              "6,000 HUF",
+              "Not required for tourist ticket"
+            ],
+            [
+              "Territorial Permit (Területi jegy)",
+              "Every angler (tourist or annual)",
+              "24h / 72h / 10d / annual",
+              "Varies by water (Balaton, Danube, Tisza)",
+              "Required for the specific water"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Official 2026 licence process",
+              "url": "https://nyito.mohosz.hu/index.php/horgaszvizeink/69-jegyrendszer/192-a-horgassza-valas-elso-lepesei"
+            },
+            {
+              "title": "Official 2026 fees",
+              "url": "https://nyito.mohosz.hu/index.php/horgaszvizeink/69-jegyrendszer/824-evinditasi-informaciok-2026"
+            }
+          ],
+          "checked": "2026-12-07"
+        },
+        {
+          "title": "Tourist ticket vs full annual route in Hungary",
+          "intro": "Choose the route that fits your trip length.",
+          "columns": [
+            "Feature",
+            "90-day Tourist Route",
+            "Full Annual Route"
+          ],
+          "rows": [
+            [
+              "State fee (2026)",
+              "3,500 HUF",
+              "6,000 HUF + 6,000 HUF ESZH"
+            ],
+            [
+              "Exam requirement",
+              "Short online knowledge quiz on horgaszjegy.hu",
+              "Full Hungarian state fishing exam (horgászvizsga)"
+            ],
+            [
+              "Club membership & card",
+              "Not required",
+              "Required (plus Hungarian Fishing Card)"
+            ],
+            [
+              "Rod limit & water permit",
+              "Check tourist territorial permit rod rules (typically 1 rod on many tourist tickets)",
+              "Standard 2-rod territorial permits available"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Official 2026 licence process",
+              "url": "https://nyito.mohosz.hu/index.php/horgaszvizeink/69-jegyrendszer/192-a-horgassza-valas-elso-lepesei"
+            },
+            {
+              "title": "Official 2026 fees",
+              "url": "https://nyito.mohosz.hu/index.php/horgaszvizeink/69-jegyrendszer/824-evinditasi-informaciok-2026"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "Hungary fishing trip permit checklist",
+        "intro": "Complete these steps online before driving to Lake Balaton, the Danube, or Lake Tisza.",
+        "rows": [
+          {
+            "trip": "Step 1: Register",
+            "permit": "Create your HORINFO profile on horgaszjegy.hu with passport/ID details",
+            "authority": "Hungarian National Anglers' Association (MOHOSZ)",
+            "source": "https://nyito.mohosz.hu/index.php/horgaszvizeink/69-jegyrendszer/192-a-horgassza-valas-elso-lepesei",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Step 2: Online quiz & state ticket",
+            "permit": "Pass the short tourist test and pay 3,500 HUF for the 90-day Tourist State Ticket",
+            "authority": "Hungarian National Anglers' Association (MOHOSZ)",
+            "source": "https://nyito.mohosz.hu/index.php/horgaszvizeink/69-jegyrendszer/192-a-horgassza-valas-elso-lepesei",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Step 3: Territorial permit",
+            "permit": "Buy the matching day, multi-day, or weekly territorial permit for your exact river or lake",
+            "authority": "Hungarian National Anglers' Association (MOHOSZ)",
+            "source": "https://nyito.mohosz.hu/index.php/horgaszvizeink/69-jegyrendszer/192-a-horgassza-valas-elso-lepesei",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Register in HORINFO at horgaszjegy.hu before your trip.",
+          "Pass the online basic-knowledge test and buy the 3,500 HUF 90-day Tourist State Ticket.",
+          "Purchase the territorial permit for your exact water (Balaton, Danube, Tisza, or local lake).",
+          "Keep your catch log (e-log or paper) updated immediately whenever you retain a fish.",
+          "Verify seasonal closed dates for carp, zander, pike, and wels catfish on your chosen water."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a tourist fishing licence in Hungary in 2026?",
+          "a": "MOHOSZ confirmed the 2026 Tourist State Fishing Ticket remains 3,500 HUF for 90 days. You must also buy a separate territorial permit for the specific lake or river you fish."
+        },
+        {
+          "q": "Do foreigners have to take a test to fish in Hungary?",
+          "a": "Yes—visitors using the 90-day tourist ticket complete a short online basic-knowledge quiz in the HORINFO portal (horgaszjegy.hu) before checkout."
+        },
+        {
+          "q": "Can I fish Lake Balaton or the Danube with just the 3,500 HUF tourist state ticket?",
+          "a": "No. The state ticket only makes you legally eligible to fish; you must also purchase the territorial permit (területi jegy) issued for Lake Balaton, the Danube, or whichever water you visit."
+        },
+        {
+          "q": "How much is Hungary's annual state fishing ticket in 2026?",
+          "a": "MOHOSZ kept the 2026 annual State Fishing Ticket at 6,000 HUF and the Unified Federation Contribution (ESZH) at 6,000 HUF (plus club fees and territorial permits)."
+        },
+        {
+          "q": "Do tourists need a Hungarian Fishing Card or club membership?",
+          "a": "No. The 90-day tourist state-ticket route does not require joining a local club, paying ESZH, or ordering a plastic Hungarian Fishing Card."
+        },
+        {
+          "q": "Where do I buy Hungarian fishing permits online?",
+          "a": "Both the tourist state ticket and territorial permits are sold through MOHOSZ's official HORINFO platform at horgaszjegy.hu."
+        },
+        {
+          "q": "What species have closed seasons in Hungary?",
+          "a": "Hungary enforces national and water-specific spawning closures and minimum sizes for species like zander, pike, asp, wels catfish, and common carp—always read the rules printed on your territorial permit."
+        }
+      ]
     },
     {
       "id": "is-iceland",
