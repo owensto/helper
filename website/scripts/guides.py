@@ -262,6 +262,11 @@ def render_rich(guide, content, root, origin, path):
                 howto.append({'@context': 'https://schema.org', '@type': 'HowTo', 'name': guide['title'], 'description': guide['description'], 'image': origin + '/media/guides/' + guide['hero']['name'] + '-1200.webp', 'step': schema_steps,
                               'supply': [{'@type': 'HowToSupply', 'name': s} for s in guide.get('supplies', [])],
                               'tool': [{'@type': 'HowToTool', 'name': s} for s in guide.get('tools', [])]})
+        if section.get('tickChecklist'):
+            body += '<div class="trip-tick-list"><fieldset><legend>Pack or confirm each item</legend>'
+            for item in section['tickChecklist']:
+                body += '<label><input type="checkbox"><span>' + E(item) + '</span></label>'
+            body += '</fieldset><p class="tick-progress" role="status" aria-live="polite"></p><button type="button" class="btn tick-print">Print or save PDF</button> <button type="button" class="btn outline tick-reset">Clear checks</button><noscript><p>Use your browser’s Print command to save the checklist.</p></noscript></div><script src="/assets/trip-checklist.js" defer></script>'
         if section.get('checklist'):
             body += '<ul class="gr-checklist">' + ''.join('<li><span aria-hidden="true">✓</span>' + E(s) + '</li>' for s in section['checklist']) + '</ul>'
         if section.get('pros') or section.get('cons'):
@@ -359,7 +364,7 @@ def install(pages, root, origin, add, trips, trip_card, intro, bread):
     for path in list(pages):
         if path.startswith(ak) and 'ice-fishing' not in path and 'alaska-fishing-packing-list' not in pages[path]['body']:
             pages[path]['body'] += '<section class="wrap panel"><h2>What should you pack for an Alaska fishing trip?</h2><p>Separate the river kit, the boat-day kit and the travel items. Confirm what the lodge or guide supplies before you buy. Use the <a href="/guides/alaska-fishing-packing-list/">Alaska fishing trip packing list</a>, then check the <a href="/fishing-licenses/us-alaska/">Alaska fishing licence rules</a>.</p></section>'
-        elif path.startswith(fl) and (path == fl or path[len(fl):].startswith(keys)) and 'florida-keys-fishing-packing-list' not in pages[path]['body']:
+        elif ((path.startswith(fl) and (path == fl or path[len(fl):].startswith(keys))) or path in ('/trips/keys-flats/', '/trips/keys-offshore/', '/destinations/florida-keys/', '/trip-types/keys-grand-slam/')) and 'florida-keys-fishing-packing-list' not in pages[path]['body']:
             pages[path]['body'] += '<section class="wrap panel"><h2>What should you pack for a Florida Keys fishing day?</h2><p>The list changes with the trip style: flats skiff, reef boat or offshore boat. Use the <a href="/guides/florida-keys-fishing-packing-list/">Florida Keys fishing packing list</a>, then check the <a href="/fishing-licenses/us-florida/">Florida fishing licence rules</a>.</p></section>'
     # Keep the winter checklist reachable from every Minnesota destination.
     for path, page in pages.items():

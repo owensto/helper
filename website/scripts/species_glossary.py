@@ -228,7 +228,16 @@ def install(pages, root, add, trips, data):
                 body += '<tr><th scope="row">' + E(k) + '</th><td>' + E(v) + cite + '</td></tr>'
             body += '</tbody></table></div></section>'
             for tb in answer.get('tables', []):
-                body += '<section><h2>' + E(tb['question']) + '</h2>' + ('<p>' + E(tb['intro']) + '</p>' if tb.get('intro') else '') + '<div class="field-table-scroll" role="region" tabindex="0" aria-label="' + E(tb['question'], quote=True) + '"><table><caption>' + ('Sources: ' + ' · '.join(link(u, l) for l, u in tb['sources']) if tb.get('sources') else 'Source: ' + link(tb['source'][1], tb['source'][0])) + ' · checked ' + E(answer['updated']) + '</caption><thead><tr>' + ''.join('<th scope="col">' + E(c) + '</th>' for c in tb['columns']) + '</tr></thead><tbody>' + ''.join('<tr><th scope="row">' + E(r[0]) + '</th>' + ''.join('<td>' + E(c) + '</td>' for c in r[1:]) + '</tr>' for r in tb['rows']) + '</tbody></table></div>' + ('<p>' + E(tb['note']) + '</p>' if tb.get('note') else '') + '</section>'
+                table_sources = tb.get('sources')
+                if not table_sources:
+                    source = tb['source']
+                    if isinstance(source, str):
+                        label = next((label for label, url in answer['sources'] if url == source), 'Source')
+                        source = [label, source]
+                    table_sources = [source]
+                if any(len(pair) != 2 or not pair[1].startswith('https://') for pair in table_sources):
+                    raise ValueError('Invalid species table source: ' + s['id'])
+                body += '<section><h2>' + E(tb['question']) + '</h2>' + ('<p>' + E(tb['intro']) + '</p>' if tb.get('intro') else '') + '<div class="field-table-scroll" role="region" tabindex="0" aria-label="' + E(tb['question'], quote=True) + '"><table><caption>' + ('Sources: ' + ' · '.join(link(u, l) for l, u in table_sources)) + ' · checked ' + E(answer['updated']) + '</caption><thead><tr>' + ''.join('<th scope="col">' + E(c) + '</th>' for c in tb['columns']) + '</tr></thead><tbody>' + ''.join('<tr><th scope="row">' + E(r[0]) + '</th>' + ''.join('<td>' + E(c) + '</td>' for c in r[1:]) + '</tr>' for r in tb['rows']) + '</tbody></table></div>' + ('<p>' + E(tb['note']) + '</p>' if tb.get('note') else '') + '</section>'
             for section in answer.get('sections', []):
                 body += '<section><h2>' + E(section['question']) + '</h2><p>' + E(section['answer']) + ' <span class="small">(' + link(section['source'], 'Source') + ')</span></p></section>'
             body += '<section><h2>What should you know about ' + E(s['name'].lower()) + '?</h2>' + ''.join('<details><summary>' + E(q) + '</summary><p>' + E(a) + '</p></details>' for q, a in answer['faq']) + '</section>'

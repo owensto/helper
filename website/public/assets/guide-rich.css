@@ -97,3 +97,14 @@
   .packing-print-mode .packing-row{padding:.4rem 0;gap:.5rem}
   .packing-print-mode .ice-packing fieldset{margin:.6rem 0;padding:.6rem}
 }
+
+/* A printable personal trip checklist. */
+.trip-tick-list fieldset{border:1px solid #b8c8c5;border-radius:12px;padding:16px;min-width:0}
+.trip-tick-list legend{font-weight:700;padding:0 8px}
+.trip-tick-list label{display:flex;align-items:flex-start;gap:12px;padding:12px 4px;cursor:pointer;border-bottom:1px solid #dce4e1;line-height:1.5}
+.trip-tick-list input[type=checkbox]{appearance:auto;flex:0 0 22px;width:22px;height:22px;min-height:22px;margin:2px 0;accent-color:#146b56}
+.trip-tick-list .btn{margin:8px 8px 8px 0}
+@media print{body:has(.trip-tick-list) header.site-header,body:has(.trip-tick-list) footer,body:has(.trip-tick-list) .gr-toc,body:has(.trip-tick-list) .guide-hero,body:has(.trip-tick-list) .trip-tick-list button{display:none!important}.trip-tick-list label{break-inside:avoid}.trip-tick-list input{-webkit-print-color-adjust:exact;print-color-adjust:exact}.gr-table-wrap{overflow:visible!important}.gr-table-wrap table{min-width:0!important}}
+/* Keep a guide diagram inside its grid column on small screens. */
+.guide-rich .gr-cover .guide-hero{width:100%;max-width:100%;min-width:0}
+.guide-rich .gr-cover .guide-hero img{max-width:100%;min-width:0}
