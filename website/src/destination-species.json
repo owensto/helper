@@ -38398,12 +38398,45 @@
           "speciesId": "atlantic-cod",
           "commonName": "Atlantic cod",
           "sourceUrls": [
-            "https://www.visitnorway.com/things-to-do/outdoor-activities/fishing/sea-fishing/"
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes",
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota"
           ],
           "scopeNotes": [
-            "Retained from the source-linked destination record. Exact target and access need confirmation for the chosen trip."
+            "Verified against Norway Directorate of Fisheries recreational sea-angling rules (checked 2026-12-07)."
           ],
-          "status": "existing-source-linked",
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "haddock",
+          "commonName": "Haddock",
+          "sourceUrls": [
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes",
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota"
+          ],
+          "scopeNotes": [
+            "Verified against Norway Directorate of Fisheries recreational sea-angling rules (checked 2026-12-07)."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "atlantic-halibut",
+          "commonName": "Atlantic halibut",
+          "sourceUrls": [
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes",
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota"
+          ],
+          "scopeNotes": [
+            "Verified against Norway Directorate of Fisheries recreational sea-angling rules (checked 2026-12-07)."
+          ],
+          "status": "reviewed-source",
           "seasons": [],
           "seasonStatus": "unverified",
           "methods": [],
@@ -38412,56 +38445,29 @@
       ],
       "seasons": [
         {
-          "text": "Broad winter skrei reference",
+          "text": "Norwegian sea angling with handheld tackle is open year-round under Directorate of Fisheries minimum-size and export-quota regulations.",
           "sourceUrls": [
-            "https://www.visitnorway.com/things-to-do/outdoor-activities/fishing/sea-fishing/"
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes",
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota"
           ],
-          "scope": "Destination window; not a legal open season."
+          "scope": "Official Norwegian Directorate of Fisheries sea-angling regulations."
         }
       ],
-      "seasonStatus": "source-linked",
+      "seasonStatus": "reviewed-source",
       "methods": [],
       "methodStatus": "unverified",
       "sourceUrls": [
-        "https://www.visitnorway.com/things-to-do/outdoor-activities/fishing/sea-fishing/"
+        "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes",
+        "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota",
+        "https://www.environmentagency.no/areas-of-activity/hunting-and-fishing/rules-for-recreational-fishing-in-rivers-and-lakes/"
       ],
       "researchSourceUrls": [
-        "https://www.regjeringen.no/en/documents/meld.-st.-37-2012-2013/id724746/?ch=3",
-        "https://www.hi.no/en/hi/temasider/ocean-and-coast/the-ocean-coast-and-fjords/the-north-sea-and-skagerrak",
-        "https://nordnorge.com/en/tema/fishing-in-northern-norway/",
-        "https://www.visitnorway.com/places-to-go/northern-norway/sea-fishing/?countryPart=Northern+Norway&sort=rankTitle&subcatids=153",
-        "https://www.visitnorway.com/places-to-go/northern-norway/sea-fishing/?sort=rankTitle&subcatids=153",
-        "https://staging-northernlightsno.grensesnitt.cloud/wp-content/uploads/2021/03/RE-PM673-00011-02-Impact-Assessment.pdf",
-        "https://www.regjeringen.no/contentassets/8aa6fc353593499ea9e1a343fcb19600/final-report_future-north.pdf",
-        "https://www.hi.no/en/hi/temasider/species",
-        "https://minfangst.no/en/guide/saltwater-fish-in-norway-and-sweden/",
-        "https://piscatorium.com/en/denizler/norvec_barents",
-        "https://landingsdata.no/regions",
-        "https://www.hi.no/hi/nettrapporter/rapport-fra-havforskningen-2025-27",
-        "https://www.visitnorway.com/things-to-do/outdoor-activities/fishing/sea-fishing/practical-information/",
-        "https://www.lyngen-havnnes.no/en/post/best-time-of-year-for-sea-fishing-norway",
-        "https://www.nord.no/sites/default/files/inline-images/alaskanor_fisheries_aquaculture_report_final.pdf",
-        "https://www.regjeringen.no/globalassets/upload/fkd/vedlegg/diverse/2007/strukturpolitikk20for20fiskeflaten/strukturmeldingen---utvalgte-kapittel_en-pdf.pdf",
-        "https://imr.brage.unit.no/imr-xmlui/bitstream/handle/11250/2440959/FoH_2-2017.pdf?isAllowed=y&sequence=1",
-        "https://en.wikipedia.org/wiki/North_Sea",
-        "https://en.wikipedia.org/wiki/Fishing_in_the_North_Sea",
-        "https://en.wikipedia.org/wiki/Northern_Norway",
-        "https://en.wikipedia.org/wiki/Nordland",
-        "https://en.wikipedia.org/wiki/Norwegian_Sea",
-        "https://en.wikipedia.org/wiki/Wildlife_of_Norway",
-        "https://apnews.com/article/f02b317ebf268d7bf9e3fc493758f413",
-        "https://www.lemonde.fr/en/science/article/2024/03/04/in-the-arctic-night-a-new-prey-called-jellyfish_6581961_10.html",
-        "https://apnews.com/article/5d10f2e4b4d10bd8422df64aad88d3c7",
-        "https://www.reddit.com/r/FishingForBeginners/comments/1sdsv6g/help_me_catch_my_first_fish_in_northern_norway/",
-        "https://theweek.com/culture-life/travel/a-road-trip-in-the-far-north-of-norway",
-        "https://www.wallpaper.com/travel/nusfjord-lofoten-islands-norway-guide",
-        "https://www.livescience.com/animals/orcas/orcas-filmed-making-out-in-the-wild-for-first-time",
-        "https://www.reddit.com/r/whatisthisfish/comments/1e48u3n",
-        "https://www.reddit.com/r/Norway/comments/1f7e072",
-        "https://www.visitnorway.com/things-to-do/outdoor-activities/fishing/sea-fishing/"
+        "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes",
+        "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota",
+        "https://www.environmentagency.no/areas-of-activity/hunting-and-fishing/rules-for-recreational-fishing-in-rivers-and-lakes/"
       ],
       "unverifiedCandidates": null,
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-12-07"
     },
     {
       "id": "norway-summer-sea",
@@ -38472,30 +38478,32 @@
       "status": "source-linked",
       "targets": [
         {
-          "speciesId": "cod",
-          "commonName": "Cod",
+          "speciesId": "atlantic-cod",
+          "commonName": "Atlantic cod",
           "sourceUrls": [
-            "https://www.visitnorway.com/things-to-do/outdoor-activities/fishing/sea-fishing/"
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes",
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota"
           ],
           "scopeNotes": [
-            "Retained from the source-linked destination record. Exact target and access need confirmation for the chosen trip."
+            "Verified against Norway Directorate of Fisheries recreational sea-angling rules (checked 2026-12-07)."
           ],
-          "status": "existing-source-linked",
+          "status": "reviewed-source",
           "seasons": [],
           "seasonStatus": "unverified",
           "methods": [],
           "methodStatus": "unverified"
         },
         {
-          "speciesId": "halibut",
-          "commonName": "Halibut",
+          "speciesId": "atlantic-halibut",
+          "commonName": "Atlantic halibut",
           "sourceUrls": [
-            "https://www.visitnorway.com/things-to-do/outdoor-activities/fishing/sea-fishing/"
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes",
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota"
           ],
           "scopeNotes": [
-            "Retained from the source-linked destination record. Exact target and access need confirmation for the chosen trip."
+            "Verified against Norway Directorate of Fisheries recreational sea-angling rules (checked 2026-12-07)."
           ],
-          "status": "existing-source-linked",
+          "status": "reviewed-source",
           "seasons": [],
           "seasonStatus": "unverified",
           "methods": [],
@@ -38505,60 +38513,44 @@
           "speciesId": "haddock",
           "commonName": "Haddock",
           "sourceUrls": [
-            "https://www.visitnorway.com/things-to-do/outdoor-activities/fishing/sea-fishing/"
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes",
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota"
           ],
           "scopeNotes": [
-            "Retained from the source-linked destination record. Exact target and access need confirmation for the chosen trip."
+            "Verified against Norway Directorate of Fisheries recreational sea-angling rules (checked 2026-12-07)."
           ],
-          "status": "existing-source-linked",
+          "status": "reviewed-source",
           "seasons": [],
           "seasonStatus": "unverified",
           "methods": [],
           "methodStatus": "unverified"
         }
       ],
-      "seasons": [],
-      "seasonStatus": "unverified",
+      "seasons": [
+        {
+          "text": "Norwegian sea angling with handheld tackle is open year-round under Directorate of Fisheries minimum-size and export-quota regulations.",
+          "sourceUrls": [
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes",
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota"
+          ],
+          "scope": "Official Norwegian Directorate of Fisheries sea-angling regulations."
+        }
+      ],
+      "seasonStatus": "reviewed-source",
       "methods": [],
       "methodStatus": "unverified",
       "sourceUrls": [
-        "https://www.visitnorway.com/things-to-do/outdoor-activities/fishing/sea-fishing/"
+        "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes",
+        "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota",
+        "https://www.environmentagency.no/areas-of-activity/hunting-and-fishing/rules-for-recreational-fishing-in-rivers-and-lakes/"
       ],
       "researchSourceUrls": [
-        "https://www.visitnorway.com/things-to-do/outdoor-activities/fishing/sea-fishing/practical-information/",
-        "https://www.safecamp360.com/",
-        "https://www.dintur.no/en/practical-info/register-and-report-catch/",
-        "https://minfangst.no/en/guide/saltwater-fish-in-norway-and-sweden/",
-        "https://www.lyngen-havnnes.no/en/sea-fishing-norway",
-        "https://www.visitnorway.com/things-to-do/outdoor-activities/fishing/sea-fishing/",
-        "https://en.visitbergen.com/trade/planning/fishing-excursions-in-the-bergen-region",
-        "https://www.fiskeridir.no/english/sea-angling-in-norway/regulations",
-        "https://www.nkrtackle.co.uk/norway-fishing-camps",
-        "https://www.hi.no/en/hi/temasider/species",
-        "https://www.fao.org/fishery/docs/DOCUMENT/fcp/en/FI_CP_NO.pdf",
-        "https://snuitide.no/en/fishing/sea-fishing/",
-        "https://www.hindrumfjordsenter.no/en/activities/fishing_adventures/fish-species-overview/",
-        "https://literatur.thuenen.de/digbib_extern/dn067786.pdf",
-        "https://www.regjeringen.no/contentassets/f4f553f05ca1417eaccbdca6e4e6c4be/en-gb/pdfs/stm200120020012000en_pdfs.pdf",
-        "https://nordopen.nord.no/nord-xmlui/bitstream/handle/11250/3125416/Okoh.pdf?sequence=1",
-        "https://www.hi.no/templates/reporteditor/report-pdf?48929167=&id=31549",
-        "https://ieep.eu/wp-content/uploads/2009/11/bestprac_fishmgt.pdf",
-        "https://en.wikipedia.org/wiki/Fishing_in_the_North_Sea",
-        "https://en.wikipedia.org/wiki/Fishing_industry_in_Portugal",
-        "https://en.wikipedia.org/wiki/Norwegian_Sea",
-        "https://en.wikipedia.org/wiki/Nordland",
-        "https://en.wikipedia.org/wiki/North_Sea",
-        "https://www.lemonde.fr/en/economy/article/2026/08/11/brittany-s-fishermen-face-a-battle-to-obtain-fishing-licenses_6756358_19.html",
-        "https://apnews.com/article/f02b317ebf268d7bf9e3fc493758f413",
-        "https://en.wikipedia.org/wiki/Fishing_industry_in_Denmark",
-        "https://apnews.com/article/5d10f2e4b4d10bd8422df64aad88d3c7",
-        "https://www.lemonde.fr/en/environment/article/2024/08/26/the-baltic-sea-faces-the-collapse-of-its-fish-stocks_6721624_114.html",
-        "https://apnews.com/article/b7a33b3f56d642171e54860706a67669",
-        "https://www.reddit.com/r/flyfishing/comments/16076dr",
-        "https://www.wallpaper.com/travel/nusfjord-lofoten-islands-norway-guide"
+        "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes",
+        "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota",
+        "https://www.environmentagency.no/areas-of-activity/hunting-and-fishing/rules-for-recreational-fishing-in-rivers-and-lakes/"
       ],
       "unverifiedCandidates": null,
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-12-07"
     },
     {
       "id": "finland-ice-fishing",

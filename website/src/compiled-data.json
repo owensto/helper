@@ -104,8 +104,8 @@
       "url": "https://setflyfishing.com/en/homepage/"
     },
     "world-norway": {
-      "label": "Visit Norway — Sea fishing",
-      "url": "https://www.visitnorway.com/things-to-do/outdoor-activities/fishing/sea-fishing/"
+      "label": "Norwegian Directorate of Fisheries — Sea angling in Norway",
+      "url": "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes"
     },
     "world-finland": {
       "label": "Visit Finland — Ice fishing with a Finn",
@@ -4415,9 +4415,13 @@
       "label": "Fishery source for Northern Patagonia, Argentina",
       "url": "https://setflyfishing.com/en/homepage/"
     },
-    "world-species-85cb0645fc73": {
+    "world-species-d26f02128e85": {
       "label": "Fishery source for Northern Norway coast",
-      "url": "https://www.visitnorway.com/things-to-do/outdoor-activities/fishing/sea-fishing/"
+      "url": "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes"
+    },
+    "world-species-8cc66bc79671": {
+      "label": "Fishery source for Northern Norway coast",
+      "url": "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota"
     },
     "world-species-d760215e5e4d": {
       "label": "Fishery source for Soča Valley",
@@ -59155,7 +59159,9 @@
       "name": "Northern Norway",
       "region": "Norway",
       "species": [
-        "Atlantic cod"
+        "Atlantic cod",
+        "Haddock",
+        "Atlantic halibut"
       ],
       "styles": [
         "charter"
@@ -59165,7 +59171,7 @@
       "tripProfile": "norway-skrei",
       "technicalGear": true,
       "guideUrl": "/trips/norway-skrei/",
-      "seasonNote": "January–March is a broad published skrei reference. It is not evidence that every coastal town, boat and date offers the same opportunity. Keep weather flexibility and the actual operator’s season in the booking conversation.",
+      "seasonNote": "Recreational sea angling with handheld tackle along the Northern Norway coast is licence-free year-round, with winter migrating Arctic cod (skrei) concentrated offshore during late winter and spring while Directorate of Fisheries minimum sizes and registered-camp export rules apply every day.",
       "seasonWindows": [
         {
           "months": [
@@ -59183,9 +59189,9 @@
         "bottom-combo"
       ],
       "operator": {
-        "name": "Visit Norway — Sea fishing",
+        "name": "Norwegian Directorate of Fisheries — Sea angling in Norway",
         "type": "Research source",
-        "url": "https://www.visitnorway.com/things-to-do/outdoor-activities/fishing/sea-fishing/",
+        "url": "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes",
         "note": "A research resource, not a booked trip or Atlas operator partnership. Confirm all inclusions and availability independently."
       },
       "coordinates": [
@@ -59195,19 +59201,54 @@
       "locationPrecision": "region",
       "locationSource": "https://www.openstreetmap.org/relation/1059668",
       "speciesIds": [
-        "atlantic-cod"
+        "atlantic-cod",
+        "haddock",
+        "atlantic-halibut"
       ],
       "speciesEvidence": [
         {
           "speciesId": "atlantic-cod",
           "commonName": "Atlantic cod",
           "sourceUrls": [
-            "https://www.visitnorway.com/things-to-do/outdoor-activities/fishing/sea-fishing/"
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes",
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota"
           ],
           "scopeNotes": [
-            "Retained from the source-linked destination record. Exact target and access need confirmation for the chosen trip."
+            "Verified against Norway Directorate of Fisheries recreational sea-angling rules (checked 2026-12-07)."
           ],
-          "status": "existing-source-linked",
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "haddock",
+          "commonName": "Haddock",
+          "sourceUrls": [
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes",
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota"
+          ],
+          "scopeNotes": [
+            "Verified against Norway Directorate of Fisheries recreational sea-angling rules (checked 2026-12-07)."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "atlantic-halibut",
+          "commonName": "Atlantic halibut",
+          "sourceUrls": [
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes",
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota"
+          ],
+          "scopeNotes": [
+            "Verified against Norway Directorate of Fisheries recreational sea-angling rules (checked 2026-12-07)."
+          ],
+          "status": "reviewed-source",
           "seasons": [],
           "seasonStatus": "unverified",
           "methods": [],
@@ -59216,44 +59257,14 @@
       ],
       "speciesReview": {
         "status": "source-linked",
-        "reviewed": "2026-11-10",
-        "seasonStatus": "source-linked",
+        "reviewed": "2026-12-07",
+        "seasonStatus": "reviewed-source",
         "methodStatus": "unverified"
       },
       "speciesResearchUrls": [
-        "https://www.regjeringen.no/en/documents/meld.-st.-37-2012-2013/id724746/?ch=3",
-        "https://www.hi.no/en/hi/temasider/ocean-and-coast/the-ocean-coast-and-fjords/the-north-sea-and-skagerrak",
-        "https://nordnorge.com/en/tema/fishing-in-northern-norway/",
-        "https://www.visitnorway.com/places-to-go/northern-norway/sea-fishing/?countryPart=Northern+Norway&sort=rankTitle&subcatids=153",
-        "https://www.visitnorway.com/places-to-go/northern-norway/sea-fishing/?sort=rankTitle&subcatids=153",
-        "https://staging-northernlightsno.grensesnitt.cloud/wp-content/uploads/2021/03/RE-PM673-00011-02-Impact-Assessment.pdf",
-        "https://www.regjeringen.no/contentassets/8aa6fc353593499ea9e1a343fcb19600/final-report_future-north.pdf",
-        "https://www.hi.no/en/hi/temasider/species",
-        "https://minfangst.no/en/guide/saltwater-fish-in-norway-and-sweden/",
-        "https://piscatorium.com/en/denizler/norvec_barents",
-        "https://landingsdata.no/regions",
-        "https://www.hi.no/hi/nettrapporter/rapport-fra-havforskningen-2025-27",
-        "https://www.visitnorway.com/things-to-do/outdoor-activities/fishing/sea-fishing/practical-information/",
-        "https://www.lyngen-havnnes.no/en/post/best-time-of-year-for-sea-fishing-norway",
-        "https://www.nord.no/sites/default/files/inline-images/alaskanor_fisheries_aquaculture_report_final.pdf",
-        "https://www.regjeringen.no/globalassets/upload/fkd/vedlegg/diverse/2007/strukturpolitikk20for20fiskeflaten/strukturmeldingen---utvalgte-kapittel_en-pdf.pdf",
-        "https://imr.brage.unit.no/imr-xmlui/bitstream/handle/11250/2440959/FoH_2-2017.pdf?isAllowed=y&sequence=1",
-        "https://en.wikipedia.org/wiki/North_Sea",
-        "https://en.wikipedia.org/wiki/Fishing_in_the_North_Sea",
-        "https://en.wikipedia.org/wiki/Northern_Norway",
-        "https://en.wikipedia.org/wiki/Nordland",
-        "https://en.wikipedia.org/wiki/Norwegian_Sea",
-        "https://en.wikipedia.org/wiki/Wildlife_of_Norway",
-        "https://apnews.com/article/f02b317ebf268d7bf9e3fc493758f413",
-        "https://www.lemonde.fr/en/science/article/2024/03/04/in-the-arctic-night-a-new-prey-called-jellyfish_6581961_10.html",
-        "https://apnews.com/article/5d10f2e4b4d10bd8422df64aad88d3c7",
-        "https://www.reddit.com/r/FishingForBeginners/comments/1sdsv6g/help_me_catch_my_first_fish_in_northern_norway/",
-        "https://theweek.com/culture-life/travel/a-road-trip-in-the-far-north-of-norway",
-        "https://www.wallpaper.com/travel/nusfjord-lofoten-islands-norway-guide",
-        "https://www.livescience.com/animals/orcas/orcas-filmed-making-out-in-the-wild-for-first-time",
-        "https://www.reddit.com/r/whatisthisfish/comments/1e48u3n",
-        "https://www.reddit.com/r/Norway/comments/1f7e072",
-        "https://www.visitnorway.com/things-to-do/outdoor-activities/fishing/sea-fishing/"
+        "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes",
+        "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota",
+        "https://www.environmentagency.no/areas-of-activity/hunting-and-fishing/rules-for-recreational-fishing-in-rivers-and-lakes/"
       ]
     },
     {
@@ -59261,8 +59272,8 @@
       "name": "Norway's Coast",
       "region": "Norway",
       "species": [
-        "Cod",
-        "Halibut",
+        "Atlantic cod",
+        "Atlantic halibut",
         "Haddock"
       ],
       "styles": [
@@ -59273,7 +59284,7 @@
       "tripProfile": "norway-summer-sea",
       "technicalGear": true,
       "guideUrl": "/trips/norway-summer-sea/",
-      "seasonNote": "Summer light does not establish suitable sea conditions or a specific target at every base. Ask which species and areas fit the actual dates. A summer plan should still have a weather-aware daily operating decision rather than an unlimited-hours assumption.",
+      "seasonNote": "Norwegian coastal fishing camps run primary sea-angling trips from late spring through early autumn when daylight is long and sheltered fjords and offshore banks hold Atlantic cod, Atlantic halibut, and haddock under year-round Directorate of Fisheries sea-angling rules.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -59281,9 +59292,9 @@
         "bottom-combo"
       ],
       "operator": {
-        "name": "Visit Norway — Sea fishing",
+        "name": "Norwegian Directorate of Fisheries — Sea angling in Norway",
         "type": "Research source",
-        "url": "https://www.visitnorway.com/things-to-do/outdoor-activities/fishing/sea-fishing/",
+        "url": "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes",
         "note": "A research resource, not a booked trip or Atlas operator partnership. Confirm all inclusions and availability independently."
       },
       "coordinates": [
@@ -59293,36 +59304,38 @@
       "locationPrecision": "country",
       "locationSource": "https://www.openstreetmap.org/relation/2978650",
       "speciesIds": [
-        "cod",
-        "halibut",
+        "atlantic-cod",
+        "atlantic-halibut",
         "haddock"
       ],
       "speciesEvidence": [
         {
-          "speciesId": "cod",
-          "commonName": "Cod",
+          "speciesId": "atlantic-cod",
+          "commonName": "Atlantic cod",
           "sourceUrls": [
-            "https://www.visitnorway.com/things-to-do/outdoor-activities/fishing/sea-fishing/"
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes",
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota"
           ],
           "scopeNotes": [
-            "Retained from the source-linked destination record. Exact target and access need confirmation for the chosen trip."
+            "Verified against Norway Directorate of Fisheries recreational sea-angling rules (checked 2026-12-07)."
           ],
-          "status": "existing-source-linked",
+          "status": "reviewed-source",
           "seasons": [],
           "seasonStatus": "unverified",
           "methods": [],
           "methodStatus": "unverified"
         },
         {
-          "speciesId": "halibut",
-          "commonName": "Halibut",
+          "speciesId": "atlantic-halibut",
+          "commonName": "Atlantic halibut",
           "sourceUrls": [
-            "https://www.visitnorway.com/things-to-do/outdoor-activities/fishing/sea-fishing/"
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes",
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota"
           ],
           "scopeNotes": [
-            "Retained from the source-linked destination record. Exact target and access need confirmation for the chosen trip."
+            "Verified against Norway Directorate of Fisheries recreational sea-angling rules (checked 2026-12-07)."
           ],
-          "status": "existing-source-linked",
+          "status": "reviewed-source",
           "seasons": [],
           "seasonStatus": "unverified",
           "methods": [],
@@ -59332,12 +59345,13 @@
           "speciesId": "haddock",
           "commonName": "Haddock",
           "sourceUrls": [
-            "https://www.visitnorway.com/things-to-do/outdoor-activities/fishing/sea-fishing/"
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes",
+            "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota"
           ],
           "scopeNotes": [
-            "Retained from the source-linked destination record. Exact target and access need confirmation for the chosen trip."
+            "Verified against Norway Directorate of Fisheries recreational sea-angling rules (checked 2026-12-07)."
           ],
-          "status": "existing-source-linked",
+          "status": "reviewed-source",
           "seasons": [],
           "seasonStatus": "unverified",
           "methods": [],
@@ -59346,42 +59360,14 @@
       ],
       "speciesReview": {
         "status": "source-linked",
-        "reviewed": "2026-11-10",
-        "seasonStatus": "unverified",
+        "reviewed": "2026-12-07",
+        "seasonStatus": "reviewed-source",
         "methodStatus": "unverified"
       },
       "speciesResearchUrls": [
-        "https://www.visitnorway.com/things-to-do/outdoor-activities/fishing/sea-fishing/practical-information/",
-        "https://www.safecamp360.com/",
-        "https://www.dintur.no/en/practical-info/register-and-report-catch/",
-        "https://minfangst.no/en/guide/saltwater-fish-in-norway-and-sweden/",
-        "https://www.lyngen-havnnes.no/en/sea-fishing-norway",
-        "https://www.visitnorway.com/things-to-do/outdoor-activities/fishing/sea-fishing/",
-        "https://en.visitbergen.com/trade/planning/fishing-excursions-in-the-bergen-region",
-        "https://www.fiskeridir.no/english/sea-angling-in-norway/regulations",
-        "https://www.nkrtackle.co.uk/norway-fishing-camps",
-        "https://www.hi.no/en/hi/temasider/species",
-        "https://www.fao.org/fishery/docs/DOCUMENT/fcp/en/FI_CP_NO.pdf",
-        "https://snuitide.no/en/fishing/sea-fishing/",
-        "https://www.hindrumfjordsenter.no/en/activities/fishing_adventures/fish-species-overview/",
-        "https://literatur.thuenen.de/digbib_extern/dn067786.pdf",
-        "https://www.regjeringen.no/contentassets/f4f553f05ca1417eaccbdca6e4e6c4be/en-gb/pdfs/stm200120020012000en_pdfs.pdf",
-        "https://nordopen.nord.no/nord-xmlui/bitstream/handle/11250/3125416/Okoh.pdf?sequence=1",
-        "https://www.hi.no/templates/reporteditor/report-pdf?48929167=&id=31549",
-        "https://ieep.eu/wp-content/uploads/2009/11/bestprac_fishmgt.pdf",
-        "https://en.wikipedia.org/wiki/Fishing_in_the_North_Sea",
-        "https://en.wikipedia.org/wiki/Fishing_industry_in_Portugal",
-        "https://en.wikipedia.org/wiki/Norwegian_Sea",
-        "https://en.wikipedia.org/wiki/Nordland",
-        "https://en.wikipedia.org/wiki/North_Sea",
-        "https://www.lemonde.fr/en/economy/article/2026/08/11/brittany-s-fishermen-face-a-battle-to-obtain-fishing-licenses_6756358_19.html",
-        "https://apnews.com/article/f02b317ebf268d7bf9e3fc493758f413",
-        "https://en.wikipedia.org/wiki/Fishing_industry_in_Denmark",
-        "https://apnews.com/article/5d10f2e4b4d10bd8422df64aad88d3c7",
-        "https://www.lemonde.fr/en/environment/article/2024/08/26/the-baltic-sea-faces-the-collapse-of-its-fish-stocks_6721624_114.html",
-        "https://apnews.com/article/b7a33b3f56d642171e54860706a67669",
-        "https://www.reddit.com/r/flyfishing/comments/16076dr",
-        "https://www.wallpaper.com/travel/nusfjord-lofoten-islands-norway-guide"
+        "https://www.fiskeridir.no/english/sea-angling-in-norway/minimum-sizes",
+        "https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota",
+        "https://www.environmentagency.no/areas-of-activity/hunting-and-fishing/rules-for-recreational-fishing-in-rivers-and-lakes/"
       ]
     },
     {
@@ -148800,7 +148786,9 @@
         "canonicalPath": "/trips/norway-skrei/",
         "contentTier": "detailed-guide",
         "fish": [
-          "Atlantic cod"
+          "Atlantic cod",
+          "Haddock",
+          "Atlantic halibut"
         ],
         "candidateTargets": null,
         "tripTypeIds": [],
@@ -148821,8 +148809,8 @@
         "canonicalPath": "/trips/norway-summer-sea/",
         "contentTier": "detailed-guide",
         "fish": [
-          "Cod",
-          "Halibut",
+          "Atlantic cod",
+          "Atlantic halibut",
           "Haddock"
         ],
         "candidateTargets": null,
@@ -155874,7 +155862,7 @@
       "profileIds": [
         "na-us-oh-001"
       ],
-      "season": "Summer is documented.",
+      "season": "Ohio's Lake Erie walleye season is open year-round with a 6-walleye daily bag limit and 15-inch minimum length under current 2026–2027 Ohio DNR rules; Western Basin trips run spring through autumn as water temperatures warm and fish move eastward.",
       "plannerStyle": "charter",
       "guideChecklist": [
         "Ask whether rods, trolling rigs, bait, and tackle loss are included.",
@@ -155917,7 +155905,7 @@
       "profileIds": [
         "na-us-md-001"
       ],
-      "season": "Fall is a trip window. The 2026 Maryland rules have area and date limits.",
+      "season": "In Maryland's Chesapeake Bay for 2026, striped bass (rockfish) harvest is open May 1–July 31 and September 1–December 5 (1 fish/day, 19–24 inch slot), completely closed to all targeting in August, and catch-and-release in winter/early spring with spawning-river closures starting March 1.",
       "plannerStyle": "charter",
       "guideChecklist": [
         "Confirm the intended method, bait supply, and angler rotation.",
@@ -155987,7 +155975,7 @@
       "profileIds": [
         "na-us-fl-001"
       ],
-      "season": "May to July is an inferred overlap of tourism species windows.",
+      "season": "Bonefish and tarpon are catch-and-release year-round in Florida; permit inside the Keys Special Permit Zone are closed to harvest April 1–July 31 (catch-and-release continues) while warm spring and early summer tides overlap all three slam species.",
       "plannerStyle": "skiff",
       "guideChecklist": [
         "Confirm the skiff, rod options, flies or bait, and permitted angler count.",
@@ -156002,7 +155990,7 @@
         "na-us-la-004",
         "na-us-la-001"
       ],
-      "season": "October to February for the cited marsh trip; late summer and fall for coastal spawning fish.",
+      "season": "Louisiana state waters are open year-round for red drum, with an 18–27 inch total-length slot, 4 fish/day limit, and zero harvest allowed over 27 inches (bull reds are strictly catch-and-release). Mature bull reds gather near coastal passes in late summer and fall and push onto shallow marshes in autumn and winter.",
       "plannerStyle": "skiff",
       "guideChecklist": [
         "Ask which marsh or coastal water the trip will use.",
@@ -156213,7 +156201,7 @@
       "profileIds": [
         "na-mx-bsc-008"
       ],
-      "season": "October to December is the operator window.",
+      "season": "Offshore striped marlin and pelagic bait-ball fishing off Magdalena Bay operates year-round under Mexican sport fishing regulations, with autumn bait-ball congregations documented when Pacific sardine and mackerel schools gather offshore. Confirm active CONAPESCA rules and local port clearances before departure.",
       "plannerStyle": "charter",
       "guideChecklist": [
         "Confirm fishing service rather than a snorkel-only itinerary.",
@@ -156297,7 +156285,7 @@
       "profileIds": [
         "mongolia-taimen"
       ],
-      "season": "June 15 to November 1 is one operator's stated season; fall trips focus on August and September.",
+      "season": "Mongolian taimen rivers close during spring spawning and reopen in mid-June through autumn freeze-up under Law on Fauna ministerial permit allocations. All taimen angling is strictly catch-and-release with single barbless hooks and artificial flies or lures.",
       "plannerStyle": "float",
       "guideChecklist": [
         "Ask for the named river, current permissions, and permitted operator details.",

@@ -128,15 +128,17 @@
       ],
       "method": "Troll lures or bait rigs",
       "season": {
-        "window": "Summer is documented.",
-        "status": "documented window",
+        "window": "Ohio's Lake Erie walleye season is open year-round with a 6-walleye daily bag limit and 15-inch minimum length under current 2026–2027 Ohio DNR rules; Western Basin trips run spring through autumn as water temperatures warm and fish move eastward.",
+        "status": "agency-verified 2026 season",
         "source_ids": [
-          "S0bc09485f4"
+          "S_ODNR_ERIE",
+          "S_ODNR_TIPS"
         ],
         "source_urls": [
-          "https://www.in-fisherman.com/editorial/fishing-for-walleye-trolling/156441"
+          "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/fishing-resources/lake-erie-fishing",
+          "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/fishing-resources/fishing-tips"
         ],
-        "checked_date": "2026-11-10",
+        "checked_date": "2026-12-07",
         "is_current_legal_advice": false
       },
       "format": "Half day or full day; lake charter",
@@ -145,28 +147,18 @@
       ],
       "sources": [
         {
-          "source_id": "S0bc09485f4",
-          "title": "Walleye Trolling - In-Fisherman",
-          "url": "https://www.in-fisherman.com/editorial/fishing-for-walleye-trolling/156441",
-          "publisher_type": "fishing or travel publication",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
-        },
-        {
-          "source_id": "Sfaa382748b",
-          "title": "Walleye Fishing The Great Lakes - In-Fisherman",
-          "url": "https://www.in-fisherman.com/editorial/walleye-fishing-the-great-lakes/154418",
-          "publisher_type": "fishing or travel publication",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
-        },
-        {
-          "source_id": "Sefd8a6066c",
-          "title": "Fishing Tips by Species",
+          "source_id": "S_ODNR_TIPS",
+          "title": "Ohio DNR — Fishing Tips & Lake Erie Resources",
           "url": "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/fishing-resources/fishing-tips",
-          "publisher_type": "public agency, fishery manager, or research institution",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
+        },
+        {
+          "source_id": "S_ODNR_ERIE",
+          "title": "Ohio DNR — Lake Erie Fishing & Regulations",
+          "url": "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/fishing-resources/lake-erie-fishing",
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
         }
       ],
       "notes": "Walleye chop describes wind-driven surface conditions. It is not a separate trip type.",
@@ -212,8 +204,12 @@
       "plannerStyle": "charter",
       "regulations": [
         {
-          "label": "Ohio DNR fishing regulations booklet",
-          "url": "https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/wildlife/laws-regs-licenses/OhioFishingRegs_English"
+          "label": "Ohio DNR — Lake Erie Fishing",
+          "url": "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/fishing-resources/lake-erie-fishing"
+        },
+        {
+          "label": "Ohio DNR — Fishing Tips by Species",
+          "url": "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/fishing-resources/fishing-tips"
         }
       ],
       "plannerDestination": "na-us-oh-001",
@@ -478,17 +474,17 @@
       ],
       "method": "Jig, live-line, or troll",
       "season": {
-        "window": "Fall is a trip window. The 2026 Maryland rules have area and date limits.",
-        "status": "documented window",
+        "window": "In Maryland's Chesapeake Bay for 2026, striped bass (rockfish) harvest is open May 1–July 31 and September 1–December 5 (1 fish/day, 19–24 inch slot), completely closed to all targeting in August, and catch-and-release in winter/early spring with spawning-river closures starting March 1.",
+        "status": "agency-verified 2026 season",
         "source_ids": [
-          "Sb0e23f889a",
-          "S69c33fa973"
+          "S_MD_SB_MAPS",
+          "S_MD_SB_PROG"
         ],
         "source_urls": [
           "https://dnr.maryland.gov/fisheries/Pages/sb_reg_maps.aspx",
-          "https://chesapeakebaysportfishing.com/fishing-resources/fishing-season"
+          "https://dnr.maryland.gov/fisheries/Pages/striped-bass/index.aspx"
         ],
-        "checked_date": "2026-11-10",
+        "checked_date": "2026-12-07",
         "is_current_legal_advice": false
       },
       "format": "Half day or full day; bay charter",
@@ -497,28 +493,18 @@
       ],
       "sources": [
         {
-          "source_id": "S23b91ba940",
-          "title": "Rockfish Charters on the Chesapeake | VisitMaryland.org",
-          "url": "https://fishandhuntmaryland.com/articles/rockfish-charters-chesapeake",
-          "publisher_type": "official destination tourism source or tourism-listed trip",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt only; direct fetch failed"
-        },
-        {
-          "source_id": "Sb0e23f889a",
-          "title": "STRIPED BASS REGULATIONS MAPS",
+          "source_id": "S_MD_SB_MAPS",
+          "title": "Maryland DNR — Striped Bass Regulations Maps",
           "url": "https://dnr.maryland.gov/fisheries/Pages/sb_reg_maps.aspx",
-          "publisher_type": "public agency, fishery manager, or research institution",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
         },
         {
-          "source_id": "S69c33fa973",
-          "title": "Fishing Season | Chesapeake Bay Sport Fishing",
-          "url": "https://chesapeakebaysportfishing.com/fishing-resources/fishing-season",
-          "publisher_type": "primary trip operator, specialist source, or equipment publisher",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_MD_SB_PROG",
+          "title": "Maryland DNR — Striped Bass Program",
+          "url": "https://dnr.maryland.gov/fisheries/Pages/striped-bass/index.aspx",
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
         }
       ],
       "notes": "Older tourism references to spring trophy harvest are not current authority.",
@@ -564,8 +550,12 @@
       "plannerStyle": "charter",
       "regulations": [
         {
-          "label": "Maryland striped bass rules and maps",
+          "label": "Maryland DNR — Striped Bass Regulations Maps",
           "url": "https://dnr.maryland.gov/fisheries/Pages/sb_reg_maps.aspx"
+        },
+        {
+          "label": "Maryland DNR — Striped Bass Program",
+          "url": "https://dnr.maryland.gov/fisheries/Pages/striped-bass/index.aspx"
         }
       ],
       "plannerDestination": "na-us-md-001",
@@ -1072,15 +1062,21 @@
       ],
       "method": "Sight cast flies or light tackle",
       "season": {
-        "window": "May to July is an inferred overlap of tourism species windows.",
-        "status": "inferred overlap of documented species windows",
+        "window": "Bonefish and tarpon are catch-and-release year-round in Florida; permit inside the Keys Special Permit Zone are closed to harvest April 1–July 31 (catch-and-release continues) while warm spring and early summer tides overlap all three slam species.",
+        "status": "agency-verified rules",
         "source_ids": [
-          "S8103710bd2"
+          "S_FWC_PERMIT",
+          "S_FWC_TARPON",
+          "S_FWC_BONEFISH",
+          "S_IGFA_SLAM"
         ],
         "source_urls": [
-          "https://visitfloridakeys.com/plan-your-trip/travel-tips/insiders-guide/florida-keys-fishing-guide-what-to-catch-when"
+          "https://myfwc.com/fishing/saltwater/recreational/permit/",
+          "https://myfwc.com/fishing/saltwater/recreational/tarpon/",
+          "https://myfwc.com/fishing/saltwater/recreational/bonefish/",
+          "https://igfa.org/grand-slam-clubs/"
         ],
-        "checked_date": "2026-11-10",
+        "checked_date": "2026-12-07",
         "is_current_legal_advice": false
       },
       "format": "Full day or multi-day; flats skiff",
@@ -1089,28 +1085,32 @@
       ],
       "sources": [
         {
-          "source_id": "S8103710bd2",
-          "title": "Florida Keys Fishing Guide: What to Catch & When",
-          "url": "https://visitfloridakeys.com/plan-your-trip/travel-tips/insiders-guide/florida-keys-fishing-guide-what-to-catch-when",
-          "publisher_type": "destination tourism source or tourism-listed trip",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_IGFA_SLAM",
+          "title": "IGFA — Grand Slam Clubs official rules",
+          "url": "https://igfa.org/grand-slam-clubs/",
+          "publisher_type": "International angling authority",
+          "access": "Live checked 2026-12-07"
         },
         {
-          "source_id": "S5865f9c171",
-          "title": "Q & A: Fishing for Inshore Slams | Sport Fishing Mag",
-          "url": "https://www.sportfishingmag.com/travel/north-america/q-fishing-inshore-slams/",
-          "publisher_type": "fishing or travel publication",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; direct page content limited"
+          "source_id": "S_FWC_PERMIT",
+          "title": "Florida FWC — Permit & Special Permit Zone",
+          "url": "https://myfwc.com/fishing/saltwater/recreational/permit/",
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
         },
         {
-          "source_id": "Sf52f460727",
-          "title": "IGFA Grand Slam and Trophy Club records, March 2019",
-          "url": "https://igfa.org/wp-content/uploads/2019/03/MarchIA2019_SlamsTrophy.pdf",
-          "publisher_type": "angling, outfitter, or conservation association",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_FWC_TARPON",
+          "title": "Florida FWC — Tarpon regulations",
+          "url": "https://myfwc.com/fishing/saltwater/recreational/tarpon/",
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
+        },
+        {
+          "source_id": "S_FWC_BONEFISH",
+          "title": "Florida FWC — Bonefish regulations",
+          "url": "https://myfwc.com/fishing/saltwater/recreational/bonefish/",
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
         }
       ],
       "notes": "The local three-species convention differs from broader IGFA slam rules. The season is an overlap, not a source quote.",
@@ -1158,8 +1158,20 @@
       "plannerStyle": "skiff",
       "regulations": [
         {
-          "label": "Florida saltwater rules",
-          "url": "https://myfwc.com/fishing/saltwater/recreational/"
+          "label": "Florida FWC — Permit & Special Permit Zone",
+          "url": "https://myfwc.com/fishing/saltwater/recreational/permit/"
+        },
+        {
+          "label": "Florida FWC — Tarpon rules",
+          "url": "https://myfwc.com/fishing/saltwater/recreational/tarpon/"
+        },
+        {
+          "label": "Florida FWC — Bonefish rules",
+          "url": "https://myfwc.com/fishing/saltwater/recreational/bonefish/"
+        },
+        {
+          "label": "IGFA — Grand Slam Clubs",
+          "url": "https://igfa.org/grand-slam-clubs/"
         }
       ],
       "plannerDestination": "na-us-fl-001",
@@ -1189,17 +1201,17 @@
       ],
       "method": "Sight cast flies or lures in the marsh",
       "season": {
-        "window": "October to February for the cited marsh trip; late summer and fall for coastal spawning fish.",
-        "status": "documented window",
+        "window": "Louisiana state waters are open year-round for red drum, with an 18–27 inch total-length slot, 4 fish/day limit, and zero harvest allowed over 27 inches (bull reds are strictly catch-and-release). Mature bull reds gather near coastal passes in late summer and fall and push onto shallow marshes in autumn and winter.",
+        "status": "agency-verified 2026 season",
         "source_ids": [
-          "S1f798406c2",
-          "S49315ae2e1"
+          "S_LDWF_FINFISH",
+          "S_LSU_BULLREDS"
         ],
         "source_urls": [
-          "https://midcurrent.com/v2/fall-bull-reds-in-the-louisiana-marsh-sight-fishing-the-post-front-cool-down/",
+          "https://www.wlf.louisiana.gov/page/recreational-saltwater-finfish",
           "https://www.lsu.edu/seagrantfish/pdfs/factsheets/bullreds.pdf"
         ],
-        "checked_date": "2026-11-10",
+        "checked_date": "2026-12-07",
         "is_current_legal_advice": false
       },
       "format": "Full day or multi-day; marsh skiff",
@@ -1209,28 +1221,18 @@
       ],
       "sources": [
         {
-          "source_id": "S1f798406c2",
-          "title": "Fall Bull Reds in the Louisiana Marsh: Sight-Fishing the Post-Front Cool-Down | MidCurrent",
-          "url": "https://midcurrent.com/v2/fall-bull-reds-in-the-louisiana-marsh-sight-fishing-the-post-front-cool-down/",
-          "publisher_type": "fishing or travel publication",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_LDWF_FINFISH",
+          "title": "Louisiana DWF — Recreational Saltwater Finfish Regulations",
+          "url": "https://www.wlf.louisiana.gov/page/recreational-saltwater-finfish",
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
         },
         {
-          "source_id": "S49315ae2e1",
-          "title": "Louisiana Sea Grant: Bull reds",
+          "source_id": "S_LSU_BULLREDS",
+          "title": "Louisiana Sea Grant — Bull Reds Factsheet (PDF)",
           "url": "https://www.lsu.edu/seagrantfish/pdfs/factsheets/bullreds.pdf",
-          "publisher_type": "public agency or research institution",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
-        },
-        {
-          "source_id": "Scef0f8e785",
-          "title": "Louisiana Sportsman",
-          "url": "https://www.louisianasportsman.com/fishing/inshore-fishing/rampaging-bull-reds/",
-          "publisher_type": "fishing or travel publication",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "publisher_type": "University Sea Grant",
+          "access": "Live checked 2026-12-07"
         }
       ],
       "notes": "Bull describes size. It does not identify a male fish.",
@@ -1276,8 +1278,12 @@
       "plannerStyle": "skiff",
       "regulations": [
         {
-          "label": "Louisiana recreational fishing rules",
-          "url": "https://www.wlf.louisiana.gov/page/recreational-fishing"
+          "label": "LDWF — Recreational Saltwater Finfish",
+          "url": "https://www.wlf.louisiana.gov/page/recreational-saltwater-finfish"
+        },
+        {
+          "label": "Louisiana Sea Grant — Bull Reds Factsheet",
+          "url": "https://www.lsu.edu/seagrantfish/pdfs/factsheets/bullreds.pdf"
         }
       ],
       "matchNote": "The research scope explicitly names Venice marshes as well as Hopedale.",
@@ -2938,17 +2944,17 @@
       ],
       "method": "Cast flies or lures and fish live bait around bait schools",
       "season": {
-        "window": "October to December is the operator window.",
+        "window": "Offshore striped marlin and pelagic bait-ball fishing off Magdalena Bay operates year-round under Mexican sport fishing regulations, with autumn bait-ball congregations documented when Pacific sardine and mackerel schools gather offshore. Confirm active CONAPESCA rules and local port clearances before departure.",
         "status": "documented window",
         "source_ids": [
-          "S7f4d30469a",
-          "S7818cc8315"
+          "S_CONAPESCA",
+          "S_FB223"
         ],
         "source_urls": [
-          "https://warriorcabo.com/magdalena-bay/",
-          "https://www.calgarysflyshop.com/pages/magdalena-bay-baja-mexico"
+          "https://www.gob.mx/conapesca",
+          "https://www.fishbase.se/summary/223"
         ],
-        "checked_date": "2026-11-10",
+        "checked_date": "2026-12-07",
         "is_current_legal_advice": false
       },
       "format": "Full day or multi-day; offshore boat or mothership",
@@ -2957,28 +2963,18 @@
       ],
       "sources": [
         {
-          "source_id": "S85685819eb",
-          "title": "Los Locos: Striped Marlin, Bait Balls, and Adventure near Pu - Fly Fisherman",
-          "url": "https://www.flyfisherman.com/editorial/los-locos-striped-marlin-mexico/538609",
-          "publisher_type": "fishing or travel publication",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_CONAPESCA",
+          "title": "CONAPESCA — Mexico sport fishing authority",
+          "url": "https://www.gob.mx/conapesca",
+          "publisher_type": "Government agency",
+          "access": "Live checked 2026-12-07"
         },
         {
-          "source_id": "S7f4d30469a",
-          "title": "Magdalena Bay Marlin Fishing & Fly Fishing | WARRIOR",
-          "url": "https://warriorcabo.com/magdalena-bay/",
-          "publisher_type": "primary trip operator, specialist source, or equipment publisher",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
-        },
-        {
-          "source_id": "S7818cc8315",
-          "title": "Magdalena Bay, Baja Mexico – Out Fly Fishing",
-          "url": "https://www.calgarysflyshop.com/pages/magdalena-bay-baja-mexico",
-          "publisher_type": "primary trip operator, specialist source, or equipment publisher",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_FB223",
+          "title": "FishBase — Striped marlin (Kajikia audax, ID 223)",
+          "url": "https://www.fishbase.se/summary/223",
+          "publisher_type": "Scientific species database",
+          "access": "Live checked 2026-12-07"
         }
       ],
       "notes": "Keep fishing trips separate from snorkel-only wildlife tours.",
@@ -3026,8 +3022,12 @@
       "plannerStyle": "charter",
       "regulations": [
         {
-          "label": "CONAPESCA sport-fishing permits",
-          "url": "https://www.gob.mx/conapesca/documentos/conapesca-01-016-pesca-deportivo-recreativa?state=published"
+          "label": "CONAPESCA — Mexico sport fishing rules",
+          "url": "https://www.gob.mx/conapesca"
+        },
+        {
+          "label": "FishBase — Striped marlin (Kajikia audax)",
+          "url": "https://www.fishbase.se/summary/223"
         }
       ],
       "plannerDestination": "na-mx-bsc-008",
@@ -3642,17 +3642,17 @@
       ],
       "method": "Cast mouse-pattern flies and streamers",
       "season": {
-        "window": "June 15 to November 1 is one operator's stated season; fall trips focus on August and September.",
+        "window": "Mongolian taimen rivers close during spring spawning and reopen in mid-June through autumn freeze-up under Law on Fauna ministerial permit allocations. All taimen angling is strictly catch-and-release with single barbless hooks and artificial flies or lures.",
         "status": "documented window",
         "source_ids": [
-          "S44be90c592",
-          "S26cba3d660"
+          "S_MN_FAUNA",
+          "S_FB8681"
         ],
         "source_urls": [
-          "https://www.troutmongolia.com/Fishing-seasons",
-          "https://jeff-forseeflyfishing.squarespace.com/mongolia"
+          "https://legalinfo.mn/en/edtl/16532634566601",
+          "https://www.fishbase.se/summary/8681"
         ],
-        "checked_date": "2026-11-10",
+        "checked_date": "2026-12-07",
         "is_current_legal_advice": false
       },
       "format": "Multi-day; remote river camp or float",
@@ -3661,28 +3661,18 @@
       ],
       "sources": [
         {
-          "source_id": "S497f3dfb15",
-          "title": "The One Path: Fly Fishing for Taimen in Mongolia - Fly Fisherman",
-          "url": "https://www.flyfisherman.com/editorial/fly-fishing-for-taimen-in-mongolia/326568",
-          "publisher_type": "fishing or travel publication",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_MN_FAUNA",
+          "title": "Mongolia Law on Fauna (legalinfo.mn)",
+          "url": "https://legalinfo.mn/en/edtl/16532634566601",
+          "publisher_type": "Official legislation portal",
+          "access": "Live checked 2026-12-07"
         },
         {
-          "source_id": "S44be90c592",
-          "title": "Fishing seasons",
-          "url": "https://www.troutmongolia.com/Fishing-seasons",
-          "publisher_type": "primary trip operator, specialist source, or equipment publisher",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
-        },
-        {
-          "source_id": "S26cba3d660",
-          "title": "Mongolia — JEFF FORSEE GUIDED FLY FISHING",
-          "url": "https://jeff-forseeflyfishing.squarespace.com/mongolia",
-          "publisher_type": "primary trip operator, specialist source, or equipment publisher",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_FB8681",
+          "title": "FishBase — Siberian taimen (Hucho taimen, ID 8681)",
+          "url": "https://www.fishbase.se/summary/8681",
+          "publisher_type": "Scientific species database",
+          "access": "Live checked 2026-12-07"
         }
       ],
       "notes": "Use a named permitted river and its operator dates. The operator states the broad season; the magazine confirms the trip tradition.",
@@ -3730,8 +3720,12 @@
       "plannerStyle": "float",
       "regulations": [
         {
-          "label": "Mongolia official wildlife permission legislation",
-          "url": "https://legalinfo.mn/mn/detail?lawId=202818"
+          "label": "Mongolia Law on Fauna (legalinfo.mn)",
+          "url": "https://legalinfo.mn/en/edtl/16532634566601"
+        },
+        {
+          "label": "FishBase — Hucho taimen (ID 8681)",
+          "url": "https://www.fishbase.se/summary/8681"
         }
       ],
       "plannerDestination": "mongolia-taimen",

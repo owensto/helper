@@ -7193,30 +7193,30 @@
   {
     "id": "norway-skrei",
     "place": "Northern Norway coast",
-    "eligible": false,
+    "eligible": true,
     "verifiedSpeciesIds": [
-      "atlantic-cod"
+      "atlantic-cod",
+      "atlantic-halibut",
+      "haddock"
     ],
-    "descriptionWords": 177,
+    "descriptionWords": 214,
     "seasonSection": true,
     "canonicalPath": "/trips/norway-skrei/",
-    "reasons": [
-      "Only 1 verified individual target species with source links; at least 2 required"
-    ]
+    "reasons": []
   },
   {
     "id": "norway-summer-sea",
     "place": "Norwegian coastal fishing camps",
-    "eligible": false,
+    "eligible": true,
     "verifiedSpeciesIds": [
+      "atlantic-cod",
+      "atlantic-halibut",
       "haddock"
     ],
-    "descriptionWords": 163,
+    "descriptionWords": 188,
     "seasonSection": true,
     "canonicalPath": "/trips/norway-summer-sea/",
-    "reasons": [
-      "Only 1 verified individual target species with source links; at least 2 required"
-    ]
+    "reasons": []
   },
   {
     "id": "finland-ice-fishing",

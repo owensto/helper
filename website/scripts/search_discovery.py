@@ -237,6 +237,17 @@ MAX_1207_C6 = {
     'Waters and trip guides': ['/north-america/united-states/' + s + '/' for s in ('georgia', 'alabama', 'arkansas', 'illinois', 'kentucky')],
 }
 ANSWER_PAGES += [path for paths in MAX_1207_C6.values() for path in paths]
+MAX_1207_C7 = {
+    'Fishing licences': ['/fishing-licenses/' + j + '/' for j in ('lk', 'jm-national', 'sn', 'jo', 'mn', 'ni-national', 'it-italy', 'pt-portugal', 'gr-greece', 'cz-czechia')],
+    'Fish and local names': ['/species/' + f + '/' for f in ('golden-redfish', 'fortune-jack', 'red-tipped-grouper')],
+    'Waters and trip guides': [
+        '/trip-types/kayak/', '/trip-types/surf-pier/', '/trip-types/river-fishing/', '/trip-types/night-fishing/', '/trip-types/inshore-flats/',
+        '/trip-types/mag-bay-bait-balls/', '/trip-types/mongolia-taimen-on-mouse/', '/trip-types/chesapeake-rockfish/', '/trip-types/lake-erie-walleye-charter/', '/trip-types/keys-grand-slam/', '/trip-types/louisiana-bull-reds/',
+        '/north-america/united-states/nevada/', '/north-america/canada/quebec/', '/north-america/canada/saskatchewan/', '/north-america/canada/newfoundland-and-labrador/',
+        '/countries/norway/', '/trips/norway-skrei/', '/trips/norway-summer-sea/'
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1207_C7.values() for path in paths]
 
 
 
@@ -294,6 +305,8 @@ def feeds(dist, pages, root, origin):
     for topic, paths in MAX_1207_C5B.items():
         topics[topic] += paths
     for topic, paths in MAX_1207_C6.items():
+        topics[topic] += paths
+    for topic, paths in MAX_1207_C7.items():
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
     topics['Tide charts'] = ['/tides/'] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)
