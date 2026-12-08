@@ -381,6 +381,50 @@ MAX_1207_C9 = {
     ],
 }
 ANSWER_PAGES += [path for paths in MAX_1207_C9.values() for path in paths]
+MAX_1208_C49 = {
+    'Fishing licences': [
+        '/fishing-licenses/ee-estonia/',
+        '/fishing-licenses/do-national/',
+        '/fishing-licenses/gt-national/',
+        '/fishing-licenses/pe-national/',
+        '/fishing-licenses/uy-national/',
+        '/fishing-licenses/ec-national/',
+        '/fishing-licenses/fj/',
+        '/fishing-licenses/sc/',
+    ],
+    'Fish and local names': [
+        '/species/rhinofish/',
+        '/species/parore/',
+        '/species/chinese-seerfish/',
+        '/species/yellowlip-emperor/',
+        '/species/amur-pike/',
+        '/species/redeye-bass/',
+        '/species/red-porgy/',
+        '/species/yellowtail-rockfish/',
+        '/species/blacktail-snapper/',
+        '/species/blue-shark/',
+        '/species/caribbean-reef-shark/',
+        '/species/suwannee-bass/',
+        '/species/yellowfin-grouper/',
+        '/species/cero/',
+    ],
+    'Waters and trip guides': [
+        '/local-classics/',
+        '/trips/keys-offshore/',
+        '/north-america/united-states/florida/lake-okeechobee-lake-and-reservoir-bass/',
+        '/north-america/united-states/south-carolina/charleston-marshes-inshore-estuary-fishing/',
+        '/north-america/united-states/south-carolina/beaufort-port-royal-sound-inshore-estuary-fishing/',
+        '/trips/top-end-barramundi/',
+        '/trips/andros-bonefish/',
+        '/north-america/united-states/washington/columbia-river-lower-reach-river-salmon/',
+        '/north-america/united-states/new-york/lake-champlain-new-york-base-lake-and-reservoir-bass/',
+        '/north-america/united-states/alaska/kodiak-coastal-waters-saltwater-bottom-fishing/',
+        '/north-america/united-states/missouri/table-rock-lake-lake-and-reservoir-bass/',
+        '/north-america/united-states/california/hat-creek-spring-fed-trout-and-grayling/',
+        '/north-america/united-states/michigan/au-sable-river-river-trout-and-grayling/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1208_C49.values() for path in paths]
 
 
 
@@ -446,6 +490,8 @@ def feeds(dist, pages, root, origin):
     for topic, paths in MAX_1207_C8.items():
         topics[topic] += paths
     for topic, paths in MAX_1207_C9.items():
+        topics[topic] += paths
+    for topic, paths in MAX_1208_C49.items():
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
     topics['Tide charts'] = ['/tides/'] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)

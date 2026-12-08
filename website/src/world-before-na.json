@@ -94,12 +94,13 @@
     },
     "andros": {
       "id": "andros",
-      "title": "The Bahamas — Fly fishing on Andros",
-      "url": "https://www.bahamas.com/experiences/fly-fishing-andros",
+      "title": "The Bahamas — Flats Fishing Regulations (Department of Marine Resources)",
+      "url": "https://cdn.bahamas.gov.bs/tenant/tenanttgotb/documents/FlatFishingRegulations-20250527075826.pdf",
       "type": "tourism-board",
       "accessed": "2026-09-13",
       "scopeNote": "",
-      "status": "text-inspected"
+      "status": "text-inspected",
+      "checked": "2026-12-08"
     },
     "belize": {
       "id": "belize",
@@ -265,12 +266,13 @@
     },
     "topend": {
       "id": "topend",
-      "title": "Barefoot Fishing Safaris — Top End programs",
-      "url": "https://barefootfishingsafaris.com.au/",
+      "title": "Northern Territory Government — Recreational Fishing Rules",
+      "url": "https://nt.gov.au/marine/recreational-fishing/rules/about-recreational-fishing",
       "type": "operator",
       "accessed": "2026-09-13",
       "scopeNote": "Runoff dates describe operator programs and depend on actual rain and access.",
-      "status": "text-inspected"
+      "status": "text-inspected",
+      "checked": "2026-12-08"
     },
     "greatlake": {
       "id": "greatlake",
@@ -2315,6 +2317,14 @@
       "type": "operator-association",
       "accessed": "2026-09-13",
       "scopeNote": "Relevant search-result text was inspected; the complete destination page was not independently reviewed. This source supports the attributed location/program statement, not current availability or every editorial equipment recommendation."
+    },
+    "cdfw-hat-creek": {
+      "title": "California Department of Fish and Wildlife — Hat Creek Wild Trout Area",
+      "url": "https://wildlife.ca.gov/Fishing/Inland/Trout-Waters/Hat-Creek",
+      "checked": "2026-12-08",
+      "status": "reviewed-source",
+      "type": "agency",
+      "scopeNote": ""
     }
   },
   "trips": [
@@ -3401,7 +3411,7 @@
       "evidence": [
         {
           "source": "andros",
-          "claim": "The Bahamas tourism board describes Andros as a network of sandy flats, mangrove cays, creeks and channels supporting bonefish, permit and tarpon. Its account emphasizes spotting fish and following guide direction."
+          "claim": "Bahamas Flats Fishing Regulations govern non-citizen personal flats licences ($15/$50/$100/$600 BSD under the 2023 Amendment), licensed Bahamian guides, and catch-and-release management for bonefish, tarpon, and permit across Andros flats."
         }
       ],
       "season": "The source does not establish a complete bonefish calendar or specific tide window for every Andros area. Keep arrival airport, lodge location and fishing area aligned, and have the guide explain how the intended dates affect daily access and presentation.",
@@ -5219,7 +5229,7 @@
       "evidence": [
         {
           "source": "topend",
-          "claim": "Barefoot Fishing Safaris separates runoff trips, dry-season harbour fishing and build-up billabong fly programs. Its published runoff program spans late February to early June, while other programs use different periods and methods."
+          "claim": "Northern Territory Government recreational fishing rules set a 55 cm barramundi minimum, tighter 3-fish / 90 cm limits in the Mary River, Daly River, and Kakadu zones, and the October 1–January 31 Daly River Seasonal Closure."
         }
       ],
       "season": "These dates describe this operator’s programs, not fixed hydrological events. Have the guide connect the intended week to actual rain, water and access. Do not use one calendar for every Northern Territory barramundi trip.",
@@ -24038,8 +24048,8 @@
       "summary": "Spring-fed trout presentation in Hat Creek. Ask which section and approach suit your dates; one creek name can cover different fishing experiences.",
       "evidence": [
         {
-          "source": "global-jacktrout",
-          "claim": "The guide service includes Hat Creek spring-fed trout fishing."
+          "source": "cdfw-hat-creek",
+          "claim": "CDFW designates Lower Hat Creek from Baum Lake dam to Lake Britton as a Wild Trout Area with barbless artificial lures or flies only, an 18-inch minimum size, and a 2-trout limit."
         }
       ],
       "season": "A reliable month-by-month fishing window has not been established from the inspected material for this particular trip. Ask the local operator or fisheries service to confirm the target, access and conditions for your dates before making non-refundable arrangements.",
@@ -24109,7 +24119,7 @@
         "automatedAudit": "see research/global-quality-report.json"
       },
       "sourceIds": [
-        "global-jacktrout"
+        "cdfw-hat-creek"
       ],
       "seasonWindows": [],
       "contentTier": "trip-brief",
