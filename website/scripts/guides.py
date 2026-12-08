@@ -302,6 +302,11 @@ def render_rich(guide, content, root, origin, path):
         body += link('/guides/' + slug + '/', target['title'] + ' ↗')
     plan = '/plan/?' + urlencode({'destination': guide['destination']}) if guide.get('destination') else '/plan/'
     body += '</div><a class="btn" href="' + plan + '">Plan this trip ↗</a></section></div></article>'
+    if guide.get('reel'):
+        from videos import section as video_section
+        videos = json.loads((root / 'src/videos.json').read_text())
+        reel = next(v for v in videos if v['slug'] == guide['reel']['slug'])
+        body += video_section([reel], origin, guide['reel']['note'])
     return body
 
 
