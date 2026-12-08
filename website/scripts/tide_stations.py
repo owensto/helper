@@ -26,7 +26,7 @@ def tidy(name):
         core = w.strip('(),')
         if core in keep or core != core.upper() or len(core) < 2:
             return w
-        fixed = core.capitalize()
+        fixed = re.sub(r"^O'([a-z])", lambda m: "O'" + m.group(1).upper(), core.capitalize())
         return w.replace(core, fixed.lower() if fixed in SMALL and i else fixed)
     return ' '.join(word(w, i) for i, w in enumerate(name.split(' ')))
 

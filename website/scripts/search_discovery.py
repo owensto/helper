@@ -248,6 +248,19 @@ MAX_1207_C7 = {
     ],
 }
 ANSWER_PAGES += [path for paths in MAX_1207_C7.values() for path in paths]
+MAX_1207_PM = {
+    'Fishing licences': ['/fishing-licenses/' + j + '/' for j in ('sb', 'mh', 'tr-turkey', 'vu', 'ma', 'vn', 'zm', 'ki', 'fm')],
+    'Waters and trip guides': [
+        '/trip-types/montauk-fall-run/', '/trip-types/texas-slam/', '/trip-types/miami-canal-peacock-bass/',
+        '/trip-types/lake-of-the-woods-sleeper-house/', '/trip-types/pyramid-lake-ladder-fishing/',
+        '/trip-types/lowcountry-inshore-grand-slam/', '/trip-types/kona-blue-marlin-grander/',
+        '/trip-types/grenada-slabs/', '/trip-types/el-salto-lobina/', '/trip-types/ascension-bay-grand-slam/',
+        '/trip-types/top-end-barra-run-off/', '/trip-types/bottom-combo/', '/trip-types/multi-species-slams/',
+        '/countries/iceland/', '/countries/slovenia/', '/countries/sweden/',
+        '/continents/europe/regions/alpine-adriatic/', '/continents/south-america/regions/patagonia-southern-cone/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1207_PM.values() for path in paths]
 
 
 
@@ -307,6 +320,8 @@ def feeds(dist, pages, root, origin):
     for topic, paths in MAX_1207_C6.items():
         topics[topic] += paths
     for topic, paths in MAX_1207_C7.items():
+        topics[topic] += paths
+    for topic, paths in MAX_1207_PM.items():
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
     topics['Tide charts'] = ['/tides/'] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)

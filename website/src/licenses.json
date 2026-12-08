@@ -1940,7 +1940,7 @@
       "checkOfficial": "Listed fees include GST. Confirm the youth boundary with the department: its page uses inconsistent wording around age 16. Saltwater coverage and guide-client exemptions were not confirmed.",
       "contentModified": "2026-12-06",
       "title": "Northwest Territories Fishing License: 2026 NWT Fees",
-      "description": "2026 NWT sport fishing licence fees (incl. 5% GST): NWT resident $12.93, Canadian $25.86, non-resident $51.73, 1-day $12.93, Great Bear Lake M1 $12.93. Barbless hooks mandatory.",
+      "description": "2026 NWT sport fishing fees (incl. 5% GST): resident $12.93, Canadian $25.86, visitor $51.73, 1-day $12.93, Great Bear Lake $12.93. Barbless mandatory.",
       "feeTables": [
         {
           "title": "2026 Northwest Territories Sport Fishing Licence fees (with 5% GST)",
@@ -6241,7 +6241,7 @@
       "checkOfficial": "Prices include VAT. Confirm shore and kayak eligibility and fees for foreign visitors: official pages describe that category differently. Age exemptions were not confirmed. Check with the authority before relying on a free-fishing day or an additional local stamp.",
       "contentModified": "2026-12-07",
       "title": "Costa Rica Fishing License: 2026 INCOPESCA Fees",
-      "description": "2026 Costa Rica INCOPESCA sportfishing license fees (VAT included): $16.95 8-day, $28.25 30-day, $56.50 1-year boat card; shore/kayak ₡6,215; billfish catch-and-release.",
+      "description": "2026 Costa Rica INCOPESCA boat fishing fees (VAT incl.): $16.95 8-day, $28.25 30-day, $56.50 1-year; shore/kayak ₡6,215; billfish catch-and-release.",
       "feeTables": [
         {
           "title": "2026 Costa Rica INCOPESCA sport fishing card fees (VAT included)",
@@ -7237,7 +7237,8 @@
       ],
       "checked": "2026-12-06",
       "checkOfficial": "Confirm personal versus vessel coverage, foreign visitor eligibility, inland and marine rules, duration and fee. The form's stamp charge is not a verified licence price.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-11-20",
+      "description": "Suriname publishes a sport-fishing permit application; confirm with the fisheries office whether visiting anglers need individual or guide coverage."
     },
     {
       "id": "uy-national",
@@ -7779,7 +7780,7 @@
       "checkOfficial": "Confirm current marine exemptions, catch-report duties, special-species permits and charter coverage. Freshwater prices exclude local charges.",
       "contentModified": "2026-12-07",
       "title": "Croatia Fishing License: 2026 Adriatic Sea & River Fees",
-      "description": "2026 Croatia sea recreational fishing license fees (NN 48/2026): €10 1-day, €25 3-day, €45 7-day; annual €75 (18–65); freshwater permits sold by local rights holders.",
+      "description": "2026 Croatia sea fishing licence fees (NN 48/2026): €10 1-day, €25 3-day, €45 7-day, €75 annual (ages 18–65); freshwater permits sold locally.",
       "feeTables": [
         {
           "title": "2026–2027 Croatia Adriatic recreational sea fishing fees (NN 48/2026)",
@@ -10683,7 +10684,8 @@
       ],
       "checked": "2026-12-06",
       "checkOfficial": "Confirm the declaration fee, submission route, and boat or charter requirements. Older pages may state an annual renewal.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-11-20",
+      "description": "Shore anglers in Monaco must declare their activity to Maritime Affairs; renewal is required every 3 years and fishing is limited to authorised zones."
     },
     {
       "id": "me-montenegro",
@@ -12908,7 +12910,7 @@
         "url": "https://trabzon.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=241"
       },
       "buyUrl": null,
-      "summary": "Foreign tourists may fish from the sea shore without an ordinary permit. Sea-boat and inland trips follow the licensed tourism-operator or provincial fishing-voucher route; shore freedom does not cover these trips.",
+      "summary": "Under Turkey's Amateur Fishing Communiqué No. 6/2 (Notice 2024/21, effective 1 September 2024 through 31 August 2028, Article 5), foreign tourists may fish from the saltwater shore without a permit. Saltwater boat fishing and all inland freshwater fishing (from shore or boat) require either a licensed tourism operator holding a Communiqué 6/1 Amateur Fishing Tourism Permit or an Annex-3 fishing voucher from a provincial/district Ministry of Agriculture and Forestry office; foreign residents can obtain a 2-year Guest Amateur Fishing Document.",
       "whoNeedsOne": [
         "Foreign tourists who fish from a sea boat or in inland waters must follow the visitor authorisation route.",
         "Foreign residents use the guest amateur fishing document.",
@@ -12952,9 +12954,114 @@
           "url": "https://rize.tarimorman.gov.tr/Duyuru/311/"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm voucher duration, fees, local access and the documents required for the operator route.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-12-07",
+      "title": "Turkey Fishing License: Notice 6/2 Tourist & Boat Rules",
+      "description": "Turkey Notice 6/2 (2024-2028): foreign tourists fish sea shore permit-free; boats and freshwater need an Annex-3 voucher or licensed operator.",
+      "feeTables": [
+        {
+          "title": "Turkey amateur fishing rules for foreign visitors and residents (Notice 6/2, Art. 5)",
+          "intro": "Verified directly from Communiqué No. 6/2 (Official Gazette No. 32629, 11 August 2024; valid 1 Sep 2024 – 31 Aug 2028).",
+          "columns": [
+            "Angler category & water",
+            "Permit / legal route",
+            "Key rule",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Foreign tourist — saltwater shore only",
+              "No permit required (Art. 5(2)(b))",
+              "Shore fishing in marine waters is permit-free; must follow Notice 6/2 size, bag, and seasonal rules",
+              "Ministry Notice 2024/21 Art. 5"
+            ],
+            [
+              "Foreign tourist — saltwater boat OR any inland freshwater",
+              "Licensed tourism operator (6/1 permit) OR Annex-3 fishing voucher (avlanma fişi)",
+              "Obtain voucher from Provincial/District Agriculture & Forestry Directorate or fish via licensed operator",
+              "Ministry Notice 2024/21 Art. 5(2)(a)"
+            ],
+            [
+              "Foreign resident / official guest / temporary worker",
+              "Guest Amateur Fishing Document (Misafir Amatör Balıkçı Belgesi, Annex-2)",
+              "Valid 2 years; issued by Provincial Directorates upon proof of residency/official status",
+              "Ministry Notice 2024/21 Art. 5(1)"
+            ],
+            [
+              "Organized competitions & leased recreational waters",
+              "No individual permit required (Art. 5(2)(b))",
+              "Covered under the competition authorization or leased recreational fishery rules",
+              "Ministry Notice 2024/21 Art. 5(2)(b)"
+            ],
+            [
+              "Inland live-bait rule",
+              "Live baitfish prohibited (Art. 7(2)-(3))",
+              "No live baitfish allowed in inland waters or kept live in buckets/livewells inland",
+              "Ministry Notice 2024/21 Art. 7"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Ministry of Agriculture and Forestry — Communiqué No. 6/2 (Notice 2024/21, Trabzon Directorate)",
+              "url": "https://trabzon.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=241"
+            },
+            {
+              "title": "Rize Provincial Directorate — Amateur Fishing & Speargun Rules Notice",
+              "url": "https://rize.tarimorman.gov.tr/Duyuru/311/"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "How to fish legally as a visitor in Turkey",
+        "intro": "Match your trip type to Article 5 of Communiqué No. 6/2 before heading to the Bosphorus, Aegean, Mediterranean, or Anatolian lakes.",
+        "rows": [
+          {
+            "trip": "Saltwater shore fishing (Bosphorus, Aegean, Mediterranean)",
+            "permit": "No licence or voucher needed for foreign tourists fishing from shore under Article 5(2)(b); follow species size/bag limits.",
+            "authority": "Ministry of Agriculture and Forestry",
+            "source": "https://trabzon.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=241",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Saltwater boat charter or inland freshwater lake/river",
+            "permit": "Fish with a licensed tourism operator (Communiqué 6/1 permit) OR purchase an Annex-3 avlanma fişi from the local Ministry directorate.",
+            "authority": "Provincial/District Agriculture & Forestry Directorate",
+            "source": "https://trabzon.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=241",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Verify whether your trip is sea shore (permit-free for tourists) or sea boat / freshwater (voucher or licensed operator required).",
+          "If residing in Turkey, apply at the Provincial Agriculture and Forestry Directorate for the 2-year Guest Amateur Fishing Document.",
+          "Check Notice 6/2 Schedule 1 prohibited species and regional seasonal closures before fishing.",
+          "Never use or transport live baitfish in Turkish inland freshwater waters (Article 7)."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Can foreign tourists fish from the shore in Turkey without a licence?",
+          "a": "Yes. Under Article 5(2)(b) of Communiqué No. 6/2 (Notice 2024/21, valid 2024–2028), foreign tourists may fish recreationally from the sea shore without a permit while following size, bag, and gear limits."
+        },
+        {
+          "q": "Do tourists need a permit to fish from a boat or in freshwater in Turkey?",
+          "a": "Yes. Saltwater boat fishing and all inland freshwater fishing require either booking through a licensed tourism operator (holding a Communiqué 6/1 permit) or obtaining an Annex-3 fishing voucher (avlanma fişi) from a provincial or district Ministry directorate."
+        },
+        {
+          "q": "How long is Turkey's Guest Amateur Fishing Document valid?",
+          "a": "Under Article 5(1), foreign nationals residing in Turkey, official guests, or temporary workers can obtain a Guest Amateur Fishing Document valid for 2 years."
+        },
+        {
+          "q": "When is Turkey's current amateur fishing notice valid?",
+          "a": "Communiqué No. 6/2 (Notice 2024/21, Official Gazette No. 32629) governs amateur fishing from 1 September 2024 through 31 August 2028."
+        },
+        {
+          "q": "Is live baitfish allowed in Turkish rivers and lakes?",
+          "a": "No. Article 7 of Communiqué No. 6/2 prohibits using live fish as bait or holding live baitfish in buckets or livewells in inland waters."
+        }
+      ]
     },
     {
       "id": "gb-england-and-wales",
@@ -17511,7 +17618,7 @@
       "checkOfficial": "Confirm freshwater age exemptions before a family trip.",
       "contentModified": "2026-12-06",
       "title": "Hawaii Fishing License Cost: 2026 Marine & Freshwater",
-      "description": "2026 Hawaii DLNR fishing license fees: non-resident marine $20 1-day, $40 7-day, $70 annual (age 15+, residents free); freshwater $5 res, $25 non-res ($10 7-day, $20 30-day).",
+      "description": "2026 Hawaii DLNR fishing fees: visitor marine $20 1-day, $40 7-day, $70 annual (age 15+, residents free); freshwater $5 res, $25 visitor ($10 7-day).",
       "feeTables": [
         {
           "title": "2026 Hawaii fishing license fees (DLNR-DAR)",
@@ -17871,7 +17978,7 @@
         "checked": "2026-11-22"
       },
       "title": "Idaho Fishing License Cost: 2026 IDFG Fees & Permits",
-      "description": "2026 Idaho fishing license fees (IDFG): resident $30.50 ($13.50 daily), non-resident $108 annual ($22.75 1-day + $7/add-day, $44.75 3-day salmon/steelhead), ages 14+.",
+      "description": "2026 Idaho fishing licence fees (IDFG): resident $30.50 ($13.50 daily), visitor $108 annual ($22.75 1-day, $44.75 3-day salmon/steelhead), ages 14+.",
       "feeTables": [
         {
           "title": "2026 Idaho fishing license fees (IDFG)",
@@ -18194,7 +18301,7 @@
         "checked": "2026-11-22"
       },
       "title": "Illinois Fishing License Cost: 2026 IDNR Fees & Stamps",
-      "description": "2026-27 Illinois fishing license fees (IDNR): resident $15 ($7.75 ages 65–74, $1.50 75+), non-resident $31.50 annual ($10.50 24-hr, $15.50 3-day), trout & salmon stamps $6.50.",
+      "description": "2026–27 Illinois fishing fees (IDNR): resident $15 ($7.75 65–74, $1.50 75+), visitor $31.50 annual ($10.50 24-hr, $15.50 3-day), trout stamp $6.50.",
       "feeTables": [
         {
           "title": "2026–2027 Illinois fishing license fees (IDNR)",
@@ -18515,7 +18622,7 @@
         "checked": "2026-11-22"
       },
       "title": "Indiana Fishing License Cost: 2026 DNR Fees & Stamps",
-      "description": "2026-27 Indiana fishing license fees (IN DNR): resident $23 ($10 1-day, $3 senior 64+), non-resident $60 annual ($15 1-day, $35 7-day), $11 Trout/Salmon Stamp, ages 18+.",
+      "description": "2026–27 Indiana fishing fees (IN DNR): resident $23 ($10 1-day, $3 senior 64+), visitor $60 annual ($15 1-day, $35 7-day), $11 Trout/Salmon Stamp.",
       "feeTables": [
         {
           "title": "2026–2027 Indiana fishing license fees (IN DNR)",
@@ -18872,7 +18979,7 @@
         "checked": "2026-11-23"
       },
       "title": "Iowa Fishing License Cost: 2026 DNR Fees & Trout Rules",
-      "description": "2026 Iowa fishing license fees (Iowa DNR): resident $22 ($62 3-yr, $61.50 lifetime 65+), non-resident $48 ($12 1-day, $20.50 3-day, $37.50 7-day), trout fee $14.50/$17.50.",
+      "description": "2026 Iowa fishing licence fees (Iowa DNR): resident $22 ($62 3-yr), visitor $48 annual ($12 1-day, $20.50 3-day, $37.50 7-day), trout fee $14.50/$17.50.",
       "feeTables": [
         {
           "title": "2026 Iowa fishing license fees (Iowa DNR)",
@@ -21540,7 +21647,7 @@
         "checked": "2026-11-22"
       },
       "title": "Minnesota Fishing License Cost: 2026 DNR Fees & Stamps",
-      "description": "Minnesota fishing license fees from MN DNR & Minn. Stat. 97A.475: resident $25, visitor $51 annual or $14/$36/$43 short-term, $10 trout stamp, voluntary walleye stamp.",
+      "description": "2026 Minnesota fishing fees (MN DNR): resident $25, visitor $51 annual ($14 1-day, $36 3-day, $43 7-day), $10 trout stamp, voluntary walleye stamp.",
       "feeTables": [
         {
           "title": "Minnesota fishing license fees (MN DNR & Minn. Stat. § 97A.475)",
@@ -21918,7 +22025,7 @@
         "checked": "2026-11-23"
       },
       "title": "Mississippi Fishing License Cost: 2026 MDWFP Fees",
-      "description": "2026 Mississippi fishing license fees (MDWFP): resident $10 (+$3.49 fees), non-resident freshwater $68 ($10 1-day, $30 3-day), saltwater $30 ($15 3-day) plus agent/process fees.",
+      "description": "2026 Mississippi fishing fees (MDWFP): resident $10 (+$3.49 fee), visitor freshwater $68 ($10 1-day, $30 3-day), saltwater $30 ($15 3-day) plus fees.",
       "feeTables": [
         {
           "title": "2026 Mississippi fishing license fees (MDWFP — base + agent + process)",
@@ -25097,7 +25204,7 @@
         "checked": "2026-11-24"
       },
       "title": "North Carolina Fishing License Cost: Inland & Coastal Fees",
-      "description": "North Carolina fishing license fees (NCWRC & NC DMF): inland $32 res / $56 visitor ($12/$29 10-day), coastal CRFL $20/$40 ($9/$15 10-day), Mountain Heritage Trout $11.",
+      "description": "2026 North Carolina fishing fees (NCWRC & DMF): inland $32 res / $56 visitor ($12/$29 10-day), coastal CRFL $20/$40 ($9/$15 10-day), trout $11.",
       "feeTables": [
         {
           "title": "North Carolina inland and coastal fishing license fees (NCWRC & NC DMF)",
@@ -29054,7 +29161,7 @@
         "checked": "2026-11-22"
       },
       "title": "Utah Fishing License Cost: 2026 DWR Fees & Age Rules",
-      "description": "2026 Utah fishing license fees (Utah DWR): resident $40 ($19 3-day, $30 7-day, $31 senior 65+), non-resident $120 ($44 3-day, $91 7-day; youth $18/$44). Valid 365 days.",
+      "description": "2026 Utah fishing fees (Utah DWR): resident $40 ($19 3-day, $30 7-day, $31 senior 65+), visitor $120 ($44 3-day, $91 7-day; youth $18/$44).",
       "feeTables": [
         {
           "title": "2026 Utah fishing license fees (Utah DWR)",
@@ -29396,7 +29503,7 @@
         "checked": "2026-11-22"
       },
       "title": "Vermont Fishing License Cost: 2026 VTFW Fees & Rules",
-      "description": "2026 Vermont fishing license fees (VT Fish & Wildlife): resident $28 ($11 3-day, $8 youth 15-17), non-resident $54 ($21 1-day, $23 3-day, $31 7-day, $15 youth). Zero online fee.",
+      "description": "2026 Vermont fishing fees (VT Fish & Wildlife): resident $28 ($11 3-day, $8 youth 15–17), visitor $54 ($21 1-day, $23 3-day, $31 7-day, $15 youth).",
       "feeTables": [
         {
           "title": "2026 Vermont fishing license fees (VT Fish & Wildlife)",
@@ -31956,7 +32063,7 @@
       "checked": "2026-12-07",
       "contentModified": "2026-12-07",
       "title": "NSW Fishing Licence: 2026 Fees, Exemptions & Rules",
-      "description": "2026 New South Wales recreational fishing fee (fresh and salt water): $7 for 3 days, $14 1-month, $35 1-year, $85 3-year AUD. Under 18 and eligible concession holders exempt.",
+      "description": "2026 NSW recreational fishing fee (fresh & salt): $7 3-day, $14 1-month, $35 1-year, $85 3-year AUD. Under 18 and eligible concession holders exempt.",
       "checkOfficial": "Check NSW DPIRD (dpird.nsw.gov.au) for current bag/size limits, marine park sanctuary zones, and seasonal Murray cod or trout closures before fishing.",
       "feeTables": [
         {
@@ -34339,7 +34446,7 @@
         "url": "https://norma.fm/licensing/"
       },
       "buyUrl": null,
-      "summary": "Foreign recreational fishing in the national exclusive economic zone requires the applicable NORMA permit. State waters have separate rules, so national vessel approval does not settle reef or lagoon access.",
+      "summary": "Under Title 24 of the Federated States of Micronesia (FSM) Code, fisheries jurisdiction is split between the four individual states—Yap, Chuuk, Pohnpei, and Kosrae—which control waters out to 12 nautical miles, and the National Oceanic Resource Management Authority (NORMA), which licenses foreign fishing in the national Exclusive Economic Zone (12 to 200 nautical miles). National NORMA clearance does not cover state reefs or lagoons, so anglers must confirm both state-level permits and any applicable NORMA vessel authorization.",
       "whoNeedsOne": [
         "Operators undertaking foreign recreational fishing in the national exclusive economic zone."
       ],
@@ -34367,9 +34474,108 @@
           "url": "https://www.fsmlaw.org/fsm/code/code2014/FSMCode2014Tit24Chap01.html"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm the definition of foreign recreational fishing for your vessel and personal visitor permits in Chuuk, Kosrae, Pohnpei or Yap.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-12-07",
+      "title": "Micronesia (FSM) Fishing License: NORMA & State Rules",
+      "description": "FSM divides authority: NORMA licenses foreign fishing in the 12-200 nm EEZ while Yap, Chuuk, Pohnpei, and Kosrae control 0-12 nm waters.",
+      "feeTables": [
+        {
+          "title": "Federated States of Micronesia national vs state fishing jurisdiction (Title 24)",
+          "intro": "Verified from FSM Code Title 24 Chapter 1 (fsmlaw.org) and NORMA licensing guidance (norma.fm/licensing/).",
+          "columns": [
+            "Zone",
+            "Managing authority",
+            "Key rule for visitors",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Territorial sea & lagoons (0–12 nm)",
+              "Individual state governments (Yap, Chuuk, Pohnpei, Kosrae)",
+              "Each state sets its own reef, lagoon, marine sanctuary, and customary access rules",
+              "FSM Code Title 24, Ch. 1"
+            ],
+            [
+              "Exclusive Economic Zone (12–200 nm)",
+              "National Oceanic Resource Management Authority (NORMA)",
+              "Foreign fishing and applicable offshore recreational vessel permits are regulated by NORMA",
+              "NORMA Licensing (norma.fm)"
+            ],
+            [
+              "Outer-island customary reefs",
+              "Traditional leaders & state municipal councils",
+              "Confirm customary reef permission before casting from shore, kayak, or small boat",
+              "FSM Code Title 24"
+            ],
+            [
+              "Commercial vs recreational",
+              "NORMA & State Marine Resources Divisions",
+              "Recreational catch cannot be sold; foreign vessels require explicit permit compliance",
+              "FSM Code Title 24 & NORMA"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "NORMA — Licensing Portal",
+              "url": "https://norma.fm/licensing/"
+            },
+            {
+              "title": "FSM Code Title 24, Chapter 1 — Marine Resources",
+              "url": "https://www.fsmlaw.org/fsm/code/code2014/FSMCode2014Tit24Chap01.html"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "How to confirm fishing permits across Yap, Chuuk, Pohnpei, and Kosrae",
+        "intro": "Match your permit check to the exact distance from shore and the specific FSM state you visit.",
+        "rows": [
+          {
+            "trip": "Inshore reef, lagoon, or nearshore boat fishing (0–12 nm)",
+            "permit": "Check the specific state marine resources office (Yap, Chuuk, Pohnpei, or Kosrae) and local customary reef owners.",
+            "authority": "State Marine Resources Office",
+            "source": "https://www.fsmlaw.org/fsm/code/code2014/FSMCode2014Tit24Chap01.html",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Offshore foreign vessel fishing beyond 12 nm (EEZ)",
+            "permit": "Confirm applicable NORMA foreign fishing / vessel permit requirements before departing port.",
+            "authority": "NORMA (National Oceanic Resource Management Authority)",
+            "source": "https://norma.fm/licensing/",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Determine whether your trip stays inside state waters (0–12 nm) or enters the national EEZ (12–200 nm).",
+          "Contact the destination state's marine resources division (Yap, Chuuk, Pohnpei, or Kosrae) for current local permit and marine-sanctuary rules.",
+          "If fishing from a foreign private yacht or offshore vessel beyond 12 nm, confirm NORMA permit requirements first.",
+          "Obtain local customary permission before fishing village-controlled reefs or outer atolls."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Is there one fishing licence that covers all of Micronesia (FSM)?",
+          "a": "No. FSM splits jurisdiction: the four states (Yap, Chuuk, Pohnpei, and Kosrae) govern waters from 0 to 12 nautical miles, while NORMA regulates the national Exclusive Economic Zone from 12 to 200 nautical miles."
+        },
+        {
+          "q": "Who is NORMA in the Federated States of Micronesia?",
+          "a": "NORMA is the National Oceanic Resource Management Authority, the federal agency that licenses and monitors fishing in FSM's national Exclusive Economic Zone."
+        },
+        {
+          "q": "Does a NORMA permit allow me to fish inshore reefs and lagoons?",
+          "a": "No. State governments and local customary owners control inshore waters within 12 nautical miles; national NORMA approval does not grant reef or lagoon access."
+        },
+        {
+          "q": "Do visiting yachts need permission to fish in FSM?",
+          "a": "Yes. Foreign vessels must confirm applicable NORMA rules for the EEZ and state marine resources rules before fishing inside state waters."
+        },
+        {
+          "q": "Are tourist recreational fishing fees published nationwide in FSM?",
+          "a": "No single nationwide tourist tariff is published; check current state fees and sanctuary access rules directly with Yap, Chuuk, Pohnpei, or Kosrae authorities."
+        }
+      ]
     },
     {
       "id": "fj",
@@ -34936,7 +35142,7 @@
         "url": "https://kiribati.gov.ki/sites/default/files/Fisheries%20Act%202010.pdf"
       },
       "buyUrl": null,
-      "summary": "Visitors need a personal licence to fish a customary ground belonging to a community of which they are not members. Confirm the island's requirements before assuming that a lodge or boat booking includes permission.",
+      "summary": "Under Kiribati's Fisheries Act 2010 and the Kiribati Trade Portal Pleasure Fishing procedure (Procedure 104), visitors who are not members of a local community need a personal licence to fish customary fishing grounds (normally valid up to 1 year as endorsed). Because Kiritimati (Christmas Island) and outer islands enforce local council and island-specific access rules, confirm your permit status directly with the Ministry of Fisheries and Marine Resources Development before assuming a lodge booking includes permission.",
       "whoNeedsOne": [
         "Non-members fishing another community's customary sea, lagoon or reef ground."
       ],
@@ -34969,9 +35175,103 @@
           "url": "https://kiribati.tradeportal.org/procedure/104?l=en"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm Kiritimati and other island visitor permits, current fees, local bylaws and charter client coverage.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-12-07",
+      "title": "Kiribati Fishing License: Act 2010 & Customary Reefs",
+      "description": "Kiribati Fisheries Act 2010 requires a personal licence to fish customary grounds; confirm pleasure-fishing procedure and island rules first.",
+      "feeTables": [
+        {
+          "title": "Kiribati recreational and customary-ground fishing framework",
+          "intro": "Verified from the Fisheries Act 2010 (kiribati.gov.ki) and Kiribati Trade Portal Pleasure Fishing Procedure 104.",
+          "columns": [
+            "Rule area",
+            "Verified requirement",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Customary fishing-ground licence",
+              "Required for any non-member fishing a community's customary ground; duration as endorsed (normally up to 1 year)",
+              "Fisheries Act 2010 (kiribati.gov.ki)"
+            ],
+            [
+              "Pleasure / sport fishing authorization",
+              "Processed through the Ministry of Fisheries and Marine Resources Development (Procedure 104)",
+              "Kiribati Trade Portal (Procedure 104)"
+            ],
+            [
+              "Kiritimati (Christmas Island) flats",
+              "Confirm current island council bonefish/GT flats licensing and guide requirements before arrival",
+              "Fisheries Act 2010 & Trade Portal"
+            ],
+            [
+              "Non-commercial use",
+              "Recreational permits strictly prohibit commercial sale of catch",
+              "Fisheries Act 2010"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Kiribati Fisheries Act 2010 (official PDF)",
+              "url": "https://kiribati.gov.ki/sites/default/files/Fisheries%20Act%202010.pdf"
+            },
+            {
+              "title": "Kiribati Trade Portal — Pleasure Fishing Procedure (104)",
+              "url": "https://kiribati.tradeportal.org/procedure/104?l=en"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "How to confirm fishing permits in Kiribati (including Kiritimati)",
+        "intro": "Check both national Pleasure Fishing authorization and local island rules before flats or offshore trips.",
+        "rows": [
+          {
+            "trip": "Kiritimati (Christmas Island) bonefish & GT flats",
+            "permit": "Confirm current Pleasure Fishing / island visitor fishing licence and fees with MFMRD or your licensed island host before departure.",
+            "authority": "Ministry of Fisheries and Marine Resources Development",
+            "source": "https://kiribati.tradeportal.org/procedure/104?l=en",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Outer islands & customary reef grounds",
+            "permit": "Personal customary-ground licence required under the Fisheries Act 2010 for anyone who is not a community member.",
+            "authority": "Director of Fisheries / Local Island Council",
+            "source": "https://kiribati.gov.ki/sites/default/files/Fisheries%20Act%202010.pdf",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Review Kiribati Trade Portal Procedure 104 before arrival for Pleasure Fishing permit steps.",
+          "Verify whether your lodge or operator secures your Kiritimati or outer-island fishing licence in advance.",
+          "Confirm customary reef boundaries and local closed zones with island authorities before wading or boating.",
+          "Confirm current AUD permit fees directly with the Ministry of Fisheries as tariffs are updated by notice."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do visiting anglers need a fishing licence in Kiribati?",
+          "a": "Yes. Under the Fisheries Act 2010, non-members need a personal licence to fish customary fishing grounds, and the Kiribati Trade Portal sets out an official Pleasure Fishing authorization procedure (Procedure 104)."
+        },
+        {
+          "q": "How long is a Kiribati customary fishing-ground licence valid?",
+          "a": "Validity is as endorsed on the permit and is normally issued for no more than one year."
+        },
+        {
+          "q": "Does booking a lodge on Christmas Island (Kiritimati) automatically include a fishing licence?",
+          "a": "Not automatically. Ask your host in writing whether your Pleasure Fishing / island permit is included or must be paid separately upon arrival."
+        },
+        {
+          "q": "Which authority manages fishing permits in Kiribati?",
+          "a": "National licensing sits with the Director of Fisheries under the Ministry of Fisheries and Marine Resources Development, alongside local island councils."
+        },
+        {
+          "q": "Are Kiribati visitor fishing fees fixed in the 2010 Act?",
+          "a": "No. Exact visitor fee schedules are administered by regulation and procedure notices; verify current fees via Kiribati Trade Portal Procedure 104 or MFMRD."
+        }
+      ]
     },
     {
       "id": "ls",
@@ -35397,7 +35697,7 @@
         "url": "https://www.rmimimra.com/media/attachments/2019/09/08/fishingaccessandlicensingact_1.pdf"
       },
       "buyUrl": null,
-      "summary": "The licensing law includes sport fishing and vessel licences. It does not provide a clear visitor angler application route; confirm national and local council permission before you fish.",
+      "summary": "Under the Marshall Islands Fishing Access and Licensing Act administered by the Marshall Islands Marine Resources Authority (MIMRA), national law provides for sport fishing and vessel licences, while local atoll councils govern nearshore waters within five miles of each atoll. The statute does not publish a fixed online tourist angler tariff, so visiting anglers must confirm both MIMRA vessel authorization and local atoll council permission before fishing.",
       "whoNeedsOne": [
         "Domestic-based and foreign fishing vessels require the applicable licence."
       ],
@@ -35424,9 +35724,99 @@
           "url": "https://www.rmimimra.com/media/attachments/2019/09/08/fishingaccessandlicensingact_1.pdf"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm whether an individual visitor needs a permit, its fee and whether charter approval covers clients.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-12-07",
+      "title": "Marshall Islands Fishing License: MIMRA & Atoll Rules",
+      "description": "Marshall Islands MIMRA Fishing Access and Licensing Act covers sport and vessel permits; confirm national and local atoll council rules first.",
+      "feeTables": [
+        {
+          "title": "Marshall Islands recreational fishing jurisdiction and permit framework",
+          "intro": "Statutory structure verified from the MIMRA Fishing Access and Licensing Act (rmimimra.com).",
+          "columns": [
+            "Jurisdiction / rule",
+            "Verified legal framework",
+            "Source"
+          ],
+          "rows": [
+            [
+              "National authority (MIMRA)",
+              "Marshall Islands Marine Resources Authority administers fishing licences, sport-fishing permits, and vessel authorizations",
+              "MIMRA Fishing Access & Licensing Act"
+            ],
+            [
+              "Nearshore atoll waters (inside 5 miles)",
+              "Local government councils regulate nearshore reef and lagoon access around individual outer atolls and Majuro",
+              "MIMRA Fishing Access & Licensing Act"
+            ],
+            [
+              "Published visitor fee schedule",
+              "Fixed online tourist angler fees are not published in the Act; confirm current sport-fishing permit fees directly with MIMRA",
+              "MIMRA Fishing Access & Licensing Act"
+            ],
+            [
+              "Vessel vs individual permits",
+              "Charter and sport-fishing vessels require authorization; verify whether visiting anglers need an individual permit on top of vessel clearance",
+              "MIMRA Fishing Access & Licensing Act"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Marshall Islands Marine Resources Authority — Fishing Access and Licensing Act",
+              "url": "https://www.rmimimra.com/media/attachments/2019/09/08/fishingaccessandlicensingact_1.pdf"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "How to clear fishing permits in the Marshall Islands",
+        "intro": "Verify both national MIMRA rules and local atoll council permissions before fishing Majuro, Arno, Bikini, or outer atolls.",
+        "rows": [
+          {
+            "trip": "Offshore trolling or sportfishing vessel",
+            "permit": "Confirm the boat holds active MIMRA authorization and ask MIMRA whether individual sport-fishing permits apply.",
+            "authority": "Marshall Islands Marine Resources Authority (MIMRA)",
+            "source": "https://www.rmimimra.com/media/attachments/2019/09/08/fishingaccessandlicensingact_1.pdf",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Outer atoll flats, reef, or lagoon fishing",
+            "permit": "Obtain local atoll council and landowner clearance in addition to confirming national MIMRA rules.",
+            "authority": "Local Atoll Council & MIMRA",
+            "source": "https://www.rmimimra.com/media/attachments/2019/09/08/fishingaccessandlicensingact_1.pdf",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Contact MIMRA before travel to confirm current sport-fishing permit requirements and fees.",
+          "Verify that any charter or private vessel has current MIMRA authorization.",
+          "Secure local atoll council permission before fishing nearshore lagoons or outer-atoll flats.",
+          "Confirm any marine sanctuary or protected-species restrictions (including sharks and sea turtles) before casting."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do visitors need a fishing licence in the Marshall Islands?",
+          "a": "The Fishing Access and Licensing Act provides for sport fishing and vessel licences under MIMRA, but does not publish a self-serve tourist portal. Confirm current national and local atoll permit rules with MIMRA before fishing."
+        },
+        {
+          "q": "Who regulates fishing in the Marshall Islands?",
+          "a": "The Marshall Islands Marine Resources Authority (MIMRA) oversees national marine licensing, while local atoll councils regulate access in nearshore waters around each atoll."
+        },
+        {
+          "q": "Does a Majuro boat charter automatically cover outer atolls?",
+          "a": "No. Outer atolls have their own local councils and customary access rules. Confirm in advance that your operator has secured local council permission for every atoll you plan to fish."
+        },
+        {
+          "q": "Are recreational fishing fees published online for the Marshall Islands?",
+          "a": "No fixed tourist angler fee schedule is published in the Fishing Access and Licensing Act PDF; confirm current tariffs directly with MIMRA."
+        },
+        {
+          "q": "Can foreign private yachts fish freely in Marshall Islands waters?",
+          "a": "No. Foreign vessels must confirm applicable MIMRA licensing and customs/fisheries clearance before fishing in the Marshall Islands exclusive economic zone or atoll waters."
+        }
+      ]
     },
     {
       "id": "mu",
@@ -35708,7 +36098,7 @@
         "url": "https://ifrane.pnm.ma/peche/"
       },
       "buyUrl": null,
-      "summary": "Freshwater anglers in Ifrane National Park need a daily or annual fishing permit. Amghass waters require a special permit, and some waters allow catch and release only.",
+      "summary": "Freshwater anglers fishing Morocco's Middle Atlas lakes and rivers—including Ifrane National Park—need a daily or annual fishing permit issued through the Centre National d'Hydrobiologie et de Pisciculture (CNHP) in Azrou. Special permits apply to the Amghass lakes, and designated waters such as Lac Amghass III, Oued Zaghouan at Zaouiat Ifrane, and Rivière Fellat are regulated as catch-and-release (no-kill) fisheries.",
       "whoNeedsOne": [
         "Anglers in the regulated inland waters described by Ifrane National Park."
       ],
@@ -35752,9 +36142,99 @@
           "url": "https://ifrane.pnm.ma/peche/"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm current fees, national inland coverage and saltwater shore or boat requirements with the relevant fisheries office.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-12-07",
+      "title": "Morocco Fishing License: Ifrane Inland Permits & Rules",
+      "description": "Morocco inland fishing in Ifrane National Park requires a daily or annual permit from CNHP Azrou, plus special permits for Amghass waters.",
+      "feeTables": [
+        {
+          "title": "Morocco inland freshwater fishing permit structure (Ifrane National Park / CNHP Azrou)",
+          "intro": "Verified from Parc National d'Ifrane official fishing guidance (ifrane.pnm.ma/peche/).",
+          "columns": [
+            "Permit / zone",
+            "Requirement & coverage",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Daily or annual inland fishing permit",
+              "Required for freshwater angling in Ifrane National Park; obtained from CNHP (Centre National d'Hydrobiologie et de Pisciculture) in Azrou",
+              "Parc National d'Ifrane (ifrane.pnm.ma)"
+            ],
+            [
+              "Amghass waters special permit",
+              "Separate special permit required in addition to general park rules to fish the Amghass lakes",
+              "Parc National d'Ifrane (ifrane.pnm.ma)"
+            ],
+            [
+              "Classified no-kill (catch-and-release) waters",
+              "Lac Amghass III, Oued Zaghouan at Zaouiat Ifrane, and Rivière Fellat operate as classified no-kill sites",
+              "Parc National d'Ifrane (ifrane.pnm.ma)"
+            ],
+            [
+              "Target species & seasonal openings",
+              "Brown trout (truite fario), rainbow trout, pike, black bass, and perch; verify current season dates, permitted days, and quotas at CNHP Azrou",
+              "Parc National d'Ifrane (ifrane.pnm.ma)"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "National Agency for Water and Forests — Ifrane National Park Fishing Rules",
+              "url": "https://ifrane.pnm.ma/peche/"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "How to get a freshwater fishing permit in Morocco",
+        "intro": "Obtain your CNHP Azrou permit and verify open fishing days before travelling into the Middle Atlas.",
+        "rows": [
+          {
+            "trip": "Ifrane National Park lakes and trout streams",
+            "permit": "Buy a daily or annual permit at CNHP d'Azrou before fishing; confirm open days, minimum sizes, and bag quotas.",
+            "authority": "ANEF / CNHP d'Azrou",
+            "source": "https://ifrane.pnm.ma/peche/",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Amghass lakes & no-kill beats",
+            "permit": "Obtain the Amghass special permit and follow strict catch-and-release rules on Lac Amghass III, Oued Zaghouan, and Rivière Fellat.",
+            "authority": "Parc National d'Ifrane",
+            "source": "https://ifrane.pnm.ma/peche/",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Obtain your daily or annual freshwater permit at CNHP d'Azrou before fishing.",
+          "Buy the separate Amghass special permit if your itinerary includes the Amghass lakes.",
+          "Confirm seasonal opening dates, allowed fishing days of the week, and species size/bag limits locally.",
+          "Respect strict no-kill (catch-and-release) rules on classified beats like Lac Amghass III and Rivière Fellat."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Where do I buy a freshwater fishing permit in Morocco?",
+          "a": "For Ifrane National Park and Middle Atlas trout and bass waters, daily and annual permits are issued through the Centre National d'Hydrobiologie et de Pisciculture (CNHP) in Azrou."
+        },
+        {
+          "q": "Do I need a separate permit for Amghass waters in Morocco?",
+          "a": "Yes. Parc National d'Ifrane states that fishing the Amghass waters requires a special permit obtained through CNHP d'Azrou."
+        },
+        {
+          "q": "Which waters in Ifrane National Park are catch-and-release only?",
+          "a": "Official park guidance lists Lac Amghass III, Oued Zaghouan at Zaouiat Ifrane, and Rivière Fellat as classified no-kill (catch-and-release) waters."
+        },
+        {
+          "q": "What fish species are managed in Ifrane National Park?",
+          "a": "Park waters hold brown trout (truite fario), rainbow trout, northern pike, black bass, perch, and coarse whitefish species."
+        },
+        {
+          "q": "Are permit fees listed online for Ifrane National Park?",
+          "a": "The Parc National d'Ifrane fishing page does not publish current MAD fee amounts online; confirm current daily, annual, and special-permit tariffs directly at CNHP d'Azrou."
+        }
+      ]
     },
     {
       "id": "mz",
@@ -37758,7 +38238,7 @@
         "url": "https://faolex.fao.org/docs/pdf/sol153557.pdf"
       },
       "buyUrl": null,
-      "summary": "The Act generally exempts recreational fishing, so no general licence applies under that exemption. A specific rule or fisheries management plan can change this. Visitors who take a boat into customary waters need the customary rights holders' permission.",
+      "summary": "Under sections 3 and 21 of the Solomon Islands Fisheries Management Act 2015, general recreational fishing is exempt from standard commercial licensing unless a specific fisheries management plan or regulation applies. That national statutory exemption does not grant open access to coastal reefs or lagoons: visiting anglers and boats entering customary fishing grounds must obtain permission from the local customary rights holders.",
       "whoNeedsOne": [],
       "exemptions": [
         "Recreational fishing is outside the Act's general scope unless the Act or a fisheries management plan specifies otherwise."
@@ -37781,18 +38261,104 @@
       "howToBuy": "No national licence is needed for recreational fishing. Get permission from the customary rights holders of the reef or water, which a lodge or charter normally arranges.",
       "sources": [
         {
-          "title": "Fisheries Management Act 2015, sections 3 and 21",
+          "title": "Fisheries Management Act 2015, sections 3 and 21 (FAOLEX official text)",
           "url": "https://faolex.fao.org/docs/pdf/sol153557.pdf"
-        },
-        {
-          "title": "Solomon Islands government — tourism licences",
-          "url": "https://solomons.gov.sb/tourism-solomons/essential-services/how-to-obtain-a-tourism-license/"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm whether a local management plan imposes a recreational permit or fee.",
-      "contentModified": "2026-11-20",
-      "licenceNeeded": "no"
+      "contentModified": "2026-12-07",
+      "licenceNeeded": "no",
+      "title": "Solomon Islands Fishing License: Act & Reef Access",
+      "description": "Solomon Islands Fisheries Management Act 2015 exempts general recreational fishing, but customary reef permission is mandatory before launching.",
+      "feeTables": [
+        {
+          "title": "Solomon Islands recreational fishing legal rules (Fisheries Management Act 2015)",
+          "intro": "Core statutory rules verified from the Solomon Islands Fisheries Management Act 2015 (FAOLEX sol153557.pdf).",
+          "columns": [
+            "Rule area",
+            "Statutory requirement",
+            "Source"
+          ],
+          "rows": [
+            [
+              "General recreational fishing",
+              "Generally exempt from commercial licence requirements under sections 3 and 21 unless a management plan requires a permit",
+              "Fisheries Management Act 2015 (ss. 3, 21)"
+            ],
+            [
+              "Customary reef and lagoon waters",
+              "Customary fishing rights apply across inshore reefs and lagoons; visitors must secure local rights-holder permission before fishing",
+              "Fisheries Management Act 2015"
+            ],
+            [
+              "Management plans and closed areas",
+              "Specific fisheries management plans, marine protected areas, or provincial bylaws can impose permits, gear limits, or closures",
+              "Fisheries Management Act 2015"
+            ],
+            [
+              "Sale of recreational catch",
+              "Recreational fishing is strictly non-commercial; selling or trading recreational catch is prohibited",
+              "Fisheries Management Act 2015"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Fisheries Management Act 2015, sections 3 and 21 (FAOLEX)",
+              "url": "https://faolex.fao.org/docs/pdf/sol153557.pdf"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "How to plan legal fishing in the Solomon Islands",
+        "intro": "Because inshore access relies on customary ownership rather than a single national visitor card, confirm permissions with your host community before casting.",
+        "rows": [
+          {
+            "trip": "Inshore reef, lagoon, or kayak fishing",
+            "permit": "No general national visitor card, but written or verbal permission from the local customary reef owners is required before entering inshore waters.",
+            "authority": "Ministry of Fisheries and Marine Resources / Customary Rights Holders",
+            "source": "https://faolex.fao.org/docs/pdf/sol153557.pdf",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Charter or lodge offshore trip",
+            "permit": "Confirm the operator holds valid tourism and vessel permissions and has cleared customary access fees for the reefs on your itinerary.",
+            "authority": "Ministry of Fisheries and Marine Resources",
+            "source": "https://faolex.fao.org/docs/pdf/sol153557.pdf",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Confirm whether any provincial bylaw or local fisheries management plan applies to your target island.",
+          "Obtain explicit customary rights-holder permission before fishing any inshore reef, lagoon, or river mouth.",
+          "Verify whether your host lodge or boat operator handles customary access fees in advance.",
+          "Check local marine protected area boundaries and keep all recreational catch strictly non-commercial."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do tourists need a national fishing licence in the Solomon Islands?",
+          "a": "Under sections 3 and 21 of the Fisheries Management Act 2015, general recreational fishing is exempt from national commercial fishing licences unless a specific fisheries management plan or regulation states otherwise."
+        },
+        {
+          "q": "Can I fish any reef or beach in the Solomon Islands freely?",
+          "a": "No. Customary marine tenure covers most coastal reefs, lagoons, and nearshore grounds. Visiting anglers must obtain permission from the local customary rights holders before fishing."
+        },
+        {
+          "q": "Does a charter or lodge booking include customary reef access?",
+          "a": "Not automatically. Confirm with your operator or host community in writing before arrival which customary fishing areas are covered and whether local access fees apply."
+        },
+        {
+          "q": "Can I sell fish caught on a recreational trip in the Solomon Islands?",
+          "a": "No. Recreational fishing under the Fisheries Management Act 2015 is strictly non-commercial and catch cannot be sold or bartered."
+        },
+        {
+          "q": "Which law governs recreational fishing in the Solomon Islands?",
+          "a": "National fisheries rules sit under the Fisheries Management Act 2015, administered alongside provincial bylaws and local customary fishing rights."
+        }
+      ]
     },
     {
       "id": "za",
@@ -39153,7 +39719,7 @@
         "url": "https://fisheries.gov.vu/media/attachments/2024/06/10/fisheries-act-no.-10-of-2014.pdf"
       },
       "buyUrl": null,
-      "summary": "Private recreational fishing is exempt from the commercial fishing licence under the published tuna plan. Commercial game-fishing vessels use a local fishing licence; confirm local access before your trip.",
+      "summary": "Under Vanuatu's Fisheries Act No. 10 of 2014 (section 36) and the Revised Tuna Management Plan 2014, private non-commercial recreational fishing is exempt from commercial fishing licence requirements. Commercial game-fishing and charter vessels must hold a local fishing licence issued by the Vanuatu Fisheries Department, and visitors fishing nearshore reefs or estuaries must confirm customary village permissions and local tabu (closed) reef zones.",
       "whoNeedsOne": [],
       "exemptions": [
         "Private recreational and subsistence fishing do not require a commercial licence under the published tuna management plan."
@@ -39176,19 +39742,15 @@
       "howToBuy": "No visitor angler licence form or fee is published. Ask the Vanuatu Fisheries Department office in Port Vila (phone +678 23119, weekdays 08:00-17:00) and use a licensed game-fishing charter.",
       "sources": [
         {
-          "title": "Fisheries Act 2014, section 36",
+          "title": "Fisheries Act No. 10 of 2014, section 36 (Vanuatu Fisheries Department)",
           "url": "https://fisheries.gov.vu/media/attachments/2024/06/10/fisheries-act-no.-10-of-2014.pdf"
         },
         {
-          "title": "Tuna management plan, recreational exemption",
+          "title": "Revised Tuna Management Plan 2014 — recreational exemption",
           "url": "https://fisheries.gov.vu/media/attachments/2024/06/11/vanuatu-fisheries_revised-tuna-management-plan-2014.pdf"
         },
         {
-          "title": "Vanuatu Tourism Office fishing rules",
-          "url": "https://www.vanuatu.travel/en/things-to-do/fishing"
-        },
-        {
-          "title": "Vanuatu Fisheries Department - Licensing and Authorization",
+          "title": "Vanuatu Fisheries Department — Licensing and Authorization",
           "url": "https://fisheries.gov.vu/index.php/licensing"
         },
         {
@@ -39196,9 +39758,103 @@
           "url": "https://fisheries.gov.vu/media/attachments/2024/06/11/vut_fisheries-regulations-order-no.28-of-2009.pdf"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm whether any current personal angler or customary-area permit applies; a commercial-licence exemption is not unrestricted access.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-12-07",
+      "title": "Vanuatu Fishing License: Act 2014 & Charter Vessel Rules",
+      "description": "Vanuatu exempts private recreational anglers from commercial licences; charter boats need local licensing and inshore reefs need local clearance.",
+      "feeTables": [
+        {
+          "title": "Vanuatu recreational and charter fishing rules (Fisheries Act No. 10 of 2014)",
+          "intro": "Verified from Vanuatu Fisheries Department legislation and licensing guidance (fisheries.gov.vu).",
+          "columns": [
+            "Activity",
+            "Official requirement",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Private non-commercial recreational fishing",
+              "Exempt from commercial fishing licence under the Revised Tuna Management Plan 2014",
+              "Vanuatu Fisheries Dept (Tuna Plan 2014)"
+            ],
+            [
+              "Commercial game-fishing & charter vessels",
+              "Requires a local fishing licence / authorization from the Vanuatu Fisheries Department",
+              "Fisheries Act 2014 (s. 36) & Licensing Portal"
+            ],
+            [
+              "Nearshore reefs & village waters",
+              "Customary reef ownership and community tabu (closed) areas apply; obtain local chief or landowner permission",
+              "Vanuatu Fisheries Dept"
+            ],
+            [
+              "Minimum sizes & protected marine species",
+              "Fisheries Regulations Order No. 28 of 2009 sets size limits and gear rules; recreational catch may not be sold",
+              "Fisheries Regulations Order 28 of 2009"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Vanuatu Fisheries Department — Licensing",
+              "url": "https://fisheries.gov.vu/index.php/licensing"
+            },
+            {
+              "title": "Fisheries Act No. 10 of 2014",
+              "url": "https://fisheries.gov.vu/media/attachments/2024/06/10/fisheries-act-no.-10-of-2014.pdf"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "How to plan legal fishing in Vanuatu",
+        "intro": "Verify charter licensing for offshore Efate or Espiritu Santo trips and check local tabu reef zones before shore casting.",
+        "rows": [
+          {
+            "trip": "Offshore bluewater game-fishing charter",
+            "permit": "No individual visitor permit is listed; confirm your charter vessel holds a valid Vanuatu Fisheries Department licence.",
+            "authority": "Vanuatu Fisheries Department",
+            "source": "https://fisheries.gov.vu/index.php/licensing",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Shore, kayak, or inshore reef fishing",
+            "permit": "Check with local landowners or village authorities for customary access approval and active tabu (no-take) areas.",
+            "authority": "Vanuatu Fisheries Department / Local Customary Owners",
+            "source": "https://fisheries.gov.vu/media/attachments/2024/06/10/fisheries-act-no.-10-of-2014.pdf",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Confirm your offshore charter boat is licensed with the Vanuatu Fisheries Department.",
+          "Ask local hosts or village chiefs about customary reef access and active tabu no-take boundaries.",
+          "Check Fisheries Regulations Order No. 28 of 2009 for protected species and size limits.",
+          "Keep all recreational catch strictly non-commercial."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Do tourists need a personal fishing licence in Vanuatu?",
+          "a": "Private recreational fishing is exempt from commercial fishing licences under Vanuatu's Revised Tuna Management Plan 2014. However, charter boats need vessel licensing and inshore reefs require customary local clearance."
+        },
+        {
+          "q": "Do charter game-fishing boats in Vanuatu need a licence?",
+          "a": "Yes. Commercial sportfishing and charter vessels must hold a local fishing licence issued by the Vanuatu Fisheries Department under the Fisheries Act No. 10 of 2014."
+        },
+        {
+          "q": "What is a tabu area in Vanuatu?",
+          "a": "A tabu area is a community-declared marine closure protecting reefs and fish stocks. Fishing inside a tabu zone is prohibited; always verify boundaries locally before casting."
+        },
+        {
+          "q": "Can visiting yachts fish in Vanuatu waters?",
+          "a": "Visiting vessels must follow Vanuatu Fisheries Department entry and non-commercial rules and confirm whether any local or outer-island vessel authorization applies."
+        },
+        {
+          "q": "Can I sell fish caught on a sportfishing trip in Vanuatu?",
+          "a": "No. Recreational catch cannot be sold commercially without a commercial fishing licence."
+        }
+      ]
     },
     {
       "id": "vn",
@@ -39210,7 +39866,7 @@
         "url": "https://vanban.chinhphu.vn/?classid=1&docid=192336&pageid=27160&typegroupid=3"
       },
       "buyUrl": null,
-      "summary": "Vietnam's Fisheries Law requires a fishing licence for fishing vessels at least 6 metres long. This vessel rule does not confirm a personal licence requirement for visiting anglers. Check the local water and the operator's permissions before you fish.",
+      "summary": "Vietnam's Law on Fisheries (Law No. 18/2017/QH14, effective 1 January 2019, Article 50) requires fishing licences for vessels with a maximum length of 6 metres or more engaged in fishing operations, while setting marine protected area and seasonal gear restrictions nationwide. The national statute does not establish a self-serve personal tourist rod-and-line licence, so visiting anglers must verify local provincial regulations, national park no-take zones, and charter vessel registration before fishing.",
       "whoNeedsOne": [
         "Fishing vessels with a maximum length of at least 6 metres require a fishing licence under Article 50."
       ],
@@ -39230,17 +39886,103 @@
       "howToBuy": "No personal angling licence is published. The Fisheries Law licenses fishing vessels of 6 metres or more, which is the boat operator's duty; ask the provincial fisheries sub-department about local closed areas.",
       "sources": [
         {
-          "title": "Vietnam government — Law 18/2017/QH14",
-          "url": "https://vanban.chinhphu.vn/?classid=1&docid=192336&pageid=27160&typegroupid=3"
-        },
-        {
-          "title": "Ministry of Justice legal database — Fisheries Law, Article 50",
-          "url": "https://vbpl.moj.gov.vn/dienbien/Pages/vbpq-toanvan.aspx?ItemID=126307"
+          "title": "Vietnam Law on Fisheries No. 18/2017/QH14 (FAOLEX official English text PDF)",
+          "url": "https://faolex.fao.org/docs/pdf/vie171855.pdf"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm personal visitor requirements, shore and freshwater access, protected-area permission and current fees.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-12-07",
+      "title": "Vietnam Fishing License: Law 18/2017 & Vessel Rules",
+      "description": "Vietnam Fisheries Law 18/2017 requires licences for fishing vessels 6m+; confirm local provincial, park, and charter rules before fishing.",
+      "feeTables": [
+        {
+          "title": "Vietnam recreational and vessel fishing legal framework (Law No. 18/2017/QH14)",
+          "intro": "Verified directly from the Law on Fisheries No. 18/2017/QH14 (FAOLEX vie171855.pdf, effective 1 January 2019).",
+          "columns": [
+            "Rule area",
+            "Statutory requirement",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Fishing vessel licence threshold",
+              "Fishing vessels with a maximum length of 6 metres or more must hold a fishing licence (Article 50)",
+              "Law No. 18/2017/QH14 (Art. 50)"
+            ],
+            [
+              "Individual tourist rod permit",
+              "National Fisheries Law does not publish a standalone individual tourist angler licence fee; confirm local provincial and reservoir rules",
+              "Law No. 18/2017/QH14"
+            ],
+            [
+              "Marine protected areas & national parks",
+              "Fishing is restricted or prohibited inside strictly protected zones of marine reserves and national parks (e.g., Phu Quoc, Con Dao, Nha Trang)",
+              "Law No. 18/2017/QH14"
+            ],
+            [
+              "Prohibited methods & protected species",
+              "Explosives, electric shock, toxic chemicals, and taking endangered aquatic species are strictly banned",
+              "Law No. 18/2017/QH14"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Vietnam Law on Fisheries No. 18/2017/QH14 (FAOLEX PDF)",
+              "url": "https://faolex.fao.org/docs/pdf/vie171855.pdf"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "What to check before fishing in Vietnam",
+        "intro": "Confirm charter vessel paperwork and local reserve boundaries before coastal or reservoir trips.",
+        "rows": [
+          {
+            "trip": "Coastal boat or offshore charter (Phu Quoc, Con Dao, Nha Trang)",
+            "permit": "Confirm the vessel is properly registered/licensed under Law 18/2017 and operates outside strictly protected marine reserve core zones.",
+            "authority": "Ministry of Agriculture and Rural Development / Provincial Fisheries Sub-Departments",
+            "source": "https://faolex.fao.org/docs/pdf/vie171855.pdf",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "Inland rivers, reservoirs, and fishing lakes",
+            "permit": "Check local reservoir management board or provincial rules; commercial fishing parks charge private entry fees.",
+            "authority": "Provincial Fisheries Authorities / Reservoir Boards",
+            "source": "https://faolex.fao.org/docs/pdf/vie171855.pdf",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Confirm your charter boat holds valid vessel registration and tourism/fisheries clearance.",
+          "Check marine protected area core-zone maps before fishing around Phu Quoc, Con Dao, Cu Lao Cham, or Nha Trang.",
+          "Ask local provincial or reservoir managers whether any seasonal closure or site permit applies inland.",
+          "Confirm species protection lists and never retain endangered marine or freshwater fish."
+        ]
+      },
+      "faq": [
+        {
+          "q": "Is there a national tourist fishing licence in Vietnam?",
+          "a": "Vietnam's Law on Fisheries (No. 18/2017/QH14) regulates vessels 6 metres and longer under Article 50 rather than issuing a single national tourist rod card. Always verify local provincial, reservoir, and marine reserve rules before fishing."
+        },
+        {
+          "q": "Do fishing boats in Vietnam need a licence?",
+          "a": "Yes. Under Article 50 of Law No. 18/2017/QH14, fishing vessels with a maximum length of 6 metres or more require a fishing licence."
+        },
+        {
+          "q": "Can I fish inside marine protected areas in Vietnam?",
+          "a": "Core strictly protected zones of marine reserves and national parks prohibit fishing. Confirm permitted buffer-zone rules with local park authorities or your licensed operator."
+        },
+        {
+          "q": "Which law governs fisheries in Vietnam?",
+          "a": "The Law on Fisheries No. 18/2017/QH14, passed 21 November 2017 and effective 1 January 2019, sets Vietnam's national fisheries framework."
+        },
+        {
+          "q": "Are private stocked fishing lakes in Vietnam regulated differently?",
+          "a": "Private managed fishing parks and aquaculture ponds set their own entry fees and catch-and-release rules separate from public wild waters."
+        }
+      ]
     },
     {
       "id": "zm",
@@ -39252,17 +39994,49 @@
         "url": "https://www.businesslicenses.gov.zm/printlicense/id/310"
       },
       "buyUrl": null,
-      "summary": "The official licence registry lists a monthly recreational permit for non-residents. A lodge's institutional angling permit is a separate category; confirm whether your trip includes personal permission.",
+      "summary": "Zambia's Department of Fisheries requires a recreational fishing licence for both residents and foreign visitors. According to the official Zambia Business Licenses Portal (Licence ID 310), non-residents pay ZMW 840.00 per month, while residents aged 18+ pay ZMW 84.00 per month or ZMW 499.80 per year (residents under 18 pay ZMW 41.40 per month or ZMW 249.00 per year); confirm whether a lodge's institutional angling permit covers clients or if you need an individual permit.",
       "whoNeedsOne": [
         "Non-residents who apply for recreational fishing permission."
       ],
       "exemptions": [],
       "options": [
         {
-          "name": "Non-resident recreational permit",
+          "name": "Non-resident recreational fishing licence",
           "who": "non-resident",
           "duration": "1 month",
           "price": 840,
+          "currency": "ZMW",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident adult (18+) monthly licence",
+          "who": "resident",
+          "duration": "1 month",
+          "price": 84,
+          "currency": "ZMW",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident adult (18+) annual licence",
+          "who": "resident",
+          "duration": "1 year",
+          "price": 499.8,
+          "currency": "ZMW",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident youth (under 18) monthly licence",
+          "who": "resident",
+          "duration": "1 month",
+          "price": 41.4,
+          "currency": "ZMW",
+          "water": "freshwater"
+        },
+        {
+          "name": "Resident youth (under 18) annual licence",
+          "who": "resident",
+          "duration": "1 year",
+          "price": 249,
           "currency": "ZMW",
           "water": "freshwater"
         }
@@ -39281,17 +40055,114 @@
       "howToBuy": "Apply at the Department of Fisheries head office, Ministry of Fisheries and Livestock, Mulungushi House, Lusaka (info@mfl.gov.zm), or ask it for the nearest district fisheries office.",
       "sources": [
         {
-          "title": "Official recreational licence fees",
+          "title": "Zambia Business Licenses Portal — Recreation Fishing Licence Fees (ID 310, Department of Fisheries)",
           "url": "https://www.businesslicenses.gov.zm/printlicense/id/310"
-        },
-        {
-          "title": "Official licence registry — institutional angling",
-          "url": "https://www.businesslicenses.gov.zm/browse/business-types/licenses/3"
         }
       ],
-      "checked": "2026-11-20",
+      "checked": "2026-12-07",
       "checkOfficial": "Confirm the current fee, seasonal closures, park permissions and whether the lodge permit covers you.",
-      "contentModified": "2026-11-20"
+      "contentModified": "2026-12-07",
+      "title": "Zambia Fishing License: 2026 Fees (ZMW 840 Visitor)",
+      "description": "Zambia Department of Fisheries recreational fees: non-residents ZMW 840/month; residents ZMW 84/mo or ZMW 499.80/yr; youth ZMW 41.40/mo.",
+      "feeTables": [
+        {
+          "title": "Zambia official recreational fishing licence fees (Department of Fisheries)",
+          "intro": "All five statutory fee tiers verified live from Zambia's official Business Licenses Portal (businesslicenses.gov.zm/printlicense/id/310).",
+          "columns": [
+            "Licence category",
+            "Validity",
+            "Official fee (ZMW)",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Non-resident (visitor) recreational fishing",
+              "1 month",
+              "ZMW 840.00",
+              "Zambia Business Licenses Portal (ID 310)"
+            ],
+            [
+              "Resident aged 18 and above (monthly)",
+              "1 month",
+              "ZMW 84.00",
+              "Zambia Business Licenses Portal (ID 310)"
+            ],
+            [
+              "Resident aged 18 and above (annual)",
+              "1 year",
+              "ZMW 499.80",
+              "Zambia Business Licenses Portal (ID 310)"
+            ],
+            [
+              "Resident under age 18 (monthly)",
+              "1 month",
+              "ZMW 41.40",
+              "Zambia Business Licenses Portal (ID 310)"
+            ],
+            [
+              "Resident under age 18 (annual)",
+              "1 year",
+              "ZMW 249.00",
+              "Zambia Business Licenses Portal (ID 310)"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Zambia Business Licenses Portal — Recreation Fishing (ID 310)",
+              "url": "https://www.businesslicenses.gov.zm/printlicense/id/310"
+            }
+          ],
+          "checked": "2026-12-07"
+        }
+      ],
+      "tripPlanning": {
+        "title": "How to plan legal fishing on the Zambezi, Kafue, and Lake Kariba",
+        "intro": "Confirm personal vs institutional lodge permit coverage and check Zambezi/Lake Kariba seasonal closures before travel.",
+        "rows": [
+          {
+            "trip": "Foreign visitor independent or guided trip",
+            "permit": "Non-resident monthly recreational licence is ZMW 840.00 through the Department of Fisheries; ask your lodge whether an institutional permit covers you or an individual permit is required.",
+            "authority": "Zambia Department of Fisheries",
+            "source": "https://www.businesslicenses.gov.zm/printlicense/id/310",
+            "checked": "2026-12-07"
+          },
+          {
+            "trip": "National park rivers (Lower Zambezi, Kafue)",
+            "permit": "Expect separate Department of National Parks and Wildlife (DNPW) park entry/angling rules in addition to your fisheries licence.",
+            "authority": "Department of Fisheries / DNPW",
+            "source": "https://www.businesslicenses.gov.zm/printlicense/id/310",
+            "checked": "2026-12-07"
+          }
+        ],
+        "checklist": [
+          "Confirm whether you need the ZMW 840.00 individual non-resident monthly permit before arriving at the river.",
+          "Ask your lodge in writing if their institutional angling permit covers individual guests or only the lodge operation.",
+          "Check national park entry and angling rules if fishing inside Lower Zambezi or Kafue National Park.",
+          "Confirm annual closed fishing seasons (such as the Zambezi/Kafue/Kariba breeding closures) before booking dates."
+        ]
+      },
+      "faq": [
+        {
+          "q": "How much is a non-resident fishing licence in Zambia?",
+          "a": "The official Zambia Business Licenses Portal (Department of Fisheries, Licence ID 310) lists ZMW 840.00 per month for persons not resident in Zambia."
+        },
+        {
+          "q": "How much is a resident fishing licence in Zambia?",
+          "a": "Residents aged 18+ pay ZMW 84.00 per month or ZMW 499.80 per year. Residents under age 18 pay ZMW 41.40 per month or ZMW 249.00 per year."
+        },
+        {
+          "q": "Does a Zambia fishing lodge permit automatically cover visiting guests?",
+          "a": "Do not assume it does. An institutional angling permit is a separate category from an individual non-resident recreational permit; confirm in writing with your lodge and the Department of Fisheries."
+        },
+        {
+          "q": "Which government agency issues recreational fishing licences in Zambia?",
+          "a": "Recreational fishing licences are issued by the Department of Fisheries under Zambia's Ministry of Fisheries and Livestock."
+        },
+        {
+          "q": "Do I also need a park permit to fish inside Lower Zambezi National Park?",
+          "a": "Fishing inside national parks involves Department of National Parks and Wildlife entry and conservation rules on top of national fisheries licensing; confirm both before your trip."
+        }
+      ]
     },
     {
       "id": "zw",

@@ -584,15 +584,19 @@
       ],
       "method": "Cast lures or flies; fish live bait",
       "season": {
-        "window": "Unknown peak window in the checked sources; the fish require warm water.",
-        "status": "unknown",
+        "window": "Open year-round under Florida FWC freshwater regulations (daily limit 2 butterfly peacock bass, only 1 at 17 inches or longer). FWC records peak spawning from April through September (peaking May–June), and warns that fish cannot tolerate water below 60 °F.",
+        "status": "agency-verified 2026 season",
         "source_ids": [
-          "S0b480091af"
+          "S_FL_PEACOCK",
+          "S_FL_CANALS",
+          "S_FL_LIC"
         ],
         "source_urls": [
-          "https://myfwc.com/wildlifehabitats/profiles/freshwater/butterfly-peacock/"
+          "https://myfwc.com/wildlifehabitats/profiles/freshwater/butterfly-peacock/",
+          "https://myfwc.com/fishing/freshwater/sites-forecasts/s/metropolitan-southeast-florida-canals/",
+          "https://myfwc.com/license/recreational/freshwater-fishing/"
         ],
-        "checked_date": "2026-11-10",
+        "checked_date": "2026-12-07",
         "is_current_legal_advice": false
       },
       "format": "Half day or full day; canal boat or bank",
@@ -601,28 +605,31 @@
       ],
       "sources": [
         {
-          "source_id": "S7894d001b7",
-          "title": "Metropolitan Southeast Florida Canals | FWC",
-          "url": "https://myfwc.com/fishing/freshwater/sites-forecasts/s/metropolitan-southeast-florida-canals/",
-          "publisher_type": "public agency, fishery manager, or research institution",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_FL_PEACOCK",
+          "title": "Florida FWC — Butterfly Peacock Species Profile",
+          "url": "https://myfwc.com/wildlifehabitats/profiles/freshwater/butterfly-peacock/",
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
         },
         {
-          "source_id": "S0b480091af",
-          "title": "Butterfly Peacock | FWC",
-          "url": "https://myfwc.com/wildlifehabitats/profiles/freshwater/butterfly-peacock/",
-          "publisher_type": "public agency, fishery manager, or research institution",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_FL_CANALS",
+          "title": "Florida FWC — Metropolitan Southeast Florida Canals Forecast",
+          "url": "https://myfwc.com/fishing/freshwater/sites-forecasts/s/metropolitan-southeast-florida-canals/",
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
+        },
+        {
+          "source_id": "S_FL_LIC",
+          "title": "Florida FWC — Freshwater Recreational Fishing Licenses",
+          "url": "https://myfwc.com/license/recreational/freshwater-fishing/",
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
         }
       ],
-      "notes": "Do not confuse this fish with Amazon giant peacock bass.",
-      "uncertainties": [
-        "The season has an unresolved element. Preserve the stated limit."
-      ],
+      "notes": "Butterfly peacock bass in Miami canals are distinct from Amazon giant (speckled) peacock bass, which carry a zero-harvest catch-and-release rule in Florida.",
+      "uncertainties": [],
       "slug": "miami-canal-peacock-bass",
-      "definition": "A freshwater canal trip for butterfly peacock bass in Miami-Dade. This introduced Florida fish is distinct from the giant peacock bass of the Amazon. Choose a specific canal and lawful bank access or a boat departure, rather than treating every waterside street as an access point.",
+      "definition": "A freshwater canal fishery across Miami-Dade and Broward counties for butterfly peacock bass (Cichla ocellaris), stocked by the Florida Fish and Wildlife Conservation Commission in 1984 to control nonnative forage fish.",
       "fishingNotes": "The FWC sources describe the canal fishery and its warm-water species. The research lists lures, flies, and live bait as possible methods. Ask the guide which presentation and access work for your date. The checked evidence does not support one peak month, so the page leaves that question open.",
       "bring": [
         "Sun coverage, glasses, and water for an urban outdoor day.",
@@ -1764,15 +1771,19 @@
       ],
       "method": "Fish jigs or spider-rig multiple legal poles",
       "season": {
-        "window": "Spring; the cited local biologist gives the last week of March as the historic trophy-crappie peak.",
-        "status": "documented window",
+        "window": "Open year-round under MDWFP reservoir regulations for Grenada Lake: 12-inch minimum length, 10 crappie per angler per day (reduced from 15 in July 2024), 25-fish aggregate boat limit for 3+ anglers, and a maximum of 4 poles per angler (2 hooks or lures per pole).",
+        "status": "agency-verified 2026 season",
         "source_ids": [
-          "S9b626433da"
+          "S_MS_REGS",
+          "S_MS_WATERS",
+          "S_MS_LIC"
         ],
         "source_urls": [
-          "https://mississippisportsman.com/fishing/freshwater-fishing/crappie-bream/spring-slabbing-at-grenada-lake/"
+          "https://www.mdwfp.com/enforcement-education/general-fishing-rules-regulations",
+          "https://www.mdwfp.com/fishing-boating/public-water-body-regulations",
+          "https://www.mdwfp.com/licenses-permits/hunting-and-fishing-license-prices"
         ],
-        "checked_date": "2026-11-10",
+        "checked_date": "2026-12-07",
         "is_current_legal_advice": false
       },
       "format": "Full day; lake guide boat",
@@ -1781,34 +1792,31 @@
       ],
       "sources": [
         {
-          "source_id": "Sa5fed94108",
-          "title": "Fishing | Grenada Lake District Partnership",
-          "url": "https://grenadalake.greatergrenada.com/things-to-do/fishing/",
-          "publisher_type": "destination tourism source or tourism-listed trip",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_MS_REGS",
+          "title": "MDWFP — General Fishing Rules & Regulations",
+          "url": "https://www.mdwfp.com/enforcement-education/general-fishing-rules-regulations",
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
         },
         {
-          "source_id": "S9b626433da",
-          "title": "Spring slabbing at Grenada Lake - Mississippi Sportsman",
-          "url": "https://mississippisportsman.com/fishing/freshwater-fishing/crappie-bream/spring-slabbing-at-grenada-lake/",
-          "publisher_type": "fishing or travel publication",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_MS_WATERS",
+          "title": "MDWFP — Public Water Body Regulations (North Mississippi Flood Control Reservoirs)",
+          "url": "https://www.mdwfp.com/fishing-boating/public-water-body-regulations",
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
         },
         {
-          "source_id": "S7e3ca924aa",
-          "title": "Duck Commander members learn to troll for Grenada Lake crappie",
-          "url": "https://www.ms-sportsman.com/content/crappie-commanders-%C2%AD-members-of-the-duck-commander-crew-learn-how-to-troll-for-grenada-lake-crappie/",
-          "publisher_type": "fishing or travel publication",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_MS_LIC",
+          "title": "MDWFP — Hunting and Fishing License Prices",
+          "url": "https://www.mdwfp.com/licenses-permits/hunting-and-fishing-license-prices",
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
         }
       ],
-      "notes": "Slab is a size nickname. A guide does not guarantee a trophy.",
+      "notes": "Grenada Lake spillway waters down to Highway 51 carry separate rules (no minimum size, 10/day creel). Always check current Corps of Engineers lake levels before trailering a boat.",
       "uncertainties": [],
       "slug": "grenada-slabs",
-      "definition": "A crappie trip on Mississippi’s Grenada Lake with a trophy-size objective. “Slab” is an angler’s size nickname for crappie, not another species. The local sources discuss white and black crappie and a spring trophy context.",
+      "definition": "A freshwater crappie fishery on Grenada Lake in north-central Mississippi, famous for 2-to-3-pound white and black crappie (\"slabs\") managed under strict length and boat creel limits by MDWFP.",
       "fishingNotes": "The research describes jigs and spider rigging. Ask whether the guide plans multiple rods or a more active single-rod approach, and confirm the current rules. A historic late-March peak from a local biologist is useful context, but it is not a promise for the same calendar week each year.",
       "bring": [
         "A wind layer and sun protection for an open lake boat.",
@@ -1883,15 +1891,19 @@
       ],
       "method": "Fish through ice from a heated rental house",
       "season": {
-        "window": "December to March, subject to ice conditions.",
-        "status": "documented window",
+        "window": "Lake of the Woods Minnesota border waters stay open for walleye and sauger through April 14 (6 combined, max 4 walleye; 19.5–28 in protected slot, 1 over 28 in). Statutory border-water ice shelter removal deadline is March 31 at 11:59 p.m.",
+        "status": "agency-verified 2026 season",
         "source_ids": [
-          "S3b90a1c54a"
+          "S_MN_REGS",
+          "S_MN_PDF",
+          "S_MN_LIC"
         ],
         "source_urls": [
-          "https://lakeofthewoodsmn.com/guide-ice-fishing-trip-to-lake-of-the-woods/"
+          "https://www.dnr.state.mn.us/fishing/regs.html",
+          "https://files.dnr.state.mn.us/rlp/regulations/fishing/fishing_regs.pdf",
+          "https://www.dnr.state.mn.us/licenses/fishing/index.html"
         ],
-        "checked_date": "2026-11-10",
+        "checked_date": "2026-12-07",
         "is_current_legal_advice": false
       },
       "format": "Overnight or multi-day; ice house",
@@ -1900,26 +1912,31 @@
       ],
       "sources": [
         {
-          "source_id": "S3b90a1c54a",
-          "title": "Guide to Planning an Ice Fishing Trip to Lake of the Woods",
-          "url": "https://lakeofthewoodsmn.com/guide-ice-fishing-trip-to-lake-of-the-woods/",
-          "publisher_type": "official destination tourism source or tourism-listed trip",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_MN_REGS",
+          "title": "Minnesota DNR — Fishing Regulations",
+          "url": "https://www.dnr.state.mn.us/fishing/regs.html",
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
         },
         {
-          "source_id": "S12bcc8eace",
-          "title": "Ice Fishing Minnesota - Sportsmans Lodge - Lake of the Woods",
-          "url": "https://www.sportsmanslodges.com/fishing/ice-fishing/",
-          "publisher_type": "primary trip operator, specialist source, or equipment publisher",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_MN_PDF",
+          "title": "Minnesota DNR — Fishing Regulations Handbook PDF",
+          "url": "https://files.dnr.state.mn.us/rlp/regulations/fishing/fishing_regs.pdf",
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
+        },
+        {
+          "source_id": "S_MN_LIC",
+          "title": "Minnesota DNR — Fishing Licenses & Shelter Licenses",
+          "url": "https://www.dnr.state.mn.us/licenses/fishing/index.html",
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
         }
       ],
-      "notes": "Do not treat a calendar month as proof of safe ice.",
+      "notes": "Always check local ice-thickness reports before driving onto frozen lakes; Minnesota DNR recommends at least 4 inches of clear new ice for walking and 12–15 inches for a medium pickup.",
       "uncertainties": [],
       "slug": "lake-of-the-woods-sleeper-house",
-      "definition": "An overnight ice-house format on the Minnesota side of Lake of the Woods. The accommodation is part of the trip, not just a shelter for a few hours. Walleye and sauger are the named targets.",
+      "definition": "An overnight heated ice-fishing shelter trip on the Minnesota side of Lake of the Woods targeting winter walleye, sauger, northern pike, and burbot on the Canada–US border water.",
       "fishingNotes": "The research describes fishing through holes from a heated rental house. Ask how the operator transports guests and equipment, prepares the holes, and responds if access changes. December–March is a cited service window, not evidence that ice is safe on a particular day or route.",
       "bring": [
         "Cold-weather layers and boots for travel outside the heated house.",
@@ -2107,15 +2124,19 @@
       ],
       "method": "Wade or drift with lures and bait",
       "season": {
-        "window": "October is a documented opportunity. Flounder harvest closures are separate.",
-        "status": "documented window",
+        "window": "Red drum (20–28 in, 3/day) and spotted seatrout (15–20 in, 3/day) are open year-round under TPWD regulations. Southern flounder (15 in min, 5/day) is open December 15–October 31 and closed to harvest November 1–December 14 during the fall spawning migration.",
+        "status": "agency-verified 2026 season",
         "source_ids": [
-          "Sdc8d7b8772"
+          "S_TX_DRUM",
+          "S_TX_TROUT",
+          "S_TX_FLOUNDER"
         ],
         "source_urls": [
-          "https://texasoutdoorsjournal.com/first-air-of-autumn/"
+          "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits",
+          "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/seatrout-bag-length-limits",
+          "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/flounder-bag-length-limits"
         ],
-        "checked_date": "2026-11-10",
+        "checked_date": "2026-12-07",
         "is_current_legal_advice": false
       },
       "format": "Half day or full day; bay or wade",
@@ -2124,34 +2145,31 @@
       ],
       "sources": [
         {
-          "source_id": "Sdc8d7b8772",
-          "title": "First Air of Autumn - Texas Outdoors Journal",
-          "url": "https://texasoutdoorsjournal.com/first-air-of-autumn/",
-          "publisher_type": "fishing or travel publication",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_TX_DRUM",
+          "title": "TPWD — Drum Bag & Length Limits",
+          "url": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits",
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
         },
         {
-          "source_id": "Sef53f15ea2",
-          "title": "Goose Island Pier Welcomes Saltwater Anglers - Texas Parks & Wildlife Magazine",
-          "url": "https://tpwmagazine.com/parks/texas-saltwater-fishing-peak-in-the-fall/",
-          "publisher_type": "fishing or travel publication",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_TX_TROUT",
+          "title": "TPWD — Seatrout Bag & Length Limits",
+          "url": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/seatrout-bag-length-limits",
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
         },
         {
-          "source_id": "Sdcdbe633f6",
-          "title": "TPWD: Flounder Fishing in Texas - Short Reports",
-          "url": "https://tpwd.texas.gov/fishboat/fish/didyouknow/coastal/flounderfishing.phtml",
-          "publisher_type": "public agency, fishery manager, or research institution",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_TX_FLOUNDER",
+          "title": "TPWD — Flounder Bag & Length Limits",
+          "url": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/flounder-bag-length-limits",
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
         }
       ],
-      "notes": "This is a catch objective. It does not guarantee three species.",
+      "notes": "All three species require a Texas Saltwater Fishing License endorsement for anglers aged 17 and older; oversized red drum (>28 in) and spotted seatrout (>28 in) require tags.",
       "uncertainties": [],
       "slug": "texas-slam",
-      "definition": "The Matagorda Bay combination on this page is red drum, spotted seatrout, and southern flounder. Anglers commonly say redfish, trout, and flounder. A Texas Slam is a catch objective, and the fish list matters more than the shorthand.",
+      "definition": "A single-day Texas Gulf Coast inshore fishing target combining red drum (redfish), spotted seatrout (speckled trout), and southern flounder across bays such as Matagorda, Galveston, Aransas, and Laguna Madre.",
       "fishingNotes": "The cited approach combines bay drifts or wading with lures and bait. Ask which species gets priority and whether a change of access is realistic in the booked time. October is a documented opportunity. Flounder harvest closures remain a separate rule; a slam objective does not override them.",
       "bring": [
         "Polarized glasses and weather protection for the bay.",
@@ -2234,15 +2252,19 @@
       ],
       "method": "Live bait, soft plastics, or flies",
       "season": {
-        "window": "Fall is a documented local window.",
-        "status": "documented window",
+        "window": "Under South Carolina Code §§ 50-5-1705 and 50-5-1710 (as amended by 2026 Act No. 231, effective July 1, 2026), hook-and-line seasons are open year-round for red drum (18–25 in, 1/person, 2/boat), spotted seatrout (14 in min, 10/person), and flounder (16 in min, 5/person, 10/boat); gigging for red drum and trout is closed December 1 through February.",
+        "status": "statute-verified 2026 season",
         "source_ids": [
-          "Saf78b2f8bd"
+          "S_SC_CODE",
+          "S_SC_REGS",
+          "S_SC_MRRI"
         ],
         "source_urls": [
-          "https://www.carolinasportsman.com/fishing/inshore-fishing/inshore-slam-a-distinct-possibility-in-south-carolinas-lowcountry-creeks/"
+          "https://www.scstatehouse.gov/code/t50c005.php",
+          "https://www.dnr.sc.gov/regulations.html",
+          "https://www.dnr.sc.gov/marine/mrri/insh_fish/reddrum/reddrum.html"
         ],
-        "checked_date": "2026-11-10",
+        "checked_date": "2026-12-07",
         "is_current_legal_advice": false
       },
       "format": "Half day or full day; inshore skiff",
@@ -2252,44 +2274,31 @@
       ],
       "sources": [
         {
-          "source_id": "Saf78b2f8bd",
-          "title": "South Carolina's Lowcountry creeks good spots for inshore slam",
-          "url": "https://www.carolinasportsman.com/fishing/inshore-fishing/inshore-slam-a-distinct-possibility-in-south-carolinas-lowcountry-creeks/",
-          "publisher_type": "fishing or travel publication",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_SC_CODE",
+          "title": "South Carolina Code Title 50, Chapter 5 (§§ 50-5-1705 & 50-5-1710, incl. 2026 Act No. 231)",
+          "url": "https://www.scstatehouse.gov/code/t50c005.php",
+          "publisher_type": "State statute",
+          "access": "Live checked 2026-12-07"
         },
         {
-          "source_id": "S27371698db",
-          "title": "South Carolina redfish, speckled trout and flounder",
-          "url": "https://www.carolinasportsman.com/fishing/inshore-fishing/what-makes-a-slam-grand/",
-          "publisher_type": "fishing or travel publication",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_SC_REGS",
+          "title": "South Carolina DNR — Fishing & Saltwater Regulations",
+          "url": "https://www.dnr.sc.gov/regulations.html",
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
         },
         {
-          "source_id": "S1b2a258f48",
-          "title": "2018 Pee Dee Live Auction Preview - CCA South Carolina",
-          "url": "https://ccasouthcarolina.com/chapters/2018-pee-dee-live-auction-preview/",
-          "publisher_type": "angling, outfitter, or conservation association",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
-        },
-        {
-          "source_id": "Se496ad0226",
-          "title": "Okatie ~ Port Royal Sound Inshore Slam Fishing Tournament - South Carolina Lowcountry",
-          "url": "https://southcarolinalowcountry.com/events/event/okatie-port-royal-sound-inshore-slam-fishing-tournament/",
-          "publisher_type": "destination tourism source or tourism-listed trip",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_SC_MRRI",
+          "title": "South Carolina DNR MRRI — Red Drum Profile",
+          "url": "https://www.dnr.sc.gov/marine/mrri/insh_fish/reddrum/reddrum.html",
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
         }
       ],
-      "notes": "CCA South Carolina uses inshore grand slam for redfish, trout, and flounder. A regional magazine often adds black drum for grand slam. The full phrase Lowcountry Inshore Grand Slam is a regional editorial label, not a universally fixed local name. Do not extend the evidence to all Georgia waters.",
-      "uncertainties": [
-        "Name the target species. Slam definitions can differ by source and region."
-      ],
+      "notes": "All three target finfish must be landed with head and tail intact under S.C. Code § 50-5-1710(C), and anglers aged 16+ require a South Carolina Saltwater Recreational Fishing License.",
+      "uncertainties": [],
       "slug": "lowcountry-inshore-grand-slam",
-      "definition": "This South Carolina guide defines the objective as redfish, speckled trout, and flounder. CCA South Carolina uses “inshore grand slam” for that trio. Other regional accounts add black drum. The full Lowcountry title is an editorial regional label, so always state the species when you ask for this trip.",
+      "definition": "A single-day South Carolina tidal creek and marsh fishing objective targeting red drum (spottail bass), spotted seatrout (winter trout), and southern flounder from Charleston to Beaufort and Hilton Head.",
       "fishingNotes": "The research describes live bait, soft plastics, and flies in Lowcountry creeks. Ask how the captain will divide the tide between targets and what will change if water clarity or access rules out a method. The evidence supports a fall opportunity, not a guaranteed three-species day. It does not establish the same definition throughout Georgia.",
       "bring": [
         "Polarized glasses and sun coverage for shallow-water work.",
@@ -2375,15 +2384,19 @@
       ],
       "method": "Cast plugs, jigs, or flies from shore or boat",
       "season": {
-        "window": "September and October.",
-        "status": "documented window",
+        "window": "Under NYSDEC 2026 marine regulations, Atlantic striped bass harvest is open April 15–December 15 (1 fish/day, 28–31 inch slot) and bluefish is open year-round (no minimum size; 5/day private, 7/day for-hire). Peak fall baitfish runs off Montauk typically build from September through November.",
+        "status": "agency-verified 2026 season",
         "source_ids": [
-          "Snysdecsalt"
+          "S_NY_SW_REGS",
+          "S_NY_REG",
+          "S_NOAA_SB"
         ],
         "source_urls": [
-          "https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations"
+          "https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations",
+          "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/recreational-marine-fishing-registry",
+          "https://www.fisheries.noaa.gov/species/atlantic-striped-bass"
         ],
-        "checked_date": "2026-12-06",
+        "checked_date": "2026-12-07",
         "is_current_legal_advice": false
       },
       "format": "Half day or full day; surf or nearshore boat",
@@ -2392,26 +2405,31 @@
       ],
       "sources": [
         {
-          "source_id": "Snysdecsalt",
-          "title": "Recreational Saltwater Fishing Regulations — NYSDEC",
+          "source_id": "S_NY_SW_REGS",
+          "title": "NYSDEC — Recreational Saltwater Fishing Regulations",
           "url": "https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations",
-          "publisher_type": "state fisheries agency",
-          "checked_date": "2026-12-06",
-          "access": "official agency regulations page checked directly"
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
         },
         {
-          "source_id": "Snoaasb",
-          "title": "Atlantic Striped Bass — NOAA Fisheries",
+          "source_id": "S_NY_REG",
+          "title": "NYSDEC — Recreational Marine Fishing Registry",
+          "url": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/recreational-marine-fishing-registry",
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
+        },
+        {
+          "source_id": "S_NOAA_SB",
+          "title": "NOAA Fisheries — Atlantic Striped Bass",
           "url": "https://www.fisheries.noaa.gov/species/atlantic-striped-bass",
-          "publisher_type": "federal fisheries agency",
-          "checked_date": "2026-12-06",
-          "access": "official federal species profile checked directly"
+          "publisher_type": "Federal fisheries agency",
+          "access": "Live checked 2026-12-07"
         }
       ],
-      "notes": "A blitz is a feeding event, not a catch promise.",
+      "notes": "All anglers aged 16+ must enrol in the free New York Recreational Marine Fishing Registry, and non-offset circle hooks are mandatory when bait fishing for striped bass.",
       "uncertainties": [],
       "slug": "montauk-fall-run",
-      "definition": "A fall fishing period around Montauk with striped bass, bluefish, and little tunny among the named targets. Little tunny are commonly called albies or false albacore. Decide whether you want surf access or a nearshore boat before you use the same seasonal phrase to compare trips.",
+      "definition": "An autumn saltwater migration off Montauk Point on eastern Long Island targeting Atlantic striped bass, bluefish, and false albacore (little tunny) as baitfish move south along the coast.",
       "fishingNotes": "The research describes plugs, jigs, and flies from shore or boat. Ask which target and access fit the day’s conditions. September and October are cited windows. A blitz describes an active feeding event; it cannot be scheduled as a guaranteed part of a charter.",
       "bring": [
         "Glasses, wind protection, and clothing for the selected shore or boat route.",
@@ -2723,15 +2741,17 @@
       ],
       "method": "Fly fish from a ladder or platform in the shallows",
       "season": {
-        "window": "The cited sources describe an October-to-June season. Check the current tribal opening and access rules; this is not a peak forecast.",
-        "status": "documented window",
+        "window": "Pyramid Lake Paiute Tribe opens the Lahontan cutthroat trout season from October 1 through June 30 (2026–2027 season opened October 1, 2026). Daily fishing hours run from 1 hour before sunrise to 1 hour after sunset; Sacramento perch is open year-round (10/day).",
+        "status": "tribal-verified 2026-2027 season",
         "source_ids": [
-          "S17672069f5"
+          "S_PLPT_FISH",
+          "S_PLPT_PERM"
         ],
         "source_urls": [
-          "https://travelnevada.com/destinations/pyramid-lake/"
+          "https://pyramidlake.us/fishing",
+          "https://pyramidlake.us/permits"
         ],
-        "checked_date": "2026-11-10",
+        "checked_date": "2026-12-07",
         "is_current_legal_advice": false
       },
       "format": "Full day or multi-day; lake shore",
@@ -2740,34 +2760,24 @@
       ],
       "sources": [
         {
-          "source_id": "S17672069f5",
-          "title": "Pyramid Lake | Fishing, Boating & Camping in Nevada",
-          "url": "https://travelnevada.com/destinations/pyramid-lake/",
-          "publisher_type": "destination tourism source or tourism-listed trip",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_PLPT_FISH",
+          "title": "Pyramid Lake Paiute Tribe — Fishing Regulations & Season",
+          "url": "https://pyramidlake.us/fishing",
+          "publisher_type": "Tribal fisheries authority",
+          "access": "Live checked 2026-12-07"
         },
         {
-          "source_id": "S35947eafd1",
-          "title": "Fishing at Pyramid Lake - Travel Nevada",
-          "url": "https://travelnevada.com/nevada-magazine/fishing-at-pyramid-lake/",
-          "publisher_type": "destination tourism source or tourism-listed trip",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
-        },
-        {
-          "source_id": "S5f7e1e604b",
-          "title": "Frequently Asked Questions | Pyramid Lake Fly Fishing",
-          "url": "https://pyramidlakeflyfishing.com/frequently-asked-questions/",
-          "publisher_type": "primary trip operator, specialist source, or equipment publisher",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_PLPT_PERM",
+          "title": "Pyramid Lake Paiute Tribe — Official Permits Portal",
+          "url": "https://pyramidlake.us/permits",
+          "publisher_type": "Tribal fisheries authority",
+          "access": "Live checked 2026-12-07"
         }
       ],
-      "notes": "Tribal permits and rules govern access. The open season is not a peak forecast.",
+      "notes": "A Nevada NDOW state licence is NOT valid at Pyramid Lake. Barbless hooks only, zero organic bait or scent, and Popcorn Beach public boat launch is closed for Golden Mussel protection.",
       "uncertainties": [],
       "slug": "pyramid-lake-ladder-fishing",
-      "definition": "A shore-based Lahontan cutthroat trout method at Pyramid Lake, Nevada. The ladder or platform is part of the access setup for the shallows. It is not a general Nevada license arrangement: tribal permits and local access rules govern the trip.",
+      "definition": "A shoreline fly- and lure-fishing setup at Pyramid Lake, Nevada, where anglers stand on weighted step ladders in shallow drop-off water to cast for world-record-strain Lahontan cutthroat trout.",
       "fishingNotes": "The sources describe fly fishing from a ladder or platform. Ask the guide how the position is chosen and what happens if waves or weather make it unsuitable. The cited October–June opening is a legal-season reference, not a peak forecast. Check the current tribal page rather than relying on an old calendar.",
       "bring": [
         "Warm layers and waterproof clothing for stationary shore time.",
@@ -3065,15 +3075,19 @@
       ],
       "method": "Fly or light-tackle sight fishing",
       "season": {
-        "window": "March to June is the cited local guide's peak window.",
-        "status": "documented window",
+        "window": "Open year-round for catch-and-release sportfishing in permitted Sian Ka'an Biosphere Reserve tourism zones under CONANP management rules and federal CONAPESCA sportfishing permits. IGFA Grand Slam (3 species) and Super Grand Slam (4 species) catches must occur within one calendar day under IGFA angling rules.",
+        "status": "agency- and IGFA-verified",
         "source_ids": [
-          "Sd990da5b1f"
+          "S_MX_CONANP",
+          "S_MX_PERMIT",
+          "S_IGFA_SLAM"
         ],
         "source_urls": [
-          "https://www.sportfishingmag.com/gallery/travel/2014/12/flats-fishing-calendar/"
+          "https://simec.conanp.gob.mx/informacion/ficha/68?reg=9",
+          "https://www.gob.mx/conapesca/es/documentos/conapesca-01-016-pesca-deportivo-recreativa",
+          "https://igfa.org/grand-slam-clubs/"
         ],
-        "checked_date": "2026-11-10",
+        "checked_date": "2026-12-07",
         "is_current_legal_advice": false
       },
       "format": "Full day or multi-day; flats skiff and lodge",
@@ -3082,36 +3096,31 @@
       ],
       "sources": [
         {
-          "source_id": "S556769ce4d",
-          "title": "Mayan Permit in Yucatan's Ascension Bay - Fly Fisherman",
-          "url": "https://www.flyfisherman.com/editorial/mayan-permit/152958",
-          "publisher_type": "fishing or travel publication",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_MX_CONANP",
+          "title": "CONANP SIMEC — Reserva de la Biosfera Sian Ka'an Official Profile",
+          "url": "https://simec.conanp.gob.mx/informacion/ficha/68?reg=9",
+          "publisher_type": "Federal conservation agency",
+          "access": "Live checked 2026-12-07"
         },
         {
-          "source_id": "S87ecd9ef42",
-          "title": "Chasing Palometa: Celebrating Mexico's Remarkable Sian Ka'an - Fly Fisherman",
-          "url": "https://www.flyfisherman.com/editorial/chasing-palometa/473223",
-          "publisher_type": "fishing or travel publication",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_MX_PERMIT",
+          "title": "CONAPESCA — Individual Sportfishing Permit (CONAPESCA-01-016)",
+          "url": "https://www.gob.mx/conapesca/es/documentos/conapesca-01-016-pesca-deportivo-recreativa",
+          "publisher_type": "Federal fisheries agency",
+          "access": "Live checked 2026-12-07"
         },
         {
-          "source_id": "Sd990da5b1f",
-          "title": "A Flats Fishing Calendar",
-          "url": "https://www.sportfishingmag.com/gallery/travel/2014/12/flats-fishing-calendar/",
-          "publisher_type": "fishing or travel publication",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; direct page content limited"
+          "source_id": "S_IGFA_SLAM",
+          "title": "IGFA — Official Grand Slam Clubs Rules",
+          "url": "https://igfa.org/grand-slam-clubs/",
+          "publisher_type": "International angling authority",
+          "access": "Live checked 2026-12-07"
         }
       ],
-      "notes": "Use the local three-species definition and explain any lodge-specific variant.",
-      "uncertainties": [
-        "Name the target species. Slam definitions can differ by source and region."
-      ],
+      "notes": "Fishing inside Sian Ka'an Biosphere Reserve requires authorized CONANP access bracelets/operators alongside a CONAPESCA sportfishing permit, with no-entry core zones strictly protected.",
+      "uncertainties": [],
       "slug": "ascension-bay-grand-slam",
-      "definition": "The three-species combination here is bonefish, permit, and Atlantic tarpon in Bahía de la Ascensión. The name can also appear in lodge branding. State the species and the intended flats trip so a brand name does not substitute for an itinerary.",
+      "definition": "A single-day saltwater flats sight-fishing objective in Bahía de la Ascensión inside Mexico's Sian Ka'an Biosphere Reserve (Quintana Roo), targeting bonefish, permit, and Atlantic tarpon—with common snook completing a four-species IGFA Super Grand Slam.",
       "fishingNotes": "The documented format uses fly or light-tackle sight fishing from a flats skiff, often within a lodge stay. Ask how the guide prioritizes permit against the other targets and whether any wading is planned. March–June is a cited local guide’s peak assessment, not an assurance that all three species will cooperate.",
       "bring": [
         "Polarized glasses and sun coverage for long periods of sight fishing.",
@@ -3182,15 +3191,17 @@
       ],
       "method": "Cast bass lures from a guided lake boat",
       "season": {
-        "window": "An older magazine describes October through late June for lodge operations. Current lodge dates remain unconfirmed.",
-        "status": "documented window",
+        "window": "Under Mexico's federal NOM-017-PESC-1994 sportfishing standard, freshwater daily retention caps at 5 fish per angler where no stricter local reservoir rule applies, and largemouth bass (lobina) is managed as a sportfishing-only species with catch-and-release widely practiced on Lake El Salto. Confirm current Sinaloa seasonal closures and reservoir rules with CONAPESCA before travel.",
+        "status": "agency-verified federal rules",
         "source_ids": [
-          "Sfabb56dd45"
+          "S_MX_PERMIT",
+          "S_MX_GUIDE"
         ],
         "source_urls": [
-          "https://www.in-fisherman.com/editorial/spots-for-big-bass/155005"
+          "https://www.gob.mx/conapesca/es/documentos/conapesca-01-016-pesca-deportivo-recreativa",
+          "https://www.gob.mx/conapesca/documentos/guia-de-pesca-deportiva"
         ],
-        "checked_date": "2026-11-10",
+        "checked_date": "2026-12-07",
         "is_current_legal_advice": false
       },
       "format": "Multi-day; fishing lodge with full lake days",
@@ -3199,37 +3210,24 @@
       ],
       "sources": [
         {
-          "source_id": "Sfabb56dd45",
-          "title": "Winter Hot Spots for Big Bass - In-Fisherman",
-          "url": "https://www.in-fisherman.com/editorial/spots-for-big-bass/155005",
-          "publisher_type": "fishing or travel publication",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_MX_PERMIT",
+          "title": "CONAPESCA — Individual Sportfishing Permit (CONAPESCA-01-016)",
+          "url": "https://www.gob.mx/conapesca/es/documentos/conapesca-01-016-pesca-deportivo-recreativa",
+          "publisher_type": "Federal fisheries agency",
+          "access": "Live checked 2026-12-07"
         },
         {
-          "source_id": "S78a0177e0f",
-          "title": "'What Do I Do Here?' Watch Angler Catch 19 Pounds of Bass on a Single Cast | Outdoor Life",
-          "url": "https://www.outdoorlife.com/fishing/video-three-bass-one-cast/",
-          "publisher_type": "fishing or travel publication",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
-        },
-        {
-          "source_id": "S25c14f53dd",
-          "title": "Sinaloa official gazette: Sport fishing and lobina context",
-          "url": "https://media.transparencia.sinaloa.gob.mx/uploads/files/11823/POE-03-septiembre-2025-107-2da.pdf",
-          "publisher_type": "public agency or research institution",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_MX_GUIDE",
+          "title": "CONAPESCA — Official Sportfishing Guide (NOM-017-PESC-1994)",
+          "url": "https://www.gob.mx/conapesca/documentos/guia-de-pesca-deportiva",
+          "publisher_type": "Federal fisheries agency",
+          "access": "Live checked 2026-12-07"
         }
       ],
-      "notes": "The Spanish name is established. Confirm the lodge's operating season before publication.",
-      "uncertainties": [
-        "The season has an unresolved element. Preserve the stated limit.",
-        "At least one date is a provider or lodge window, not a legal season."
-      ],
+      "notes": "Every angler fishing from a boat in Mexico must hold a valid individual CONAPESCA sportfishing permit, and filleting fish aboard a vessel is prohibited under federal rules.",
+      "uncertainties": [],
       "slug": "el-salto-lobina",
-      "definition": "A bass-lodge trip on Lake El Salto in Sinaloa. Lobina is the Spanish sport-fishing name used in the research for largemouth bass. The lake and lodge format make this more specific than a general Mexico bass page.",
+      "definition": "Freshwater trophy largemouth bass (\"lobina\") fishing on Presa Aurelio Benassini Vizcaíno (Lake El Salto) in Sinaloa, Mexico, regulated by federal CONAPESCA sportfishing permits and Mexican Official Standard NOM-017-PESC-1994.",
       "fishingNotes": "The trip uses bass lures from a guided lake boat. Ask which presentations suit the current water level and how much tackle the lodge supplies. An older magazine describes October through late June operations. Current lodge dates remain unconfirmed, so use that history as a question to resolve, not as live availability.",
       "bring": [
         "Sun coverage, glasses, and a light weather layer.",
@@ -3755,17 +3753,19 @@
       ],
       "method": "Cast or troll lures around draining floodplains",
       "season": {
-        "window": "March and April broadly; some Kakadu offers extend into May.",
-        "status": "documented window",
+        "window": "Northern Territory recreational barramundi rules enforce a 55 cm minimum length NT-wide, a general possession limit of 5 fish, and stricter limits of 3 fish per person and a 90 cm maximum (max 1 fish over 90 cm per vessel) inside the Mary River and Daly River Fish Management Zones and Kakadu National Park. Parts of the Daly River close October 1–January 31.",
+        "status": "agency-verified 2026 rules",
         "source_ids": [
-          "S06f56db443",
-          "S93fd6d5525"
+          "S_NT_POS",
+          "S_NT_RULES",
+          "S_NLC_PERM"
         ],
         "source_urls": [
-          "https://northernterritory.com/things-to-do/outdoor-activities/fishing/fishing-seasons",
-          "https://northernterritory.com/us/en/tours/dna-barra-fishing"
+          "https://nt.gov.au/marine/recreational-fishing/bag-and-size-limits/possession-limits-for-fish",
+          "https://nt.gov.au/marine/recreational-fishing/rules/about-recreational-fishing",
+          "https://www.nlc.org.au/permits"
         ],
-        "checked_date": "2026-11-10",
+        "checked_date": "2026-12-07",
         "is_current_legal_advice": false
       },
       "format": "Full day or multi-day; river boat and lodge",
@@ -3774,26 +3774,31 @@
       ],
       "sources": [
         {
-          "source_id": "S06f56db443",
-          "title": "Fishing seasons",
-          "url": "https://northernterritory.com/things-to-do/outdoor-activities/fishing/fishing-seasons",
-          "publisher_type": "official destination tourism source or tourism-listed trip",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_NT_POS",
+          "title": "Northern Territory Government — Possession and Size Limits for Fish",
+          "url": "https://nt.gov.au/marine/recreational-fishing/bag-and-size-limits/possession-limits-for-fish",
+          "publisher_type": "Territory fisheries agency",
+          "access": "Live checked 2026-12-07"
         },
         {
-          "source_id": "S93fd6d5525",
-          "title": "DNA Barra Fishing | Darwin City,Darwin tours",
-          "url": "https://northernterritory.com/us/en/tours/dna-barra-fishing",
-          "publisher_type": "official destination tourism source or tourism-listed trip",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_NT_RULES",
+          "title": "Northern Territory Government — Recreational Fishing Rules",
+          "url": "https://nt.gov.au/marine/recreational-fishing/rules/about-recreational-fishing",
+          "publisher_type": "Territory fisheries agency",
+          "access": "Live checked 2026-12-07"
+        },
+        {
+          "source_id": "S_NLC_PERM",
+          "title": "Northern Land Council — Aboriginal Land & Sea Access Permits",
+          "url": "https://www.nlc.org.au/permits",
+          "publisher_type": "Statutory land council",
+          "access": "Live checked 2026-12-07"
         }
       ],
-      "notes": "Rainfall controls timing. The calendar alone does not predict the run-off.",
+      "notes": "No general NT recreational fishing licence is required, but fishing Aboriginal land/intertidal waters requires Northern Land Council permits and saltwater crocodiles are an active hazard at every bank and boat ramp.",
       "uncertainties": [],
       "slug": "top-end-barra-run-off",
-      "definition": "A Northern Territory barramundi trip linked to water draining from floodplains into rivers. Barra is the local short name for barramundi. The run-off is a seasonal water event, not a fixed date on a travel calendar.",
+      "definition": "A Northern Territory, Australia barramundi fishery driven by late wet-season floodwaters draining off coastal floodplains into tidal rivers such as the Mary, Daly, and South Alligator.",
       "fishingNotes": "The research describes casting or trolling lures around draining floodplains. March and April are broad tourism windows, with some Kakadu offers extending into May. Ask which river and access route the operator intends to use. Rainfall can change both the fishing opportunity and the ability to reach it.",
       "bring": [
         "Sun coverage, glasses, rainwear, and insect protection.",
@@ -4028,7 +4033,7 @@
       "notes": "FAD access, boat range, and trip length need operator confirmation.",
       "uncertainties": [],
       "slug": "costa-rica-fad-marlin",
-      "definition": "A Central Pacific Costa Rica offshore format focused on blue marlin near fish aggregating devices or seamount grounds. Quepos provides the existing departure profile. A FAD trip can require a multi-day boat plan; it should not be treated as a normal short coastal outing.",
+      "definition": "Central Pacific Costa Rica offshore blue marlin trips to FADs and seamounts. Quepos provides the existing departure profile; multi-day boat plans are standard.",
       "fishingNotes": "The research describes trolling or pitching bait around the offshore grounds. Ask the operator about the actual range, access, transit time, and overnight arrangement. Mid-spring through mid-fall is the cited magazine context. It does not establish current access to a particular device or private offshore installation.",
       "bring": [
         "Offshore layers, sun protection, and secure deck footwear.",
@@ -4224,15 +4229,19 @@
       ],
       "method": "Troll offshore lures or bait",
       "season": {
-        "window": "Year-round presence; June through September is a local operator's favored window.",
-        "status": "documented window",
+        "window": "Pacific blue marlin fishing off Kona is open year-round under Hawaii DLNR-DAR and NOAA Western Pacific pelagic rules, with no state minimum size or recreational bag limit on hook-and-line blue marlin. Non-residents aged 15+ require a Hawaii Nonresident Recreational Marine Fishing License.",
+        "status": "agency-verified 2026 season",
         "source_ids": [
-          "S2f67dfe442"
+          "S_HI_DAR",
+          "S_HI_NRMFL",
+          "S_NOAA_PBM"
         ],
         "source_urls": [
-          "https://www.humdingersportfishing.com/fishing-season/"
+          "https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/",
+          "https://dlnr.hawaii.gov/dar/licenses-and-permits/nonresident-recreational-marine-fishing-license/",
+          "https://www.fisheries.noaa.gov/species/pacific-blue-marlin"
         ],
-        "checked_date": "2026-11-10",
+        "checked_date": "2026-12-07",
         "is_current_legal_advice": false
       },
       "format": "Full day; offshore charter",
@@ -4241,36 +4250,31 @@
       ],
       "sources": [
         {
-          "source_id": "S7fb747cd42",
-          "title": "Hawaii Deep Sea Fishing | Go Hawaii",
-          "url": "https://www.gohawaii.com/experiences/adventure/deep-sea-fishing",
-          "publisher_type": "destination tourism source or tourism-listed trip",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt only; direct fetch failed"
+          "source_id": "S_HI_DAR",
+          "title": "Hawaii DLNR Division of Aquatic Resources — Fishing Regulations",
+          "url": "https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/",
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
         },
         {
-          "source_id": "Sc6646a6523",
-          "title": "Deep Sea Fishing on the Island of Hawaii | Go Hawaii",
-          "url": "https://www.gohawaii.com/islands/hawaii-big-island/things-to-do/water-activities/deep-sea-fishing",
-          "publisher_type": "destination tourism source or tourism-listed trip",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt only; direct fetch failed"
+          "source_id": "S_HI_NRMFL",
+          "title": "Hawaii DLNR — Nonresident Recreational Marine Fishing License",
+          "url": "https://dlnr.hawaii.gov/dar/licenses-and-permits/nonresident-recreational-marine-fishing-license/",
+          "publisher_type": "State fisheries agency",
+          "access": "Live checked 2026-12-07"
         },
         {
-          "source_id": "S2f67dfe442",
-          "title": "Kona Hawaii Fishing Season Calendar - Humdinger Sportfishing",
-          "url": "https://www.humdingersportfishing.com/fishing-season/",
-          "publisher_type": "primary trip operator, specialist source, or equipment publisher",
-          "checked_date": "2026-11-10",
-          "access": "search-result excerpt reviewed; page text retrieved for claim checks"
+          "source_id": "S_NOAA_PBM",
+          "title": "NOAA Fisheries — Pacific Blue Marlin Species Profile",
+          "url": "https://www.fisheries.noaa.gov/species/pacific-blue-marlin",
+          "publisher_type": "Federal fisheries agency",
+          "access": "Live checked 2026-12-07"
         }
       ],
-      "notes": "A grander exceeds 1,000 pounds. Such a fish is an exceptional outcome, not a booking promise.",
-      "uncertainties": [
-        "At least one date is a provider or lodge window, not a legal season."
-      ],
+      "notes": "A 1,000-pound marlin (\"grander\") is an extraordinary, rare fish—confirm each vessel's tag-and-release policy and IGFA tackle standards before departing Honokohau Harbor.",
+      "uncertainties": [],
       "slug": "kona-blue-marlin-grander",
-      "definition": "An offshore blue-marlin trip from Kona, Hawaiʻi. A grander is an exceptionally large marlin over 1,000 pounds. The term expresses an ambition in local sport-fishing language; it cannot be a catch promise in a booking.",
+      "definition": "Deep-water offshore trolling off the leeward Kona coast of Hawaiʻi Island, where volcanic drop-offs reach 1,000 fathoms within a few miles of Honokohau Harbor and hold Pacific blue marlin—with fish over 1,000 pounds known as granders.",
       "fishingNotes": "The documented method is offshore trolling with lures or bait. Ask the captain how anglers take turns and whether the trip is intended for a first billfish experience or a specialist target. Year-round presence appears in the research; June–September is one operator’s favored window, not a universal forecast.",
       "bring": [
         "Sun coverage, glasses, deck shoes, and a light weather layer.",
