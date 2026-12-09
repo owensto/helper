@@ -521,6 +521,34 @@ MAX_1209_C2 = {
 }
 ANSWER_PAGES += [path for paths in MAX_1209_C2.values() for path in paths]
 
+MAX_1209_C3 = {
+    'Tools and calendars': [
+        '/tools/ice-thickness-safety-chart/',
+        '/tools/fishing-hook-size-chart/',
+        '/tools/fishing-line-spool-calculator/',
+        '/tools/fishing-calendar/',
+        '/tools/tides/',
+        '/tools/weather/',
+    ],
+    'Fish and local names': [
+        '/species/barramundi/',
+        '/species/cisco/',
+        '/species/haddock/',
+        '/species/bluefish/',
+    ],
+    'Waters and trip guides': [
+        '/north-america/united-states/alaska/delta-clearwater-river-spring-fed-trout-and-grayling/',
+        '/north-america/united-states/oklahoma/lake-texoma-oklahoma-base-lake-and-reservoir-bass/',
+        '/north-america/united-states/vermont/lake-champlain-vermont-base-lake-and-reservoir-bass/',
+        '/north-america/united-states/idaho/lake-pend-oreille-coldwater-lake-fishing/',
+        '/north-america/united-states/alaska/kvichak-river-remote-lodge-and-expedition/',
+        '/north-america/united-states/virginia/chesapeake-bay-virginia-beach-base-inshore-estuary-fishing/',
+        '/north-america/united-states/kentucky/kentucky-lake-kentucky-base-panfish-and-family-fishing/',
+        '/north-america/united-states/wyoming/flaming-gorge-wyoming-base-coldwater-lake-fishing/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1209_C3.values() for path in paths]
+
 
 
 def feeds(dist, pages, root, origin):
@@ -595,6 +623,9 @@ def feeds(dist, pages, root, origin):
     for topic, paths in MAX_1209_DAILY.items():
         topics[topic] += paths
     for topic, paths in MAX_1209_C2.items():
+        topics.setdefault(topic, [])
+        topics[topic] += paths
+    for topic, paths in MAX_1209_C3.items():
         topics.setdefault(topic, [])
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
@@ -759,6 +790,9 @@ def recovery_links(pages):
         ('/tools/fishing-calendar/', 'Fishing calendar 2026–2027', 'NASA new and full moon dates with NOAA spring and neap tides'),
         ('/tools/fish-weight-calculator/', 'Fish weight calculator', 'length-and-girth weight formulas from Wisconsin DNR, South Carolina DNR and TPWD'),
         ('/tools/fishing-knots/', 'Essential fishing knots', 'interactive knot selector and step-by-step Utah DWR, NJDEP, Iowa DNR and USFWS guides'),
+        ('/tools/ice-thickness-safety-chart/', 'Safe ice thickness chart', 'Minnesota, Michigan and Wisconsin DNR clear-ice and white-ice guidelines plus safety kit'),
+        ('/tools/fishing-hook-size-chart/', 'Fishing hook size chart', 'interactive #16 to 10/0 species selector plus ASMFC, FWC, VMRC and NOAA circle-hook rules'),
+        ('/tools/fishing-line-spool-calculator/', 'Fishing line spool calculator', 'reel line capacity and monofilament backing math plus IGFA line rules'),
         ('/trip-types/buoy-10-salmon/', 'Buoy 10 salmon fishing', 'season plan by date, size limits and endorsements'),
         ('/trips/eglinton-river/', 'Eglinton River, New Zealand', 'Nov–May trout season, 2-fish limit and bank/wading rules'),
         ('/north-america/united-states/south-dakota/waubay-lake-ice-fishing/', 'Waubay Lake ice fishing', 'South Dakota species limits, 4-line rule and refuge checks'),

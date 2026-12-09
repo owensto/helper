@@ -1,0 +1,74 @@
+{
+  "page": "/species/haddock/",
+  "afterHeading": "How do you tell a haddock from an Atlantic cod",
+  "title": "Haddock, Atlantic cod, or pollock? Field ID key",
+  "intro": "Choose what you see on the lateral line colour, shoulder blotch, chin barbel, and jaw. Every trait comes from NOAA Fisheries and FishBase species profiles.",
+  "names": {
+    "haddock": "haddock (Melanogrammus aeglefinus)",
+    "cod": "Atlantic cod (Gadus morhua)",
+    "pollock": "Atlantic pollock (Pollachius virens)"
+  },
+  "note": "This key compares published field traits and is not a legal identification. Check current NOAA Fisheries Greater Atlantic and state minimum sizes, seasons, and bag limits before keeping groundfish.",
+  "traits": [
+    {
+      "id": "lateral_line",
+      "question": "What colour is the lateral line running along the flank?",
+      "options": [
+        {
+          "label": "Dark black lateral line running uninterrupted along the side",
+          "points": { "haddock": 5, "cod": 0, "pollock": 0 }
+        },
+        {
+          "label": "Light or pale lateral line curving above the pectoral fin",
+          "points": { "haddock": 0, "cod": 4, "pollock": 2 }
+        },
+        {
+          "label": "Smooth pale lateral line running straight along a brownish-green body",
+          "points": { "haddock": 0, "cod": 1, "pollock": 4 }
+        }
+      ],
+      "sourceLabel": "FishBase: Melanogrammus aeglefinus",
+      "sourceUrl": "https://www.fishbase.se/summary/1381"
+    },
+    {
+      "id": "shoulder_blotch",
+      "question": "Is there a distinct black thumbprint blotch above the pectoral fin?",
+      "options": [
+        {
+          "label": "Yes, a large black thumbprint blotch sits above each pectoral fin just below the lateral line",
+          "points": { "haddock": 5, "cod": 0, "pollock": 0 }
+        },
+        {
+          "label": "No shoulder thumbprint; body is heavily speckled or mottled",
+          "points": { "haddock": 0, "cod": 4, "pollock": 1 }
+        },
+        {
+          "label": "No shoulder thumbprint; uniform brownish-green back shading paler below",
+          "points": { "haddock": 0, "cod": 0, "pollock": 4 }
+        }
+      ],
+      "sourceLabel": "NOAA Fisheries: Haddock",
+      "sourceUrl": "https://www.fisheries.noaa.gov/species/haddock"
+    },
+    {
+      "id": "barbel_jaw",
+      "question": "Check the chin barbel and upper vs lower jaw:",
+      "options": [
+        {
+          "label": "Small mouth with lower jaw shorter than upper jaw and a rather small chin barbel",
+          "points": { "haddock": 4, "cod": 1, "pollock": 0 }
+        },
+        {
+          "label": "Large head, blunt snout, protruding upper jaw, and a conspicuous chin barbel",
+          "points": { "haddock": 0, "cod": 5, "pollock": 0 }
+        },
+        {
+          "label": "Small chin barbel with streamlined body",
+          "points": { "haddock": 0, "cod": 0, "pollock": 4 }
+        }
+      ],
+      "sourceLabel": "NOAA Fisheries: Atlantic cod & FishBase",
+      "sourceUrl": "https://www.fisheries.noaa.gov/species/atlantic-cod"
+    }
+  ]
+}

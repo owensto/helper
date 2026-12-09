@@ -1,0 +1,62 @@
+{
+  "page": "/species/cisco/",
+  "afterHeading": "How do you tell a cisco from a lake whitefish",
+  "title": "Cisco, lake whitefish, or mooneye? Field ID key",
+  "intro": "Choose what you see on the snout and jaw, adipose fin, and eyes. Every trait comes directly from the Minnesota DNR whitefish and cisco identification guide and FishBase.",
+  "names": {
+    "cisco": "cisco / lake herring / tullibee (Coregonus artedi)",
+    "whitefish": "lake whitefish (Coregonus clupeaformis)",
+    "mooneye": "mooneye (Hiodon tergisus)"
+  },
+  "note": "This key compares published field traits and is not a legal identification. Confirm state or provincial sport-fishing and sport gill-netting limits before keeping cisco or whitefish.",
+  "traits": [
+    {
+      "id": "adipose_fin",
+      "question": "Is there a small fleshy adipose fin between the dorsal fin and the tail?",
+      "options": [
+        {
+          "label": "Yes, an adipose fin is present (trout and salmon family)",
+          "points": { "cisco": 3, "whitefish": 3, "mooneye": 0 }
+        },
+        {
+          "label": "No adipose fin; silver body with noticeably large eyes",
+          "points": { "cisco": 0, "whitefish": 0, "mooneye": 5 }
+        }
+      ],
+      "sourceLabel": "Minnesota DNR: Cisco, Lake Whitefish, and Mooneye",
+      "sourceUrl": "https://www.dnr.state.mn.us/areas/fisheries/baudette/whitefish.html"
+    },
+    {
+      "id": "jaw_snout",
+      "question": "Compare the tip of the snout with the lower jaw when the mouth is closed:",
+      "options": [
+        {
+          "label": "Lower jaw extends up to or beyond the tip of the snout",
+          "points": { "cisco": 5, "whitefish": 0, "mooneye": 1 }
+        },
+        {
+          "label": "Snout clearly overhangs the lower jaw (subterminal mouth)",
+          "points": { "cisco": 0, "whitefish": 5, "mooneye": 0 }
+        }
+      ],
+      "sourceLabel": "Minnesota DNR: Cisco, Lake Whitefish, and Mooneye",
+      "sourceUrl": "https://www.dnr.state.mn.us/areas/fisheries/baudette/whitefish.html"
+    },
+    {
+      "id": "color_fins",
+      "question": "Check the back colour and fin tips:",
+      "options": [
+        {
+          "label": "Deep blue-green back, silvery sides with pink and purple sheen, and dark ends on dorsal and tail fins",
+          "points": { "cisco": 3, "whitefish": 1, "mooneye": 0 }
+        },
+        {
+          "label": "Heavier, deeper body reaching 10+ lb in large northern lakes, mouth positioned low for bottom feeding",
+          "points": { "cisco": 0, "whitefish": 3, "mooneye": 0 }
+        }
+      ],
+      "sourceLabel": "FishBase: Coregonus artedi",
+      "sourceUrl": "https://www.fishbase.se/summary/235"
+    }
+  ]
+}

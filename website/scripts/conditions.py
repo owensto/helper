@@ -9,8 +9,8 @@ SAFETY = 'Tide and weather data are forecasts. Check official marine forecasts b
 
 
 META = {
-    'tides': ('Tide times for fishing: 3-day tide table by place', 'Free tide times for fishing: high and low water for the next three days from the nearest NOAA station, with spring and neap tide dates.'),
-    'weather': ('Fishing weather forecast: 7-day wind, rain, pressure', 'Free 7-day fishing weather forecast for any place: wind, gusts, rain, pressure and sunrise, hour by hour, before you choose your day.'),
+    'tides': ('Tide Chart for Fishing: Free 3-Day NOAA Tide Table', 'Free 3-day fishing tide chart from the nearest NOAA CO-OPS station: high and low times, MLLW heights, and spring and neap tide dates.'),
+    'weather': ('Fishing Weather Forecast: 7-Day Wind, Pressure & Rain', 'Free 7-day fishing weather forecast for any water: hourly wind speed, gusts, rain, barometric pressure, and sunrise and sunset times.'),
 }
 _SPRING = 'https://oceanservice.noaa.gov/facts/springtide.html'
 _DATUM = 'https://tidesandcurrents.noaa.gov/datum_options.html'
@@ -57,6 +57,17 @@ def install(pages, root, add, trips, data):
 <p data-conditions-status role="status">Enter your destination to see its forecast.</p><div data-conditions-output><div class="forecast-welcome"><span class="eyebrow">CHECK BEFORE YOU GO</span><h2>Check the forecast<br>for your water.</h2><p>Search for your destination, or try one of the places below.</p><div class="conditions-controls"><button type="button" data-example="keys">Key West ↗</button><button type="button" data-example="bozeman">Bozeman ↗</button></div></div></div>
 <p class="conditions-safety">{SAFETY}</p><p class="conditions-source">Data: <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0), <a href="https://www.geonames.org/">GeoNames</a> and <a href="https://tidesandcurrents.noaa.gov/">NOAA CO-OPS</a>.</p>
 <noscript><p>These tools need JavaScript to fetch current forecasts.</p></noscript>{EXTRA[tool]}</section>'''
+        webapp_ld = {
+            '@context': 'https://schema.org',
+            '@type': 'WebApplication',
+            'name': 'Castward Fishing Weather Forecast' if tool == 'weather' else 'Castward Tide Chart for Fishing',
+            'url': 'https://castward.app/tools/' + tool + '/',
+            'applicationCategory': 'UtilitiesApplication',
+            'operatingSystem': 'Any',
+            'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},
+            'description': META[tool][1],
+        }
+        body += '<script type="application/ld+json">' + json.dumps(webapp_ld).replace('</', '<\\/') + '</script>'
         add('/tools/'+tool+'/', *META[tool], body, 'tool')
         pages['/tools/'+tool+'/']['atlasAssets'] = '<script src="'+asset(root, 'conditions.js')+'" defer></script>'
         if tool == 'tides':
@@ -64,7 +75,7 @@ def install(pages, root, add, trips, data):
             st = [[tidy(s['name']) + ', ' + s['state'], '/tides/' + slug(STATES[s['state']]) + '/' + slug(tidy(s['name'])) + '/', s['lat'], s['lon']] for s in json.loads((root/'src/tide-stations.json').read_text())['stations']]
             pages['/tools/tides/']['body'] += '<script type="application/json" data-tool-stations>' + json.dumps(st, separators=(',', ':')).replace('</', '<\\/') + '</script>'
             pages['/tools/tides/']['atlasAssets'] += '<script src="'+asset(root, 'tide-tool-link.js')+'" defer></script>'
-        pages['/tools/'+tool+'/']['modified'] = '2026-11-30'
+        pages['/tools/'+tool+'/']['modified'] = '2026-12-09'
 
     from tide_stations import STATES, slug, tidy
     TIDE_ST = [[tidy(s['name']) + ', ' + s['state'], '/tides/' + slug(STATES[s['state']]) + '/' + slug(tidy(s['name'])) + '/', s['lat'], s['lon']] for s in json.loads((root/'src/tide-stations.json').read_text())['stations']]

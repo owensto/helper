@@ -1,0 +1,70 @@
+{
+  "page": "/species/bluefish/",
+  "afterHeading": "How do you identify a bluefish",
+  "title": "Bluefish, striped bass, or weakfish? Field ID key",
+  "intro": "Choose what you see on the teeth, flank pattern, and dorsal fins. Every trait comes from NOAA Fisheries and FishBase species profiles.",
+  "names": {
+    "bluefish": "bluefish (Pomatomus saltatrix)",
+    "striped_bass": "Atlantic striped bass (Morone saxatilis)",
+    "weakfish": "weakfish / gray trout (Cynoscion regalis)"
+  },
+  "note": "This key compares published field traits and is not a legal identification. Confirm state and ASMFC bag and size limits before keeping coastal finfish, and use caution around bluefish teeth.",
+  "traits": [
+    {
+      "id": "teeth",
+      "question": "Look carefully at the jaw and teeth (keep fingers clear):",
+      "options": [
+        {
+          "label": "Prominent jaw lined with sharp, compressed triangular teeth",
+          "points": { "bluefish": 5, "striped_bass": 0, "weakfish": 0 }
+        },
+        {
+          "label": "Pair of large canine-like teeth at the tip of the upper jaw",
+          "points": { "bluefish": 0, "striped_bass": 0, "weakfish": 5 }
+        },
+        {
+          "label": "No large cutting teeth or canines; fine tooth bands inside the mouth",
+          "points": { "bluefish": 0, "striped_bass": 5, "weakfish": 0 }
+        }
+      ],
+      "sourceLabel": "NOAA Fisheries: Bluefish & FishBase",
+      "sourceUrl": "https://www.fisheries.noaa.gov/species/bluefish"
+    },
+    {
+      "id": "flank_pattern",
+      "question": "What markings appear on the sides of the fish?",
+      "options": [
+        {
+          "label": "Unmarked silvery sides and belly under a blue-green back",
+          "points": { "bluefish": 5, "striped_bass": 0, "weakfish": 0 }
+        },
+        {
+          "label": "Seven to eight continuous dark horizontal stripes from gills to tail",
+          "points": { "bluefish": 0, "striped_bass": 5, "weakfish": 0 }
+        },
+        {
+          "label": "Irregular dark spots scattered across the upper silvery flanks onto dorsal and tail fins",
+          "points": { "bluefish": 0, "striped_bass": 0, "weakfish": 5 }
+        }
+      ],
+      "sourceLabel": "NOAA Fisheries: Atlantic striped bass & FishBase",
+      "sourceUrl": "https://www.fisheries.noaa.gov/species/atlantic-striped-bass"
+    },
+    {
+      "id": "dorsal_spines",
+      "question": "Compare the dorsal fin profile:",
+      "options": [
+        {
+          "label": "Short spiny first dorsal fin followed by a longer soft second dorsal fin and forked tail",
+          "points": { "bluefish": 4, "striped_bass": 1, "weakfish": 0 }
+        },
+        {
+          "label": "Long second dorsal fin (25 to 28 soft rays) with 9 to 11 dorsal spines",
+          "points": { "bluefish": 0, "striped_bass": 0, "weakfish": 4 }
+        }
+      ],
+      "sourceLabel": "FishBase: Cynoscion regalis",
+      "sourceUrl": "https://www.fishbase.se/summary/405"
+    }
+  ]
+}

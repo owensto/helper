@@ -1,0 +1,82 @@
+{
+  "page": "/species/barramundi/",
+  "afterHeading": "Where do barramundi live at each life stage",
+  "title": "Barramundi or Nile perch? Field ID key",
+  "intro": "Choose what you see on the habitat, dorsal fin counts, preopercle spine, and jaw profile. Every trait comes from FishBase, Northern Territory Government, and NSW Fisheries profiles.",
+  "names": {
+    "barramundi": "barramundi (Lates calcarifer)",
+    "nile_perch": "Nile perch (Lates niloticus)",
+    "snook": "common snook (Centropomus undecimalis)"
+  },
+  "note": "This key compares published field traits and is not a legal identification. In Queensland and the Northern Territory, check current tidal size limits, possession limits, and closed seasons before keeping barramundi.",
+  "traits": [
+    {
+      "id": "water_region",
+      "question": "Where was the fish caught and what water does it inhabit?",
+      "options": [
+        {
+          "label": "Indo-West Pacific coastal waters, estuaries, rivers, or billabongs (Australia / Asia)",
+          "points": { "barramundi": 4, "nile_perch": 0, "snook": 0 }
+        },
+        {
+          "label": "Strictly freshwater African rivers or lakes (Nilo-Sudanian / Lake Victoria basin)",
+          "points": { "barramundi": 0, "nile_perch": 4, "snook": 0 }
+        },
+        {
+          "label": "Western Atlantic, Gulf of Mexico, or Caribbean coastal waters and estuaries",
+          "points": { "barramundi": 0, "nile_perch": 0, "snook": 4 }
+        }
+      ],
+      "sourceLabel": "FishBase: Lates calcarifer & Lates niloticus",
+      "sourceUrl": "https://www.fishbase.se/summary/346"
+    },
+    {
+      "id": "lateral_line",
+      "question": "Does a bold, dark black lateral line stripe run straight across the flank onto the tail?",
+      "options": [
+        {
+          "label": "No dark black stripe along the flank; silvery sides with greenish-grey or bronze back",
+          "points": { "barramundi": 3, "nile_perch": 3, "snook": 0 }
+        },
+        {
+          "label": "Yes, a pronounced black lateral line runs from gill cover to tail fork",
+          "points": { "barramundi": 0, "nile_perch": 0, "snook": 4 }
+        }
+      ],
+      "sourceLabel": "NSW Fisheries: Barramundi biology",
+      "sourceUrl": "https://www.dpird.nsw.gov.au/dpi/fishing/aquaculture/resources/publications/species2/freshwater/barramundi"
+    },
+    {
+      "id": "caudal_fin",
+      "question": "What shape is the caudal (tail) fin?",
+      "options": [
+        {
+          "label": "Rounded tail fin (paddle-shaped)",
+          "points": { "barramundi": 3, "nile_perch": 3, "snook": 0 }
+        },
+        {
+          "label": "Deeply forked tail fin",
+          "points": { "barramundi": 0, "nile_perch": 0, "snook": 4 }
+        }
+      ],
+      "sourceLabel": "FishBase: Lates calcarifer",
+      "sourceUrl": "https://www.fishbase.se/summary/346"
+    },
+    {
+      "id": "jaw_preopercle",
+      "question": "Check the upper jaw and cheek bone (preopercle):",
+      "options": [
+        {
+          "label": "Large, slightly oblique mouth with upper jaw extending behind the eye and serrated lower preopercle with strong spine",
+          "points": { "barramundi": 4, "nile_perch": 1, "snook": 0 }
+        },
+        {
+          "label": "Large protrusible mouth with slightly prominent lower jaw; 54 to 74 ctenoid scales along lateral line",
+          "points": { "barramundi": 1, "nile_perch": 4, "snook": 0 }
+        }
+      ],
+      "sourceLabel": "FishBase: Lates niloticus",
+      "sourceUrl": "https://www.fishbase.se/summary/347"
+    }
+  ]
+}
