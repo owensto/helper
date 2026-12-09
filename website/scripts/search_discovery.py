@@ -497,6 +497,29 @@ MAX_1209_DAILY = {
     ],
 }
 ANSWER_PAGES += [path for paths in MAX_1209_DAILY.values() for path in paths]
+MAX_1209_C2 = {
+    'Tools and calendars': [
+        '/tools/fish-weight-calculator/',
+        '/tools/fishing-knots/',
+    ],
+    'Fish and local names': [
+        '/species/mahi-mahi/',
+        '/species/giant-trevally/',
+        '/species/pacific-bluefin-tuna/',
+        '/species/atlantic-white-marlin/',
+    ],
+    'Waters and trip guides': [
+        '/north-america/united-states/florida/st-johns-river-freshwater-reach-river-smallmouth-and-bass/',
+        '/north-america/united-states/texas/guadalupe-river-below-canyon-lake-river-trout-and-grayling/',
+        '/north-america/united-states/montana/bighorn-river-river-trout-and-grayling/',
+        '/north-america/united-states/maryland/deep-creek-lake-walleye-and-reservoir-fishing/',
+        '/north-america/united-states/minnesota/lake-superior-duluth-great-lakes-open-water-fishing/',
+        '/north-america/united-states/massachusetts/cape-cod-monomoy-inshore-estuary-fishing/',
+        '/north-america/united-states/colorado/rocky-mountain-national-park-verified-alpine-lakes-alpine-lake-fishing/',
+        '/north-america/united-states/new-york/catskills-beaver-kill-river-trout-and-grayling/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1209_C2.values() for path in paths]
 
 
 
@@ -570,6 +593,9 @@ def feeds(dist, pages, root, origin):
     for topic, paths in MAX_1209_C1.items():
         topics[topic] += paths
     for topic, paths in MAX_1209_DAILY.items():
+        topics[topic] += paths
+    for topic, paths in MAX_1209_C2.items():
+        topics.setdefault(topic, [])
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
     topics['Tide charts'] = ['/tides/'] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)
@@ -731,6 +757,8 @@ def recovery_links(pages):
     ]
     home_trips = [
         ('/tools/fishing-calendar/', 'Fishing calendar 2026–2027', 'NASA new and full moon dates with NOAA spring and neap tides'),
+        ('/tools/fish-weight-calculator/', 'Fish weight calculator', 'length-and-girth weight formulas from Wisconsin DNR, South Carolina DNR and TPWD'),
+        ('/tools/fishing-knots/', 'Essential fishing knots', 'interactive knot selector and step-by-step Utah DWR, NJDEP, Iowa DNR and USFWS guides'),
         ('/trip-types/buoy-10-salmon/', 'Buoy 10 salmon fishing', 'season plan by date, size limits and endorsements'),
         ('/trips/eglinton-river/', 'Eglinton River, New Zealand', 'Nov–May trout season, 2-fish limit and bank/wading rules'),
         ('/north-america/united-states/south-dakota/waubay-lake-ice-fishing/', 'Waubay Lake ice fishing', 'South Dakota species limits, 4-line rule and refuge checks'),

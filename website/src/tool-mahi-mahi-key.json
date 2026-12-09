@@ -1,0 +1,62 @@
+{
+  "page": "/species/mahi-mahi/",
+  "afterHeading": "How can you tell a male mahi-mahi from a female",
+  "title": "Mahi-mahi (bull vs cow) or pompano dolphin? Field ID key",
+  "intro": "Choose what you see on the head shape, dorsal-fin ray count and tongue tooth patch. Every trait comes from NOAA Fisheries and Florida FWC species profiles.",
+  "names": {
+    "bull": "male (bull) mahi-mahi (Coryphaena hippurus)",
+    "cow": "female (cow) mahi-mahi (Coryphaena hippurus)",
+    "pompano": "pompano dolphin (Coryphaena equiselis)"
+  },
+  "note": "This key compares published field traits and is not a legal identification. In Florida Atlantic waters, check the current FWC 20-inch fork-length minimum and daily bag limit before keeping any dolphinfish.",
+  "traits": [
+    {
+      "id": "forehead",
+      "question": "What shape is the forehead above the eye on an adult fish?",
+      "options": [
+        {
+          "label": "Square, steep forehead rising abruptly above the mouth",
+          "points": { "bull": 4, "cow": 0, "pompano": 1 }
+        },
+        {
+          "label": "Rounded, smoothly sloping head profile",
+          "points": { "bull": 0, "cow": 4, "pompano": 2 }
+        }
+      ],
+      "sourceLabel": "NOAA Fisheries: Atlantic mahi-mahi",
+      "sourceUrl": "https://www.fisheries.noaa.gov/species/atlantic-mahi-mahi"
+    },
+    {
+      "id": "dorsal_rays",
+      "question": "How many rays run along the single long dorsal fin?",
+      "options": [
+        {
+          "label": "55 to 66 dorsal fin rays",
+          "points": { "bull": 3, "cow": 3, "pompano": 0 }
+        },
+        {
+          "label": "Fewer than 55 dorsal fin rays",
+          "points": { "bull": 0, "cow": 0, "pompano": 4 }
+        }
+      ],
+      "sourceLabel": "NOAA Fisheries: Atlantic mahi-mahi",
+      "sourceUrl": "https://www.fisheries.noaa.gov/species/atlantic-mahi-mahi"
+    },
+    {
+      "id": "tongue_patch",
+      "question": "Look inside the mouth at the tooth patch on the tongue:",
+      "options": [
+        {
+          "label": "Very wide, square tooth patch on the tongue",
+          "points": { "bull": 3, "cow": 3, "pompano": 0 }
+        },
+        {
+          "label": "Smaller or narrower tooth patch (not wide and square)",
+          "points": { "bull": 0, "cow": 0, "pompano": 4 }
+        }
+      ],
+      "sourceLabel": "NOAA Fisheries: Atlantic mahi-mahi",
+      "sourceUrl": "https://www.fisheries.noaa.gov/species/atlantic-mahi-mahi"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "page": "/species/atlantic-white-marlin/",
+  "afterHeading": "How do U.S. NOAA HMS white marlin limits compare",
+  "title": "Atlantic white marlin, blue marlin or sailfish? Field ID key",
+  "intro": "Choose what you see on the dorsal fin height, fin tip shape and body pattern. Every trait comes from NOAA Fisheries HMS and FishBase profiles.",
+  "names": {
+    "white": "Atlantic white marlin (Kajikia albida)",
+    "blue": "Atlantic blue marlin (Makaira nigricans)",
+    "sailfish": "Atlantic sailfish (Istiophorus platypterus)"
+  },
+  "note": "This key compares published field traits and is not a legal identification. U.S. NOAA HMS lower-jaw fork-length minimums differ sharply: 66 inches for white marlin, 99 inches for blue marlin and 63 inches for sailfish, with 24-hour landing reporting required.",
+  "traits": [
+    {
+      "id": "fin_tips",
+      "question": "What shape are the tips of the first dorsal, pectoral and anal fins?",
+      "options": [
+        {
+          "label": "Broadly rounded tips on the dorsal, pectoral and anal fins",
+          "points": {
+            "white": 4,
+            "blue": 0,
+            "sailfish": 0
+          }
+        },
+        {
+          "label": "Pointed tips on the dorsal and pectoral fins",
+          "points": {
+            "white": 0,
+            "blue": 4,
+            "sailfish": 1
+          }
+        }
+      ],
+      "sourceLabel": "FishBase: Kajikia albida",
+      "sourceUrl": "https://www.fishbase.se/summary/219"
+    },
+    {
+      "id": "dorsal_profile",
+      "question": "Look at the height and markings of the first dorsal fin:",
+      "options": [
+        {
+          "label": "Very tall sail-like first dorsal fin (taller than body depth) covered in dark spots",
+          "points": {
+            "white": 0,
+            "blue": 0,
+            "sailfish": 4
+          }
+        },
+        {
+          "label": "Rounded front dorsal lobe with dark spots, tapering sharply back",
+          "points": {
+            "white": 4,
+            "blue": 0,
+            "sailfish": 0
+          }
+        },
+        {
+          "label": "Pointed front dorsal lobe, dark blue back, no heavy sail-like spotting",
+          "points": {
+            "white": 0,
+            "blue": 4,
+            "sailfish": 0
+          }
+        }
+      ],
+      "sourceLabel": "NOAA Fisheries: Atlantic HMS Minimum Sizes",
+      "sourceUrl": "https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/atlantic-highly-migratory-species-minimum-sizes-and-bag-limits"
+    }
+  ]
+}

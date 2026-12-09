@@ -1,0 +1,101 @@
+{
+  "page": "/species/giant-trevally/",
+  "afterHeading": "How do you tell a giant trevally from a bluefin trevally",
+  "title": "Giant trevally (GT) or bluefin trevally? Field ID key",
+  "intro": "Choose what you see on the breast scales, body spots, fins and dorsal ray count. Every trait comes from FishBase and Australian Museum profiles.",
+  "names": {
+    "gt": "giant trevally / ulua aukea (Caranx ignobilis)",
+    "bluefin": "bluefin trevally / omilu (Caranx melampygus)"
+  },
+  "note": "This key compares published field traits and is not a legal identification. Hawaii DLNR HAR 13-95 sets a 10-inch minimum (16 inches for sale) and a 20-fish combined non-commercial bag limit for ulua and papio.",
+  "traits": [
+    {
+      "id": "breast",
+      "question": "Check the underside of the breast in front of the pelvic fins:",
+      "options": [
+        {
+          "label": "Breast bare underneath, typically with a small patch of scales in front of the pelvic fins",
+          "points": {
+            "gt": 4,
+            "bluefin": 0
+          }
+        },
+        {
+          "label": "Breast completely covered with scales",
+          "points": {
+            "gt": 0,
+            "bluefin": 4
+          }
+        }
+      ],
+      "sourceLabel": "FishBase: Caranx ignobilis & Caranx melampygus",
+      "sourceUrl": "https://www.fishbase.se/summary/1895"
+    },
+    {
+      "id": "spots",
+      "question": "Are there small blue-black spots on the upper body and head?",
+      "options": [
+        {
+          "label": "No blue-black spots covering the body; never a dark spot on the rear of the gill cover",
+          "points": {
+            "gt": 3,
+            "bluefin": 0
+          }
+        },
+        {
+          "label": "Small blue-black spots on head and upper sides (starting around 16–22 cm fork length)",
+          "points": {
+            "gt": 0,
+            "bluefin": 4
+          }
+        }
+      ],
+      "sourceLabel": "FishBase: Caranx melampygus",
+      "sourceUrl": "https://www.fishbase.se/summary/1906"
+    },
+    {
+      "id": "fins",
+      "question": "What colour are the second dorsal, anal and tail fins?",
+      "options": [
+        {
+          "label": "Grey to black (or yellowish in turbid coastal water)",
+          "points": {
+            "gt": 3,
+            "bluefin": 0
+          }
+        },
+        {
+          "label": "Electric blue fins on brassy-blue body",
+          "points": {
+            "gt": 0,
+            "bluefin": 4
+          }
+        }
+      ],
+      "sourceLabel": "Australian Museum: giant trevally",
+      "sourceUrl": "https://australian.museum/learn/animals/fishes/giant-trevally-caranx-ignobilis-forsskal-1775/"
+    },
+    {
+      "id": "rays",
+      "question": "If counted, how many soft rays are in the second dorsal fin?",
+      "options": [
+        {
+          "label": "18 to 21 soft dorsal rays (20–24 gill rakers)",
+          "points": {
+            "gt": 3,
+            "bluefin": 0
+          }
+        },
+        {
+          "label": "21 to 24 soft dorsal rays (25–29 gill rakers)",
+          "points": {
+            "gt": 0,
+            "bluefin": 3
+          }
+        }
+      ],
+      "sourceLabel": "FishBase: Caranx ignobilis",
+      "sourceUrl": "https://www.fishbase.se/summary/1895"
+    }
+  ]
+}

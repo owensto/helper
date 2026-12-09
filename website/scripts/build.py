@@ -235,6 +235,10 @@ from conditions import install as install_conditions
 install_conditions(pages, ROOT, add, TRIPS, DATA)
 from fishing_calendar import install as install_fishing_calendar
 install_fishing_calendar(pages, ROOT, add)
+from fish_weight_calculator import install as install_fish_weight_calculator
+install_fish_weight_calculator(pages, ROOT, add)
+from fishing_knots import install as install_fishing_knots
+install_fishing_knots(pages, ROOT, add)
 from index_policy import install as install_index_policy, write_sitemaps
 install_index_policy(pages, TRIPS, CONFIG['siteUrl'], DIST)
 from preview_cards import install as install_preview_cards

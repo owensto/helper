@@ -1,0 +1,94 @@
+{
+  "page": "/species/pacific-bluefin-tuna/",
+  "afterHeading": "How do you tell a Pacific bluefin from albacore",
+  "title": "Pacific bluefin, albacore, bigeye or yellowfin tuna? Field ID key",
+  "intro": "Choose what you see on pectoral fin length, tail margin, finlets and eyes. Every trait comes from NOAA Fisheries and FishBase species profiles.",
+  "names": {
+    "bluefin": "Pacific bluefin tuna (Thunnus orientalis)",
+    "albacore": "albacore tuna (Thunnus alalunga)",
+    "bigeye": "bigeye tuna (Thunnus obesus)",
+    "yellowfin": "yellowfin tuna (Thunnus albacares)"
+  },
+  "note": "This key compares published field traits and is not a legal identification. California 14 CCR 28.38(b) sets a 2-fish daily bag limit on bluefin tuna (in addition to the 20-finfish limit) versus 10 yellowfin or bigeye.",
+  "traits": [
+    {
+      "id": "pectoral",
+      "question": "How long is the pectoral fin compared with the second dorsal fin?",
+      "options": [
+        {
+          "label": "Short: tip does not reach the front of the second dorsal fin",
+          "points": {
+            "bluefin": 4,
+            "albacore": 0,
+            "bigeye": 0,
+            "yellowfin": 0
+          }
+        },
+        {
+          "label": "Exceptionally long: at least half the length of the body",
+          "points": {
+            "bluefin": 0,
+            "albacore": 4,
+            "bigeye": 1,
+            "yellowfin": 0
+          }
+        },
+        {
+          "label": "Moderately long to long (reaches near or past second dorsal origin)",
+          "points": {
+            "bluefin": 0,
+            "albacore": 1,
+            "bigeye": 3,
+            "yellowfin": 3
+          }
+        }
+      ],
+      "sourceLabel": "NOAA Fisheries: Pacific bluefin & albacore profiles",
+      "sourceUrl": "https://www.fisheries.noaa.gov/species/pacific-bluefin-tuna"
+    },
+    {
+      "id": "tail_and_finlets",
+      "question": "Check the trailing edge of the tail fin and the colour of the finlets:",
+      "options": [
+        {
+          "label": "Distinct white trailing edge along the rear of the tail fin",
+          "points": {
+            "bluefin": 0,
+            "albacore": 4,
+            "bigeye": 0,
+            "yellowfin": 0
+          }
+        },
+        {
+          "label": "Bright yellow finlets with distinct black edges; noticeably large eye",
+          "points": {
+            "bluefin": 0,
+            "albacore": 0,
+            "bigeye": 4,
+            "yellowfin": 1
+          }
+        },
+        {
+          "label": "Long bright-yellow second dorsal and anal fins with a yellow side stripe",
+          "points": {
+            "bluefin": 0,
+            "albacore": 0,
+            "bigeye": 0,
+            "yellowfin": 4
+          }
+        },
+        {
+          "label": "Black or dark-blue back, relatively small eyes, silver-grey belly spots or bands",
+          "points": {
+            "bluefin": 4,
+            "albacore": 0,
+            "bigeye": 0,
+            "yellowfin": 0
+          }
+        }
+      ],
+      "sourceLabel": "NOAA Fisheries: Pacific tuna profiles",
+      "sourceUrl": "https://www.fisheries.noaa.gov/species/pacific-yellowfin-tuna"
+    }
+  ]
+}

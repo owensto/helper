@@ -7118,6 +7118,28 @@
           "seasonStatus": "unverified",
           "methods": [],
           "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "rainbow-trout",
+          "commonName": "Rainbow trout",
+          "sourceUrls": [
+            "https://fwp.mt.gov/binaries/content/assets/fwp/fish/regulations/2026-fishing-regulations-final-for-web.pdf"
+          ],
+          "scopeNotes": [
+            "Official agency documentation for rainbow trout in Bighorn River."
+          ],
+          "status": "reviewed-source"
+        },
+        {
+          "speciesId": "sea-trout",
+          "commonName": "Brown trout",
+          "sourceUrls": [
+            "https://fwp.mt.gov/binaries/content/assets/fwp/fish/regulations/2026-fishing-regulations-final-for-web.pdf"
+          ],
+          "scopeNotes": [
+            "Official agency documentation for brown trout in Bighorn River."
+          ],
+          "status": "reviewed-source"
         }
       ],
       "seasons": [],
@@ -7125,7 +7147,9 @@
       "methods": [],
       "methodStatus": "unverified",
       "sourceUrls": [
-        "https://fwp.mt.gov/binaries/content/assets/fwp/conservation/fisheries-management/statewide-fisheries-management-plan-2023-2026/2.35_bighorn-river-drainage.pdf"
+        "https://fwp.mt.gov/binaries/content/assets/fwp/conservation/fisheries-management/statewide-fisheries-management-plan-2023-2026/2.35_bighorn-river-drainage.pdf",
+        "https://fwp.mt.gov/binaries/content/assets/fwp/fish/regulations/2026-fishing-regulations-final-for-web.pdf",
+        "https://fwp.mt.gov/fish/regulations"
       ],
       "researchSourceUrls": [
         "https://fwp.mt.gov/binaries/content/assets/fwp/fish/regulations/2026-fishing-regulations-final-for-web.pdf",
@@ -7145,7 +7169,8 @@
         "https://fwp.mt.gov/aboutfwp/regions/region2",
         "https://fwp.mt.gov/news/restrictions-and-closures?r830_r1_r2%3Apage=11&r830_r1_r2%3ApageSize=10&r831_r1_r2%3Apage=3&r831_r1_r2%3ApageSize=10&r832_r1_r2%3Apage=8&r832_r1_r2%3ApageSize=10",
         "https://fwp.mt.gov/activities/boating/lower-yellowstone-river",
-        "https://fwp.mt.gov/hunt/access/blockmanagement/region-5"
+        "https://fwp.mt.gov/hunt/access/blockmanagement/region-5",
+        "https://fwp.mt.gov/fish/regulations"
       ],
       "unverifiedCandidates": null,
       "reviewed": "2026-11-10"
@@ -8066,27 +8091,60 @@
       "status": "source-linked",
       "targets": [
         {
-          "speciesId": "trout",
-          "commonName": "Trout",
+          "speciesId": "cutthroat-trout",
+          "commonName": "Cutthroat trout",
           "sourceUrls": [
             "https://www.nps.gov/romo/planyourvisit/fishing.htm"
           ],
           "scopeNotes": [
-            "Retained from the source-linked destination record. Exact target and access need confirmation for the chosen trip."
+            "Official agency documentation for cutthroat trout in Rocky Mountain National Park, Colorado."
           ],
-          "status": "existing-source-linked",
-          "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          "status": "reviewed-source"
+        },
+        {
+          "speciesId": "brook-trout",
+          "commonName": "Brook trout",
+          "sourceUrls": [
+            "https://www.nps.gov/romo/planyourvisit/fishing.htm"
+          ],
+          "scopeNotes": [
+            "Official agency documentation for brook trout in Rocky Mountain National Park, Colorado."
+          ],
+          "status": "reviewed-source"
+        },
+        {
+          "speciesId": "rainbow-trout",
+          "commonName": "Rainbow trout",
+          "sourceUrls": [
+            "https://www.nps.gov/romo/planyourvisit/fishing.htm"
+          ],
+          "scopeNotes": [
+            "Official agency documentation for rainbow trout in Rocky Mountain National Park, Colorado."
+          ],
+          "status": "reviewed-source"
+        },
+        {
+          "speciesId": "sea-trout",
+          "commonName": "Brown trout",
+          "sourceUrls": [
+            "https://www.nps.gov/romo/planyourvisit/fishing.htm"
+          ],
+          "scopeNotes": [
+            "Official agency documentation for brown trout in Rocky Mountain National Park, Colorado."
+          ],
+          "status": "reviewed-source"
         }
       ],
-      "seasons": [],
-      "seasonStatus": "unverified",
+      "seasons": [
+        "Open year-round in designated park waters, with high-elevation alpine lakes generally ice-free from late June through September; check NPS RMNP closures before hiking."
+      ],
+      "seasonStatus": "source-linked",
       "methods": [],
       "methodStatus": "unverified",
       "sourceUrls": [
-        "https://www.nps.gov/romo/planyourvisit/fishing.htm"
+        "https://www.nps.gov/romo/planyourvisit/fishing.htm",
+        "https://www.nps.gov/thingstodo/fishing-in-rmnp.htm",
+        "https://cpw.state.co.us/activities/fishing/fishing-licenses-and-dates"
       ],
       "researchSourceUrls": [
         "https://cpw.state.co.us/sites/default/files/dam/kvq8isgmpm/chw-1-as-approved-nov-2025.pdf",
@@ -8106,7 +8164,9 @@
         "https://cpw.state.co.us/committees/colorado-parks-and-wildlife-commission?page=15",
         "https://cpw.state.co.us/otteryear",
         "https://cpw.state.co.us/committees/colorado-parks-and-wildlife-commission?page=9",
-        "https://www.nps.gov/romo/planyourvisit/fishing.htm"
+        "https://www.nps.gov/romo/planyourvisit/fishing.htm",
+        "https://www.nps.gov/thingstodo/fishing-in-rmnp.htm",
+        "https://cpw.state.co.us/activities/fishing/fishing-licenses-and-dates"
       ],
       "unverifiedCandidates": null,
       "reviewed": "2026-11-10"
@@ -11550,7 +11610,9 @@
         "https://www.dnr.state.mn.us/fishing/trout/north-shore.html",
         "https://www.dnr.state.mn.us/sites/default/files/assets/mcv/2026/jan-feb/yn/yn_lake_superior_story.pdf",
         "https://www.dnr.state.mn.us/gofishing/lake-superior-trolling-trout.html",
-        "https://files.dnr.state.mn.us/areas/fisheries/lakesuperior/summercreel2025.pdf"
+        "https://files.dnr.state.mn.us/areas/fisheries/lakesuperior/summercreel2025.pdf",
+        "https://files.dnr.state.mn.us/rlp/regulations/fishing/fishing_regs.pdf",
+        "https://www.dnr.state.mn.us/fishing/seasons.html"
       ],
       "researchSourceUrls": [
         "https://www.dnr.state.mn.us/sites/default/files/assets/mcv/2026/jan-feb/yn/yn_lake_superior_story.pdf",
@@ -11570,7 +11632,9 @@
         "https://www.dnr.state.mn.us/minnaqua/speciesprofile/bluegill.html",
         "https://files.dnr.state.mn.us/areas/fisheries/lakesuperior/2021-su-creel.pdf",
         "https://www.dnr.state.mn.us/input/rules/fisheries/lake-superior-rules.html",
-        "https://www.dnr.state.mn.us/fishing/catch-and-release.html"
+        "https://www.dnr.state.mn.us/fishing/catch-and-release.html",
+        "https://files.dnr.state.mn.us/rlp/regulations/fishing/fishing_regs.pdf",
+        "https://www.dnr.state.mn.us/fishing/seasons.html"
       ],
       "unverifiedCandidates": null,
       "reviewed": "2026-11-10"
@@ -15262,7 +15326,8 @@
         "https://mdc.mo.gov/fishing/fishing-prospects/areas/lake-ozarks",
         "https://mdc.mo.gov/sites/default/files/2022-04/300_2022_EastOsageRiver.pdf",
         "https://mdc.mo.gov/sites/default/files/2026-02/Fishing%20Summ%202026_508.pdf",
-        "https://mdc.mo.gov/permits/fishing-permits"
+        "https://mdc.mo.gov/permits/fishing-permits",
+        "https://dnr.mo.gov/print/document-search/pub3083"
       ],
       "researchSourceUrls": [
         "https://mdc.mo.gov/fishing/fishing-prospects/areas/lake-ozarks",
@@ -15281,7 +15346,8 @@
         "https://mdc.mo.gov/fishing/species/paddlefish/paddlefish-advisories",
         "https://mdc.mo.gov/newsroom/discover-nature-summer-mdc-fishing-spots-central-missouri",
         "https://mdc.mo.gov/fishing/seasons",
-        "https://mdc.mo.gov/sites/default/files/2025-03/4%29%20MOCON_Apr25_v1-508.pdf"
+        "https://mdc.mo.gov/sites/default/files/2025-03/4%29%20MOCON_Apr25_v1-508.pdf",
+        "https://dnr.mo.gov/print/document-search/pub3083"
       ],
       "unverifiedCandidates": null,
       "reviewed": "2026-11-10"
@@ -16631,7 +16697,11 @@
       "methods": [],
       "methodStatus": "unverified",
       "sourceUrls": [
-        "https://www.fws.gov/locations/monomoy-national-wildlife-refuge/fishing"
+        "https://www.fws.gov/locations/monomoy-national-wildlife-refuge/fishing",
+        "https://asmfc.org/species/atlantic-striped-bass/",
+        "https://asmfc.org/species/bluefish/",
+        "https://www.fisheries.noaa.gov/species/atlantic-striped-bass",
+        "https://tidesandcurrents.noaa.gov/"
       ],
       "researchSourceUrls": [
         "https://www.mass.gov/info-details/saltwater-fishing-public-access-projects",
@@ -16659,7 +16729,11 @@
         "https://www.mass.gov/doc/322-cmr-6-regulation-of-catches/download",
         "https://www.mass.gov/info-details/current-commercial-fishing-quotas-and-landings",
         "https://www.mass.gov/doc/cape-cod-dredging-recommendations/download",
-        "https://www.mass.gov/doc/5725-new-shark-fishing-rules-for-2025/download"
+        "https://www.mass.gov/doc/5725-new-shark-fishing-rules-for-2025/download",
+        "https://asmfc.org/species/atlantic-striped-bass/",
+        "https://asmfc.org/species/bluefish/",
+        "https://www.fisheries.noaa.gov/species/atlantic-striped-bass",
+        "https://tidesandcurrents.noaa.gov/"
       ],
       "unverifiedCandidates": "Striped bass",
       "reviewed": "2026-11-23"
@@ -17522,13 +17596,53 @@
       "country": "United States",
       "state": "New York",
       "region": "North America",
-      "status": "unverified",
-      "targets": [],
-      "seasons": [],
-      "seasonStatus": "unverified",
+      "status": "source-linked",
+      "targets": [
+        {
+          "speciesId": "sea-trout",
+          "commonName": "Brown trout",
+          "sourceUrls": [
+            "https://extapps.dec.ny.gov/docs/fish_marine_pdf/tsmpreachcat.pdf"
+          ],
+          "scopeNotes": [
+            "Official agency documentation for brown trout in Catskills / Beaver Kill."
+          ],
+          "status": "reviewed-source"
+        },
+        {
+          "speciesId": "brook-trout",
+          "commonName": "Brook trout",
+          "sourceUrls": [
+            "https://extapps.dec.ny.gov/docs/fish_marine_pdf/tsmpreachcat.pdf"
+          ],
+          "scopeNotes": [
+            "Official agency documentation for brook trout in Catskills / Beaver Kill."
+          ],
+          "status": "reviewed-source"
+        },
+        {
+          "speciesId": "rainbow-trout",
+          "commonName": "Rainbow trout",
+          "sourceUrls": [
+            "https://extapps.dec.ny.gov/docs/fish_marine_pdf/tsmpreachcat.pdf"
+          ],
+          "scopeNotes": [
+            "Official agency documentation for rainbow trout in Catskills / Beaver Kill."
+          ],
+          "status": "reviewed-source"
+        }
+      ],
+      "seasons": [
+        "Open year-round on designated NYSDEC Stocked-Extended reaches: harvest permitted Apr 1–Oct 15, catch-and-release artificial lures only Oct 16–Mar 31."
+      ],
+      "seasonStatus": "source-linked",
       "methods": [],
       "methodStatus": "unverified",
-      "sourceUrls": [],
+      "sourceUrls": [
+        "https://extapps.dec.ny.gov/docs/fish_marine_pdf/tsmpreachcat.pdf",
+        "https://dec.ny.gov/things-to-do/freshwater-fishing",
+        "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/fishing-license"
+      ],
       "researchSourceUrls": [
         "https://dec.ny.gov/nature/forests-trees/forest-preserve/welcome-to-the-catskills",
         "https://extapps.dec.ny.gov/docs/lands_forests_pdf/catskillmapguide2018.pdf",
@@ -17555,7 +17669,10 @@
         "https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations",
         "https://dec.ny.gov/sites/default/files/nycfishnmap.pdf",
         "https://dec.ny.gov/media/26796",
-        "https://extapps.dec.ny.gov/docs/fish_marine_pdf/senyrivr.pdf"
+        "https://extapps.dec.ny.gov/docs/fish_marine_pdf/senyrivr.pdf",
+        "https://extapps.dec.ny.gov/docs/fish_marine_pdf/tsmpreachcat.pdf",
+        "https://dec.ny.gov/things-to-do/freshwater-fishing",
+        "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/fishing-license"
       ],
       "unverifiedCandidates": "Brown trout",
       "reviewed": "2026-11-10"
@@ -19188,7 +19305,10 @@
       "sourceUrls": [
         "https://dnr.maryland.gov/fisheries/Pages/hotspots/deepcreek.aspx",
         "https://dnr.maryland.gov/publiclands/pages/western/deepcreeknrma.aspx",
-        "https://dnr.maryland.gov/publiclands/pages/western/deepcreeknrma/report.aspx"
+        "https://dnr.maryland.gov/publiclands/pages/western/deepcreeknrma/report.aspx",
+        "https://dnr.maryland.gov/fisheries/pages/hotspots/deepcreek.aspx",
+        "https://dnr.maryland.gov/fisheries/pages/regulations/index.aspx",
+        "https://dnr.maryland.gov/Pages/service_fishing_license.aspx"
       ],
       "researchSourceUrls": [
         "https://dnr.maryland.gov/fisheries/Pages/hotspots/deepcreek.aspx",
@@ -19208,7 +19328,10 @@
         "https://dnr.maryland.gov/fisheries/documents/2019_deepcreeklake_rpt.pdf",
         "https://dnr.maryland.gov/forests/Documents/greenridge/MarylandsFisheryResources_REPORT_2013.pdf",
         "https://dnr.maryland.gov/fisheries/Documents/DCL.SummaryReport.2022.pdf",
-        "https://dnr.maryland.gov/publiclands/Pages/western/deepcreek.aspx"
+        "https://dnr.maryland.gov/publiclands/Pages/western/deepcreek.aspx",
+        "https://dnr.maryland.gov/fisheries/pages/hotspots/deepcreek.aspx",
+        "https://dnr.maryland.gov/fisheries/pages/regulations/index.aspx",
+        "https://dnr.maryland.gov/Pages/service_fishing_license.aspx"
       ],
       "unverifiedCandidates": null,
       "reviewed": "2026-11-10"
@@ -23727,7 +23850,9 @@
       "methodStatus": "unverified",
       "sourceUrls": [
         "https://myfwc.com/fishing/freshwater/sites-forecasts/nc/doctors-inlet-st-johns-river-and-black-creek/",
-        "https://myfwc.com/fishing/freshwater/sites-forecasts/ne/lower-st-johns-river-and-lakes/"
+        "https://myfwc.com/fishing/freshwater/sites-forecasts/ne/lower-st-johns-river-and-lakes/",
+        "https://myfwc.com/fishing/freshwater/regulations/general/",
+        "https://myfwc.com/license/recreational/freshwater-fishing/"
       ],
       "researchSourceUrls": [
         "https://app.myfwc.com/hgm/outfitters/Home/Detail?ogid=293",
@@ -23761,7 +23886,9 @@
         "https://myfwc.com/wildlifehabitats/profiles/freshwater/striped-bass/",
         "https://archive.myfwc.com/archive/Research/Freshwater/2024-research-highlights.pdf",
         "https://archive.myfwc.com/archive/Research/Freshwater/manager-report-20-21.pdf",
-        "https://archive.myfwc.com/archive/Research/Freshwater/ffr-managers-report-21-22.pdf"
+        "https://archive.myfwc.com/archive/Research/Freshwater/ffr-managers-report-21-22.pdf",
+        "https://myfwc.com/fishing/freshwater/regulations/general/",
+        "https://myfwc.com/license/recreational/freshwater-fishing/"
       ],
       "unverifiedCandidates": null,
       "reviewed": "2026-11-10"
@@ -26063,6 +26190,17 @@
           "seasonStatus": "unverified",
           "methods": [],
           "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "rainbow-trout",
+          "commonName": "Rainbow trout",
+          "sourceUrls": [
+            "https://tpwd.texas.gov/fishboat/fish/management/stocking/guadalupe.phtml"
+          ],
+          "scopeNotes": [
+            "Official agency documentation for rainbow trout in Guadalupe River / below Canyon Lake."
+          ],
+          "status": "reviewed-source"
         }
       ],
       "seasons": [],
@@ -26071,7 +26209,9 @@
       "methodStatus": "unverified",
       "sourceUrls": [
         "https://tpwd.texas.gov/documents/238/pwd_bk_l2000_1170b.pdf",
-        "https://tpwd.texas.gov/fishboat/boat/paddlingtrails/inland/guadalupe_valley/"
+        "https://tpwd.texas.gov/fishboat/boat/paddlingtrails/inland/guadalupe_valley/",
+        "https://tpwd.texas.gov/fishboat/fish/action/fishregs2.php?water=1244",
+        "https://tpwd.texas.gov/fishboat/fish/management/stocking/guadalupe.phtml"
       ],
       "researchSourceUrls": [
         "https://tpwd.texas.gov/fishboat/fish/action/waterecords.php?WB_code=1090",

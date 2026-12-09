@@ -679,7 +679,7 @@ def install(pages, root, add, trips):
                                    for i, r in enumerate([r for _, rs in blocks for r in sorted(rs, key=lambda r: r['name'])], 1)]}
     body += '<script type="application/ld+json">' + json.dumps(listing, ensure_ascii=False).replace('</', '<\\/') + '</script>'
     add(HUB, 'Fishing License & Licence Prices by State and Country',
-        f'Find fishing license prices, age rules and official purchase links by state and country. Compare {len(hub["rows"])} resident options and plan your visitor permit.', body, 'article')
+        'Compare all 50 US states and 100+ countries: resident and non-resident fishing license fees, youth age rules, free fishing days, and official buy links.', body, 'article')
     cmp_body, cmp_sources, cmp_date = compare_page(recs)
     add(COMPARE, 'Non-Resident Fishing License Cost by State: Trip Prices',
         'What a fishing licence costs for a trip to another state: 3-day, 7-day and full-year non-resident prices for all 50 states, from each state agency.', cmp_body, 'article')
