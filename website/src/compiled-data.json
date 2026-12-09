@@ -3055,9 +3055,9 @@
       "label": "Fishery source for Steamboat Lake",
       "url": "https://cpw.state.co.us/sites/default/files/dam/jxbwjvncno/steamboat-lake-and-pearl-lake-state-parks.pdf"
     },
-    "world-species-df3cba7f9c20": {
+    "world-species-72e937afcd6d": {
       "label": "Fishery source for Green River / below Flaming Gorge",
-      "url": "https://www.visitutah.com/things-to-do/fishing/green-river"
+      "url": "https://wildlife.utah.gov/guidebooks/fishing_guidebook.pdf"
     },
     "world-species-83e93573ea7e": {
       "label": "Fishery source for Provo River",
@@ -4186,6 +4186,14 @@
     "world-species-2bfb5cf3138f": {
       "label": "Fishery source for Lower Laguna Madre / South Padre base",
       "url": "https://tpwd.texas.gov/fishboat/fish/didyouknow/coastal/lagunamadre.phtml"
+    },
+    "world-species-f6830978f586": {
+      "label": "Fishery source for Matagorda Bay",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits"
+    },
+    "world-species-870812f45e4f": {
+      "label": "Fishery source for Matagorda Bay",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/seatrout-bag-length-limits"
     },
     "world-species-5daab7116cf2": {
       "label": "Fishery source for Guadalupe River / below Canyon Lake",
@@ -6790,7 +6798,7 @@
     },
     {
       "id": "tanana-glacial-system",
-      "name": "Tanana River",
+      "name": "Tanana Drainage Fishing",
       "region": "United States",
       "species": [
         "Arctic grayling",
@@ -6808,7 +6816,7 @@
       "tripProfile": "tanana-glacial-system",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/alaska/tanana-drainage-remote-lodge-and-expedition/",
-      "seasonNote": "Do not assign the drainage one universal month rating. Select a target and named water, then review its actual water-level trend and access. Seasonal melt, weather and the chosen tributary can matter differently. No current discharge or visibility feed is connected to this guide.",
+      "seasonNote": "Open-water fishing runs from spring ice-out through fall on clear spring-fed tributaries and stocked lakes, while winter ice fishing and set-line burbot fishing run on the mainstem Tanana River and Interior lakes.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -6924,6 +6932,7 @@
         "methodStatus": "unverified"
       },
       "speciesResearchUrls": [
+        "https://www.adfg.alaska.gov/index.cfm?adfg=sportlicense.main",
         "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaInteriorTanana.fishingInfo",
         "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaInteriorTanana.fishingOpps&fishery=Tanana+Drainage+Stocked+Lakes",
         "https://www.newsreleasearchive.adfg.alaska.gov/index.cfm?adfg=ByAreaInteriorTanana.fishingInfo",
@@ -17883,7 +17892,7 @@
       "tripProfile": "na-us-ut-001",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/utah/green-river-below-flaming-gorge-river-trout-and-grayling/",
-      "seasonNote": "Check current dam releases, weather and reach-specific rules before choosing dates. Visit Utah describes year-round cold water; that is a habitat description, not a guarantee of conditions or an opening notice.",
+      "seasonNote": "Year-round tailwater fishing below Flaming Gorge Dam (Section A from the dam to Little Hole, Section B to Browns Park, and Section C to the Colorado line), with cold dam releases keeping trout active in all four seasons.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -17894,7 +17903,7 @@
       "operator": {
         "name": "Fishery source for Green River / below Flaming Gorge",
         "type": "Research source",
-        "url": "https://www.visitutah.com/things-to-do/fishing/green-river",
+        "url": "https://wildlife.utah.gov/guidebooks/fishing_guidebook.pdf",
         "note": "A research resource, not a booked trip or Atlas operator partnership. Confirm all inclusions and availability independently."
       },
       "coordinates": [
@@ -17912,10 +17921,10 @@
           "speciesId": "rainbow-trout",
           "commonName": "Rainbow trout",
           "sourceUrls": [
-            "https://www.visitutah.com/things-to-do/fishing/green-river"
+            "https://wildlife.utah.gov/guidebooks/fishing_guidebook.pdf"
           ],
           "scopeNotes": [
-            "Visit Utah names this species in this water. This does not establish current harvest rules."
+            "2026 Utah Fishing Guidebook sets Green River below Flaming Gorge trout slot and artificial-only rules."
           ],
           "status": "reviewed-source",
           "seasons": [],
@@ -17927,10 +17936,10 @@
           "speciesId": "sea-trout",
           "commonName": "Brown trout",
           "sourceUrls": [
-            "https://www.visitutah.com/things-to-do/fishing/green-river"
+            "https://wildlife.utah.gov/guidebooks/fishing_guidebook.pdf"
           ],
           "scopeNotes": [
-            "Visit Utah names this species in this water. This does not establish current harvest rules."
+            "2026 Utah Fishing Guidebook sets Green River below Flaming Gorge trout slot and artificial-only rules."
           ],
           "status": "reviewed-source",
           "seasons": [],
@@ -24399,7 +24408,7 @@
     },
     {
       "id": "na-us-il-002",
-      "name": "Rend Lake, Illinois",
+      "name": "Rend Lake Fishing",
       "region": "United States",
       "species": [
         "Yellow bass",
@@ -24418,7 +24427,7 @@
       "tripProfile": "na-us-il-002",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/illinois/rend-lake-panfish-and-family-fishing/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Stocking where relevant, access, vegetation and family suitability.",
+      "seasonNote": "Early spring crappie and white bass runs followed by summer largemouth bass, bluegill, and channel catfish, under 2026 Illinois rules effective April 1, 2026 through March 31, 2027.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -24560,6 +24569,7 @@
         "methodStatus": "unverified"
       },
       "speciesResearchUrls": [
+        "https://www.ifishillinois.org/site-documents/FishingDigest.pdf",
         "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/publications/documents/00000187.pdf",
         "https://dnr.illinois.gov/parks/activity/park.waynefitzgerrell.html",
         "https://dnr.illinois.gov/parks/park.waynefitzgerrell",
@@ -24578,7 +24588,7 @@
     },
     {
       "id": "na-us-il-003",
-      "name": "Kankakee River",
+      "name": "Kankakee River Fishing",
       "region": "United States",
       "species": [
         "Smallmouth bass",
@@ -24598,7 +24608,7 @@
       "tripProfile": "na-us-il-003",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/illinois/kankakee-river-river-smallmouth-and-bass/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Flow, temperature, launch/exit arrangements and target evidence.",
+      "seasonNote": "Spring through fall open-water river fishing for smallmouth bass, walleye, northern pike, and channel catfish, with site rules in effect April 1, 2026 through March 31, 2027.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -24742,6 +24752,7 @@
         "methodStatus": "unverified"
       },
       "speciesResearchUrls": [
+        "https://www.ifishillinois.org/site-documents/FishingDigest.pdf",
         "https://dnr.illinois.gov/parks/activity/park.kankakeeriver.html",
         "https://dnr.illinois.gov/parks/park.kankakeeriver.html",
         "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/publications/documents/00000924.pdf",
@@ -32991,7 +33002,7 @@
     },
     {
       "id": "na-us-va-002",
-      "name": "Shenandoah River",
+      "name": "Shenandoah River Fishing",
       "region": "United States",
       "species": [
         "Channel catfish",
@@ -33009,7 +33020,7 @@
       "tripProfile": "na-us-va-002",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/virginia/shenandoah-river-river-smallmouth-and-bass/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Flow, temperature, launch/exit arrangements and target evidence.",
+      "seasonNote": "Spring through fall wade and float fishing across the North Fork, South Fork, and Mainstem Shenandoah River for smallmouth bass, channel catfish, sunfish, walleye, and muskellunge.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -33121,6 +33132,8 @@
         "methodStatus": "unverified"
       },
       "speciesResearchUrls": [
+        "https://dwr.virginia.gov/wp-content/uploads/media/creel-and-length-limits.pdf",
+        "https://dwr.virginia.gov/wp-content/uploads/media/2026-Freshwater-Fishing-Regulations.pdf",
         "https://dwr.virginia.gov/waterbody/shenandoah-river-main-stem/",
         "https://dwr.virginia.gov/wp-content/uploads/2016-fishing-regulations.pdf",
         "https://dwr.virginia.gov/waterbody/shenandoah-river-north-fork/",
@@ -34033,7 +34046,7 @@
     },
     {
       "id": "na-us-wv-004",
-      "name": "Summersville Lake",
+      "name": "Summersville Lake Fishing",
       "region": "United States",
       "species": [
         "Bluegill",
@@ -34053,7 +34066,7 @@
       "tripProfile": "na-us-wv-004",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/west-virginia/summersville-lake-lake-and-reservoir-bass/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Water level, vegetation, temperature and seasonal habitat.",
+      "seasonNote": "Spring through fall reservoir fishing for smallmouth bass, walleye, and crappie on West Virginia’s clearest deep-rock Corps impoundment, plus tailwater trout below Summersville Dam.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -36524,7 +36537,7 @@
     },
     {
       "id": "na-us-sc-003",
-      "name": "Lake Murray Bass Fishing in South Carolina",
+      "name": "Lake Murray Fishing",
       "region": "United States",
       "species": [
         "Catfish",
@@ -36545,7 +36558,7 @@
       "tripProfile": "na-us-sc-003",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/south-carolina/lake-murray-lake-and-reservoir-bass/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Water level, vegetation, temperature and seasonal habitat.",
+      "seasonNote": "Year-round reservoir fishing, with a 21-inch striped bass minimum from October 1 through May 31 and no minimum length from June 1 through September 30.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -36703,6 +36716,7 @@
         "methodStatus": "unverified"
       },
       "speciesResearchUrls": [
+        "https://www.dnr.sc.gov/regs/fishing.html",
         "https://www.dnr.sc.gov/aquaticed/pdf/Lakemurrayfc.pdf",
         "https://www.dnr.sc.gov/water/lakes/murray.pdf",
         "https://dnr.sc.gov/lakes/murray/description.html",
@@ -42402,9 +42416,13 @@
     },
     {
       "id": "na-us-tx-007",
-      "name": "Matagorda Bay",
+      "name": "Matagorda Bay Fishing",
       "region": "United States",
-      "species": [],
+      "species": [
+        "Red drum",
+        "Spotted seatrout",
+        "Black drum"
+      ],
       "styles": [
         "skiff"
       ],
@@ -42413,7 +42431,7 @@
       "tripProfile": "na-us-tx-007",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/texas/matagorda-bay-inshore-estuary-fishing/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Tide, salinity, wind, temperature and target movement.",
+      "seasonNote": "Year-round Texas Gulf Coast inshore fishing across East and West Matagorda Bay and Port O’Connor flats for red drum, spotted seatrout, black drum, and flounder (flounder closed Nov 1–Dec 14).",
       "seasonWindows": [],
       "tripTypeIds": [
         "texas-slam"
@@ -42425,9 +42443,9 @@
         "multi-species-slams"
       ],
       "operator": {
-        "name": "Open research and trip questions",
-        "type": "Research pending",
-        "url": "/production/north-america/",
+        "name": "Fishery source for Matagorda Bay",
+        "type": "Research source",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits",
         "note": "A research resource, not a booked trip or Atlas operator partnership. Confirm all inclusions and availability independently."
       },
       "coordinates": [
@@ -42436,15 +42454,68 @@
       ],
       "locationPrecision": "place-area",
       "locationSource": "https://www.openstreetmap.org/relation/5150543",
-      "speciesIds": [],
-      "speciesEvidence": [],
+      "speciesIds": [
+        "red-drum",
+        "spotted-seatrout",
+        "black-drum"
+      ],
+      "speciesEvidence": [
+        {
+          "speciesId": "red-drum",
+          "commonName": "Red drum",
+          "sourceUrls": [
+            "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits"
+          ],
+          "scopeNotes": [
+            "TPWD 2026–2027 statewide saltwater bag and length limits cover Matagorda Bay red drum."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "spotted-seatrout",
+          "commonName": "Spotted seatrout",
+          "sourceUrls": [
+            "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/seatrout-bag-length-limits"
+          ],
+          "scopeNotes": [
+            "TPWD 2026–2027 statewide saltwater bag and length limits cover Matagorda Bay spotted seatrout."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "black-drum",
+          "commonName": "Black drum",
+          "sourceUrls": [
+            "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits"
+          ],
+          "scopeNotes": [
+            "TPWD 2026–2027 statewide saltwater bag and length limits cover Matagorda Bay black drum."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        }
+      ],
       "speciesReview": {
-        "status": "unverified",
+        "status": "source-linked",
         "reviewed": "2026-11-10",
         "seasonStatus": "unverified",
         "methodStatus": "unverified"
       },
       "speciesResearchUrls": [
+        "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/flounder-bag-length-limits",
+        "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/seatrout-bag-length-limits",
+        "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits",
         "https://tpwd.texas.gov/fishboat/fish/action/waterecords.php?WB_code=3360",
         "https://tpwd.texas.gov/fishboat/fish/action/alltackle.php?WB_code=3360",
         "https://tpwd.texas.gov/huntwild/hunt/wma/find_a_wma/list/?activity=fishing&id=48",
@@ -138330,7 +138401,7 @@
       },
       {
         "id": "tanana-glacial-system",
-        "title": "Tanana River: Alaska Fishing Beyond the Main Channel",
+        "title": "Tanana Drainage Fishing: Interior Alaska Grayling & Pike",
         "place": "Tanana drainage, Interior Alaska",
         "country": "United States",
         "region": "North America",
@@ -140796,7 +140867,7 @@
       },
       {
         "id": "na-us-ut-001",
-        "title": "Green River Below Flaming Gorge: Rainbow and Brown Trout",
+        "title": "Green River Below Flaming Gorge: UT 2026 Trout Slot Rules",
         "place": "Green River / below Flaming Gorge",
         "country": "United States",
         "region": "North America",
@@ -142150,7 +142221,7 @@
       },
       {
         "id": "na-us-il-002",
-        "title": "Rend Lake, Illinois: Panfish from Bank or Boat",
+        "title": "Rend Lake Fishing: IL Crappie, Bass & White Bass Rules",
         "place": "Rend Lake",
         "country": "United States",
         "region": "North America",
@@ -142177,7 +142248,7 @@
       },
       {
         "id": "na-us-il-003",
-        "title": "Kankakee River: Illinois Smallmouth Fishing",
+        "title": "Kankakee River Fishing: IL Smallmouth Slot & Walleye Rules",
         "place": "Kankakee River",
         "country": "United States",
         "region": "North America",
@@ -144016,7 +144087,7 @@
       },
       {
         "id": "na-us-va-002",
-        "title": "Shenandoah River: A Virginia Smallmouth Float",
+        "title": "Shenandoah River Fishing: VA Smallmouth Slot & Float Rules",
         "place": "Shenandoah River",
         "country": "United States",
         "region": "North America",
@@ -144230,7 +144301,7 @@
       },
       {
         "id": "na-us-wv-004",
-        "title": "Summersville Lake: West Virginia Bass Fishing",
+        "title": "Summersville Lake Fishing: WV Walleye & Smallmouth Rules",
         "place": "Summersville Lake",
         "country": "United States",
         "region": "North America",
@@ -144836,7 +144907,7 @@
       },
       {
         "id": "na-us-sc-003",
-        "title": "Lake Murray Bass Fishing in South Carolina",
+        "title": "Lake Murray Fishing: SC Striped Bass & Largemouth Rules",
         "place": "Lake Murray",
         "country": "United States",
         "region": "North America",
@@ -146244,7 +146315,7 @@
       },
       {
         "id": "na-us-tx-007",
-        "title": "Matagorda Bay: A Texas Inshore Fishing Day",
+        "title": "Matagorda Bay Fishing: TX Redfish, Trout & Flounder Rules",
         "place": "Matagorda Bay",
         "country": "United States",
         "region": "North America",
@@ -146252,7 +146323,11 @@
         "subregion": "South Central & Gulf",
         "canonicalPath": "/north-america/united-states/texas/matagorda-bay-inshore-estuary-fishing/",
         "contentTier": "preparation-brief",
-        "fish": [],
+        "fish": [
+          "Red drum",
+          "Spotted seatrout",
+          "Black drum"
+        ],
         "candidateTargets": "Red drum / speckled trout candidates",
         "tripTypeIds": [
           "texas-slam"

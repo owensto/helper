@@ -1,0 +1,126 @@
+{
+ "page": "/species/rainbow-trout/",
+ "afterHeading": "What does a rainbow trout look like",
+ "title": "Rainbow, brown or brook trout? Field ID key",
+ "intro": "Choose what you see on the fish. Every mark comes from the Missouri Department of Conservation, Virginia DWR, North Carolina Wildlife Resources Commission, and Michigan DNR trout profiles.",
+ "names": {
+  "rainbow": "rainbow trout (Oncorhynchus mykiss)",
+  "brown": "brown trout (Salmo trutta)",
+  "brook": "brook trout (Salvelinus fontinalis)"
+ },
+ "note": "The key matches traits from agency species profiles and is not a legal identification. Lake-run or ocean-run steelhead and brown trout can appear bright silver with faint spots. Check local regulations before keeping any trout.",
+ "traits": [
+  {
+   "id": "spots",
+   "question": "Are the body spots darker or lighter than the background?",
+   "options": [
+    {
+     "label": "Dark spots on a lighter olive, silver, or golden body",
+     "points": {
+      "rainbow": 2,
+      "brown": 2,
+      "brook": 0
+     }
+    },
+    {
+     "label": "Pale spots on a dark body with wormlike markings on the back",
+     "points": {
+      "rainbow": 0,
+      "brown": 0,
+      "brook": 3
+     }
+    }
+   ],
+   "sourceLabel": "Virginia DWR: brook trout",
+   "sourceUrl": "https://dwr.virginia.gov/wildlife/information/brook-trout/"
+  },
+  {
+   "id": "tail",
+   "question": "What does the tail fin look like?",
+   "options": [
+    {
+     "label": "Forked, with prominent dark spots across the tail",
+     "points": {
+      "rainbow": 3,
+      "brown": 0,
+      "brook": 0
+     }
+    },
+    {
+     "label": "Square, with no spots or only a few spots",
+     "points": {
+      "rainbow": 0,
+      "brown": 3,
+      "brook": 0
+     }
+    },
+    {
+     "label": "Square or slightly forked, without dark spots throughout",
+     "points": {
+      "rainbow": 0,
+      "brown": 1,
+      "brook": 2
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: rainbow trout",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/rainbow-trout"
+  },
+  {
+   "id": "stripe",
+   "question": "Is there a pink or reddish horizontal stripe along the side?",
+   "options": [
+    {
+     "label": "Yes, a pink to reddish stripe along the side",
+     "points": {
+      "rainbow": 3,
+      "brown": 0,
+      "brook": 0
+     }
+    },
+    {
+     "label": "No pink side stripe",
+     "points": {
+      "rainbow": 0,
+      "brown": 1,
+      "brook": 1
+     }
+    }
+   ],
+   "sourceLabel": "North Carolina Wildlife Resources Commission: rainbow trout",
+   "sourceUrl": "https://www.ncwildlife.gov/species/rainbow-trout"
+  },
+  {
+   "id": "fins",
+   "question": "Look at the leading edge of the lower fins:",
+   "options": [
+    {
+     "label": "White front edge followed by a black band, then reddish orange",
+     "points": {
+      "rainbow": 0,
+      "brown": 0,
+      "brook": 3
+     }
+    },
+    {
+     "label": "White edge or tips with no black band behind it",
+     "points": {
+      "rainbow": 2,
+      "brown": 0,
+      "brook": 0
+     }
+    },
+    {
+     "label": "Light fins without a white-and-black edge",
+     "points": {
+      "rainbow": 0,
+      "brown": 2,
+      "brook": 0
+     }
+    }
+   ],
+   "sourceLabel": "Michigan DNR: brook trout",
+   "sourceUrl": "https://www.michigan.gov/dnr/education/michigan-species/fish-species/brook-trout"
+  }
+ ]
+}

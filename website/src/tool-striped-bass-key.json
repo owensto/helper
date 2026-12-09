@@ -1,0 +1,102 @@
+{
+ "page": "/species/striped-bass/",
+ "afterHeading": "How do you identify a striped bass",
+ "title": "Striped bass, white bass or hybrid? Field ID key",
+ "intro": "Choose what you see on the fish. Every trait comes directly from Texas Parks and Wildlife temperate bass identification and NOAA Fisheries Atlantic striped bass profiles.",
+ "names": {
+  "striped": "striped bass (Morone saxatilis)",
+  "white": "white bass (Morone chrysops)",
+  "hybrid": "hybrid striped bass (Palmetto / Sunshine bass)"
+ },
+ "note": "Texas Parks and Wildlife notes that hybrid striped bass traits vary in individual fish, so evaluate tooth patches, stripes, and body depth together. This key is not a legal identification—confirm local slot and creel limits before keeping a fish.",
+ "traits": [
+  {
+   "id": "tongue",
+   "question": "Check the midline toward the back of the tongue for tooth patches:",
+   "options": [
+    {
+     "label": "Two distinct, clearly separated tooth patches",
+     "points": {
+      "striped": 3,
+      "white": 0,
+      "hybrid": 1
+     }
+    },
+    {
+     "label": "Two tooth patches close together (or two patches on a deep-bodied fish)",
+     "points": {
+      "striped": 1,
+      "white": 0,
+      "hybrid": 3
+     }
+    },
+    {
+     "label": "One single tooth patch near the midline",
+     "points": {
+      "striped": 0,
+      "white": 3,
+      "hybrid": 0
+     }
+    }
+   ],
+   "sourceLabel": "Texas Parks and Wildlife: bass identification",
+   "sourceUrl": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/freshwater-fishing/bass-identification"
+  },
+  {
+   "id": "stripes",
+   "question": "What do the horizontal side stripes look like?",
+   "options": [
+    {
+     "label": "Seven to eight distinct, continuous stripes with several extending to the tail",
+     "points": {
+      "striped": 3,
+      "white": 0,
+      "hybrid": 0
+     }
+    },
+    {
+     "label": "Distinct stripes that are usually broken, with several extending to the tail",
+     "points": {
+      "striped": 0,
+      "white": 0,
+      "hybrid": 3
+     }
+    },
+    {
+     "label": "Faint stripes, with only one extending to the tail",
+     "points": {
+      "striped": 0,
+      "white": 3,
+      "hybrid": 0
+     }
+    }
+   ],
+   "sourceLabel": "NOAA Fisheries: Atlantic striped bass & TPWD",
+   "sourceUrl": "https://www.fisheries.noaa.gov/species/atlantic-striped-bass"
+  },
+  {
+   "id": "body",
+   "question": "Compare body depth to overall fish length:",
+   "options": [
+    {
+     "label": "Slender body — depth less than 1/3 of total length",
+     "points": {
+      "striped": 3,
+      "white": 0,
+      "hybrid": 0
+     }
+    },
+    {
+     "label": "Deep, arched body — depth more than 1/3 of total length",
+     "points": {
+      "striped": 0,
+      "white": 2,
+      "hybrid": 2
+     }
+    }
+   ],
+   "sourceLabel": "Texas Parks and Wildlife: bass identification",
+   "sourceUrl": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/freshwater-fishing/bass-identification"
+  }
+ ]
+}

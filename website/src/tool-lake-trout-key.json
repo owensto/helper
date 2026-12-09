@@ -1,0 +1,102 @@
+{
+ "page": "/species/lake-trout/",
+ "afterHeading": "Are lake trout the same fish as togue or mackinaw",
+ "title": "Lake trout, brook trout or brown trout? Field ID key",
+ "intro": "Choose what you see on the fish. Every mark comes from the Michigan DNR lake trout, brook trout, and brown trout species identification pages.",
+ "names": {
+  "lake": "lake trout (Salvelinus namaycush)",
+  "brook": "brook trout (Salvelinus fontinalis)",
+  "brown": "brown trout (Salmo trutta)"
+ },
+ "note": "The key matches traits from agency species profiles and is not a legal identification. Splake (a lake trout × brook trout hybrid) can show intermediate tail forks and fin colors. Confirm local rules before harvesting any trout.",
+ "traits": [
+  {
+   "id": "tail",
+   "question": "What shape is the tail fin?",
+   "options": [
+    {
+     "label": "Deeply forked with equal-sized upper and lower lobes",
+     "points": {
+      "lake": 3,
+      "brook": 0,
+      "brown": 0
+     }
+    },
+    {
+     "label": "Square or only slightly forked",
+     "points": {
+      "lake": 0,
+      "brook": 2,
+      "brown": 2
+     }
+    }
+   ],
+   "sourceLabel": "Michigan DNR: lake trout",
+   "sourceUrl": "https://www.michigan.gov/dnr/education/michigan-species/fish-species/lake-trout"
+  },
+  {
+   "id": "spots",
+   "question": "What color are the spots and back pattern?",
+   "options": [
+    {
+     "label": "Light spots on a black to gray background, progressively lighter down the sides",
+     "points": {
+      "lake": 3,
+      "brook": 0,
+      "brown": 0
+     }
+    },
+    {
+     "label": "Wormlike markings on the back and red spots (often with bluish halos) on the sides",
+     "points": {
+      "lake": 0,
+      "brook": 3,
+      "brown": 0
+     }
+    },
+    {
+     "label": "Dark spots on a lighter or silvery body (no light spots on dark ground)",
+     "points": {
+      "lake": 0,
+      "brook": 0,
+      "brown": 3
+     }
+    }
+   ],
+   "sourceLabel": "Michigan DNR: lake trout & brook trout",
+   "sourceUrl": "https://www.michigan.gov/dnr/education/michigan-species/fish-species/lake-trout"
+  },
+  {
+   "id": "fins",
+   "question": "Check the lower fins (pectoral, pelvic, and anal):",
+   "options": [
+    {
+     "label": "Orange to orange-red with a leading white edge (no black stripe behind the white)",
+     "points": {
+      "lake": 3,
+      "brook": 0,
+      "brown": 0
+     }
+    },
+    {
+     "label": "White front edge followed by a black line, then reddish orange",
+     "points": {
+      "lake": 0,
+      "brook": 3,
+      "brown": 0
+     }
+    },
+    {
+     "label": "Light pectoral fins without a white-and-black leading edge",
+     "points": {
+      "lake": 0,
+      "brook": 0,
+      "brown": 2
+     }
+    }
+   ],
+   "sourceLabel": "Michigan DNR: brook trout",
+   "sourceUrl": "https://www.michigan.gov/dnr/education/michigan-species/fish-species/brook-trout"
+  }
+ ]
+}

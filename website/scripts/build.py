@@ -245,6 +245,12 @@ from fishing_hook_chart import install as install_fishing_hook_chart
 install_fishing_hook_chart(pages, ROOT, add)
 from fishing_line_calculator import install as install_fishing_line_calculator
 install_fishing_line_calculator(pages, ROOT, add)
+from fishing_rod_chart import install as install_fishing_rod_chart
+install_fishing_rod_chart(pages, ROOT, add)
+from fishing_sinker_chart import install as install_fishing_sinker_chart
+install_fishing_sinker_chart(pages, ROOT, add)
+from fly_line_chart import install as install_fly_line_chart
+install_fly_line_chart(pages, ROOT, add)
 from index_policy import install as install_index_policy, write_sitemaps
 install_index_policy(pages, TRIPS, CONFIG['siteUrl'], DIST)
 from preview_cards import install as install_preview_cards

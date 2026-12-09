@@ -1,0 +1,118 @@
+{
+ "page": "/species/largemouth-bass/",
+ "afterHeading": "Where should a beginner look for largemouth bass",
+ "title": "Largemouth, smallmouth or spotted bass? Field ID key",
+ "intro": "Choose what you see on the fish. Every trait comes from Texas Parks and Wildlife and Missouri Department of Conservation black-bass identification guides.",
+ "names": {
+  "largemouth": "largemouth bass (Micropterus salmoides)",
+  "smallmouth": "smallmouth bass (Micropterus dolomieu)",
+  "spotted": "spotted bass (Micropterus punctulatus)"
+ },
+ "note": "The key matches traits from agency species guides and is not a legal identification. Small young largemouth bass do not always show the long jaw extending past the eye. Confirm local length and creel rules before keeping any bass.",
+ "traits": [
+  {
+   "id": "jaw",
+   "question": "With the mouth closed, where does the upper jaw end?",
+   "options": [
+    {
+     "label": "Well behind the back edge of the eye",
+     "points": {
+      "largemouth": 3,
+      "smallmouth": 0,
+      "spotted": 0
+     }
+    },
+    {
+     "label": "At or in front of the back edge of the eye",
+     "points": {
+      "largemouth": 0,
+      "smallmouth": 2,
+      "spotted": 2
+     }
+    }
+   ],
+   "sourceLabel": "Texas Parks and Wildlife: bass identification",
+   "sourceUrl": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/freshwater-fishing/bass-identification"
+  },
+  {
+   "id": "tongue",
+   "question": "Feel the center of the tongue with a wet finger:",
+   "options": [
+    {
+     "label": "Smooth, with no rough tooth patch",
+     "points": {
+      "largemouth": 3,
+      "smallmouth": 1,
+      "spotted": 0
+     }
+    },
+    {
+     "label": "Has a distinct rough tooth patch",
+     "points": {
+      "largemouth": 0,
+      "smallmouth": 0,
+      "spotted": 3
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: largemouth & spotted bass",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/spotted-bass"
+  },
+  {
+   "id": "side",
+   "question": "What pattern is along the side and lower belly?",
+   "options": [
+    {
+     "label": "Broad, continuous dark horizontal stripe; no rows of dark belly spots",
+     "points": {
+      "largemouth": 3,
+      "smallmouth": 0,
+      "spotted": 0
+     }
+    },
+    {
+     "label": "Separate vertical bars; no rows of dark belly spots",
+     "points": {
+      "largemouth": 0,
+      "smallmouth": 3,
+      "spotted": 0
+     }
+    },
+    {
+     "label": "Wavy or irregular horizontal stripe plus rows of dark spots on the lower side",
+     "points": {
+      "largemouth": 0,
+      "smallmouth": 0,
+      "spotted": 3
+     }
+    }
+   ],
+   "sourceLabel": "Texas Parks and Wildlife: bass identification",
+   "sourceUrl": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/freshwater-fishing/bass-identification"
+  },
+  {
+   "id": "dorsal",
+   "question": "How are the spiny and soft dorsal fins joined?",
+   "options": [
+    {
+     "label": "Deeply notched / not well connected",
+     "points": {
+      "largemouth": 2,
+      "smallmouth": 0,
+      "spotted": 0
+     }
+    },
+    {
+     "label": "Clearly connected across a shallow dip",
+     "points": {
+      "largemouth": 0,
+      "smallmouth": 2,
+      "spotted": 1
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: largemouth bass",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/largemouth-bass"
+  }
+ ]
+}

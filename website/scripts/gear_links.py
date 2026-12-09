@@ -20,6 +20,9 @@ def install(pages, root, add, intro, bread):
                  '<p><a href="/tools/fishing-knots/">Essential fishing knots ↗</a> · '
                  '<a href="/tools/fishing-hook-size-chart/">Hook size chart ↗</a> · '
                  '<a href="/tools/fishing-line-spool-calculator/">Line spool calculator ↗</a> · '
+                 '<a href="/tools/fishing-rod-power-action-chart/">Rod power &amp; action ↗</a> · '
+                 '<a href="/tools/fishing-sinker-weight-chart/">Sinker weights ↗</a> · '
+                 '<a href="/tools/fly-line-weight-chart/">Fly line chart ↗</a> · '
                  '<a href="/tools/fish-weight-calculator/">Fish weight calculator ↗</a> · '
                  '<a href="/guides/">Field guides ↗</a></p></div>')
     kits = {}

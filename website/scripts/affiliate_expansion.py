@@ -318,6 +318,129 @@ CURATED_KITS = {
             ('Inline Circle Hook Saltwater Kit', 'inline circle hooks saltwater fishing assortment', 'Required for many Florida reef fish species alongside a dehooking tool.'),
         ],
     },
+    '/tools/fishing-rod-power-action-chart/': {
+        'eyebrow': 'RODS & LINE MATCHING GEAR',
+        'title': 'Spinning, casting, and protective rod gear',
+        'intro': 'Once you match rod power and action to your fishery, pair the blank with balanced line and transport protection.',
+        'items': [
+            ('Medium Fast-Action 7-Foot Spinning Rod', '7 foot medium fast action graphite spinning rod', 'Versatile all-around blank covering bass, walleye, and inshore jigs cleanly.'),
+            ('Ultralight Fast-Action Trout Spinning Rod', 'ultralight fast action trout spinning rod 5 ft 6 in', 'Delivers light 1/32–1/8 oz spinners and split-shot bait rigs without snapping 4-lb line.'),
+            ('Medium-Heavy Baitcasting Rod (7 ft)', '7 foot medium heavy fast baitcasting rod', 'Handles heavier Texas rigs, pike spoons, and cover fishing with crisp hookset backbone.'),
+            ('Protective Fishing Rod Sleeve & Travel Tube', 'fishing rod sock sleeve hard travel tube', 'Prevents tip-guide cracks and tangles inside vehicle trunks and airline check-in bags.'),
+        ],
+    },
+    '/tools/fishing-sinker-weight-chart/': {
+        'eyebrow': 'LEAD-FREE WEIGHTS & TERMINAL GEAR',
+        'title': 'Lead-free sinkers, split shot, and rigging tools',
+        'intro': 'Stock non-lead tungsten, tin, and bismuth weights so your tackle box stays compliant in non-lead states and parks.',
+        'items': [
+            ('Lead-Free Tin / Bismuth Split-Shot Assortment', 'non lead tin split shot fishing sinkers assortment', 'Safe alternative to lead split shot for trout, panfish, and non-lead state waters.'),
+            ('Tungsten Bullet Weights Assortment', 'tungsten bullet weights bass fishing kit 1/8 1/4 3/8 oz', 'Compact high-density profile transmits sharp bottom feel on weedless bass rigs.'),
+            ('Non-Lead Egg & Bank Sinker Kit', 'non lead steel egg bank sinkers fishing kit', 'Keeps bottom rigs anchored in river currents and around rocks without lead.'),
+            ('Surf Pyramid Sinkers Assortment (2–4 oz)', 'pyramid fishing sinkers 2 oz 3 oz 4 oz surf', 'Digs cleanly into sandy surf beaches when casting into moving coastal tides.'),
+            ('Split-Shot Pliers & Line Cutters', 'fishing pliers split shot crimper stainless', 'Crimps and removes split shot cleanly without damaging monofilament or using teeth.'),
+        ],
+    },
+    '/tools/fly-line-weight-chart/': {
+        'eyebrow': 'FLY LINES, LEADERS & TIPPETS',
+        'title': 'Core fly line, leader, and tippet essentials',
+        'intro': 'Pair your fly rod weight with a matching Weight-Forward floating line, braided backing, and fresh tapered leaders.',
+        'items': [
+            ('Weight-Forward Floating Fly Line (WF5F)', 'weight forward floating fly line wf5f trout', 'Standard 140-grain all-around floating line for 5-weight trout rivers and lakes.'),
+            ('20-lb Dacron Fly Reel Backing Spool', '20 lb dacron fly fishing backing 100 yards', 'Fills reel arbor diameter and adds reserve length for long river or flats runs.'),
+            ('9-Foot Tapered Fly Leaders (4X & 5X)', '9 foot tapered fly fishing leaders 4x 5x pack', 'Transfers casting energy cleanly from the fly line down to dry flies and nymphs.'),
+            ('Fluorocarbon & Nylon Tippet Spools (4X–6X)', 'fly fishing tippet spool pack 4x 5x 6x', 'Extends leader life and keeps terminal presentations thin in clear tailwaters.'),
+            ('Fly Line Cleaner & Nipper Zinger', 'fly line cleaner pad nippers zinger tool', 'Keeps floating fly lines shooting smoothly through guides and trims tippet tags fast.'),
+        ],
+    },
+    '/species/mahi-mahi/': {
+        'eyebrow': 'OFFSHORE MAHI-MAHI GEAR',
+        'title': 'Tackle and boat essentials for mahi-mahi',
+        'intro': 'Weedline mahi-mahi reward casting-ready spinning gear, bright rigging skirts, and open-ocean sun protection.',
+        'items': [
+            ('Saltwater Offshore Spinning Reel (5000–6000)', 'saltwater spinning reel 5000 6000 offshore', 'Pitches jigs and cut bait quickly when schoolie mahi appear alongside the boat.'),
+            ('Offshore Trolling Skirts & Bucktail Jigs', 'mahi mahi trolling lures skirts bucktail jigs', 'Proven offshore spreads and pitch baits along Gulf Stream weedlines and floating debris.'),
+            ('Fluorocarbon Leader Spool (30–50 lb)', '40 lb fluorocarbon saltwater fishing leader', 'Handles mahi acrobatics and abrasive bills without spooking clear-water schools.'),
+            ('Polarized Blue-Mirror Offshore Sunglasses', 'polarized blue mirror offshore fishing sunglasses', 'Helps spot floating sargassum weedlines, diving birds, and lit-up mahi below the surface.'),
+        ],
+    },
+    '/species/barramundi/': {
+        'eyebrow': 'BARRAMUNDI TACKLE ESSENTIALS',
+        'title': 'Core tackle for estuary and impoundment barramundi',
+        'intro': 'Snag-filled estuaries and heavy headshakes call for abrasion-resistant braid, strong leaders, and upgraded treble hooks.',
+        'items': [
+            ('30-lb Braided Fishing Line Spool', '30 lb braided fishing line saltwater 300 yards', 'Thin, low-stretch mainline to pull barramundi away from mangroves and sunken timber.'),
+            ('40–60 lb Fluorocarbon / Mono Abrasion Leader', '50 lb fluorocarbon saltwater leader line', 'Protects against barramundi raspy gill plates and sharp mangrove barnacles.'),
+            ('Shallow-Diving Minnow & Soft-Plastic Swimbaits', 'saltwater paddle tail swimbait barramundi minnow lure', 'Works cleanly across tidal flats, rock bars, and submerged timber edges.'),
+            ('Heavy-Duty Saltwater Pliers & Dehooker', 'saltwater aluminum fishing pliers split ring', 'Safely unhooks thrashing barramundi and swaps heavy split rings or hooks.'),
+        ],
+    },
+    '/species/northern-pike/': {
+        'eyebrow': 'NORTHERN PIKE GEAR',
+        'title': 'Bite-proof tackle and unhooking tools for northern pike',
+        'intro': 'Razor-sharp pike teeth demand steel or heavy fluorocarbon leaders plus long-reach unhooking tools.',
+        'items': [
+            ('12-Inch Steel or Heavy Fluorocarbon Pike Leaders', '12 inch steel wire fishing leaders pike swivels', 'Prevents bite-offs on sharp pike teeth, as recommended by Minnesota DNR.'),
+            ('15–30 lb Braided Mainline Spool', '20 lb braided fishing line 300 yards', 'Cuts through cabbage weeds and powers clean hooksets on big spoons and crankbaits.'),
+            ('Weedless Spoons & Inline Bucktail Spinners', 'northern pike fishing spoons inline spinners kit', 'Classic search baits for shallow spring bays, weed edges, and rocky points.'),
+            ('Long-Nose Pike Jaw Spreader & Hook Pliers', 'long nose 11 inch fishing pliers pike unhooking', 'Keeps fingers well clear of pike teeth and gill rakers during quick catch-and-release.'),
+        ],
+    },
+    '/species/giant-trevally/': {
+        'eyebrow': 'GIANT TREVALLY (GT) GEAR',
+        'title': 'Heavy-duty popping and reef gear for giant trevally',
+        'intro': 'Reef-edge GTs test every connection—invest in heavy braid, split-ring pliers, and abrasion-resistant shock leaders.',
+        'items': [
+            ('80–100 lb Braided Saltwater Mainline', '80 lb braided saltwater fishing line 300 yards', 'Provides high drag stopping power before reef-running GTs cut off on coral heads.'),
+            ('Heavy Saltwater Topwater Poppers & Stickbaits', 'heavy saltwater topwater popping lures gt', 'Built with through-wire frames to withstand explosive reef-crest strikes.'),
+            ('Heavy-Duty Split-Ring & Crimping Pliers', 'heavy duty saltwater split ring pliers stainless', 'Rigs heavy terminal swivels, assist hooks, and upgraded single barbless reef hooks.'),
+            ('Casting Finger Guard & Offshore Sun Gloves', 'saltwater popping casting finger guard fishing gloves', 'Protects index fingers during repeated full-power casts with heavy braided line.'),
+        ],
+    },
+    '/species/copper-shark/': {
+        'eyebrow': 'SURF & COASTAL SHARK GEAR',
+        'title': 'Circle hooks, leaders, and release tools for coastal sharks',
+        'intro': 'Non-offset inline circle hooks and long-handle release tools protect both angler and shark during shore or boat releases.',
+        'items': [
+            ('Non-Offset Inline Circle Hooks (8/0–10/0)', 'non offset inline circle hooks 8/0 10/0 saltwater', 'Promotes clean corner-of-mouth hooksets and meets common marine circle-hook rules.'),
+            ('Heavy Monofilament & Wire Bite Leader Kit', 'heavy saltwater wire leader shark rig crimps', 'Resists rough shark skin and teeth during long coastal runs.'),
+            ('Long-Handle Saltwater Dehooker & Bolt Cutters', 'long handle saltwater fish dehooker release tool', 'Allows safe, fast hook removal or cutting at the water line without lifting large sharks.'),
+            ('Saltwater Sand Spike Rod Holder', 'heavy duty surf fishing sand spike rod holder', 'Secures long surf rods upright above breaking waves while keeping reels sand-free.'),
+        ],
+    },
+    '/species/gummy-shark/': {
+        'eyebrow': 'GUMMY SHARK RIGGING GEAR',
+        'title': 'Bottom-rigging and measuring gear for gummy shark',
+        'intro': 'Paternoster and running-sinker rigs with clean circle hooks and a waterproof ruler make measuring partial length fast.',
+        'items': [
+            ('Inline Circle Hooks (5/0–7/0 Saltwater)', 'inline circle hooks 6/0 7/0 saltwater fishing', 'Cleanly hooks bottom-feeding gummy sharks on fresh fish fillets or squid strips.'),
+            ('Heavy Monofilament Trace Leader (40–60 lb)', '50 lb monofilament fishing leader saltwater', 'Stands up to gummy shark crushing plates and abrasive sandy-channel bottoms.'),
+            ('Non-Lead Sinkers & Heavy Swivels Kit', 'saltwater bottom fishing sinkers swivels beads kit', 'Holds bait anchored on tide-swept channels and bay drop-offs.'),
+            ('Waterproof Fish Measuring Mat / Ruler', 'waterproof fish measuring mat ruler cm inches', 'Verifies legal partial-length measurements accurately before keeping any catch.'),
+        ],
+    },
+    '/species/pacific-bluefin-tuna/': {
+        'eyebrow': 'OFFSHORE BLUEFIN TUNA GEAR',
+        'title': 'Heavy offshore leader, jigging, and sun essentials',
+        'intro': 'Long-range and offshore tuna charters supply heavy rods on request—bring fresh fluorocarbon, crimps, and deck comfort gear.',
+        'items': [
+            ('Heavy Fluorocarbon Offshore Leader (60–130 lb)', '80 lb fluorocarbon offshore tuna leader line', 'Low-visibility abrasion resistance for finicky Pacific bluefin tuna bites.'),
+            ('Heavy Offshore Vertical & Knife Jigs', 'offshore saltwater knife jigs bluefin tuna 200g', 'Reaches deep metered tuna schools quickly during dusk and night drift bites.'),
+            ('Non-Slip Saltwater Deck Boots', 'waterproof non slip boat deck boots fishing', 'Keeps footing stable on wet offshore rails during long stand-up fights.'),
+            ('Polarized Offshore Sunglasses & Dry Bag', 'polarized blue mirror fishing sunglasses dry bag', 'Cuts open-ocean glare and keeps spare layers dry in the cockpit.'),
+        ],
+    },
+    '/species/wels-catfish/': {
+        'eyebrow': 'HEAVY CATFISH GEAR',
+        'title': 'Heavy rods, line, and landing gear for wels catfish',
+        'intro': 'Large river and lake catfish demand thick abrasion-resistant mainline, strong swivels, and unhooking mats for safe release.',
+        'items': [
+            ('Heavy Braided Mainline (50–80 lb)', '65 lb braided fishing line 300 yards', 'Built for heavy river snags and powerful bottom-hugging catfish runs.'),
+            ('Heavy-Duty Catfish Circle & Treble Terminal Kit', 'heavy duty catfish swivels beads sinker slides', 'Keeps bottom rigs tangle-free and reliable under high drag pressure.'),
+            ('Padded Fish Unhooking Mat & Landing Gloves', 'padded fish unhooking mat catfish landing gloves', 'Protects large catch-and-release catfish on rocky banks and shields hands from abrasive pads.'),
+            ('Waterproof Rechargeable Night Headlamp', 'waterproof rechargeable fishing headlamp red light', 'Essential for dusk and overnight bank sessions when catfish feed actively.'),
+        ],
+    },
 }
 
 # Unambiguous fishing gear / tackle / safety / fly-tying terms matched against page prose & tables.

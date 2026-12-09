@@ -549,6 +549,31 @@ MAX_1209_C3 = {
 }
 ANSWER_PAGES += [path for paths in MAX_1209_C3.values() for path in paths]
 
+MAX_1209_C4 = {
+    'Tools and calendars': [
+        '/tools/fishing-rod-power-action-chart/',
+        '/tools/fishing-sinker-weight-chart/',
+        '/tools/fly-line-weight-chart/',
+    ],
+    'Fish and local names': [
+        '/species/rainbow-trout/',
+        '/species/largemouth-bass/',
+        '/species/striped-bass/',
+        '/species/lake-trout/',
+    ],
+    'Waters and trip guides': [
+        '/north-america/united-states/alaska/tanana-drainage-remote-lodge-and-expedition/',
+        '/north-america/united-states/south-carolina/lake-murray-lake-and-reservoir-bass/',
+        '/north-america/united-states/illinois/kankakee-river-river-smallmouth-and-bass/',
+        '/north-america/united-states/virginia/shenandoah-river-river-smallmouth-and-bass/',
+        '/north-america/united-states/illinois/rend-lake-panfish-and-family-fishing/',
+        '/north-america/united-states/west-virginia/summersville-lake-lake-and-reservoir-bass/',
+        '/north-america/united-states/utah/green-river-below-flaming-gorge-river-trout-and-grayling/',
+        '/north-america/united-states/texas/matagorda-bay-inshore-estuary-fishing/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1209_C4.values() for path in paths]
+
 
 
 def feeds(dist, pages, root, origin):
@@ -626,6 +651,9 @@ def feeds(dist, pages, root, origin):
         topics.setdefault(topic, [])
         topics[topic] += paths
     for topic, paths in MAX_1209_C3.items():
+        topics.setdefault(topic, [])
+        topics[topic] += paths
+    for topic, paths in MAX_1209_C4.items():
         topics.setdefault(topic, [])
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
@@ -793,6 +821,9 @@ def recovery_links(pages):
         ('/tools/ice-thickness-safety-chart/', 'Safe ice thickness chart', 'Minnesota DNR clear-ice and white-ice guidelines plus Michigan and Wisconsin DNR safety gear advice'),
         ('/tools/fishing-hook-size-chart/', 'Fishing hook size chart', 'interactive #16 to 10/0 species selector plus ASMFC, FWC, VMRC and NOAA circle-hook rules'),
         ('/tools/fishing-line-spool-calculator/', 'Fishing line spool calculator', 'reel line capacity and monofilament backing math plus IGFA line rules'),
+        ('/tools/fishing-rod-power-action-chart/', 'Fishing rod power and action chart', 'interactive rod matcher with bend curves and Minnesota DNR, NYSDEC and Virginia DWR setups'),
+        ('/tools/fishing-sinker-weight-chart/', 'Fishing sinker weight chart', 'exact NIST oz-to-gram converter, five sinker shapes and NH, ME, VT, NY and Yellowstone lead laws'),
+        ('/tools/fly-line-weight-chart/', 'Fly line weight and tippet chart', 'AFFTA 1-wt to 12-wt grain weights and 0X–8X tippet diameters with PA Fish & Boat and TPWD guides'),
         ('/trip-types/buoy-10-salmon/', 'Buoy 10 salmon fishing', 'season plan by date, size limits and endorsements'),
         ('/trips/eglinton-river/', 'Eglinton River, New Zealand', 'Nov–May trout season, 2-fish limit and bank/wading rules'),
         ('/north-america/united-states/south-dakota/waubay-lake-ice-fishing/', 'Waubay Lake ice fishing', 'South Dakota species limits, 4-line rule and refuge checks'),

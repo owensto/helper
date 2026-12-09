@@ -878,6 +878,7 @@
         "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaInteriorTanana.main"
       ],
       "researchSourceUrls": [
+        "https://www.adfg.alaska.gov/index.cfm?adfg=sportlicense.main",
         "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaInteriorTanana.fishingInfo",
         "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaInteriorTanana.fishingOpps&fishery=Tanana+Drainage+Stocked+Lakes",
         "https://www.newsreleasearchive.adfg.alaska.gov/index.cfm?adfg=ByAreaInteriorTanana.fishingInfo",
@@ -8658,10 +8659,10 @@
           "speciesId": "rainbow-trout",
           "commonName": "Rainbow trout",
           "sourceUrls": [
-            "https://www.visitutah.com/things-to-do/fishing/green-river"
+            "https://wildlife.utah.gov/guidebooks/fishing_guidebook.pdf"
           ],
           "scopeNotes": [
-            "Visit Utah names this species in this water. This does not establish current harvest rules."
+            "2026 Utah Fishing Guidebook sets Green River below Flaming Gorge trout slot and artificial-only rules."
           ],
           "status": "reviewed-source",
           "seasons": [],
@@ -8673,10 +8674,10 @@
           "speciesId": "sea-trout",
           "commonName": "Brown trout",
           "sourceUrls": [
-            "https://www.visitutah.com/things-to-do/fishing/green-river"
+            "https://wildlife.utah.gov/guidebooks/fishing_guidebook.pdf"
           ],
           "scopeNotes": [
-            "Visit Utah names this species in this water. This does not establish current harvest rules."
+            "2026 Utah Fishing Guidebook sets Green River below Flaming Gorge trout slot and artificial-only rules."
           ],
           "status": "reviewed-source",
           "seasons": [],
@@ -8690,7 +8691,7 @@
       "methods": [],
       "methodStatus": "unverified",
       "sourceUrls": [
-        "https://www.visitutah.com/things-to-do/fishing/green-river"
+        "https://wildlife.utah.gov/guidebooks/fishing_guidebook.pdf"
       ],
       "researchSourceUrls": [
         "https://wildlife.utah.gov/guidebooks/fishing_guidebook_2026.pdf",
@@ -13514,6 +13515,7 @@
         "https://dnr.illinois.gov/parks/activity/park.waynefitzgerrell.html"
       ],
       "researchSourceUrls": [
+        "https://www.ifishillinois.org/site-documents/FishingDigest.pdf",
         "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/publications/documents/00000187.pdf",
         "https://dnr.illinois.gov/parks/activity/park.waynefitzgerrell.html",
         "https://dnr.illinois.gov/parks/park.waynefitzgerrell",
@@ -13655,6 +13657,7 @@
         "https://dnr.illinois.gov/press-release.16653.html"
       ],
       "researchSourceUrls": [
+        "https://www.ifishillinois.org/site-documents/FishingDigest.pdf",
         "https://dnr.illinois.gov/parks/activity/park.kankakeeriver.html",
         "https://dnr.illinois.gov/parks/park.kankakeeriver.html",
         "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/publications/documents/00000924.pdf",
@@ -19625,6 +19628,8 @@
         "https://dwr.virginia.gov/fishing/regulations/nongame/"
       ],
       "researchSourceUrls": [
+        "https://dwr.virginia.gov/wp-content/uploads/media/creel-and-length-limits.pdf",
+        "https://dwr.virginia.gov/wp-content/uploads/media/2026-Freshwater-Fishing-Regulations.pdf",
         "https://dwr.virginia.gov/waterbody/shenandoah-river-main-stem/",
         "https://dwr.virginia.gov/wp-content/uploads/2016-fishing-regulations.pdf",
         "https://dwr.virginia.gov/waterbody/shenandoah-river-north-fork/",
@@ -22163,6 +22168,7 @@
         "https://www.dnr.sc.gov/water/lakes/murray.pdf"
       ],
       "researchSourceUrls": [
+        "https://www.dnr.sc.gov/regs/fishing.html",
         "https://www.dnr.sc.gov/aquaticed/pdf/Lakemurrayfc.pdf",
         "https://www.dnr.sc.gov/water/lakes/murray.pdf",
         "https://dnr.sc.gov/lakes/murray/description.html",
@@ -26082,14 +26088,66 @@
       "country": "United States",
       "state": "Texas",
       "region": "North America",
-      "status": "unverified",
-      "targets": [],
+      "status": "source-linked",
+      "targets": [
+        {
+          "speciesId": "red-drum",
+          "commonName": "Red drum",
+          "sourceUrls": [
+            "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits"
+          ],
+          "scopeNotes": [
+            "TPWD 2026–2027 statewide saltwater bag and length limits cover Matagorda Bay red drum."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "spotted-seatrout",
+          "commonName": "Spotted seatrout",
+          "sourceUrls": [
+            "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/seatrout-bag-length-limits"
+          ],
+          "scopeNotes": [
+            "TPWD 2026–2027 statewide saltwater bag and length limits cover Matagorda Bay spotted seatrout."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "black-drum",
+          "commonName": "Black drum",
+          "sourceUrls": [
+            "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits"
+          ],
+          "scopeNotes": [
+            "TPWD 2026–2027 statewide saltwater bag and length limits cover Matagorda Bay black drum."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        }
+      ],
       "seasons": [],
       "seasonStatus": "unverified",
       "methods": [],
       "methodStatus": "unverified",
-      "sourceUrls": [],
+      "sourceUrls": [
+        "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits",
+        "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/seatrout-bag-length-limits"
+      ],
       "researchSourceUrls": [
+        "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/flounder-bag-length-limits",
+        "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/seatrout-bag-length-limits",
+        "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits",
         "https://tpwd.texas.gov/fishboat/fish/action/waterecords.php?WB_code=3360",
         "https://tpwd.texas.gov/fishboat/fish/action/alltackle.php?WB_code=3360",
         "https://tpwd.texas.gov/huntwild/hunt/wma/find_a_wma/list/?activity=fishing&id=48",
