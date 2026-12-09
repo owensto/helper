@@ -1,0 +1,111 @@
+{
+  "page": "/species/swordfish/",
+  "afterHeading": "How do you recognize a swordfish",
+  "title": "Swordfish, sailfish, blue marlin or white marlin? Field ID key",
+  "intro": "Choose what you see on the bill, pelvic fins, and first dorsal fin. Every trait comes from Florida Museum of Natural History billfish profiles.",
+  "names": {
+    "swordfish": "swordfish (Xiphias gladius)",
+    "sailfish": "Atlantic sailfish (Istiophorus platypterus)",
+    "blue_marlin": "blue marlin (Makaira nigricans)",
+    "white_marlin": "white marlin (Kajikia albida)"
+  },
+  "note": "This key matches published museum traits and is not a legal identification. U.S. Atlantic HMS minimum sizes and permits differ sharply between swordfish (47 in LJFL), blue marlin (99 in LJFL), white marlin (66 in LJFL), and sailfish (63 in LJFL).",
+  "traits": [
+    {
+      "id": "bill_shape",
+      "question": "What is the cross-section shape of the upper bill?",
+      "options": [
+        {
+          "label": "Long, flat, sword-like oval in cross-section",
+          "points": {
+            "swordfish": 5,
+            "sailfish": 0,
+            "blue_marlin": 0,
+            "white_marlin": 0
+          }
+        },
+        {
+          "label": "Round or circular in cross-section",
+          "points": {
+            "swordfish": 0,
+            "sailfish": 2,
+            "blue_marlin": 2,
+            "white_marlin": 2
+          }
+        }
+      ],
+      "sourceLabel": "Florida Museum: swordfish profile",
+      "sourceUrl": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/xiphias-gladius/"
+    },
+    {
+      "id": "pelvic_fins",
+      "question": "Check beneath the pectoral fins: are pelvic fins present, and do adults have scales and jaw teeth?",
+      "options": [
+        {
+          "label": "No pelvic fins; adults also lack scales and jaw teeth",
+          "points": {
+            "swordfish": 5,
+            "sailfish": 0,
+            "blue_marlin": 0,
+            "white_marlin": 0
+          }
+        },
+        {
+          "label": "Slender pelvic fins are present below the pectoral fins",
+          "points": {
+            "swordfish": 0,
+            "sailfish": 2,
+            "blue_marlin": 2,
+            "white_marlin": 2
+          }
+        }
+      ],
+      "sourceLabel": "Florida Museum: swordfish profile",
+      "sourceUrl": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/xiphias-gladius/"
+    },
+    {
+      "id": "dorsal_fin",
+      "question": "What shape is the first dorsal fin?",
+      "options": [
+        {
+          "label": "Tall, curved first dorsal fin separated from a very small second dorsal fin",
+          "points": {
+            "swordfish": 4,
+            "sailfish": 0,
+            "blue_marlin": 0,
+            "white_marlin": 0
+          }
+        },
+        {
+          "label": "Huge sail-like first dorsal fin much taller than body depth running most of the back (longest near the 20th ray)",
+          "points": {
+            "swordfish": 0,
+            "sailfish": 5,
+            "blue_marlin": 0,
+            "white_marlin": 0
+          }
+        },
+        {
+          "label": "High pointed front lobe sloping steeply backward; net-like hexagonal lateral line on a cylindrical body",
+          "points": {
+            "swordfish": 0,
+            "sailfish": 0,
+            "blue_marlin": 5,
+            "white_marlin": 0
+          }
+        },
+        {
+          "label": "Large rounded front lobe taller than body depth tapering abruptly around the 12th ray on a compressed body",
+          "points": {
+            "swordfish": 0,
+            "sailfish": 0,
+            "blue_marlin": 0,
+            "white_marlin": 5
+          }
+        }
+      ],
+      "sourceLabel": "Florida Museum: sailfish, blue marlin & white marlin profiles",
+      "sourceUrl": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/istiophorus-platypterus/"
+    }
+  ]
+}

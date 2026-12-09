@@ -1,0 +1,120 @@
+{
+  "page": "/species/bull-shark/",
+  "afterHeading": "How do you identify a bull shark",
+  "title": "Bull, sandbar, blacktip or lemon shark? Field ID key",
+  "intro": "Choose what you see on the snout, dorsal fins, and fin tips. Every trait comes from Florida Museum of Natural History species profiles.",
+  "names": {
+    "bull": "bull shark (Carcharhinus leucas)",
+    "sandbar": "sandbar shark (Carcharhinus plumbeus)",
+    "blacktip": "blacktip shark (Carcharhinus limbatus)",
+    "lemon": "lemon shark (Negaprion brevirostris)"
+  },
+  "note": "This key matches published museum traits and is not a legal identification. Sandbar and lemon sharks are prohibited for recreational harvest in U.S. Atlantic federal and Florida state waters; if you cannot positively identify a shark, release it immediately without removing it from the water.",
+  "traits": [
+    {
+      "id": "snout",
+      "question": "How is the snout shaped?",
+      "options": [
+        {
+          "label": "Short, broad, blunt and rounded (shorter than mouth width)",
+          "points": {
+            "bull": 3,
+            "sandbar": 2,
+            "blacktip": 0,
+            "lemon": 3
+          }
+        },
+        {
+          "label": "Longer and more pointed",
+          "points": {
+            "bull": 0,
+            "sandbar": 0,
+            "blacktip": 4,
+            "lemon": 0
+          }
+        }
+      ],
+      "sourceLabel": "Florida Museum: bull shark profile",
+      "sourceUrl": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/carcharhinus-leucas/"
+    },
+    {
+      "id": "dorsal_fins",
+      "question": "Compare the size and placement of the first and second dorsal fins.",
+      "options": [
+        {
+          "label": "Large, broadly triangular first dorsal fin with a much smaller second dorsal and no interdorsal ridge",
+          "points": {
+            "bull": 4,
+            "sandbar": 0,
+            "blacktip": 1,
+            "lemon": 0
+          }
+        },
+        {
+          "label": "Notably tall triangular first dorsal fin originating over or slightly ahead of the pectoral fin insertion",
+          "points": {
+            "bull": 0,
+            "sandbar": 4,
+            "blacktip": 0,
+            "lemon": 0
+          }
+        },
+        {
+          "label": "First and second dorsal fins are triangular and nearly equal in size; first dorsal sits behind the pectoral fins",
+          "points": {
+            "bull": 0,
+            "sandbar": 0,
+            "blacktip": 0,
+            "lemon": 5
+          }
+        },
+        {
+          "label": "First dorsal originates over or slightly behind pectoral inner insertion with a short free rear tip",
+          "points": {
+            "bull": 1,
+            "sandbar": 0,
+            "blacktip": 3,
+            "lemon": 0
+          }
+        }
+      ],
+      "sourceLabel": "Florida Museum: sandbar & lemon shark profiles",
+      "sourceUrl": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/carcharhinus-plumbeus/"
+    },
+    {
+      "id": "fin_tips",
+      "question": "Do the fins have distinct black tips?",
+      "options": [
+        {
+          "label": "Pale to dark grey back; adults have dusky or unmarked fin tips (young may show dark tips that fade)",
+          "points": {
+            "bull": 3,
+            "sandbar": 2,
+            "blacktip": 0,
+            "lemon": 1
+          }
+        },
+        {
+          "label": "First and second dorsal, pectoral fins, and lower tail lobe are black-tipped, while the anal fin is unmarked",
+          "points": {
+            "bull": 0,
+            "sandbar": 0,
+            "blacktip": 4,
+            "lemon": 0
+          }
+        },
+        {
+          "label": "Plain greyish-brown to yellow-brown fins with no black tips and a stout body",
+          "points": {
+            "bull": 1,
+            "sandbar": 2,
+            "blacktip": 0,
+            "lemon": 3
+          }
+        }
+      ],
+      "sourceLabel": "Florida Museum: blacktip shark profile",
+      "sourceUrl": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/carcharhinus-limbatus/"
+    }
+  ]
+}

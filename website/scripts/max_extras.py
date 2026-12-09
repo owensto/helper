@@ -152,6 +152,7 @@ PLACES = {
     '/continents/oceania/regions/australia/': ('<section class="section library-section">', '</section>'),
     '/countries/bahamas/': ('<section class="section library-section">', '</section>'),
     '/north-america/united-states/south-carolina/': ('<section class="section library-section">', '<section class="wrap prose-block" data-related-collections>'),
+    '/north-america/united-states/north-carolina/': ('<section class="section library-section">', '<section class="wrap prose-block" data-related-collections>'),
     '/continents/europe/regions/alpine-adriatic/': ('<section class="section library-section">', '</section>'),
     '/continents/south-america/regions/patagonia-southern-cone/': ('<section class="section library-section">', '</section>'),
     '/trip-types/': ('<section class="wrap section">', '</section>'),

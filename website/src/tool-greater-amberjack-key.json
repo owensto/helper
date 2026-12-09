@@ -1,0 +1,111 @@
+{
+  "page": "/species/greater-amberjack/",
+  "afterHeading": "How do you tell a greater amberjack from an almaco",
+  "title": "Greater amberjack, almaco jack, banded rudderfish or lesser amberjack? Field ID key",
+  "intro": "Choose what you see on the dorsal/anal fin lobe, anal fin length, body depth, and gill rakers. Every trait comes from Florida FWC jack identification profiles.",
+  "names": {
+    "greater": "greater amberjack (Seriola dumerili)",
+    "almaco": "almaco jack (Seriola rivoliana)",
+    "rudderfish": "banded rudderfish (Seriola zonata)",
+    "lesser": "lesser amberjack (Seriola fasciata)"
+  },
+  "note": "This key matches published FWC field traits and is not a legal identification. Greater amberjack, lesser amberjack, and banded rudderfish have strict federal and state size, bag, and seasonal closures that differ from almaco jack.",
+  "traits": [
+    {
+      "id": "fin_lobe",
+      "question": "How tall is the front lobe of the second dorsal and anal fin?",
+      "options": [
+        {
+          "label": "Low front lobe on the second dorsal and anal fins",
+          "points": {
+            "greater": 3,
+            "almaco": 0,
+            "rudderfish": 2,
+            "lesser": 2
+          }
+        },
+        {
+          "label": "High and elongated front lobe on both dorsal and anal fins on a deep, compressed body",
+          "points": {
+            "greater": 0,
+            "almaco": 5,
+            "rudderfish": 0,
+            "lesser": 0
+          }
+        }
+      ],
+      "sourceLabel": "Florida FWC: almaco jack profile",
+      "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/jacks/almaco-jack/"
+    },
+    {
+      "id": "anal_length",
+      "question": "Compare the base length of the anal fin to the second dorsal fin.",
+      "options": [
+        {
+          "label": "Anal fin is about 2/3 the length of the second dorsal fin",
+          "points": {
+            "greater": 3,
+            "almaco": 2,
+            "rudderfish": 0,
+            "lesser": 3
+          }
+        },
+        {
+          "label": "Anal fin is about half (1/2) the length of the second dorsal fin, with white tips on the tail",
+          "points": {
+            "greater": 0,
+            "almaco": 0,
+            "rudderfish": 5,
+            "lesser": 0
+          }
+        }
+      ],
+      "sourceLabel": "Florida FWC: banded rudderfish profile",
+      "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/jacks/banded-rudderfish/"
+    },
+    {
+      "id": "gill_rakers_and_body",
+      "question": "Check the body profile, eye proportion, and gill rakers (if inspecting a kept fish).",
+      "options": [
+        {
+          "label": "Slender body, dark stripe from nose to first dorsal fin, 11–19 gill rakers per gill arch; common to ~40 in",
+          "points": {
+            "greater": 4,
+            "almaco": 0,
+            "rudderfish": 0,
+            "lesser": 0
+          }
+        },
+        {
+          "label": "Proportionately larger eye and deeper body than greater amberjack, 21–24 gill rakers per arch; usually under 20 in",
+          "points": {
+            "greater": 0,
+            "almaco": 0,
+            "rudderfish": 0,
+            "lesser": 5
+          }
+        },
+        {
+          "label": "Deep, compressed body; common to 35 in (10 lb); dark stripe from mouth through eye",
+          "points": {
+            "greater": 0,
+            "almaco": 4,
+            "rudderfish": 0,
+            "lesser": 0
+          }
+        },
+        {
+          "label": "Slender body usually under 24 in (10 lb); juveniles have 6 dark vertical bars on the sides",
+          "points": {
+            "greater": 0,
+            "almaco": 0,
+            "rudderfish": 4,
+            "lesser": 0
+          }
+        }
+      ],
+      "sourceLabel": "Florida FWC: greater amberjack & lesser amberjack profiles",
+      "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/jacks/greater-amberjack/"
+    }
+  ]
+}

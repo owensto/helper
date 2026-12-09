@@ -1,0 +1,129 @@
+{
+  "page": "/species/pumpkinseed/",
+  "afterHeading": "How do you tell a pumpkinseed from a bluegill",
+  "title": "Pumpkinseed, bluegill, redear or green sunfish? Field ID key",
+  "intro": "Choose what you see on the ear flap, mouth size, cheeks and fins. Every trait comes from Ontario Ministry of Natural Resources and Missouri Department of Conservation field guides.",
+  "names": {
+    "pumpkinseed": "pumpkinseed (Lepomis gibbosus)",
+    "bluegill": "bluegill (Lepomis macrochirus)",
+    "redear": "redear sunfish (Lepomis microlophus)",
+    "green": "green sunfish (Lepomis cyanellus)"
+  },
+  "note": "This key matches published field traits and is not a legal identification. Sunfish species can hybridize in ponds and lakes; check state or provincial panfish limits before keeping any fish.",
+  "traits": [
+    {
+      "id": "ear_flap",
+      "question": "What does the gill-cover ear flap (operculum) look like?",
+      "options": [
+        {
+          "label": "Black ear flap with a distinct bright red or orange spot on the rear edge",
+          "points": {
+            "pumpkinseed": 4,
+            "bluegill": 0,
+            "redear": 1,
+            "green": 0
+          }
+        },
+        {
+          "label": "Black ear flap with a whitish border and a prominent red or orange spot",
+          "points": {
+            "pumpkinseed": 1,
+            "bluegill": 0,
+            "redear": 4,
+            "green": 0
+          }
+        },
+        {
+          "label": "Solid dark black ear flap with no red or orange edge",
+          "points": {
+            "pumpkinseed": 0,
+            "bluegill": 4,
+            "redear": 0,
+            "green": 1
+          }
+        },
+        {
+          "label": "Black ear flap edged with pale white/yellow on a thick-bodied sunfish",
+          "points": {
+            "pumpkinseed": 0,
+            "bluegill": 0,
+            "redear": 0,
+            "green": 3
+          }
+        }
+      ],
+      "sourceLabel": "Ontario MNR: pumpkinseed",
+      "sourceUrl": "https://www.ontario.ca/page/pumpkinseed"
+    },
+    {
+      "id": "mouth_size",
+      "question": "How far back does the upper jaw reach when the mouth is closed?",
+      "options": [
+        {
+          "label": "Small mouth — upper jaw does not extend past the front or middle of the eye",
+          "points": {
+            "pumpkinseed": 2,
+            "bluegill": 2,
+            "redear": 2,
+            "green": 0
+          }
+        },
+        {
+          "label": "Large mouth — upper jaw extends back to about the middle of the eye",
+          "points": {
+            "pumpkinseed": 0,
+            "bluegill": 0,
+            "redear": 0,
+            "green": 4
+          }
+        }
+      ],
+      "sourceLabel": "Missouri Department of Conservation: green sunfish",
+      "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/green-sunfish"
+    },
+    {
+      "id": "cheek_and_fins",
+      "question": "What markings show on the cheeks, soft dorsal fin, and fin edges?",
+      "options": [
+        {
+          "label": "Wavy turquoise or blue-green streaks on the cheeks; no dark blotch on the rear soft dorsal fin",
+          "points": {
+            "pumpkinseed": 4,
+            "bluegill": 0,
+            "redear": 0,
+            "green": 0
+          }
+        },
+        {
+          "label": "Dark blotch near the base of the rear soft dorsal fin; long pointed pectoral fins; no wavy turquoise cheek streaks",
+          "points": {
+            "pumpkinseed": 0,
+            "bluegill": 4,
+            "redear": 0,
+            "green": 0
+          }
+        },
+        {
+          "label": "Deep slab-sided olive-gold body with vertical bars and no dark blotch at the base of the soft dorsal fin",
+          "points": {
+            "pumpkinseed": 0,
+            "bluegill": 0,
+            "redear": 3,
+            "green": 0
+          }
+        },
+        {
+          "label": "Blue mottlings and streaks on the head plus white or salmon-tipped dorsal, anal, and tail fins",
+          "points": {
+            "pumpkinseed": 0,
+            "bluegill": 0,
+            "redear": 0,
+            "green": 4
+          }
+        }
+      ],
+      "sourceLabel": "Missouri Department of Conservation: bluegill & redear sunfish",
+      "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/bluegill"
+    }
+  ]
+}

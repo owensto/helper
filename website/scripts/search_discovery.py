@@ -479,6 +479,24 @@ MAX_1209_C1 = {
     ],
 }
 ANSWER_PAGES += [path for paths in MAX_1209_C1.values() for path in paths]
+MAX_1209_DAILY = {
+    'Fish and local names': [
+        '/species/pumpkinseed/',
+        '/species/bull-shark/',
+        '/species/swordfish/',
+        '/species/greater-amberjack/',
+    ],
+    'Waters and trip guides': [
+        '/north-america/united-states/north-carolina/',
+        '/north-america/united-states/washington/potholes-reservoir-walleye-and-reservoir-fishing/',
+        '/north-america/united-states/alaska/seward-resurrection-bay-coastal-salmon/',
+        '/north-america/united-states/michigan/grand-traverse-bay-lake-and-reservoir-bass/',
+        '/north-america/united-states/missouri/lake-of-the-ozarks-lake-and-reservoir-bass/',
+        '/north-america/united-states/north-dakota/devils-lake-walleye-and-reservoir-fishing/',
+        '/north-america/united-states/montana/yellowstone-river-paradise-valley-river-trout-and-grayling/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1209_DAILY.values() for path in paths]
 
 
 
@@ -550,6 +568,8 @@ def feeds(dist, pages, root, origin):
     for topic, paths in MAX_1208_C50.items():
         topics[topic] += paths
     for topic, paths in MAX_1209_C1.items():
+        topics[topic] += paths
+    for topic, paths in MAX_1209_DAILY.items():
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
     topics['Tide charts'] = ['/tides/'] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)
