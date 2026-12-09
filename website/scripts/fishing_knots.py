@@ -98,7 +98,7 @@ def install(pages, root, add):
             'Utah DWR, Iowa DNR, NJDEP',
             [
                 'Run the line through the hook eye, pull 5 to 6 inches back parallel to the standing line, and form a loop by laying the tag end back over the doubled line.',
-                'Wrap the tag end around the doubled line and through the inside of the loop 5 to 6 times (NJDEP notes 4 to 5 turns for basic mono).',
+                'Wrap the tag end around the doubled line and through the inside of the loop 5 to 6 times (NJDEP says 4 to 5 turns).',
                 'Moisten the coils and pull the tag end gently so the turns snug neatly together without fully locking down.',
                 'Pull the standing line firmly to slide the knot tight against the hook eye (or reel arbor) and trim the tag end.',
             ],
@@ -108,7 +108,7 @@ def install(pages, root, add):
             'Double Uni Knot',
             'Joining main line to a leader (including braid to mono/fluoro)',
             'Braid to fluoro/mono, mono to mono',
-            'Utah DWR, Iowa DNR',
+            'Utah DWR (names the knot)',
             [
                 'Overlap about 6 to 8 inches of the two lines side by side pointing in opposite directions.',
                 'With the first tag end, form a loop and wrap 5 to 6 turns around both lines inside the loop, then pull that tag end to snug the first uni knot.',
@@ -146,11 +146,11 @@ def install(pages, root, add):
 
     faq = [
         ('What are the three most useful fishing knots to learn first?', 'Utah DWR, NJDEP Fish & Wildlife, and Iowa DNR all highlight the Palomar knot, Improved Clinch knot, and Uni knot. Mastering those three covers tying hooks, lures, swivels, reel arbors, and line-to-leader joins (with a Double Uni).'),
-        ('Which fishing knot is best for braided line?', 'Utah DWR specifically recommends the Palomar knot for braided fishing line and large hooks because doubling the line through the eye reduces slipping. For joining braid to a fluorocarbon or monofilament leader, use a Double Uni knot.'),
+        ('Which fishing knot is best for braided line?', 'Utah DWR specifically recommends the Palomar knot for braided fishing line and large hooks. For joining braid to a fluorocarbon or monofilament leader, use a Double Uni knot.'),
         ('Why do fisheries agencies say to wet every fishing knot before tightening?', 'Moistening the line with water before cinching lubricates the coils, reduces friction heat that weakens monofilament and fluorocarbon, and helps the turns stack cleanly against the hook eye.'),
-        ('How many wraps should an Improved Clinch knot have?', 'U.S. Fish & Wildlife Service, Utah DWR, Iowa DNR, and NJDEP specify 5 to 6 turns around the standing line, with NJDEP noting you should add extra turns on lighter fishing line.'),
-        ('How do you join two fishing lines together?', 'Iowa DNR teaches the Blood knot (5 to 6 turns each side) for joining two similar-diameter lines, and Utah DWR highlights the Double Uni knot for joining main line to a leader.'),
-        ('How close should I trim the tag end on a fishing knot?', 'NJDEP Fish & Wildlife advises cutting the finished tag end cleanly about 1/4 inch from the knot and disposing of scrap line properly so it does not entangle wildlife.'),
+        ('How many wraps should an Improved Clinch knot have?', 'Utah DWR and Iowa DNR say five or six turns around the standing line. U.S. Fish & Wildlife Service and NJDEP say five, and NJDEP adds more turns for lighter line.'),
+        ('How do you join two fishing lines together?', 'Iowa DNR teaches the Blood knot (5 to 6 turns each side) for joining two lines, and Utah DWR highlights the Double Uni knot for joining main line to a leader.'),
+        ('How close should I trim the tag end on a fishing knot?', 'NJDEP Fish & Wildlife advises cutting the finished tag end cleanly about 1/4 inch from the knot and discarding it properly.'),
     ]
 
     howto_steps = [
@@ -169,7 +169,7 @@ def install(pages, root, add):
         )
 
     body = STYLE + '''<div class="tide-page"><section class="tide-hero"><div class="wrap"><span class="eyebrow">CASTWARD / FIELD TOOLS</span><h1>Essential fishing knots: selector &amp; step-by-step guide</h1>
-<p class="tide-lead">Choose your line type and connection below to get the exact agency-recommended fishing knot, wrap count, and cinching rule. Every knot on this page is verified from live public angler guides published by the <a href="''' + UT_URL + '''">Utah DWR</a>, <a href="''' + NJ_URL + '''">NJDEP Fish &amp; Wildlife</a>, <a href="''' + IA_URL + '''">Iowa DNR</a>, <a href="''' + FWS_URL + '''">U.S. Fish &amp; Wildlife Service</a>, and <a href="''' + NY_URL + '''">NYSDEC</a>.</p></div></section>
+<p class="tide-lead">Choose your line type and connection below to get the exact agency-recommended fishing knot, wrap count, and cinching rule. The knots on this page come from public angler guides published by the <a href="''' + UT_URL + '''">Utah DWR</a>, <a href="''' + NJ_URL + '''">NJDEP Fish &amp; Wildlife</a>, <a href="''' + IA_URL + '''">Iowa DNR</a>, <a href="''' + FWS_URL + '''">U.S. Fish &amp; Wildlife Service</a>, and <a href="''' + NY_URL + '''">NYSDEC</a>.</p></div></section>
 <section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Knot guide sections"><a href="#selector">Knot selector</a> · <a href="#comparison">6-knot table</a> · <a href="#diagrams">Diagrams &amp; steps</a> · <a href="#vocabulary">Knot terms</a> · <a href="#knots-faq">Questions</a></nav>
 
@@ -198,7 +198,7 @@ def install(pages, root, add):
 <tr><th scope="row"><a href="#knot-palomar">Palomar Knot</a></th><td>Hooks, lures, swivels, large hooks</td><td>Braid, mono, fluoro</td><td>Doubled line + overhand + pass hook</td><td><a href="''' + UT_URL + '''">Utah DWR</a> · <a href="''' + NJ_URL + '''">NJDEP</a></td></tr>
 <tr><th scope="row"><a href="#knot-improved-clinch">Improved Clinch Knot</a></th><td>General hooks, lures, swivels, flies</td><td>Mono, fluoro</td><td>5–6 turns + double-loop tuck</td><td><a href="''' + FWS_URL + '''">USFWS</a> · <a href="''' + IA_URL + '''">Iowa DNR</a></td></tr>
 <tr><th scope="row"><a href="#knot-uni">Uni Knot</a></th><td>Hooks, lures, flies, reel spool arbor</td><td>Mono, fluoro, braid</td><td>5–6 turns inside sliding loop</td><td><a href="''' + IA_URL + '''">Iowa DNR</a> · <a href="''' + UT_URL + '''">Utah DWR</a></td></tr>
-<tr><th scope="row"><a href="#knot-double-uni">Double Uni Knot</a></th><td>Braid-to-leader or line-to-line join</td><td>Braid, fluoro, mono</td><td>5–6 turns per side, slid together</td><td><a href="''' + UT_URL + '''">Utah DWR</a></td></tr>
+<tr><th scope="row"><a href="#knot-double-uni">Double Uni Knot</a></th><td>Braid-to-leader or line-to-line join</td><td>Braid, fluoro, mono</td><td>Two Uni knots tied back to back, slid together</td><td><a href="''' + UT_URL + '''">Utah DWR</a></td></tr>
 <tr><th scope="row"><a href="#knot-blood">Blood Knot</a></th><td>Joining two lines of similar diameter</td><td>Mono, fluoro</td><td>5–6 turns each side through center</td><td><a href="''' + IA_URL + '''">Iowa DNR</a></td></tr>
 <tr><th scope="row"><a href="#knot-surgeons-loop">Surgeon's End Loop</a></th><td>Loop at the end of line or rig</td><td>Mono, fluoro, braid</td><td>Doubled 4 in line passed through twice</td><td><a href="''' + NJ_URL + '''">NJDEP Fish &amp; Wildlife</a></td></tr>
 </tbody></table></div></section>
@@ -251,7 +251,7 @@ def install(pages, root, add):
             },
             {
                 '@type': 'HowTo',
-                'name': 'How to tie reliable fishing knots without line slip',
+                'name': 'Step-by-step tying instructions',
                 'step': [{'@type': 'HowToStep', 'position': i + 1, 'name': t, 'text': d} for i, (t, d) in enumerate(howto_steps)]
             },
             {

@@ -76,10 +76,10 @@ def install(pages, root, add):
     faq = [
         ('How do you calculate fish weight from length and girth?', 'For most freshwater and saltwater gamefish, South Carolina DNR and Texas Parks & Wildlife use (Girth × Girth × Length) ÷ 800, with both measurements in inches and the result in pounds. For example, a 36-inch red drum with a 19-inch girth estimates to (19 × 19 × 36) ÷ 800 = 16.25 pounds.'),
         ('How do you estimate fish weight with length only (no girth)?', 'Wisconsin DNR publishes three length-only formulas in inches: Walleye = (Length × Length × Length) ÷ 2,700; Northern Pike = (Length × Length × Length) ÷ 3,500; and Sunfish = (Length × Length × Length) ÷ 1,200. A 16-inch walleye estimates to 1.5 pounds.'),
-        ('How does the Wisconsin DNR bass weight formula differ from Texas Parks & Wildlife?', 'Wisconsin DNR calculates bass weight as (Length × Length × Girth) ÷ 1,200, while Texas Parks & Wildlife uses the general (Girth × Girth × Length) ÷ 800 formula (citing a 26-inch, 20.25-inch girth ShareLunker bass at 13.33 pounds). Heavy-bellied spawning bass generally read closer to the girth-squared ÷ 800 formula.'),
+        ('How does the Wisconsin DNR bass weight formula differ from Texas Parks & Wildlife?', 'Wisconsin DNR calculates bass weight as (Length × Length × Girth) ÷ 1,200, while Texas Parks & Wildlife uses the general (Girth × Girth × Length) ÷ 800 formula (citing a 26-inch, 20.25-inch girth ShareLunker bass at 13.33 pounds).'),
         ('Should I use fork length or total length in a fish weight calculator?', 'Match the agency standard for your water. South Carolina DNR specifies fork length (lower jaw to the fork of the tail) for marine species such as red drum, while freshwater guides typically measure total length from closed snout to the tip of the tail.'),
         ('How can I measure girth without taking a large fish out of the water?', 'South Carolina DNR notes that if you can only measure a fish from one side in the water, measure the full depth from top to bottom at the fattest point and double that measurement to estimate girth.'),
-        ('Are length-and-girth fish weight formulas exact enough for state records?', 'No. All state wildlife agencies note that length-and-girth formulas produce approximate weights for catch-and-release anglers. Official state or IGFA records require weighing the fish on a certified scale.'),
+        ('Are length-and-girth fish weight formulas exact enough for state records?', 'No. Wisconsin DNR, South Carolina DNR and Texas Parks & Wildlife all describe the result as an estimate or approximate weight. Official state or IGFA records require weighing the fish on a certified scale.'),
     ]
 
     steps = [
@@ -99,8 +99,8 @@ def install(pages, root, add):
 <div class="fw-grid">
 <div class="fw-field"><label for="fw-species">Species &amp; agency formula</label><select id="fw-species" data-fw-species>
 <option value="general">General sportfish / redfish / saltwater (SCDNR &amp; TPWD: L × G² ÷ 800)</option>
-<option value="trout">Trout — rainbow, brown, brook, lake (WI DNR: L × G² ÷ 800)</option>
-<option value="bass">Largemouth &amp; smallmouth bass (WI DNR: L² × G ÷ 1,200)</option>
+<option value="trout">Trout (WI DNR: L × G² ÷ 800)</option>
+<option value="bass">Bass (WI DNR: L² × G ÷ 1,200)</option>
 <option value="walleye">Walleye — length only (WI DNR: L³ ÷ 2,700)</option>
 <option value="pike">Northern pike — length only (WI DNR: L³ ÷ 3,500)</option>
 <option value="sunfish">Sunfish / bluegill — length only (WI DNR: L³ ÷ 1,200)</option>
@@ -116,11 +116,11 @@ def install(pages, root, add):
 
 <section id="formulas"><h2>Official state agency fish weight formulas</h2>
 <p>Every formula below comes directly from a live state fisheries agency publication. Measurements are in inches and results are in pounds.</p>
-<div class="field-table-scroll"><table class="cal-table"><thead><tr><th>Species / group</th><th>Formula (inches → lbs)</th><th>Verified agency example</th><th>Source</th></tr></thead><tbody>
+<div class="field-table-scroll"><table class="cal-table"><thead><tr><th>Species / group</th><th>Formula (inches → lbs)</th><th>Worked example</th><th>Source</th></tr></thead><tbody>
 <tr><th scope="row">General sportfish &amp; marine (red drum, bass, saltwater)</th><td>(Girth × Girth × Length) ÷ 800</td><td>36 in fork length × 19 in girth = 16.25 lb (red drum)</td><td><a href="''' + SC_URL + '''">South Carolina DNR</a></td></tr>
 <tr><th scope="row">Largemouth bass &amp; general freshwater</th><td>(Girth × Girth × Length) ÷ 800</td><td>26 in length × 20.25 in girth = 13.33 lb (ShareLunker bass)</td><td><a href="''' + TX_URL + '''">Texas Parks &amp; Wildlife</a></td></tr>
-<tr><th scope="row">Trout (rainbow, brown, brook, lake)</th><td>(Length × Girth × Girth) ÷ 800</td><td>20 in × 12 in girth = 3.60 lb</td><td><a href="''' + WI_URL + '''">Wisconsin DNR</a></td></tr>
-<tr><th scope="row">Bass (largemouth &amp; smallmouth)</th><td>(Length × Length × Girth) ÷ 1,200</td><td>20 in × 15 in girth = 5.00 lb</td><td><a href="''' + WI_URL + '''">Wisconsin DNR</a></td></tr>
+<tr><th scope="row">Trout</th><td>(Length × Girth × Girth) ÷ 800</td><td>20 in × 12 in girth = 3.60 lb</td><td><a href="''' + WI_URL + '''">Wisconsin DNR</a></td></tr>
+<tr><th scope="row">Bass</th><td>(Length × Length × Girth) ÷ 1,200</td><td>20 in × 15 in girth = 5.00 lb</td><td><a href="''' + WI_URL + '''">Wisconsin DNR</a></td></tr>
 <tr><th scope="row">Walleye (length only)</th><td>(Length × Length × Length) ÷ 2,700</td><td>16 in walleye = 1.5 lb</td><td><a href="''' + WI_URL + '''">Wisconsin DNR</a></td></tr>
 <tr><th scope="row">Northern pike (length only)</th><td>(Length × Length × Length) ÷ 3,500</td><td>32 in pike = 9.36 lb</td><td><a href="''' + WI_URL + '''">Wisconsin DNR</a></td></tr>
 <tr><th scope="row">Sunfish / bluegill (length only)</th><td>(Length × Length × Length) ÷ 1,200</td><td>10 in sunfish = 0.83 lb</td><td><a href="''' + WI_URL + '''">Wisconsin DNR</a></td></tr>

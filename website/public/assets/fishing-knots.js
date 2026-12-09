@@ -12,7 +12,7 @@
       primary: 'Improved Clinch Knot (or Palomar Knot)',
       anchor: '#knot-improved-clinch',
       wraps: '5 to 6 turns around the standing line (more turns for very light line)',
-      why: 'Utah DWR, NJDEP Fish & Wildlife, Iowa DNR and USFWS teach the Improved Clinch and Palomar knots as reliable terminal knots for monofilament on hooks, lures and swivels.',
+      why: 'Utah DWR, NJDEP Fish & Wildlife and Iowa DNR teach the Improved Clinch and Palomar knots for hooks, lures and swivels. USFWS also shows the Improved Clinch.',
       tip: 'Moisten the coils before tightening so friction heat does not weaken monofilament, then trim the tag end cleanly about 1/4 inch from the knot.'
     },
     'fluoro:hook': {
@@ -26,28 +26,28 @@
       primary: 'Palomar Knot',
       anchor: '#knot-palomar',
       wraps: 'Doubled line through eye, loose overhand knot, pass hook/lure through loop',
-      why: 'Utah DWR notes that the Palomar knot works especially well with braided fishing line and large hooks because doubling the line through the eye prevents slipping.',
+      why: 'Utah DWR notes that the Palomar knot works especially well with braided fishing line and large hooks.',
       tip: 'Keep the two parallel strands flat (uncrossed) as you pull the standing line and tag end tight together.'
     },
     'mono:join': {
       primary: 'Blood Knot or Double Uni Knot',
       anchor: '#knot-blood',
       wraps: 'Blood knot: 5 to 6 turns on each side; Double Uni: 5 to 6 turns per side',
-      why: 'Iowa DNR recommends the Blood knot for joining two monofilament lines of similar diameter, while Utah DWR recommends the Double Uni for line-to-line or leader connections.',
+      why: 'Iowa DNR teaches the Blood knot for joining two lines, and Utah DWR names the Double Uni for line-to-line or line-to-leader connections.',
       tip: 'Moisten both sets of coils before pulling the standing lines together so the knot seats cleanly.'
     },
     'fluoro:join': {
       primary: 'Double Uni Knot or Blood Knot',
       anchor: '#knot-double-uni',
       wraps: '5 to 6 turns on each side',
-      why: 'Utah DWR highlights the Double Uni for line-to-leader connections, and Iowa DNR teaches the Blood knot for joining lines of matching diameter.',
+      why: 'Utah DWR highlights the Double Uni for line-to-leader connections, and Iowa DNR teaches the Blood knot for joining two lines.',
       tip: 'Test the finished join with a firm pull before casting and trim both tag ends neatly.'
     },
     'braid:join': {
       primary: 'Double Uni Knot',
       anchor: '#knot-double-uni',
       wraps: '6 turns on each side (use extra turns on slick thin braid)',
-      why: 'Utah DWR recommends the Double Uni knot for line-to-line and line-to-leader joins—ideal for connecting braided main line to a monofilament or fluorocarbon leader.',
+      why: 'Utah DWR names the Double Uni knot for line-to-line and line-to-leader joins, a common way of connecting braided main line to a monofilament or fluorocarbon leader.',
       tip: 'Wet the fluorocarbon or mono side well before sliding the two uni knots tightly together.'
     },
     'mono:loop': {

@@ -38,7 +38,7 @@
     if (qual === 'slush') {
       outEl.innerHTML =
         '<div class="fw-res-main" style="color:#8b1e1e"><strong>Stay off — unsafe ice conditions</strong></div>' +
-        '<p class="small">Michigan DNR advises staying off ice with slush on top (indicating ice is not freezing from the bottom), and Wisconsin DNR warns that moving water, inlets, outlets, springs, and currents can thin ice unpredictably regardless of nearby thickness.</p>';
+        '<p class="small">Michigan DNR advises staying off ice with slush on top (indicating ice is not freezing from the bottom), and Wisconsin DNR says to avoid inlets, outlets and narrows, where current can thin the ice.</p>';
       return;
     }
 

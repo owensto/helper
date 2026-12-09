@@ -48,7 +48,7 @@ ICE_SVG = '''<div class="fw-svg-wrap"><svg viewBox="0 0 680 255" role="img" aria
 <text x="313" y="70" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#fff">7"–8"</text>
 <text x="386" y="70" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#fff">9"–10"</text>
 <text x="464" y="70" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#fff">11"–12"</text>
-<text x="541" y="70" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#fff">13"–17"</text>
+<text x="541" y="70" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#fff">13" / 16"–17"</text>
 <text x="618" y="70" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#fff">20"+</text>
 <!-- Sub labels -->
 <text x="77" y="102" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#8b1e1e">Stay off</text>
@@ -79,20 +79,20 @@ def install(pages, root, add):
         ('How thick does ice need to be to walk on for ice fishing?', 'Minnesota DNR sets 4 inches of new, clear ice as the minimum guideline for ice fishing or other activities on foot, and advises staying off anything under 4 inches. If the ice is white (snow) ice, double the guideline to at least 8 inches.'),
         ('How thick does ice need to be for a snowmobile or ATV?', 'Minnesota DNR guidelines list 5 to 7 inches of new, clear ice for a snowmobile or small ATV, and 7 to 8 inches of new, clear ice for a side-by-side ATV. Double those numbers for white or milky refrozen snow ice.'),
         ('How thick does ice need to be for a car, pickup truck, or wheelhouse?', 'For new, clear ice, Minnesota DNR lists 9 to 10 inches for a small car or SUV, 11 to 12 inches for a medium SUV or small truck, 13 inches for a medium truck, 16 to 17 inches for a heavy-duty truck, and 20 inches or more for a heavy-duty truck towing a wheelhouse shelter.'),
-        ('Why is white ice or slush ice more dangerous than clear blue ice?', 'Both the Minnesota DNR and Michigan DNR note that white or milky ice forms when snow melts and refreezes on top of the ice and is only about half as strong as clear blue ice. Michigan DNR advises staying off ice with slush on top because it indicates the ice is not freezing from the bottom.'),
-        ('Does snow on top of lake ice make it thicker or weaker?', 'Michigan DNR explains that snow acts like an insulating blanket that slows the freezing process, so ice under snow is often thin and weak—and fresh snowfall can hide cracks, slush, and thin spots.'),
+        ('Why is white ice or slush ice more dangerous than clear blue ice?', 'Minnesota DNR says white ice forms when a layer of snow melts and refreezes on top of lake ice and is only about half as strong as new, clear ice. Michigan DNR calls milky ice from melted and refrozen snow weak ice, says slush ice is only half as strong as clear ice, and advises staying off ice with slush on top because it indicates the ice is not freezing from the bottom.'),
+        ('Does snow on top of lake ice make it thicker or weaker?', 'Michigan DNR explains that snow acts like an insulating blanket that slows the freezing process, so ice under snow is often thin and weak, and a recent snowfall can melt existing ice.'),
         ('What safety gear should every ice angler carry?', 'Michigan DNR and Wisconsin DNR list ice picks/claws worn within reach, a lifejacket or float coat, a spud bar or auger to test ice thickness, a length of rope, and a cell phone or two-way communication device in a waterproof bag.'),
     ]
 
     steps = [
         ('Check clear-ice thickness with a spud bar or auger', 'Drill or chisel test holes starting near shore and repeat every 150 feet—thickness can change drastically over just a few yards.'),
         ('Inspect ice colour and double the threshold for white ice', 'Verify whether the ice is solid clear blue ice or milky white refrozen snow ice; double all Minnesota DNR thickness guidelines on white ice and stay off slush.'),
-        ('Stay clear of moving water, inlets, outlets, and snowdrifts', 'Wisconsin DNR warns that current, springs, and river mouths thin ice from underneath even during prolonged sub-freezing stretches.'),
+        ('Stay clear of moving water, inlets, outlets, and snowdrifts', 'Wisconsin DNR says to avoid inlets, outlets and narrows, where current can thin the ice.'),
         ('Wear ice picks and a lifejacket, and tell someone your return time', 'Keep ice claws around your neck, carry rope and a waterproof phone, and check the ice before every trip—no ice is ever 100% safe.'),
     ]
 
     body = STYLE + '''<div class="tide-page"><section class="tide-hero"><div class="wrap"><span class="eyebrow">CASTWARD / FIELD TOOLS</span><h1>Safe ice thickness chart &amp; ice fishing safety checker</h1>
-<p class="tide-lead">Check whether lake ice meets official <a href="''' + MN_URL + '''">Minnesota DNR</a>, <a href="''' + MI_URL + '''">Michigan DNR</a>, and <a href="''' + WI_URL + '''">Wisconsin DNR</a> thickness guidelines before stepping or driving onto frozen water. All base numbers below apply to <strong>new, clear ice only</strong>; double every threshold for white (snow) ice, and remember that no ice is ever 100% safe.</p></div></section>
+<p class="tide-lead">Check whether lake ice meets the <a href="''' + MN_URL + '''">Minnesota DNR</a> thickness guidelines, with ice-quality and safety-gear advice from <a href="''' + MI_URL + '''">Michigan DNR</a> and <a href="''' + WI_URL + '''">Wisconsin DNR</a>, before stepping or driving onto frozen water. All base numbers below apply to <strong>new, clear ice only</strong>; double every threshold for white (snow) ice, and remember that no ice is ever 100% safe.</p></div></section>
 <section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Ice safety sections"><a href="#checker">Checker</a> · <a href="#chart">Thickness chart</a> · <a href="#safety-kit">Safety kit</a> · <a href="#how-to-check">How to test ice</a> · <a href="#ice-faq">Questions</a></nav>
 
@@ -128,7 +128,7 @@ def install(pages, root, add):
 <tr><th scope="row">Heavy-duty truck with wheelhouse shelter</th><td>20"+</td><td>51+ cm</td><td>40"+</td><td><a href="''' + MN_URL + '''">Minnesota DNR</a></td></tr>
 </tbody></table></div></section>
 
-<section id="safety-kit"><h2>Required ice safety gear (Michigan &amp; Wisconsin DNR)</h2>
+<section id="safety-kit"><h2>Recommended ice safety gear (Michigan &amp; Wisconsin DNR)</h2>
 <div class="field-table-scroll"><table class="cal-table"><thead><tr><th>Item</th><th>Why agencies recommend it</th><th>Source</th></tr></thead><tbody>
 <tr><th scope="row">Spud bar, needle bar, or ice auger</th><td>Test thickness and ice quality as you walk; never guess thickness from shore.</td><td><a href="''' + MI_URL + '''">Michigan DNR</a></td></tr>
 <tr><th scope="row">Ice picks / claws</th><td>Wear around your neck outside your coat so you can grip slick ice for self-rescue if you break through.</td><td><a href="''' + MI_URL + '''">Michigan DNR</a> · <a href="''' + WI_URL + '''">Wisconsin DNR</a></td></tr>
@@ -159,7 +159,7 @@ def install(pages, root, add):
                 'applicationCategory': 'UtilitiesApplication',
                 'operatingSystem': 'Any',
                 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},
-                'description': 'Interactive ice thickness safety checker and printable Minnesota, Michigan, and Wisconsin DNR ice fishing guidelines.'
+                'description': 'Interactive ice thickness safety checker and printable Minnesota DNR ice thickness guidelines with Michigan and Wisconsin DNR safety advice.'
             },
             {
                 '@type': 'Article',
@@ -185,7 +185,7 @@ def install(pages, root, add):
     add(
         PATH,
         'Safe Ice Thickness Chart: DNR Ice Fishing Safety Guide',
-        'Official Minnesota, Michigan and Wisconsin DNR ice thickness chart for walking, ATVs, cars and trucks, plus an interactive white-ice calculator and kit list.',
+        'Minnesota DNR ice thickness chart for walking, ATVs, cars and trucks, plus an interactive white-ice calculator and kit list.',
         body,
         'tool'
     )

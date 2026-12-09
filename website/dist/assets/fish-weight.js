@@ -1,0 +1,138 @@
+/* Offline Fish Weight Calculator using verified WI DNR, SC DNR, and TPWD formulas. */
+(function () {
+  var root = document.querySelector('[data-fw-calc]');
+  if (!root) return;
+
+  var FORMULAS = {
+    general: {
+      name: 'General freshwater & saltwater (Red drum, bass, striped bass, trout, offshore)',
+      mode: 'lg',
+      expr: '(Girth × Girth × Length) ÷ 800',
+      source: 'South Carolina DNR & Texas Parks & Wildlife',
+      url: 'https://www.dnr.sc.gov/marine/tagfish/weight.html',
+      calc: function (l, g) { return (g * g * l) / 800; },
+      note: 'Measure length in inches (lower jaw to tail fork per SCDNR; TPWD says only length) and girth around the thickest part.'
+    },
+    trout: {
+      name: 'Trout (rainbow, brown, brook, lake)',
+      mode: 'lg',
+      expr: '(Length × Girth × Girth) ÷ 800',
+      source: 'Wisconsin DNR',
+      url: 'https://dnr.wisconsin.gov/topic/Fishing/questions/estfishweight',
+      calc: function (l, g) { return (l * g * g) / 800; },
+      note: 'Wisconsin DNR trout formula using length and maximum girth in inches.'
+    },
+    bass: {
+      name: 'Largemouth & smallmouth bass (WI DNR)',
+      mode: 'lg',
+      expr: '(Length × Length × Girth) ÷ 1,200',
+      source: 'Wisconsin DNR',
+      url: 'https://dnr.wisconsin.gov/topic/Fishing/questions/estfishweight',
+      calc: function (l, g) { return (l * l * g) / 1200; },
+      note: 'Wisconsin DNR bass formula (alternative to the TPWD girth-squared ÷ 800 formula).'
+    },
+    walleye: {
+      name: 'Walleye (length only)',
+      mode: 'l',
+      expr: '(Length × Length × Length) ÷ 2,700',
+      source: 'Wisconsin DNR',
+      url: 'https://dnr.wisconsin.gov/topic/Fishing/questions/estfishweight',
+      calc: function (l) { return (l * l * l) / 2700; },
+      note: 'No girth measurement needed. Wisconsin DNR example: a 16-inch walleye weighs about 1.5 lbs.'
+    },
+    pike: {
+      name: 'Northern pike (length only)',
+      mode: 'l',
+      expr: '(Length × Length × Length) ÷ 3,500',
+      source: 'Wisconsin DNR',
+      url: 'https://dnr.wisconsin.gov/topic/Fishing/questions/estfishweight',
+      calc: function (l) { return (l * l * l) / 3500; },
+      note: 'No girth measurement needed. Built for slender pike proportions.'
+    },
+    sunfish: {
+      name: 'Sunfish & bluegill (length only)',
+      mode: 'l',
+      expr: '(Length × Length × Length) ÷ 1,200',
+      source: 'Wisconsin DNR',
+      url: 'https://dnr.wisconsin.gov/topic/Fishing/questions/estfishweight',
+      calc: function (l) { return (l * l * l) / 1200; },
+      note: 'No girth measurement needed. Built for deep-bodied panfish.'
+    }
+  };
+
+  var sel = root.querySelector('[data-fw-species]');
+  var unitSel = root.querySelector('[data-fw-unit]');
+  var lenIn = root.querySelector('[data-fw-length]');
+  var girthIn = root.querySelector('[data-fw-girth]');
+  var girthWrap = root.querySelector('[data-fw-girth-wrap]');
+  var lenUnitLabels = root.querySelectorAll('[data-fw-len-unit]');
+  var outBox = root.querySelector('[data-fw-output]');
+  var printBtn = root.querySelector('[data-fw-print]');
+
+  function fmtLbOz(lbs) {
+    var whole = Math.floor(lbs);
+    var oz = Math.round((lbs - whole) * 16);
+    if (oz === 16) { whole += 1; oz = 0; }
+    return whole + ' lb ' + oz + ' oz';
+  }
+
+  function update() {
+    var key = sel.value;
+    var f = FORMULAS[key] || FORMULAS.general;
+    var isMetric = unitSel.value === 'cm';
+    var uLbl = isMetric ? 'cm' : 'in';
+    for (var i = 0; i < lenUnitLabels.length; i++) {
+      lenUnitLabels[i].textContent = uLbl;
+    }
+
+    var needsGirth = f.mode === 'lg';
+    girthWrap.style.display = needsGirth ? '' : 'none';
+    girthIn.required = needsGirth;
+
+    var rawL = parseFloat(lenIn.value);
+    var rawG = parseFloat(girthIn.value);
+    if (!(rawL > 0) || (needsGirth && !(rawG > 0))) {
+      outBox.innerHTML = '<p class="small">Enter positive measurements to calculate an estimated weight.</p>';
+      return;
+    }
+
+    var lIn = isMetric ? rawL / 2.54 : rawL;
+    var gIn = isMetric ? rawG / 2.54 : rawG;
+    var lbs = needsGirth ? f.calc(lIn, gIn) : f.calc(lIn);
+    var kg = lbs * 0.45359237;
+
+    var mathLine;
+    if (key === 'general' || key === 'trout') {
+      mathLine = '(' + gIn.toFixed(2) + ' × ' + gIn.toFixed(2) + ' × ' + lIn.toFixed(2) + ') ÷ 800 = ' + lbs.toFixed(2) + ' lb';
+    } else if (key === 'bass') {
+      mathLine = '(' + lIn.toFixed(2) + ' × ' + lIn.toFixed(2) + ' × ' + gIn.toFixed(2) + ') ÷ 1,200 = ' + lbs.toFixed(2) + ' lb';
+    } else if (key === 'walleye') {
+      mathLine = '(' + lIn.toFixed(2) + '³) ÷ 2,700 = ' + lbs.toFixed(2) + ' lb';
+    } else if (key === 'pike') {
+      mathLine = '(' + lIn.toFixed(2) + '³) ÷ 3,500 = ' + lbs.toFixed(2) + ' lb';
+    } else {
+      mathLine = '(' + lIn.toFixed(2) + '³) ÷ 1,200 = ' + lbs.toFixed(2) + ' lb';
+    }
+
+    outBox.innerHTML =
+      '<div class="fw-res-main"><strong>Estimated weight: ' + lbs.toFixed(2) + ' lb</strong> <span>(' + fmtLbOz(lbs) + ' · ' + kg.toFixed(2) + ' kg)</span></div>' +
+      '<p class="small"><strong>Formula:</strong> ' + f.expr + ' — ' + mathLine + '</p>' +
+      '<p class="small">' + f.note + ' Source: <a href="' + f.url + '" target="_blank" rel="noopener noreferrer">' + f.source + ' ↗</a></p>';
+  }
+
+  sel.addEventListener('change', update);
+  unitSel.addEventListener('change', function () {
+    var isMetric = unitSel.value === 'cm';
+    var curL = parseFloat(lenIn.value);
+    var curG = parseFloat(girthIn.value);
+    if (curL > 0) lenIn.value = (isMetric ? curL * 2.54 : curL / 2.54).toFixed(1);
+    if (curG > 0) girthIn.value = (isMetric ? curG * 2.54 : curG / 2.54).toFixed(1);
+    update();
+  });
+  lenIn.addEventListener('input', update);
+  girthIn.addEventListener('input', update);
+  if (printBtn) {
+    printBtn.addEventListener('click', function () { window.print(); });
+  }
+  update();
+})();

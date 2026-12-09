@@ -11,7 +11,7 @@
       source: 'South Carolina DNR & Texas Parks & Wildlife',
       url: 'https://www.dnr.sc.gov/marine/tagfish/weight.html',
       calc: function (l, g) { return (g * g * l) / 800; },
-      note: 'Measure length in inches (fork length for marine gamefish per SCDNR, or total length for freshwater bass per TPWD) and girth around the thickest part.'
+      note: 'Measure length in inches (lower jaw to tail fork per SCDNR; TPWD says only length) and girth around the thickest part.'
     },
     trout: {
       name: 'Trout (rainbow, brown, brook, lake)',

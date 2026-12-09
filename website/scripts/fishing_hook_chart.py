@@ -9,7 +9,7 @@ REVIEWED = '2026-12-09'
 ASMFC_URL = 'https://asmfc.org/species/atlantic-striped-bass/'
 FWC_URL = 'https://myfwc.com/fishing/saltwater/recreational/gear-rules/'
 VMRC_URL = 'https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php'
-NOAA_URL = 'https://www.fisheries.noaa.gov/topic/atlantic-highly-migratory-species'
+NOAA_URL = 'https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/atlantic-highly-migratory-species-tournaments'
 NJ_URL = 'https://www.nj.gov/dep/fgw/pdf/basicfishingbook.pdf'
 
 
@@ -67,7 +67,7 @@ def install(pages, root, add):
     faq = [
         ('How does the fishing hook size numbering system work?', 'Hook sizes run in two opposite directions around size #1. For plain numbers (#16 up to #1), larger numbers mean smaller hooks (#16 is tiny; #2 is much bigger than #12). Once you pass #1, sizes switch to aught notation (1/0 up to 10/0+), where larger numbers mean bigger hooks (5/0 is much bigger than 1/0).'),
         ('What is the difference between an inline (non-offset) circle hook and an offset circle hook?', 'On a non-offset (inline) circle hook, the point and the shank sit in the same flat plane when laid on a table, with the point turned inward at roughly 90 degrees toward the shank. An offset hook bends the point sideways out of that plane, which increases deep gut-hooking and fails legal circle-hook mandates in striped bass, reef fish, and Atlantic HMS fisheries.'),
-        ('Where are non-offset circle hooks legally required in U.S. saltwater fishing?', 'ASMFC Addendum VI mandates circle hooks when fishing with bait for Atlantic striped bass (implemented by states such as Virginia under 4 VAC 20-252-50 requiring non-offset, corrodible, non-stainless circle hooks). Florida FWC requires non-stainless, non-offset circle hooks with natural bait for reef fish in Gulf state waters and Atlantic waters north of 28°N, and NOAA Fisheries mandates non-offset circle hooks for natural-bait HMS billfish tournaments and recreational shark fishing south of 41°43\' N.'),
+        ('Where are non-offset circle hooks legally required in U.S. saltwater fishing?', 'ASMFC Addendum VI mandates circle hooks when fishing with bait for Atlantic striped bass (implemented by states such as Virginia under 4 VAC 20-252-50 requiring non-offset, corrodible, non-stainless circle hooks). Florida FWC requires non-stainless, non-offset circle hooks with natural bait for reef fish in Gulf state waters and Atlantic waters north of 28°N, and NOAA Fisheries mandates non-offset circle hooks for natural-bait HMS billfish tournaments and for recreational shark fishing under an HMS shark endorsement, except with flies or artificial lures.'),
         ('How do you set a circle hook without pulling it out of the fish’s mouth?', 'Do not jerk the rod hard like a J-hook. Simply point the rod toward the fish, reel steadily until the line comes tight, and lift smoothly—the inward-turned point slides out of the throat and rotates into the corner of the jaw.'),
         ('What hook size is best for largemouth bass, bluegill, and catfish?', 'As general angler reference ranges: use #10 to #6 light-wire hooks for bluegill and crappie, 1/0 to 3/0 inline circle hooks for live-bait bass (or 2/0 to 5/0 EWG for soft plastics), and 1/0–3/0 circle hooks for channel catfish stepping up to 5/0–8/0 for big blue or flathead catfish.'),
         ('Are hook sizes identical in millimeters across every hook manufacturer?', 'No. There is no single global millimeter standard across hook makers—wire gauge, shank length, and gap vary between brands and patterns (such as Aberdeen vs Octopus vs EWG). Always match the hook gap to your bait size so the hook point stays exposed.'),
@@ -129,7 +129,7 @@ def install(pages, root, add):
 <tr><th scope="row">Virginia Marine Waters — Striped Bass</th><td>Non-offset, corrodible, non-stainless steel circle hooks</td><td>Recreational striped bass fishing with live or chunk bait (4 VAC 20-252-50 B)</td><td><a href="''' + VMRC_URL + '''">Virginia VMRC</a></td></tr>
 <tr><th scope="row">Florida Gulf State Waters &amp; Atlantic North of 28°N — Reef Fish</th><td>Non-stainless, non-offset circle hooks + dehooking device + rigged descending device or venting tool</td><td>Fishing for reef fish (snappers, groupers, amberjacks, triggerfish, sea bass, hogfish) from a vessel with natural bait</td><td><a href="''' + FWC_URL + '''">Florida FWC</a></td></tr>
 <tr><th scope="row">Florida Gulf Federal Waters &amp; Atlantic South of 28°N — Reef Fish</th><td>Gulf federal: non-stainless circle hooks; Atlantic south of 28°N: non-stainless hooks (plus dehooking &amp; venting/descending gear)</td><td>Vessel reef-fish harvest with natural bait</td><td><a href="''' + FWC_URL + '''">Florida FWC</a></td></tr>
-<tr><th scope="row">NOAA Atlantic HMS — Billfish &amp; Sharks</th><td>Non-offset circle hooks (non-stainless required for recreational sharks)</td><td>Registered Atlantic HMS billfish tournaments with natural bait; recreational shark endorsement fishing south of 41°43\' N with baited hooks</td><td><a href="''' + NOAA_URL + '''">NOAA Fisheries HMS</a></td></tr>
+<tr><th scope="row">NOAA Atlantic HMS — Billfish &amp; Sharks</th><td>Non-offset circle hooks (non-stainless required for recreational sharks)</td><td>Registered Atlantic HMS billfish tournaments with natural bait; recreational shark endorsement fishing, except with flies or artificial lures</td><td><a href="''' + NOAA_URL + '''">NOAA Fisheries HMS</a></td></tr>
 </tbody></table></div></section>
 
 <section id="anatomy"><h2>Hook anatomy &amp; how to fish a circle hook</h2>
@@ -169,7 +169,7 @@ def install(pages, root, add):
             },
             {
                 '@type': 'HowTo',
-                'name': 'How to choose and set a non-offset circle hook',
+                'name': 'Hook anatomy & how to fish a circle hook',
                 'step': [{'@type': 'HowToStep', 'position': i + 1, 'name': t, 'text': d} for i, (t, d) in enumerate(steps)]
             },
             {

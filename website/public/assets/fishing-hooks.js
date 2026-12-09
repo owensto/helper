@@ -36,7 +36,7 @@
       lure:    { sizes: '3/0 to 7/0', style: 'Assist hook or heavy saltwater jighead', gap: '14–22 mm', note: 'Even when jigging reef fish with artificials, keep a dehooking tool and rigged descending device or venting tool on board where required.' }
     },
     offshore: {
-      natural: { sizes: '6/0 to 10/0', style: 'Non-offset, non-stainless circle hook', gap: '20–32 mm', note: 'MANDATORY RULE CHECK: NOAA Fisheries Atlantic HMS rules mandate non-offset circle hooks with natural bait in registered billfish tournaments and non-offset, non-stainless circle hooks for recreational shark endorsement fishing south of 41°43\' N.' },
+      natural: { sizes: '6/0 to 10/0', style: 'Non-offset, non-stainless circle hook', gap: '20–32 mm', note: 'MANDATORY RULE CHECK: NOAA Fisheries Atlantic HMS rules mandate non-offset circle hooks with natural bait in registered billfish tournaments and non-offset, non-stainless circle hooks for recreational shark endorsement fishing, except with flies or artificial lures.' },
       lure:    { sizes: '7/0 to 10/0', style: 'Heavy stainless or forged trolling hook (artificials only)', gap: '22–32 mm', note: 'Artificial trolling lures without natural bait are exempt from natural-bait circle hook requirements, but confirm current NOAA HMS compliance guides before departure.' }
     }
   };

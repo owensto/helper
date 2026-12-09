@@ -2,7 +2,7 @@
   "page": "/species/mahi-mahi/",
   "afterHeading": "How can you tell a male mahi-mahi from a female",
   "title": "Mahi-mahi (bull vs cow) or pompano dolphin? Field ID key",
-  "intro": "Choose what you see on the head shape, dorsal-fin ray count and tongue tooth patch. Every trait comes from NOAA Fisheries and Florida FWC species profiles.",
+  "intro": "Choose what you see on the head shape, dorsal-fin ray count and tongue tooth patch. The traits come from NOAA Fisheries and FishBase species profiles.",
   "names": {
     "bull": "male (bull) mahi-mahi (Coryphaena hippurus)",
     "cow": "female (cow) mahi-mahi (Coryphaena hippurus)",
@@ -47,16 +47,16 @@
       "question": "Look inside the mouth at the tooth patch on the tongue:",
       "options": [
         {
-          "label": "Very wide, square tooth patch on the tongue",
+          "label": "Small, oval tooth patch on the tongue",
           "points": { "bull": 3, "cow": 3, "pompano": 0 }
         },
         {
-          "label": "Smaller or narrower tooth patch (not wide and square)",
+          "label": "Broad, square tooth patch on the tongue",
           "points": { "bull": 0, "cow": 0, "pompano": 4 }
         }
       ],
-      "sourceLabel": "NOAA Fisheries: Atlantic mahi-mahi",
-      "sourceUrl": "https://www.fisheries.noaa.gov/species/atlantic-mahi-mahi"
+      "sourceLabel": "FishBase: Coryphaena hippurus",
+      "sourceUrl": "https://www.fishbase.se/summary/6"
     }
   ]
 }

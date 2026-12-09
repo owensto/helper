@@ -790,7 +790,7 @@ def recovery_links(pages):
         ('/tools/fishing-calendar/', 'Fishing calendar 2026–2027', 'NASA new and full moon dates with NOAA spring and neap tides'),
         ('/tools/fish-weight-calculator/', 'Fish weight calculator', 'length-and-girth weight formulas from Wisconsin DNR, South Carolina DNR and TPWD'),
         ('/tools/fishing-knots/', 'Essential fishing knots', 'interactive knot selector and step-by-step Utah DWR, NJDEP, Iowa DNR and USFWS guides'),
-        ('/tools/ice-thickness-safety-chart/', 'Safe ice thickness chart', 'Minnesota, Michigan and Wisconsin DNR clear-ice and white-ice guidelines plus safety kit'),
+        ('/tools/ice-thickness-safety-chart/', 'Safe ice thickness chart', 'Minnesota DNR clear-ice and white-ice guidelines plus Michigan and Wisconsin DNR safety gear advice'),
         ('/tools/fishing-hook-size-chart/', 'Fishing hook size chart', 'interactive #16 to 10/0 species selector plus ASMFC, FWC, VMRC and NOAA circle-hook rules'),
         ('/tools/fishing-line-spool-calculator/', 'Fishing line spool calculator', 'reel line capacity and monofilament backing math plus IGFA line rules'),
         ('/trip-types/buoy-10-salmon/', 'Buoy 10 salmon fishing', 'season plan by date, size limits and endorsements'),
