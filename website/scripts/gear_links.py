@@ -15,9 +15,6 @@ def _buy(item, cls='btn', label='Shop on Amazon ↗'):
 
 def install(pages, root, add, intro, bread):
     items = json.loads((root / 'src/gear-links.json').read_text())
-    note = ('<div class="shopping-disclosure">Castward earns a commission from qualifying Amazon purchases, '
-            'at no extra cost to you. <a href="/affiliate-disclosure/">Affiliate disclosure</a>. '
-            'These links open Amazon category searches — verify sizing, seller, and local tackle rules before buying.</div>')
     tools_bar = ('<div class="cw-gear-crosslinks">'
                  '<span class="eyebrow">PAIR WITH CASTWARD TOOLS</span>'
                  '<p><a href="/tools/fishing-knots/">Essential fishing knots ↗</a> · '
@@ -43,7 +40,7 @@ def install(pages, root, add, intro, bread):
                 + '<section class="wrap section"><div class="cw-gear-hero-cta">'
                 + _buy(x, cls='btn', label='See options on Amazon ↗')
                 + ' <a class="btn outline" href="/g/">Full Castward kit ↗</a></div>'
-                + note + more + tools_bar
+                + more + tools_bar
                 + '<p class="spaced"><a href="/videos/">Watch Castward fishing videos ↗</a></p></section>')
         add('/g/' + x['slug'] + '/', x['name'] + ' | Castward gear', x['why'][:155], body, noindex=True)
 
@@ -62,4 +59,4 @@ def install(pages, root, add, intro, bread):
         'The rods, lines, lures, knots, rigs and tools named in the Castward long videos, with direct Amazon searches and why each item is in the kit.',
         bread('Gear from the videos') + intro('GEAR FROM THE VIDEOS', 'The kit from the videos.',
                                               'Every rod, line, lure, rig and tool named in our long fishing videos, grouped by kit with direct search links.')
-        + '<section class="wrap section">' + note + ''.join(groups) + tools_bar + '</section>', noindex=True)
+        + '<section class="wrap section">' + ''.join(groups) + tools_bar + '</section>', noindex=True)

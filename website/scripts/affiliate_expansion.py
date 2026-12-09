@@ -517,8 +517,7 @@ def _render_block(spec, tag):
         '<h2>' + E(spec['title']) + '</h2>'
         '<p class="cw-gear-intro">' + E(spec['intro']) + '</p>'
         '<ul class="shop-items">' + ''.join(rows) + '</ul>'
-        '<div class="shopping-disclosure">' + DISCLOSURE + ' '
-        '<a href="/g/">See the Castward video gear kit ↗</a></div>'
+        '<p class="cw-gear-kit-link"><a href="/g/">See the Castward video gear kit ↗</a></p>'
         '</section>'
     )
     return inner
