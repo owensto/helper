@@ -226,11 +226,41 @@ def add_faq_schema(body, faq):
     return body + ld({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': nodes})
 
 
+def licence_price(p):
+    return '' if p is None else 'Free ($0 USD)' if p == 0 else ('$%d USD' % p if float(p).is_integer() else '$%.2f USD' % p)
+
+
+def license_finder(data, root):
+    """Keep the finder data equal to src/licenses.json and build a static table of the same prices (text that a crawler reads without a click)."""
+    records = json.loads((root / 'src' / 'licenses.json').read_text())['jurisdictions']
+    records = {r['id']: r for r in (records.values() if isinstance(records, dict) else records)}
+    rows = ''
+    for s in data['states']:
+        r = records[s['id']]
+        s.update(summary=r.get('summary', s.get('summary')), whoNeedsOne=r.get('whoNeedsOne', s.get('whoNeedsOne')), checked=r.get('checked', s.get('checked')))
+        s['options'] = [{'name': o['name'], 'who': o.get('who'), 'duration': o.get('duration', ''), 'priceText': licence_price(o.get('price'))} for o in r['options']]
+        s['freeDays'] = s.get('freeDays', '').replace('.;', ';')
+        def cell(who):
+            items = [o['name'] + (': ' + o['priceText'].replace(' USD', '').replace('Free ($0)', 'Free') if o['priceText'] else '') for o in s['options'] if o['who'] in (who, 'any')][:6]
+            return '<br>'.join(E(i) for i in items) or 'Not listed here'
+        note = '<br><small>Add-on: ' + E(s['mandatoryNote']) + '</small>' if s.get('mandatoryNote') else ''
+        rows += ('<tr><th scope="row"><a href="' + E(s['path'], quote=True) + '">' + E(s['name']) + ' fishing licence</a></th><td>' + cell('non-resident') + note + '</td><td>' + cell('resident') + '</td><td>'
+                 + '<a href="' + E(s['authorityUrl'] or s['buyUrl'], quote=True) + '" rel="noopener">' + E(s['authorityName'] or 'State agency') + '</a><br><small>Checked ' + E(s['checked']) + '</small></td></tr>')
+    title = 'Fishing licence prices in all 50 US states'
+    table = ('<h3 id="us-state-prices">' + title + '</h3><p>Prices in US dollars from each state agency. The visitor column is the non-resident price. Open the state page for age rules, stamps and free fishing days.</p>'
+             '<div class="field-table-scroll"><table><caption class="sr-only">' + title + '</caption><thead><tr><th>State</th><th>Visitor (non-resident) licences</th><th>Resident licences</th><th>Official source</th></tr></thead><tbody>' + rows + '</tbody></table></div>')
+    return data, table
+
+
 def tool_html(name, root):
     if not name:
         return ''
     data = (root / 'src' / ('tool-' + name + '.json')).read_text()
-    return '<div class="mx-tool" data-mx-tool="' + E(name, quote=True) + '"><script type="application/json">' + data.replace('</', '<\\/') + '</script><noscript><p>This tool needs JavaScript. The table on this page has the same rules.</p></noscript></div>'
+    extra = ''
+    if name == 'license-finder':
+        parsed, extra = license_finder(json.loads(data), root)
+        data = json.dumps(parsed, ensure_ascii=False)
+    return '<div class="mx-tool" data-mx-tool="' + E(name, quote=True) + '"><script type="application/json">' + data.replace('</', '<\\/') + '</script><noscript><p>This tool needs JavaScript. The table on this page has the same rules.</p></noscript></div>' + extra
 
 
 # Small tools on pages that other modules build: path -> (tool name, pattern; the tool goes after the match).

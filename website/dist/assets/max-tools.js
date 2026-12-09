@@ -227,13 +227,66 @@
     input.addEventListener('input', update);
     update();
   }
+  function licenseFinder(box, data) {
+    box.appendChild(el('h3', data.title || 'US State Fishing License Fee & Age Finder'));
+    if (data.intro) box.appendChild(el('p', data.intro));
+    box.appendChild(el('label', 'Select a US state', { 'for': 'mx-lic-state' }));
+    var stateSel = el('select', '', { id: 'mx-lic-state' });
+    stateSel.appendChild(el('option', 'Choose a state (all 50 states)', { value: '' }));
+    data.states.forEach(function (s, i) { stateSel.appendChild(el('option', s.name, { value: String(i) })); });
+    box.appendChild(stateSel);
+    box.appendChild(el('label', 'Residency', { 'for': 'mx-lic-who' }));
+    var whoSel = el('select', '', { id: 'mx-lic-who' });
+    whoSel.appendChild(el('option', 'Resident', { value: 'resident' }));
+    whoSel.appendChild(el('option', 'Non-resident (visitor)', { value: 'non-resident' }));
+    box.appendChild(whoSel);
+    var out = el('output', 'Choose a state to see verified 2026 fees, age rules, short-term options, and the official agency portal.', { 'aria-live': 'polite' });
+    box.appendChild(out);
+    function update() {
+      out.textContent = '';
+      if (stateSel.value === '') {
+        out.textContent = 'Choose a state to see verified 2026 fees, age rules, short-term options, and the official agency portal.';
+        return;
+      }
+      var s = data.states[+stateSel.value];
+      var who = whoSel.value;
+      var list = (s.options || []).filter(function (o) { return o.who === who || o.who === 'any'; });
+      out.appendChild(el('p')).appendChild(el('strong', s.name + ' (' + (who === 'resident' ? 'Resident' : 'Non-resident') + ')'));
+      if (s.summary) out.appendChild(el('p', s.summary));
+      if (list.length) {
+        var ul = el('ul');
+        list.slice(0, 6).forEach(function (o) {
+          ul.appendChild(el('li', o.name + (o.duration ? ' (' + o.duration + ')' : '') + (o.priceText ? ': ' + o.priceText : '')));
+        });
+        out.appendChild(ul);
+      }
+      if (s.mandatoryNote) out.appendChild(el('p', 'Required add-ons: ' + s.mandatoryNote));
+      if (s.whoNeedsOne && s.whoNeedsOne.length) out.appendChild(el('p', 'Who needs one: ' + [].concat(s.whoNeedsOne).join(' ')));
+      if (s.freeDays) out.appendChild(el('p', 'Free fishing days: ' + s.freeDays));
+      var actions = el('p');
+      var guide = el('a', 'Full ' + s.name + ' licence table & rules', { href: s.path, 'class': 'link' });
+      actions.appendChild(guide);
+      if (s.buyUrl) {
+        actions.appendChild(document.createTextNode(' · '));
+        actions.appendChild(sourceLink(s.buyUrl, 'Official portal ↗'));
+      }
+      if (s.authorityUrl) {
+        actions.appendChild(document.createTextNode(' · '));
+        actions.appendChild(sourceLink(s.authorityUrl, s.authorityName || 'State agency'));
+      }
+      out.appendChild(actions);
+      if (s.checked) out.appendChild(el('p', 'Verified against official agency page: ' + s.checked + '.'));
+    }
+    stateSel.addEventListener('change', update);
+    whoSel.addEventListener('change', update);
+  }
   function setup() {
     document.querySelectorAll('[data-mx-tool]').forEach(function (box) {
       var raw = box.querySelector('script[type="application/json"]');
       if (!raw || box.dataset.ready) return;
       box.dataset.ready = '1';
       var data = JSON.parse(raw.textContent);
-      if (box.dataset.mxTool === 'weather-checker') weather(box, data); else if (data.type === 'slot') slot(box, data); else if (data.type === 'dryice') dryice(box, data); else if (data.type === 'gear') gear(box, data); else if (data.type === 'bands') bands(box, data); else key(box, data);
+      if (box.dataset.mxTool === 'weather-checker') weather(box, data); else if (data.type === 'license-finder') licenseFinder(box, data); else if (data.type === 'slot') slot(box, data); else if (data.type === 'dryice') dryice(box, data); else if (data.type === 'gear') gear(box, data); else if (data.type === 'bands') bands(box, data); else key(box, data);
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();

@@ -256,12 +256,12 @@
       if (list.length) {
         var ul = el('ul');
         list.slice(0, 6).forEach(function (o) {
-          ul.appendChild(el('li', o.name + (o.duration ? ' (' + o.duration + ')' : '') + ': ' + o.priceText));
+          ul.appendChild(el('li', o.name + (o.duration ? ' (' + o.duration + ')' : '') + (o.priceText ? ': ' + o.priceText : '')));
         });
         out.appendChild(ul);
       }
       if (s.mandatoryNote) out.appendChild(el('p', 'Required add-ons: ' + s.mandatoryNote));
-      if (s.whoNeedsOne) out.appendChild(el('p', 'Age rule: ' + s.whoNeedsOne));
+      if (s.whoNeedsOne && s.whoNeedsOne.length) out.appendChild(el('p', 'Who needs one: ' + [].concat(s.whoNeedsOne).join(' ')));
       if (s.freeDays) out.appendChild(el('p', 'Free fishing days: ' + s.freeDays));
       var actions = el('p');
       var guide = el('a', 'Full ' + s.name + ' licence table & rules', { href: s.path, 'class': 'link' });
