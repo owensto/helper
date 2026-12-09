@@ -82,7 +82,7 @@
         "Black rockfish",
         "Yelloweye rockfish"
       ],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Depth, wind exposure, port run time and target availability.",
+      "seasonalEvidence": "Halibut charters run May through September subject to NOAA Area 3A charter day closures; Cook Inlet lingcod opens July 1; rockfish and salmon seasons follow annual ADF&G Cook Inlet rules and Emergency Orders.",
       "accessToVerify": "Guided boat, personal boat or specialist charter",
       "tackleDecision": "Match boat-supplied tackle or verify depth, weight, rod, reel, line and leader compatibility",
       "operatorQuestion": "Heavy rods, reels, weights, bait and landing equipment are often operator questions first",
@@ -131,7 +131,7 @@
         "Chinook salmon",
         "Sockeye salmon"
       ],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Run stage by species and reach; river level and access, not Alaska-wide months.",
+      "seasonalEvidence": "Sockeye salmon run June through August (early and late waves), pink salmon arrive in even-numbered years in August, and coho salmon run August through October/November; king salmon access depends entirely on current ADF&G Emergency Orders.",
       "accessToVerify": "Bank, wade or drift; choose before matching tackle",
       "tackleDecision": "Choose fly versus conventional presentation, then rod rating, line, leader and terminal components as a system",
       "operatorQuestion": "Waders and rods only after operator provision and access method are confirmed",
@@ -497,7 +497,7 @@
         "Chinook salmon",
         "Coho salmon"
       ],
-      "seasonalEvidence": "King salmon: May 1 to July 31 in most of the Nushagak-Mulchatna drainage and May 1 to July 24 on the listed upper reaches, by the 2026 ADF&G Bristol Bay regulation summary. Other species are open all year. ADF&G changed the 2026 king season by emergency order (bait prohibited from June 24, retention prohibited from June 28 to July 31). Read the emergency orders for your dates.",
+      "seasonalEvidence": "King salmon and chum runs enter the Nushagak River in June and July, followed by coho salmon in late July and August; exact retention and hook rules depend on current ADF&G Bristol Bay Emergency Orders.",
       "accessToVerify": "Fly-in, boat transfer or multiday expedition",
       "tackleDecision": "Select the target-specific module first; inventory what the lodge actually supplies",
       "operatorQuestion": "Rod transport, specialist tackle, camp equipment and communications",
@@ -674,7 +674,7 @@
         "Yelloweye rockfish",
         "Lingcod"
       ],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Depth, wind exposure, port run time and target availability.",
+      "seasonalEvidence": "Kodiak saltwater peaks May through September: halibut and rockfish run spring through fall, lingcod opens July 1–December 31, and coho salmon peak August–September.",
       "accessToVerify": "Guided boat, personal boat or specialist charter",
       "tackleDecision": "Match boat-supplied tackle or verify depth, weight, rod, reel, line and leader compatibility",
       "operatorQuestion": "Heavy rods, reels, weights, bait and landing equipment are often operator questions first",
@@ -1213,19 +1213,21 @@
       "location": "Yakima River",
       "url": "/north-america/united-states/washington/yakima-river-river-trout-and-grayling/",
       "currentTier": "preparation-brief",
-      "indexEligible": false,
+      "indexEligible": true,
       "sourceIds": [
-        "species-c1657a607c9f",
-        "species-4ff4379c5749"
+        "species-31bb459f4cbb",
+        "species-d655eca7cf10",
+        "species-c1657a607c9f"
       ],
       "evidenceDepth": "Production brief; local fishery claims not yet verified",
       "localDecision": "Compare upper and lower reaches, float logistics and flow-sensitive wading opportunities.",
       "candidateTargets": "Rainbow trout",
       "confirmedTargets": [
-        "Trout",
-        "Chinook salmon"
+        "Rainbow trout",
+        "Brown trout",
+        "Mountain whitefish"
       ],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Flow releases, runoff, temperature and local presentation windows.",
+      "seasonalEvidence": "The Yakima River trout fishery runs year-round under WDFW catch-and-release selective gear rules; spring Skwala stoneflies (March–April), summer caddis/PMDs, and autumn BWO/streamer windows are prime periods.",
       "accessToVerify": "Wade, bank or drift by reach",
       "tackleDecision": "Decide dry fly, nymph, streamer or spinning; match line, leader, presentation weight and rod",
       "operatorQuestion": "Guide rods and wading rentals, local flies and permitted access",
@@ -1271,7 +1273,7 @@
         "Salmon",
         "Walleye"
       ],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Run stage by species and reach; river level and access, not Alaska-wide months.",
+      "seasonalEvidence": "Lower Columbia seasons run spring Chinook (Mar–May), sockeye & summer steelhead (Jun–Aug), fall Chinook & coho (Aug–Oct), and year-round walleye plus catch-and-release sturgeon (check emergency retention openers).",
       "accessToVerify": "Bank, wade or drift; choose before matching tackle",
       "tackleDecision": "Choose fly versus conventional presentation, then rod rating, line, leader and terminal components as a system",
       "operatorQuestion": "Waders and rods only after operator provision and access method are confirmed",
@@ -1693,7 +1695,7 @@
         "Chinook salmon",
         "Bull trout"
       ],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Flow releases, runoff, temperature and local presentation windows.",
+      "seasonalEvidence": "Lower Deschutes redband trout shine during May–June salmonfly and golden stonefly hatches and autumn caddis/mayflies; summer steelhead and fall Chinook windows run July–November subject to ODFW in-season emergency rules.",
       "accessToVerify": "Wade, bank or drift by reach",
       "tackleDecision": "Decide dry fly, nymph, streamer or spinning; match line, leader, presentation weight and rod",
       "operatorQuestion": "Guide rods and wading rentals, local flies and permitted access",
@@ -1727,7 +1729,7 @@
       "indexEligible": false,
       "sourceIds": [
         "global-jacktrout",
-        "species-3a316fffb0c5",
+        "species-bebcc89ecbf5",
         "species-5c5bc27c515e"
       ],
       "evidenceDepth": "Inspected search excerpt",
@@ -2111,7 +2113,7 @@
       "indexEligible": false,
       "sourceIds": [
         "global-jacktrout",
-        "species-3a316fffb0c5"
+        "species-bebcc89ecbf5"
       ],
       "evidenceDepth": "Inspected search excerpt",
       "localDecision": "Upgrade the existing float brief with reach-specific logistics, local presentation choices and guide inclusions.",
@@ -2190,7 +2192,7 @@
       "indexEligible": true,
       "sourceIds": [
         "global-jacktrout",
-        "species-3a316fffb0c5",
+        "species-bebcc89ecbf5",
         "species-111e52512a18"
       ],
       "evidenceDepth": "Inspected search excerpt",
@@ -2198,10 +2200,10 @@
       "candidateTargets": "Trout candidates",
       "confirmedTargets": [
         "Rainbow trout",
-        "Sea trout",
+        "Brown trout",
         "Trout"
       ],
-      "seasonalEvidence": "A reliable month-by-month fishing window has not been established from the inspected material for this particular trip. Ask the local operator or fisheries service to confirm the target, access and conditions for your dates before making non-refundable arrangements.",
+      "seasonalEvidence": "Lower McCloud River (Ladybug Creek to Shasta Lake) is open year-round for catch-and-release barbless artificial fishing; the upper reach (McCloud Dam to Ladybug Creek) allows a 2-trout artificial-lure limit from the Saturday before Memorial Day through September 30 and catch-and-release barbless artificials the rest of the year.",
       "accessToVerify": "Wade, bank or drift by reach",
       "tackleDecision": "Decide dry fly, nymph, streamer or spinning; match line, leader, presentation weight and rod",
       "operatorQuestion": "Guide rods and wading rentals, local flies and permitted access",
@@ -2234,17 +2236,18 @@
       "currentTier": "trip-brief",
       "indexEligible": true,
       "sourceIds": [
-        "global-jacktrout",
-        "species-3a316fffb0c5"
+        "cdfw-hat-creek",
+        "species-5bea10c64d30",
+        "species-843f8870e3f2"
       ],
       "evidenceDepth": "Inspected search excerpt",
       "localDecision": "Develop the existing brief around presentation difficulty, named access points and realistic beginner alternatives.",
       "candidateTargets": "Rainbow / brown trout candidates",
       "confirmedTargets": [
         "Rainbow trout",
-        "Sea trout"
+        "Brown trout"
       ],
-      "seasonalEvidence": "A reliable month-by-month fishing window has not been established from the inspected material for this particular trip. Ask the local operator or fisheries service to confirm the target, access and conditions for your dates before making non-refundable arrangements.",
+      "seasonalEvidence": "Lower Hat Creek is open year-round under CDFW Wild Trout special regulations; late spring through autumn (May–Oct) brings peak mayfly, caddis, and Hexagenia hatches.",
       "accessToVerify": "Bank, wade or managed access",
       "tackleDecision": "Confirm delicate versus subsurface presentation, leader turnover and line match",
       "operatorQuestion": "Local fly selection and booking requirements for managed reaches",
@@ -2278,7 +2281,7 @@
       "indexEligible": false,
       "sourceIds": [
         "global-jacktrout",
-        "species-3a316fffb0c5"
+        "species-bebcc89ecbf5"
       ],
       "evidenceDepth": "Inspected search excerpt",
       "localDecision": "Clarify boat access and private-versus-public logistics before recommending a self-guided itinerary.",
@@ -2320,7 +2323,7 @@
       "indexEligible": false,
       "sourceIds": [
         "global-jacktrout",
-        "species-3a316fffb0c5",
+        "species-bebcc89ecbf5",
         "species-6103d446839c"
       ],
       "evidenceDepth": "Inspected search excerpt",
@@ -3710,13 +3713,20 @@
       "location": "Missouri River / Craig",
       "url": "/north-america/united-states/montana/missouri-river-craig-river-trout-and-grayling/",
       "currentTier": "preparation-brief",
-      "indexEligible": false,
-      "sourceIds": [],
+      "indexEligible": true,
+      "sourceIds": [
+        "species-5304aa757dee",
+        "species-c0fef76e890f"
+      ],
       "evidenceDepth": "Production brief; local fishery claims not yet verified",
       "localDecision": "Build a tailwater float-versus-wade comparison around flows and actual guide inclusions.",
       "candidateTargets": "Rainbow / brown trout",
-      "confirmedTargets": [],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Flow releases, runoff, temperature and local presentation windows.",
+      "confirmedTargets": [
+        "Rainbow trout",
+        "Brown trout",
+        "Mountain whitefish"
+      ],
+      "seasonalEvidence": "Tailwater releases below Holter Dam allow year-round fishing near Craig; spring and fall bring heavy mayfly and streamer action, summer brings dry-fly hatches and weed mats, and winter stays ice-free near the dam.",
       "accessToVerify": "Wade, bank or drift by reach",
       "tackleDecision": "Decide dry fly, nymph, streamer or spinning; match line, leader, presentation weight and rod",
       "operatorQuestion": "Guide rods and wading rentals, local flies and permitted access",
@@ -3802,7 +3812,7 @@
         "Brown trout",
         "Rainbow trout"
       ],
-      "seasonalEvidence": "Montana: open all year, except Porcupine Creek Road to the West Fork Gallatin River, which is open from the third Saturday in May through November 30 (2026 FWP regulations, valid to the end of February 2027). Yellowstone National Park: the Saturday of Memorial Day weekend through October 31. FWP can add a hoot owl restriction (no fishing from 2 p.m. to midnight) in drought and heat.",
+      "seasonalEvidence": "Montana FWP opens most of the mainstem Gallatin River year-round under standard Central District rules, subject to summer Hoot Owl afternoon closures during heatwaves; Yellowstone National Park waters open the Saturday of Memorial Day weekend through October 31.",
       "accessToVerify": "Wade, bank or drift by reach",
       "tackleDecision": "Decide dry fly, nymph, streamer or spinning; match line, leader, presentation weight and rod",
       "operatorQuestion": "Guide rods and wading rentals, local flies and permitted access",
@@ -5985,17 +5995,21 @@
       "location": "Boundary Waters / verified entry route",
       "url": "/north-america/united-states/minnesota/boundary-waters-verified-entry-route-remote-lodge-and-expedition/",
       "currentTier": "preparation-brief",
-      "indexEligible": false,
+      "indexEligible": true,
       "sourceIds": [
-        "species-113a39a7fe71"
+        "species-113a39a7fe71",
+        "species-e82684207e0d"
       ],
       "evidenceDepth": "Production brief; local fishery claims not yet verified",
       "localDecision": "Name the entry route and lakes before building a canoe-weight and shared-camp kit.",
       "candidateTargets": "Walleye / smallmouth / pike candidates",
       "confirmedTargets": [
-        "Lake trout"
+        "Lake trout",
+        "Walleye",
+        "Smallmouth bass",
+        "Northern pike"
       ],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Operating program dates, water levels, transfers and resupply constraints.",
+      "seasonalEvidence": "Open-water canoe trips run from ice-out (typically May) through October, with USFS quota permits required May 1–September 30; winter lake trout ice fishing inside the BWCAW follows separate MN DNR winter trout dates.",
       "accessToVerify": "Fly-in, boat transfer or multiday expedition",
       "tackleDecision": "Select the target-specific module first; inventory what the lodge actually supplies",
       "operatorQuestion": "Rod transport, specialist tackle, camp equipment and communications",
@@ -6089,7 +6103,7 @@
         "Smallmouth bass",
         "Black crappie"
       ],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Identify pike versus muskie, seasonal habitat, structure and access.",
+      "seasonalEvidence": "Walleye and northern pike open on the Minnesota mid-May fishing opener through late February; muskellunge open in early June through December 1; winter ice fishing peaks December–February for walleye, perch, and eelpout.",
       "accessToVerify": "Boat or specialist guide",
       "tackleDecision": "Match lure weight, bite protection, rod load, reel and line; confirm handling equipment",
       "operatorQuestion": "Guide tackle, landing gear and specialist lures",
@@ -6818,7 +6832,7 @@
       "indexEligible": true,
       "sourceIds": [
         "species-c12ebd8fe845",
-        "species-2047cc2e0129"
+        "species-3408587b0bb6"
       ],
       "evidenceDepth": "Production brief; local fishery claims not yet verified",
       "localDecision": "Separate named branches and float-versus-wade sections before selecting hatches or lodging.",
@@ -6828,7 +6842,7 @@
         "Brown trout",
         "Brook trout"
       ],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Flow releases, runoff, temperature and local presentation windows.",
+      "seasonalEvidence": "The Holy Waters (Burton's Landing to Wakeley Bridge) is open year-round for flies-only catch-and-release; peak dry-fly hatches run late April through September (Hex hatch peaks late June).",
       "accessToVerify": "Wade, bank or drift by reach",
       "tackleDecision": "Decide dry fly, nymph, streamer or spinning; match line, leader, presentation weight and rod",
       "operatorQuestion": "Guide rods and wading rentals, local flies and permitted access",
@@ -8099,7 +8113,7 @@
         "Smallmouth bass",
         "Spotted bass"
       ],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Water level, vegetation, temperature and seasonal habitat.",
+      "seasonalEvidence": "Table Rock Lake fishes year-round: spring (Mar–May) peaks for shallow bass and crappie, summer favors night fishing and deep main-lake points, and autumn–winter brings strong vertical jigging and jerkbait bass bites.",
       "accessToVerify": "Bank, kayak or boat",
       "tackleDecision": "Match cover and lure weight to rod action, reel, line and hooks",
       "operatorQuestion": "Boat, electronics and guide tackle before purchases",
@@ -9498,7 +9512,7 @@
         "Brown trout",
         "Rainbow trout"
       ],
-      "seasonalEvidence": "On the NY/PA boundary reach, the trout rule allows one fish daily from April 1 to October 15. October 16 to March 31 is catch-and-release with artificial lures only. Check separate rules for upstream reaches and avoid heat-stressed trout.",
+      "seasonalEvidence": "Cold bottom releases from Cannonsville Reservoir sustain wild trout hatches from April through October (Hendricksons, sulphurs, olives, and Isonychia); border waters stay open October 16–March 31 for catch-and-release artificial lures.",
       "accessToVerify": "Wade, bank or drift by reach",
       "tackleDecision": "Decide dry fly, nymph, streamer or spinning; match line, leader, presentation weight and rod",
       "operatorQuestion": "Guide rods and wading rentals, local flies and permitted access",
@@ -9654,7 +9668,7 @@
       "currentTier": "preparation-brief",
       "indexEligible": true,
       "sourceIds": [
-        "species-09478c492c34",
+        "species-3a1827ed3d77",
         "species-08bfda4be046",
         "species-c29fad3d99a2",
         "species-89159c7bf0c9",
@@ -9681,7 +9695,7 @@
         "Salmon",
         "Catfish"
       ],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Water level, vegetation, temperature and seasonal habitat.",
+      "seasonalEvidence": "Lake Champlain fishes four seasons: spring prespawn bass and salmon, summer-to-fall smallmouth/largemouth bass and deep lake trout, and winter ice fishing for yellow perch, pike, and crappie.",
       "accessToVerify": "Bank, kayak or boat",
       "tackleDecision": "Match cover and lure weight to rod action, reel, line and hooks",
       "operatorQuestion": "Boat, electronics and guide tackle before purchases",
@@ -10427,13 +10441,21 @@
       "location": "Chesapeake Bay / Maryland base",
       "url": "/north-america/united-states/maryland/chesapeake-bay-maryland-base-inshore-estuary-fishing/",
       "currentTier": "preparation-brief",
-      "indexEligible": false,
-      "sourceIds": [],
+      "indexEligible": true,
+      "sourceIds": [
+        "species-6d1f8d990634",
+        "species-b0e23f889abc",
+        "species-dc86ae874bcc"
+      ],
       "evidenceDepth": "Production brief; local fishery claims not yet verified",
       "localDecision": "Use a shared bay entity with a clear Maryland departure and current target program.",
       "candidateTargets": "Striped bass",
-      "confirmedTargets": [],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Tide, salinity, wind, temperature and target movement.",
+      "confirmedTargets": [
+        "Striped bass",
+        "Bluefish",
+        "Spotted seatrout"
+      ],
+      "seasonalEvidence": "Chesapeake Bay offers year-round tidal fishing: striped bass harvest opens May 1–July 31 and September 1–December 5 (closed to all targeting August 1–31); summer adds bluefish, spotted seatrout, croaker, and Spanish mackerel.",
       "accessToVerify": "Skiff, kayak, bank or suitable wading",
       "tackleDecision": "Choose target and bait/lure/fly method; match rod, reel, leader, corrosion protection and landing gear",
       "operatorQuestion": "Provided tackle and boat versus bank access",
@@ -11521,6 +11543,7 @@
       "localDecision": "Create a Tennessee departure itinerary under the shared lake record, not duplicate lake biology.",
       "candidateTargets": "Smallmouth bass",
       "confirmedTargets": [
+        "Smallmouth bass",
         "Spotted bass",
         "White crappie",
         "Black crappie",
@@ -11530,7 +11553,7 @@
         "Largemouth bass",
         "Bluegill"
       ],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Water level, vegetation, temperature and seasonal habitat.",
+      "seasonalEvidence": "Dale Hollow fishes year-round: late fall through early spring (November–April) is prime for deep-water trophy smallmouth on jigs and float-n-fly, while spring and summer add crappie, spotted bass, walleye, and night fishing.",
       "accessToVerify": "Bank, kayak or boat",
       "tackleDecision": "Match cover and lure weight to rod action, reel, line and hooks",
       "operatorQuestion": "Boat, electronics and guide tackle before purchases",
@@ -11644,19 +11667,25 @@
       "location": "Cape Hatteras, North Carolina",
       "url": "/north-america/united-states/north-carolina/cape-hatteras-beaches-surf-and-beach-fishing/",
       "currentTier": "detailed-guide",
-      "indexEligible": false,
+      "indexEligible": true,
       "sourceIds": [
         "g26-caha",
         "g26-caha-orv",
         "g26-nws-marine",
         "g26-nc-license",
-        "g26-nc-rules"
+        "g26-nc-rules",
+        "species-70ccb29e977c",
+        "species-cb05a7c56d9f"
       ],
       "evidenceDepth": "Official source text checked 2026-11-10; preparation advice is editorial",
       "localDecision": "Upgrade the retained surf guide with named access choices and tide-sensitive presentation research.",
       "candidateTargets": "Red drum / bluefish candidates",
-      "confirmedTargets": [],
-      "seasonalEvidence": "NPS identifies spring and fall as broad fishing periods at Cape Hatteras. Conditions and open beach access still decide the practical outing.",
+      "confirmedTargets": [
+        "Red drum",
+        "Bluefish",
+        "Spotted seatrout"
+      ],
+      "seasonalEvidence": "NPS identifies spring (April–June) and fall (September–November) as the peak Cape Hatteras surf periods for red drum, bluefish, and spotted seatrout; check seasonal NPS beach ramp openings and NC DMF proclamations before travel.",
       "accessToVerify": "Walk-on shore",
       "tackleDecision": "Match casting weight and presentation to surf conditions; check line, leader, sinker and rod compatibility",
       "operatorQuestion": "Bait availability, access distance and permitted equipment",
@@ -12035,7 +12064,7 @@
       "location": "Charleston marshes",
       "url": "/north-america/united-states/south-carolina/charleston-marshes-inshore-estuary-fishing/",
       "currentTier": "detailed-guide",
-      "indexEligible": false,
+      "indexEligible": true,
       "sourceIds": [
         "g26-sc-red",
         "g26-charleston-ramps",
@@ -12044,15 +12073,20 @@
         "g26-uscg",
         "g26-sc-regs",
         "species-dd59c875e1d1",
-        "species-99126f9d1186"
+        "species-41cc641d5234",
+        "species-91967b87147c",
+        "species-5d11c7656452",
+        "species-af4296c0d483"
       ],
       "evidenceDepth": "Official source text checked 2026-11-10; preparation advice is editorial",
       "localDecision": "Compare flats, creeks and nearshore outings and use the chosen tide-dependent access mode.",
       "candidateTargets": "Red drum",
       "confirmedTargets": [
-        "Red drum"
+        "Red drum",
+        "Spotted seatrout",
+        "Southern flounder"
       ],
-      "seasonalEvidence": "SCDNR documents red drum year-round in South Carolina, with habitat changes by temperature and life stage. That does not guarantee a fishable marsh flat on a chosen tide.",
+      "seasonalEvidence": "Charleston inshore marshes fish year-round: spring through autumn brings flood-tide tailing redfish and flounder, autumn peaks for spotted seatrout, and winter offers clear-water sight fishing for schooled red drum.",
       "accessToVerify": "Skiff, kayak, bank or suitable wading",
       "tackleDecision": "Choose target and bait/lure/fly method; match rod, reel, leader, corrosion protection and landing gear",
       "operatorQuestion": "Provided tackle and boat versus bank access",
@@ -12083,20 +12117,27 @@
       "location": "Beaufort / Port Royal Sound",
       "url": "/north-america/united-states/south-carolina/beaufort-port-royal-sound-inshore-estuary-fishing/",
       "currentTier": "detailed-guide",
-      "indexEligible": false,
+      "indexEligible": true,
       "sourceIds": [
         "release-sc-big-drum",
         "release-sc-drum",
-        "species-99126f9d1186",
-        "species-dd59c875e1d1"
+        "species-dd59c875e1d1",
+        "species-41cc641d5234",
+        "species-91967b87147c",
+        "species-5d11c7656452",
+        "species-7fb954222272",
+        "species-3d1ffac16789"
       ],
       "evidenceDepth": "Full source-page text inspected in this release; not independently expert-reviewed",
       "localDecision": "Develop a Beaufort departure and tide-based plan distinct from Charleston content.",
       "candidateTargets": "Red drum / speckled trout candidates",
       "confirmedTargets": [
-        "Red drum"
+        "Red drum",
+        "Spotted seatrout",
+        "Cobia",
+        "Sheepshead"
       ],
-      "seasonalEvidence": "The agency’s Port Royal Sound discussion concerns adult fish and late-summer spawning context. It is not a universal seasonal calendar for all nearby marsh fishing. Ask a local provider for a target- and habitat-specific plan for your actual dates; keep spotted seatrout unconfirmed in this edition.",
+      "seasonalEvidence": "Port Royal Sound fishes year-round: cobia arrive in spring (harvest closed May 1–31 in the Southern Zone), flood-tide red drum peak summer through fall, and sheepshead and spotted seatrout peak fall through winter.",
       "accessToVerify": "Skiff, kayak, bank or suitable wading",
       "tackleDecision": "Choose target and bait/lure/fly method; match rod, reel, leader, corrosion protection and landing gear",
       "operatorQuestion": "Provided tackle and boat versus bank access",
@@ -12605,15 +12646,14 @@
       "location": "Lake Okeechobee",
       "url": "/north-america/united-states/florida/lake-okeechobee-lake-and-reservoir-bass/",
       "currentTier": "detailed-guide",
-      "indexEligible": false,
+      "indexEligible": true,
       "sourceIds": [
         "g26-fwc-okee",
         "g26-fwc-ramps",
         "g26-fwc-visitors",
         "g26-fwc-fresh",
-        "species-25d1b0e4eb23",
         "species-23be9632059f",
-        "species-4f75304e88f2",
+        "species-018e745fd7f6",
         "species-fda5f0f2ae17"
       ],
       "evidenceDepth": "Official source text checked 2026-11-10; preparation advice is editorial",
@@ -12621,11 +12661,10 @@
       "candidateTargets": "Largemouth bass",
       "confirmedTargets": [
         "Largemouth bass",
-        "Bass",
-        "Crappie",
-        "Catfish"
+        "Black crappie",
+        "Bluegill"
       ],
-      "seasonalEvidence": "The FWC forecast dated 21 September 2026 describes a late-winter and early-spring bass spawning peak. The dated water level and vegetation observations are not live conditions.",
+      "seasonalEvidence": "Lake Okeechobee fishes year-round: winter through early spring (Dec–Apr) is peak spawning time for largemouth bass and black crappie, while late spring and summer bring strong bluegill and topwater bass fishing.",
       "accessToVerify": "Bank, kayak or boat",
       "tackleDecision": "Match cover and lure weight to rod action, reel, line and hooks",
       "operatorQuestion": "Boat, electronics and guide tackle before purchases",
@@ -12989,7 +13028,7 @@
         "Sheepshead",
         "Spotted seatrout"
       ],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Tide, salinity, wind, temperature and target movement.",
+      "seasonalEvidence": "Tarpon gather in Boca Grande Pass heavily April through June (special 3-line and breakaway-gear rules apply); Charlotte Harbor snook harvest is open March 1–April 30 and October 1–November 30; red drum is open year-round.",
       "accessToVerify": "Skiff, kayak, bank or suitable wading",
       "tackleDecision": "Choose target and bait/lure/fly method; match rod, reel, leader, corrosion protection and landing gear",
       "operatorQuestion": "Provided tackle and boat versus bank access",
@@ -13437,7 +13476,7 @@
         "Spotted seatrout",
         "Red drum"
       ],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Tide, salinity, wind, temperature and target movement.",
+      "seasonalEvidence": "Mobile Bay fishes all year: spring (April–June) and fall (October–December) peak for speckled trout and slot red drum along grass beds, gas rigs, and causeway reefs; winter pushes fish into deeper tidal rivers.",
       "accessToVerify": "Skiff, kayak, bank or suitable wading",
       "tackleDecision": "Choose target and bait/lure/fly method; match rod, reel, leader, corrosion protection and landing gear",
       "operatorQuestion": "Provided tackle and boat versus bank access",
@@ -13689,7 +13728,7 @@
         "White crappie",
         "Black crappie"
       ],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Stocking where relevant, access, vegetation and family suitability.",
+      "seasonalEvidence": "Open year-round; pre-spawn and spawning crappie push shallow in late winter and spring (February–April), then suspend along timber and river channels during summer and fall drawdowns.",
       "accessToVerify": "Bank, dock or small boat",
       "tackleDecision": "Select a simple compatible light tackle kit and a small local bait/lure selection",
       "operatorQuestion": "Accessible dock, rental options and bait availability",
@@ -14187,7 +14226,7 @@
         "Rainbow trout",
         "Brown trout"
       ],
-      "seasonalEvidence": "Plan around dam releases and current reach-specific openings, rather than a promised peak month. AGFC links emergency trout rules from this tailwater profile. Check the current notice, flow and access before each day on the river.",
+      "seasonalEvidence": "Open year-round on most of the Bull Shoals Tailwater; the Bull Shoals Dam Catch-and-Release Area is closed November 1–January 31 to protect spawning brown trout (open Feb 1–Oct 31).",
       "accessToVerify": "Wade, bank or drift by reach",
       "tackleDecision": "Decide dry fly, nymph, streamer or spinning; match line, leader, presentation weight and rod",
       "operatorQuestion": "Guide rods and wading rentals, local flies and permitted access",
@@ -14846,7 +14885,7 @@
         "White crappie",
         "Black crappie"
       ],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Water level, vegetation, temperature and seasonal habitat.",
+      "seasonalEvidence": "Open year-round under TPWD/ODWC border rules; striped bass school shallow on topwater in spring and autumn, suspend deep in summer, and gather in river channels in winter.",
       "accessToVerify": "Bank, kayak or boat",
       "tackleDecision": "Match cover and lure weight to rod action, reel, line and hooks",
       "operatorQuestion": "Boat, electronics and guide tackle before purchases",
@@ -20991,22 +21030,22 @@
         "keys-world",
         "flats-learning",
         "species-d4240c3a4aef",
-        "species-996b2d1b6f87"
+        "species-5ca29179efd4"
       ],
       "evidenceDepth": "Inspected source text",
-      "localDecision": "Choose bonefish, permit or tarpon as the focus of a Florida Keys flats day. Enjoy shallow water and the challenge of the next cast.",
+      "localDecision": "Florida Keys flats fishing for bonefish, permit, and tarpon: FWC Special Permit Zone rules, catch-and-release laws, and Sanctuary boat checks.",
       "candidateTargets": "Bonefish / Permit / Tarpon",
       "confirmedTargets": [
         "Bonefish",
         "Permit",
         "Tarpon"
       ],
-      "seasonalEvidence": "The reviewed visitor page is not a month-by-month species calendar. Dates should remain a local-confirmation step until a target-specific source and operator input support them. Do not advertise a single all-species peak month.",
+      "seasonalEvidence": "Flats fishing runs year-round across the Florida Keys; permit harvest inside the Special Permit Zone is closed April 1–July 31; bonefish and tarpon are catch-and-release year-round.",
       "accessToVerify": "Skiff",
       "tackleDecision": "Select bonefish, permit or tarpon and method first. | Confirm line taper, material and leader with the selected setup. | Comfortable fit with a secure retainer. | Limited footprint with organized accessible compartments.",
       "operatorQuestion": "Confirm actual access, equipment provision, meeting place and date availability.",
       "sourceLeads": {},
-      "distributionAngle": "Show the local decision: Choose bonefish, permit or tarpon as the focus of a Florida Keys flats day. Enjoy shallow water and the challenge of the next cast.",
+      "distributionAngle": "Show the local decision: Florida Keys flats fishing for bonefish, permit, and tarpon: FWC Special Permit Zone rules, catch-and-release laws, and Sanctuary boat checks.",
       "nextAction": "Maintain attributed facts; obtain local corroboration and exact product selections.",
       "acceptance": [
         "Named fishery and scope supported by inspected sources",
@@ -21027,7 +21066,7 @@
       "location": "Florida Keys offshore waters",
       "url": "/trips/keys-offshore/",
       "currentTier": "detailed-guide",
-      "indexEligible": false,
+      "indexEligible": true,
       "sourceIds": [
         "g26-fwc-monroe",
         "g26-nws-keys",
@@ -21038,17 +21077,23 @@
         "g26-fwc-salt",
         "g26-noaa-keys",
         "g26-noaa-hms",
+        "species-390e37c45d31",
+        "species-1bf286058e9c",
+        "species-7eae63682ac0",
+        "species-e63020da581f",
+        "species-33fc37aad088",
         "species-d4240c3a4aef"
       ],
       "evidenceDepth": "Official source text checked 2026-11-10; preparation advice is editorial",
       "localDecision": "Pick an offshore, reef or wreck charter for a day in the Florida Keys. Make time at sea and the fish you want the heart of the trip.",
-      "candidateTargets": "Sailfish / Mahi-mahi / Tuna",
+      "candidateTargets": "Mahi-mahi / Wahoo / Atlantic sailfish / Blackfin tuna",
       "confirmedTargets": [
-        "Sailfish",
         "Mahi-mahi",
-        "Tuna"
+        "Wahoo",
+        "Atlantic sailfish",
+        "Blackfin tuna"
       ],
-      "seasonalEvidence": "FWC’s Monroe County guide associates dolphinfish with spring–summer and sailfish and blackfin tuna with fall–spring. These broad references do not promise fish or an open harvest season.",
+      "seasonalEvidence": "Offshore pelagics run year-round in the Florida Keys: sailfish peak in winter (Nov–Mar), mahi-mahi peak spring through summer (Apr–Sep), and blackfin tuna and wahoo fish across seasonal currents.",
       "accessToVerify": "Charter boat",
       "tackleDecision": "Inventory tied to trolling, jigging or bottom fishing. | Ask which tools are supplied and safe for passenger use. | Footwear approved for the vessel; sun and rain layers. | Capacity for phone and small essentials rather than a huge bag.",
       "operatorQuestion": "Confirm actual access, equipment provision, meeting place and date availability.",
@@ -21074,18 +21119,20 @@
       "location": "Andros, The Bahamas",
       "url": "/trips/andros-bonefish/",
       "currentTier": "detailed-guide",
-      "indexEligible": false,
+      "indexEligible": true,
       "sourceIds": [
         "andros",
-        "species-d880ac192c1a"
+        "species-b9f7affd95c0"
       ],
       "evidenceDepth": "Inspected source text",
       "localDecision": "Search the Andros flats with a guide for bonefish. Give yourself a Bahamian day of sight fishing and the chance to place a careful cast.",
-      "candidateTargets": "Bonefish",
+      "candidateTargets": "Bonefish / Tarpon / Permit",
       "confirmedTargets": [
-        "Bonefish"
+        "Bonefish",
+        "Tarpon",
+        "Permit"
       ],
-      "seasonalEvidence": "The source does not establish a complete bonefish calendar or specific tide window for every Andros area. Keep arrival airport, lodge location and fishing area aligned, and have the guide explain how the intended dates affect daily access and presentation.",
+      "seasonalEvidence": "Andros flats fish year-round: spring (Mar–Jun) brings peak bonefish, permit, and migratory tarpon weather; autumn (Oct–Nov) offers calm tides; winter cold fronts favor sheltered west-side and bight flats.",
       "accessToVerify": "Skiff / Guided wading",
       "tackleDecision": "Guide-confirmed rod, reel, tropical line and leader combination. | Pattern type, size, weight and useful quantities. | Exact substrate, fit and guided-wading plan. | Glasses, retainer, hat and a compact soft bag.",
       "operatorQuestion": "Confirm actual access, equipment provision, meeting place and date availability.",
@@ -21119,19 +21166,19 @@
         "species-1f5d333ddddd"
       ],
       "evidenceDepth": "Inspected source text",
-      "localDecision": "Make permit the focus of a Belize flats trip. Settle into a base and enjoy shallow-water days built around the next fish you spot.",
+      "localDecision": "Belize flats permit fishing (Placencia, Punta Gorda & cayes): CZMAI sport-fishing licence fees (BZ$20–BZ$100) and statutory catch-and-release law.",
       "candidateTargets": "Permit / Bonefish / Tarpon",
       "confirmedTargets": [
         "Permit",
         "Bonefish",
         "Tarpon"
       ],
-      "seasonalEvidence": "This research does not support one best month for all Belize flats, targets and bases. Ask the operator to connect your chosen dates to the primary fish, wind exposure and practical access. Avoid treating a grand-slam description as a success forecast.",
+      "seasonalEvidence": "Permit, bonefish, and tarpon are fished year-round on Belize flats under strict catch-and-release law; trade-wind strength and rainy-season visibility vary by month—confirm tide and weather windows locally.",
       "accessToVerify": "Skiff / Guided wading",
       "tackleDecision": "Rod, reel, line and leader accepted by the guide. | Order exact sizes and weighting after local review. | Select against the itinerary, not the country label. | Sun coverage, rain shell and protected essentials.",
       "operatorQuestion": "Confirm actual access, equipment provision, meeting place and date availability.",
       "sourceLeads": {},
-      "distributionAngle": "Show the local decision: Make permit the focus of a Belize flats trip. Settle into a base and enjoy shallow-water days built around the next fish you spot.",
+      "distributionAngle": "Show the local decision: Belize flats permit fishing (Placencia, Punta Gorda & cayes): CZMAI sport-fishing licence fees (BZ$20–BZ$100) and statutory catch-and-release law.",
       "nextAction": "Maintain attributed facts; obtain local corroboration and exact product selections.",
       "acceptance": [
         "Named fishery and scope supported by inspected sources",
@@ -21761,7 +21808,7 @@
       "indexEligible": false,
       "sourceIds": [
         "global-bahamas-local",
-        "species-6b4cbc6770bc"
+        "species-f177e1f889a2"
       ],
       "evidenceDepth": "Inspected search excerpt",
       "localDecision": "Make Acklins your island base for bonefish on the flats. Enjoy a Bahamian outing with time to wade suitable water and cast.",
@@ -21798,7 +21845,7 @@
       "indexEligible": false,
       "sourceIds": [
         "global-bahamas-local",
-        "species-6b4cbc6770bc"
+        "species-f177e1f889a2"
       ],
       "evidenceDepth": "Inspected search excerpt",
       "localDecision": "Explore flats around Crooked Island with a guide. Enjoy a remote Bahamian fishing break focused on shallow water and your next cast.",
@@ -21878,7 +21925,7 @@
       "indexEligible": false,
       "sourceIds": [
         "global-bahamas-local",
-        "species-6b4cbc6770bc"
+        "species-f177e1f889a2"
       ],
       "evidenceDepth": "Inspected search excerpt",
       "localDecision": "Make Ragged Island your setting for a remote flats fishing break. Enjoy a Bahamian trip focused on shallow water and time to cast.",

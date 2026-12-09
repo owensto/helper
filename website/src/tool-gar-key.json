@@ -1,0 +1,128 @@
+{
+ "page": "/species/spotted-gar/",
+ "afterHeading": "How do you tell spotted, shortnose, longnose and alligator gar apart",
+ "title": "Spotted, shortnose, longnose or alligator gar? Field ID key",
+ "intro": "Choose the marks you see on the fish. Every trait comes from Missouri Department of Conservation and Texas Parks and Wildlife gar identification pages.",
+ "names": {
+  "spotted": "spotted gar (Lepisosteus oculatus)",
+  "shortnose": "shortnose gar (Lepisosteus platostomus)",
+  "longnose": "longnose gar (Lepisosteus osseus)",
+  "alligator": "alligator gar (Atractosteus spatula)"
+ },
+ "note": "The key matches published field traits and is not a legal identification. Juvenile alligator gar can carry dark markings; verify snout width, tooth rows, and local harvest rules before keeping any gar.",
+ "traits": [
+  {
+   "id": "head_spots",
+   "question": "Are there distinct round dark spots on top of the head and snout?",
+   "options": [
+    {
+     "label": "Yes — clear round dark spots on top of the head and snout",
+     "points": {
+      "spotted": 3,
+      "shortnose": 0,
+      "longnose": 0,
+      "alligator": 0
+     }
+    },
+    {
+     "label": "No — top of the head and snout lack distinct round dark spots",
+     "points": {
+      "spotted": 0,
+      "shortnose": 2,
+      "longnose": 2,
+      "alligator": 2
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: spotted gar",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/spotted-gar"
+  },
+  {
+   "id": "snout_shape",
+   "question": "What does the snout look like from above?",
+   "options": [
+    {
+     "label": "Very long, thin, and needle-like (much longer than the rest of the head)",
+     "points": {
+      "spotted": 0,
+      "shortnose": 0,
+      "longnose": 3,
+      "alligator": 0
+     }
+    },
+    {
+     "label": "Short, very wide, and broad like an alligator snout",
+     "points": {
+      "spotted": 0,
+      "shortnose": 0,
+      "longnose": 0,
+      "alligator": 3
+     }
+    },
+    {
+     "label": "Moderately short and medium-broad (wider than longnose, narrower than alligator)",
+     "points": {
+      "spotted": 2,
+      "shortnose": 2,
+      "longnose": 0,
+      "alligator": 0
+     }
+    }
+   ],
+   "sourceLabel": "Texas Parks and Wildlife: spotted gar and longnose gar",
+   "sourceUrl": "https://tpwd.texas.gov/huntwild/wild/species/spottedgar/"
+  },
+  {
+   "id": "upper_teeth",
+   "question": "How many rows of large teeth line each side of the upper jaw?",
+   "options": [
+    {
+     "label": "Two rows of large teeth on each side of the upper jaw",
+     "points": {
+      "spotted": 0,
+      "shortnose": 0,
+      "longnose": 0,
+      "alligator": 4
+     }
+    },
+    {
+     "label": "One row of large teeth on each side of the upper jaw",
+     "points": {
+      "spotted": 1,
+      "shortnose": 1,
+      "longnose": 1,
+      "alligator": 0
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: alligator gar",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/alligator-gar"
+  },
+  {
+   "id": "paired_fins",
+   "question": "Are there dark spots on the paired pectoral and pelvic fins?",
+   "options": [
+    {
+     "label": "Yes — dark spots appear on all fins, including pectoral and pelvic fins",
+     "points": {
+      "spotted": 2,
+      "shortnose": 0,
+      "longnose": 0,
+      "alligator": 0
+     }
+    },
+    {
+     "label": "No — paired pectoral and pelvic fins are plain or only rear fins have spots",
+     "points": {
+      "spotted": 0,
+      "shortnose": 2,
+      "longnose": 1,
+      "alligator": 1
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: shortnose gar",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/shortnose-gar"
+  }
+ ]
+}

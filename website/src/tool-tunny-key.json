@@ -1,0 +1,94 @@
+{
+ "page": "/species/little-tunny/",
+ "afterHeading": "How do you tell a little tunny from an Atlantic bonito",
+ "title": "Little tunny, Atlantic bonito or skipjack tuna? Field ID key",
+ "intro": "Choose the markings you see on the back, chest, and belly. Every trait comes from Florida Museum, NOAA Fisheries, and FishBase species profiles.",
+ "names": {
+  "tunny": "little tunny / false albacore (Euthynnus alletteratus)",
+  "bonito": "Atlantic bonito (Sarda sarda)",
+  "skipjack": "skipjack tuna (Katsuwonus pelamis)"
+ },
+ "note": "The key matches published field traits and is not a legal identification. Common names overlap across US Atlantic and Gulf ports; confirm federal HMS and state limits before keeping tuna or bonito.",
+ "traits": [
+  {
+   "id": "back_marks",
+   "question": "What markings appear on the upper back above the lateral line?",
+   "options": [
+    {
+     "label": "Dark wavy, worm-like lines confined behind the middle of the first dorsal fin",
+     "points": {
+      "tunny": 3,
+      "bonito": 0,
+      "skipjack": 0
+     }
+    },
+    {
+     "label": "Straight, dark oblique (slanted) stripes running along the upper back",
+     "points": {
+      "tunny": 0,
+      "bonito": 3,
+      "skipjack": 0
+     }
+    },
+    {
+     "label": "Plain dark blue-purple back with no wavy lines or slanted stripes",
+     "points": {
+      "tunny": 0,
+      "bonito": 0,
+      "skipjack": 3
+     }
+    }
+   ],
+   "sourceLabel": "Florida Museum: little tunny species profile",
+   "sourceUrl": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/little-tunny/"
+  },
+  {
+   "id": "chest_spots",
+   "question": "Are there dark spots between the pectoral and pelvic fins (below the chest)?",
+   "options": [
+    {
+     "label": "Yes — dark spots (typically 3 to 7) below the pectoral fin",
+     "points": {
+      "tunny": 3,
+      "bonito": 0,
+      "skipjack": 0
+     }
+    },
+    {
+     "label": "No dark spots between the pectoral and pelvic fins",
+     "points": {
+      "tunny": 0,
+      "bonito": 2,
+      "skipjack": 2
+     }
+    }
+   ],
+   "sourceLabel": "FishBase: Euthynnus alletteratus",
+   "sourceUrl": "https://www.fishbase.se/summary/97"
+  },
+  {
+   "id": "belly_stripes",
+   "question": "Are there dark horizontal stripes running lengthwise along the lower sides and belly?",
+   "options": [
+    {
+     "label": "Yes — 4 to 6 prominent dark longitudinal stripes along the silvery belly",
+     "points": {
+      "tunny": 0,
+      "bonito": 0,
+      "skipjack": 4
+     }
+    },
+    {
+     "label": "No — the silvery belly has no dark lengthwise stripes",
+     "points": {
+      "tunny": 1,
+      "bonito": 1,
+      "skipjack": 0
+     }
+    }
+   ],
+   "sourceLabel": "NOAA Fisheries: Atlantic skipjack tuna",
+   "sourceUrl": "https://www.fisheries.noaa.gov/species/atlantic-skipjack-tuna"
+  }
+ ]
+}

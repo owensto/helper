@@ -425,6 +425,35 @@ MAX_1208_C49 = {
     ],
 }
 ANSWER_PAGES += [path for paths in MAX_1208_C49.values() for path in paths]
+MAX_1208_C50 = {
+    'Fish and local names': [
+        '/species/black-acara/',
+        '/species/ohrid-trout/',
+        '/species/hampala-barb/',
+        '/species/iberian-barbel/',
+        '/species/japanese-sea-bass/',
+        '/species/queenfish/',
+        '/species/white-spotted-char/',
+        '/species/blue-bastard/',
+    ],
+    'Waters and trip guides': [
+        '/north-america/united-states/south-carolina/',
+        '/countries/australia/',
+        '/continents/oceania/regions/australia/',
+        '/countries/bahamas/',
+        '/north-america/united-states/north-carolina/cape-hatteras-beaches-surf-and-beach-fishing/',
+        '/north-america/united-states/montana/missouri-river-craig-river-trout-and-grayling/',
+        '/north-america/united-states/maryland/chesapeake-bay-maryland-base-inshore-estuary-fishing/',
+        '/north-america/united-states/washington/yakima-river-river-trout-and-grayling/',
+        '/north-america/united-states/minnesota/boundary-waters-verified-entry-route-remote-lodge-and-expedition/',
+        '/north-america/united-states/minnesota/leech-lake-large-freshwater-predators/',
+        '/north-america/united-states/tennessee/dale-hollow-tennessee-base-lake-and-reservoir-bass/',
+        '/north-america/united-states/oregon/deschutes-river-lower-reach-river-trout-and-grayling/',
+        '/north-america/united-states/alabama/mobile-bay-inshore-estuary-fishing/',
+        '/north-america/united-states/new-york/west-branch-delaware-river-river-trout-and-grayling/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1208_C50.values() for path in paths]
 
 
 
@@ -492,6 +521,8 @@ def feeds(dist, pages, root, origin):
     for topic, paths in MAX_1207_C9.items():
         topics[topic] += paths
     for topic, paths in MAX_1208_C49.items():
+        topics[topic] += paths
+    for topic, paths in MAX_1208_C50.items():
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
     topics['Tide charts'] = ['/tides/'] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)
