@@ -2,7 +2,7 @@
   "page": "/species/gummy-shark/",
   "afterHeading": "How do you measure a gummy shark",
   "title": "Gummy shark or school shark? Field ID key",
-  "intro": "Choose what you see on the teeth, flanks, second dorsal fin and tail. Every trait comes from AFMA, Fishes of Australia, Victorian Fisheries Authority and FishBase.",
+  "intro": "Choose what you see on the teeth, flanks and second dorsal fin. Every trait comes from AFMA and Fishing Tasmania.",
   "names": {
     "gummy": "gummy shark (Mustelus antarcticus)",
     "school": "school shark (Galeorhinus galeus)"
@@ -18,7 +18,7 @@
           "points": { "gummy": 5, "school": 0 }
         },
         {
-          "label": "Sharp, serrated, blade-like cutting teeth in both jaws",
+          "label": "Sharp, blade-like teeth",
           "points": { "gummy": 0, "school": 5 }
         }
       ],
@@ -38,8 +38,8 @@
           "points": { "gummy": 0, "school": 3 }
         }
       ],
-      "sourceLabel": "FishBase: Mustelus antarcticus",
-      "sourceUrl": "https://www.fishbase.se/summary/5943"
+      "sourceLabel": "AFMA: gummy shark",
+      "sourceUrl": "https://www.afma.gov.au/species/gummy-shark"
     },
     {
       "id": "second_dorsal",
@@ -50,28 +50,12 @@
           "points": { "gummy": 3, "school": 0 }
         },
         {
-          "label": "Much smaller — roughly half the size of the first dorsal fin",
+          "label": "Smaller than the first dorsal fin",
           "points": { "gummy": 0, "school": 3 }
         }
       ],
-      "sourceLabel": "Fishes of Australia: gummy shark",
-      "sourceUrl": "https://fishesofaustralia.net.au/home/species/1966"
-    },
-    {
-      "id": "tail_lobe",
-      "question": "Look at the lower lobe of the tail fin.",
-      "options": [
-        {
-          "label": "Short, rounded lower tail lobe",
-          "points": { "gummy": 2, "school": 0 }
-        },
-        {
-          "label": "Long, sharply angled lower tail lobe giving a double-lobed look",
-          "points": { "gummy": 0, "school": 3 }
-        }
-      ],
-      "sourceLabel": "Fishing Tasmania: gummy shark",
-      "sourceUrl": "https://fishing.tas.gov.au/species/shark-gummy"
+      "sourceLabel": "AFMA: gummy shark",
+      "sourceUrl": "https://www.afma.gov.au/species/gummy-shark"
     }
   ]
 }

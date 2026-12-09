@@ -381,17 +381,16 @@
   {
     "id": "na-us-wa-001",
     "place": "Puget Sound",
-    "eligible": false,
+    "eligible": true,
     "verifiedSpeciesIds": [
-      "coho-salmon"
+      "chinook-salmon",
+      "coho-salmon",
+      "pacific-halibut"
     ],
-    "descriptionWords": 0,
+    "descriptionWords": 208,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/washington/puget-sound-coastal-salmon/",
-    "reasons": [
-      "Only 1 verified individual target species with source links; at least 2 required",
-      "Water-specific description has 0 words; at least 120 required"
-    ]
+    "reasons": []
   },
   {
     "id": "na-us-wa-002",
@@ -569,17 +568,16 @@
   {
     "id": "g-united-states-rogue-river",
     "place": "Rogue River",
-    "eligible": false,
+    "eligible": true,
     "verifiedSpeciesIds": [
+      "chinook-salmon",
+      "coho-salmon",
       "rainbow-trout"
     ],
-    "descriptionWords": 0,
+    "descriptionWords": 224,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/oregon/rogue-river-steelhead-and-anadromous-trout/",
-    "reasons": [
-      "Only 1 verified individual target species with source links; at least 2 required",
-      "Water-specific description has 0 words; at least 120 required"
-    ]
+    "reasons": []
   },
   {
     "id": "na-us-or-003",
@@ -695,30 +693,31 @@
   {
     "id": "g-united-states-lower-sacramento-river",
     "place": "Lower Sacramento River",
-    "eligible": false,
+    "eligible": true,
     "verifiedSpeciesIds": [
-      "rainbow-trout"
+      "chinook-salmon",
+      "rainbow-trout",
+      "striped-bass"
     ],
-    "descriptionWords": 0,
+    "descriptionWords": 226,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/california/lower-sacramento-river-river-trout-and-grayling/",
-    "reasons": [
-      "Only 1 verified individual target species with source links; at least 2 required",
-      "Water-specific description has 0 words; at least 120 required"
-    ]
+    "reasons": []
   },
   {
     "id": "na-us-ca-002",
     "place": "San Diego offshore",
-    "eligible": false,
-    "verifiedSpeciesIds": [],
-    "descriptionWords": 0,
+    "eligible": true,
+    "verifiedSpeciesIds": [
+      "mahi-mahi",
+      "pacific-bluefin-tuna",
+      "yellowfin-tuna",
+      "yellowtail-amberjack"
+    ],
+    "descriptionWords": 239,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/california/san-diego-offshore-offshore-pelagic-fishing/",
-    "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
-      "Water-specific description has 0 words; at least 120 required"
-    ]
+    "reasons": []
   },
   {
     "id": "g-united-states-mccloud-river",
@@ -1048,7 +1047,7 @@
       "rainbow-trout",
       "sea-trout"
     ],
-    "descriptionWords": 146,
+    "descriptionWords": 201,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/new-mexico/san-juan-river-navajo-dam-river-trout-and-grayling/",
     "reasons": []
@@ -1223,7 +1222,7 @@
       "rainbow-trout",
       "sea-trout"
     ],
-    "descriptionWords": 141,
+    "descriptionWords": 188,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/montana/madison-river-river-trout-and-grayling/",
     "reasons": []
@@ -2007,7 +2006,7 @@
       "smallmouth-bass",
       "walleye"
     ],
-    "descriptionWords": 141,
+    "descriptionWords": 220,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/minnesota/mille-lacs-lake-lake-and-reservoir-bass/",
     "reasons": []
@@ -2286,7 +2285,7 @@
       "northern-pike",
       "smallmouth-bass"
     ],
-    "descriptionWords": 145,
+    "descriptionWords": 241,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/michigan/pere-marquette-river-steelhead-and-anadromous-trout/",
     "reasons": []
@@ -3143,7 +3142,7 @@
       "rainbow-trout",
       "sea-trout"
     ],
-    "descriptionWords": 151,
+    "descriptionWords": 283,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/new-york/salmon-river-pulaski-steelhead-and-anadromous-trout/",
     "reasons": []
@@ -4230,15 +4229,16 @@
   {
     "id": "na-us-fl-003",
     "place": "Florida Keys / tarpon-focused trip",
-    "eligible": false,
-    "verifiedSpeciesIds": [],
-    "descriptionWords": 0,
+    "eligible": true,
+    "verifiedSpeciesIds": [
+      "bonefish",
+      "permit",
+      "tarpon"
+    ],
+    "descriptionWords": 211,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/florida/florida-keys-tarpon-focused-trip-saltwater-flats/",
-    "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
-      "Water-specific description has 0 words; at least 120 required"
-    ]
+    "reasons": []
   },
   {
     "id": "na-us-fl-004",
@@ -4622,15 +4622,16 @@
   {
     "id": "na-us-la-001",
     "place": "Venice marshes",
-    "eligible": false,
-    "verifiedSpeciesIds": [],
-    "descriptionWords": 0,
+    "eligible": true,
+    "verifiedSpeciesIds": [
+      "black-drum",
+      "red-drum",
+      "spotted-seatrout"
+    ],
+    "descriptionWords": 214,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/louisiana/venice-marshes-inshore-estuary-fishing/",
-    "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
-      "Water-specific description has 0 words; at least 120 required"
-    ]
+    "reasons": []
   },
   {
     "id": "na-us-la-002",
@@ -4873,7 +4874,7 @@
       "southern-flounder",
       "spotted-seatrout"
     ],
-    "descriptionWords": 147,
+    "descriptionWords": 218,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/texas/galveston-bay-inshore-estuary-fishing/",
     "reasons": []

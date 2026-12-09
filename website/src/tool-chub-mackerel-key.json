@@ -2,7 +2,7 @@
   "page": "/species/pacific-chub-mackerel/",
   "afterHeading": "How do you tell a chub mackerel from an Atlantic mackerel",
   "title": "Chub mackerel (Pacific mackerel) or Atlantic mackerel? Field ID key",
-  "intro": "Choose where the fish was caught and what you see on the back, lower flanks and dorsal fins. Every trait comes from NOAA Fisheries and FishBase.",
+  "intro": "Choose where the fish was caught and what you see on the back and dorsal fins. Every trait comes from NOAA Fisheries and FishBase.",
   "names": {
     "chub": "chub mackerel / Pacific mackerel (Scomber japonicus)",
     "atlantic": "Atlantic mackerel (Scomber scombrus)"
@@ -40,22 +40,6 @@
       ],
       "sourceLabel": "FishBase: Scomber japonicus",
       "sourceUrl": "https://www.fishbase.se/summary/117"
-    },
-    {
-      "id": "lower_flank",
-      "question": "Check the lower sides below the midline and belly.",
-      "options": [
-        {
-          "label": "Silvery-white lower sides often showing faint dusky spots or mottling",
-          "points": { "chub": 2, "atlantic": 0 }
-        },
-        {
-          "label": "Clean unmarked silvery-white belly below the dark side streak",
-          "points": { "chub": 0, "atlantic": 2 }
-        }
-      ],
-      "sourceLabel": "NOAA Fisheries: Atlantic mackerel",
-      "sourceUrl": "https://www.fisheries.noaa.gov/species/atlantic-mackerel"
     },
     {
       "id": "swim_bladder",

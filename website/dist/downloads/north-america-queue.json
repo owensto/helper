@@ -1170,9 +1170,10 @@
       "location": "Puget Sound",
       "url": "/north-america/united-states/washington/puget-sound-coastal-salmon/",
       "currentTier": "preparation-brief",
-      "indexEligible": false,
+      "indexEligible": true,
       "sourceIds": [
         "species-ee31ccde8257",
+        "species-20281c154994",
         "species-8a9f59c073b4"
       ],
       "evidenceDepth": "Production brief; local fishery claims not yet verified",
@@ -1180,9 +1181,10 @@
       "candidateTargets": "Salmon candidates",
       "confirmedTargets": [
         "Coho salmon",
-        "Halibut"
+        "Chinook salmon",
+        "Pacific halibut"
       ],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Port, target run, stock movement, wind and local trip schedule.",
+      "seasonalEvidence": "Marine Area openings vary by zone and quota: summer and fall Chinook and coho runs typically peak July through October, winter blackmouth Chinook openings vary by area, and Pacific halibut runs on short spring quota days announced by WDFW.",
       "accessToVerify": "Boat or charter",
       "tackleDecision": "Distinguish trolling, mooching or casting; separate boat hardware from personal gear",
       "operatorQuestion": "Downriggers, weights, rods and bait with the operator",
@@ -1726,20 +1728,23 @@
       "location": "Rogue River",
       "url": "/north-america/united-states/oregon/rogue-river-steelhead-and-anadromous-trout/",
       "currentTier": "trip-brief",
-      "indexEligible": false,
+      "indexEligible": true,
       "sourceIds": [
         "global-jacktrout",
-        "species-bebcc89ecbf5",
-        "species-5c5bc27c515e"
+        "species-b5f9f1c815a7",
+        "species-5c5bc27c515e",
+        "species-94417ab8b90e",
+        "species-3d3ca927bf78"
       ],
       "evidenceDepth": "Inspected search excerpt",
       "localDecision": "Split target species and river section before selecting dates, guide or equipment.",
       "candidateTargets": "Salmon / steelhead candidates",
       "confirmedTargets": [
-        "Salmon",
+        "Chinook salmon",
+        "Coho salmon",
         "Rainbow trout"
       ],
-      "seasonalEvidence": "A reliable month-by-month fishing window has not been established from the inspected material for this particular trip. Ask the local operator or fisheries service to confirm the target, access and conditions for your dates before making non-refundable arrangements.",
+      "seasonalEvidence": "Spring Chinook (Apr–Jul), summer steelhead (Jul–Oct), fall Chinook and coho (Aug–Nov), and winter steelhead (Dec–Apr/May); Rogue-South Coast Steelhead Validation applies Dec 1–Apr 30.",
       "accessToVerify": "Wade, drift or walk-in",
       "tackleDecision": "Choose swing, nymph or conventional technique before setting rod, tip, line and leader",
       "operatorQuestion": "Guide-provided rods, tips and local terminal choices",
@@ -2110,18 +2115,21 @@
       "location": "Lower Sacramento River",
       "url": "/north-america/united-states/california/lower-sacramento-river-river-trout-and-grayling/",
       "currentTier": "trip-brief",
-      "indexEligible": false,
+      "indexEligible": true,
       "sourceIds": [
         "global-jacktrout",
-        "species-bebcc89ecbf5"
+        "species-bebcc89ecbf5",
+        "species-843f8870e3f2"
       ],
       "evidenceDepth": "Inspected search excerpt",
       "localDecision": "Upgrade the existing float brief with reach-specific logistics, local presentation choices and guide inclusions.",
       "candidateTargets": "Rainbow trout",
       "confirmedTargets": [
-        "Rainbow trout"
+        "Rainbow trout",
+        "Chinook salmon",
+        "Striped bass"
       ],
-      "seasonalEvidence": "A reliable month-by-month fishing window has not been established from the inspected material for this particular trip. Ask the local operator or fisheries service to confirm the target, access and conditions for your dates before making non-refundable arrangements.",
+      "seasonalEvidence": "Highway 44 Bridge to Deschutes Road Bridge is open year-round for trout/steelhead; 650 ft below Keswick Dam to Highway 44 Bridge is closed April 1–July 31 and open August 1–March 31; check CDFW for annual Chinook salmon openings.",
       "accessToVerify": "Wade, bank or drift by reach",
       "tackleDecision": "Decide dry fly, nymph, streamer or spinning; match line, leader, presentation weight and rod",
       "operatorQuestion": "Guide rods and wading rentals, local flies and permitted access",
@@ -2152,13 +2160,21 @@
       "location": "San Diego offshore",
       "url": "/north-america/united-states/california/san-diego-offshore-offshore-pelagic-fishing/",
       "currentTier": "preparation-brief",
-      "indexEligible": false,
-      "sourceIds": [],
+      "indexEligible": true,
+      "sourceIds": [
+        "species-d2318ca39645",
+        "species-e6ef782d53a3"
+      ],
       "evidenceDepth": "Production brief; local fishery claims not yet verified",
       "localDecision": "Separate full-day, overnight and longer-range trips; determine which tackle is rented or supplied.",
       "candidateTargets": "Tuna / yellowtail candidates",
-      "confirmedTargets": [],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Port departure, travel time, sea exposure and target-specific program.",
+      "confirmedTargets": [
+        "Pacific bluefin tuna",
+        "Yellowtail amberjack",
+        "Mahi-mahi",
+        "Yellowfin tuna"
+      ],
+      "seasonalEvidence": "Offshore pelagics are open year-round in Southern California, with Pacific bluefin tuna, yellowtail, yellowfin tuna, and dorado concentrating primarily from late spring through autumn (May through October) depending on warm-water currents.",
       "accessToVerify": "Charter / specialist boat",
       "tackleDecision": "Separate trolling, casting and jigging; confirm whether all fighting and terminal gear is provided",
       "operatorQuestion": "Rods, reels, harnesses, leaders, lures and fish-handling logistics",
@@ -3153,7 +3169,7 @@
         "Brown trout",
         "Trout"
       ],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Flow releases, runoff, temperature and local presentation windows.",
+      "seasonalEvidence": "Cold bottom releases from Navajo Dam keep the San Juan River fishable year-round; verify current NMDOW weekly fishing reports and dam discharge levels before planning wading or float trips.",
       "accessToVerify": "Wade, bank or drift by reach",
       "tackleDecision": "Decide dry fly, nymph, streamer or spinning; match line, leader, presentation weight and rod",
       "operatorQuestion": "Guide rods and wading rentals, local flies and permitted access",
@@ -3682,7 +3698,7 @@
         "Rainbow trout",
         "Trout"
       ],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Flow releases, runoff, temperature and local presentation windows.",
+      "seasonalEvidence": "The upper and lower Madison River fish across spring, summer, and autumn (with winter tailwater stretches open where regulations allow); check Montana FWP for mid-summer thermal hoot-owl closures.",
       "accessToVerify": "Wade, bank or drift by reach",
       "tackleDecision": "Decide dry fly, nymph, streamer or spinning; match line, leader, presentation weight and rod",
       "operatorQuestion": "Guide rods and wading rentals, local flies and permitted access",
@@ -6055,7 +6071,7 @@
         "Muskellunge",
         "Perch"
       ],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Water level, vegetation, temperature and seasonal habitat.",
+      "seasonalEvidence": "Open-water fishing runs from the May walleye/pike opener through autumn (smallmouth harvest window May 23–Sept 13, 2026), and ice fishing runs December 1 through February 28 for walleye (through March 31 for pike and May 14 for winter perch rules).",
       "accessToVerify": "Bank, kayak or boat",
       "tackleDecision": "Match cover and lure weight to rod action, reel, line and hooks",
       "operatorQuestion": "Boat, electronics and guide tackle before purchases",
@@ -6885,7 +6901,7 @@
         "Smallmouth bass",
         "Northern pike"
       ],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Species/run stage, flow and reach access; no universal steelhead calendar.",
+      "seasonalEvidence": "The M-37 to Gleason's Landing Flies-Only water is open year-round for catch-and-release; seasonal terminal-tackle restrictions apply river-wide August 1–November 15, and migratory salmon/steelhead seasons peak in fall and spring downstream.",
       "accessToVerify": "Wade, drift or walk-in",
       "tackleDecision": "Choose swing, nymph or conventional technique before setting rod, tip, line and leader",
       "operatorQuestion": "Guide-provided rods, tips and local terminal choices",
@@ -9432,7 +9448,7 @@
         "Atlantic salmon",
         "Brown trout"
       ],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Species/run stage, flow and reach access; no universal steelhead calendar.",
+      "seasonalEvidence": "Chinook and coho salmon run primarily from late August into October, followed by brown trout and fall-through-spring steelhead (October through April); Lower Fly Zone runs Sept 15–May 15 and Upper Fly Zone runs Apr 1–Nov 30.",
       "accessToVerify": "Wade, drift or walk-in",
       "tackleDecision": "Choose swing, nymph or conventional technique before setting rod, tip, line and leader",
       "operatorQuestion": "Guide-provided rods, tips and local terminal choices",
@@ -12695,13 +12711,21 @@
       "location": "Florida Keys / tarpon-focused trip",
       "url": "/north-america/united-states/florida/florida-keys-tarpon-focused-trip-saltwater-flats/",
       "currentTier": "preparation-brief",
-      "indexEligible": false,
-      "sourceIds": [],
+      "indexEligible": true,
+      "sourceIds": [
+        "species-d49669babf74",
+        "species-5ca29179efd4",
+        "species-1f3cfd4fb435"
+      ],
       "evidenceDepth": "Production brief; local fishery claims not yet verified",
       "localDecision": "Separate tarpon tackle and boat program from bonefish and permit recommendations.",
       "candidateTargets": "Tarpon",
-      "confirmedTargets": [],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Tides, wind, visibility, species opportunity and access mode.",
+      "confirmedTargets": [
+        "Tarpon",
+        "Bonefish",
+        "Permit"
+      ],
+      "seasonalEvidence": "Resident tarpon occupy Keys channels and backcountry year-round, while the main ocean-side and bridge migration peaks from spring through early summer (roughly April through July); bonefish and permit are targeted year-round on favourable flats tides.",
       "accessToVerify": "Skiff, wade or kayak with local suitability confirmed",
       "tackleDecision": "Select target species and fly or spinning; match line, drag, leader, presentation and corrosion resistance",
       "operatorQuestion": "Rods, flies or lures and whether actual wading occurs",
@@ -13845,13 +13869,19 @@
       "location": "Venice marshes",
       "url": "/north-america/united-states/louisiana/venice-marshes-inshore-estuary-fishing/",
       "currentTier": "preparation-brief",
-      "indexEligible": false,
-      "sourceIds": [],
+      "indexEligible": true,
+      "sourceIds": [
+        "species-02e7e633006b"
+      ],
       "evidenceDepth": "Production brief; local fishery claims not yet verified",
       "localDecision": "Separate protected marsh sight-fishing from offshore trips departing the same port.",
       "candidateTargets": "Red drum",
-      "confirmedTargets": [],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Tide, salinity, wind, temperature and target movement.",
+      "confirmedTargets": [
+        "Red drum",
+        "Spotted seatrout",
+        "Black drum"
+      ],
+      "seasonalEvidence": "Venice marsh redfish and black drum fish year-round; fall and winter cool-downs push red drum into clear interior ponds, while spring and summer bring peak spotted seatrout action along outer bays and barrier beaches.",
       "accessToVerify": "Skiff, kayak, bank or suitable wading",
       "tackleDecision": "Choose target and bait/lure/fly method; match rod, reel, leader, corrosion protection and landing gear",
       "operatorQuestion": "Provided tackle and boat versus bank access",
@@ -14585,7 +14615,7 @@
         "Sheepshead",
         "Southern flounder"
       ],
-      "seasonalEvidence": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Tide, salinity, wind, temperature and target movement.",
+      "seasonalEvidence": "Galveston Bay fishes year-round for spotted seatrout, red drum, black drum, and sheepshead; southern flounder harvest is open December 15 through October 31 and closed November 1 through December 14 under TPWD regulations.",
       "accessToVerify": "Skiff, kayak, bank or suitable wading",
       "tackleDecision": "Choose target and bait/lure/fly method; match rod, reel, leader, corrosion protection and landing gear",
       "operatorQuestion": "Provided tackle and boat versus bank access",
