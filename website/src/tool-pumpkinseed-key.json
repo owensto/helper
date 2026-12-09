@@ -16,7 +16,7 @@
       "question": "What does the gill-cover ear flap (operculum) look like?",
       "options": [
         {
-          "label": "Black ear flap with a distinct bright red or orange spot on the rear edge",
+          "label": "Ear flap with an orange or red spot, and wavy blue-green lines on the side of the head",
           "points": {
             "pumpkinseed": 4,
             "bluegill": 0,
@@ -25,7 +25,7 @@
           }
         },
         {
-          "label": "Black ear flap with a whitish border and a prominent red or orange spot",
+          "label": "Black ear flap with a pale, whitish edge and a clear orange or red spot",
           "points": {
             "pumpkinseed": 1,
             "bluegill": 0,
@@ -34,7 +34,7 @@
           }
         },
         {
-          "label": "Solid dark black ear flap with no red or orange edge",
+          "label": "Plain black ear flap, moderately long, with no orange or red spot",
           "points": {
             "pumpkinseed": 0,
             "bluegill": 4,
@@ -43,7 +43,7 @@
           }
         },
         {
-          "label": "Black ear flap edged with pale white/yellow on a thick-bodied sunfish",
+          "label": "Long, dark ear flap on a thick-bodied sunfish",
           "points": {
             "pumpkinseed": 0,
             "bluegill": 0,
@@ -53,7 +53,21 @@
         }
       ],
       "sourceLabel": "Ontario MNR: pumpkinseed",
-      "sourceUrl": "https://www.ontario.ca/page/pumpkinseed"
+      "sourceUrl": "https://www.ontario.ca/page/pumpkinseed",
+      "moreSources": [
+        {
+          "label": "Missouri Department of Conservation: redear sunfish",
+          "url": "https://mdc.mo.gov/discover-nature/field-guide/redear-sunfish"
+        },
+        {
+          "label": "Missouri Department of Conservation: bluegill",
+          "url": "https://mdc.mo.gov/discover-nature/field-guide/bluegill"
+        },
+        {
+          "label": "Missouri Department of Conservation: green sunfish",
+          "url": "https://mdc.mo.gov/discover-nature/field-guide/green-sunfish"
+        }
+      ]
     },
     {
       "id": "mouth_size",
@@ -86,7 +100,7 @@
       "question": "What markings show on the cheeks, soft dorsal fin, and fin edges?",
       "options": [
         {
-          "label": "Wavy turquoise or blue-green streaks on the cheeks; no dark blotch on the rear soft dorsal fin",
+          "label": "Wavy blue-green lines on the side of the head on a small, very deep body",
           "points": {
             "pumpkinseed": 4,
             "bluegill": 0,
@@ -95,16 +109,16 @@
           }
         },
         {
-          "label": "Dark blotch near the base of the rear soft dorsal fin; long pointed pectoral fins; no wavy turquoise cheek streaks",
+          "label": "Black blotch near the base of the last soft dorsal rays; long, pointed pectoral fins",
           "points": {
             "pumpkinseed": 0,
             "bluegill": 4,
             "redear": 0,
-            "green": 0
+            "green": 1
           }
         },
         {
-          "label": "Deep slab-sided olive-gold body with vertical bars and no dark blotch at the base of the soft dorsal fin",
+          "label": "Deep, slab-sided golden or light olive body, often with dark vertical bars",
           "points": {
             "pumpkinseed": 0,
             "bluegill": 0,
@@ -122,7 +136,7 @@
           }
         }
       ],
-      "sourceLabel": "Missouri Department of Conservation: bluegill & redear sunfish",
+      "sourceLabel": "Missouri Department of Conservation: bluegill",
       "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/bluegill"
     }
   ]

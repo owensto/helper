@@ -80,6 +80,7 @@
         if (!t.sourceUrl || seen[t.sourceUrl]) return;
         seen[t.sourceUrl] = 1;
         src.appendChild(sourceLink(t.sourceUrl, t.sourceLabel || 'agency page')); src.appendChild(document.createTextNode(' '));
+        (t.moreSources || []).forEach(function (x) { if (seen[x.url]) return; seen[x.url] = 1; src.appendChild(sourceLink(x.url, x.label)); src.appendChild(document.createTextNode(' ')); });
       });
       out.appendChild(src);
     }

@@ -2,7 +2,7 @@
   "page": "/species/greater-amberjack/",
   "afterHeading": "How do you tell a greater amberjack from an almaco",
   "title": "Greater amberjack, almaco jack, banded rudderfish or lesser amberjack? Field ID key",
-  "intro": "Choose what you see on the dorsal/anal fin lobe, anal fin length, body depth, and gill rakers. Every trait comes from Florida FWC jack identification profiles.",
+  "intro": "Choose what you see on the fin lobes, the anal fin length, the head stripe, the body depth and the gill rakers. Every trait comes from Florida FWC jack identification profiles.",
   "names": {
     "greater": "greater amberjack (Seriola dumerili)",
     "almaco": "almaco jack (Seriola rivoliana)",
@@ -13,10 +13,10 @@
   "traits": [
     {
       "id": "fin_lobe",
-      "question": "How tall is the front lobe of the second dorsal and anal fin?",
+      "question": "Is the front of the dorsal fin and the anal fin tall and long?",
       "options": [
         {
-          "label": "Low front lobe on the second dorsal and anal fins",
+          "label": "No tall front lobe on the dorsal fin or the anal fin",
           "points": {
             "greater": 3,
             "almaco": 0,
@@ -25,7 +25,7 @@
           }
         },
         {
-          "label": "High and elongated front lobe on both dorsal and anal fins on a deep, compressed body",
+          "label": "Tall, long front lobes on the dorsal fin and the anal fin, on a deep body",
           "points": {
             "greater": 0,
             "almaco": 5,
@@ -42,7 +42,7 @@
       "question": "Compare the base length of the anal fin to the second dorsal fin.",
       "options": [
         {
-          "label": "Anal fin is about 2/3 the length of the second dorsal fin",
+          "label": "Anal fin about two-thirds as long as the second dorsal fin",
           "points": {
             "greater": 3,
             "almaco": 2,
@@ -51,7 +51,7 @@
           }
         },
         {
-          "label": "Anal fin is about half (1/2) the length of the second dorsal fin, with white tips on the tail",
+          "label": "Anal fin half as long as the second dorsal fin, and white tips on the tail",
           "points": {
             "greater": 0,
             "almaco": 0,
@@ -61,14 +61,20 @@
         }
       ],
       "sourceLabel": "Florida FWC: banded rudderfish profile",
-      "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/jacks/banded-rudderfish/"
+      "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/jacks/banded-rudderfish/",
+      "moreSources": [
+        {
+          "label": "Florida FWC: almaco jack profile",
+          "url": "https://myfwc.com/wildlifehabitats/profiles/saltwater/jacks/almaco-jack/"
+        }
+      ]
     },
     {
       "id": "gill_rakers_and_body",
-      "question": "Check the body profile, eye proportion, and gill rakers (if inspecting a kept fish).",
+      "question": "Check the head stripe, the body depth and the gill rakers (if you inspect a kept fish).",
       "options": [
         {
-          "label": "Slender body, dark stripe from nose to first dorsal fin, 11–19 gill rakers per gill arch; common to ~40 in",
+          "label": "Dark stripe from the nose to the front of the dorsal fin; 11–19 gill rakers on each gill arch; common around 40 in",
           "points": {
             "greater": 4,
             "almaco": 0,
@@ -77,7 +83,7 @@
           }
         },
         {
-          "label": "Proportionately larger eye and deeper body than greater amberjack, 21–24 gill rakers per arch; usually under 20 in",
+          "label": "Dark stripe that starts behind the eye; bigger eye and deeper body for its size than a greater amberjack; 21–24 gill rakers on each arch; usually under 20 in",
           "points": {
             "greater": 0,
             "almaco": 0,
@@ -86,7 +92,7 @@
           }
         },
         {
-          "label": "Deep, compressed body; common to 35 in (10 lb); dark stripe from mouth through eye",
+          "label": "Deep body, flatter-sided than a greater amberjack or banded rudderfish, sometimes dark; common to 35 in (10 lb)",
           "points": {
             "greater": 0,
             "almaco": 4,
@@ -95,7 +101,7 @@
           }
         },
         {
-          "label": "Slender body usually under 24 in (10 lb); juveniles have 6 dark vertical bars on the sides",
+          "label": "Slender body, usually under 24 in (10 lb); juveniles show 6 dark bars on the body",
           "points": {
             "greater": 0,
             "almaco": 0,
@@ -104,8 +110,14 @@
           }
         }
       ],
-      "sourceLabel": "Florida FWC: greater amberjack & lesser amberjack profiles",
-      "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/jacks/greater-amberjack/"
+      "sourceLabel": "Florida FWC: greater amberjack profile",
+      "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/jacks/greater-amberjack/",
+      "moreSources": [
+        {
+          "label": "Florida FWC: lesser amberjack profile",
+          "url": "https://myfwc.com/wildlifehabitats/profiles/saltwater/jacks/lesser-amberjack/"
+        }
+      ]
     }
   ]
 }
