@@ -280,7 +280,7 @@ def render_rich(guide, content, root, origin, path):
             body += '<div class="gr-link-cards">'
             for card in section['cards']:
                 shopping = card['url'].startswith('https://www.amazon.com/')
-                attrs = ' target="_blank" rel="sponsored noopener noreferrer" data-outbound="shopping"' if shopping else ''
+                attrs = ' target="_blank" rel="sponsored nofollow noopener noreferrer" data-outbound="shopping"' if shopping else ''
                 copy = (rich_image(card['image']) if card.get('image') else '') + '<div><span class="eyebrow">' + E(card.get('label', 'Field guide')) + '</span><h3>' + E(card['title']) + '</h3><p>' + E(card['text']) + '</p>'
                 if shopping:
                     body += '<article class="gr-link-product">' + copy + '<a class="gr-buy" href="' + E(card['url'], quote=True) + '"' + attrs + ' aria-label="Check price on Amazon: ' + E(card['title'], quote=True) + '">Check price <span aria-hidden="true">↗</span></a></div></article>'

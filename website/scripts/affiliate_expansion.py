@@ -1,64 +1,553 @@
-"""Add optional searches only for named tackle in eligible fishing page prose.
-No species-to-generic-kit fallback, no guessed models, prices or product IDs.
+"""Contextual Amazon Associates gear recommendations for eligible Castward pages.
+
+Matches named fishing tackle, tools, fly-tying supplies, safety gear and clothing
+mentioned in page prose/tables, plus curated kits for interactive calculators,
+destination hubs, environments and field guides that lack a shopping list.
+Never invents prices, ratings, stock status or unverified specs.
 """
 import re
-from html import escape, unescape
+from html import escape as E
 from html.parser import HTMLParser
 from urllib.parse import urlencode
 
+DISCLOSURE = (
+    'Castward earns a commission from qualifying Amazon purchases, at no extra cost to you. '
+    '<a href="/affiliate-disclosure/">Affiliate disclosure</a>. '
+    'These are category searches — confirm sizing, local tackle regulations, and what your guide supplies before buying.'
+)
+
+# Curated route-specific gear blocks for flagship pages where tools/trips/guides call for specific equipment.
+CURATED_KITS = {
+    '/tools/fish-weight-calculator/': {
+        'eyebrow': 'MEASURING & HANDLING GEAR',
+        'title': 'Gear for measuring and weighing your catch',
+        'intro': 'Accurate length and girth measurements make the calculator sharper and keep catch-and-release fish healthy.',
+        'items': [
+            ('Flexible Waterproof Fish Measuring Tape', 'fishing soft measuring tape waterproof girth length', 'Wraps cleanly around girth and measures total length on wet, slippery fish.'),
+            ('Rigid Bump Board Fish Ruler', 'aluminum fishing bump board ruler 36 inch', 'Gives fast, flat total-length readings for slot-limit verification on boats and kayaks.'),
+            ('Digital Hanging Fish Scale', 'waterproof digital hanging fish scale 50 lb', 'Confirms exact weight when you want a verified number alongside the length-girth estimate.'),
+            ('Rubber-Mesh Catch-and-Release Landing Net', 'rubber mesh fishing landing net catch and release', 'Protects fish slime coats and prevents treble hooks from tangling during quick measurements.'),
+            ('Stainless Fish Lip Gripper', 'stainless steel fish lip gripper lanyard', 'Holds toothy or thrashing fish steadily while you unhook and measure without dropping them.'),
+        ],
+    },
+    '/tools/fishing-knots/': {
+        'eyebrow': 'KNOT & LINE TOOLS',
+        'title': 'Tools for tying and trimming stronger knots',
+        'intro': 'Clean tag trims, fresh leader spools, and a safe way to snug hooks down make knot strength far more consistent.',
+        'items': [
+            ('Stainless Fishing Line Nippers', 'stainless fishing line nippers braid cutter lanyard', 'Flush-cuts mono, fluorocarbon, and braid tag ends neatly without fraying the knot.'),
+            ('Quick Fishing Knot-Tying Tool', 'fishing knot tying tool nail knot tie fast', 'Guides consistent wraps for nail, clinch, and snell knots with cold or wet hands.'),
+            ('Braided Fishing Line Spool', '15 lb braided fishing line 300 yard spool', 'Low-stretch main line suited to Palomar, Uni, and FG-to-leader connections.'),
+            ('Fluorocarbon Leader Spool', '10 lb fluorocarbon fishing leader line spool', 'Abrasion-resistant, low-visibility leader material for tying to braid with Double Uni or FG knots.'),
+            ('Long-Nose Fishing Pliers with Braid Cutters', 'long nose aluminum fishing pliers braid cutter sheath', 'Snugs heavy leader knots safely and trims tag ends without pulling against sharp hook points.'),
+        ],
+    },
+    '/tools/fishing-hook-size-chart/': {
+        'eyebrow': 'HOOKS & TERMINAL TACKLE',
+        'title': 'Hooks and terminal tackle to match the chart',
+        'intro': 'Stock the core hook styles and a dry organizer so you can match bait size and local barbless or circle-hook rules.',
+        'items': [
+            ('Inline Circle Hook Assortment', 'inline non offset circle fishing hooks assortment kit', 'Required in many saltwater and live-bait fisheries to promote clean corner-of-mouth hooksets.'),
+            ('Barbless Fishing Hooks Assortment', 'barbless fishing hooks trout panfish assortment', 'Meets catch-and-release and selective-gear river rules while speeding up unhooking.'),
+            ('Wide-Gap EWG Soft Plastic Worm Hooks', 'ewg extra wide gap fishing hooks 2/0 3/0 4/0', 'Pairs with soft plastics for weedless Texas rigs around grass, wood, and rock.'),
+            ('Long-Nose Hook Remover Pliers', 'long nose fishing pliers hook remover stainless', 'Reaches deep hooks cleanly and lets you pinch down barbs when regulations require barbless.'),
+            ('Waterproof Terminal Tackle Box', 'waterproof terminal tackle box hooks sinkers divider', 'Keeps rust off hook assortments and separates sizes clearly on wet decks or shorelines.'),
+        ],
+    },
+    '/tools/fishing-line-spool-calculator/': {
+        'eyebrow': 'LINE & SPOOLING GEAR',
+        'title': 'Fishing line and spooling tools',
+        'intro': 'Pair your reel capacity calculation with fresh main line, backing, and a tensioned spooler to prevent line twist.',
+        'items': [
+            ('Braided Fishing Line Spool', 'braided fishing line 4 strand 8 strand 300 yards', 'Thin diameter increases reel capacity and sensitivity across spinning and baitcasting reels.'),
+            ('Fluorocarbon Fishing Line Spool', '100 percent fluorocarbon fishing line spool', 'Sinks faster than mono and resists abrasion around rocks, timber, and dock pilings.'),
+            ('Monofilament Backing Line Spool', 'monofilament fishing line spool backing', 'Prevents braided main line from slipping on smooth reel arbors and fills deep spools economically.'),
+            ('Portable Fishing Line Spooler Station', 'fishing line spooler winder tension reel', 'Applies steady tension while filling spinning or casting reels so line lays evenly without twists.'),
+            ('Serrated Braid Fishing Scissors', 'serrated fishing braid scissors stainless steel', 'Cuts slick braided line cleanly without crushing fibers before you tie your arbor knot.'),
+        ],
+    },
+    '/tools/ice-thickness-safety-chart/': {
+        'eyebrow': 'ICE SAFETY & CHECKING GEAR',
+        'title': 'Essential gear for checking ice and staying safe',
+        'intro': 'Never judge ice by sight alone. Check thickness as you walk out and wear self-rescue gear over early or variable ice.',
+        'items': [
+            ('Retractable Ice Safety Picks', 'retractable ice fishing safety picks whistle lanyard', 'Worn around the neck so you can grip wet ice and pull yourself out in a breakthrough.'),
+            ('Heavy-Duty Ice Spud Bar (Chisel)', 'heavy duty ice fishing spud bar chisel', 'Tests early-ice strength ahead of every step before you commit your weight.'),
+            ('Traction Ice Cleats for Boots', 'ice cleats traction crampons winter fishing boots', 'Prevents slips on bare wind-swept lake ice while hauling a sled or drilling holes.'),
+            ('Hand Ice Auger', 'hand ice fishing auger 6 inch blades', 'Drills quick test holes to verify actual clear-ice thickness with a tape or ruler.'),
+            ('Floating Ice Safety Throw Rope', 'floating water rescue throw bag rope 50 ft', 'Lets fishing partners assist someone in the water from solid ice without adding risk.'),
+        ],
+    },
+    '/tools/fishing-calendar/': {
+        'eyebrow': 'TRIP PLANNING GEAR',
+        'title': 'Gear for dialing in seasonal fishing windows',
+        'intro': 'Pack adaptable tackle storage and eye protection for dawn, dusk, and changing seasonal light.',
+        'items': [
+            ('Polarized Fishing Sunglasses', 'polarized amber fishing sunglasses uv protection', 'Cuts glare at low sun angles so you can track shallow structure and cruising fish.'),
+            ('Waterproof Fishing Tackle Backpack', 'waterproof fishing tackle backpack tray storage', 'Keeps seasonal lure trays organized and dry for bank, pier, or boat outings.'),
+            ('Protective Rod & Reel Travel Tube', 'hard case fishing rod reel travel tube', 'Protects multi-piece rods when traveling for peak seasonal runs.'),
+            ('Waterproof Fishing Logbook', 'waterproof fishing logbook journal weather tide', 'Tracks moon phases, water temps, barometric trends, and productive lures year over year.'),
+        ],
+    },
+    '/tools/tides/': {
+        'eyebrow': 'COASTAL & TIDE FISHING GEAR',
+        'title': 'Gear for fishing moving tides and coastal flats',
+        'intro': 'Moving water rewards secure footing, dry storage, and saltwater-resistant tackle.',
+        'items': [
+            ('Polarized Saltwater Fishing Sunglasses', 'polarized copper green mirror fishing sunglasses', 'Improves visibility into shallow tidal channels, sandbars, and grass flats.'),
+            ('Saltwater Wading Boots', 'saltwater wading boots non slip fishing', 'Protects feet from oysters, barnacles, and slick jetty rock on dropping tides.'),
+            ('Waterproof Roll-Top Dry Bag', 'waterproof roll top dry bag 20l boating', 'Keeps phones, licenses, and spare layers dry against salt spray and rising water.'),
+            ('Inshore Medium-Fast Spinning Combo', 'inshore saltwater spinning rod and reel combo 3000', 'Corrosion-resistant setup for casting jigs, topwaters, and live bait along tidal rips.'),
+        ],
+    },
+    '/tools/weather/': {
+        'eyebrow': 'WEATHER-READY FISHING GEAR',
+        'title': 'Gear for wind, rain, sun, and shifting fronts',
+        'intro': 'Comfortable layers and dry electronics let you stay focused when barometric pressure drops and wind picks up.',
+        'items': [
+            ('Breathable Waterproof Fishing Rain Jacket', 'waterproof breathable fishing rain jacket hood', 'Blocks wind-driven rain and boat spray without trapping sweat during active casting.'),
+            ('UPF 50+ Sun Protection Fishing Hoodie', 'upf 50 fishing sun hoodie lightweight', 'Shields arms, neck, and ears during long exposed days on open water.'),
+            ('Waterproof Floating Phone Pouch', 'waterproof floating phone pouch lanyard', 'Protects your phone for radar checks and emergency calls in heavy rain or spray.'),
+            ('Polarized Fishing Sunglasses', 'polarized fishing sunglasses wraparound uv400', 'Reduces wind eye fatigue and glare across both overcast flats and bright chop.'),
+        ],
+    },
+    '/destinations/bozeman/': {
+        'eyebrow': 'MONTANA RIVER GEAR',
+        'title': 'Recommended gear for Bozeman trout waters',
+        'intro': 'Freestone rivers and spring creeks around Bozeman call for reliable wading traction, 5-weight fly tackle, and sun/rain layers.',
+        'items': [
+            ('5-Weight Fly Rod & Reel Outfit', '9ft 5wt fly rod and reel combo trout', 'Versatile backbone for Madison, Gallatin, and Yellowstone dry flies, nymphs, and light streamers.'),
+            ('Breathable Chest Waders & Wading Boots', 'breathable stockingfoot chest waders wading boots', 'Essential for cool snowmelt flows and slick river cobble across southwest Montana.'),
+            ('Polarized Amber Fishing Sunglasses', 'polarized amber fly fishing sunglasses', 'Cuts surface glare to spot riffle seams, drop-offs, and rising trout.'),
+            ('Fluorocarbon Fly Fishing Tippet Spools', 'fluorocarbon fly fishing tippet 4x 5x 6x', 'Low-visibility abrasion resistance for clear spring creeks and rocky freestone runs.'),
+            ('Rubber-Mesh Trout Landing Net', 'wooden frame rubber mesh trout landing net', 'Supports quick catch-and-release handling in cool trout streams.'),
+        ],
+    },
+    '/destinations/florida-keys/': {
+        'eyebrow': 'FLORIDA KEYS GEAR',
+        'title': 'Recommended gear for Florida Keys flats and boats',
+        'intro': 'Bright tropical sun, clear shallow flats, and salty boat spray demand high-contrast optics and corrosion-resistant essentials.',
+        'items': [
+            ('Polarized Copper/Amber Saltwater Sunglasses', 'polarized saltwater fishing sunglasses copper lens', 'Critical for sight-fishing bonefish, permit, and tarpon across sunlit turtle grass and sand.'),
+            ('UPF 50+ Fishing Sun Hoodie & Neck Gaiter', 'upf 50 fishing sun hoodie neck gaiter', 'All-day UV protection on open skiffs and offshore decks without heavy grease.'),
+            ('Waterproof Boat Dry Bag', 'waterproof dry bag 20l boat fishing', 'Keeps spare layers, camera, and personal items salt-free during choppy crossings.'),
+            ('Inshore Saltwater Spinning Combo', 'saltwater inshore spinning rod reel combo 4000', 'Handles snapper, seatrout, jacks, and bridge fishing when fishing DIY or from shore.'),
+            ('Saltwater Aluminum Fishing Pliers', 'saltwater corrosion resistant fishing pliers braid cutter', 'Unhooks toothy reef and flats species safely and snips heavy mono or braid leaders.'),
+        ],
+    },
+    '/destinations/yakutat/': {
+        'eyebrow': 'ALASKA SALMON & STEELHEAD GEAR',
+        'title': 'Recommended gear for Yakutat coastal rivers',
+        'intro': 'Coastal Alaska rainforest weather and heavy migratory salmon demand stormproof shells and sturdy wading gear.',
+        'items': [
+            ('Breathable Heavy-Duty Chest Waders', 'heavy duty breathable chest waders fishing', 'Built for cold coastal rivers like the Situk and long gravel-bar walks.'),
+            ('Waterproof Alaska Rain Jacket', 'waterproof fishing rain jacket heavy rain breathable', 'Sustained rainforest showers require sealed seams and storm cuffs.'),
+            ('Merino Wool Fishing Base Layers', 'merino wool thermal base layer set fishing', 'Retains warmth under waders through chilly mornings and damp coastal mist.'),
+            ('Medium-Heavy Salmon Spinning or Fly Setup', 'medium heavy salmon steelhead fishing rod 8ft 6in', 'Enough length and drag capacity for fresh ocean-run coho, pink, and sockeye salmon.'),
+            ('Waterproof Roll-Top Dry Pack', 'waterproof backpack dry bag 30l fishing', 'Keeps spare dry gloves, lunch, and camera gear completely dry on river floats.'),
+        ],
+    },
+    '/environments/backcountry-small-streams/': {
+        'eyebrow': 'SMALL STREAM GEAR',
+        'title': 'Compact gear for backcountry small streams',
+        'intro': 'Tight brush canopies and hike-in creeks reward packable rods, minimal tackle, and grippy wet-wading or wading footwear.',
+        'items': [
+            ('Packable 4-Piece Light Fly or Spinning Rod', '4 piece ultralight travel fishing rod tube', 'Packs neatly on a trail pack and casts accurately in tight overhead cover.'),
+            ('Compact Chest Pack or Sling Bag', 'fishing sling pack chest pack waterproof', 'Carries fly boxes, nippers, and tippet cleanly without snagging streamside brush.'),
+            ('Barbless Small-Stream Hooks & Flies', 'barbless trout dry fly nymph assortment', 'Makes quick releases easy on wild headwater trout and meets special-regulation rules.'),
+            ('Polarized Amber Fishing Sunglasses', 'polarized amber fishing sunglasses', 'Reveals undercut banks, pocket water, and spook-prone stream trout.'),
+        ],
+    },
+    '/environments/piers-jetties-bridges/': {
+        'eyebrow': 'PIER & JETTY GEAR',
+        'title': 'Recommended gear for piers, jetties, and bridges',
+        'intro': 'Elevated decks, barnacle-covered pilings, and strong currents call for abrasion-resistant leader and sturdy drop tools.',
+        'items': [
+            ('Saltwater Medium-Heavy Spinning Combo', '8ft saltwater spinning rod and reel combo', 'Provides leverage to steer fish away from pilings and cast past jetty rocks.'),
+            ('Fluorocarbon Saltwater Leader Spool', '30 lb fluorocarbon fishing leader saltwater', 'Resists abrasion from concrete pilings, oysters, and jetty boulders.'),
+            ('Collapsible Pier Drop Net', 'collapsible pier fishing drop net rope', 'Safely hoists heavier fish up to high piers and bridge railings without breaking line.'),
+            ('Pyramid & Egg Sinker Terminal Kit', 'pyramid sinker egg sinker saltwater fishing kit', 'Holds bait steady in shifting tidal currents around inlets and jetties.'),
+        ],
+    },
+    '/environments/rocky-shores-kelp/': {
+        'eyebrow': 'ROCKY SHORE & KELP GEAR',
+        'title': 'Recommended gear for rocky shorelines and kelp edges',
+        'intro': 'Slick coastal rock and snag-prone kelp require reliable foot traction and strong, abrasion-resistant terminal tackle.',
+        'items': [
+            ('Studded Coastal Wading Boots / Rock Cleats', 'studded wading boots rock fishing traction', 'Adds critical grip on wet algae-covered shoreline rock and boulders.'),
+            ('Braided Main Line & Heavy Mono Leader', '30 lb braided fishing line 25 lb leader', 'Cuts through kelp fronds cleanly while withstanding rocky bottom abrasion.'),
+            ('Weedless Swimbaits & Bucktail Jigs', 'weedless swimbait saltwater kelp fishing lures', 'Work along kelp edges and rock ledges with fewer bottom hang-ups.'),
+            ('Waterproof Waist Pack / Dry Bag', 'waterproof fishing waist pack saltwater', 'Keeps spare lures, pliers, and phone dry against breaking shore spray.'),
+        ],
+    },
+    '/trips/keys-offshore/': {
+        'eyebrow': 'OFFSHORE CHARTER GEAR',
+        'title': 'Personal gear for a Florida Keys offshore charter',
+        'intro': 'Most offshore charters supply rods and tackle — pack sun protection, glare-cutting eyewear, and dry storage.',
+        'items': [
+            ('Polarized Blue-Mirror Offshore Sunglasses', 'polarized blue mirror offshore fishing sunglasses', 'Built for open-ocean glare when spotting weedlines, birds, and diving pelagics.'),
+            ('UPF 50+ Breathable Sun Hoodie', 'upf 50 fishing sun hoodie men women', 'Protects against intense offshore UV reflection all day on an open deck.'),
+            ('Waterproof Roll-Top Boat Dry Bag', 'waterproof boat dry bag 20l', 'Keeps wallets, phones, and dry shirts protected from cockpit spray.'),
+            ('Non-Slip Boat Deck Boots or Shoes', 'non marking boat deck shoes fishing', 'Provides secure footing on wet fiberglass decks without scuffing the boat.'),
+            ('Motion Sickness Relief Wristbands / Aid', 'motion sickness relief bands sea travel', 'Smart backup for rolling Gulf Stream swells if you are new to offshore boats.'),
+        ],
+    },
+    '/guides/how-to-tie-a-woolly-bugger/': {
+        'eyebrow': 'FLY TYING MATERIALS & TOOLS',
+        'title': 'Materials and tools for tying a Woolly Bugger',
+        'intro': 'Gather a sturdy streamer hook, marabou, chenille, saddle hackle, and basic vise tools before starting Step 1.',
+        'items': [
+            ('Rotary Fly Tying Vise & Starter Tool Kit', 'fly tying vise starter tool kit bobbin scissors', 'Holds size 6–10 streamer hooks steadily and includes bobbin, scissors, and whip finisher.'),
+            ('3XL Streamer Fly Tying Hooks (Size 6–10)', '3xl streamer fly tying hooks size 8', 'Long shank provides room for the chenille body and palmered hackle wraps.'),
+            ('Strung Marabou Feathers (Black / Olive)', 'strung marabou fly tying feathers black olive', 'Creates the signature breathing tail motion that triggers trout and bass strikes.'),
+            ('Medium Fly Tying Chenille & Saddle Hackle', 'medium fly tying chenille saddle hackle pack', 'Builds a full tapered body with lifelike pulsed hackle legs.'),
+            ('6/0 Fly Tying Thread & Head Cement', '6/0 fly tying thread bobbin head cement', 'Locks down bulky streamer materials cleanly and seals the final whip finish.'),
+        ],
+    },
+    '/guides/how-to-tie-a-pheasant-tail-nymph/': {
+        'eyebrow': 'FLY TYING MATERIALS & TOOLS',
+        'title': 'Materials and tools for tying a Pheasant Tail Nymph',
+        'intro': 'Classic slim-profile nymphs tie cleanly with natural ringneck pheasant tail fibers, fine copper wire, and peacock herl.',
+        'items': [
+            ('Ringneck Pheasant Tail Feathers', 'ringneck pheasant tail feathers fly tying', 'Forms the tail, segmented abdomen, wingcase, and legs of the pattern.'),
+            ('Fine Copper Fly Tying Wire', 'fine copper wire fly tying nymph ribbing', 'Counter-ribbed over the pheasant tail body to add subtle flash and durability.'),
+            ('Standard Nymph Fly Tying Hooks (Size 14–18)', 'standard nymph fly tying hooks size 14 16', 'Matches common mayfly nymph proportions across freestone and spring creeks.'),
+            ('Peacock Herl & Slotted Tungsten Beads', 'peacock herl tungsten fly tying beads', 'Creates the dark iridescent thorax and helps beadhead variants reach the bottom fast.'),
+            ('Fine-Point Fly Tying Scissors & Bobbin', 'fine point fly tying scissors ceramic bobbin', 'Delivers tight thread tension and precise trims on small size 16–18 hooks.'),
+        ],
+    },
+    '/guides/how-to-tie-a-san-juan-worm/': {
+        'eyebrow': 'FLY TYING MATERIALS & TOOLS',
+        'title': 'Materials and tools for tying a San Juan Worm',
+        'intro': 'One of the fastest beginner flies to tie — you only need curved scud hooks, ultra chenille, and strong thread.',
+        'items': [
+            ('Ultra Chenille / Vernille (Red, Pink, Brown)', 'ultra chenille fly tying worm red pink brown', 'Gives the segmented aquatic-worm profile without fraying after multiple fish.'),
+            ('Curved Scud / Grub Fly Tying Hooks (Size 12–14)', 'scud pupa curved fly tying hooks size 12 14', 'Follows the natural curve of drifting worms in tailwaters and high-water seams.'),
+            ('6/0 Fly Tying Thread & Ceramic Bobbin', '6/0 fly tying thread red brown bobbin', 'Secures the chenille firmly in a few neat thread wraps without cutting through it.'),
+            ('Starter Fly Tying Vise & Whip Finisher', 'beginner fly tying vise whip finisher tool', 'Keeps small curved hooks locked securely for clean segment tie-downs.'),
+        ],
+    },
+    '/guides/how-to-tie-a-zebra-midge/': {
+        'eyebrow': 'FLY TYING MATERIALS & TOOLS',
+        'title': 'Materials and tools for tying a Zebra Midge',
+        'intro': 'Minimalist tailwater midges rely on clean thread wraps, fine silver wire ribbing, and properly sized metal beads.',
+        'items': [
+            ('Curved Midge / Scud Hooks (Size 18–22)', 'curved midge fly tying hooks size 18 20', 'Classic pupa profile for slow tailwaters, spring creeks, and winter trout fishing.'),
+            ('Small Brass or Tungsten Fly Tying Beads', '2mm 2.4mm tungsten fly tying beads silver black', 'Adds realistic midge head contrast and helps tiny flies sink into the feeding lane.'),
+            ('Extra-Fine Silver Fly Tying Wire', 'extra fine silver wire fly tying midge', 'Creates crisp segmented ribbing along the tapered thread body.'),
+            ('8/0 Fine Fly Tying Thread (Black / Red / Olive)', '8/0 fine fly tying thread black red olive', 'Builds a smooth, slim midge taper without crowding the tiny hook eye.'),
+        ],
+    },
+    '/guides/how-to-tie-an-elk-hair-caddis/': {
+        'eyebrow': 'FLY TYING MATERIALS & TOOLS',
+        'title': 'Materials and tools for tying an Elk Hair Caddis',
+        'intro': 'Hollow elk hair and dry-fly hackle keep this classic searching dry fly floating high in pocket water.',
+        'items': [
+            ('Bleached or Natural Elk Hair & Hair Stacker', 'elk hair fly tying patch hair stacker tool', 'Aligns hollow hair tips evenly so the tented caddis wing floats high and stays visible.'),
+            ('Standard Dry Fly Hooks (Size 12–16)', 'standard dry fly tying hooks size 14 16', 'Light-wire construction helps the finished fly ride cleanly on the surface film.'),
+            ('Dry Fly Neck Hackle & Superfine Dubbing', 'dry fly hackle feathers superfine dubbing', 'Supports the abdomen with stiff hackle fibers and water-shedding dubbing.'),
+            ('Fine Gold Wire & Fly Floatant Gel', 'fly tying gold wire gel fly floatant', 'Reinforces palmered hackle against trout teeth and keeps the wing buoyant.'),
+        ],
+    },
+    '/guides/minnesota-ice-fishing-packing-list/': {
+        'eyebrow': 'ICE FISHING PACKING GEAR',
+        'title': 'Core gear for your Minnesota ice fishing checklist',
+        'intro': 'Confirm what your resort or sleeper-house outfitter supplies first, then cover safety, warmth, and compact tackle.',
+        'items': [
+            ('Retractable Ice Safety Picks & Cleats', 'ice fishing safety picks boot ice cleats', 'Baseline personal safety gear for walking across slick lake ice.'),
+            ('Insulated Waterproof Ice Fishing Boots', 'insulated waterproof winter ice fishing boots', 'Keeps toes warm during long stretches standing over drilled holes.'),
+            ('Ice Fishing Rod & Reel Combo (26–30 in)', 'ice fishing rod and reel combo medium light', 'Sensitive tip detects light winter walleye, crappie, and perch bites.'),
+            ('Ice Scoop / Skimmer & Compact Tackle Box', 'ice fishing skimmer scoop jig box', 'Clears slush from holes quickly and keeps tungsten jigs organized.'),
+            ('Rechargeable Hand Warmers & Headlamp', 'rechargeable hand warmers waterproof headlamp', 'Essential for pre-dawn walks, re-tying in sub-freezing wind, and dusk bite windows.'),
+        ],
+    },
+    '/guides/one-week-fishing-trip-checklist/': {
+        'eyebrow': 'WEEK-LONG TRIP GEAR',
+        'title': 'Travel-ready essentials for a one-week fishing trip',
+        'intro': 'Pack modular layers, durable rod protection, and dry storage so a full week on the water stays organized.',
+        'items': [
+            ('Hard-Shell Fishing Rod Travel Tube', 'hard shell fishing rod travel case tube', 'Protects multi-piece spinning or fly rods in airline luggage or truck beds.'),
+            ('Waterproof Fishing Tackle Duffel / Dry Bag', 'waterproof fishing tackle duffel dry bag 40l', 'Keeps spare layers and gear dry across boat rides, lodges, and rainy transfers.'),
+            ('Breathable Waterproof Rain Shell', 'waterproof breathable fishing rain jacket', 'Packs small and handles sudden wind squalls across freshwater or coastal trips.'),
+            ('Polarized Fishing Sunglasses with Retainer', 'polarized fishing sunglasses strap retainer', 'Cuts water glare all week and prevents accidental drops overboard.'),
+            ('Multi-Tool Fishing Pliers & Line Nippers', 'aluminum fishing pliers sheath line nippers', 'Handles hook removal, crimp adjustments, and quick re-ties every day.'),
+        ],
+    },
+    '/guides/first-offshore-fishing-charter-checklist/': {
+        'eyebrow': 'FIRST CHARTER ESSENTIALS',
+        'title': 'What to bring on your first offshore fishing charter',
+        'intro': 'Your captain provides the heavy offshore rods, reels, and bait — focus on sun, footing, dry storage, and seasickness prep.',
+        'items': [
+            ('Polarized Offshore Sunglasses (Blue/Grey)', 'polarized offshore fishing sunglasses uv400', 'Essential against intense open-water sun reflection off the cockpit and waves.'),
+            ('UPF 50+ Long-Sleeve Fishing Sun Shirt', 'upf 50 long sleeve fishing sun shirt hoodie', 'Keeps skin covered without slippery sunscreen transferring onto rods and reels.'),
+            ('Non-Marking Boat Deck Shoes', 'non marking slip resistant boat fishing shoes', 'Grips wet fiberglass decks securely without leaving dark scuff marks.'),
+            ('Compact Waterproof Boat Dry Bag', 'waterproof dry bag 15l 20l boat', 'Protects your phone, wallet, license, and spare shirt from cockpit spray.'),
+            ('Motion Sickness Relief Bands / Aid', 'motion sickness relief wristbands sea travel', 'Good peace of mind for first-time offshore anglers heading into open swell.'),
+        ],
+    },
+    '/guides/first-tarpon-fishing-trip/': {
+        'eyebrow': 'TARPON TRIP ESSENTIALS',
+        'title': 'Personal gear for your first tarpon fishing trip',
+        'intro': 'Ask your guide whether they provide 11–12 wt fly rods or heavy spinning setups, and bring sharp optics and sun gear.',
+        'items': [
+            ('High-Contrast Polarized Copper Sunglasses', 'polarized copper amber saltwater fishing sunglasses', 'Lets you spot rolling or laid-up tarpon moving across dark flats and channels.'),
+            ('UPF 50+ Sun Hoodie & Sun Gloves', 'upf 50 fishing sun hoodie fingerless sun gloves', 'Protects hands from line burn and all-day tropical skiff glare.'),
+            ('Fluorocarbon Shock Leader (40–80 lb)', 'fluorocarbon saltwater shock leader 60 lb', 'Stands up to tarpon raspy jaws during long runs and aerial jumps.'),
+            ('Waterproof Flats Dry Bag', 'waterproof dry bag 20l skiff fishing', 'Keeps extra shirts, camera, and snacks dry on open skiff runs.'),
+        ],
+    },
+    '/guides/guided-fishing-trip-questions/': {
+        'eyebrow': 'GUIDED TRIP ESSENTIALS',
+        'title': 'Personal items guides usually expect you to bring',
+        'intro': 'Even full-service guides normally ask guests to bring their own eyewear, weather layers, and dry personal storage.',
+        'items': [
+            ('Polarized Fishing Sunglasses', 'polarized fishing sunglasses uv protection', 'Protects your eyes from hooks and cuts surface glare so you see structure and strikes.'),
+            ('Packable Waterproof Rain Jacket', 'packable waterproof fishing rain jacket', 'Handles sudden rain squalls or morning boat spray without taking up deck space.'),
+            ('UPF 50+ Sun Shirt & Wide-Brim Hat', 'upf 50 fishing sun shirt boonie hat', 'Keeps you comfortable through full-day exposure on open boats or rivers.'),
+            ('Waterproof Dry Bag for Personal Gear', 'waterproof dry bag 15l 20l boating', 'Keeps phone, license, and medications dry in any boat or drift skiff.'),
+        ],
+    },
+    '/guides/florida-visitor-fishing-license-planner/': {
+        'eyebrow': 'FLORIDA FISHING ESSENTIALS',
+        'title': 'Handy gear for a Florida fishing trip',
+        'intro': 'Once your FWC license and reef/shoreline permits are sorted, pack a waterproof license pouch and core Florida coastal gear.',
+        'items': [
+            ('Waterproof Floating Phone & License Pouch', 'waterproof floating phone pouch lanyard fishing', 'Keeps digital or printed FWC licenses dry and ready to show on the water.'),
+            ('Polarized Saltwater Fishing Sunglasses', 'polarized copper saltwater fishing sunglasses', 'Cuts glare across Florida flats, piers, and freshwater lakes.'),
+            ('UPF 50+ Fishing Sun Hoodie', 'upf 50 fishing sun hoodie lightweight', 'Breathable UV protection for year-round Florida heat and humidity.'),
+            ('Inline Circle Hook Saltwater Kit', 'inline circle hooks saltwater fishing assortment', 'Required for many Florida reef fish species alongside a dehooking tool.'),
+        ],
+    },
+}
+
+# Unambiguous fishing gear / tackle / safety / fly-tying terms matched against page prose & tables.
+# Format: (match_term, display_name, search_query, short_why)
 TERMS = [
- ('spinning reel','Spinning reel'),('spinning rod','Spinning rod'),
- ('fly rod','Fly rod'),('fly reel','Fly reel'),('fly line','Fly fishing line'),
- ('baitcasting reel','Baitcasting reel'),('baitcasting rod','Baitcasting rod'),
- ('fluorocarbon leader','Fluorocarbon fishing leader'),('wire leader','Wire fishing leader'),
- ('braided line','Braided fishing line'),('monofilament line','Monofilament fishing line'),
- ('circle hook','Fishing circle hooks'),('barbless hook','Barbless fishing hooks'),
- ('jig head','Fishing jig heads'),('jighead','Fishing jig heads'),
- ('spinnerbait','Fishing spinnerbaits'),('crankbait','Fishing crankbaits'),
- ('jerkbait','Fishing jerkbaits'),('swimbait','Fishing swimbaits'),
- ('inline spinner','Fishing inline spinners'),('soft plastic worm','Soft plastic fishing worms'),
- ('landing net','Fishing landing net'),('long-nose pliers','Fishing long-nose pliers'),
- ('polarized sunglasses','Polarized fishing sunglasses'),('wading boot','Wading boots'),
- ('waders','Fishing waders'),('dry bag','Waterproof dry bag'),
- ('bobber','Fishing bobbers'),('slip float','Fishing slip floats'),
- ('ice auger','Ice fishing auger'),('ice cleat','Ice cleats'),
- ('ice rod','Ice fishing rod'),('tackle box','Fishing tackle box'),
- ('fish finder','Fishing fish finder'),('fishfinder','Fishing fish finder'),
- ('spinning outfit','Spinning rod and reel combo'),('fly outfit','Fly fishing rod and reel combo'),
- ('popping cork','Fishing popping cork'),('bucktail jig','Bucktail fishing jigs'),
+    ('spinning reel', 'Spinning Reel', 'spinning fishing reel corrosion resistant', 'Smooth drag and reliable line lay for versatile casting.'),
+    ('spinning rod', 'Spinning Rod', 'medium fast spinning fishing rod', 'Balanced sensitivity and backbone for lures and live bait.'),
+    ('spinning outfit', 'Spinning Rod & Reel Combo', 'spinning rod and reel fishing combo', 'Matched rod and reel setup ready for freshwater or inshore casts.'),
+    ('fly rod', 'Fly Rod', '4 piece graphite fly fishing rod', 'Matched rod weight and action for accurate fly presentation.'),
+    ('fly reel', 'Fly Reel', 'large arbor fly fishing reel disc drag', 'Smooth drag and fast line retrieval for running fish.'),
+    ('fly outfit', 'Fly Rod & Reel Combo', 'fly fishing rod and reel starter combo', 'Balanced rod, reel, and weight-forward line setup.'),
+    ('fly line', 'Weight-Forward Fly Line', 'weight forward floating fly fishing line', 'Loads the rod cleanly for controlled casts and mends.'),
+    ('baitcasting reel', 'Baitcasting Reel', 'low profile baitcasting fishing reel', 'Precise thumb control for heavier lures and heavy cover.'),
+    ('baitcasting rod', 'Baitcasting Rod', 'medium heavy baitcasting fishing rod', 'Strong hook-setting power for jigs, spinnerbaits, and plugs.'),
+    ('trolling rod', 'Trolling Rod', 'conventional trolling fishing rod', 'Built to absorb sustained pull from planers, spoons, and diving plugs.'),
+    ('surf rod', 'Surf Fishing Rod', '9ft 10ft saltwater surf fishing rod', 'Extra length to launch rigs cleanly past breaking surf.'),
+    ('ice rod', 'Ice Fishing Rod & Reel Combo', 'ice fishing rod and reel combo', 'Compact sensitivity for detecting light bites under the ice.'),
+    ('fluorocarbon leader', 'Fluorocarbon Fishing Leader', 'fluorocarbon fishing leader line spool', 'Low-visibility, abrasion-resistant leader near rocks and clear water.'),
+    ('fluorocarbon', 'Fluorocarbon Fishing Line', '100 percent fluorocarbon fishing line spool', 'Sinks faster than mono and resists abrasion around structure.'),
+    ('wire leader', 'Steel Wire Fishing Leader', 'stainless steel wire fishing leaders swivels', 'Protects against cut-offs from toothy predators like pike, barracuda, or sharks.'),
+    ('steel leader', 'Steel Wire Fishing Leader', 'stainless steel wire fishing leaders swivels', 'Prevents bite-offs when targeting sharp-toothed fish.'),
+    ('braided line', 'Braided Fishing Line', 'braided fishing line 300 yard spool', 'Low stretch for crisp hooksets, long casts, and high knot strength.'),
+    ('monofilament line', 'Monofilament Fishing Line', 'monofilament fishing line spool', 'Forgiving stretch for treble-hook lures, topwaters, and backing.'),
+    ('monofilament', 'Monofilament Fishing Line', 'monofilament fishing line spool', 'Dependable, forgiving line for topwaters, live bait, and reel backing.'),
+    ('tippet', 'Fly Fishing Tippet Spools', 'fluorocarbon fly fishing tippet spools', 'Fine terminal section connecting your tapered leader to the fly.'),
+    ('circle hook', 'Inline Circle Hooks', 'inline non offset circle fishing hooks', 'Promotes clean corner-of-mouth hooksets and meets live-bait regulations.'),
+    ('barbless hook', 'Barbless Fishing Hooks', 'barbless fishing hooks assortment', 'Required in many selective-gear waters and speeds up safe catch-and-release.'),
+    ('treble hook', 'Replacement Treble Hooks', 'inline replacement treble fishing hooks', 'Sharp replacements for hardbaits, spoons, and topwater plugs.'),
+    ('ewg hook', 'Wide-Gap EWG Worm Hooks', 'ewg extra wide gap fishing hooks', 'Rigs soft plastics weedless through grass, timber, and rock.'),
+    ('nymph hook', 'Nymph Fly Tying Hooks', 'standard nymph fly tying hooks assortment', 'Proportioned for subsurface trout nymphs and emergers.'),
+    ('dry fly hook', 'Dry Fly Tying Hooks', 'light wire dry fly tying hooks', 'Fine-wire hooks that help surface flies float high.'),
+    ('streamer hook', 'Streamer Fly Tying Hooks', '3xl streamer fly tying hooks', 'Long-shank hooks for Woolly Buggers and baitfish patterns.'),
+    ('jig head', 'Fishing Jig Heads', 'round head fishing jig heads assortment', 'Pairs cleanly with soft-plastic grubs, paddletails, and live minnows.'),
+    ('jighead', 'Fishing Jig Heads', 'round head fishing jig heads assortment', 'Versatile weighted hooks for counting down soft plastics to any depth.'),
+    ('bucktail jig', 'Bucktail Fishing Jigs', 'saltwater bucktail fishing jigs', 'Proven all-water jig for striped bass, fluke, snook, and walleye.'),
+    ('spinnerbait', 'Tandem Fishing Spinnerbaits', '3/8 oz tandem blade fishing spinnerbait', 'Deflects cleanly through brush and grass while flashing in stained water.'),
+    ('crankbait', 'Diving Fishing Crankbaits', 'medium diving crankbait fishing lure', 'Covers water quickly and triggers reaction strikes off rock and timber.'),
+    ('jerkbait', 'Suspending Fishing Jerkbaits', 'suspending jerkbait minnow fishing lure', 'Hovers in the strike zone on pauses for cold or clear-water predators.'),
+    ('swimbait', 'Paddle-Tail Swimbaits', 'paddle tail soft plastic swimbaits jigheads', 'Lifelike swimming action across freshwater lakes and coastal flats.'),
+    ('inline spinner', 'Inline Fishing Spinners', 'inline spinner fishing lures trout bass', 'Simple cast-and-retrieve blade flash for rivers, creeks, and lakes.'),
+    ('topwater popper', 'Topwater Popper Lure', 'cupped topwater popper fishing lure', 'Draws explosive surface strikes around shallow cover at dawn and dusk.'),
+    ('topwater', 'Topwater Fishing Lures', 'topwater popper walk the dog fishing lure', 'Creates surface commotion for low-light shallow predators.'),
+    ('soft plastic', 'Soft Plastic Baits & Grubs', 'soft plastic grubs worms fishing lure kit', 'Adaptable presentations for jigging, Texas rigs, and drop shots.'),
+    ('casting spoon', 'Metal Casting Spoons', 'metal casting spoon fishing lures', 'Long-casting flash for trout, salmon, pike, and schooling coastal fish.'),
+    ('trolling spoon', 'Trolling Fishing Spoons', 'trolling fishing spoons salmon walleye', 'Produces steady wobble at trolling speeds across open water.'),
+    ('popping cork', 'Inshore Popping Corks', 'saltwater popping cork fishing float', 'Calls redfish and seatrout in shallow coastal bays with a loud pop.'),
+    ('slip float', 'Slip Float Bobber Rig Kit', 'fishing slip float bobber stops kit', 'Suspends bait accurately at deeper depths while still casting smoothly.'),
+    ('bobber', 'Fishing Bobbers & Floats', 'fishing bobbers floats assortment', 'Simple, visible strike indicator for panfish, trout, and bank fishing.'),
+    ('egg sinker', 'Egg Sinker Weights Kit', 'egg sinker fishing weights assortment', 'Slides freely on Carolina and bottom rigs so fish feel less resistance.'),
+    ('bullet weight', 'Bullet Weights for Soft Plastics', 'tungsten bullet weights fishing texas rig', 'Conical profile slips smoothly through grass and submerged wood.'),
+    ('split shot', 'Removable Split Shot Sinkers', 'removable split shot fishing weights tin', 'Quickly adjusts bait or nymph depth in shifting river currents.'),
+    ('barrel swivel', 'Barrel Swivels & Snaps', 'fishing barrel swivels duolock snaps kit', 'Reduces line twist from spoons and inline spinners.'),
+    ('landing net', 'Rubber-Mesh Landing Net', 'rubber mesh fishing landing net', 'Protects fish slime coats and avoids treble-hook tangles.'),
+    ('long-nose pliers', 'Long-Nose Fishing Pliers', 'long nose aluminum fishing pliers braid cutter', 'Reaches deep hooks safely and trims braided or fluorocarbon line.'),
+    ('fishing pliers', 'Long-Nose Fishing Pliers', 'long nose aluminum fishing pliers braid cutter', 'Corrosion-resistant hook removal and line-cutting tool.'),
+    ('descending device', 'Fish Descending Device', 'fish descending device barotrauma release', 'Safely returns deep-water reef fish to depth to reverse barotrauma.'),
+    ('dehooker', 'Saltwater Fish Dehooker', 'stainless steel fish dehooker release tool', 'Releases toothy or deeply hooked fish quickly without handling them.'),
+    ('line nipper', 'Stainless Fishing Line Nippers', 'stainless fishing line nippers braid cutter', 'Trims knot tag ends cleanly to a neat finish.'),
+    ('knot-tying tool', 'Fishing Knot-Tying Tool', 'fishing knot tying tool nail knot', 'Makes quick, consistent wraps in cold or wet conditions.'),
+    ('polarized sunglasses', 'Polarized Fishing Sunglasses', 'polarized fishing sunglasses uv protection', 'Cuts surface glare so you can spot structure, reefs, and cruising fish.'),
+    ('wading boot', 'Traction Wading Boots', 'fishing wading boots non slip sole', 'Supports ankles and grips slick river cobble or coastal flats.'),
+    ('waders', 'Breathable Chest Waders', 'breathable stockingfoot chest waders fishing', 'Keeps you dry and mobile in cold rivers, lakes, and surf.'),
+    ('wader repair', 'Wader Repair Adhesive Kit', 'gear aid aquaseal fd wader repair kit', 'Seals pinhole leaks and seam abrasions quickly in the field.'),
+    ('dry bag', 'Waterproof Roll-Top Dry Bag', 'waterproof roll top dry bag boating fishing', 'Protects phones, licenses, and dry layers from rain and boat spray.'),
+    ('rain jacket', 'Waterproof Fishing Rain Jacket', 'waterproof breathable fishing rain jacket', 'Blocks wind-driven rain and spray while staying breathable.'),
+    ('sun hoodie', 'UPF 50+ Fishing Sun Hoodie', 'upf 50 fishing sun hoodie lightweight', 'All-day sun protection on exposed boats, flats, and shorelines.'),
+    ('life jacket', 'USCG-Approved Fishing PFD / Life Jacket', 'uscg approved kayak fishing life jacket pfd', 'Comfortable high-back flotation with pockets built for paddling and boating.'),
+    ('pfd', 'USCG-Approved Fishing PFD / Life Jacket', 'uscg approved kayak fishing life jacket pfd', 'Required wearable flotation designed for full casting mobility.'),
+    ('navigation light', 'Kayak & Small-Boat Navigation Light', 'led kayak navigation light waterproof 360', 'Meets USCG low-visibility lighting rules for dawn, dusk, and night launches.'),
+    ('whistle', 'Pealess Marine Safety Whistle', 'pealess marine safety whistle lanyard uscg', 'Reliable USCG-compliant sound-producing device for kayaks and small craft.'),
+    ('kayak', 'Kayak Fishing Crate & Rod Holder', 'kayak fishing tackle crate rod holders', 'Organizes rods, trays, and safety essentials neatly behind the seat.'),
+    ('ice auger', 'Ice Fishing Auger', 'hand ice fishing auger 6 inch blades', 'Cuts clean holes through lake ice to fish and check ice thickness.'),
+    ('ice cleat', 'Traction Ice Cleats for Boots', 'ice cleats traction crampons winter boots', 'Prevents slips on bare lake ice while moving gear.'),
+    ('ice skimmer', 'Ice Fishing Scoop / Skimmer', 'ice fishing skimmer scoop metal', 'Clears slush and ice chips from drilled holes quickly.'),
+    ('tip-up', 'Insulated Ice Fishing Tip-Ups', 'insulated thermal ice fishing tip up', 'Monitors deadbait or live-bait lines across spread-out depths.'),
+    ('headlamp', 'Waterproof Fishing Headlamp', 'waterproof led headlamp red light fishing', 'Keeps hands free for pre-dawn rigging and night unhooking.'),
+    ('hand warmer', 'Rechargeable Hand Warmers', 'rechargeable hand warmers cold weather fishing', 'Keeps fingers nimble for tying knots in freezing weather.'),
+    ('tackle box', 'Waterproof Fishing Tackle Box', 'waterproof fishing tackle tray organizer box', 'Protects hooks and lures from rust and keeps sizes separated.'),
+    ('tackle bag', 'Waterproof Fishing Tackle Bag', 'waterproof fishing tackle backpack bag', 'Carries multiple lure trays, pliers, and leader spools cleanly.'),
+    ('rod holder', 'Fishing Rod Holder', 'clamp on boat kayak fishing rod holder', 'Secures rods during trolling, rigging, or drift fishing.'),
+    ('rod tube', 'Protective Fishing Rod Tube', 'hard case fishing rod travel tube', 'Guards rods against broken tips during travel and storage.'),
+    ('cast net', 'Bait Cast Net', 'saltwater bait cast net 5ft 6ft', 'Gathers fresh local baitfish cleanly where cast nets are permitted.'),
+    ('fillet knife', 'Flexible Fishing Fillet Knife', 'flexible stainless fishing fillet knife sheath', 'Cleans harvestable catch neatly with a corrosion-resistant blade.'),
+    ('fish finder', 'Portable Fish Finder / Depth Sonar', 'portable fish finder depth sonar', 'Reads bottom depth, structure, and water temperature from boats or kayaks.'),
+    ('fishfinder', 'Portable Fish Finder / Depth Sonar', 'portable fish finder depth sonar', 'Maps structure, drop-offs, and suspended fish cleanly.'),
+    ('sonar', 'Portable Fish Finder / Depth Sonar', 'portable fish finder depth sonar', 'Helps locate depth breaks, reefs, and bait schools.'),
+    ('downrigger', 'Fishing Downrigger & Release Clips', 'fishing downrigger release clips weight', 'Holds trolling lures precisely in deep thermoclines.'),
+    ('fly tying', 'Fly Tying Vise & Tool Starter Kit', 'fly tying vise starter tool kit bobbin', 'Everything needed to start tying nymphs, dry flies, and streamers at home.'),
+    ('vise', 'Rotary Fly Tying Vise', 'rotary fly tying vise pedestal', 'Holds hooks securely at every angle for neat thread and hackle wraps.'),
+    ('bobbin', 'Ceramic Fly Tying Bobbin Holder', 'ceramic fly tying bobbin holder', 'Delivers smooth, fray-free thread tension while tying flies.'),
+    ('pheasant tail', 'Ringneck Pheasant Tail Feathers', 'ringneck pheasant tail feathers fly tying', 'Natural fibers for classic trout nymphs and emergers.'),
+    ('chenille', 'Fly Tying Chenille Assortment', 'fly tying chenille medium ultra pack', 'Builds durable, textured bodies for Woolly Buggers and worms.'),
+    ('marabou', 'Strung Marabou Fly Tying Feathers', 'strung marabou fly tying feathers', 'Adds lifelike breathing action to streamer and jig tails.'),
+    ('tungsten bead', 'Slotted Tungsten Fly Tying Beads', 'slotted tungsten fly tying beads assortment', 'Gets nymphs down into fast current seams quickly.'),
+    ('bump board', 'Rigid Bump Board Fish Ruler', 'aluminum fishing bump board ruler', 'Accurate flat-surface length check for slot and minimum-size rules.'),
+    ('measuring tape', 'Waterproof Fishing Measuring Tape', 'waterproof soft fishing measuring tape', 'Compact tape for checking catch length and girth on the water.'),
+    ('fish scale', 'Digital Hanging Fish Scale', 'waterproof digital fishing scale', 'Weighs catches cleanly without guesswork.'),
+    ('motion sickness', 'Motion Sickness Relief Wristbands', 'motion sickness relief bands sea travel', 'Drug-free comfort option for rolling offshore swells.'),
 ]
 
-class Prose(HTMLParser):
- def __init__(self):super().__init__();self.stack=[];self.parts=[]
- def handle_starttag(self,tag,attrs):
-  if tag not in ('img','br','hr','input','meta','link','source','wbr'):self.stack.append(tag)
- def handle_endtag(self,tag):
-  if tag in self.stack:self.stack=self.stack[:len(self.stack)-1-self.stack[::-1].index(tag)]
- def handle_data(self,data):
-  if any(t in self.stack for t in ['p','li']) and not any(t in self.stack for t in ['script','style','nav','aside','a','footer']):self.parts.append(data)
+NEG_RE = re.compile(
+    r'do not|don[\'’]t|avoid|mistake|prohibited|banned|illegal|unlawful|skiff-only|without approval|never use|not permitted|not allowed',
+    re.I,
+)
 
-def selected(path,body):
- if not re.match(r'^/(species|environments|trip-types|styles|waters|techniques|gear|guides)/[^/]+/$',path):return []
- if 'amazon.com/' in body:return []
- parser=Prose();parser.feed(body);text=' '.join(parser.parts)
- items=[]
- for term,name in TERMS:
-  matches=list(re.finditer(r'(?<!\w)'+re.escape(term)+r's?(?!\w)',text,re.I))
-  match=next((m for m in matches if not re.search(r'do not|don.t|avoid|mistake|skiff-only|without approval',text[max(0,m.start()-100):m.end()+100],re.I)),None)
-  if match and name not in [x['name'] for x in items]:
-   items.append({'name':name,'query':name,'evidence':text[max(0,match.start()-75):match.end()+100]})
-  if len(items)==4:break
- return items
+ELIGIBLE_PATH_RE = re.compile(
+    r'^/(species|environments|trip-types|styles|waters|techniques|gear|guides|trips|destinations|north-america|tools)/.+'
+)
+
+
+class Prose(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.stack = []
+        self.parts = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag not in ('img', 'br', 'hr', 'input', 'meta', 'link', 'source', 'wbr'):
+            self.stack.append(tag)
+
+    def handle_endtag(self, tag):
+        if tag in self.stack:
+            self.stack = self.stack[:len(self.stack) - 1 - self.stack[::-1].index(tag)]
+
+    def handle_data(self, data):
+        if any(t in self.stack for t in ('p', 'li', 'td', 'dd')) and not any(
+            t in self.stack for t in ('script', 'style', 'nav', 'aside', 'a', 'footer')
+        ):
+            self.parts.append(data)
+
+
+def selected(path, body):
+    if 'amazon.com/' in body:
+        return None
+    if path in CURATED_KITS:
+        kit = CURATED_KITS[path]
+        return {
+            'eyebrow': kit['eyebrow'],
+            'title': kit['title'],
+            'intro': kit['intro'],
+            'items': [{'name': n, 'query': q, 'why': w} for n, q, w in kit['items']],
+        }
+    if not ELIGIBLE_PATH_RE.match(path):
+        return None
+    # Skip pure index/directory pages inside /north-america/ when they have no specific gear mentions;
+    # the prose check naturally filters them, and we skip root directory paths without a slug.
+    parser = Prose()
+    parser.feed(body)
+    text = ' '.join(parser.parts)
+    if not text.strip():
+        return None
+    items = []
+    seen_names = set()
+    for term, name, query, why in TERMS:
+        if name in seen_names:
+            continue
+        matches = list(re.finditer(r'(?<!\w)' + re.escape(term) + r's?(?!\w)', text, re.I))
+        match = next(
+            (m for m in matches if not NEG_RE.search(text[max(0, m.start() - 100):m.end() + 100])),
+            None,
+        )
+        if match:
+            seen_names.add(name)
+            items.append({
+                'name': name,
+                'query': query,
+                'why': why,
+                'evidence': text[max(0, match.start() - 75):match.end() + 100].strip(),
+            })
+        if len(items) == 5:
+            break
+    if not items:
+        return None
+    return {
+        'eyebrow': 'RECOMMENDED GEAR',
+        'title': 'Gear & tackle mentioned on this page',
+        'intro': 'Compare relevant options for the tackle and equipment discussed above. Use suitable gear you already own first.',
+        'items': items,
+    }
+
+
+def _render_block(spec, tag):
+    rows = []
+    for x in spec['items']:
+        href = 'https://www.amazon.com/s?' + urlencode({'k': x['query'], 'tag': tag})
+        rows.append(
+            '<li class="shop-item">'
+            '<div><h3>' + E(x['name']) + '</h3><p>' + E(x['why']) + '</p></div>'
+            '<a class="category-link" href="' + E(href, quote=True) + '" target="_blank" '
+            'rel="sponsored nofollow noopener noreferrer" data-outbound="shopping" '
+            'aria-label="Shop on Amazon: ' + E(x['name'], quote=True) + '">Shop on Amazon ↗</a>'
+            '</li>'
+        )
+    inner = (
+        '<section class="prose-block shopping-list cw-gear-recs" data-affiliate-items="">'
+        '<span class="eyebrow">' + E(spec['eyebrow']) + '</span>'
+        '<h2>' + E(spec['title']) + '</h2>'
+        '<p class="cw-gear-intro">' + E(spec['intro']) + '</p>'
+        '<ul class="shop-items">' + ''.join(rows) + '</ul>'
+        '<div class="shopping-disclosure">' + DISCLOSURE + ' '
+        '<a href="/g/">See the Castward video gear kit ↗</a></div>'
+        '</section>'
+    )
+    return inner
+
+
+def _insert_block(body, block):
+    # Place cleanly in the main article/guide/tool column without breaking layout or chat launcher.
+    for marker, wrapped in (
+        ('<section class="guide-sources"', False),
+        ('</div><aside class="article-aside">', False),
+        ('<section class="gr-next"', False),
+        ('<button class="chat-launch"', True),
+    ):
+        if marker in body:
+            payload = '<div class="wrap">' + block + '</div>' if wrapped else block
+            return body.replace(marker, payload + marker, 1)
+    return body + '<div class="wrap">' + block + '</div>'
+
 
 def install(pages, tag):
- count=0
- for path,page in pages.items():
-  if page.get('redirectTo') or page.get('noindex'):continue
-  items=selected(path,page['body'])
-  if not items:continue
-  links=''.join('<li><a href="https://www.amazon.com/s?'+escape(urlencode({'k':x['query'],'tag':tag}),quote=True)+'" target="_blank" rel="sponsored nofollow noopener noreferrer">'+escape(x['name'])+' — search Amazon</a></li>' for x in items)
-  block='<section class="wrap prose-block" data-affiliate-items=""><h2>Find the gear mentioned here</h2><p>We earn a commission from qualifying purchases through these links. <a href="/affiliate-disclosure/">Affiliate disclosure</a>.</p><ul>'+links+'</ul><p>These are searches, not tested product selections. Check local rules, sizes and the complete rod, reel, line and lure setup before buying. Ask what your guide supplies and use suitable gear you already own.</p></section>'
-  page['body']+=block
-  page['affiliateItems']=items
-  count+=1
- return count
+    count = 0
+    for path, page in pages.items():
+        if page.get('redirectTo') or page.get('noindex'):
+            continue
+        spec = selected(path, page['body'])
+        if not spec:
+            continue
+        block = _render_block(spec, tag)
+        page['body'] = _insert_block(page['body'], block)
+        page['affiliateItems'] = spec['items']
+        count += 1
+    return count

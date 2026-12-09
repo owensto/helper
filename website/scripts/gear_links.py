@@ -6,31 +6,60 @@ from urllib.parse import urlencode
 TAG = 'mediaatlas08-20'
 
 
-def _buy(item):
+def _buy(item, cls='btn', label='Shop on Amazon ↗'):
     href = 'https://www.amazon.com/s?' + urlencode({'k': item['search_query'], 'tag': TAG})
-    return ('<a class="btn" href="' + E(href, quote=True) + '" target="_blank" rel="sponsored nofollow noopener noreferrer" '
-            'data-outbound="shopping" aria-label="See options on Amazon: ' + E(item['name'], quote=True) + '">See options on Amazon ↗</a>')
+    return ('<a class="' + cls + '" href="' + E(href, quote=True) + '" target="_blank" '
+            'rel="sponsored nofollow noopener noreferrer" data-outbound="shopping" '
+            'aria-label="Shop on Amazon: ' + E(item['name'], quote=True) + '">' + label + '</a>')
 
 
 def install(pages, root, add, intro, bread):
     items = json.loads((root / 'src/gear-links.json').read_text())
-    note = ('<p class="note">Castward earns a small commission on qualifying Amazon purchases, at no extra cost to you. '
-            '<a href="/affiliate-disclosure/">How links work</a>.</p>')
+    note = ('<div class="shopping-disclosure">Castward earns a commission from qualifying Amazon purchases, '
+            'at no extra cost to you. <a href="/affiliate-disclosure/">Affiliate disclosure</a>. '
+            'These links open Amazon category searches — verify sizing, seller, and local tackle rules before buying.</div>')
+    tools_bar = ('<div class="cw-gear-crosslinks">'
+                 '<span class="eyebrow">PAIR WITH CASTWARD TOOLS</span>'
+                 '<p><a href="/tools/fishing-knots/">Essential fishing knots ↗</a> · '
+                 '<a href="/tools/fishing-hook-size-chart/">Hook size chart ↗</a> · '
+                 '<a href="/tools/fishing-line-spool-calculator/">Line spool calculator ↗</a> · '
+                 '<a href="/tools/fish-weight-calculator/">Fish weight calculator ↗</a> · '
+                 '<a href="/guides/">Field guides ↗</a></p></div>')
     kits = {}
     for x in items:
         kits.setdefault(x['kit'], []).append(x)
     for x in items:
+        siblings = [s for s in kits[x['kit']] if s['slug'] != x['slug']][:4]
+        more = ''
+        if siblings:
+            more = ('<div class="cw-gear-more"><h2>More from ' + E(x['kit']) + '</h2><ul class="shop-items">'
+                    + ''.join('<li class="shop-item"><div><h3><a href="/g/' + E(s['slug'], quote=True) + '/">'
+                              + E(s['name']) + '</a></h3><p>' + E(s['why']) + '</p></div>'
+                              + _buy(s, cls='category-link', label='Shop on Amazon ↗') + '</li>'
+                              for s in siblings)
+                    + '</ul></div>')
         body = (bread(x['name'], ('/g/', 'Gear from the videos'))
                 + intro('FROM THE VIDEO: ' + E(x['kit'].upper()), E(x['name']), E(x['why']))
-                + '<section class="wrap section"><p>' + _buy(x) + '</p>' + note
-                + '<p><a href="/g/">The full kit from the videos ↗</a> · <a href="/videos/">Castward videos ↗</a></p></section>')
+                + '<section class="wrap section"><div class="cw-gear-hero-cta">'
+                + _buy(x, cls='btn', label='See options on Amazon ↗')
+                + ' <a class="btn outline" href="/g/">Full Castward kit ↗</a></div>'
+                + note + more + tools_bar
+                + '<p class="spaced"><a href="/videos/">Watch Castward fishing videos ↗</a></p></section>')
         add('/g/' + x['slug'] + '/', x['name'] + ' | Castward gear', x['why'][:155], body, noindex=True)
-    rows = ''
+
+    groups = []
     for kit, xs in kits.items():
-        rows += '<h2>' + E(kit) + '</h2><ul class="gear-kit">' + ''.join(
-            '<li><a href="/g/' + E(x['slug'], quote=True) + '/"><b>' + E(x['name']) + '</b></a> — ' + E(x['why']) + '</li>' for x in xs) + '</ul>'
+        cards = ''.join(
+            '<li class="shop-item"><div><span class="shop-tier">' + E(kit) + '</span>'
+            '<h3><a href="/g/' + E(x['slug'], quote=True) + '/">' + E(x['name']) + '</a></h3>'
+            '<p>' + E(x['why']) + '</p></div>'
+            + _buy(x, cls='category-link', label='Shop on Amazon ↗') + '</li>'
+            for x in xs
+        )
+        groups.append('<div class="gear-kit-group"><h2>' + E(kit) + '</h2><ul class="shop-items">' + cards + '</ul></div>')
+
     add('/g/', 'Gear from the Castward videos | Castward',
-        'The rod, line, lures and tools named in the Castward long videos, with a short note on why each one is in the kit.',
+        'The rods, lines, lures, knots, rigs and tools named in the Castward long videos, with direct Amazon searches and why each item is in the kit.',
         bread('Gear from the videos') + intro('GEAR FROM THE VIDEOS', 'The kit from the videos.',
-                                              'Every item named in our long videos, with why it is in the kit.')
-        + '<section class="wrap section">' + rows + note + '</section>', noindex=True)
+                                              'Every rod, line, lure, rig and tool named in our long fishing videos, grouped by kit with direct search links.')
+        + '<section class="wrap section">' + note + ''.join(groups) + tools_bar + '</section>', noindex=True)

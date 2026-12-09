@@ -8,7 +8,7 @@ from html import escape as E
 from pathlib import Path
 from urllib.parse import urlencode, urlsplit, urlunsplit, parse_qsl
 
-DISCLOSURE = 'We earn a commission from qualifying purchases through these links.'
+DISCLOSURE = 'We earn a commission from qualifying Amazon purchases, at no extra cost to you. <a href="/affiliate-disclosure/">Affiliate disclosure</a>.'
 
 # Whole elements that only describe how the page was made.
 BLOCKS = [
@@ -75,6 +75,9 @@ KIT_INTRO_RE = re.compile(r'<p>Start with suitability and operator provision\..*
 AMAZON_HREF = re.compile(r'href="(https?://(?:www\.|smile\.)?amazon\.[a-z.]+/[^"]*)"')
 
 
+AMAZON_ANCHOR = re.compile(r'<a\b([^>]*?)href="(https?://(?:www\.|smile\.)?amazon\.[a-z.]+/[^"]*)"([^>]*)>', re.I)
+
+
 def tag_url(url, tag):
     """Add or overwrite the Associates tag on any amazon.* URL."""
     if not tag:
@@ -84,8 +87,23 @@ def tag_url(url, tag):
     return urlunsplit(parts._replace(query=urlencode(query)))
 
 
+def _harden_anchor(match, tag):
+    before, url, after = match.group(1), match.group(2), match.group(3)
+    combined = before + after
+    if re.search(r'\brel="[^"]*"', before, re.I):
+        before = re.sub(r'\brel="[^"]*"', 'rel="sponsored nofollow noopener noreferrer"', before, flags=re.I)
+    elif re.search(r'\brel="[^"]*"', after, re.I):
+        after = re.sub(r'\brel="[^"]*"', 'rel="sponsored nofollow noopener noreferrer"', after, flags=re.I)
+    else:
+        after += ' rel="sponsored nofollow noopener noreferrer"'
+    if not re.search(r'\btarget="[^"]*"', combined, re.I):
+        after += ' target="_blank"'
+    tagged = tag_url(url, tag) if tag else url.replace('&amp;', '&')
+    return '<a' + before + 'href="' + E(tagged, quote=True) + '"' + after + '>'
+
+
 def tag_all(html, tag):
-    return AMAZON_HREF.sub(lambda m: 'href="' + E(tag_url(m.group(1), tag), quote=True) + '"', html)
+    return AMAZON_ANCHOR.sub(lambda m: _harden_anchor(m, tag), html)
 
 
 def clean_paragraph(m):
@@ -119,7 +137,7 @@ def shopping_list(entry, tag, numbers=None):
             citation = citations(item.get('sources', []), numbers or {})
             specs = '<ul>' + ''.join('<li>' + E(s) + (citation if i == len(item['specs']) - 1 else '') + '</li>' for i, s in enumerate(item['specs'])) + '</ul>'
             pick = '<span class="gr-pick">My pick</span>' if item.get('pick') else ''
-            cards.append('<article class="gr-product' + (' gr-product-pick' if item.get('pick') else '') + '"><div class="gr-badges">' + pick + '<span class="gr-tier">' + E(item['tier']) + '</span></div><h3>' + E(item['name']) + '</h3><p class="gr-best"><b>Best for</b> ' + E(item['bestFor']) + '</p>' + specs + '<p class="gr-product-note">' + E(item.get('note', '')) + '</p><a class="gr-buy" href="' + E(tag_url(url, tag), quote=True) + '" target="_blank" rel="sponsored noopener noreferrer" data-outbound="shopping" aria-label="Check price on Amazon: ' + E(item['name'], quote=True) + '">Check price <span aria-hidden="true">↗</span></a></article>')
+            cards.append('<article class="gr-product' + (' gr-product-pick' if item.get('pick') else '') + '"><div class="gr-badges">' + pick + '<span class="gr-tier">' + E(item['tier']) + '</span></div><h3>' + E(item['name']) + '</h3><p class="gr-best"><b>Best for</b> ' + E(item['bestFor']) + '</p>' + specs + '<p class="gr-product-note">' + E(item.get('note', '')) + '</p><a class="gr-buy" href="' + E(tag_url(url, tag), quote=True) + '" target="_blank" rel="sponsored nofollow noopener noreferrer" data-outbound="shopping" aria-label="Check price on Amazon: ' + E(item['name'], quote=True) + '">Check price <span aria-hidden="true">↗</span></a></article>')
         return '<section class="gr-section" id="shopping-list"><span class="eyebrow">Buy with a purpose</span><h2>' + E(entry['title']) + '</h2><p class="gr-lede">' + E(entry.get('intro', 'Choose the fit and features you need. These links open brand and product searches; check the model, seller, size, and current price.')) + '</p><div class="shopping-disclosure">' + DISCLOSURE + '</div><div class="gr-products gr-products-' + str(len(cards)) + '">' + ''.join(cards) + '</div></section>'
     rows = []
     for item in entry['items']:
@@ -127,7 +145,7 @@ def shopping_list(entry, tag, numbers=None):
         note = f'<p>{E(item["note"])}</p>' if item.get('note') else ''
         tier = f'<span class="shop-tier shop-tier-{E(item["tier"].split("-")[0].lower())}">{E(item["tier"])}</span>' if item.get('tier') else ''
         rows.append(f'<li class="shop-item"><div>{tier}<h3>{E(item["name"])}</h3>{note}</div>'
-                    f'<a class="category-link" href="{E(tag_url(url, tag), quote=True)}" target="_blank" rel="sponsored noopener noreferrer" data-outbound="shopping">Check price ↗</a></li>')
+                    f'<a class="category-link" href="{E(tag_url(url, tag), quote=True)}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-outbound="shopping">Check price ↗</a></li>')
     title = E(entry.get('title', 'Shopping list'))
     return (f'<section class="prose-block shopping-list" id="shopping-list"><span class="eyebrow">SHOPPING LIST</span><h2>{title}</h2>'
             f'<ul class="shop-items">{"".join(rows)}</ul><div class="shopping-disclosure">{DISCLOSURE}</div></section>')
