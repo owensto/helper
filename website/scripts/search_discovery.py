@@ -454,6 +454,31 @@ MAX_1208_C50 = {
     ],
 }
 ANSWER_PAGES += [path for paths in MAX_1208_C50.values() for path in paths]
+MAX_1209_C1 = {
+    'Fish and local names': [
+        '/species/shoal-bass/',
+        '/species/copper-shark/',
+        '/species/gummy-shark/',
+        '/species/skipjack-tuna/',
+        '/species/pacific-chub-mackerel/',
+        '/species/mangrove-red-snapper/',
+    ],
+    'Waters and trip guides': [
+        '/north-america/united-states/texas/galveston-bay-inshore-estuary-fishing/',
+        '/north-america/united-states/new-mexico/san-juan-river-navajo-dam-river-trout-and-grayling/',
+        '/north-america/united-states/new-york/salmon-river-pulaski-steelhead-and-anadromous-trout/',
+        '/north-america/united-states/montana/madison-river-river-trout-and-grayling/',
+        '/north-america/united-states/michigan/pere-marquette-river-steelhead-and-anadromous-trout/',
+        '/north-america/united-states/minnesota/mille-lacs-lake-lake-and-reservoir-bass/',
+        '/north-america/united-states/florida/florida-keys-tarpon-focused-trip-saltwater-flats/',
+        '/north-america/united-states/washington/puget-sound-coastal-salmon/',
+        '/north-america/united-states/california/san-diego-offshore-offshore-pelagic-fishing/',
+        '/north-america/united-states/louisiana/venice-marshes-inshore-estuary-fishing/',
+        '/north-america/united-states/california/lower-sacramento-river-river-trout-and-grayling/',
+        '/north-america/united-states/oregon/rogue-river-steelhead-and-anadromous-trout/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1209_C1.values() for path in paths]
 
 
 
@@ -523,6 +548,8 @@ def feeds(dist, pages, root, origin):
     for topic, paths in MAX_1208_C49.items():
         topics[topic] += paths
     for topic, paths in MAX_1208_C50.items():
+        topics[topic] += paths
+    for topic, paths in MAX_1209_C1.items():
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
     topics['Tide charts'] = ['/tides/'] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)

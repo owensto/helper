@@ -1,0 +1,78 @@
+{
+  "page": "/species/copper-shark/",
+  "afterHeading": "How does a copper shark differ from a dusky shark",
+  "title": "Copper shark (bronze whaler) or dusky shark? Field ID key",
+  "intro": "Choose what you see between the dorsal fins, on the upper teeth, and along the back and fins. Every trait comes from Florida Museum, Fishes of Australia and PIRSA profiles.",
+  "names": {
+    "copper": "copper shark / bronze whaler (Carcharhinus brachyurus)",
+    "dusky": "dusky shark / dusky whaler (Carcharhinus obscurus)",
+    "bull": "bull shark (Carcharhinus leucas)"
+  },
+  "note": "This key matches published anatomical traits and is not a legal identification. Never place hands near a live shark's jaws; check South Australia PIRSA and Western Australia DPIRD whaler shark rules before keeping any shark.",
+  "traits": [
+    {
+      "id": "interdorsal_ridge",
+      "question": "Look along the midline of the back between the first and second dorsal fins. Is there a raised ridge of skin?",
+      "options": [
+        {
+          "label": "No — the skin between the dorsal fins is smooth (usually no interdorsal ridge)",
+          "points": { "copper": 3, "dusky": 0, "bull": 2 }
+        },
+        {
+          "label": "Yes — a distinct low ridge runs between the first and second dorsal fins",
+          "points": { "copper": 0, "dusky": 4, "bull": 0 }
+        }
+      ],
+      "sourceLabel": "Florida Museum: bronze whaler shark profile",
+      "sourceUrl": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/bronze-whaler-shark/"
+    },
+    {
+      "id": "snout_shape",
+      "question": "What shape is the snout when viewed from above or below?",
+      "options": [
+        {
+          "label": "Moderately long, broadly rounded to slightly pointed snout",
+          "points": { "copper": 3, "dusky": 2, "bull": 0 }
+        },
+        {
+          "label": "Very short, blunt, broad snout (shorter than mouth width) with a stocky heavy body",
+          "points": { "copper": 0, "dusky": 0, "bull": 4 }
+        }
+      ],
+      "sourceLabel": "Fishes of Australia: bronze whaler",
+      "sourceUrl": "https://fishesofaustralia.net.au/home/species/2883"
+    },
+    {
+      "id": "upper_teeth",
+      "question": "What shape are the upper jaw teeth (if visible without handling the mouth)?",
+      "options": [
+        {
+          "label": "Narrow, oblique and distinctly hook-shaped with fine serrations",
+          "points": { "copper": 4, "dusky": 0, "bull": 0 }
+        },
+        {
+          "label": "Broad, flat, triangular serrated blades",
+          "points": { "copper": 0, "dusky": 3, "bull": 3 }
+        }
+      ],
+      "sourceLabel": "PIRSA: bronze whaler identification and limits",
+      "sourceUrl": "https://pir.sa.gov.au/fishing-and-aquaculture/recreational-fishing/rules/species-limits/species-profile/bronze_whaler_shark"
+    },
+    {
+      "id": "body_colour",
+      "question": "What colour is the upper back and flank?",
+      "options": [
+        {
+          "label": "Bronze to olive-grey or copper-brown above with a pale white belly and subtle dusky fin tips",
+          "points": { "copper": 3, "dusky": 1, "bull": 0 }
+        },
+        {
+          "label": "Blue-grey to lead-grey back with a white underside",
+          "points": { "copper": 0, "dusky": 3, "bull": 2 }
+        }
+      ],
+      "sourceLabel": "NSW DPIRD: bronze whaler",
+      "sourceUrl": "https://www.dpird.nsw.gov.au/fishing/fish-species/species-list/bronze-whaler"
+    }
+  ]
+}

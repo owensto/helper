@@ -2635,6 +2635,10 @@
       "label": "Fishery source for Puget Sound",
       "url": "https://wdfw.wa.gov/places-to-go/life-outdoors/north-puget-sound"
     },
+    "world-species-20281c154994": {
+      "label": "Fishery source for Puget Sound",
+      "url": "https://wdfw.wa.gov/fishing/locations/marine-areas/south-puget-sound"
+    },
     "world-species-8a9f59c073b4": {
       "label": "Fishery source for Puget Sound",
       "url": "https://wdfw.wa.gov/fishing/regulations/halibut"
@@ -2707,13 +2711,21 @@
       "label": "Fishery source for Deschutes River / lower reach",
       "url": "https://myodfw.com/sites/default/files/2021-02/2021_LDWA_Plan.pdf"
     },
-    "world-species-bebcc89ecbf5": {
+    "world-species-b5f9f1c815a7": {
       "label": "Fishery source for Rogue River",
-      "url": "https://wildlife.ca.gov/Fishing/Inland/Trout-Waters"
+      "url": "https://myodfw.com/fishing/species/salmon"
     },
     "world-species-5c5bc27c515e": {
       "label": "Fishery source for Rogue River",
       "url": "https://myodfw.com/huntley-park-fish-counts"
+    },
+    "world-species-94417ab8b90e": {
+      "label": "Fishery source for Rogue River",
+      "url": "https://myodfw.com/recreation-report/fishing-report/southwest-zone"
+    },
+    "world-species-3d3ca927bf78": {
+      "label": "Fishery source for Rogue River",
+      "url": "https://myodfw.com/fishing/species/steelhead"
     },
     "world-species-3e14e4df29ef": {
       "label": "Fishery source for Columbia River / Oregon launches",
@@ -2759,6 +2771,22 @@
       "label": "Fishery source for Oregon coast / Pacific City beaches",
       "url": "https://myodfw.com/fishing/species"
     },
+    "world-species-bebcc89ecbf5": {
+      "label": "Fishery source for Lower Sacramento River",
+      "url": "https://wildlife.ca.gov/Fishing/Inland/Trout-Waters"
+    },
+    "world-species-843f8870e3f2": {
+      "label": "Fishery source for Lower Sacramento River",
+      "url": "https://wildlife.ca.gov/Regulations"
+    },
+    "world-species-d2318ca39645": {
+      "label": "Fishery source for San Diego offshore",
+      "url": "https://wildlife.ca.gov/Fishing/Ocean"
+    },
+    "world-species-e6ef782d53a3": {
+      "label": "Fishery source for San Diego offshore",
+      "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Fishing-Map/Southern"
+    },
     "world-species-111e52512a18": {
       "label": "Fishery source for McCloud River",
       "url": "https://wildlife.ca.gov/fishing/inland"
@@ -2766,10 +2794,6 @@
     "world-species-5bea10c64d30": {
       "label": "Fishery source for Hat Creek",
       "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=209090&inline"
-    },
-    "world-species-843f8870e3f2": {
-      "label": "Fishery source for Hat Creek",
-      "url": "https://wildlife.ca.gov/Regulations"
     },
     "world-species-6103d446839c": {
       "label": "Fishery source for Smith River — California",
@@ -3935,6 +3959,10 @@
       "label": "Fishery source for Lake Okeechobee",
       "url": "https://myfwc.com/fishing/freshwater/regulations/special/"
     },
+    "world-species-d49669babf74": {
+      "label": "Fishery source for Florida Keys / tarpon-focused trip",
+      "url": "https://myfwc.com/fishing/saltwater/recreational/tarpon/"
+    },
     "world-species-6b8b51835611": {
       "label": "Fishery source for Mosquito Lagoon",
       "url": "https://myfwc.com/fishing/saltwater/recreational/red-drum/"
@@ -4026,6 +4054,10 @@
     "world-species-fe495c03796c": {
       "label": "Fishery source for Ross Barnett Reservoir",
       "url": "https://www.mdwfp.com/fishing-boating/public-waters-program"
+    },
+    "world-species-02e7e633006b": {
+      "label": "Fishery source for Venice marshes",
+      "url": "https://www.wlf.louisiana.gov/page/recreational-saltwater-finfish"
     },
     "world-species-de68edae3c8a": {
       "label": "Fishery source for White River / below Bull Shoals Dam",
@@ -8993,7 +9025,8 @@
       "region": "United States",
       "species": [
         "Coho salmon",
-        "Halibut"
+        "Chinook salmon",
+        "Pacific halibut"
       ],
       "styles": [
         "charter"
@@ -9003,7 +9036,7 @@
       "tripProfile": "na-us-wa-001",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/washington/puget-sound-coastal-salmon/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Port, target run, stock movement, wind and local trip schedule.",
+      "seasonNote": "Marine Area openings vary by zone and quota: summer and fall Chinook and coho runs typically peak July through October, winter blackmouth Chinook openings vary by area, and Pacific halibut runs on short spring quota days announced by WDFW.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -9023,43 +9056,38 @@
       "locationSource": "https://www.openstreetmap.org/relation/13316229",
       "speciesIds": [
         "coho-salmon",
-        "halibut"
+        "chinook-salmon",
+        "pacific-halibut"
       ],
       "speciesEvidence": [
         {
           "speciesId": "coho-salmon",
           "commonName": "Coho salmon",
+          "status": "reviewed-source",
           "sourceUrls": [
             "https://wdfw.wa.gov/places-to-go/life-outdoors/north-puget-sound"
-          ],
-          "scopeNotes": [
-            "The source documents coho salmon in the Puget Sound fishery. Check the source for the exact reach or departure area."
-          ],
-          "status": "reviewed-source",
-          "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          ]
         },
         {
-          "speciesId": "halibut",
-          "commonName": "Halibut",
+          "speciesId": "chinook-salmon",
+          "commonName": "Chinook salmon",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://wdfw.wa.gov/fishing/locations/marine-areas/south-puget-sound"
+          ]
+        },
+        {
+          "speciesId": "pacific-halibut",
+          "commonName": "Pacific halibut",
+          "status": "reviewed-source",
           "sourceUrls": [
             "https://wdfw.wa.gov/fishing/regulations/halibut"
-          ],
-          "scopeNotes": [
-            "The source documents halibut in the Puget Sound fishery. Check the source for the exact reach or departure area."
-          ],
-          "status": "reviewed-source",
-          "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          ]
         }
       ],
       "speciesReview": {
-        "status": "source-linked",
-        "reviewed": "2026-11-10",
+        "status": "reviewed-source",
+        "reviewed": "2026-12-09",
         "seasonStatus": "unverified",
         "methodStatus": "unverified"
       },
@@ -10463,7 +10491,8 @@
       "name": "Rogue River, Oregon",
       "region": "United States",
       "species": [
-        "Salmon",
+        "Chinook salmon",
+        "Coho salmon",
         "Rainbow trout"
       ],
       "styles": [
@@ -10474,7 +10503,7 @@
       "tripProfile": "g-united-states-rogue-river",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/oregon/rogue-river-steelhead-and-anadromous-trout/",
-      "seasonNote": "A reliable month-by-month fishing window has not been established from the inspected material for this particular trip. Ask the local operator or fisheries service to confirm the target, access and conditions for your dates before making non-refundable arrangements.",
+      "seasonNote": "Spring Chinook (Apr–Jul), summer steelhead (Jul–Oct), fall Chinook and coho (Aug–Nov), and winter steelhead (Dec–Apr/May); Rogue-South Coast Steelhead Validation applies Dec 1–Apr 30.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -10494,46 +10523,42 @@
       "locationPrecision": "place-area",
       "locationSource": "https://www.openstreetmap.org/relation/11497798",
       "speciesIds": [
-        "salmon",
+        "chinook-salmon",
+        "coho-salmon",
         "rainbow-trout"
       ],
       "speciesEvidence": [
         {
-          "speciesId": "salmon",
-          "commonName": "Salmon",
+          "speciesId": "chinook-salmon",
+          "commonName": "Chinook salmon",
+          "status": "reviewed-source",
           "sourceUrls": [
-            "https://wildlife.ca.gov/Fishing/Inland/Trout-Waters"
-          ],
-          "scopeNotes": [
-            "Retained from the source-linked destination record. Exact target and access need confirmation for the chosen trip."
-          ],
-          "status": "existing-source-linked",
-          "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+            "https://myodfw.com/fishing/species/salmon",
+            "https://myodfw.com/huntley-park-fish-counts"
+          ]
+        },
+        {
+          "speciesId": "coho-salmon",
+          "commonName": "Coho salmon",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://myodfw.com/fishing/species/salmon",
+            "https://myodfw.com/recreation-report/fishing-report/southwest-zone"
+          ]
         },
         {
           "speciesId": "rainbow-trout",
           "commonName": "Rainbow trout",
+          "status": "reviewed-source",
           "sourceUrls": [
-            "https://wildlife.ca.gov/Fishing/Inland/Trout-Waters",
+            "https://myodfw.com/fishing/species/steelhead",
             "https://myodfw.com/huntley-park-fish-counts"
-          ],
-          "scopeNotes": [
-            "Retained from the source-linked destination record. Exact target and access need confirmation for the chosen trip.",
-            "The source documents steelhead in the Rogue River fishery. Check the source for the exact reach or departure area."
-          ],
-          "status": "existing-source-linked",
-          "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          ]
         }
       ],
       "speciesReview": {
-        "status": "source-linked",
-        "reviewed": "2026-11-10",
+        "status": "reviewed-source",
+        "reviewed": "2026-12-09",
         "seasonStatus": "unverified",
         "methodStatus": "unverified"
       },
@@ -10554,7 +10579,10 @@
         "https://myodfw.com/articles/summer-fishing-outlook-dry-year",
         "https://myodfw.com/search?page=2",
         "https://myodfw.com/search?activity=All&page=0&phrase=lake+fishing+zone+report&type=All",
-        "https://wildlife.ca.gov/Fishing/Inland/Trout-Waters"
+        "https://wildlife.ca.gov/Fishing/Inland/Trout-Waters",
+        "https://myodfw.com/recreation-report/fishing-report/southwest-zone",
+        "https://myodfw.com/fishing/species/steelhead",
+        "https://myodfw.com/fishing/species/salmon"
       ]
     },
     {
@@ -11370,7 +11398,9 @@
       "name": "Lower Sacramento River",
       "region": "United States",
       "species": [
-        "Rainbow trout"
+        "Rainbow trout",
+        "Chinook salmon",
+        "Striped bass"
       ],
       "styles": [
         "float"
@@ -11380,7 +11410,7 @@
       "tripProfile": "g-united-states-lower-sacramento-river",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/california/lower-sacramento-river-river-trout-and-grayling/",
-      "seasonNote": "A reliable month-by-month fishing window has not been established from the inspected material for this particular trip. Ask the local operator or fisheries service to confirm the target, access and conditions for your dates before making non-refundable arrangements.",
+      "seasonNote": "Highway 44 Bridge to Deschutes Road Bridge is open year-round for trout/steelhead; 650 ft below Keswick Dam to Highway 44 Bridge is closed April 1–July 31 and open August 1–March 31; check CDFW for annual Chinook salmon openings.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -11400,28 +11430,39 @@
       "locationPrecision": "place-area",
       "locationSource": "https://www.openstreetmap.org/way/426065493",
       "speciesIds": [
-        "rainbow-trout"
+        "rainbow-trout",
+        "chinook-salmon",
+        "striped-bass"
       ],
       "speciesEvidence": [
         {
           "speciesId": "rainbow-trout",
           "commonName": "Rainbow trout",
+          "status": "reviewed-source",
           "sourceUrls": [
             "https://wildlife.ca.gov/Fishing/Inland/Trout-Waters"
-          ],
-          "scopeNotes": [
-            "Retained from the source-linked destination record. Exact target and access need confirmation for the chosen trip."
-          ],
-          "status": "existing-source-linked",
-          "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          ]
+        },
+        {
+          "speciesId": "chinook-salmon",
+          "commonName": "Chinook salmon",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://wildlife.ca.gov/Regulations"
+          ]
+        },
+        {
+          "speciesId": "striped-bass",
+          "commonName": "Striped bass",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://wildlife.ca.gov/Regulations"
+          ]
         }
       ],
       "speciesReview": {
-        "status": "source-linked",
-        "reviewed": "2026-11-10",
+        "status": "reviewed-source",
+        "reviewed": "2026-12-09",
         "seasonStatus": "unverified",
         "methodStatus": "unverified"
       },
@@ -11443,14 +11484,21 @@
         "https://wildlife.ca.gov/OSPR/Contingency/Vessel-Contingency-Plan-Program",
         "https://wildlife.ca.gov/News/Archive/ArticlePage/1/tag/sport%20fishing",
         "https://wildlife.ca.gov/Science-Institute/News/Month/1/Year/2024",
-        "https://wildlife.ca.gov/Fishing/Inland/Trout-Waters"
+        "https://wildlife.ca.gov/Fishing/Inland/Trout-Waters",
+        "https://wildlife.ca.gov/Regulations",
+        "https://wildlife.ca.gov/Licensing/Fishing"
       ]
     },
     {
       "id": "na-us-ca-002",
       "name": "San Diego Offshore Fishing for a Day or More",
       "region": "United States",
-      "species": [],
+      "species": [
+        "Pacific bluefin tuna",
+        "Yellowtail amberjack",
+        "Mahi-mahi",
+        "Yellowfin tuna"
+      ],
       "styles": [
         "charter"
       ],
@@ -11459,7 +11507,7 @@
       "tripProfile": "na-us-ca-002",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/california/san-diego-offshore-offshore-pelagic-fishing/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Port departure, travel time, sea exposure and target-specific program.",
+      "seasonNote": "Offshore pelagics are open year-round in Southern California, with Pacific bluefin tuna, yellowtail, yellowfin tuna, and dorado concentrating primarily from late spring through autumn (May through October) depending on warm-water currents.",
       "seasonWindows": [],
       "tripTypeIds": [
         "san-diego-night-jig-bluefin"
@@ -11470,9 +11518,9 @@
         "big-game"
       ],
       "operator": {
-        "name": "Open research and trip questions",
-        "type": "Research pending",
-        "url": "/production/north-america/",
+        "name": "Fishery source for San Diego offshore",
+        "type": "Research source",
+        "url": "https://wildlife.ca.gov/Fishing/Ocean",
         "note": "A research resource, not a booked trip or Atlas operator partnership. Confirm all inclusions and availability independently."
       },
       "coordinates": [
@@ -11481,11 +11529,49 @@
       ],
       "locationPrecision": "region",
       "locationSource": "https://www.openstreetmap.org/relation/253832",
-      "speciesIds": [],
-      "speciesEvidence": [],
+      "speciesIds": [
+        "pacific-bluefin-tuna",
+        "yellowtail-amberjack",
+        "mahi-mahi",
+        "yellowfin-tuna"
+      ],
+      "speciesEvidence": [
+        {
+          "speciesId": "pacific-bluefin-tuna",
+          "commonName": "Pacific bluefin tuna",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://wildlife.ca.gov/Fishing/Ocean"
+          ]
+        },
+        {
+          "speciesId": "yellowtail-amberjack",
+          "commonName": "Yellowtail amberjack",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Fishing-Map/Southern"
+          ]
+        },
+        {
+          "speciesId": "mahi-mahi",
+          "commonName": "Mahi-mahi",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://wildlife.ca.gov/Fishing/Ocean"
+          ]
+        },
+        {
+          "speciesId": "yellowfin-tuna",
+          "commonName": "Yellowfin tuna",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://wildlife.ca.gov/Fishing/Ocean"
+          ]
+        }
+      ],
       "speciesReview": {
-        "status": "unverified",
-        "reviewed": "2026-11-10",
+        "status": "reviewed-source",
+        "reviewed": "2026-12-09",
         "seasonStatus": "unverified",
         "methodStatus": "unverified"
       },
@@ -11517,7 +11603,8 @@
         "https://wildlife.ca.gov/Conservation/Marine/Life-History-Fish",
         "https://wildlife.ca.gov/Fishing/Ocean",
         "https://filelib.wildlife.ca.gov/FileLib/CRFS/CRFS%20Training%20Materials/Sites/Pier_Info/san%20simeon.pdf",
-        "https://filelib.wildlife.ca.gov/FileLib/CRFS/CRFS%20Training%20Materials/Fish%20ID/Marine%20Resources%20Info%20for%20Addenda.pdf"
+        "https://filelib.wildlife.ca.gov/FileLib/CRFS/CRFS%20Training%20Materials/Fish%20ID/Marine%20Resources%20Info%20for%20Addenda.pdf",
+        "https://wildlife.ca.gov/Licensing/Fishing"
       ]
     },
     {
@@ -13656,7 +13743,7 @@
       "tripProfile": "na-us-nm-001",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/new-mexico/san-juan-river-navajo-dam-river-trout-and-grayling/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Flow releases, runoff, temperature and local presentation windows.",
+      "seasonNote": "Cold bottom releases from Navajo Dam keep the San Juan River fishable year-round; verify current NMDGF weekly fishing reports and dam discharge levels before planning wading or float trips.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -13750,7 +13837,9 @@
         "https://wildlife.dgf.nm.gov/fishing/fish-vendors/",
         "https://wildlife.dgf.nm.gov/new-mexico-department-of-game-and-fish-continues-stocking-waters-with-catchable-fish/",
         "https://wildlife.dgf.nm.gov/legacy/publications/press_releases/documents/2011/122711sanjuanwork.html",
-        "https://wildlife.dgf.nm.gov/fisheries-biologist-receives-lifetime-achievement-award/"
+        "https://wildlife.dgf.nm.gov/fisheries-biologist-receives-lifetime-achievement-award/",
+        "https://wildlife.dgf.nm.gov/fishing/",
+        "https://wildlife.dgf.nm.gov/fishing/weekly-report/"
       ]
     },
     {
@@ -14905,7 +14994,7 @@
       "tripProfile": "na-us-mt-001",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/montana/madison-river-river-trout-and-grayling/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Flow releases, runoff, temperature and local presentation windows.",
+      "seasonNote": "The upper and lower Madison River fish across spring, summer, and autumn (with winter tailwater stretches open where regulations allow); check Montana FWP for June 15–September 30 watercraft rules and mid-summer thermal hoot-owl closures.",
       "seasonWindows": [],
       "tripTypeIds": [
         "madison-salmonfly-hatch"
@@ -15003,7 +15092,9 @@
         "https://fwp.mt.gov/conservation/fisheries-management/trout-mgmt-sw-mt",
         "https://fwp.mt.gov/news/allnews?r628_r1_r2%3Apage=5&r628_r1_r2%3ApageSize=10&r811_r1_r2%3Apage=29&r811_r1_r2%3ApageSize=10&r822_r1_r2%3Apage=83&r822_r1_r2%3ApageSize=10&r834_r1_r2%3Apage=15&r834_r1_r2%3ApageSize=10",
         "https://fwp.mt.gov/stateparks/news/?r284_r2%3Apage=9&r284_r2%3ApageSize=8&r285_r2%3Apage=43&r285_r2%3ApageSize=8&r286_r2%3Apage=12&r286_r2%3ApageSize=8&r291_r2%3Apage=3&r291_r2%3ApageSize=8&r296_r2%3Apage=25&r296_r2%3ApageSize=8&r297_r2%3Apage=149&r297_r2%3ApageSize=8",
-        "https://fwp.mt.gov/stateparks/news?r264_r2%3Apage=3&r264_r2%3ApageSize=8&r284_r2%3Apage=4&r284_r2%3ApageSize=8&r285_r2%3Apage=11&r285_r2%3ApageSize=8&r288_r2%3Apage=6&r288_r2%3ApageSize=8&r291_r2%3Apage=19&r291_r2%3ApageSize=8&r292_r2%3Apage=5&r292_r2%3ApageSize=8&r296_r2%3Apage=25&r296_r2%3ApageSize=8&r297_r2%3Apage=14&r297_r2%3ApageSize=8"
+        "https://fwp.mt.gov/stateparks/news?r264_r2%3Apage=3&r264_r2%3ApageSize=8&r284_r2%3Apage=4&r284_r2%3ApageSize=8&r285_r2%3Apage=11&r285_r2%3ApageSize=8&r288_r2%3Apage=6&r288_r2%3ApageSize=8&r291_r2%3Apage=19&r291_r2%3ApageSize=8&r292_r2%3Apage=5&r292_r2%3ApageSize=8&r296_r2%3Apage=25&r296_r2%3ApageSize=8&r297_r2%3Apage=14&r297_r2%3ApageSize=8",
+        "https://fwp.mt.gov/fish/regulations",
+        "https://fwp.mt.gov/fish"
       ]
     },
     {
@@ -20795,7 +20886,7 @@
       "tripProfile": "na-us-mn-003",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/minnesota/mille-lacs-lake-lake-and-reservoir-bass/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Water level, vegetation, temperature and seasonal habitat.",
+      "seasonNote": "Open-water fishing runs from the May walleye/pike opener through autumn (smallmouth harvest window May 23–Sept 13, 2026), and ice fishing runs December 1 through February 28 for walleye (through March 31 for pike and May 14 for winter perch rules).",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -22900,7 +22991,7 @@
       "tripProfile": "na-us-mi-003",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/michigan/pere-marquette-river-steelhead-and-anadromous-trout/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Species/run stage, flow and reach access; no universal steelhead calendar.",
+      "seasonNote": "The M-37 to Gleason's Landing Flies-Only water is open year-round for catch-and-release; seasonal terminal-tackle restrictions apply river-wide August 1–November 15, and migratory salmon/steelhead seasons peak in fall and spring downstream.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -22994,7 +23085,8 @@
         "https://www.michigan.gov/dnr/managing-resources/public-land/permission/commercial",
         "https://www.michigan.gov/dnr/managing-resources/fisheries/units",
         "https://www.michigan.gov/dnr/managing-resources/fisheries/status-of-the-fishery-resource-reports",
-        "https://www.michigan.gov/invasives/news/2026/11/02/invasive-new-zealand-mudsnails-detected-in-southern-michigan"
+        "https://www.michigan.gov/invasives/news/2026/11/02/invasive-new-zealand-mudsnails-detected-in-southern-michigan",
+        "https://www.michigan.gov/dnr/things-to-do/fishing"
       ]
     },
     {
@@ -29754,7 +29846,7 @@
       "tripProfile": "na-us-ny-001",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/new-york/salmon-river-pulaski-steelhead-and-anadromous-trout/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Species/run stage, flow and reach access; no universal steelhead calendar.",
+      "seasonNote": "Chinook and coho salmon run primarily from late August into October, followed by brown trout and fall-through-spring steelhead (October through April); Lower Fly Zone runs Sept 15–May 15 and Upper Fly Zone runs Apr 1–Nov 30.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -37492,7 +37584,11 @@
       "id": "na-us-fl-003",
       "name": "Florida Keys",
       "region": "United States",
-      "species": [],
+      "species": [
+        "Tarpon",
+        "Bonefish",
+        "Permit"
+      ],
       "styles": [
         "skiff"
       ],
@@ -37501,7 +37597,7 @@
       "tripProfile": "na-us-fl-003",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/florida/florida-keys-tarpon-focused-trip-saltwater-flats/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Tides, wind, visibility, species opportunity and access mode.",
+      "seasonNote": "Resident tarpon occupy Keys channels and backcountry year-round, while the main ocean-side and bridge migration peaks from spring through early summer (roughly April through July); bonefish and permit are targeted year-round on favourable flats tides.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -37509,9 +37605,9 @@
         "fly-fishing"
       ],
       "operator": {
-        "name": "Open research and trip questions",
-        "type": "Research pending",
-        "url": "/production/north-america/",
+        "name": "Fishery source for Florida Keys / tarpon-focused trip",
+        "type": "Research source",
+        "url": "https://myfwc.com/fishing/saltwater/recreational/tarpon/",
         "note": "A research resource, not a booked trip or Atlas operator partnership. Confirm all inclusions and availability independently."
       },
       "coordinates": [
@@ -37520,11 +37616,40 @@
       ],
       "locationPrecision": "region",
       "locationSource": "https://www.openstreetmap.org/relation/17989249",
-      "speciesIds": [],
-      "speciesEvidence": [],
+      "speciesIds": [
+        "tarpon",
+        "bonefish",
+        "permit"
+      ],
+      "speciesEvidence": [
+        {
+          "speciesId": "tarpon",
+          "commonName": "Tarpon",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://myfwc.com/fishing/saltwater/recreational/tarpon/"
+          ]
+        },
+        {
+          "speciesId": "bonefish",
+          "commonName": "Bonefish",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://myfwc.com/fishing/saltwater/recreational/bonefish/"
+          ]
+        },
+        {
+          "speciesId": "permit",
+          "commonName": "Permit",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://myfwc.com/fishing/saltwater/recreational/permit/"
+          ]
+        }
+      ],
       "speciesReview": {
-        "status": "unverified",
-        "reviewed": "2026-11-10",
+        "status": "reviewed-source",
+        "reviewed": "2026-12-09",
         "seasonStatus": "unverified",
         "methodStatus": "unverified"
       },
@@ -37549,7 +37674,9 @@
         "https://myfwc.com/fishing/saltwater/recreational/bonefish/",
         "https://myfwc.com/conservation/value/fwcg/wildlife/florida-keys/",
         "https://myfwc.com/fishing/saltwater/recreational/marine-life/",
-        "https://archive.myfwc.com/archive/Saltwater%20Fishing/Outreach%20%26%20Education/fishingflorida1.pdf"
+        "https://archive.myfwc.com/archive/Saltwater%20Fishing/Outreach%20%26%20Education/fishingflorida1.pdf",
+        "https://myfwc.com/fishing/saltwater/recreational/tarpon/",
+        "https://myfwc.com/fishing/saltwater/recreational/permit/"
       ]
     },
     {
@@ -40260,7 +40387,11 @@
       "id": "na-us-la-001",
       "name": "Venice Marshes",
       "region": "United States",
-      "species": [],
+      "species": [
+        "Red drum",
+        "Spotted seatrout",
+        "Black drum"
+      ],
       "styles": [
         "skiff"
       ],
@@ -40269,7 +40400,7 @@
       "tripProfile": "na-us-la-001",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/louisiana/venice-marshes-inshore-estuary-fishing/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Tide, salinity, wind, temperature and target movement.",
+      "seasonNote": "Venice marsh redfish and black drum fish year-round; fall and winter cool-downs push red drum into clear interior ponds, while spring and summer bring peak spotted seatrout action along outer bays and barrier beaches.",
       "seasonWindows": [],
       "tripTypeIds": [
         "louisiana-bull-reds"
@@ -40280,9 +40411,9 @@
         "sight-fishing"
       ],
       "operator": {
-        "name": "Open research and trip questions",
-        "type": "Research pending",
-        "url": "/production/north-america/",
+        "name": "Fishery source for Venice marshes",
+        "type": "Research source",
+        "url": "https://www.wlf.louisiana.gov/page/recreational-saltwater-finfish",
         "note": "A research resource, not a booked trip or Atlas operator partnership. Confirm all inclusions and availability independently."
       },
       "coordinates": [
@@ -40291,11 +40422,40 @@
       ],
       "locationPrecision": "place-area",
       "locationSource": "https://www.openstreetmap.org/node/153691391",
-      "speciesIds": [],
-      "speciesEvidence": [],
+      "speciesIds": [
+        "red-drum",
+        "spotted-seatrout",
+        "black-drum"
+      ],
+      "speciesEvidence": [
+        {
+          "speciesId": "red-drum",
+          "commonName": "Red drum",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://www.wlf.louisiana.gov/page/recreational-saltwater-finfish"
+          ]
+        },
+        {
+          "speciesId": "spotted-seatrout",
+          "commonName": "Spotted seatrout",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://www.wlf.louisiana.gov/page/recreational-saltwater-finfish"
+          ]
+        },
+        {
+          "speciesId": "black-drum",
+          "commonName": "Black drum",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://www.wlf.louisiana.gov/page/recreational-saltwater-finfish"
+          ]
+        }
+      ],
       "speciesReview": {
-        "status": "unverified",
-        "reviewed": "2026-11-10",
+        "status": "reviewed-source",
+        "reviewed": "2026-12-09",
         "seasonStatus": "unverified",
         "methodStatus": "unverified"
       },
@@ -40313,7 +40473,9 @@
         "https://www.wlf.louisiana.gov/news/lwfc-adopts-notice-of-intent-to-modify-spotted-seatrout-size-and-bag-limits",
         "https://www.wlf.louisiana.gov/directory/district-10-toledo-bend-office",
         "https://www.wlf.louisiana.gov/page/contact-a-recruiter",
-        "https://lwscpadmin.wlf.louisiana.gov/429699800007.html"
+        "https://lwscpadmin.wlf.louisiana.gov/429699800007.html",
+        "https://www.wlf.louisiana.gov/page/recreational-saltwater-finfish",
+        "https://www.wlf.louisiana.gov/page/recreational-fishing-licenses-and-permits"
       ]
     },
     {
@@ -41604,7 +41766,7 @@
       "tripProfile": "na-us-tx-003",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/texas/galveston-bay-inshore-estuary-fishing/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Tide, salinity, wind, temperature and target movement.",
+      "seasonNote": "Galveston Bay fishes year-round for spotted seatrout, red drum, black drum, and sheepshead; southern flounder harvest is open December 15 through October 31 and closed November 1 through December 14 under TPWD regulations.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -41746,7 +41908,8 @@
         "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/fish-consumption-bans-and-advisories",
         "https://tpwd.texas.gov/fishboat/fish/action/reptform2.php?lake=allSalt",
         "https://tpwd.texas.gov/publications/pwdpubs/media/mds_coastal/Series%201_MDS59.pdf",
-        "https://tpwd.texas.gov/publications/pwdpubs/media/mds_coastal/Series%202_MDS8.pdf"
+        "https://tpwd.texas.gov/publications/pwdpubs/media/mds_coastal/Series%202_MDS8.pdf",
+        "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/"
       ]
     },
     {
@@ -138386,7 +138549,8 @@
         "contentTier": "preparation-brief",
         "fish": [
           "Coho salmon",
-          "Halibut"
+          "Chinook salmon",
+          "Pacific halibut"
         ],
         "candidateTargets": "Salmon candidates",
         "tripTypeIds": [],
@@ -138694,7 +138858,8 @@
         "canonicalPath": "/north-america/united-states/oregon/rogue-river-steelhead-and-anadromous-trout/",
         "contentTier": "trip-brief",
         "fish": [
-          "Salmon",
+          "Chinook salmon",
+          "Coho salmon",
           "Rainbow trout"
         ],
         "candidateTargets": "Salmon / steelhead candidates",
@@ -138895,7 +139060,9 @@
         "canonicalPath": "/north-america/united-states/california/lower-sacramento-river-river-trout-and-grayling/",
         "contentTier": "trip-brief",
         "fish": [
-          "Rainbow trout"
+          "Rainbow trout",
+          "Chinook salmon",
+          "Striped bass"
         ],
         "candidateTargets": "Rainbow trout",
         "tripTypeIds": [],
@@ -138915,7 +139082,12 @@
         "subregion": "Pacific & Desert Southwest",
         "canonicalPath": "/north-america/united-states/california/san-diego-offshore-offshore-pelagic-fishing/",
         "contentTier": "preparation-brief",
-        "fish": [],
+        "fish": [
+          "Pacific bluefin tuna",
+          "Yellowtail amberjack",
+          "Mahi-mahi",
+          "Yellowfin tuna"
+        ],
         "candidateTargets": "Tuna / yellowtail candidates",
         "tripTypeIds": [
           "san-diego-night-jig-bluefin"
@@ -144704,7 +144876,11 @@
         "subregion": "Southeast",
         "canonicalPath": "/north-america/united-states/florida/florida-keys-tarpon-focused-trip-saltwater-flats/",
         "contentTier": "preparation-brief",
-        "fish": [],
+        "fish": [
+          "Tarpon",
+          "Bonefish",
+          "Permit"
+        ],
         "candidateTargets": "Tarpon",
         "tripTypeIds": [],
         "tripTypeNames": [],
@@ -145340,7 +145516,11 @@
         "subregion": "South Central & Gulf",
         "canonicalPath": "/north-america/united-states/louisiana/venice-marshes-inshore-estuary-fishing/",
         "contentTier": "preparation-brief",
-        "fish": [],
+        "fish": [
+          "Red drum",
+          "Spotted seatrout",
+          "Black drum"
+        ],
         "candidateTargets": "Red drum",
         "tripTypeIds": [
           "louisiana-bull-reds"

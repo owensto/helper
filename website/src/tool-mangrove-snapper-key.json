@@ -1,0 +1,61 @@
+{
+  "page": "/species/mangrove-red-snapper/",
+  "afterHeading": "Is a mangrove snapper the same fish as a mangrove red snapper",
+  "title": "US mangrove snapper (gray snapper) or Indo-Pacific mangrove jack? Field ID key",
+  "intro": "Choose the ocean region, body colour and size you see. Every trait comes from Florida FWC, FishBase, Fishes of Australia and Queensland Government.",
+  "names": {
+    "gray": "gray snapper / US mangrove snapper (Lutjanus griseus)",
+    "jack": "mangrove red snapper / Australian mangrove jack (Lutjanus argentimaculatus)"
+  },
+  "note": "This key resolves the two common names and is not a legal identification. US anglers in Florida follow FWC gray snapper limits (10 in TL state / 12 in federal); Australian anglers in Queensland follow tidal mangrove jack limits (35 cm min, possession limit 5).",
+  "traits": [
+    {
+      "id": "ocean",
+      "question": "Where was the fish caught?",
+      "options": [
+        {
+          "label": "Western Atlantic, Gulf of Mexico, Florida, Bahamas or Caribbean Sea",
+          "points": { "gray": 5, "jack": 0 }
+        },
+        {
+          "label": "Indo-West Pacific (Australia, Southeast Asia, East Africa or Pacific islands)",
+          "points": { "gray": 0, "jack": 5 }
+        }
+      ],
+      "sourceLabel": "FishBase: Lutjanus argentimaculatus",
+      "sourceUrl": "https://www.fishbase.se/summary/1407"
+    },
+    {
+      "id": "colour",
+      "question": "What colour is the body and head?",
+      "options": [
+        {
+          "label": "Dark brown to grey-olive with reddish-orange spots in rows along the sides; juveniles show a dark stripe from snout through the eye",
+          "points": { "gray": 3, "jack": 0 }
+        },
+        {
+          "label": "Greenish-brown to copper or deep reddish-brown body with a silvery-white belly",
+          "points": { "gray": 0, "jack": 3 }
+        }
+      ],
+      "sourceLabel": "Florida FWC: gray snapper profile",
+      "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/snapper/gray-snapper/"
+    },
+    {
+      "id": "size_range",
+      "question": "How large is the adult fish?",
+      "options": [
+        {
+          "label": "Commonly 10 to 24 inches (to 10 lb in Florida; max 89 cm TL on FishBase)",
+          "points": { "gray": 2, "jack": 0 }
+        },
+        {
+          "label": "Often reaches 60 to 80 cm and up to 150 cm TL on offshore reefs",
+          "points": { "gray": 0, "jack": 3 }
+        }
+      ],
+      "sourceLabel": "Fishes of Australia: mangrove jack",
+      "sourceUrl": "https://fishesofaustralia.net.au/home/species/548"
+    }
+  ]
+}

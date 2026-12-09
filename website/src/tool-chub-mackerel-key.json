@@ -1,0 +1,77 @@
+{
+  "page": "/species/pacific-chub-mackerel/",
+  "afterHeading": "How do you tell a chub mackerel from an Atlantic mackerel",
+  "title": "Chub mackerel (Pacific mackerel) or Atlantic mackerel? Field ID key",
+  "intro": "Choose where the fish was caught and what you see on the back, lower flanks and dorsal fins. Every trait comes from NOAA Fisheries and FishBase.",
+  "names": {
+    "chub": "chub mackerel / Pacific mackerel (Scomber japonicus)",
+    "atlantic": "Atlantic mackerel (Scomber scombrus)"
+  },
+  "note": "This key matches published species traits and is not a legal identification. Confirm local coastal bag limits with CDFW, WDFW, ODFW or NOAA Fisheries before keeping mackerel.",
+  "traits": [
+    {
+      "id": "ocean",
+      "question": "Which ocean basin was the fish caught in?",
+      "options": [
+        {
+          "label": "Pacific Ocean (Alaska to Chile or Indo-Pacific) or Southeast Atlantic",
+          "points": { "chub": 4, "atlantic": 0 }
+        },
+        {
+          "label": "North Atlantic Ocean or Mediterranean Sea",
+          "points": { "chub": 0, "atlantic": 4 }
+        }
+      ],
+      "sourceLabel": "NOAA Fisheries: Pacific mackerel",
+      "sourceUrl": "https://www.fisheries.noaa.gov/species/pacific-mackerel"
+    },
+    {
+      "id": "back_marks",
+      "question": "What do the dark markings on the upper back look like?",
+      "options": [
+        {
+          "label": "About 30 narrow dark wavy lines that zigzag and undulate across a dark blue back",
+          "points": { "chub": 3, "atlantic": 0 }
+        },
+        {
+          "label": "20 to 30 oblique to near-vertical dark bars with little undulation and a narrow dark streak below them",
+          "points": { "chub": 0, "atlantic": 3 }
+        }
+      ],
+      "sourceLabel": "FishBase: Scomber japonicus",
+      "sourceUrl": "https://www.fishbase.se/summary/117"
+    },
+    {
+      "id": "lower_flank",
+      "question": "Check the lower sides below the midline and belly.",
+      "options": [
+        {
+          "label": "Silvery-white lower sides often showing faint dusky spots or mottling",
+          "points": { "chub": 2, "atlantic": 0 }
+        },
+        {
+          "label": "Clean unmarked silvery-white belly below the dark side streak",
+          "points": { "chub": 0, "atlantic": 2 }
+        }
+      ],
+      "sourceLabel": "NOAA Fisheries: Atlantic mackerel",
+      "sourceUrl": "https://www.fisheries.noaa.gov/species/atlantic-mackerel"
+    },
+    {
+      "id": "swim_bladder",
+      "question": "If cleaning the fish, is a swim bladder present inside the body cavity?",
+      "options": [
+        {
+          "label": "Yes — a swim bladder is present",
+          "points": { "chub": 4, "atlantic": 0 }
+        },
+        {
+          "label": "No — no swim bladder is present",
+          "points": { "chub": 0, "atlantic": 4 }
+        }
+      ],
+      "sourceLabel": "FishBase: Scomber scombrus",
+      "sourceUrl": "https://www.fishbase.se/summary/118"
+    }
+  ]
+}

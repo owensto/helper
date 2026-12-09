@@ -1,0 +1,83 @@
+{
+  "page": "/species/skipjack-tuna/",
+  "afterHeading": "How do you tell a skipjack from a little tunny",
+  "title": "Skipjack tuna, little tunny, Atlantic bonito or blackfin tuna? Field ID key",
+  "intro": "Choose the stripes, spots and finlet colours you see on the fish. Every trait comes from NOAA Fisheries, Florida FWC, Florida Museum and FishBase.",
+  "names": {
+    "skipjack": "skipjack tuna (Katsuwonus pelamis)",
+    "tunny": "little tunny / false albacore (Euthynnus alletteratus)",
+    "bonito": "Atlantic bonito (Sarda sarda)",
+    "blackfin": "blackfin tuna (Thunnus atlanticus)"
+  },
+  "note": "This key matches published field traits and is not a legal identification. In US Atlantic and Gulf waters (including Florida state waters), vessels targeting skipjack tuna need a federal NOAA HMS Angling Permit, whereas little tunny, Atlantic bonito and blackfin tuna do not.",
+  "traits": [
+    {
+      "id": "belly_stripes",
+      "question": "Are there dark horizontal stripes running along the silvery lower sides and belly?",
+      "options": [
+        {
+          "label": "Yes — 4 to 6 clear dark horizontal stripes along the lower flanks and belly",
+          "points": { "skipjack": 5, "tunny": 0, "bonito": 0, "blackfin": 0 }
+        },
+        {
+          "label": "No — the belly has no dark lengthwise stripes",
+          "points": { "skipjack": 0, "tunny": 1, "bonito": 1, "blackfin": 1 }
+        }
+      ],
+      "sourceLabel": "NOAA Fisheries: Atlantic skipjack tuna",
+      "sourceUrl": "https://www.fisheries.noaa.gov/species/atlantic-skipjack-tuna"
+    },
+    {
+      "id": "back_pattern",
+      "question": "What pattern appears on the upper back above the lateral line?",
+      "options": [
+        {
+          "label": "Plain dark blue-purple back with no dark stripes or wavy worm lines",
+          "points": { "skipjack": 2, "tunny": 0, "bonito": 0, "blackfin": 2 }
+        },
+        {
+          "label": "Broken, dark wavy worm-like lines confined above the lateral line",
+          "points": { "skipjack": 0, "tunny": 4, "bonito": 0, "blackfin": 0 }
+        },
+        {
+          "label": "Mostly straight dark oblique (slanted) stripes along the upper back",
+          "points": { "skipjack": 0, "tunny": 0, "bonito": 4, "blackfin": 0 }
+        }
+      ],
+      "sourceLabel": "Florida FWC: skipjack tuna profile",
+      "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/tuna/skipjack-tuna/"
+    },
+    {
+      "id": "chest_spots",
+      "question": "Are there dark fingerprint-like spots below the pectoral fin (between pectoral and pelvic fins)?",
+      "options": [
+        {
+          "label": "Yes — several dark rounded spots below the pectoral fin",
+          "points": { "skipjack": 0, "tunny": 4, "bonito": 0, "blackfin": 0 }
+        },
+        {
+          "label": "No dark spots below the pectoral fin",
+          "points": { "skipjack": 1, "tunny": 0, "bonito": 1, "blackfin": 1 }
+        }
+      ],
+      "sourceLabel": "Florida FWC: little tunny profile",
+      "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/tuna/little-tunny/"
+    },
+    {
+      "id": "sides_finlets",
+      "question": "Check the mid-flank band and the small finlets ahead of the tail.",
+      "options": [
+        {
+          "label": "Bronze lateral sheen along the sides with dark dusky finlets edged in white (Western Atlantic only)",
+          "points": { "skipjack": 0, "tunny": 0, "bonito": 0, "blackfin": 4 }
+        },
+        {
+          "label": "Silvery sides with dark/grey finlets and no bronze side stripe",
+          "points": { "skipjack": 1, "tunny": 1, "bonito": 1, "blackfin": 0 }
+        }
+      ],
+      "sourceLabel": "Florida FWC: blackfin tuna profile",
+      "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/tuna/blackfin-tuna/"
+    }
+  ]
+}

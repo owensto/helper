@@ -2510,37 +2510,31 @@
       "country": "United States",
       "state": "Washington",
       "region": "North America",
-      "status": "source-linked",
+      "status": "reviewed-source",
       "targets": [
         {
           "speciesId": "coho-salmon",
           "commonName": "Coho salmon",
+          "status": "reviewed-source",
           "sourceUrls": [
             "https://wdfw.wa.gov/places-to-go/life-outdoors/north-puget-sound"
-          ],
-          "scopeNotes": [
-            "The source documents coho salmon in the Puget Sound fishery. Check the source for the exact reach or departure area."
-          ],
-          "status": "reviewed-source",
-          "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          ]
         },
         {
-          "speciesId": "halibut",
-          "commonName": "Halibut",
+          "speciesId": "chinook-salmon",
+          "commonName": "Chinook salmon",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://wdfw.wa.gov/fishing/locations/marine-areas/south-puget-sound"
+          ]
+        },
+        {
+          "speciesId": "pacific-halibut",
+          "commonName": "Pacific halibut",
+          "status": "reviewed-source",
           "sourceUrls": [
             "https://wdfw.wa.gov/fishing/regulations/halibut"
-          ],
-          "scopeNotes": [
-            "The source documents halibut in the Puget Sound fishery. Check the source for the exact reach or departure area."
-          ],
-          "status": "reviewed-source",
-          "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          ]
         }
       ],
       "seasons": [],
@@ -2572,7 +2566,7 @@
         "https://wdfw.wa.gov/sites/default/files/publications/02193/wdfw02193.pdf"
       ],
       "unverifiedCandidates": null,
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-12-09"
     },
     {
       "id": "na-us-wa-002",
@@ -3576,39 +3570,34 @@
       "country": "United States",
       "state": "Oregon",
       "region": "North America",
-      "status": "source-linked",
+      "status": "reviewed-source",
       "targets": [
         {
-          "speciesId": "salmon",
-          "commonName": "Salmon",
+          "speciesId": "chinook-salmon",
+          "commonName": "Chinook salmon",
+          "status": "reviewed-source",
           "sourceUrls": [
-            "https://wildlife.ca.gov/Fishing/Inland/Trout-Waters"
-          ],
-          "scopeNotes": [
-            "Retained from the source-linked destination record. Exact target and access need confirmation for the chosen trip."
-          ],
-          "status": "existing-source-linked",
-          "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+            "https://myodfw.com/fishing/species/salmon",
+            "https://myodfw.com/huntley-park-fish-counts"
+          ]
+        },
+        {
+          "speciesId": "coho-salmon",
+          "commonName": "Coho salmon",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://myodfw.com/fishing/species/salmon",
+            "https://myodfw.com/recreation-report/fishing-report/southwest-zone"
+          ]
         },
         {
           "speciesId": "rainbow-trout",
           "commonName": "Rainbow trout",
+          "status": "reviewed-source",
           "sourceUrls": [
-            "https://wildlife.ca.gov/Fishing/Inland/Trout-Waters",
+            "https://myodfw.com/fishing/species/steelhead",
             "https://myodfw.com/huntley-park-fish-counts"
-          ],
-          "scopeNotes": [
-            "Retained from the source-linked destination record. Exact target and access need confirmation for the chosen trip.",
-            "The source documents steelhead in the Rogue River fishery. Check the source for the exact reach or departure area."
-          ],
-          "status": "existing-source-linked",
-          "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          ]
         }
       ],
       "seasons": [],
@@ -3636,10 +3625,13 @@
         "https://myodfw.com/articles/summer-fishing-outlook-dry-year",
         "https://myodfw.com/search?page=2",
         "https://myodfw.com/search?activity=All&page=0&phrase=lake+fishing+zone+report&type=All",
-        "https://wildlife.ca.gov/Fishing/Inland/Trout-Waters"
+        "https://wildlife.ca.gov/Fishing/Inland/Trout-Waters",
+        "https://myodfw.com/recreation-report/fishing-report/southwest-zone",
+        "https://myodfw.com/fishing/species/steelhead",
+        "https://myodfw.com/fishing/species/salmon"
       ],
       "unverifiedCandidates": null,
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-12-09"
     },
     {
       "id": "na-us-or-003",
@@ -4217,22 +4209,31 @@
       "country": "United States",
       "state": "California",
       "region": "North America",
-      "status": "source-linked",
+      "status": "reviewed-source",
       "targets": [
         {
           "speciesId": "rainbow-trout",
           "commonName": "Rainbow trout",
+          "status": "reviewed-source",
           "sourceUrls": [
             "https://wildlife.ca.gov/Fishing/Inland/Trout-Waters"
-          ],
-          "scopeNotes": [
-            "Retained from the source-linked destination record. Exact target and access need confirmation for the chosen trip."
-          ],
-          "status": "existing-source-linked",
-          "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          ]
+        },
+        {
+          "speciesId": "chinook-salmon",
+          "commonName": "Chinook salmon",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://wildlife.ca.gov/Regulations"
+          ]
+        },
+        {
+          "speciesId": "striped-bass",
+          "commonName": "Striped bass",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://wildlife.ca.gov/Regulations"
+          ]
         }
       ],
       "seasons": [],
@@ -4260,10 +4261,12 @@
         "https://wildlife.ca.gov/OSPR/Contingency/Vessel-Contingency-Plan-Program",
         "https://wildlife.ca.gov/News/Archive/ArticlePage/1/tag/sport%20fishing",
         "https://wildlife.ca.gov/Science-Institute/News/Month/1/Year/2024",
-        "https://wildlife.ca.gov/Fishing/Inland/Trout-Waters"
+        "https://wildlife.ca.gov/Fishing/Inland/Trout-Waters",
+        "https://wildlife.ca.gov/Regulations",
+        "https://wildlife.ca.gov/Licensing/Fishing"
       ],
       "unverifiedCandidates": null,
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-12-09"
     },
     {
       "id": "na-us-ca-002",
@@ -4271,8 +4274,41 @@
       "country": "United States",
       "state": "California",
       "region": "North America",
-      "status": "unverified",
-      "targets": [],
+      "status": "reviewed-source",
+      "targets": [
+        {
+          "speciesId": "pacific-bluefin-tuna",
+          "commonName": "Pacific bluefin tuna",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://wildlife.ca.gov/Fishing/Ocean"
+          ]
+        },
+        {
+          "speciesId": "yellowtail-amberjack",
+          "commonName": "Yellowtail amberjack",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Fishing-Map/Southern"
+          ]
+        },
+        {
+          "speciesId": "mahi-mahi",
+          "commonName": "Mahi-mahi",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://wildlife.ca.gov/Fishing/Ocean"
+          ]
+        },
+        {
+          "speciesId": "yellowfin-tuna",
+          "commonName": "Yellowfin tuna",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://wildlife.ca.gov/Fishing/Ocean"
+          ]
+        }
+      ],
       "seasons": [],
       "seasonStatus": "unverified",
       "methods": [],
@@ -4306,10 +4342,11 @@
         "https://wildlife.ca.gov/Conservation/Marine/Life-History-Fish",
         "https://wildlife.ca.gov/Fishing/Ocean",
         "https://filelib.wildlife.ca.gov/FileLib/CRFS/CRFS%20Training%20Materials/Sites/Pier_Info/san%20simeon.pdf",
-        "https://filelib.wildlife.ca.gov/FileLib/CRFS/CRFS%20Training%20Materials/Fish%20ID/Marine%20Resources%20Info%20for%20Addenda.pdf"
+        "https://filelib.wildlife.ca.gov/FileLib/CRFS/CRFS%20Training%20Materials/Fish%20ID/Marine%20Resources%20Info%20for%20Addenda.pdf",
+        "https://wildlife.ca.gov/Licensing/Fishing"
       ],
       "unverifiedCandidates": "Tuna / yellowtail candidates",
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-12-09"
     },
     {
       "id": "g-united-states-mccloud-river",
@@ -5842,7 +5879,9 @@
         "https://wildlife.dgf.nm.gov/fishing/fish-vendors/",
         "https://wildlife.dgf.nm.gov/new-mexico-department-of-game-and-fish-continues-stocking-waters-with-catchable-fish/",
         "https://wildlife.dgf.nm.gov/legacy/publications/press_releases/documents/2011/122711sanjuanwork.html",
-        "https://wildlife.dgf.nm.gov/fisheries-biologist-receives-lifetime-achievement-award/"
+        "https://wildlife.dgf.nm.gov/fisheries-biologist-receives-lifetime-achievement-award/",
+        "https://wildlife.dgf.nm.gov/fishing/",
+        "https://wildlife.dgf.nm.gov/fishing/weekly-report/"
       ],
       "unverifiedCandidates": null,
       "reviewed": "2026-11-10"
@@ -6706,7 +6745,9 @@
         "https://fwp.mt.gov/conservation/fisheries-management/trout-mgmt-sw-mt",
         "https://fwp.mt.gov/news/allnews?r628_r1_r2%3Apage=5&r628_r1_r2%3ApageSize=10&r811_r1_r2%3Apage=29&r811_r1_r2%3ApageSize=10&r822_r1_r2%3Apage=83&r822_r1_r2%3ApageSize=10&r834_r1_r2%3Apage=15&r834_r1_r2%3ApageSize=10",
         "https://fwp.mt.gov/stateparks/news/?r284_r2%3Apage=9&r284_r2%3ApageSize=8&r285_r2%3Apage=43&r285_r2%3ApageSize=8&r286_r2%3Apage=12&r286_r2%3ApageSize=8&r291_r2%3Apage=3&r291_r2%3ApageSize=8&r296_r2%3Apage=25&r296_r2%3ApageSize=8&r297_r2%3Apage=149&r297_r2%3ApageSize=8",
-        "https://fwp.mt.gov/stateparks/news?r264_r2%3Apage=3&r264_r2%3ApageSize=8&r284_r2%3Apage=4&r284_r2%3ApageSize=8&r285_r2%3Apage=11&r285_r2%3ApageSize=8&r288_r2%3Apage=6&r288_r2%3ApageSize=8&r291_r2%3Apage=19&r291_r2%3ApageSize=8&r292_r2%3Apage=5&r292_r2%3ApageSize=8&r296_r2%3Apage=25&r296_r2%3ApageSize=8&r297_r2%3Apage=14&r297_r2%3ApageSize=8"
+        "https://fwp.mt.gov/stateparks/news?r264_r2%3Apage=3&r264_r2%3ApageSize=8&r284_r2%3Apage=4&r284_r2%3ApageSize=8&r285_r2%3Apage=11&r285_r2%3ApageSize=8&r288_r2%3Apage=6&r288_r2%3ApageSize=8&r291_r2%3Apage=19&r291_r2%3ApageSize=8&r292_r2%3Apage=5&r292_r2%3ApageSize=8&r296_r2%3Apage=25&r296_r2%3ApageSize=8&r297_r2%3Apage=14&r297_r2%3ApageSize=8",
+        "https://fwp.mt.gov/fish/regulations",
+        "https://fwp.mt.gov/fish"
       ],
       "unverifiedCandidates": null,
       "reviewed": "2026-11-10"
@@ -12406,7 +12447,8 @@
         "https://www.michigan.gov/dnr/managing-resources/public-land/permission/commercial",
         "https://www.michigan.gov/dnr/managing-resources/fisheries/units",
         "https://www.michigan.gov/dnr/managing-resources/fisheries/status-of-the-fishery-resource-reports",
-        "https://www.michigan.gov/invasives/news/2026/11/02/invasive-new-zealand-mudsnails-detected-in-southern-michigan"
+        "https://www.michigan.gov/invasives/news/2026/11/02/invasive-new-zealand-mudsnails-detected-in-southern-michigan",
+        "https://www.michigan.gov/dnr/things-to-do/fishing"
       ],
       "unverifiedCandidates": null,
       "reviewed": "2026-11-10"
@@ -22725,8 +22767,33 @@
       "country": "United States",
       "state": "Florida",
       "region": "North America",
-      "status": "unverified",
-      "targets": [],
+      "status": "reviewed-source",
+      "targets": [
+        {
+          "speciesId": "tarpon",
+          "commonName": "Tarpon",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://myfwc.com/fishing/saltwater/recreational/tarpon/"
+          ]
+        },
+        {
+          "speciesId": "bonefish",
+          "commonName": "Bonefish",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://myfwc.com/fishing/saltwater/recreational/bonefish/"
+          ]
+        },
+        {
+          "speciesId": "permit",
+          "commonName": "Permit",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://myfwc.com/fishing/saltwater/recreational/permit/"
+          ]
+        }
+      ],
       "seasons": [],
       "seasonStatus": "unverified",
       "methods": [],
@@ -22753,10 +22820,12 @@
         "https://myfwc.com/fishing/saltwater/recreational/bonefish/",
         "https://myfwc.com/conservation/value/fwcg/wildlife/florida-keys/",
         "https://myfwc.com/fishing/saltwater/recreational/marine-life/",
-        "https://archive.myfwc.com/archive/Saltwater%20Fishing/Outreach%20%26%20Education/fishingflorida1.pdf"
+        "https://archive.myfwc.com/archive/Saltwater%20Fishing/Outreach%20%26%20Education/fishingflorida1.pdf",
+        "https://myfwc.com/fishing/saltwater/recreational/tarpon/",
+        "https://myfwc.com/fishing/saltwater/recreational/permit/"
       ],
       "unverifiedCandidates": "Tarpon",
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-12-09"
     },
     {
       "id": "na-us-fl-004",
@@ -24682,8 +24751,33 @@
       "country": "United States",
       "state": "Louisiana",
       "region": "North America",
-      "status": "unverified",
-      "targets": [],
+      "status": "reviewed-source",
+      "targets": [
+        {
+          "speciesId": "red-drum",
+          "commonName": "Red drum",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://www.wlf.louisiana.gov/page/recreational-saltwater-finfish"
+          ]
+        },
+        {
+          "speciesId": "spotted-seatrout",
+          "commonName": "Spotted seatrout",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://www.wlf.louisiana.gov/page/recreational-saltwater-finfish"
+          ]
+        },
+        {
+          "speciesId": "black-drum",
+          "commonName": "Black drum",
+          "status": "reviewed-source",
+          "sourceUrls": [
+            "https://www.wlf.louisiana.gov/page/recreational-saltwater-finfish"
+          ]
+        }
+      ],
       "seasons": [],
       "seasonStatus": "unverified",
       "methods": [],
@@ -24703,10 +24797,12 @@
         "https://www.wlf.louisiana.gov/news/lwfc-adopts-notice-of-intent-to-modify-spotted-seatrout-size-and-bag-limits",
         "https://www.wlf.louisiana.gov/directory/district-10-toledo-bend-office",
         "https://www.wlf.louisiana.gov/page/contact-a-recruiter",
-        "https://lwscpadmin.wlf.louisiana.gov/429699800007.html"
+        "https://lwscpadmin.wlf.louisiana.gov/429699800007.html",
+        "https://www.wlf.louisiana.gov/page/recreational-saltwater-finfish",
+        "https://www.wlf.louisiana.gov/page/recreational-fishing-licenses-and-permits"
       ],
       "unverifiedCandidates": "Red drum",
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-12-09"
     },
     {
       "id": "na-us-la-002",
@@ -25617,7 +25713,8 @@
         "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/fish-consumption-bans-and-advisories",
         "https://tpwd.texas.gov/fishboat/fish/action/reptform2.php?lake=allSalt",
         "https://tpwd.texas.gov/publications/pwdpubs/media/mds_coastal/Series%201_MDS59.pdf",
-        "https://tpwd.texas.gov/publications/pwdpubs/media/mds_coastal/Series%202_MDS8.pdf"
+        "https://tpwd.texas.gov/publications/pwdpubs/media/mds_coastal/Series%202_MDS8.pdf",
+        "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/"
       ],
       "unverifiedCandidates": null,
       "reviewed": "2026-11-10"

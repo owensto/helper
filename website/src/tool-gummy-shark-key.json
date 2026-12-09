@@ -1,0 +1,77 @@
+{
+  "page": "/species/gummy-shark/",
+  "afterHeading": "How do you measure a gummy shark",
+  "title": "Gummy shark or school shark? Field ID key",
+  "intro": "Choose what you see on the teeth, flanks, second dorsal fin and tail. Every trait comes from AFMA, Fishes of Australia, Victorian Fisheries Authority and FishBase.",
+  "names": {
+    "gummy": "gummy shark (Mustelus antarcticus)",
+    "school": "school shark (Galeorhinus galeus)"
+  },
+  "note": "This key matches published field traits and is not a legal identification. In Victoria and Tasmania, gummy shark and school shark share a combined bag limit of 2 per person; confirm state partial-length minimums (45 cm from 5th gill slit to tail base in VIC, SA and headed/tailed TAS) before keeping a shark.",
+  "traits": [
+    {
+      "id": "teeth",
+      "question": "What kind of teeth does the shark have?",
+      "options": [
+        {
+          "label": "Flat, blunt, pavement-like crushing plates (no sharp cutting blades)",
+          "points": { "gummy": 5, "school": 0 }
+        },
+        {
+          "label": "Sharp, serrated, blade-like cutting teeth in both jaws",
+          "points": { "gummy": 0, "school": 5 }
+        }
+      ],
+      "sourceLabel": "AFMA: gummy shark",
+      "sourceUrl": "https://www.afma.gov.au/species/gummy-shark"
+    },
+    {
+      "id": "white_spots",
+      "question": "Look along the upper back and flanks. Are there small white spots?",
+      "options": [
+        {
+          "label": "Yes — scattered small white spots along a grey or grey-bronze back",
+          "points": { "gummy": 3, "school": 0 }
+        },
+        {
+          "label": "No — plain uniform grey to bronze-grey flanks without white spots",
+          "points": { "gummy": 0, "school": 3 }
+        }
+      ],
+      "sourceLabel": "FishBase: Mustelus antarcticus",
+      "sourceUrl": "https://www.fishbase.se/summary/5943"
+    },
+    {
+      "id": "second_dorsal",
+      "question": "How large is the second dorsal fin compared with the first dorsal fin?",
+      "options": [
+        {
+          "label": "Large — almost as big as the first dorsal fin",
+          "points": { "gummy": 3, "school": 0 }
+        },
+        {
+          "label": "Much smaller — roughly half the size of the first dorsal fin",
+          "points": { "gummy": 0, "school": 3 }
+        }
+      ],
+      "sourceLabel": "Fishes of Australia: gummy shark",
+      "sourceUrl": "https://fishesofaustralia.net.au/home/species/1966"
+    },
+    {
+      "id": "tail_lobe",
+      "question": "Look at the lower lobe of the tail fin.",
+      "options": [
+        {
+          "label": "Short, rounded lower tail lobe",
+          "points": { "gummy": 2, "school": 0 }
+        },
+        {
+          "label": "Long, sharply angled lower tail lobe giving a double-lobed look",
+          "points": { "gummy": 0, "school": 3 }
+        }
+      ],
+      "sourceLabel": "Fishing Tasmania: gummy shark",
+      "sourceUrl": "https://fishing.tas.gov.au/species/shark-gummy"
+    }
+  ]
+}

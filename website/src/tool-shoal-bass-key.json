@@ -1,0 +1,91 @@
+{
+  "page": "/species/shoal-bass/",
+  "afterHeading": "How do you tell a shoal bass from a spotted",
+  "title": "Shoal bass, spotted bass, smallmouth or largemouth? Field ID key",
+  "intro": "Choose what you see on the upper jaw, tongue, dorsal fin and flanks. Every trait comes from Florida FWC, Georgia DNR, Outdoor Alabama and Missouri Department of Conservation field guides.",
+  "names": {
+    "shoal": "shoal bass (Micropterus cataractae)",
+    "spotted": "spotted bass (Micropterus punctulatus)",
+    "smallmouth": "smallmouth bass (Micropterus dolomieu)",
+    "largemouth": "largemouth bass (Micropterus salmoides)"
+  },
+  "note": "This key matches published field traits and is not a legal identification. In Georgia, Florida and Alabama river systems where shoal bass overlap with spotted or largemouth bass, verify jaw, tongue and current state limits before keeping any fish.",
+  "traits": [
+    {
+      "id": "upper_jaw",
+      "question": "Where does the rear edge of the upper jaw end when the mouth is closed?",
+      "options": [
+        {
+          "label": "Extends well past the rear margin of the eye",
+          "points": { "shoal": 0, "spotted": 0, "smallmouth": 0, "largemouth": 4 }
+        },
+        {
+          "label": "Reaches to about the middle of the eye (does not extend past the eye)",
+          "points": { "shoal": 1, "spotted": 1, "smallmouth": 3, "largemouth": 0 }
+        },
+        {
+          "label": "Does not extend past the rear edge of the eye",
+          "points": { "shoal": 3, "spotted": 3, "smallmouth": 1, "largemouth": 0 }
+        }
+      ],
+      "sourceLabel": "Florida FWC: shoal bass profile",
+      "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/freshwater/shoal-bass/"
+    },
+    {
+      "id": "tongue_patch",
+      "question": "Feel the centre of the tongue. Is there a rough tooth patch?",
+      "options": [
+        {
+          "label": "Smooth tongue — no rough tooth patch",
+          "points": { "shoal": 3, "spotted": 0, "smallmouth": 0, "largemouth": 2 }
+        },
+        {
+          "label": "Yes — clear rough tooth patch on the tongue",
+          "points": { "shoal": 0, "spotted": 3, "smallmouth": 2, "largemouth": 0 }
+        }
+      ],
+      "sourceLabel": "Outdoor Alabama: shoal bass",
+      "sourceUrl": "https://www.outdooralabama.com/black-bass/shoal-bass"
+    },
+    {
+      "id": "dorsal_fin",
+      "question": "How are the spiny (front) and soft (rear) dorsal fins shaped?",
+      "options": [
+        {
+          "label": "Deeply notched — the two dorsal fins look nearly separate",
+          "points": { "shoal": 0, "spotted": 0, "smallmouth": 0, "largemouth": 3 }
+        },
+        {
+          "label": "Shallowly notched — the two dorsal fins are clearly connected",
+          "points": { "shoal": 2, "spotted": 2, "smallmouth": 2, "largemouth": 0 }
+        }
+      ],
+      "sourceLabel": "Georgia DNR: freshwater fish identification",
+      "sourceUrl": "https://www.eregulations.com/georgia/fishing/freshwater-fish-identification"
+    },
+    {
+      "id": "side_pattern",
+      "question": "What pattern appears along the sides and tail base?",
+      "options": [
+        {
+          "label": "Dark vertical blotches or bars on fish of all sizes, plus a dark spot at the tail base (no white tail-fin edge)",
+          "points": { "shoal": 4, "spotted": 0, "smallmouth": 1, "largemouth": 0 }
+        },
+        {
+          "label": "Rows of small dark spots forming horizontal lines below the lateral line",
+          "points": { "shoal": 0, "spotted": 4, "smallmouth": 0, "largemouth": 0 }
+        },
+        {
+          "label": "Vertical brown-bronze bars on the flanks with no dark horizontal band",
+          "points": { "shoal": 0, "spotted": 0, "smallmouth": 4, "largemouth": 0 }
+        },
+        {
+          "label": "Broad dark horizontal lateral band from gill cover to tail",
+          "points": { "shoal": 0, "spotted": 1, "smallmouth": 0, "largemouth": 3 }
+        }
+      ],
+      "sourceLabel": "Missouri Department of Conservation: smallmouth bass",
+      "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/smallmouth-bass"
+    }
+  ]
+}
