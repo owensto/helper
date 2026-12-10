@@ -57,18 +57,18 @@ YIELD_SVG = '''<div class="fw-svg-wrap"><svg viewBox="0 0 680 226" role="img" ar
 <text x="32" y="175" font-family="system-ui,sans-serif" font-size="10.5" fill="#1b2a1f">Use within 2 days or freeze</text>
 <text x="32" y="190" font-family="system-ui,sans-serif" font-size="10" fill="#3d5242">FDA refrigerator rule</text>
 <rect x="238" y="138" width="204" height="62" rx="8" fill="#fdf4e3" stroke="#b5651d" stroke-width="1.8"/>
-<text x="250" y="158" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#8a5300">2-Hour Max Unchilled</text>
-<text x="250" y="175" font-family="system-ui,sans-serif" font-size="10.5" fill="#1b2a1f">Never leave seafood out &gt; 2 hr</text>
+<text x="250" y="158" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#8a5300">2-Hour Max Unchilled (1 hr &gt; 90&deg;F)</text>
+<text x="250" y="175" font-family="system-ui,sans-serif" font-size="10.5" fill="#1b2a1f">Out of the fridge: 2 hr at most</text>
 <text x="250" y="190" font-family="system-ui,sans-serif" font-size="10" fill="#3d5242">Chill on ice immediately</text>
 <rect x="458" y="138" width="202" height="62" rx="8" fill="#fbe9e7" stroke="#8b1e1e" stroke-width="1.8"/>
 <text x="470" y="158" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#8b1e1e">Cook to 145&deg;F (63&deg;C)</text>
 <text x="470" y="175" font-family="system-ui,sans-serif" font-size="10.5" fill="#1b2a1f">Internal temperature (FDA)</text>
-<text x="470" y="190" font-family="system-ui,sans-serif" font-size="10" fill="#3d5242">Flesh opaque &amp; flakes easily</text>
+<text x="470" y="190" font-family="system-ui,sans-serif" font-size="10" fill="#3d5242">Fish flesh clear, flakes with a fork</text>
 <text x="20" y="216" font-family="system-ui,sans-serif" font-size="10" fill="#3d5242">Sources: FAO Fisheries Technical Paper 309 (Torry Research Station) &amp; FDA Selecting and Serving Fresh and Frozen Seafood Safely.</text>
 </svg></div>'''
 
 
-# Exact selected values verbatim from FAO Fisheries Technical Paper 309 (T0219E03, T0219E04, T0219E05)
+# Selected values from FAO Fisheries Technical Paper 309 (T0219E03, T0219E04, T0219E05)
 # (id, label, scientific, skinless_pct, edible_pct, fao_url, castward_species_link_or_None)
 FAO_YIELDS = [
     ('pacific-salmon', 'Pacific salmon (Chinook, coho, sockeye, pink, chum)', 'Oncorhynchus spp.', 50, 62, FAO_P5_URL, '/species/chinook-salmon/'),
@@ -76,13 +76,13 @@ FAO_YIELDS = [
     ('chub-mackerel', 'Chub mackerel (Pacific mackerel)', 'Scomber japonicus', 46, 57, FAO_P3_URL, '/species/pacific-chub-mackerel/'),
     ('seerfish', 'Seerfish (king & Spanish mackerel group)', 'Scomberomorus spp.', 57, 67, FAO_P5_URL, '/species/king-mackerel/'),
     ('skipjack-tuna', 'Skipjack tuna', 'Katsuwonus pelamis', 46, 62, FAO_P5_URL, '/species/skipjack-tuna/'),
-    ('yellowfin-tuna', 'Yellowfin & bluefin tuna (selected skinless loin)', 'Thunnus spp.', 30, 58, FAO_P5_URL, '/species/yellowfin-tuna/'),
+    ('yellowfin-tuna', 'Tunas (FAO group value)', 'Thunnus spp.', 30, 58, FAO_P5_URL, '/species/yellowfin-tuna/'),
     ('pacific-cod', 'Pacific cod', 'Gadus macrocephalus', 30, 41, FAO_P4_URL, '/species/pacific-cod/'),
     ('haddock', 'Haddock', 'Melanogrammus aeglefinus', 35, 48, FAO_P4_URL, '/species/haddock/'),
     ('alaska-pollock', 'Alaska pollock', 'Gadus chalcogrammus', 36, 41, FAO_P3_URL, None),
     ('saithe', 'Saithe (pollock / coalfish)', 'Pollachius virens', 34, 47, FAO_P5_URL, None),
     ('whiting', 'Whiting', 'Merlangius merlangus', 32, 49, FAO_P5_URL, '/species/whiting/'),
-    ('common-carp', 'Common carp', 'Cyprinus carpio', 36, 54, FAO_P3_URL, '/species/grass-carp/'),
+    ('common-carp', 'Common carp', 'Cyprinus carpio', 36, 54, FAO_P3_URL, '/species/common-carp/'),
     ('flathead-mullet', 'Flathead mullet', 'Mugil cephalus', 34, 50, FAO_P4_URL, None),
     ('atlantic-redfish', 'Atlantic redfish (ocean perch group)', 'Sebastes spp.', 29, 45, FAO_P3_URL, None),
     ('pacific-herring', 'Pacific herring', 'Clupea pallasii', 52, 60, FAO_P4_URL, None),
@@ -92,17 +92,17 @@ FAO_YIELDS = [
 def install(pages, root, add):
     faq = [
         ('What percentage of a whole fish becomes skinless fillets?', 'In FAO Fisheries Technical Paper 309 (Torry Research Station), selected skinless fillet yields from whole round weight range from about 29%–36% for lean groundfish like Pacific cod (30%), whiting (32%), haddock (35%), and Alaska pollock (36%), up to 46%–57% for streamlined pelagics and salmonids like skipjack tuna (46%), Pacific salmon (50%), Atlantic mackerel (54%), and seerfishes (57%).'),
-        ('What is the difference between skinless fillet yield and total edible flesh in FAO Paper 309?', 'Skinless fillet yield measures trimmed, boneless, skin-off fillets cut cleanly off the backbone, whereas total edible flesh includes all recoverable muscle tissue (such as meat along the ribs, belly flaps, or frame). For example, FAO lists Pacific salmon at 50% skinless fillet and 62% total edible flesh.'),
+        ('What is the difference between skinless fillet yield and total edible flesh in FAO Paper 309?', 'FAO Paper 309 gives two selected values for each species: skinless fillets and edible flesh, both as a percentage of whole fish weight. Edible flesh is the larger number. FAO notes that the original studies seldom say exactly how a fillet was prepared and trimmed, and it prints tentative values in square brackets. For example, FAO lists Pacific salmon at a tentative 50% skinless fillet and 62% edible flesh.'),
         ('How cold should my refrigerator or cooler keep fresh fish?', 'The FDA advises storing fresh seafood at 40°F (4°C) or below and using it within 2 days, or wrapping it tightly in plastic, foil, or moisture-proof paper and freezing it.'),
-        ('How long can raw or cooked fish stay unrefrigerated?', 'The FDA states never to leave seafood or other perishable food out of the refrigerator for more than 2 hours.'),
-        ('What is the FDA safe internal cooking temperature for fish?', 'The FDA recommends cooking most seafood to an internal temperature of 145°F (63°C), checking with a food thermometer until the flesh is opaque and separates easily with a fork.'),
+        ('How long can raw or cooked fish stay unrefrigerated?', 'The FDA states never to leave seafood or other perishable food out of the refrigerator for more than 2 hours, or for more than 1 hour when temperatures are above 90°F.'),
+        ('What is the FDA safe internal cooking temperature for fish?', 'The FDA recommends cooking most seafood to an internal temperature of 145°F (63°C), checked with a food thermometer. Without a thermometer, the FDA says fish is done when the flesh is clear and separates easily with a fork.'),
         ('Can I check mercury safety before deciding how many servings to keep?', 'Yes. Use Castward’s FDA & EPA Fish Mercury Safe-Eating Chart to verify Best Choices, Good Choices, Choices to Avoid, and the 1-serving rule for locally caught fish with no waterbody advisory.'),
     ]
 
     steps = [
-        ('Weigh the whole fish or estimate live weight first', 'Use a scale—or estimate weight from length and girth on Castward’s fish weight calculator—before cleaning (remember many fisheries prohibit filleting on the water until you leave the launch).'),
+        ('Weigh the whole fish or estimate live weight first', 'Use a scale—or estimate weight from length and girth on Castward’s fish weight calculator—before cleaning (check first whether your fishery requires fish to stay whole until you are ashore).'),
         ('Select the closest species from the FAO Paper 309 table', 'Choose the matching species to apply FAO’s selected skinless fillet percentage and total edible flesh percentage.'),
-        ('Chill the catch immediately at or below 40°F (4°C)', 'Never leave fish unchilled for more than 2 hours; store cleaned fillets at 40°F or below and cook within 2 days or freeze tightly wrapped.'),
+        ('Chill the catch immediately at or below 40°F (4°C)', 'Never leave fish unchilled for more than 2 hours (1 hour above 90°F); store cleaned fillets at 40°F or below and cook within 2 days or freeze tightly wrapped.'),
         ('Cook fillets to an internal temperature of 145°F (63°C)', 'Confirm doneness with a food thermometer and match raw portion sizes to the FDA/EPA weekly mercury guide.'),
     ]
 
@@ -123,7 +123,7 @@ def install(pages, root, add):
 
 <section id="yield-calc" class="fw-box" data-yield-tool>
 <h2>Interactive FAO fish fillet yield calculator</h2>
-<p class="small">Select a species from FAO Fisheries Technical Paper 309 and enter whole (round) fish weight in pounds or kilograms. Uses exact NIST SP 811 unit conversions (1 lb = 0.45359237 kg, 1 oz = 28.34952 g). Runs offline in your browser.</p>
+<p class="small">Select a species from FAO Fisheries Technical Paper 309 and enter whole (round) fish weight in pounds or kilograms. Uses NIST SP 811 unit conversions (1 lb = 0.4535924 kg, 1 oz = 28.34952 g). Runs offline in your browser.</p>
 <div class="fw-grid">
 <div class="fw-field"><label for="fy-species">Fish species (FAO Paper 309)</label><select id="fy-species" data-fy-species>
 ''' + '\n'.join(select_opts) + '''
@@ -134,13 +134,13 @@ def install(pages, root, add):
 <option value="kg">Kilograms (kg)</option>
 </select></div>
 </div>
-<div class="fw-out" data-fy-output aria-live="polite"><p class="fw-res-main"><strong>10.0 lb whole Pacific salmon:</strong> ~5.00 lb (2.27 kg / 80 oz) skinless fillets (50% FAO yield) · ~6.20 lb (2.81 kg) total edible flesh (62%).</p><p class="fw-res-sub">Equals roughly <strong>20.0 adult 4-oz raw FDA servings</strong> from skinless fillets. Store at or below 40&deg;F (4&deg;C) and cook to 145&deg;F (63&deg;C).</p></div>
+<div class="fw-out" data-fy-output aria-live="polite"><p class="fw-res-main"><strong>10.0 lb whole Pacific salmon:</strong> ~5.00 lb (2.27 kg / 80 oz) skinless fillets (50% FAO yield) · ~6.20 lb (2.81 kg) total edible flesh (62%).</p><p class="fw-res-sub">Equals roughly <strong>20.0 adult 4-oz raw servings</strong> from skinless fillets. Store at or below 40&deg;F (4&deg;C) and cook to 145&deg;F (63&deg;C).</p></div>
 <div class="fw-actions"><button type="button" class="btn btn-ghost" data-fy-print>Print fillet yield chart</button></div>
 <noscript><p class="small">Enable JavaScript for live calculations, or multiply whole weight by the FAO percentage in the table below.</p></noscript>
 </section>
 
 <section id="yield-chart"><h2>FAO Fisheries Technical Paper 309 fillet &amp; edible yield table</h2>
-<p>Every percentage below is taken from the selected-value monographs in <a href="''' + FAO_MAIN_URL + '''">FAO Fisheries Technical Paper 309</a> (Torry Research Station). Actual angler recovery varies with fish spawning condition, trim style (skin-on vs skinless, pin-bones removed), and knife technique.</p>
+<p>Every percentage below is taken from the selected-value monographs in <a href="''' + FAO_MAIN_URL + '''">FAO Fisheries Technical Paper 309</a> (Torry Research Station). FAO marks six of these values as tentative (printed in square brackets in the paper): the skinless fillet values for Pacific salmon, skipjack tuna, tunas and Pacific herring, and the edible flesh values for common carp and whiting. The tuna fillet value comes from one albacore figure. Actual angler recovery varies with fish spawning condition, trim style (skin-on vs skinless, pin-bones removed), and knife technique.</p>
 ''' + YIELD_SVG + '''
 <div class="field-table-scroll"><table class="cal-table"><thead><tr><th>Fish species</th><th>Skinless fillet yield</th><th>Total edible flesh</th><th>Primary source</th></tr></thead><tbody>
 ''' + ''.join(table_rows) + '''
@@ -148,9 +148,9 @@ def install(pages, root, add):
 
 <section id="fda-care"><h2>FDA cold-chain storage &amp; safe cooking thresholds</h2>
 <div class="field-table-scroll"><table class="cal-table"><thead><tr><th>Handling stage</th><th>Official FDA threshold</th><th>Practical angler rule</th></tr></thead><tbody>
-<tr><th scope="row">Unrefrigerated time limit</th><td>Maximum 2 hours</td><td>Never leave harvested fish or fillets out of ice/refrigeration for more than 2 hours.</td></tr>
+<tr><th scope="row">Unrefrigerated time limit</th><td>Maximum 2 hours (1 hour above 90&deg;F)</td><td>Never leave harvested fish or fillets out of ice/refrigeration for more than 2 hours, or 1 hour in heat above 90&deg;F.</td></tr>
 <tr><th scope="row">Refrigerator / cooler storage</th><td>40&deg;F (4&deg;C) or below</td><td>Store fresh fish at &le;40&deg;F and eat within 2 days, or wrap tightly and freeze.</td></tr>
-<tr><th scope="row">Internal cooking temperature</th><td>145&deg;F (63&deg;C)</td><td>Cook fish to 145&deg;F internal temperature; flesh becomes opaque and flakes easily with a fork.</td></tr>
+<tr><th scope="row">Internal cooking temperature</th><td>145&deg;F (63&deg;C)</td><td>Cook fish to 145&deg;F internal temperature; without a thermometer, fish is done when the flesh is clear and separates easily with a fork.</td></tr>
 <tr><th scope="row">Cross-contamination</th><td>Separate raw &amp; cooked</td><td>Wash boards, fillet knives, and hands with hot soapy water after cleaning raw fish.</td></tr>
 </tbody></table></div></section>
 
@@ -166,7 +166,7 @@ def install(pages, root, add):
 <li><a href="''' + FAO_P4_URL + '''">FAO Paper 309 Part 3 (T0219E04): Haddock, Flathead Mullet, Pacific Cod, Pacific Herring</a></li>
 <li><a href="''' + FAO_P5_URL + '''">FAO Paper 309 Part 3 (T0219E05): Pacific Salmon, Saithe, Seerfishes, Skipjack Tuna, Whiting, Yellowfin &amp; Bluefin Tuna</a></li>
 <li><a href="''' + FDA_SEAFOOD_URL + '''">U.S. Food and Drug Administration (FDA): Selecting and Serving Fresh and Frozen Seafood Safely (40&deg;F storage, 2-hour rule, 145&deg;F cooking)</a></li>
-<li><a href="''' + NIST_URL + '''">NIST SP 811, Appendix B.8: Exact Mass Conversion Factors (1 lb = 0.45359237 kg; 1 oz = 28.34952 g)</a></li>
+<li><a href="''' + NIST_URL + '''">NIST SP 811, Appendix B.8: Mass Conversion Factors (1 lb = 0.4535924 kg; 1 oz = 28.34952 g)</a></li>
 </ul><p class="small">Sources verified ''' + REVIEWED + '''. Check state and federal rules before filleting fish on boats or shorelines where whole-fish transport is required for size inspection.</p></details>
 
 <script type="application/ld+json">''' + json.dumps({

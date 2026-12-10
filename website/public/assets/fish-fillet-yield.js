@@ -31,7 +31,7 @@
       '<p class="fw-res-main"><strong>' + lb.toFixed(1) + ' lb (' + kg.toFixed(2) + ' kg) whole ' + label + ':</strong> ' +
       '~' + skLb.toFixed(2) + ' lb (' + skKg.toFixed(2) + ' kg / ' + Math.round(skOz) + ' oz) skinless fillets (' + sk + '% FAO yield) · ' +
       '~' + edLb.toFixed(2) + ' lb (' + edKg.toFixed(2) + ' kg) total edible flesh (' + ed + '%).</p>' +
-      '<p class="fw-res-sub">Equals about <strong>' + servings4oz.toFixed(1) + ' adult 4-oz raw FDA servings</strong> from skinless fillets. Keep catch at or below 40&deg;F (4&deg;C), never leave unchilled over 2 hours, and cook to 145&deg;F (63&deg;C) internal temperature.</p>';
+      '<p class="fw-res-sub">Equals about <strong>' + servings4oz.toFixed(1) + ' adult 4-oz raw servings</strong> from skinless fillets. Keep catch at or below 40&deg;F (4&deg;C), never leave unchilled over 2 hours (1 hour above 90&deg;F), and cook to 145&deg;F (63&deg;C) internal temperature.</p>';
   }
 
   spEl.addEventListener('change', render);

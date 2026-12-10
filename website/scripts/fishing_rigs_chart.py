@@ -180,8 +180,8 @@ def install(pages, root, add):
         ('How far above the hook should a split shot sit on a basic bobber rig?', 'The Texas Parks and Wildlife Department Basic Fishing Guide recommends placing your split-shot sinker approximately 4 inches above the hook on a basic live-bait rig so the bait looks natural to fish.'),
         ('When should I use a slip bobber instead of a clip-on bobber?', 'Use a slip bobber whenever you want to fish deeper than your rod length or cast cleanly in wind. Because the line slides through the float until it hits the bobber stop, you can cast with the bait close to the rod tip and still suspend bait 10 to 25 feet down.'),
         ('Why does a drop shot rig tie the hook above the weight?', 'Tying the hook above the bottom sinker lets the weight rest on rock, sand, or silt while your soft plastic hovers cleanly in the strike zone and moves with subtle rod-tip shakes.'),
-        ('What hook style works best on a fish finder rig with live or cut bait?', 'Inline non-offset circle hooks work cleanly with sliding fish finder rigs because steady rod pressure slides the hook into the corner of the jaw, reducing deep gut-hooking—and many saltwater and catfish fisheries require circle hooks.'),
-        ('Are lead sinkers legal on every lake and river?', 'No. Several states (including New Hampshire, Maine, Massachusetts, Vermont, New York, and parts of Washington and national parks) restrict small lead sinkers and jigs to protect loons and waterfowl. TPWD also recommends using lead-free sinkers when possible; check local rules on Castward’s sinker weight and lead-law guide.'),
+        ('What hook style works best on a fish finder rig with live or cut bait?', 'Inline non-offset circle hooks work cleanly with sliding fish finder rigs because steady rod pressure slides the hook into the corner of the jaw, reducing deep gut-hooking. Some fisheries require circle hooks with natural bait, so check the local rules.'),
+        ('Are lead sinkers legal on every lake and river?', 'No. Some states restrict small lead sinkers and jigs to protect loons and waterfowl. TPWD recommends using lead-free sinkers when possible; check local rules on Castward’s sinker weight and lead-law guide.'),
     ]
 
     steps = [
@@ -202,7 +202,7 @@ def install(pages, root, add):
         select_opts.append(f'<option value="{E(r["id"])}">{E(r["name"])} ({E(r["water"])})</option>')
 
     body = STYLE + '''<div class="tide-page"><section class="tide-hero"><div class="wrap"><span class="eyebrow">CASTWARD / FIELD TOOLS</span><h1>Fishing rigs chart &amp; interactive rig selector</h1>
-<p class="tide-lead">Compare 8 essential freshwater and saltwater fishing rigs—Texas, Carolina, Drop Shot, Slip Bobber, Basic Bobber, Fish Finder, Hi-Lo, and Popping Cork—with line-order diagrams, knot pairings, and agency tackle basics from <a href="''' + TPWD_LEARN_URL + '''">TPWD</a>, <a href="''' + NYSDEC_LEARN_URL + '''">NYSDEC</a>, and <a href="''' + MNDNR_LEARN_URL + '''">Minnesota DNR</a>.</p></div></section>
+<p class="tide-lead">Compare 8 essential freshwater and saltwater fishing rigs—Texas, Carolina, Drop Shot, Slip Bobber, Basic Bobber, Fish Finder, Hi-Lo, and Popping Cork—with line-order diagrams, knot pairings, and tackle basics from <a href="''' + TPWD_LEARN_URL + '''">TPWD</a>, plus learn-to-fish pages from <a href="''' + NYSDEC_LEARN_URL + '''">NYSDEC</a> and <a href="''' + MNDNR_LEARN_URL + '''">Minnesota DNR</a>.</p></div></section>
 <section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Fishing rigs sections"><a href="#rig-selector">Rig selector</a> · <a href="#rig-diagrams">4-rig diagram</a> · <a href="#rig-table">Complete 8-rig chart</a> · <a href="#how-to-rig">How to pick a rig</a> · <a href="#rig-faq">Questions</a></nav>
 
