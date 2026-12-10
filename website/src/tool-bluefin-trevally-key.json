@@ -1,0 +1,126 @@
+{
+ "page": "/species/bluefin-trevally/",
+ "afterHeading": "How do you tell a bluefin trevally from other trevallies",
+ "title": "Bluefin, giant or bigeye trevally? Field ID key",
+ "intro": "Choose what you see on the fish. Every mark comes from live FishBase diagnostic records for Caranx melampygus, Caranx ignobilis, and Caranx sexfasciatus.",
+ "names": {
+  "bluefin": "bluefin trevally (Caranx melampygus)",
+  "giant": "giant trevally (Caranx ignobilis)",
+  "bigeye": "bigeye trevally (Caranx sexfasciatus)"
+ },
+ "note": "The key matches traits from FishBase species diagnoses and is not a legal identification. Juvenile trevallies often lack adult spot patterns; check local size and bag rules before keeping any jack.",
+ "traits": [
+  {
+   "id": "breast",
+   "question": "Check the breast (chest area ahead of the pelvic fins):",
+   "options": [
+    {
+     "label": "Completely covered in scales (no bare naked patch)",
+     "points": {
+      "bluefin": 3,
+      "giant": 0,
+      "bigeye": 3
+     }
+    },
+    {
+     "label": "Naked (scaleless) ventrally with a small-to-large patch of prepelvic scales",
+     "points": {
+      "bluefin": 0,
+      "giant": 4,
+      "bigeye": 0
+     }
+    }
+   ],
+   "sourceLabel": "FishBase: Caranx ignobilis",
+   "sourceUrl": "https://www.fishbase.se/summary/Caranx-ignobilis.html"
+  },
+  {
+   "id": "color",
+   "question": "What are the adult body color and upper-flank markings?",
+   "options": [
+    {
+     "label": "Brassy upper body suffused with blue, dotted with small blue-black spots (from ~16–22 cm FL)",
+     "points": {
+      "bluefin": 4,
+      "giant": 0,
+      "bigeye": 0
+     }
+    },
+    {
+     "label": "Silvery grey to black above without blue-black spots; fins grey to black (yellow in turbid coastal water)",
+     "points": {
+      "bluefin": 0,
+      "giant": 3,
+      "bigeye": 0
+     }
+    },
+    {
+     "label": "Silvery olive to iridescent blue-green above without blue-black body spots",
+     "points": {
+      "bluefin": 0,
+      "giant": 0,
+      "bigeye": 3
+     }
+    }
+   ],
+   "sourceLabel": "FishBase: Caranx melampygus",
+   "sourceUrl": "https://www.fishbase.se/summary/Caranx-melampygus.html"
+  },
+  {
+   "id": "eyelid",
+   "question": "How developed is the clear adipose eyelid around the eye?",
+   "options": [
+    {
+     "label": "Well developed anteriorly and posteriorly, extending onto the eye to the rear border of the pupil",
+     "points": {
+      "bluefin": 0,
+      "giant": 0,
+      "bigeye": 4
+     }
+    },
+    {
+     "label": "Weakly developed and small anteriorly (posterior reaches rear border of pupil only in large adults)",
+     "points": {
+      "bluefin": 3,
+      "giant": 2,
+      "bigeye": 0
+     }
+    }
+   ],
+   "sourceLabel": "FishBase: Caranx sexfasciatus",
+   "sourceUrl": "https://www.fishbase.se/summary/Caranx-sexfasciatus.html"
+  },
+  {
+   "id": "rays",
+   "question": "If counting soft fin rays (second dorsal and anal fins):",
+   "options": [
+    {
+     "label": "21–24 dorsal soft rays and 17–21 anal soft rays (25–29 total gill rakers)",
+     "points": {
+      "bluefin": 3,
+      "giant": 0,
+      "bigeye": 0
+     }
+    },
+    {
+     "label": "18–21 dorsal soft rays and 15–17 anal soft rays (20–24 total gill rakers)",
+     "points": {
+      "bluefin": 0,
+      "giant": 3,
+      "bigeye": 1
+     }
+    },
+    {
+     "label": "19–22 dorsal soft rays and 14–17 anal soft rays (21–25 total gill rakers; 27–36 dark scutes)",
+     "points": {
+      "bluefin": 0,
+      "giant": 1,
+      "bigeye": 3
+     }
+    }
+   ],
+   "sourceLabel": "FishBase: Caranx melampygus & C. sexfasciatus",
+   "sourceUrl": "https://www.fishbase.se/summary/Caranx-melampygus.html"
+  }
+ ]
+}

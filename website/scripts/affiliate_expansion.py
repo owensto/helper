@@ -441,6 +441,39 @@ CURATED_KITS = {
             ('Waterproof Rechargeable Night Headlamp', 'waterproof rechargeable fishing headlamp red light', 'Essential for dusk and overnight bank sessions when catfish feed actively.'),
         ],
     },
+    '/species/bluefin-trevally/': {
+        'eyebrow': 'REEF & FLATS TREVALLY GEAR',
+        'title': 'Light-to-medium reef tackle for bluefin trevally',
+        'intro': 'Reef-crest and flats bluefin trevally strike fast-moving surface lures and baitfish flies—bring abrasion-resistant leader and sturdy hooks.',
+        'items': [
+            ('Medium-Heavy Saltwater Spinning Reel (4000–5000)', 'saltwater spinning reel 4000 5000 sealed drag', 'Provides smooth drag startup when reef-edge trevally bolt toward coral heads.'),
+            ('30–50 lb Braided Mainline & Fluorocarbon Leader', '40 lb braided saltwater line 40 lb fluorocarbon leader', 'Casts topwater lures long distances while resisting sharp coral abrasion.'),
+            ('Saltwater Topwater Stickbaits & Poppers', 'saltwater topwater stickbait popper reef fishing lures', 'Matches fast-moving reef baitfish on clear flats and drop-offs.'),
+            ('Polarized Saltwater Reef Sunglasses', 'polarized copper green saltwater fishing sunglasses', 'Cuts surface glare on shallow coral flats so cruising trevally stand out.'),
+        ],
+    },
+    '/species/nile-perch/': {
+        'eyebrow': 'BIG-WATER NILE PERCH GEAR',
+        'title': 'Heavy trolling and casting gear for Nile perch',
+        'intro': 'Deep African lake trolling and rocky river structure demand high-drag reels, heavy braid, and upgraded hooks.',
+        'items': [
+            ('50–80 lb Braided Mainline Spool', '65 lb braided fishing line 300 yards', 'Low stretch keeps deep-diving plugs tracking cleanly and stops fish near rocks.'),
+            ('Deep-Diving Trolling Minnow Lures', 'deep diving trolling fishing lures large minnow', 'Reaches drop-offs and reef edges where large Nile perch ambush baitfish.'),
+            ('Heavy-Duty Split-Ring Pliers & Fish Lip Grip', 'heavy duty saltwater fishing pliers split ring', 'Helps swap to stronger treble or single hooks and manage heavy fish safely.'),
+            ('60–80 lb Fluorocarbon / Mono Leader Spool', '80 lb fluorocarbon fishing leader line', 'Protects against rough gill covers and rocky structure during long fights.'),
+        ],
+    },
+    '/species/rainbow-bass/': {
+        'eyebrow': 'GUAPOTE & RAINBOW BASS GEAR',
+        'title': 'Tackle for Central American rainbow bass (guapote)',
+        'intro': 'Timber-lined reservoirs and jungle rivers reward medium-heavy baitcasting or spinning setups with strong braid and abrasion leader.',
+        'items': [
+            ('Medium-Heavy Travel Baitcasting or Spinning Rod', 'medium heavy travel fishing rod 4 piece', 'Packs cleanly for flights to Costa Rica or Nicaragua with backbone for timber cover.'),
+            ('30–40 lb Braided Line & 30 lb Fluorocarbon Leader', '30 lb braided fishing line fluorocarbon leader', 'Pulls hard-striking guapote out of submerged trees and resists sharp canine teeth.'),
+            ('Topwater Prop Baits & Shallow Diving Crankbaits', 'topwater prop bait diving crankbait bass fishing lures', 'Triggers aggressive strikes along flooded timber, rocky points, and river eddies.'),
+            ('Long-Nose Pliers & Barbless Hook Crimper', 'long nose fishing pliers hook remover', 'Keeps fingers clear of sharp guapote teeth during fast catch-and-release.'),
+        ],
+    },
 }
 
 # Unambiguous fishing gear / tackle / safety / fly-tying terms matched against page prose & tables.

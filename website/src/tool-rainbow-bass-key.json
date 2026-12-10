@@ -1,0 +1,129 @@
+{
+ "page": "/species/rainbow-bass/",
+ "afterHeading": "vs peacock bass and rainbow basslet",
+ "title": "Rainbow bass (guapote), jaguar guapote or peacock bass? Field ID key",
+ "intro": "Choose what you see on the fish. Every mark comes from live FishBase diagnostic records and the Florida FWC butterfly peacock profile.",
+ "names": {
+  "dovii": "rainbow bass / wolf cichlid (Parachromis dovii)",
+  "jaguar": "jaguar guapote (Parachromis managuensis)",
+  "ocellaris": "butterfly peacock bass (Cichla ocellaris)",
+  "temensis": "speckled peacock bass (Cichla temensis)"
+ },
+ "note": "The key matches traits from FishBase and Florida FWC profiles and is not a legal identification. Confirm local freshwater permits and limits in Costa Rica, Nicaragua, South America, or South Florida before keeping any cichlid.",
+ "traits": [
+  {
+   "id": "ocellus",
+   "question": "Look at the base of the tail fin (caudal fin):",
+   "options": [
+    {
+     "label": "Distinct black spot ringed by a yellow-gold halo (peacock eyespot / ocellus)",
+     "points": {
+      "dovii": 0,
+      "jaguar": 0,
+      "ocellaris": 4,
+      "temensis": 3
+     }
+    },
+    {
+     "label": "Black blotch at the caudal-fin base without a bright yellow-gold halo, plus spotted fins",
+     "points": {
+      "dovii": 0,
+      "jaguar": 4,
+      "ocellaris": 0,
+      "temensis": 0
+     }
+    },
+    {
+     "label": "No yellow-haloed peacock eyespot on the tail fin",
+     "points": {
+      "dovii": 3,
+      "jaguar": 1,
+      "ocellaris": 0,
+      "temensis": 0
+     }
+    }
+   ],
+   "sourceLabel": "Florida FWC: butterfly peacock",
+   "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/freshwater/butterfly-peacock/"
+  },
+  {
+   "id": "pattern",
+   "question": "What pattern covers the sides and fins?",
+   "options": [
+    {
+     "label": "Heavy black spots on fins and body, mid-side row of black blotches, and continuous black stripe from eye to opercular edge",
+     "points": {
+      "dovii": 0,
+      "jaguar": 4,
+      "ocellaris": 0,
+      "temensis": 0
+     }
+    },
+    {
+     "label": "Golden body with three dark vertical bars (bars may fade in older fish)",
+     "points": {
+      "dovii": 0,
+      "jaguar": 0,
+      "ocellaris": 4,
+      "temensis": 0
+     }
+    },
+    {
+     "label": "Elongate small-scaled body (98–128 E1 scales) with entire vertical bars or four rows of elongate light spots and an entire postorbital band",
+     "points": {
+      "dovii": 0,
+      "jaguar": 0,
+      "ocellaris": 0,
+      "temensis": 4
+     }
+    },
+    {
+     "label": "Fusiform predatory cichlid body from Central American lakes/rivers without jaguar fin spotting or peacock tail ocellus",
+     "points": {
+      "dovii": 4,
+      "jaguar": 0,
+      "ocellaris": 0,
+      "temensis": 0
+     }
+    }
+   ],
+   "sourceLabel": "FishBase: Parachromis managuensis & Cichla temensis",
+   "sourceUrl": "https://www.fishbase.se/summary/Parachromis-managuensis.html"
+  },
+  {
+   "id": "head",
+   "question": "Check the jaw, preopercle angle, and gill cover:",
+   "options": [
+    {
+     "label": "Projecting lower jaw, prominent enlarged canine teeth, and expanded angle on the preopercle",
+     "points": {
+      "dovii": 1,
+      "jaguar": 4,
+      "ocellaris": 0,
+      "temensis": 0
+     }
+    },
+    {
+     "label": "Bass-like cichlid profile with a single nostril opening per side (not two like largemouth bass)",
+     "points": {
+      "dovii": 1,
+      "jaguar": 1,
+      "ocellaris": 3,
+      "temensis": 3
+     }
+    },
+    {
+     "label": "Large piscivorous Central American cichlid mouth; caught in lakes or lower/middle river valleys (e.g., Lake Arenal, Costa Rica)",
+     "points": {
+      "dovii": 3,
+      "jaguar": 1,
+      "ocellaris": 0,
+      "temensis": 0
+     }
+    }
+   ],
+   "sourceLabel": "FishBase: Parachromis dovii & USGS NAS Cichla ocellaris",
+   "sourceUrl": "https://www.fishbase.se/summary/Parachromis-dovii.html"
+  }
+ ]
+}

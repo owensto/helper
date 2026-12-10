@@ -1,0 +1,137 @@
+{
+ "page": "/species/nile-perch/",
+ "afterHeading": "How can you recognize a Nile perch",
+ "title": "Nile perch, barramundi, Tanganyika lates or African tigerfish? Field ID key",
+ "intro": "Choose what you see on the fish. Every mark comes from live FishBase diagnostic records for Lates niloticus, Lates calcarifer, Lates stappersii, and Hydrocynus vittatus.",
+ "names": {
+  "nile": "Nile perch (Lates niloticus)",
+  "barra": "barramundi (Lates calcarifer)",
+  "stappersii": "Lake Tanganyika lates (Lates stappersii)",
+  "tigerfish": "African tigerfish (Hydrocynus vittatus)"
+ },
+ "note": "The key matches traits from FishBase species diagnoses and is not a legal identification. Check local fishery regulations and park rules before keeping any catch.",
+ "traits": [
+  {
+   "id": "teeth",
+   "question": "Inspect the teeth and mouth when closed:",
+   "options": [
+    {
+     "label": "Numerous tiny villiform teeth in the jaws, palate, and vomer; large protrusible mouth with slightly prominent lower jaw",
+     "points": {
+      "nile": 3,
+      "barra": 2,
+      "stappersii": 2,
+      "tigerfish": 0
+     }
+    },
+    {
+     "label": "Large fang-like teeth overlapping outside the jaws when the mouth is closed",
+     "points": {
+      "nile": 0,
+      "barra": 0,
+      "stappersii": 0,
+      "tigerfish": 4
+     }
+    }
+   ],
+   "sourceLabel": "FishBase: Lates niloticus & Hydrocynus vittatus",
+   "sourceUrl": "https://www.fishbase.se/summary/Lates-niloticus.html"
+  },
+  {
+   "id": "dorsal",
+   "question": "Look at the dorsal fin structure along the back:",
+   "options": [
+    {
+     "label": "Spiny first dorsal and soft second dorsal divided by a deep notch (7–8 spines, 8–14 soft rays)",
+     "points": {
+      "nile": 3,
+      "barra": 2,
+      "stappersii": 0,
+      "tigerfish": 0
+     }
+    },
+    {
+     "label": "Wide open space between the two dorsal fins, roughly equal to the length of the first dorsal fin",
+     "points": {
+      "nile": 0,
+      "barra": 0,
+      "stappersii": 4,
+      "tigerfish": 0
+     }
+    },
+    {
+     "label": "Single spineless dorsal fin (0 spines, 10 soft rays) plus a black-tipped adipose fin",
+     "points": {
+      "nile": 0,
+      "barra": 0,
+      "stappersii": 0,
+      "tigerfish": 4
+     }
+    }
+   ],
+   "sourceLabel": "FishBase: Lates stappersii",
+   "sourceUrl": "https://www.fishbase.se/summary/Lates-stappersii.html"
+  },
+  {
+   "id": "tail",
+   "question": "What shape is the tail (caudal) fin?",
+   "options": [
+    {
+     "label": "Rounded tail fin (typical of Latidae)",
+     "points": {
+      "nile": 3,
+      "barra": 3,
+      "stappersii": 1,
+      "tigerfish": 0
+     }
+    },
+    {
+     "label": "Deeply forked tail fin with a black trailing edge",
+     "points": {
+      "nile": 0,
+      "barra": 0,
+      "stappersii": 0,
+      "tigerfish": 4
+     }
+    }
+   ],
+   "sourceLabel": "FishBase: Lates niloticus & Hydrocynus vittatus",
+   "sourceUrl": "https://www.fishbase.se/summary/Hydrocynus-vittatus.html"
+  },
+  {
+   "id": "opercle",
+   "question": "Check the gill cover (opercle) and where the fish was caught:",
+   "options": [
+    {
+     "label": "Strong prominent spine on the free edge of the opercle with a smaller spine above it; African freshwater river or lake",
+     "points": {
+      "nile": 4,
+      "barra": 0,
+      "stappersii": 1,
+      "tigerfish": 0
+     }
+    },
+    {
+     "label": "Small opercular spine with a serrated flap above the lateral-line origin; Indo-West Pacific estuary or river",
+     "points": {
+      "nile": 0,
+      "barra": 4,
+      "stappersii": 0,
+      "tigerfish": 0
+     }
+    },
+    {
+     "label": "Dark longitudinal streaks above the lateral line; African warmwater river or reservoir",
+     "points": {
+      "nile": 0,
+      "barra": 0,
+      "stappersii": 0,
+      "tigerfish": 3
+     }
+    }
+   ],
+   "sourceLabel": "FishBase: Lates calcarifer & Lates niloticus",
+   "sourceUrl": "https://www.fishbase.se/summary/Lates-calcarifer.html"
+  }
+ ]
+}

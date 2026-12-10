@@ -574,6 +574,23 @@ MAX_1209_C4 = {
 }
 ANSWER_PAGES += [path for paths in MAX_1209_C4.values() for path in paths]
 
+MAX_1209_PM = {
+    'Fish and local names': [
+        '/species/wels-catfish/',
+        '/species/bluefin-trevally/',
+        '/species/nile-perch/',
+        '/species/rainbow-bass/',
+    ],
+    'Waters and trip guides': [
+        '/north-america/united-states/arizona/lake-havasu-arizona-base-lake-and-reservoir-bass/',
+        '/north-america/united-states/north-dakota/lake-sakakawea-walleye-and-reservoir-fishing/',
+        '/north-america/united-states/colorado/south-platte-eleven-mile-canyon-river-trout-and-grayling/',
+        '/north-america/united-states/georgia/lake-lanier-lake-and-reservoir-bass/',
+        '/north-america/united-states/oregon/columbia-river-oregon-launches-sturgeon-fishing/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1209_PM.values() for path in paths]
+
 
 
 def feeds(dist, pages, root, origin):
@@ -654,6 +671,9 @@ def feeds(dist, pages, root, origin):
         topics.setdefault(topic, [])
         topics[topic] += paths
     for topic, paths in MAX_1209_C4.items():
+        topics.setdefault(topic, [])
+        topics[topic] += paths
+    for topic, paths in MAX_1209_PM.items():
         topics.setdefault(topic, [])
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).

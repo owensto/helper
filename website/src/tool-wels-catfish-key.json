@@ -1,0 +1,137 @@
+{
+ "page": "/species/wels-catfish/",
+ "afterHeading": "How do you identify a wels catfish",
+ "title": "Wels catfish, Aristotle's catfish, channel catfish or brown bullhead? Field ID key",
+ "intro": "Choose what you see on the fish. Every mark comes from live FishBase species records and Missouri Department of Conservation field guides.",
+ "names": {
+  "wels": "wels catfish (Silurus glanis)",
+  "aristotelis": "Aristotle's catfish (Silurus aristotelis)",
+  "channel": "channel catfish (Ictalurus punctatus)",
+  "bullhead": "brown bullhead (Ameiurus nebulosus)"
+ },
+ "note": "The key matches traits from FishBase and state wildlife profiles and is not a legal identification. Confirm local freshwater rules before keeping or releasing catfish in European or North American waters.",
+ "traits": [
+  {
+   "id": "adipose",
+   "question": "Is there a small fleshy adipose fin on the back behind the dorsal fin?",
+   "options": [
+    {
+     "label": "No adipose fin at all; tiny dorsal fin (4–5 soft rays) far forward",
+     "points": {
+      "wels": 3,
+      "aristotelis": 3,
+      "channel": 0,
+      "bullhead": 0
+     }
+    },
+    {
+     "label": "Yes, a fleshy adipose fin sits between the dorsal fin and the tail",
+     "points": {
+      "wels": 0,
+      "aristotelis": 0,
+      "channel": 3,
+      "bullhead": 3
+     }
+    }
+   ],
+   "sourceLabel": "FishBase: Silurus glanis",
+   "sourceUrl": "https://www.fishbase.se/summary/Silurus-glanis.html"
+  },
+  {
+   "id": "anal",
+   "question": "How long is the anal fin along the underside?",
+   "options": [
+    {
+     "label": "Extremely long, almost touching the tail (83–95 soft rays)",
+     "points": {
+      "wels": 4,
+      "aristotelis": 0,
+      "channel": 0,
+      "bullhead": 0
+     }
+    },
+    {
+     "label": "Long along the rear body, but fewer rays (66–75½ soft rays)",
+     "points": {
+      "wels": 0,
+      "aristotelis": 4,
+      "channel": 0,
+      "bullhead": 0
+     }
+    },
+    {
+     "label": "Short with a rounded outer margin (usually 24–29 rays)",
+     "points": {
+      "wels": 0,
+      "aristotelis": 0,
+      "channel": 3,
+      "bullhead": 2
+     }
+    }
+   ],
+   "sourceLabel": "FishBase: Silurus aristotelis",
+   "sourceUrl": "https://www.fishbase.se/summary/Silurus-aristotelis.html"
+  },
+  {
+   "id": "barbels",
+   "question": "Count the chin (mental) barbels under the lower jaw:",
+   "options": [
+    {
+     "label": "Two pairs of chin barbels (4 below the mouth, plus 2 long upper-jaw barbels)",
+     "points": {
+      "wels": 3,
+      "aristotelis": 0,
+      "channel": 2,
+      "bullhead": 2
+     }
+    },
+    {
+     "label": "Only one pair of chin barbels (2 below the mouth)",
+     "points": {
+      "wels": 0,
+      "aristotelis": 4,
+      "channel": 0,
+      "bullhead": 0
+     }
+    }
+   ],
+   "sourceLabel": "FishBase: Silurus glanis & S. aristotelis",
+   "sourceUrl": "https://www.fishbase.se/summary/Silurus-glanis.html"
+  },
+  {
+   "id": "tail",
+   "question": "What shape is the tail fin?",
+   "options": [
+    {
+     "label": "Rounded or truncate, with an elongated naked body and large depressed head",
+     "points": {
+      "wels": 2,
+      "aristotelis": 2,
+      "channel": 0,
+      "bullhead": 0
+     }
+    },
+    {
+     "label": "Deeply forked tail, often with scattered dark spots along the sides",
+     "points": {
+      "wels": 0,
+      "aristotelis": 0,
+      "channel": 4,
+      "bullhead": 0
+     }
+    },
+    {
+     "label": "Squared-off (not deeply forked) tail on a chubby mottled body under ~16 in",
+     "points": {
+      "wels": 0,
+      "aristotelis": 0,
+      "channel": 0,
+      "bullhead": 4
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: channel catfish & brown bullhead",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/channel-catfish"
+  }
+ ]
+}
