@@ -27,8 +27,8 @@
     card.dataset.lat = place.lat; card.dataset.lon = place.lon; card.dataset.name = place.name;
     root.querySelector('[data-home-name]').textContent = place.name;
     const query = new URLSearchParams({lat: place.lat, lon: place.lon, name: place.name});
-    root.querySelector('[data-home-weather]').href = '/tools/weather/?' + query;
-    root.querySelector('[data-home-tides]').href = '/tools/tides/?' + query;
+    root.querySelector('[data-home-weather]').href = '/tools/weather/#' + query;
+    root.querySelector('[data-home-tides]').href = '/tools/tides/#' + query;
     const chart = root.querySelector('[data-home-chart]'), near = nearest(place);
     chart.hidden = !near;
     if (near) chart.innerHTML = '<a class="btn" href="' + near.path + '">45-day tide chart: ' + near.name.replace(/[<>&]/g, '') + '</a> · ' + Math.round(near.mi) + ' mi away';

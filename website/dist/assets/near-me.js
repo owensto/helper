@@ -175,8 +175,8 @@ ${live(`${set.length} ${set.length === 1 ? 'place' : 'places'}${state.water ? ' 
     const group = state.water || pick.g[0];
     const hi = dly ? dly.temperature_2m_max[best] : 15;
     const gear = gearFor(group, hi);
-    const weatherUrl = '/tools/weather/?' + new URLSearchParams({lat: pick.y, lon: pick.x, name: pick.n});
-    const tidesUrl = '/tools/tides/?' + new URLSearchParams({lat: pick.y, lon: pick.x, name: pick.n});
+    const weatherUrl = '/tools/weather/#' + new URLSearchParams({lat: pick.y, lon: pick.x, name: pick.n});
+    const tidesUrl = '/tools/tides/#' + new URLSearchParams({lat: pick.y, lon: pick.x, name: pick.n});
     const when = dly ? `<section class="nm-box"><h2>When: ${esc(dayName(dly.time[best], best))}</h2>
 <p>${esc(dayName(dly.time[best], best))} has ${why(dly, best)}. High ${temp(dly.temperature_2m_max[best])}, low ${temp(dly.temperature_2m_min[best])}.</p>
 <p>Go early or late: sunrise ${clock(dly.sunrise[best])}, sunset ${clock(dly.sunset[best])}. Many anglers fish the first and last light.</p>
@@ -217,7 +217,7 @@ ${more.map(p => `<li><a href="${esc(p.u)}">Or try ${esc(p.n)}</a> <span>about ${
   }
 
   // A shared link opens the result directly.
-  const q = new URLSearchParams(location.search), lat = Number(q.get('lat')), lon = Number(q.get('lon'));
+  const q = new URLSearchParams(location.search || (location.hash.startsWith('#') ? location.hash.slice(1) : '')), lat = Number(q.get('lat')), lon = Number(q.get('lon'));
   if (q.has('lat') && Number.isFinite(lat) && Number.isFinite(lon) && Math.abs(lat) <= 90 && Math.abs(lon) <= 180) {
     loadData().then(() => {
       state = {from: {lat, lon, name: (q.get('from') || 'your start').slice(0, 80)}, range: q.get('r') === 'any' || !q.get('r') ? Infinity : Number(q.get('r')) || Infinity, water: q.get('w') || null, fish: q.get('f') || null};

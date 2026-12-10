@@ -323,7 +323,7 @@
       navigator.geolocation.getCurrentPosition(p => show({lat:p.coords.latitude, lon:p.coords.longitude, name:'My location', pick:true}), () => { status.textContent = 'Location is unavailable or permission was refused. Search for a place.'; }, {timeout:12000, maximumAge:300000});
     });
     units.addEventListener('change', () => {try{localStorage.setItem('castward.units',units.value);}catch{} if (place) show(place); });
-    const params = new URLSearchParams(location.search);
+    const params = new URLSearchParams(location.search || (location.hash.startsWith('#') ? location.hash.slice(1) : ''));
     if (coords(params.get('lat'), params.get('lon'))) show({lat:Number(params.get('lat')), lon:Number(params.get('lon')), name:(params.get('name') || 'Selected location').slice(0, 160)});
     else show(read(savedKey)[0] || read(recentKey)[0] || {lat:24.55,lon:-81.8,name:'Key West, Florida'});
   }

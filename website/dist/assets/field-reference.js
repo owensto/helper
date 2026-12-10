@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const normalize = value => String(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[-_]+/g, ' ').trim();
-  const params = new URLSearchParams(location.search);
+  const params = new URLSearchParams(location.search || (location.hash.startsWith('#') ? location.hash.slice(1) : ''));
   const input = document.getElementById('glossary-search');
   if (input) {
     const region = document.getElementById('glossary-region');

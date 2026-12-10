@@ -39,13 +39,14 @@
   }
   function encodeSnapshot(p){const bytes=new TextEncoder().encode(JSON.stringify(p));return btoa(Array.from(bytes,b=>String.fromCharCode(b)).join('')).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');}
   function decodeSnapshot(s){if(typeof s!=='string'||s.length>16000||!/^[A-Za-z0-9_-]+$/.test(s))throw new Error('Invalid snapshot');const raw=atob(s.replace(/-/g,'+').replace(/_/g,'/'));return JSON.parse(new TextDecoder().decode(Uint8Array.from(raw,c=>c.charCodeAt(0))));}
+  function currentParams(){const u=current();if(!PREVIEW&&!u.search&&u.hash&&!u.hash.startsWith('#p=')&&!u.hash.startsWith('#/')){return new URLSearchParams(u.hash.slice(1));}return u.searchParams;}
   function hydratePlan(){
-    const u=current();let shared=u.searchParams.get('snapshot');if(!PREVIEW&&u.hash.startsWith('#p='))shared=u.hash.slice(3);
+    const u=current(),qp=currentParams();let shared=u.searchParams.get('snapshot');if(!PREVIEW&&u.hash.startsWith('#p='))shared=u.hash.slice(3);
     if(shared){try{plan=E.normalize(decodeSnapshot(shared),D);track('shared_plan_opened',{destination:plan.destination});}catch{plan=E.normalize(get(K.plan,{}),D);toast('That shared plan is invalid. Your saved plan is unchanged.');}}
     else{
       const input={...E.normalize(get(K.plan,{}),D)};
-      for(const key of ['destination','tripType','style','date','days','party'])if(u.searchParams.has(key))input[key]=u.searchParams.get(key);
-      if(u.searchParams.has('destination')&&!u.searchParams.has('tripType'))input.tripType='';
+      for(const key of ['destination','tripType','style','date','days','party'])if(qp.has(key))input[key]=qp.get(key);
+      if(qp.has('destination')&&!qp.has('tripType'))input.tripType='';
       plan=E.normalize(input,D);
     }
     syncForm();drawPlan();
@@ -92,7 +93,7 @@
   let libraryLimit=24,libraryReady=false;
   function initWorldLibrary(){
     const grid=document.getElementById('trip-grid');if(!grid)return;
-    const params=current().searchParams;
+    const params=currentParams();
     const search=document.getElementById('trip-search');if(search)search.value=params.get('q')||'';
     document.querySelectorAll('[data-library-select]').forEach(el=>{const v=params.get(el.dataset.librarySelect)||'';el.value=[...el.options].some(o=>o.value===v)?v:'';});
     const order=[...grid.children];
@@ -131,9 +132,9 @@
     const form=event.target;if(!(form instanceof HTMLFormElement)||!form.dataset.form)return;event.preventDefault();
     if(!form.reportValidity())return;const fd=new FormData(form),type=form.dataset.form;
     if(type==='world-search'){
-      const q=String(fd.get('q')||'').trim();track('atlas_search',{query:q});navigate('/trips/'+(q?'?q='+encodeURIComponent(q):''));
+      const q=String(fd.get('q')||'').trim();track('atlas_search',{query:q});navigate('/trips/'+(q?(PREVIEW?'?q=':'#q=')+encodeURIComponent(q):''));
     }else if(type==='quick-plan'){
-      const p=new URLSearchParams();for(const k of ['destination','date','days'])if(fd.get(k))p.set(k,fd.get(k));track('planner_started',{destination:fd.get('destination'),entry:'homepage'});navigate('/plan/?'+p.toString());
+      const p=new URLSearchParams();for(const k of ['destination','date','days'])if(fd.get(k))p.set(k,fd.get(k));track('planner_started',{destination:fd.get('destination'),entry:'homepage'});navigate('/plan/'+(PREVIEW?'?':'#')+p.toString());
     }else if(type==='planner'){
       plan=E.normalize({...plan,...Object.fromEntries(fd),laundry:fd.get('laundry')==='true'},D);const saved=save();syncForm();drawPlan();track('plan_updated',{destination:plan.destination,days:plan.days,style:plan.style});toast(saved?'Plan updated and saved on this browser.':'Plan updated on this page. Export it to keep a copy.');
     }else if(type==='campaign'){
