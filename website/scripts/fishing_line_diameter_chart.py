@@ -7,7 +7,7 @@ PATH = '/tools/fishing-line-diameter-chart/'
 REVIEWED = '2026-12-09'
 
 IGFA_URL = 'https://igfa.org/international-angling-rules/'
-NIST_URL = 'https://www.nist.gov/pml/owm/metric-si/unit-conversion'
+NIST_URL = 'https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9'
 MRRP_URL = 'https://mrrp.myfwc.com/'
 NY_URL = 'https://extapps.dec.ny.gov/docs/fish_marine_pdf/gsfishing2.pdf'
 NJ_URL = 'https://www.nj.gov/dep/fgw/pdf/basicfishingbook.pdf'
@@ -57,16 +57,16 @@ DIAM_SVG = '''<div class="fw-svg-wrap"><svg viewBox="0 0 680 225" role="img" ari
 
 IGFA_CLASSES = [
     ('1 kg', '2 lb', '2.20 lb', 'Ultralight panfish, trout, world-record light-tackle'),
-    ('2 kg', '4 lb', '4.41 lb', 'Stream trout, crappie, bluegill, light spinning'),
+    ('2 kg', '4 lb', '4.40 lb', 'Stream trout, crappie, bluegill, light spinning'),
     ('3 kg', '6 lb', '6.61 lb', 'Walleye jigs, finesse bass, river smallmouth'),
-    ('4 kg', '8 lb', '8.82 lb', 'All-around freshwater bass, walleye, inshore trout'),
-    ('6 kg', '12 lb', '13.23 lb', 'Heavier bass cover, redfish, snook, salmon drift'),
-    ('8 kg', '16 lb', '17.64 lb', 'Coastal stripers, pike, medium inshore baitcasting'),
-    ('10 kg', '20 lb', '22.05 lb', 'Heavy freshwater catfish, king mackerel, coastal trolling'),
-    ('15 kg', '30 lb', '33.07 lb', 'Offshore mahi, sailfish, big striped bass, surf casting'),
+    ('4 kg', '8 lb', '8.81 lb', 'All-around freshwater bass, walleye, inshore trout'),
+    ('6 kg', '12 lb', '13.22 lb', 'Heavier bass cover, redfish, snook, salmon drift'),
+    ('8 kg', '16 lb', '17.63 lb', 'Coastal stripers, pike, medium inshore baitcasting'),
+    ('10 kg', '20 lb', '22.04 lb', 'Heavy freshwater catfish, king mackerel, coastal trolling'),
+    ('15 kg', '30 lb', '33.06 lb', 'Offshore mahi, sailfish, big striped bass, surf casting'),
     ('24 kg', '50 lb', '52.91 lb', 'Stand-up offshore tuna, wahoo, white marlin, heavy reef'),
     ('37 kg', '80 lb', '81.57 lb', 'Heavy offshore trolling, blue marlin, large sharks'),
-    ('60 kg', '130 lb', '132.28 lb', 'Maximum IGFA line class: giant bluefin tuna & grander marlin'),
+    ('60 kg', '130 lb', '132.27 lb', 'Maximum IGFA line class: giant bluefin tuna & grander marlin'),
 ]
 
 REF_ROWS = [
@@ -93,10 +93,10 @@ def install(pages, root, add):
     faq = [
         ('What is the monofilament diameter equivalent of 20 lb braided fishing line?', 'Typical 20 lb braided line measures roughly 0.23 mm (0.009 in) across—nearly the same diameter as typical 6 lb monofilament. That is why a spinning reel rated for 6 lb mono holds roughly the same yardage of 20 lb braid.'),
         ('How do you convert fishing line diameter from millimeters to inches?', 'Divide millimeters by 25.4 to get inches, or multiply inches by 25.4 to get millimeters (exact NIST SP 811 definition: 1 inch = 25.4 mm). For example, 0.30 mm equals 0.0118 inches.'),
-        ('Why does IGFA list 20 lb line as 10 kg (22.05 lb) and 50 lb line as 24 kg (52.91 lb)?', 'Under IGFA International Angling Rules, world-record line classes are officially tested in metric kilograms (1 kg through 60 kg), and the traditional US pound label is the customary class name. A 10 kg class line must break at or below 10.0 kg (22.05 lb) in laboratory testing.'),
+        ('Why does IGFA list 20 lb line as 10 kg (22.04 lb) and 50 lb line as 24 kg (52.91 lb)?', 'Under IGFA International Angling Rules, world-record line classes are officially tested in metric kilograms (1 kg through 60 kg), and the traditional US pound label is the customary class name. A 10 kg class line must break at or below 10 kg (22.04 lb in the IGFA table) in laboratory testing.'),
         ('Are monofilament and fluorocarbon the exact same diameter at the same pound-test?', 'Not always. Many 100% fluorocarbon lines run slightly thinner or denser than standard nylon monofilament of the same stated pound-test, and every brand varies. Always check the exact millimeter diameter printed on your line spool before calculating reel capacity.'),
         ('When should you pair braided mainline with a fluorocarbon or monofilament leader?', 'Anglers commonly tie a 2- to 6-foot fluorocarbon or monofilament leader onto braided mainline in clear water or around rocks, oyster bars, and docks. Use our fishing knots guide to tie a Double Uni or FG knot cleanly between braid and leader.'),
-        ('How should you recycle or dispose of old fishing line?', 'Never discard monofilament or braid on shore or in the water, where loose line entangles wildlife. Cut used line into short pieces or place it in dedicated recycling bins such as Florida FWC’s Monofilament Recovery and Recycling Program (MRRP) stations.'),
+        ('How should you recycle or dispose of old fishing line?', 'Never discard monofilament or braid on shore or in the water, where loose line entangles wildlife. Put used monofilament and fluorocarbon in dedicated recycling bins such as Florida FWC’s Monofilament Recovery and Recycling Program (MRRP) stations. Braided line cannot be recycled: cut it into pieces shorter than 12 inches and put it in a covered trash bin.'),
     ]
 
     steps = [
@@ -161,8 +161,8 @@ def install(pages, root, add):
 <p class="small">Need exact reel yardage or mono backing length? Enter your spool’s printed mm directly in our <a href="/tools/fishing-line-spool-calculator/">fishing line spool capacity calculator</a>.</p></section>
 
 <section id="igfa-classes"><h2>Official IGFA line &amp; tippet classes (metric &amp; customary)</h2>
-<p>Under <a href="''' + IGFA_URL + '''">IGFA International Angling Rules</a>, world-record line classes are defined in metric kilograms (1 kg through 60 kg maximum). The table shows each official metric ceiling alongside its US customary pound-class label and exact kilogram-to-pound conversion (1 kg = 2.20462 lb, NIST).</p>
-<div class="field-table-scroll"><table class="cal-table"><thead><tr><th>IGFA metric class</th><th>US customary label</th><th>Exact metric ceiling (lb)</th><th>Typical fishing application</th></tr></thead><tbody>
+<p>Under <a href="''' + IGFA_URL + '''">IGFA International Angling Rules</a>, world-record line classes are defined in metric kilograms (1 kg through 60 kg maximum). The table shows each official metric ceiling alongside its US customary pound-class label and the pound equivalent that IGFA publishes for that class.</p>
+<div class="field-table-scroll"><table class="cal-table"><thead><tr><th>IGFA metric class</th><th>US customary label</th><th>IGFA pound equivalent</th><th>Typical fishing application</th></tr></thead><tbody>
 ''' + igfa_rows + '''
 </tbody></table></div></section>
 
@@ -185,6 +185,7 @@ def install(pages, root, add):
 <li><a href="''' + IGFA_URL + '''">International Game Fish Association (IGFA): International Angling Rules (metric line classes 1 kg–60 kg)</a></li>
 <li><a href="''' + NIST_URL + '''">NIST SP 811: Metric / SI Unit Conversion Factors (1 in = 25.4 mm exact; 1 kg = 2.20462 lb)</a></li>
 <li><a href="''' + MRRP_URL + '''">Florida FWC: Monofilament Recovery and Recycling Program (MRRP)</a></li>
+<li><a href="https://mrrp.myfwc.com/faq/">Florida FWC: MRRP questions and answers (which line can be recycled)</a></li>
 <li><a href="''' + NY_URL + '''">NYSDEC: Beginners’ Guide to Freshwater Fishing — Basic Tackle &amp; Line (PDF)</a></li>
 <li><a href="''' + NJ_URL + '''">New Jersey DEP Fish &amp; Wildlife: Basic Fishing Booklet (PDF)</a></li>
 </ul><p class="small">Sources verified ''' + REVIEWED + '''. Typical diameter ranges reflect standard published averages; always check your line manufacturer’s exact millimeter rating.</p></details>

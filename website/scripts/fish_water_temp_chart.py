@@ -98,7 +98,7 @@ SPECIES_DATA = [
     {
         'name': 'Smallmouth Bass', 'slug': '/species/smallmouth-bass/', 'group': 'coolwater',
         'feedMin': 60, 'feedMax': 75, 'spawnMin': 60, 'spawnMax': 70,
-        'feedText': 'Cool to warm rivers & lakes', 'spawnText': 'Exceeds 60°F (MDC / TPWD)',
+        'feedText': 'Cool to warm rivers & lakes', 'spawnText': 'Exceeds 60°F (MDC); approaches 60°F (TPWD)',
         'srcLabel': 'MDC Field Guide', 'srcUrl': MDC_SMB
     },
     {
@@ -115,7 +115,7 @@ SPECIES_DATA = [
     },
     {
         'name': 'Black Crappie', 'slug': '/species/black-crappie/', 'group': 'warmwater',
-        'feedMin': 65, 'feedMax': 75, 'spawnMin': 56, 'spawnMax': 65,
+        'feedMin': 70, 'feedMax': 75, 'spawnMin': 56, 'spawnMax': 65,
         'feedText': '70–75°F (Florida FWC)', 'spawnText': '>56°F (MDC); 60°F (TPWD); 62–65°F (FWC)',
         'srcLabel': 'MDC · FWC', 'srcUrl': MDC_CRAPPIE
     },
@@ -169,8 +169,8 @@ SPECIES_DATA = [
     },
     {
         'name': 'Northern Pike', 'slug': '/species/northern-pike/', 'group': 'coolwater',
-        'feedMin': 60, 'feedMax': 65, 'spawnMin': 38, 'spawnMax': 50,
-        'feedText': 'Prefers 60–65°F water (MN DNR)', 'spawnText': 'Early spring in shallow marshes (MDC)',
+        'feedMin': 60, 'feedMax': 65, 'spawnMin': 40, 'spawnMax': 50,
+        'feedText': 'Prefers 60–65°F water (MN DNR)', 'spawnText': 'About 40–50°F in April and May (MN DNR); early spring in shallow marshes (MDC)',
         'srcLabel': 'Minnesota DNR', 'srcUrl': MN_PIKE
     },
     {
@@ -182,7 +182,7 @@ SPECIES_DATA = [
     {
         'name': 'Rainbow Trout', 'slug': '/species/rainbow-trout/', 'group': 'coldwater',
         'feedMin': 45, 'feedMax': 65, 'spawnMin': 42, 'spawnMax': 55,
-        'feedText': 'Requires water constantly <70°F (MDC / TPWD)', 'spawnText': 'Eggs hatch ~21 days at 55°F (TPWD)',
+        'feedText': 'Needs water constantly <70°F (MDC); does best below 70°F (TPWD)', 'spawnText': 'Eggs hatch ~21 days at 55°F (TPWD)',
         'srcLabel': 'MDC · TPWD', 'srcUrl': MDC_RBT
     },
     {
@@ -202,9 +202,9 @@ SPECIES_DATA = [
 
 def install(pages, root, add):
     faq = [
-        ('What water temperature do largemouth and smallmouth bass spawn at?', 'Minnesota DNR and Texas Parks & Wildlife document largemouth bass beginning to build nests when water temperatures reach about 60°F, while Florida FWC lists a 62–75°F spawning range (65–80°F preferred feeding). Missouri Department of Conservation and TPWD list smallmouth bass spawning once water exceeds 60°F.'),
+        ('What water temperature do largemouth and smallmouth bass spawn at?', 'Minnesota DNR and Texas Parks & Wildlife document largemouth bass beginning to build nests when water temperatures reach about 60°F, while Florida FWC lists a 62–75°F spawning range (65–80°F preferred feeding). Missouri Department of Conservation lists smallmouth bass spawning once water exceeds 60°F, and TPWD says males move into spawning areas when water approaches 60°F.'),
         ('What water temperature triggers walleye and crappie spawning?', 'Texas Parks & Wildlife notes walleye begin spawning at 45–50°F and MDC cites temperatures exceeding 46°F. For crappie, MDC lists spawning once water exceeds 56°F, TPWD cites 60°F, and Florida FWC lists 62–65°F for black crappie.'),
-        ('At what water temperature do trout become stressed?', 'Both Missouri Department of Conservation and Texas Parks & Wildlife state that rainbow and brown trout require waters staying below 70°F. During warm summer flows, anglers should check water temperature with a stream thermometer and avoid playing coldwater trout to exhaustion when water approaches 70°F.'),
+        ('At what water temperature do trout become stressed?', 'Missouri Department of Conservation states that rainbow trout require waters that are constantly below 70°F and stocks brown trout in waters that generally remain less than 70°F. Texas Parks & Wildlife says rainbow trout do best where the water remains below 70°F. During warm summer flows, anglers should check water temperature with a stream thermometer and avoid playing coldwater trout to exhaustion when water approaches 70°F.'),
         ('What is a Montana FWP Hoot Owl fishing restriction?', 'Montana Fish, Wildlife & Parks issues Hoot Owl fishing restrictions on thermally stressed or low-flow rivers, prohibiting all fishing each day from 2:00 p.m. to midnight so fish are not handled during peak afternoon water temperatures.'),
         ('What water temperature do bluegill and channel catfish spawn at?', 'Bluegill begin spawning around 70°F according to TPWD (75–85°F on Florida FWC’s chart), while channel catfish wait for warm summer water—spawning at 75°F per Minnesota DNR, MDC, and TPWD (72–82°F per Florida FWC).'),
         ('How do you convert water temperature between Fahrenheit and Celsius?', 'Subtract 32 from the Fahrenheit reading and multiply by 5/9 to get Celsius (°C = (°F − 32) × 5/9). For example, 70°F equals 21.1°C, and 60°F equals 15.6°C.'),
@@ -212,7 +212,7 @@ def install(pages, root, add):
 
     steps = [
         ('Measure water temperature where fish actually hold', 'Dip a stream or boat thermometer below the sun-warmed top inch—or check a USGS stream gauge—because shallow coves warm much faster than main-lake channels.'),
-        ('Enter your temperature in the interactive finder above', 'Read which coldwater, coolwater, or warmwater species are in their agency-documented spawning or preferred feeding window.'),
+        ('Enter your temperature in the interactive finder above', 'Read which coldwater, coolwater, or warmwater species are in their spawning or preferred feeding window.'),
         ('Watch the 70°F coldwater threshold on trout rivers', 'If your stream thermometer approaches 70°F, switch to warmwater species like smallmouth bass or carp and check state agency closures such as Montana FWP Hoot Owl hours (2:00 p.m.–midnight).'),
         ('Pair water temperature with seasonal access and licence rules', 'Check our fishing calendar for sunrise/sunset and moon phases, and verify seasonal spawning closures in your state fishing regulations before heading out.'),
     ]
@@ -233,7 +233,7 @@ def install(pages, root, add):
 
     payload = json.dumps(SPECIES_DATA, ensure_ascii=False).replace('</', '<\\/')
     body = STYLE + '''<div class="tide-page"><section class="tide-hero"><div class="wrap"><span class="eyebrow">CASTWARD / FIELD TOOLS</span><h1>Fish water temperature chart: spawning &amp; active temps</h1>
-<p class="tide-lead">Check which freshwater game fish are spawning, actively feeding, or entering heat stress at your current water temperature. Every range comes straight from <a href="''' + FWC_TEMP + '''">Florida FWC</a>, <a href="''' + MN_PIKE + '''">Minnesota DNR</a>, <a href="''' + MDC_WALLEYE + '''">Missouri Department of Conservation</a>, <a href="''' + TPWD_WALLEYE + '''">Texas Parks &amp; Wildlife</a>, and <a href="''' + MT_HOOT + '''">Montana FWP</a>.</p></div></section>
+<p class="tide-lead">Check which freshwater game fish are spawning, actively feeding, or entering heat stress at your current water temperature. Each range marked with an agency name comes from <a href="''' + FWC_TEMP + '''">Florida FWC</a>, <a href="''' + MN_PIKE + '''">Minnesota DNR</a>, <a href="''' + MDC_WALLEYE + '''">Missouri Department of Conservation</a>, <a href="''' + TPWD_WALLEYE + '''">Texas Parks &amp; Wildlife</a>, and <a href="''' + MT_HOOT + '''">Montana FWP</a>.</p></div></section>
 <section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Water temperature sections"><a href="#temp-finder">Temp finder</a> · <a href="#spectrum">Visual chart</a> · <a href="#species-table">Species table</a> · <a href="#coldwater-rules">Trout &amp; Hoot Owl</a> · <a href="#how-to-use">How to use</a> · <a href="#temp-faq">Questions</a></nav>
 
@@ -271,7 +271,7 @@ def install(pages, root, add):
 
 <section id="coldwater-rules"><h2>Coldwater thermal limits &amp; Hoot Owl restrictions</h2>
 <div class="field-table-scroll"><table class="cal-table"><thead><tr><th>Coldwater threshold / rule</th><th>Agency guidance</th><th>Primary source</th></tr></thead><tbody>
-<tr><th scope="row">Rainbow &amp; brown trout (&lt;70°F)</th><td>MDC and TPWD note that rainbow and brown trout require waters staying below 70°F; at 55°F rainbow trout eggs hatch in roughly 21 days.</td><td><a href="''' + MDC_RBT + '''">MDC Rainbow Trout</a> · <a href="''' + TPWD_RBT + '''">TPWD</a></td></tr>
+<tr><th scope="row">Rainbow &amp; brown trout (&lt;70°F)</th><td>MDC notes that rainbow trout require waters constantly below 70°F and stocks brown trout in waters that generally remain less than 70°F; TPWD says rainbow trout do best below 70°F and that at about 55°F rainbow trout eggs hatch in roughly 21 days.</td><td><a href="''' + MDC_RBT + '''">MDC Rainbow Trout</a> · <a href="''' + TPWD_RBT + '''">TPWD</a></td></tr>
 <tr><th scope="row">Montana FWP Hoot Owl restriction</th><td>Prohibits fishing daily from 2:00 p.m. to midnight on affected drought-stressed trout rivers to protect fish during peak afternoon heat.</td><td><a href="''' + MT_HOOT + '''">Montana FWP Waterbody Restrictions</a></td></tr>
 <tr><th scope="row">Burbot (&lt;70°F summer)</th><td>Typically requires water temperatures below 70°F during summer, becomes most active in winter, and spawns mid-winter under ice.</td><td><a href="''' + MN_BURBOT + '''">Minnesota DNR Burbot</a></td></tr>
 <tr><th scope="row">Lake whitefish (&lt;45°F fall spawn)</th><td>Fall spawner (mid-October to early December) once shallow water drops below 45°F over gravel and rubble shoals.</td><td><a href="''' + MN_WFISH + '''">Minnesota DNR Lake Whitefish</a></td></tr>

@@ -38,12 +38,12 @@
 
     var alertHtml = '';
     if (tempF >= 70) {
-      alertHtml = '<div class="fw-alert"><strong>Coldwater caution (&ge;70°F / 21.1°C):</strong> Rainbow trout, brown trout, and burbot require waters staying below 70°F (MDC / TPWD / MN DNR). Check state river restrictions such as Montana FWP Hoot Owl hours (2:00 p.m.–midnight) and consider targeting warmwater fish instead.</div>';
+      alertHtml = '<div class="fw-alert"><strong>Coldwater caution (&ge;70°F / 21.1°C):</strong> Rainbow trout need water constantly below 70°F (MDC), brown trout waters generally stay below 70°F (MDC), and burbot typically need water below 70°F in summer (MN DNR). Check state river restrictions such as Montana FWP Hoot Owl hours (2:00 p.m.–midnight) and consider targeting warmwater fish instead.</div>';
     }
 
     out.innerHTML =
       '<p class="fw-res-main"><strong>Water temperature:</strong> ' + tempF.toFixed(1) + '°F (' + tempC.toFixed(1) + '°C)</p>' +
-      '<p class="fw-res-sub"><strong>In documented spawning window (' + spawning.length + '):</strong> ' + (spawning.length ? esc(spawning.join(', ')) : 'None in this filter at ' + tempF.toFixed(0) + '°F') + '.</p>' +
+      '<p class="fw-res-sub"><strong>In spawning window (' + spawning.length + '):</strong> ' + (spawning.length ? esc(spawning.join(', ')) : 'None in this filter at ' + tempF.toFixed(0) + '°F') + '.</p>' +
       '<p class="fw-res-sub"><strong>In preferred / active range (' + feeding.length + '):</strong> ' + (feeding.length ? esc(feeding.join(', ')) : 'Few active species in this filter at ' + tempF.toFixed(0) + '°F') + '.</p>' +
       alertHtml;
   }

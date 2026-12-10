@@ -24,7 +24,7 @@
     ny: {
       title: 'New York (NYSDEC)',
       limitOz: 0.5,
-      rule: 'Retail sale of small lead sinkers under 1/2 oz (14.17 g) is prohibited statewide; NYSDEC encourages non-lead weights to protect waterfowl.'
+      rule: 'Retail sale of small lead sinkers under 1/2 oz (14.17 g) is prohibited statewide; NYSDEC notes that lead sinkers can be dangerous to waterfowl and that many sinkers not made of lead are now available.'
     },
     yell: {
       title: 'Yellowstone National Park (NPS)',
@@ -34,7 +34,7 @@
     other: {
       title: 'Other US states & general waters',
       limitOz: 0,
-      rule: 'Confirm state and refuge-specific tackle rules before fishing; state agencies including TPWD and NYSDEC recommend non-lead tungsten, tin, steel, or bismuth sinkers wherever possible.'
+      rule: 'Confirm state and refuge-specific tackle rules before fishing; Texas Parks and Wildlife says to use lead-free sinkers when possible; tungsten, tin, steel, and bismuth are common lead-free choices.'
     }
   };
 

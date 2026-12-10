@@ -337,7 +337,7 @@ CURATED_KITS = {
             ('Lead-Free Tin / Bismuth Split-Shot Assortment', 'non lead tin split shot fishing sinkers assortment', 'Safe alternative to lead split shot for trout, panfish, and non-lead state waters.'),
             ('Tungsten Bullet Weights Assortment', 'tungsten bullet weights bass fishing kit 1/8 1/4 3/8 oz', 'Compact high-density profile transmits sharp bottom feel on weedless bass rigs.'),
             ('Non-Lead Egg & Bank Sinker Kit', 'non lead steel egg bank sinkers fishing kit', 'Keeps bottom rigs anchored in river currents and around rocks without lead.'),
-            ('Surf Pyramid Sinkers Assortment (2–4 oz)', 'pyramid fishing sinkers 2 oz 3 oz 4 oz surf', 'Digs cleanly into sandy surf beaches when casting into moving coastal tides.'),
+            ('Lead-Free Surf Pyramid Sinkers (2–4 oz)', 'lead free pyramid sinkers surf fishing 2 oz 3 oz 4 oz', 'Digs cleanly into sandy surf beaches when casting into moving coastal tides.'),
             ('Split-Shot Pliers & Line Cutters', 'fishing pliers split shot crimper stainless', 'Crimps and removes split shot cleanly without damaging monofilament or using teeth.'),
         ],
     },
@@ -360,7 +360,7 @@ CURATED_KITS = {
         'items': [
             ('Saltwater Offshore Spinning Reel (5000–6000)', 'saltwater spinning reel 5000 6000 offshore', 'Pitches jigs and cut bait quickly when schoolie mahi appear alongside the boat.'),
             ('Offshore Trolling Skirts & Bucktail Jigs', 'mahi mahi trolling lures skirts bucktail jigs', 'Proven offshore spreads and pitch baits along Gulf Stream weedlines and floating debris.'),
-            ('Fluorocarbon Leader Spool (30–50 lb)', '40 lb fluorocarbon saltwater fishing leader', 'Handles mahi acrobatics and abrasive bills without spooking clear-water schools.'),
+            ('Fluorocarbon Leader Spool (30–50 lb)', '40 lb fluorocarbon saltwater fishing leader', 'Handles mahi jumps and boatside abrasion without spooking clear-water schools.'),
             ('Polarized Blue-Mirror Offshore Sunglasses', 'polarized blue mirror offshore fishing sunglasses', 'Helps spot floating sargassum weedlines, diving birds, and lit-up mahi below the surface.'),
         ],
     },
@@ -415,7 +415,7 @@ CURATED_KITS = {
         'items': [
             ('Inline Circle Hooks (5/0–7/0 Saltwater)', 'inline circle hooks 6/0 7/0 saltwater fishing', 'Cleanly hooks bottom-feeding gummy sharks on fresh fish fillets or squid strips.'),
             ('Heavy Monofilament Trace Leader (40–60 lb)', '50 lb monofilament fishing leader saltwater', 'Stands up to gummy shark crushing plates and abrasive sandy-channel bottoms.'),
-            ('Non-Lead Sinkers & Heavy Swivels Kit', 'saltwater bottom fishing sinkers swivels beads kit', 'Holds bait anchored on tide-swept channels and bay drop-offs.'),
+            ('Bottom Sinkers & Heavy Swivels Kit', 'saltwater bottom fishing sinkers swivels beads kit', 'Holds bait anchored on tide-swept channels and bay drop-offs.'),
             ('Waterproof Fish Measuring Mat / Ruler', 'waterproof fish measuring mat ruler cm inches', 'Verifies legal partial-length measurements accurately before keeping any catch.'),
         ],
     },
@@ -436,7 +436,7 @@ CURATED_KITS = {
         'intro': 'Large river and lake catfish demand thick abrasion-resistant mainline, strong swivels, and unhooking mats for safe release.',
         'items': [
             ('Heavy Braided Mainline (50–80 lb)', '65 lb braided fishing line 300 yards', 'Built for heavy river snags and powerful bottom-hugging catfish runs.'),
-            ('Heavy-Duty Catfish Circle & Treble Terminal Kit', 'heavy duty catfish swivels beads sinker slides', 'Keeps bottom rigs tangle-free and reliable under high drag pressure.'),
+            ('Heavy-Duty Catfish Swivel, Bead & Sinker-Slide Kit', 'heavy duty catfish swivels beads sinker slides', 'Keeps bottom rigs tangle-free and reliable under high drag pressure.'),
             ('Padded Fish Unhooking Mat & Landing Gloves', 'padded fish unhooking mat catfish landing gloves', 'Protects large catch-and-release catfish on rocky banks and shields hands from abrasive pads.'),
             ('Waterproof Rechargeable Night Headlamp', 'waterproof rechargeable fishing headlamp red light', 'Essential for dusk and overnight bank sessions when catfish feed actively.'),
         ],
@@ -625,7 +625,7 @@ CURATED_KITS = {
             ('8-Strand Braided Mainline Spool (15–30 lb)', '8 strand braided fishing line 20 lb 300 yards', 'Thin diameter boosts casting distance and spool capacity vs equivalent-test mono.'),
             ('100% Fluorocarbon Leader Spool (8–20 lb)', '100 percent fluorocarbon fishing leader line spool', 'Matches your mainline strength while adding underwater stealth and rock resistance.'),
             ('Clear Monofilament Mainline / Backing Spool (6–12 lb)', 'clear monofilament fishing line spool 8 lb 10 lb', 'Forgiving stretch for treble-hook lures and reliable non-slip arbor backing under braid.'),
-            ('Serrated Braid Scissors & Digital Micrometer / Caliper', 'serrated fishing braid scissors stainless', 'Cuts slick braided fibers cleanly without fraying before tying leader knots.'),
+            ('Serrated Braid Scissors', 'serrated fishing braid scissors stainless', 'Cuts slick braided fibers cleanly without fraying before tying leader knots.'),
         ],
     },
     '/tools/fish-water-temperature-chart/': {

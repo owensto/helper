@@ -10,7 +10,7 @@ PA_FLY = 'https://www.pa.gov/agencies/fishandboat/fishing/basics/fly-fishing'
 TPWD_BOOK = 'https://tpwd.texas.gov/publications/pwdpubs/media/pwd_bk_k0700_0639d.pdf'
 NY_CATSKILLS = 'https://extapps.dec.ny.gov/docs/fish_marine_pdf/ffthecatskills.pdf'
 FFI_URL = 'https://www.flyfishersinternational.org/Learn-About-Fly-Fishing/Overview/Fly-Fishing-Basics'
-NIST_URL = 'https://www.nist.gov/pml/owm/metric-si/unit-conversion/approximate-conversions-us-customary-measures-metric'
+NIST_URL = 'https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9'
 
 
 def asset(root, name):
@@ -70,7 +70,7 @@ def install(pages, root, add):
     faq = [
         ('How are fly line weights measured in grains?', 'Under the AFFTA (formerly AFTMA) single-hand fly line standard, line weight is set by the mass in grains of the first 30 feet of the fly line (excluding any level front tip). For example, a standard 5-weight fly line weighs 140 grains (tolerance 134–146 grains, or 9.07 grams) across its first 30 feet.'),
         ('What fly line weight is best for beginners and trout fishing?', 'A 9-foot 5-weight rod matched with a WF5F (Weight-Forward, 5-weight, Floating) line is the most versatile freshwater setup. Pennsylvania Fish & Boat Commission notes that 7.5- to 9-foot fly rods paired with 4-, 5-, or 6-weight lines are reliable choices for trout-sized flies.'),
-        ('What is the difference between a fly leader and tippet?', 'As explained by Pennsylvania Fish & Boat Commission, the leader is the tapered section of monofilament or fluorocarbon tied between the fly line and the tippet, while the tippet is the thin terminal section tied to the end of the leader where you tie on your fly. Replacing tippet extends the life of your tapered leader.'),
+        ('What is the difference between a fly leader and tippet?', 'As explained by Pennsylvania Fish & Boat Commission, the leader is the tapered section of fishing line tied between the fly line and the tippet, while the tippet is the thin terminal section tied to the end of the leader where you tie on your fly. Replacing tippet extends the life of your tapered leader.'),
         ('How does the X-size tippet chart work?', 'On the standard X-scale, higher X numbers mean thinner line diameters following the formula diameter (inches) = 0.011 − (0.001 × X). For instance, 0X is 0.011 in (0.279 mm), 5X is 0.006 in (0.152 mm), and 7X is 0.004 in (0.102 mm). Breaking strength varies by nylon vs fluorocarbon brand, so check your tippet spool for exact pound-test.'),
         ('Should you buy a Weight-Forward (WF) or Double-Taper (DT) fly line?', 'Weight-Forward (WF) lines concentrate mass in the front head followed by a thin running line, making them easier to cast into wind, punch heavier flies, and shoot line farther. Double-Taper (DT) lines have symmetric tapers on both ends, letting you reverse the line on the reel when one end wears and offering delicate short-range presentations on quiet streams.'),
         ('What do fly line codes like WF5F or WF8S mean?', 'The first letters name the taper (WF = Weight-Forward, DT = Double-Taper), the number is the AFFTA line weight (1 through 12 matching your rod rating), and the final letter names buoyancy (F = Floating, I = Intermediate, S = Sinking, F/S = Sink-Tip).'),
@@ -80,7 +80,7 @@ def install(pages, root, add):
         ('Match the fly line weight number to the number printed on your fly rod', 'Because fly fishing casts the weight of the line rather than the lure (TPWD), match a 5-weight rod with a 5-weight fly line unless your rod blank specifies otherwise.'),
         ('Pick a Weight-Forward Floating (WF-F) line first', 'A floating Weight-Forward line handles dry flies, nymphs under indicators, and light streamers on rivers and lakes before you ever need specialty sink-tip lines.'),
         ('Attach a 7.5- to 9-foot tapered leader to the fly line', 'Connect the thick butt end of a tapered leader to the welded loop at the front of your fly line with a loop-to-loop handshake connection.'),
-        ('Add tippet sized to your fly hook (divide hook size by 3 or 4)', 'Tie 18 to 24 inches of tippet onto the leader with a Double Surgeon’s or Blood knot—for example, 5X tippet for #16–#20 trout flies or 7X for tiny midges as noted in NYSDEC’s Catskills guide.'),
+        ('Add tippet sized to your fly hook (divide hook size by 3 or 4)', 'Tie 18 to 24 inches of tippet onto the leader with a Double Surgeon’s or Blood knot—for example, 5X tippet for #16–#20 trout flies. NYSDEC’s Catskills guide pairs a size #22 midge or Griffith’s Gnat with 7X tippet.'),
     ]
 
     affta_rows = [
@@ -159,7 +159,7 @@ def install(pages, root, add):
 
 <section id="taper-diagram"><h2>Fly line taper profiles &amp; complete rig order</h2>
 ''' + FLY_SVG + '''
-<p>Unlike spinning or baitcasting gear, fly fishing casts the weighted fly line itself (<a href="''' + TPWD_BOOK + '''">TPWD Basic Fishing Booklet</a>). <a href="''' + PA_FLY + '''">Pennsylvania Fish &amp; Boat Commission</a> outlines the five-part rig order from reel to fly: backing, numbered fly line, tapered leader, fine tippet, and artificial fly.</p></section>
+<p>Unlike spinning or baitcasting gear, fly fishing casts the weighted fly line itself (<a href="''' + TPWD_BOOK + '''">TPWD Basic Fishing Booklet</a>). <a href="''' + PA_FLY + '''">Pennsylvania Fish &amp; Boat Commission</a> describes the fly reel, the numbered fly line, the tapered leader, and the tippet that the fly is tied to.</p></section>
 
 <section id="tippet-chart"><h2>Fly fishing tippet size chart (0X to 8X)</h2>
 <p>Standard X-scale tippet diameters follow <code>diameter (in) = 0.011 − (0.001 × X)</code>. Breaking strength varies across nylon and fluorocarbon brands at the same diameter, so verify the exact pound-test printed on your tippet spool.</p>
@@ -178,8 +178,8 @@ def install(pages, root, add):
 <li><a href="''' + PA_FLY + '''">Pennsylvania Fish &amp; Boat Commission: Fly Fishing Basics (rods, line weight, leader &amp; tippet)</a></li>
 <li><a href="''' + TPWD_BOOK + '''">Texas Parks and Wildlife Department: Basic Fishing Booklet — Fly Rods (PDF)</a></li>
 <li><a href="''' + NY_CATSKILLS + '''">NYSDEC: Fly Fishing the Catskills (PDF)</a></li>
-<li><a href="''' + FFI_URL + '''">Fly Fishers International: Fly Fishing Basics &amp; Equipment Overview</a></li>
-<li><a href="''' + NIST_URL + '''">National Institute of Standards and Technology (NIST): US Customary to Metric Conversions</a></li>
+<li><a href="''' + FFI_URL + '''">Fly Fishers International: Learn About Fly Fishing</a></li>
+<li><a href="''' + NIST_URL + '''">NIST SP 811 Appendix B.9: Conversion Factors (1 grain = 64.79891 mg)</a></li>
 </ul><p class="small">Sources verified ''' + REVIEWED + '''. Some specialty saltwater and streamer fly lines are intentionally weighted half a size heavy; check the grain weight printed on the box.</p></details>
 
 <script type="application/ld+json">''' + json.dumps({

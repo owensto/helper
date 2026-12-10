@@ -19,7 +19,7 @@
       length: '5 ft 6 in to 7 ft',
       line: '4 to 6 lb monofilament',
       lure: '1/32 to 1/8 oz (tiny jigs, bobber rigs, No. 6–10 hooks)',
-      why: 'Minnesota DNR recommends a light spinning rod loaded with 4-pound monofilament for sunfish and crappie; a forgiving tip prevents tearing soft paper-like crappie mouths.'
+      why: 'Minnesota DNR recommends a light spinning rod loaded with 4-pound monofilament for sunfish; on crappie, a forgiving tip prevents tearing soft paper-like crappie mouths.'
     },
     'walleye': {
       fish: 'Walleye & sauger',
@@ -64,7 +64,7 @@
       length: '7 ft to 8 ft',
       line: '15 to 30+ lb monofilament or 30–50 lb braid',
       lure: '1/2 to 3 oz (cut bait, stink bait, Carolina or Santee rigs)',
-      why: 'Minnesota DNR notes catfish rods at 7 feet or slightly longer combine casting distance, bite sensitivity, and backbone; Virginia DWR notes heavy baitcasting rods with 30+ lb line for large river catfish.'
+      why: 'Minnesota DNR notes catfish rods at 7 feet or slightly longer combine casting distance, bite sensitivity, and backbone; Virginia DWR says to use heavy tackle with cut bait or peeler crabs for blue catfish.'
     },
     'muskie': {
       fish: 'Muskellunge (muskie)',

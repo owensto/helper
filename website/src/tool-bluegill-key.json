@@ -8,7 +8,7 @@
   "redear": "redear sunfish / shellcracker (Lepomis microlophus)",
   "green": "green sunfish (Lepomis cyanellus)"
  },
- "note": "Sunfish frequently hybridize in ponds and lakes, producing mixed ear-flap and fin traits. Check local panfish limits before keeping fish.",
+ "note": "This key compares the traits on the cited agency pages; it is not a legal identification. Check local panfish limits before keeping fish.",
  "traits": [
   {
    "id": "mouth",
@@ -39,7 +39,7 @@
    "question": "What does the ear flap (gill-cover tab) look like?",
    "options": [
     {
-     "label": "Solid black, moderately prolonged ear flap (no red or orange edge)",
+     "label": "Black, moderately prolonged ear flap",
      "points": {
       "bluegill": 3,
       "redear": 0,
@@ -79,7 +79,7 @@
      }
     },
     {
-     "label": "Short and rounded pectoral fin",
+     "label": "Rounded pectoral fin",
      "points": {
       "bluegill": 0,
       "redear": 0,
@@ -88,7 +88,13 @@
     }
    ],
    "sourceLabel": "Missouri Department of Conservation: green sunfish",
-   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/green-sunfish"
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/green-sunfish",
+   "moreSources": [
+    {
+     "label": "USGS Nonindigenous Aquatic Species: redear sunfish",
+     "url": "https://nas.er.usgs.gov/queries/FactSheet.aspx?SpeciesID=390"
+    }
+   ]
   },
   {
    "id": "dorsal",

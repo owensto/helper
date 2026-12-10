@@ -8,14 +8,14 @@
   "brown": "brown trout (Salmo trutta)",
   "brook": "brook trout (Salvelinus fontinalis)"
  },
- "note": "The key matches traits from agency species profiles and is not a legal identification. Lake-run or ocean-run steelhead and brown trout can appear bright silver with faint spots. Check local regulations before keeping any trout.",
+ "note": "The key matches traits from agency species profiles and is not a legal identification. Lake-run brown trout are mostly silver, and their body spots are often hard to see. Check local regulations before keeping any trout.",
  "traits": [
   {
    "id": "spots",
    "question": "Are the body spots darker or lighter than the background?",
    "options": [
     {
-     "label": "Dark spots on a lighter olive, silver, or golden body",
+     "label": "Dark spots on a lighter background",
      "points": {
       "rainbow": 2,
       "brown": 2,
@@ -111,7 +111,7 @@
      }
     },
     {
-     "label": "Light fins without a white-and-black edge",
+     "label": "Light pectoral fins without a white-and-black edge",
      "points": {
       "rainbow": 0,
       "brown": 2,

@@ -6,7 +6,7 @@ from html import escape as E
 PATH = '/tools/fishing-sinker-weight-chart/'
 REVIEWED = '2026-12-09'
 
-NIST_URL = 'https://www.nist.gov/pml/owm/metric-si/unit-conversion/approximate-conversions-us-customary-measures-metric'
+NIST_URL = 'https://www.nist.gov/document/2027-hb-44-appendix-c'
 NH_URL = 'https://gc.nh.gov/rsa/html/XVIII/211/211-13-b.htm'
 ME_URL = 'https://legislature.maine.gov/statutes/12/title12sec12664.html'
 VT_URL = 'https://legislature.vermont.gov/statutes/section/10/111/04606'
@@ -87,14 +87,14 @@ def install(pages, root, add):
     faq = [
         ('How many grams are in 1 ounce of fishing weight?', 'By the exact NIST avoirdupois conversion, 1 ounce equals 28.349523125 grams (commonly rounded to 28.35 g) and 437.5 grains. So a 1/4 oz sinker weighs 7.09 grams, a 1/2 oz sinker weighs 14.17 grams, and a 1/8 oz jighead weighs 3.54 grams.'),
         ('Which US states and parks ban small lead fishing sinkers?', 'New Hampshire (RSA 211:13-b) bans using lead sinkers and lead jigs weighing 1 oz or less in all fresh waters. Maine (12 M.R.S. § 12664, effective September 1, 2026) bans using bare or painted lead sinkers and lead jigs weighing 1 oz or less or measuring 2.5 inches or less on inland waters. Vermont (10 V.S.A. § 4606(g)) bans using lead sinkers weighing 1/2 oz or less in State waters. New York restricts retail sale of lead sinkers under 1/2 oz. Yellowstone National Park (NPS) prohibits leaded split shot, lead-molded jigs, and soft lead nymph ribbon regardless of weight.'),
-        ('How much sinker weight should you put on your fishing line?', 'Use the smallest weight that lets you cast and hold your bait at the target depth. Both NYSDEC and New Jersey DEP Fish & Wildlife note that heavier weights create more resistance that can cause fish to drop the bait, while swift current or strong wind calls for stepping up slightly in weight.'),
+        ('How much sinker weight should you put on your fishing line?', 'Use the smallest weight that lets you cast and hold your bait at the target depth. NYSDEC notes that the larger the weight, the more resistance the fish feels. New Jersey DEP Fish & Wildlife notes that windy weather or swift water needs more weight.'),
         ('How far above the hook should you place a split-shot sinker?', 'Texas Parks and Wildlife’s basic fishing booklet recommends placing a sinker roughly 4 inches above the hook on a standard live-bait rig so the bait looks natural. Always crimp split shot gently with pliers—never bite sinkers closed with your teeth.'),
         ('Why do split-shot size numbers differ between tackle brands?', 'Unlike ounce and gram weights, split-shot size labels (such as BB, #7, #5, or 3/0) are not governed by a single global standard and shift slightly across tin, tungsten, bismuth, and lead alloys. Always match your rig by actual ounce or gram mass rather than relying on a split-shot number alone.'),
         ('What are the best non-lead alternatives to lead fishing sinkers?', 'Tungsten is denser than lead, giving a smaller profile and sharper bottom feel for jigs and bullet weights. Bismuth-tin, tin, steel, and molybdenum split shot and bank sinkers are widely accepted in non-lead waters including Yellowstone National Park, New Hampshire, Maine, and Vermont.'),
     ]
 
     steps = [
-        ('Start with the lightest weight that reaches your depth', 'Cast with the smallest sinker that gets your bait into the strike zone; NYSDEC and NJDEP both emphasize minimizing resistance so fish hold the bait longer.'),
+        ('Start with the lightest weight that reaches your depth', 'Cast with the smallest sinker that gets your bait into the strike zone; NYSDEC and NJDEP both say to use only the weight you need, and NYSDEC notes that a larger weight makes more resistance for the fish to feel.'),
         ('Pick a sinker profile matched to the bottom and current', 'Use split shot for light bobber and trout rigs, bullet weights for weeds, sliding egg sinkers for bottom bait, pyramid sinkers for sandy surf, and bank sinkers around rock or vertical drops.'),
         ('Check state and park non-lead tackle laws before rigging', 'Switch to tungsten, tin, steel, or bismuth-tin weights whenever fishing New Hampshire, Maine, Vermont, New York, Yellowstone National Park, or loon-habitat lakes.'),
         ('Attach sinkers carefully without nicking the line', 'Crimp split shot softly with pliers (never teeth) roughly 4 inches above the hook on basic bait rigs, or slide an egg/bullet weight above a bead and swivel so line slides freely.'),
@@ -176,7 +176,7 @@ def install(pages, root, add):
 <tr><th scope="row">New Hampshire</th><td>Prohibits using any lead sinker or lead jig weighing 1 oz or less (bare, painted, coated, or skirted) in all fresh waters, including interstate waters; fine up to $250. Excludes lead-core line, spinnerbaits, buzzbaits, spoons, poppers, plugs, and flies.</td><td><a href="''' + NH_URL + '''">NH RSA 211:13-b</a></td></tr>
 <tr><th scope="row">Maine</th><td>Beginning September 1, 2026 (PL 2025, c. 563), prohibits using any lead sinker or lead jig (bare, painted, coated, or skirted) weighing 1 oz or less OR measuring 2-1/2 inches or less on inland waters; civil fine $100–$500.</td><td><a href="''' + ME_URL + '''">Maine 12 M.R.S. § 12664</a></td></tr>
 <tr><th scope="row">Vermont</th><td>Prohibits using any lead sinker weighing 1/2 oz or less in any State waters. Excludes weighted fly line, lead-core line, downrigger cannonballs, weighted flies, lures, spoons, and jig heads.</td><td><a href="''' + VT_URL + '''">Vermont 10 V.S.A. § 4606(g)</a></td></tr>
-<tr><th scope="row">New York</th><td>Small lead sinkers under 1/2 oz cannot be sold at retail statewide; NYSDEC encourages non-lead weights on all waters.</td><td><a href="''' + NY_URL + '''">NYSDEC Beginners’ Guide (PDF)</a></td></tr>
+<tr><th scope="row">New York</th><td>Small lead sinkers under 1/2 oz cannot be sold at retail statewide; NYSDEC notes that many sinkers not made of lead are now available.</td><td><a href="''' + NY_URL + '''">NYSDEC Beginners’ Guide (PDF)</a></td></tr>
 <tr><th scope="row">Yellowstone National Park</th><td>Prohibits leaded split-shot sinkers, weighted jigs (lead molded to a hook), and soft lead-weighted nymph ribbon. Permits bismuth-tin, molybdenum, or tungsten non-toxic weights, plus lead-core line and heavy (&gt; 4 lb) downrigger weights.</td><td><a href="''' + NPS_URL + '''">NPS Yellowstone Fishing Rules</a></td></tr>
 </tbody></table></div></section>
 
@@ -187,7 +187,7 @@ def install(pages, root, add):
 <section id="sinker-faq"><h2>Fishing sinker &amp; weight questions</h2>''' + ''.join(f'<details><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in faq) + '''</section>
 
 <details class="cal-sources"><summary>Sources (8)</summary><ul class="field-sources">
-<li><a href="''' + NIST_URL + '''">National Institute of Standards and Technology (NIST): US Customary to Metric Conversions</a></li>
+<li><a href="''' + NIST_URL + '''">NIST Handbook 44, Appendix C: General Tables of Units of Measurement</a></li>
 <li><a href="''' + NH_URL + '''">New Hampshire Revised Statutes Annotated (RSA) 211:13-b: Lead Fishing Sinkers and Jigs</a></li>
 <li><a href="''' + ME_URL + '''">Maine Revised Statutes Title 12, § 12664: Unlawful Use of Lead Sinkers and Lead Jigs</a></li>
 <li><a href="''' + VT_URL + '''">Vermont Statutes Annotated Title 10, § 4606(g): Lead Sinkers Prohibited</a></li>

@@ -9,14 +9,14 @@
   var printBtn = box.querySelector('[data-diam-print]');
 
   var TABLE = {
-    4:  { mono: 0.20, fluoro: 0.18, braid: null, eq: 'Not standard in braid', igfa: '2 kg (4 lb) — ceiling 4.41 lb' },
+    4:  { mono: 0.20, fluoro: 0.18, braid: null, eq: 'Not standard in braid', igfa: '2 kg (4 lb) — ceiling 4.40 lb' },
     6:  { mono: 0.23, fluoro: 0.21, braid: 0.12, eq: '1–2 lb monofilament', igfa: '3 kg (6 lb) — ceiling 6.61 lb' },
-    8:  { mono: 0.28, fluoro: 0.25, braid: 0.13, eq: '2 lb monofilament', igfa: '4 kg (8 lb) — ceiling 8.82 lb' },
+    8:  { mono: 0.28, fluoro: 0.25, braid: 0.13, eq: '2 lb monofilament', igfa: '4 kg (8 lb) — ceiling 8.81 lb' },
     10: { mono: 0.30, fluoro: 0.28, braid: 0.15, eq: '2–4 lb monofilament', igfa: '6 kg (12 lb class is next above 10 lb)' },
-    12: { mono: 0.33, fluoro: 0.31, braid: 0.17, eq: '4 lb monofilament', igfa: '6 kg (12 lb) — ceiling 13.23 lb' },
-    15: { mono: 0.38, fluoro: 0.35, braid: 0.19, eq: '4 lb monofilament', igfa: '8 kg (16 lb) — ceiling 17.64 lb' },
-    20: { mono: 0.46, fluoro: 0.41, braid: 0.23, eq: '6 lb monofilament', igfa: '10 kg (20 lb) — ceiling 22.05 lb' },
-    30: { mono: 0.56, fluoro: 0.50, braid: 0.28, eq: '8 lb monofilament', igfa: '15 kg (30 lb) — ceiling 33.07 lb' },
+    12: { mono: 0.33, fluoro: 0.31, braid: 0.17, eq: '4 lb monofilament', igfa: '6 kg (12 lb) — ceiling 13.22 lb' },
+    15: { mono: 0.38, fluoro: 0.35, braid: 0.19, eq: '4 lb monofilament', igfa: '8 kg (16 lb) — ceiling 17.63 lb' },
+    20: { mono: 0.46, fluoro: 0.41, braid: 0.23, eq: '6 lb monofilament', igfa: '10 kg (20 lb) — ceiling 22.04 lb' },
+    30: { mono: 0.56, fluoro: 0.50, braid: 0.28, eq: '8 lb monofilament', igfa: '15 kg (30 lb) — ceiling 33.06 lb' },
     40: { mono: 0.61, fluoro: 0.56, braid: 0.32, eq: '10–12 lb monofilament', igfa: '24 kg (50 lb class is next above 40 lb)' },
     50: { mono: 0.70, fluoro: 0.65, braid: 0.36, eq: '12 lb monofilament', igfa: '24 kg (50 lb) — ceiling 52.91 lb' },
     65: { mono: 0.78, fluoro: 0.74, braid: 0.41, eq: '15–17 lb monofilament', igfa: '37 kg (80 lb class is next above 65 lb)' },

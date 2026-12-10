@@ -7,7 +7,7 @@ PATH = '/tools/fishing-drag-calculator/'
 REVIEWED = '2026-12-09'
 
 IGFA_URL = 'https://igfa.org/international-angling-rules/'
-NIST_URL = 'https://www.nist.gov/pml/owm/metric-si/unit-conversion'
+NIST_URL = 'https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8'
 NJ_URL = 'https://www.nj.gov/dep/fgw/pdf/basicfishingbook.pdf'
 NY_URL = 'https://extapps.dec.ny.gov/docs/fish_marine_pdf/gsfishing2.pdf'
 FWC_URL = 'https://myfwc.com/fishing/freshwater/fishing-tips/'
@@ -124,7 +124,7 @@ def install(pages, root, add):
 ''' + DRAG_SVG + '''</section>
 
 <section id="drag-chart"><h2>Fishing reel drag setting chart (4 lb to 130 lb line)</h2>
-<p>Exact calculations using 1 kg = 2.20462 lb (NIST SP 811). Always base your drag on the weakest section between your reel spool and hook (usually your leader or terminal knot).</p>
+<p>Calculations use 1 lb = 0.4535924 kg (NIST SP 811, Appendix B), which gives about 2.20462 lb per kg. Always base your drag on the weakest section between your reel spool and hook (usually your leader or terminal knot).</p>
 <div class="field-table-scroll"><table class="cal-table"><thead><tr><th>Weakest line / leader</th><th>Light (20%)</th><th>Standard (25%)</th><th>Heavy cover (33%)</th><th>Effective pull at 50% radius</th></tr></thead><tbody>
 ''' + ''.join(chart_rows) + '''
 </tbody></table></div></section>
@@ -137,7 +137,7 @@ def install(pages, root, add):
 
 <details class="cal-sources"><summary>Sources (5)</summary><ul class="field-sources">
 <li><a href="''' + IGFA_URL + '''">International Game Fish Association (IGFA): International Angling Rules (line classes 1 kg–60 kg)</a></li>
-<li><a href="''' + NIST_URL + '''">NIST SP 811: Metric / SI Unit Conversion Factors (1 kg = 2.20462 lb exact; 1 lb = 16 oz)</a></li>
+<li><a href="''' + NIST_URL + '''">NIST SP 811: Metric / SI Unit Conversion Factors (1 lb = 0.4535924 kg, so 1 kg is about 2.20462 lb; 1 lb = 16 oz)</a></li>
 <li><a href="''' + NY_URL + '''">NYSDEC: Beginners’ Guide to Freshwater Fishing — Reel &amp; Tackle Setup (PDF)</a></li>
 <li><a href="''' + NJ_URL + '''">New Jersey DEP Fish &amp; Wildlife: Basic Fishing Booklet (PDF)</a></li>
 <li><a href="''' + FWC_URL + '''">Florida FWC: Freshwater Fishing Tips &amp; Fish Handling Guidance</a></li>
