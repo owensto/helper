@@ -2,7 +2,7 @@
  "page": "/species/bluefin-trevally/",
  "afterHeading": "How do you tell a bluefin trevally from other trevallies",
  "title": "Bluefin, giant or bigeye trevally? Field ID key",
- "intro": "Choose what you see on the fish. Every mark comes from live FishBase diagnostic records for Caranx melampygus, Caranx ignobilis, and Caranx sexfasciatus.",
+ "intro": "Choose what you see on the fish. Every mark comes from FishBase diagnostic records for Caranx melampygus, Caranx ignobilis, and Caranx sexfasciatus.",
  "names": {
   "bluefin": "bluefin trevally (Caranx melampygus)",
   "giant": "giant trevally (Caranx ignobilis)",
@@ -47,7 +47,7 @@
      }
     },
     {
-     "label": "Silvery grey to black above without blue-black spots; fins grey to black (yellow in turbid coastal water)",
+     "label": "Silvery grey to black above, usually paler below; fins usually uniformly grey to black (yellow in turbid coastal water)",
      "points": {
       "bluefin": 0,
       "giant": 3,
@@ -55,7 +55,7 @@
      }
     },
     {
-     "label": "Silvery olive to iridescent blue-green above without blue-black body spots",
+     "label": "Silvery olive to iridescent blue-green above, with one small blackish spot at the upper corner of the gill cover",
      "points": {
       "bluefin": 0,
       "giant": 0,
@@ -71,7 +71,7 @@
    "question": "How developed is the clear adipose eyelid around the eye?",
    "options": [
     {
-     "label": "Well developed anteriorly and posteriorly, extending onto the eye to the rear border of the pupil",
+     "label": "Well developed (moderate at the front), with the rear eyelid extending onto the eye to the rear border of the pupil",
      "points": {
       "bluefin": 0,
       "giant": 0,
@@ -82,7 +82,7 @@
      "label": "Weakly developed and small anteriorly (posterior reaches rear border of pupil only in large adults)",
      "points": {
       "bluefin": 3,
-      "giant": 2,
+      "giant": 0,
       "bigeye": 0
      }
     }
@@ -119,7 +119,7 @@
      }
     }
    ],
-   "sourceLabel": "FishBase: Caranx melampygus & C. sexfasciatus",
+   "sourceLabel": "FishBase: Caranx melampygus",
    "sourceUrl": "https://www.fishbase.se/summary/Caranx-melampygus.html"
   }
  ]

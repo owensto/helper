@@ -2,7 +2,7 @@
  "page": "/species/nile-perch/",
  "afterHeading": "How can you recognize a Nile perch",
  "title": "Nile perch, barramundi, Tanganyika lates or African tigerfish? Field ID key",
- "intro": "Choose what you see on the fish. Every mark comes from live FishBase diagnostic records for Lates niloticus, Lates calcarifer, Lates stappersii, and Hydrocynus vittatus.",
+ "intro": "Choose what you see on the fish. Every mark comes from FishBase species records for Lates niloticus, Lates calcarifer, Lates stappersii, and Hydrocynus vittatus.",
  "names": {
   "nile": "Nile perch (Lates niloticus)",
   "barra": "barramundi (Lates calcarifer)",
@@ -34,7 +34,7 @@
      }
     }
    ],
-   "sourceLabel": "FishBase: Lates niloticus & Hydrocynus vittatus",
+   "sourceLabel": "FishBase: Lates niloticus",
    "sourceUrl": "https://www.fishbase.se/summary/Lates-niloticus.html"
   },
   {
@@ -77,16 +77,16 @@
    "question": "What shape is the tail (caudal) fin?",
    "options": [
     {
-     "label": "Rounded tail fin (typical of Latidae)",
+     "label": "Rounded tail fin",
      "points": {
       "nile": 3,
       "barra": 3,
-      "stappersii": 1,
+      "stappersii": 0,
       "tigerfish": 0
      }
     },
     {
-     "label": "Deeply forked tail fin with a black trailing edge",
+     "label": "Forked tail fin with a black edge",
      "points": {
       "nile": 0,
       "barra": 0,
@@ -95,7 +95,7 @@
      }
     }
    ],
-   "sourceLabel": "FishBase: Lates niloticus & Hydrocynus vittatus",
+   "sourceLabel": "FishBase: Hydrocynus vittatus",
    "sourceUrl": "https://www.fishbase.se/summary/Hydrocynus-vittatus.html"
   },
   {
@@ -130,7 +130,7 @@
      }
     }
    ],
-   "sourceLabel": "FishBase: Lates calcarifer & Lates niloticus",
+   "sourceLabel": "FishBase: Lates calcarifer",
    "sourceUrl": "https://www.fishbase.se/summary/Lates-calcarifer.html"
   }
  ]

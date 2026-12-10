@@ -469,7 +469,7 @@ CURATED_KITS = {
         'intro': 'Timber-lined reservoirs and jungle rivers reward medium-heavy baitcasting or spinning setups with strong braid and abrasion leader.',
         'items': [
             ('Medium-Heavy Travel Baitcasting or Spinning Rod', 'medium heavy travel fishing rod 4 piece', 'Packs cleanly for flights to Costa Rica or Nicaragua with backbone for timber cover.'),
-            ('30–40 lb Braided Line & 30 lb Fluorocarbon Leader', '30 lb braided fishing line fluorocarbon leader', 'Pulls hard-striking guapote out of submerged trees and resists sharp canine teeth.'),
+            ('30–40 lb Braided Line & 30 lb Fluorocarbon Leader', '30 lb braided fishing line fluorocarbon leader', 'Pulls hard-striking guapote out of submerged trees and resists sharp teeth.'),
             ('Topwater Prop Baits & Shallow Diving Crankbaits', 'topwater prop bait diving crankbait bass fishing lures', 'Triggers aggressive strikes along flooded timber, rocky points, and river eddies.'),
             ('Long-Nose Pliers & Barbless Hook Crimper', 'long nose fishing pliers hook remover', 'Keeps fingers clear of sharp guapote teeth during fast catch-and-release.'),
         ],

@@ -2,7 +2,7 @@
  "page": "/species/wels-catfish/",
  "afterHeading": "How do you identify a wels catfish",
  "title": "Wels catfish, Aristotle's catfish, channel catfish or brown bullhead? Field ID key",
- "intro": "Choose what you see on the fish. Every mark comes from live FishBase species records and Missouri Department of Conservation field guides.",
+ "intro": "Choose what you see on the fish. Every mark comes from FishBase species records and Missouri Department of Conservation field guides.",
  "names": {
   "wels": "wels catfish (Silurus glanis)",
   "aristotelis": "Aristotle's catfish (Silurus aristotelis)",
@@ -16,7 +16,7 @@
    "question": "Is there a small fleshy adipose fin on the back behind the dorsal fin?",
    "options": [
     {
-     "label": "No adipose fin at all; tiny dorsal fin (4–5 soft rays) far forward",
+     "label": "No adipose fin at all; tiny dorsal fin (4–5 soft rays in the wels)",
      "points": {
       "wels": 3,
       "aristotelis": 3,
@@ -35,7 +35,13 @@
     }
    ],
    "sourceLabel": "FishBase: Silurus glanis",
-   "sourceUrl": "https://www.fishbase.se/summary/Silurus-glanis.html"
+   "sourceUrl": "https://www.fishbase.se/summary/Silurus-glanis.html",
+   "moreSources": [
+    {
+     "label": "Missouri Department of Conservation: brown bullhead",
+     "url": "https://mdc.mo.gov/discover-nature/field-guide/brown-bullhead"
+    }
+   ]
   },
   {
    "id": "anal",
@@ -60,7 +66,7 @@
      }
     },
     {
-     "label": "Short with a rounded outer margin (usually 24–29 rays)",
+     "label": "Short (usually 24–29 rays with a rounded outer margin on channel catfish; usually 22 or 23 rays on brown bullhead)",
      "points": {
       "wels": 0,
       "aristotelis": 0,
@@ -70,14 +76,20 @@
     }
    ],
    "sourceLabel": "FishBase: Silurus aristotelis",
-   "sourceUrl": "https://www.fishbase.se/summary/Silurus-aristotelis.html"
+   "sourceUrl": "https://www.fishbase.se/summary/Silurus-aristotelis.html",
+   "moreSources": [
+    {
+     "label": "Missouri Department of Conservation: channel catfish",
+     "url": "https://mdc.mo.gov/discover-nature/field-guide/channel-catfish"
+    }
+   ]
   },
   {
    "id": "barbels",
    "question": "Count the chin (mental) barbels under the lower jaw:",
    "options": [
     {
-     "label": "Two pairs of chin barbels (4 below the mouth, plus 2 long upper-jaw barbels)",
+     "label": "Two pairs of chin barbels (4 below the mouth)",
      "points": {
       "wels": 3,
       "aristotelis": 0,
@@ -95,7 +107,7 @@
      }
     }
    ],
-   "sourceLabel": "FishBase: Silurus glanis & S. aristotelis",
+   "sourceLabel": "FishBase: Silurus glanis",
    "sourceUrl": "https://www.fishbase.se/summary/Silurus-glanis.html"
   },
   {
@@ -121,7 +133,7 @@
      }
     },
     {
-     "label": "Squared-off (not deeply forked) tail on a chubby mottled body under ~16 in",
+     "label": "Squared-off (not deeply forked) tail on a chubby, mottled body that rarely exceeds 16 in",
      "points": {
       "wels": 0,
       "aristotelis": 0,
@@ -130,7 +142,7 @@
      }
     }
    ],
-   "sourceLabel": "Missouri Department of Conservation: channel catfish & brown bullhead",
+   "sourceLabel": "Missouri Department of Conservation: channel catfish",
    "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/channel-catfish"
   }
  ]

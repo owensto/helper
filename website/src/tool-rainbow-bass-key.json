@@ -2,7 +2,7 @@
  "page": "/species/rainbow-bass/",
  "afterHeading": "vs peacock bass and rainbow basslet",
  "title": "Rainbow bass (guapote), jaguar guapote or peacock bass? Field ID key",
- "intro": "Choose what you see on the fish. Every mark comes from live FishBase diagnostic records and the Florida FWC butterfly peacock profile.",
+ "intro": "Choose what you see on the fish. Every mark comes from FishBase species records and the Florida FWC butterfly peacock profile.",
  "names": {
   "dovii": "rainbow bass / wolf cichlid (Parachromis dovii)",
   "jaguar": "jaguar guapote (Parachromis managuensis)",
@@ -78,7 +78,7 @@
      }
     },
     {
-     "label": "Fusiform predatory cichlid body from Central American lakes/rivers without jaguar fin spotting or peacock tail ocellus",
+     "label": "None of the patterns above; a fish-eating cichlid from a Central American lake or a lower or middle river valley",
      "points": {
       "dovii": 4,
       "jaguar": 0,
@@ -87,8 +87,14 @@
      }
     }
    ],
-   "sourceLabel": "FishBase: Parachromis managuensis & Cichla temensis",
-   "sourceUrl": "https://www.fishbase.se/summary/Parachromis-managuensis.html"
+   "sourceLabel": "FishBase: Parachromis managuensis",
+   "sourceUrl": "https://www.fishbase.se/summary/Parachromis-managuensis.html",
+   "moreSources": [
+    {
+     "label": "FishBase: Cichla temensis",
+     "url": "https://www.fishbase.se/summary/Cichla-temensis.html"
+    }
+   ]
   },
   {
    "id": "head",
@@ -104,7 +110,7 @@
      }
     },
     {
-     "label": "Bass-like cichlid profile with a single nostril opening per side (not two like largemouth bass)",
+     "label": "Body shape similar to that of a largemouth bass",
      "points": {
       "dovii": 1,
       "jaguar": 1,
@@ -113,7 +119,7 @@
      }
     },
     {
-     "label": "Large piscivorous Central American cichlid mouth; caught in lakes or lower/middle river valleys (e.g., Lake Arenal, Costa Rica)",
+     "label": "Fish-eating Central American cichlid caught in a lake or a lower or middle river valley, Honduras to Costa Rica",
      "points": {
       "dovii": 3,
       "jaguar": 1,
@@ -122,7 +128,7 @@
      }
     }
    ],
-   "sourceLabel": "FishBase: Parachromis dovii & USGS NAS Cichla ocellaris",
+   "sourceLabel": "FishBase: Parachromis dovii",
    "sourceUrl": "https://www.fishbase.se/summary/Parachromis-dovii.html"
   }
  ]
