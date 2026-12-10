@@ -10,7 +10,7 @@ QUERY_ROUTES = ('glossary', 'tools/tides', 'tools/weather', 'atlas', 'trips', 'p
 QUERY_HREF_RE = re.compile(
     r'href="/(' + '|'.join(QUERY_ROUTES) + r')/\?([^"]+)"'
 )
-INTERNAL_UTM_RE = re.compile(r'href="(/[^"?#]+)\?utm_[^"]+"')
+INTERNAL_UTM_RE = re.compile(r'href="((?:https://castward\.app)?/(?!/)[^"?#]+)\?utm_[^"]+"')
 TRIP_CARD_RE = re.compile(
     r'<article\b[^>]*class="[^"]*(?:trip-card|world-card)[^"]*"[^>]*>.*?</article>',
     re.S,
