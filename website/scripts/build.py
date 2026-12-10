@@ -251,6 +251,12 @@ from fishing_sinker_chart import install as install_fishing_sinker_chart
 install_fishing_sinker_chart(pages, ROOT, add)
 from fly_line_chart import install as install_fly_line_chart
 install_fly_line_chart(pages, ROOT, add)
+from fishing_line_diameter_chart import install as install_fishing_line_diameter_chart
+install_fishing_line_diameter_chart(pages, ROOT, add)
+from fish_water_temp_chart import install as install_fish_water_temp_chart
+install_fish_water_temp_chart(pages, ROOT, add)
+from fishing_drag_calculator import install as install_fishing_drag_calculator
+install_fishing_drag_calculator(pages, ROOT, add)
 from index_policy import install as install_index_policy, write_sitemaps
 install_index_policy(pages, TRIPS, CONFIG['siteUrl'], DIST)
 from preview_cards import install as install_preview_cards

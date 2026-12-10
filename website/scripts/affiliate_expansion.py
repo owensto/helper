@@ -474,6 +474,171 @@ CURATED_KITS = {
             ('Long-Nose Pliers & Barbless Hook Crimper', 'long nose fishing pliers hook remover', 'Keeps fingers clear of sharp guapote teeth during fast catch-and-release.'),
         ],
     },
+    '/species/cisco/': {
+        'eyebrow': 'COLDWATER CISCO & ICE GEAR',
+        'title': 'Light-line vertical jigging gear for cisco (lake herring)',
+        'intro': 'Suspended cisco schools respond to small flashy spoons, light fluorocarbon, and sensitive ice or open-water rods.',
+        'items': [
+            ('Ultralight to Light Ice / Vertical Jigging Rod', 'light action ice fishing rod sensitive tip', 'Detects light bites from suspended cisco in deep clear lakes.'),
+            ('Small Tungsten Jigs & Flutter Spoons', 'small tungsten ice fishing jigs flutter spoons', 'Drops quickly to suspended schools and flashes cleanly in deep cold water.'),
+            ('4–6 lb Fluorocarbon Ice / Coldwater Line', '4 lb fluorocarbon ice fishing line spool', 'Low visibility and low memory in freezing air temperatures.'),
+            ('Inline Panfish / Coldwater Spinning Reel', 'ultralight inline ice fishing spinning reel', 'Reduces line twist when dropping tiny spoons vertically.'),
+        ],
+    },
+    '/species/skipjack-tuna/': {
+        'eyebrow': 'OFFSHORE SKIPJACK TUNA GEAR',
+        'title': 'Light offshore casting and trolling gear for skipjack tuna',
+        'intro': 'Fast-moving surface schools call for compact metal jigs, feathered trolling lures, and medium-heavy saltwater spinning combos.',
+        'items': [
+            ('Metal Casting Jigs (1–2 oz)', 'saltwater metal casting jigs tuna bonito 1 oz 2 oz', 'Casts long distances into surface busting schools and mimics small baitfish.'),
+            ('Small Offshore Trolling Feathers & Cedar Plugs', 'small tuna trolling feather lures rigged', 'Tracks cleanly at 6–8 knots behind a boat when locating schools.'),
+            ('30 lb Braided Mainline & 30–40 lb Fluorocarbon Leader', '30 lb braided fishing line 30 lb fluorocarbon leader', 'Gives long casting distance with abrasion resistance against fast runs.'),
+            ('Corrosion-Resistant Saltwater Pliers & Split-Ring Tool', 'saltwater aluminum fishing pliers braid cutter', 'Swaps trebles for single inline hooks and unhooks lively tuna quickly.'),
+        ],
+    },
+    '/species/haddock/': {
+        'eyebrow': 'NORTH ATLANTIC HADDOCK GEAR',
+        'title': 'Bottom-fishing tackle for haddock on deep ledges',
+        'intro': 'Haddock have soft mouths and feed on the bottom, making sensitive braid, high-low rigs, and inline circle hooks ideal.',
+        'items': [
+            ('High-Low Bottom Fishing Rigs with Circle Hooks', 'saltwater hi lo bottom fishing rigs circle hooks', 'Keeps clam or squid baits just off rocky ledges and promotes corner-of-mouth hooksets.'),
+            ('6–12 oz Bank & Torpedo Sinkers', '8 oz 10 oz saltwater bank fishing sinkers', 'Holds bottom cleanly in deep Gulf of Maine and North Atlantic currents.'),
+            ('40–50 lb Braided Mainline Spool', '50 lb braided fishing line 300 yards saltwater', 'Thin diameter cuts current drag so you can feel subtle haddock taps at depth.'),
+            ('Saltwater Fillet Knife with Sheath', '7 inch saltwater fish fillet knife sheath', 'Cleanly fillets firm white groundfish back at the dock.'),
+        ],
+    },
+    '/species/pacific-chub-mackerel/': {
+        'eyebrow': 'PIER & COASTAL MACKEREL GEAR',
+        'title': 'Pier and boat tackle for Pacific chub mackerel',
+        'intro': 'Schooling mackerel hit sabiki rigs, small spoons, and strip baits on light to medium coastal spinning setups.',
+        'items': [
+            ('Sabiki Baitfish Rigs (Size 6–10)', 'sabiki fishing rigs size 6 size 8 saltwater', 'Catches schooling mackerel cleanly from piers, jetties, and coastal boats.'),
+            ('1/2 to 1 oz Chrome Casting Spoons', '1 oz chrome fishing casting spoons saltwater', 'Covers water quickly when mackerel chase anchovies near the surface.'),
+            ('10–15 lb Monofilament or Fluorocarbon Line', '12 lb monofilament fishing line spool saltwater', 'Handles lively coastal schools and pier drops without breaking off.'),
+            ('Insulated Fish Cooler Bag', 'insulated fishing kill cooler bag waterproof', 'Chills mackerel on ice immediately to preserve firm meat for table or bait.'),
+        ],
+    },
+    '/species/spotted-gar/': {
+        'eyebrow': 'GAR & TOOTHY FRESHWATER GEAR',
+        'title': 'Tackle and handling tools for spotted gar',
+        'intro': 'Long bony jaws and needle-sharp teeth make nylon rope lures, wire leaders, and long-reach pliers essential.',
+        'items': [
+            ('Nylon Rope Gar Lures (Hookless)', 'nylon rope fishing lures gar toothy fish', 'Entangles cleanly in fine gar teeth without deep-hooking the bony bill.'),
+            ('Braided Steel Wire Leaders (20–30 lb)', 'steel wire fishing leaders 20 lb 30 lb', 'Prevents bite-offs when using live minnows or small crankbaits.'),
+            ('11-Inch Long-Reach Needle-Nose Fishing Pliers', '11 inch long reach fishing pliers stainless', 'Keeps fingers well away from sharp teeth during unhooking.'),
+            ('Cut-Resistant Fishing Handling Gloves', 'puncture cut resistant fishing handling gloves', 'Protects hands from armored ganoid scales and sharp gill covers.'),
+        ],
+    },
+    '/species/mangrove-red-snapper/': {
+        'eyebrow': 'ESTUARY & REEF SNAPPER GEAR',
+        'title': 'Structure-fishing gear for mangrove red snapper (mangrove jack)',
+        'intro': 'Mangrove snapper dart straight into roots and snags on the strike, rewarding locked-down drags, braid, and tough fluorocarbon leader.',
+        'items': [
+            ('20–30 lb Braided Mainline Spool', '20 lb braided fishing line 300 yards saltwater', 'Zero stretch helps turn hard-charging snapper before they reach mangrove roots.'),
+            ('30–40 lb Fluorocarbon Abrasion Leader', '30 lb fluorocarbon fishing leader line saltwater', 'Resists oyster-encrusted roots, bridge pilings, and rocky reef ledges.'),
+            ('Shallow-Diving Minnows & Paddle-Tail Swimbaits', 'saltwater shallow diving minnow lures paddle tail jigs', 'Works tightly along mangrove edges, creek bends, and submerged timber.'),
+            ('Inline Circle Hooks (2/0–4/0)', 'inline circle hooks 2/0 3/0 4/0 saltwater', 'Pairs with live baitfish or prawn chunks while minimizing deep hooksets.'),
+        ],
+    },
+    '/species/little-tunny/': {
+        'eyebrow': 'FALSE ALBACORE & LITTLE TUNNY GEAR',
+        'title': 'High-speed spinning and fly gear for little tunny (false albacore)',
+        'intro': 'Blistering surface runs demand long-casting epoxy jigs, high-gear-ratio spinning reels, and clear fluorocarbon leaders.',
+        'items': [
+            ('Epoxy Resin & Metal Casting Jigs (3/4–1.5 oz)', 'epoxy resin fishing jigs false albacore 1 oz', 'Matches tiny glass minnows and bay anchovies while casting far into the wind.'),
+            ('15–20 lb Fluorocarbon Leader Spool', '20 lb fluorocarbon fishing leader line', 'Stays low-visibility in clear coastal rips while handling high-speed runs.'),
+            ('20 lb 8-Strand Braided Mainline', '20 lb 8 strand braided fishing line 300 yards', 'Casts smoothly from 4000-size spinning reels into fast-moving blitzes.'),
+            ('Single Inline Replacement Hooks', 'inline single replacement hooks saltwater lures', 'Makes catch-and-release faster and safer on thrashing little tunny.'),
+        ],
+    },
+    '/species/pumpkinseed/': {
+        'eyebrow': 'ULTRALIGHT PANFISH GEAR',
+        'title': 'Ultralight tackle for pumpkinseed sunfish',
+        'intro': 'Small mouths and shallow weedy bays make ultralight rods, micro jigs, and tiny barbless hooks the cleanest setup.',
+        'items': [
+            ('Ultralight Spinning Rod (5 to 6 ft)', 'ultralight spinning fishing rod 5 ft 6 in', 'Loads easily on 1/32 oz panfish jigs and micro floats.'),
+            ('1/64 to 1/32 oz Panfish Micro Jigs & Small Floats', 'panfish micro jigs 1/32 oz bobber float kit', 'Matches the small mouth of pumpkinseed along weed edges and docks.'),
+            ('4 lb Monofilament or Fluorocarbon Line', '4 lb monofilament fishing line spool', 'Keeps tiny presentations natural in clear shallow ponds and lakes.'),
+            ('Small Hemostat Forceps (5.5 in)', 'fishing hemostat forceps 5.5 inch stainless', 'Removes tiny panfish hooks cleanly without harming small fish.'),
+        ],
+    },
+    '/species/swordfish/': {
+        'eyebrow': 'DEEP-DROP SWORDFISH GEAR',
+        'title': 'Offshore daytime and nighttime swordfish tackle',
+        'intro': 'Deep-drop pelagic fishing requires high-capacity braid, wind-on leaders, breakaway weights, and deep-water light sticks.',
+        'items': [
+            ('65–80 lb Braided Mainline (1,000+ yd)', '80 lb braided fishing line 1000 yards offshore', 'Cuts deep offshore current drag so baits reach the bottom cleanly.'),
+            ('Waterproof Deep-Drop LED Fishing Lights', 'deep drop led fishing lights waterproof swordfish', 'Attracts squid and swordfish in dark deep-water zones.'),
+            ('Heavy-Duty Offshore Inline Circle & J-Hooks (8/0–11/0)', '10/0 offshore saltwater fishing hooks heavy duty', 'Matches rigged squid or belly strip baits for daytime and night sets.'),
+            ('Heavy Crimping Pliers & Chafe-Gear Kit', 'heavy duty fishing crimping tool sleeves kit', 'Builds clean, consistent 150–300 lb wind-on leader connections.'),
+        ],
+    },
+    '/species/greater-amberjack/': {
+        'eyebrow': 'REEF & WRECK AMBERJACK GEAR',
+        'title': 'Heavy vertical jigging and live-bait gear for greater amberjack',
+        'intro': 'Deep wrecks and reef ledges call for stout jigging rods, heavy braided line, non-offset circle hooks, and descending devices.',
+        'items': [
+            ('Speed & Butterfly Vertical Jigs (150–300 g)', 'saltwater vertical speed fishing jigs 200g', 'Reaches deep wrecks fast and triggers aggressive strikes on a brisk retrieve.'),
+            ('60–80 lb Fluorocarbon Leader Spool', '80 lb fluorocarbon fishing leader saltwater', 'Absorbs abrasion from rough reef ledges and heavy amberjack runs.'),
+            ('Non-Offset Inline Circle Hooks (7/0–9/0)', '8/0 inline non offset circle hooks saltwater', 'Meets Gulf and Atlantic reef-fish circle-hook rules for live bait.'),
+            ('Weighted Fish Descending Device', 'fish descending device barotrauma release tool', 'Returns undersized or out-of-season reef fish safely to depth.'),
+        ],
+    },
+    '/species/atlantic-white-marlin/': {
+        'eyebrow': 'OFFSHORE BILLFISH & WHITE MARLIN GEAR',
+        'title': 'Circle-hook billfish tackle for Atlantic white marlin',
+        'intro': 'U.S. Atlantic HMS tournament and natural-bait billfish rules rely on non-offset circle hooks, light trolling leaders, and safe release tools.',
+        'items': [
+            ('Non-Offset Inline Circle Hooks (6/0–8/0)', '7/0 non offset inline circle hooks saltwater', 'Promotes clean jaw hooksets when trolling natural ballyhoo or strip baits.'),
+            ('60–80 lb Fluorocarbon Trolling Leader', '60 lb fluorocarbon leader saltwater trolling', 'Stays supple for natural ballyhoo swimming action around offshore canyons.'),
+            ('Billfish Dehooker & Leader Gloves', 'saltwater billfish dehooker leader gloves', 'Lets crews wire and release active white marlin quickly at boatside.'),
+            ('Waxed Rigging Floss & Bait Rigging Needles', 'waxed bait rigging floss needles offshore', 'Secures circle hooks cleanly ahead of ballyhoo baits for tournament trolling.'),
+        ],
+    },
+    '/fishing-licenses/free-fishing-days/': {
+        'eyebrow': 'BEGINNER & FAMILY OUTING GEAR',
+        'title': 'Simple starter gear for US Free Fishing Days',
+        'intro': 'Free Fishing Days are built for first-time outings and family trips—pack an easy spinning combo, barbless-friendly tackle, and sun protection.',
+        'items': [
+            ('6 ft 6 in Medium Spinning Rod & Reel Combo', '6 ft 6 in medium spinning rod reel combo', 'Ready-to-fish all-around setup for bank, pier, and park-pond outings.'),
+            ('Freshwater Starter Tackle Box Kit (Hooks, Bobbers & Split Shot)', 'beginner freshwater fishing tackle box kit bobbers hooks', 'Covers bluegill, trout, catfish, and bass without overcomplicating your rig.'),
+            ('Rubber-Mesh Landing Net & Hook Remover Pliers', 'rubber mesh landing net fishing pliers kit', 'Helps new anglers unhook and release fish cleanly and safely.'),
+            ('Polarized Sunglasses & Collapsible Folding Stool', 'polarized fishing sunglasses folding camp stool', 'Keeps long shoreline sessions comfortable for kids and guests.'),
+        ],
+    },
+    '/tools/fishing-drag-calculator/': {
+        'eyebrow': 'DRAG TESTING & REEL CARE GEAR',
+        'title': 'Scales and reel care tools for setting accurate drag',
+        'intro': 'Measuring drag through your rod guides with a reliable scale prevents surprise break-offs on big runs.',
+        'items': [
+            ('Digital Hanging Fishing Scale (50 lb)', 'digital hanging fishing scale 50 lb backlit', 'Reads exact strike drag pull in pounds, ounces, or kilograms through the rod guides.'),
+            ('Analog Spring Drag Pull Scale (15–30 lb)', 'spring pull fishing drag scale tubular 30 lb', 'Battery-free inline pull gauge ideal for checking light and medium spinning drags on the boat.'),
+            ('Fishing Reel Oil & Carbon Drag Washer Grease Kit', 'fishing reel oil grease drag washer maintenance kit', 'Keeps drag startup smooth and prevents sticky washers after saltwater or heavy use.'),
+            ('Fluorocarbon Leader Spool (10–20 lb)', '12 lb fluorocarbon fishing leader line spool', 'Match your weakest link cleanly before dialing in 25%–33% strike drag.'),
+        ],
+    },
+    '/tools/fishing-line-diameter-chart/': {
+        'eyebrow': 'LINE & LEADER ESSENTIALS',
+        'title': 'Braided, fluorocarbon, and monofilament lines to match the chart',
+        'intro': 'Pair your diameter conversion with fresh mainline, abrasion-resistant leader, and clean braid cutters.',
+        'items': [
+            ('8-Strand Braided Mainline Spool (15–30 lb)', '8 strand braided fishing line 20 lb 300 yards', 'Thin diameter boosts casting distance and spool capacity vs equivalent-test mono.'),
+            ('100% Fluorocarbon Leader Spool (8–20 lb)', '100 percent fluorocarbon fishing leader line spool', 'Matches your mainline strength while adding underwater stealth and rock resistance.'),
+            ('Clear Monofilament Mainline / Backing Spool (6–12 lb)', 'clear monofilament fishing line spool 8 lb 10 lb', 'Forgiving stretch for treble-hook lures and reliable non-slip arbor backing under braid.'),
+            ('Serrated Braid Scissors & Digital Micrometer / Caliper', 'serrated fishing braid scissors stainless', 'Cuts slick braided fibers cleanly without fraying before tying leader knots.'),
+        ],
+    },
+    '/tools/fish-water-temperature-chart/': {
+        'eyebrow': 'WATER TEMPERATURE & THERMOMETER GEAR',
+        'title': 'Stream thermometers and catch-and-release tools',
+        'intro': 'Measuring exact surface or wading water temperature tells you when fish move shallow to spawn—and when coldwater trout need a break.',
+        'items': [
+            ('Pocket Fishing Stream Thermometer with Lanyard', 'fishing stream water thermometer metal lanyard', 'Clips to a vest or pack to check exact river and lake temperatures before casting.'),
+            ('Digital Instant-Read Waterproof Water Thermometer', 'waterproof digital water thermometer fishing', 'Gives fast Fahrenheit and Celsius readings from shore, kayak, or boat.'),
+            ('Rubber-Mesh Catch-and-Release Trout & Bass Net', 'rubber mesh catch and release fishing net', 'Reduces handling stress and protects slime coats in warmer water.'),
+            ('Barbless Hook Crimper & Hemostat Forceps', 'fishing hemostat forceps barbless hook crimper', 'Speeds up quick in-water releases when water temperatures climb near stress limits.'),
+        ],
+    },
 }
 
 # Unambiguous fishing gear / tackle / safety / fly-tying terms matched against page prose & tables.

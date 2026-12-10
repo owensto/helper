@@ -1,0 +1,134 @@
+{
+ "page": "/species/tarpon/",
+ "afterHeading": "How do you identify tarpon vs ladyfish and bonefish",
+ "title": "Tarpon, ladyfish or bonefish? Field ID key",
+ "intro": "Choose the marks you see on the fish. Every trait comes from the Florida Museum of Natural History species profiles for Atlantic tarpon, ladyfish, and bonefish.",
+ "names": {
+  "tarpon": "Atlantic tarpon (Megalops atlanticus)",
+  "ladyfish": "ladyfish (Elops saurus)",
+  "bonefish": "bonefish (Albula vulpes)"
+ },
+ "note": "This key matches anatomy from Florida Museum profiles and is not a legal identification. In Florida, tarpon over 40 inches fork length must remain in the water and are catch-and-release only without a tarpon tag.",
+ "traits": [
+  {
+   "id": "mouth",
+   "question": "How is the mouth positioned on the head?",
+   "options": [
+    {
+     "label": "Superior (upturned) mouth with the lower jaw extending well beyond the gape",
+     "points": {
+      "tarpon": 3,
+      "ladyfish": 0,
+      "bonefish": 0
+     }
+    },
+    {
+     "label": "Large terminal mouth at the tip of a small, pointed head",
+     "points": {
+      "tarpon": 0,
+      "ladyfish": 3,
+      "bonefish": 0
+     }
+    },
+    {
+     "label": "Conical snout overhanging a bottom-feeding mouth used to root in the substrate",
+     "points": {
+      "tarpon": 0,
+      "ladyfish": 0,
+      "bonefish": 3
+     }
+    }
+   ],
+   "sourceLabel": "Florida Museum: Atlantic tarpon",
+   "sourceUrl": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/megalops-atlanticus/"
+  },
+  {
+   "id": "scales",
+   "question": "How large are the silvery scales along the sides?",
+   "options": [
+    {
+     "label": "Very large, shiny plate-like silver scales on nearly vertical sides",
+     "points": {
+      "tarpon": 3,
+      "ladyfish": 0,
+      "bonefish": 0
+     }
+    },
+    {
+     "label": "Small, thin silvery scales on a long, slender, rough-feeling body",
+     "points": {
+      "tarpon": 0,
+      "ladyfish": 3,
+      "bonefish": 0
+     }
+    },
+    {
+     "label": "Silver sides streaked with darker grey below a dark blue-green back",
+     "points": {
+      "tarpon": 0,
+      "ladyfish": 0,
+      "bonefish": 3
+     }
+    }
+   ],
+   "sourceLabel": "Florida Museum: ladyfish",
+   "sourceUrl": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/elops-saurus/"
+  },
+  {
+   "id": "dorsal",
+   "question": "Does the last ray of the dorsal fin trail back as a long filament?",
+   "options": [
+    {
+     "label": "Yes, the last dorsal ray is greatly elongated into a heavy trailing filament",
+     "points": {
+      "tarpon": 3,
+      "ladyfish": 0,
+      "bonefish": 0
+     }
+    },
+    {
+     "label": "No elongated dorsal filament",
+     "points": {
+      "tarpon": 0,
+      "ladyfish": 2,
+      "bonefish": 2
+     }
+    }
+   ],
+   "sourceLabel": "Florida Museum: Atlantic tarpon",
+   "sourceUrl": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/megalops-atlanticus/"
+  },
+  {
+   "id": "size",
+   "question": "How does the adult body profile and maximum size compare?",
+   "options": [
+    {
+     "label": "Deep-sided giant capable of growing past 8 feet and over 350 pounds",
+     "points": {
+      "tarpon": 3,
+      "ladyfish": 0,
+      "bonefish": 0
+     }
+    },
+    {
+     "label": "Slender, streamlined fish up to about 3 feet and 15 pounds with long slender tail lobes",
+     "points": {
+      "tarpon": 0,
+      "ladyfish": 3,
+      "bonefish": 0
+     }
+    },
+    {
+     "label": "Compact, rounded flats cruiser feeding in shallow water",
+     "points": {
+      "tarpon": 0,
+      "ladyfish": 0,
+      "bonefish": 3
+     }
+    }
+   ],
+   "sourceLabel": "Florida Museum: bonefish",
+   "sourceUrl": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/albula-vulpes/"
+  }
+ ]
+}

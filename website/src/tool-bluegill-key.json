@@ -1,0 +1,126 @@
+{
+ "page": "/species/bluegill/",
+ "afterHeading": "How do you identify a bluegill",
+ "title": "Bluegill, redear sunfish or green sunfish? Field ID key",
+ "intro": "Choose the marks you see on the fish. Every trait comes from the Missouri Department of Conservation field guides for bluegill, redear sunfish, and green sunfish.",
+ "names": {
+  "bluegill": "bluegill (Lepomis macrochirus)",
+  "redear": "redear sunfish / shellcracker (Lepomis microlophus)",
+  "green": "green sunfish (Lepomis cyanellus)"
+ },
+ "note": "Sunfish frequently hybridize in ponds and lakes, producing mixed ear-flap and fin traits. Check local panfish limits before keeping fish.",
+ "traits": [
+  {
+   "id": "mouth",
+   "question": "How far back does the upper jaw reach relative to the eye?",
+   "options": [
+    {
+     "label": "Small mouth: upper jaw does not reach past the front edge of the eye",
+     "points": {
+      "bluegill": 2,
+      "redear": 2,
+      "green": 0
+     }
+    },
+    {
+     "label": "Large mouth: upper jaw extends back to about the middle of the eye",
+     "points": {
+      "bluegill": 0,
+      "redear": 0,
+      "green": 3
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: bluegill",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/bluegill"
+  },
+  {
+   "id": "earflap",
+   "question": "What does the ear flap (gill-cover tab) look like?",
+   "options": [
+    {
+     "label": "Solid black, moderately prolonged ear flap (no red or orange edge)",
+     "points": {
+      "bluegill": 3,
+      "redear": 0,
+      "green": 0
+     }
+    },
+    {
+     "label": "Black ear flap with a whitish border and a prominent orange or red spot",
+     "points": {
+      "bluegill": 0,
+      "redear": 3,
+      "green": 0
+     }
+    },
+    {
+     "label": "Long dark ear flap on a head marked with blue mottling and streaks",
+     "points": {
+      "bluegill": 0,
+      "redear": 0,
+      "green": 3
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: redear sunfish",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/redear-sunfish"
+  },
+  {
+   "id": "pectoral",
+   "question": "What shape is the pectoral fin on the side?",
+   "options": [
+    {
+     "label": "Long and pointed (reaches well past the front of the eye when folded forward)",
+     "points": {
+      "bluegill": 3,
+      "redear": 2,
+      "green": 0
+     }
+    },
+    {
+     "label": "Short and rounded pectoral fin",
+     "points": {
+      "bluegill": 0,
+      "redear": 0,
+      "green": 3
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: green sunfish",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/green-sunfish"
+  },
+  {
+   "id": "dorsal",
+   "question": "Check the rear base of the soft dorsal fin and the fin tips.",
+   "options": [
+    {
+     "label": "Black blotch near the base of the last soft dorsal rays; blue chin and lower gill cover",
+     "points": {
+      "bluegill": 3,
+      "redear": 0,
+      "green": 0
+     }
+    },
+    {
+     "label": "Dark splotch on back of dorsal fin; tail, anal, and dorsal fins tipped with white or salmon-pink",
+     "points": {
+      "bluegill": 0,
+      "redear": 0,
+      "green": 3
+     }
+    },
+    {
+     "label": "Golden to light olive-green slab sides with dark vertical bars and yellow-orange belly",
+     "points": {
+      "bluegill": 0,
+      "redear": 3,
+      "green": 0
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: bluegill",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/bluegill"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "page": "/species/spotted-seatrout/",
+ "afterHeading": "How do you tell a spotted seatrout from a weakfish",
+ "title": "Spotted seatrout, weakfish or sand seatrout? Field ID key",
+ "intro": "Choose the marks you see on the fish. Every trait comes from the Florida Fish and Wildlife Conservation Commission (FWC) and Texas Parks and Wildlife Department (TPWD) drum profiles.",
+ "names": {
+  "spotted": "spotted seatrout / speckled trout (Cynoscion nebulosus)",
+  "weakfish": "weakfish (Cynoscion regalis)",
+  "sand": "sand seatrout / white trout (Cynoscion arenarius)"
+ },
+ "note": "This key matches agency species traits and is not a legal identification. Spotted seatrout and weakfish carry different slot limits and regional rules across Gulf and Atlantic states.",
+ "traits": [
+  {
+   "id": "spots",
+   "question": "What dark markings appear on the back, upper sides, dorsal fins, and tail?",
+   "options": [
+    {
+     "label": "Distinct round black spots on the back that extend onto the dorsal fins and tail",
+     "points": {
+      "spotted": 3,
+      "weakfish": 0,
+      "sand": 0
+     }
+    },
+    {
+     "label": "Wavy lines of small, irregular dark spots along the upper sides (not large round spots on fins)",
+     "points": {
+      "spotted": 0,
+      "weakfish": 3,
+      "sand": 0
+     }
+    },
+    {
+     "label": "No dark spots on the back; pale tan or yellowish back fading to silver-white",
+     "points": {
+      "spotted": 0,
+      "weakfish": 0,
+      "sand": 3
+     }
+    }
+   ],
+   "sourceLabel": "Florida FWC: spotted seatrout",
+   "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/drums/spotted-seatrout/"
+  },
+  {
+   "id": "fins",
+   "question": "Check the soft dorsal fin scales, pelvic/anal fin tint, and tail margin.",
+   "options": [
+    {
+     "label": "Soft dorsal fin has no scales; tail has a black margin along the edge",
+     "points": {
+      "spotted": 3,
+      "weakfish": 0,
+      "sand": 0
+     }
+    },
+    {
+     "label": "Pelvic and anal fins are yellowish while other fins are paler",
+     "points": {
+      "spotted": 0,
+      "weakfish": 3,
+      "sand": 0
+     }
+    },
+    {
+     "label": "10 to 12 soft anal fin rays on a pale, unspotted body",
+     "points": {
+      "spotted": 0,
+      "weakfish": 0,
+      "sand": 3
+     }
+    }
+   ],
+   "sourceLabel": "Texas Parks & Wildlife: spotted seatrout",
+   "sourceUrl": "https://tpwd.texas.gov/huntwild/wild/species/strout/"
+  },
+  {
+   "id": "mouth",
+   "question": "Look inside the mouth and at the tip of the tongue (all three share upper canine teeth and no chin barbels).",
+   "options": [
+    {
+     "label": "Tip of the tongue is colored black",
+     "points": {
+      "spotted": 0,
+      "weakfish": 3,
+      "sand": 0
+     }
+    },
+    {
+     "label": "Inside of the mouth is yellow on an unspotted fish",
+     "points": {
+      "spotted": 0,
+      "weakfish": 0,
+      "sand": 3
+     }
+    },
+    {
+     "label": "Pair of prominent canine teeth at the upper jaw tip on a heavily spotted fish",
+     "points": {
+      "spotted": 2,
+      "weakfish": 0,
+      "sand": 0
+     }
+    }
+   ],
+   "sourceLabel": "Florida FWC: weakfish and sand seatrout",
+   "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/drums/weakfish/"
+  }
+ ]
+}

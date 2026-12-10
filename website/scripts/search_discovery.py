@@ -591,6 +591,31 @@ MAX_1209_PM = {
 }
 ANSWER_PAGES += [path for paths in MAX_1209_PM.values() for path in paths]
 
+MAX_1209_C5 = {
+    'Tides, weather and dates': [
+        '/tools/fishing-line-diameter-chart/',
+        '/tools/fish-water-temperature-chart/',
+        '/tools/fishing-drag-calculator/',
+    ],
+    'Fish and local names': [
+        '/species/coho-salmon/',
+        '/species/tarpon/',
+        '/species/bluegill/',
+        '/species/spotted-seatrout/',
+    ],
+    'Waters and trip guides': [
+        '/north-america/united-states/washington/lake-chelan-coldwater-lake-fishing/',
+        '/north-america/united-states/washington/lake-roosevelt-coldwater-lake-fishing/',
+        '/north-america/united-states/missouri/lake-taneycomo-river-trout-and-grayling/',
+        '/north-america/united-states/missouri/current-river-river-smallmouth-and-bass/',
+        '/north-america/united-states/indiana/white-river-central-indiana-river-smallmouth-and-bass/',
+        '/north-america/united-states/washington/lake-washington-coldwater-lake-fishing/',
+        '/north-america/united-states/connecticut/long-island-sound-connecticut-base-inshore-estuary-fishing/',
+        '/north-america/united-states/california/san-francisco-bay-inshore-estuary-fishing/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1209_C5.values() for path in paths]
+
 
 
 def feeds(dist, pages, root, origin):
@@ -674,6 +699,9 @@ def feeds(dist, pages, root, origin):
         topics.setdefault(topic, [])
         topics[topic] += paths
     for topic, paths in MAX_1209_PM.items():
+        topics.setdefault(topic, [])
+        topics[topic] += paths
+    for topic, paths in MAX_1209_C5.items():
         topics.setdefault(topic, [])
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
@@ -844,6 +872,9 @@ def recovery_links(pages):
         ('/tools/fishing-rod-power-action-chart/', 'Fishing rod power and action chart', 'interactive rod matcher with bend curves and Minnesota DNR, NYSDEC and Virginia DWR setups'),
         ('/tools/fishing-sinker-weight-chart/', 'Fishing sinker weight chart', 'exact NIST oz-to-gram converter, five sinker shapes and NH, ME, VT, NY and Yellowstone lead laws'),
         ('/tools/fly-line-weight-chart/', 'Fly line weight and tippet chart', 'AFFTA 1-wt to 12-wt grain weights and 0X–8X tippet diameters with PA Fish & Boat and TPWD guides'),
+        ('/tools/fishing-line-diameter-chart/', 'Fishing line diameter and braid-to-mono chart', 'exact NIST mm-to-inch conversions, mono/fluoro/braid equivalents and official IGFA metric line classes'),
+        ('/tools/fish-water-temperature-chart/', 'Fish water temperature chart', 'freshwater spawning triggers, Florida FWC feeding ranges and coldwater trout thermal limits'),
+        ('/tools/fishing-drag-calculator/', 'Fishing reel drag calculator', '20%–33% strike drag tension in lbs, oz and kg plus spool-radius drag physics'),
         ('/trip-types/buoy-10-salmon/', 'Buoy 10 salmon fishing', 'season plan by date, size limits and endorsements'),
         ('/trips/eglinton-river/', 'Eglinton River, New Zealand', 'Nov–May trout season, 2-fish limit and bank/wading rules'),
         ('/north-america/united-states/south-dakota/waubay-lake-ice-fishing/', 'Waubay Lake ice fishing', 'South Dakota species limits, 4-line rule and refuge checks'),

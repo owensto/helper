@@ -1,0 +1,146 @@
+{
+ "page": "/species/coho-salmon/",
+ "afterHeading": "How do you tell a coho salmon from a Chinook salmon",
+ "title": "Coho, Chinook, pink or chum salmon? Field ID key",
+ "intro": "Choose the marks you see on a bright (ocean-phase) Pacific salmon. Every mark comes from the Washington Department of Fish and Wildlife Pacific salmon ID card and species profiles.",
+ "names": {
+  "coho": "coho (silver) salmon (Oncorhynchus kisutch)",
+  "chinook": "Chinook (king) salmon (Oncorhynchus tshawytscha)",
+  "pink": "pink (humpy) salmon (Oncorhynchus gorbuscha)",
+  "chum": "chum (dog) salmon (Oncorhynchus keta)"
+ },
+ "note": "This key matches ocean-phase traits from WDFW identification materials and is not a legal identification. Spawning salmon in fresh water change colour and jaw shape. Release any salmon you cannot identify cleanly.",
+ "traits": [
+  {
+   "id": "gums",
+   "question": "What colour is the gum line at the base of the lower teeth?",
+   "options": [
+    {
+     "label": "White gum line along the lower jaw",
+     "points": {
+      "coho": 3,
+      "chinook": 0,
+      "pink": 0,
+      "chum": 2
+     }
+    },
+    {
+     "label": "Black gum line along the lower jaw",
+     "points": {
+      "coho": 0,
+      "chinook": 3,
+      "pink": 2,
+      "chum": 0
+     }
+    }
+   ],
+   "sourceLabel": "WDFW: Pacific salmon ID card",
+   "sourceUrl": "https://wdfw.wa.gov/sites/default/files/2024-08/pacific-salmon-id-card-2024-4.pdf"
+  },
+  {
+   "id": "mouth",
+   "question": "What colour is the inside of the mouth?",
+   "options": [
+    {
+     "label": "Dark inside the mouth",
+     "points": {
+      "coho": 0,
+      "chinook": 3,
+      "pink": 0,
+      "chum": 0
+     }
+    },
+    {
+     "label": "White or light inside the mouth",
+     "points": {
+      "coho": 2,
+      "chinook": 0,
+      "pink": 1,
+      "chum": 1
+     }
+    }
+   ],
+   "sourceLabel": "WDFW: Pacific salmon ID card",
+   "sourceUrl": "https://wdfw.wa.gov/sites/default/files/2024-08/pacific-salmon-id-card-2024-4.pdf"
+  },
+  {
+   "id": "tail",
+   "question": "Where are the spots on the tail fin?",
+   "options": [
+    {
+     "label": "Spots on the upper lobe only",
+     "points": {
+      "coho": 3,
+      "chinook": 0,
+      "pink": 0,
+      "chum": 0
+     }
+    },
+    {
+     "label": "Small spots across both upper and lower tail lobes",
+     "points": {
+      "coho": 0,
+      "chinook": 3,
+      "pink": 0,
+      "chum": 0
+     }
+    },
+    {
+     "label": "Large oval spots on both lobes, with no silver on the tail",
+     "points": {
+      "coho": 0,
+      "chinook": 0,
+      "pink": 3,
+      "chum": 0
+     }
+    },
+    {
+     "label": "No dark spots on either tail lobe",
+     "points": {
+      "coho": 0,
+      "chinook": 0,
+      "pink": 0,
+      "chum": 3
+     }
+    }
+   ],
+   "sourceLabel": "WDFW: Pacific salmon ID card",
+   "sourceUrl": "https://wdfw.wa.gov/sites/default/files/2024-08/pacific-salmon-id-card-2024-4.pdf"
+  },
+  {
+   "id": "spawning",
+   "question": "If the fish is in fresh water near spawning, what body change stands out?",
+   "options": [
+    {
+     "label": "Large pronounced hump on the back (males)",
+     "points": {
+      "coho": 0,
+      "chinook": 0,
+      "pink": 3,
+      "chum": 0
+     }
+    },
+    {
+     "label": "Large dog-like teeth on the jaws (males)",
+     "points": {
+      "coho": 0,
+      "chinook": 0,
+      "pink": 0,
+      "chum": 3
+     }
+    },
+    {
+     "label": "Neither a huge hump nor exaggerated dog-like teeth (check gum line and tail)",
+     "points": {
+      "coho": 1,
+      "chinook": 1,
+      "pink": 0,
+      "chum": 0
+     }
+    }
+   ],
+   "sourceLabel": "WDFW: pink and chum salmon species profiles",
+   "sourceUrl": "https://wdfw.wa.gov/species-habitats/species/oncorhynchus-gorbuscha"
+  }
+ ]
+}

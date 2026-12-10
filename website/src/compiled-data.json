@@ -2851,6 +2851,14 @@
       "label": "Fishery source for San Francisco Bay",
       "url": "https://wildlife.ca.gov/Fishing/Inland/Striped-Bass"
     },
+    "world-species-ec13515c4bb8": {
+      "label": "Fishery source for San Francisco Bay",
+      "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Fishing-Map/sf-bay"
+    },
+    "world-species-7b5fd5ce45d0": {
+      "label": "Fishery source for San Francisco Bay",
+      "url": "https://wildlife.ca.gov/Conservation/Fishes/Sturgeon"
+    },
     "world-species-ed1d54b2a813": {
       "label": "Fishery source for Southern California / Huntington Beach surf",
       "url": "https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing"
@@ -9699,7 +9707,7 @@
     },
     {
       "id": "na-us-wa-007",
-      "name": "Lake Washington",
+      "name": "Lake Washington Fishing",
       "region": "United States",
       "species": [
         "Cutthroat trout",
@@ -9716,7 +9724,7 @@
       "tripProfile": "na-us-wa-007",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/washington/lake-washington-coldwater-lake-fishing/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Water temperature, turnover, depth, access and target-specific timing.",
+      "seasonNote": "Open year-round between Seattle and Bellevue for coastal cutthroat trout, largemouth bass, smallmouth bass, yellow perch, and black crappie; salmon openings depend on adult returns.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -9824,12 +9832,14 @@
         "https://wdfw.wa.gov/fishing/locations/lowland-lakes/vancouver-lake",
         "https://wdfw.wa.gov/fishing/locations/lowland-lakes/bonnie-lake",
         "https://wdfw.wa.gov/fishing/locations/lowland-lakes/ward-lake",
-        "https://wdfw.wa.gov/fishing/locations/lowland-lakes/rotary-lake"
+        "https://wdfw.wa.gov/fishing/locations/lowland-lakes/rotary-lake",
+        "https://wdfw.wa.gov/fishing/regulations",
+        "https://wdfw.wa.gov/licenses/fishing/types-fees"
       ]
     },
     {
       "id": "na-us-wa-008",
-      "name": "Lake Chelan",
+      "name": "Lake Chelan Fishing",
       "region": "United States",
       "species": [
         "Lake trout",
@@ -9847,7 +9857,7 @@
       "tripProfile": "na-us-wa-008",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/washington/lake-chelan-coldwater-lake-fishing/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Water temperature, turnover, depth, access and target-specific timing.",
+      "seasonNote": "Open year-round for game fish under WDFW rules; kokanee fishing peaks mid-April through June, stocked cutthroat trout fish best in June and July, and deep lake trout bite year-round.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -9974,7 +9984,9 @@
         "https://wdfw.wa.gov/sites/default/files/publications/01998/wdfw01998.pdf",
         "https://wdfw.wa.gov/fishing/reports/stocking/trout-plants",
         "https://wdfw.wa.gov/sites/default/files/about/regulations/filings/2025/wsr-25-10-094-nof-rec.pdf",
-        "https://wdfw.wa.gov/sites/default/files/publications/00219/wdfw00219.pdf"
+        "https://wdfw.wa.gov/sites/default/files/publications/00219/wdfw00219.pdf",
+        "https://wdfw.wa.gov/fishing/regulations",
+        "https://wdfw.wa.gov/licenses/fishing/types-fees"
       ]
     },
     {
@@ -10166,7 +10178,7 @@
     },
     {
       "id": "na-us-wa-010",
-      "name": "Lake Roosevelt",
+      "name": "Lake Roosevelt Fishing",
       "region": "United States",
       "species": [
         "White sturgeon",
@@ -10181,7 +10193,7 @@
       "tripProfile": "na-us-wa-010",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/washington/lake-roosevelt-coldwater-lake-fishing/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Water temperature, turnover, depth, access and target-specific timing.",
+      "seasonNote": "Open year-round for rainbow trout, walleye, kokanee, smallmouth bass, burbot, and perch; white sturgeon opens only by WDFW emergency regulation.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -10259,7 +10271,9 @@
         "https://wdfw.wa.gov/sites/default/files/publications/01375/wdfw01375.pdf",
         "https://wdfw.wa.gov/sites/default/files/publications/00937/wdfw00937.pdf",
         "https://wdfw.wa.gov/about/regulations/adopted/lake-roosevelt-white-sturgeon-fishery",
-        "https://wdfw.wa.gov/species-habitats/invasive/esox-lucius"
+        "https://wdfw.wa.gov/species-habitats/invasive/esox-lucius",
+        "https://wdfw.wa.gov/fishing/regulations",
+        "https://wdfw.wa.gov/licenses/fishing/types-fees"
       ]
     },
     {
@@ -12678,10 +12692,11 @@
     },
     {
       "id": "na-us-ca-014",
-      "name": "San Francisco Bay",
+      "name": "San Francisco Bay Fishing",
       "region": "United States",
       "species": [
-        "Striped bass"
+        "Striped bass",
+        "White sturgeon"
       ],
       "styles": [
         "skiff"
@@ -12691,7 +12706,7 @@
       "tripProfile": "na-us-ca-014",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/california/san-francisco-bay-inshore-estuary-fishing/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Tide, salinity, wind, temperature and target movement.",
+      "seasonNote": "Striped bass and California halibut are open year-round in the San Francisco Bay District; catch-and-release white sturgeon runs October 1, 2026 through June 30, 2027 (closed July 1–September 30).",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -12711,7 +12726,8 @@
       "locationPrecision": "place-area",
       "locationSource": "https://www.openstreetmap.org/relation/9451753",
       "speciesIds": [
-        "striped-bass"
+        "striped-bass",
+        "white-sturgeon"
       ],
       "speciesEvidence": [
         {
@@ -12728,6 +12744,18 @@
           "seasonStatus": "unverified",
           "methods": [],
           "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "white-sturgeon",
+          "commonName": "White sturgeon",
+          "sourceUrls": [
+            "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Fishing-Map/sf-bay",
+            "https://wildlife.ca.gov/Conservation/Fishes/Sturgeon"
+          ],
+          "scopeNotes": [
+            "CDFW San Francisco Bay District regulations govern catch-and-release white sturgeon."
+          ],
+          "status": "reviewed-source"
         }
       ],
       "speciesReview": {
@@ -12752,7 +12780,9 @@
         "https://filelib.wildlife.ca.gov/public/OSPR/WebMapping/ESI_Atlas_Maps/SanFrancisco_ESI_Atlas_Maps/METADATA.PDF",
         "https://filelib.wildlife.ca.gov/FileLib/CRFS/CRFS%20Training%20Materials/Manuals%20and%20Protocols/CRFS_Methods%20%28August%202006%29.pdf",
         "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/General-Provisions",
-        "https://marinespecies.wildlife.ca.gov/pacific-herring/the-fishery/"
+        "https://marinespecies.wildlife.ca.gov/pacific-herring/the-fishery/",
+        "https://wildlife.ca.gov/Conservation/Fishes/Sturgeon",
+        "https://wildlife.ca.gov/Licensing/Fishing"
       ]
     },
     {
@@ -25280,7 +25310,7 @@
     },
     {
       "id": "na-us-in-004",
-      "name": "White River",
+      "name": "White River Indiana Fishing",
       "region": "United States",
       "species": [
         "Spotted bass",
@@ -25301,7 +25331,7 @@
       "tripProfile": "na-us-in-004",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/indiana/white-river-central-indiana-river-smallmouth-and-bass/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Flow, temperature, launch/exit arrangements and target evidence.",
+      "seasonNote": "Open year-round for black bass, catfish, rock bass, and sauger; wading and kayak floats fish best from late spring through October during stable water levels.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -25485,7 +25515,9 @@
         "https://www.in.gov/dnr/fish-and-wildlife/fishing/fishing-faqs",
         "https://www.in.gov/dnr/fish-and-wildlife/nongame-and-endangered-wildlife/fish-and-freshwater-mussels/fishes-of-indiana-list",
         "https://secure.in.gov/dnr/fish-and-wildlife/fishing/indiana-fish-stocking/",
-        "https://www.in.gov/dnr/fish-and-wildlife/fishing/fish-netting-and-trapping-rules"
+        "https://www.in.gov/dnr/fish-and-wildlife/fishing/fish-netting-and-trapping-rules",
+        "https://www.in.gov/dnr/fish-and-wildlife/fishing/fishing-guide-and-regulations/",
+        "https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/license-fees/"
       ]
     },
     {
@@ -26508,7 +26540,7 @@
     },
     {
       "id": "na-us-mo-001",
-      "name": "Lake Taneycomo",
+      "name": "Lake Taneycomo Trout Fishing",
       "region": "United States",
       "species": [
         "Rainbow trout",
@@ -26523,7 +26555,7 @@
       "tripProfile": "na-us-mo-001",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/missouri/lake-taneycomo-river-trout-and-grayling/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Flow releases, runoff, temperature and local presentation windows.",
+      "seasonNote": "Open year-round below Table Rock Dam (coldwater discharge stays below 70°F); Missouri Department of Conservation stocks rainbow trout monthly and brown trout annually.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -26602,7 +26634,8 @@
         "https://mdc.mo.gov/magazines/conservationist/2001-04/saga-lake-taneycomo",
         "https://mdc.mo.gov/magazines/conservationist/1996-11/better-fishing-lake-taneycomo",
         "https://research.mdc.mo.gov/metadata/lake-taneycomo-creel-1",
-        "https://mdc.mo.gov/fishing/species/trout/trout-areas"
+        "https://mdc.mo.gov/fishing/species/trout/trout-areas",
+        "https://mdc.mo.gov/permits/fishing-permits"
       ]
     },
     {
@@ -27040,10 +27073,11 @@
     },
     {
       "id": "na-us-mo-004",
-      "name": "Current River",
+      "name": "Current River Fishing MO",
       "region": "United States",
       "species": [
-        "Trout",
+        "Rainbow trout",
+        "Brown trout",
         "Smallmouth bass",
         "Walleye"
       ],
@@ -27056,7 +27090,7 @@
       "tripProfile": "na-us-mo-004",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/missouri/current-river-river-smallmouth-and-bass/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Flow, temperature, launch/exit arrangements and target evidence.",
+      "seasonNote": "Upper river trout zones fish year-round; lower river walleye peak November–February, while smallmouth bass and goggle-eye fish spring through autumn.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -27078,25 +27112,33 @@
       "locationPrecision": "place-area",
       "locationSource": "https://www.openstreetmap.org/relation/2178606",
       "speciesIds": [
-        "trout",
+        "rainbow-trout",
+        "sea-trout",
         "smallmouth-bass",
         "walleye"
       ],
       "speciesEvidence": [
         {
-          "speciesId": "trout",
-          "commonName": "Trout",
+          "speciesId": "rainbow-trout",
+          "commonName": "Rainbow trout",
           "sourceUrls": [
             "https://mdc.mo.gov/fishing/fishing-prospects/reports/current-river-upper-prospect-report"
           ],
           "scopeNotes": [
-            "The source documents trout in the Current River fishery. Check the source for the exact reach or departure area."
+            "MDC Upper Current River prospect report documents rainbow trout below Montauk."
           ],
-          "status": "reviewed-source",
-          "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          "status": "reviewed-source"
+        },
+        {
+          "speciesId": "sea-trout",
+          "commonName": "Brown trout",
+          "sourceUrls": [
+            "https://mdc.mo.gov/fishing/fishing-prospects/reports/current-river-upper-prospect-report"
+          ],
+          "scopeNotes": [
+            "MDC Upper Current River trophy area documents brown trout."
+          ],
+          "status": "reviewed-source"
         },
         {
           "speciesId": "smallmouth-bass",
@@ -27150,7 +27192,8 @@
         "https://mdc.mo.gov/sites/default/files/mdcd7/watersheds/CurrentRiverWatershed.pdf",
         "https://mdc.mo.gov/fishing/species/bullhead",
         "https://mdc.mo.gov/fishing/seasons/nongame-fish-underwater-spear-impounded-waters-temporary-overflow",
-        "https://mdc.mo.gov/sites/default/files/mdcd7/downloads/page/080Current%20River.pdf"
+        "https://mdc.mo.gov/sites/default/files/mdcd7/downloads/page/080Current%20River.pdf",
+        "https://mdc.mo.gov/permits/fishing-permits"
       ]
     },
     {
@@ -29812,7 +29855,7 @@
     },
     {
       "id": "na-us-ct-002",
-      "name": "Long Island Sound Inshore Fishing from Connecticut",
+      "name": "Long Island Sound CT Fishing",
       "region": "United States",
       "species": [
         "Striped bass",
@@ -29828,7 +29871,7 @@
       "tripProfile": "na-us-ct-002",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/connecticut/long-island-sound-connecticut-base-inshore-estuary-fishing/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Tide, salinity, wind, temperature and target movement.",
+      "seasonNote": "Marine waters open year-round with species-specific CT DEEP seasons: striped bass harvest April 1–November 30 (C&R Dec 1–Mar 31), fluke May 4–October 15, scup May 1–December 31, and split spring/summer/fall tautog seasons.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -29937,7 +29980,8 @@
         "https://portal.ct.gov/-/media/DEEP/coastal-resources/LIS_blue_plan/resourceanduseinventoryversion14september2019pdf.pdf",
         "https://portal.ct.gov/-/media/deep/coastal-resources/lis_blue_plan/lisresourceanduseinventorymarch2018v11pdf.pdf?hash=E87E76D7933986EE14E6C57B42AC2FCB&rev=aa23e51a997d47a7ace4db6d0977f2c4",
         "https://portal.ct.gov/-/media/deep/coastal-resources/soundout/sooct02pdf.pdf?hash=A717899F8099A1D9F647CC3707EF542B&rev=e0cc570fee1f487ba7c2b1aa8315b484",
-        "https://portal.ct.gov/-/media/deep/fishing/anglers_guide/anguidepart3pdf.pdf"
+        "https://portal.ct.gov/-/media/deep/fishing/anglers_guide/anguidepart3pdf.pdf",
+        "https://portal.ct.gov/deep-fishinglicense"
       ]
     },
     {
@@ -139017,7 +139061,7 @@
       },
       {
         "id": "na-us-wa-007",
-        "title": "Lake Washington: A Day of Trolling Close to Town",
+        "title": "Lake Washington Fishing: Cutthroat, Bass, Piers & Rules",
         "place": "Lake Washington",
         "country": "United States",
         "region": "North America",
@@ -139041,7 +139085,7 @@
       },
       {
         "id": "na-us-wa-008",
-        "title": "Lake Chelan: Lake Trout and Kokanee Fishing",
+        "title": "Lake Chelan Fishing: Kokanee, Lake Trout & WA Rules",
         "place": "Lake Chelan",
         "country": "United States",
         "region": "North America",
@@ -139093,7 +139137,7 @@
       },
       {
         "id": "na-us-wa-010",
-        "title": "Lake Roosevelt: A Washington Reservoir Fishing Day",
+        "title": "Lake Roosevelt Fishing: Walleye, Trout & Sturgeon Rules",
         "place": "Lake Roosevelt",
         "country": "United States",
         "region": "North America",
@@ -139678,7 +139722,7 @@
       },
       {
         "id": "na-us-ca-014",
-        "title": "San Francisco Bay: A Day of Inshore Fishing",
+        "title": "San Francisco Bay Fishing: Striped Bass, Halibut & Rules",
         "place": "San Francisco Bay",
         "country": "United States",
         "region": "North America",
@@ -139687,7 +139731,8 @@
         "canonicalPath": "/north-america/united-states/california/san-francisco-bay-inshore-estuary-fishing/",
         "contentTier": "preparation-brief",
         "fish": [
-          "Striped bass"
+          "Striped bass",
+          "White sturgeon"
         ],
         "candidateTargets": "California halibut / striped bass candidates",
         "tripTypeIds": [],
@@ -142383,7 +142428,7 @@
       },
       {
         "id": "na-us-in-004",
-        "title": "White River: Smallmouth Fishing in Central Indiana",
+        "title": "White River Indiana Fishing: Smallmouth Slot & DNR Rules",
         "place": "White River / central Indiana",
         "country": "United States",
         "region": "North America",
@@ -142639,7 +142684,7 @@
       },
       {
         "id": "na-us-mo-001",
-        "title": "Lake Taneycomo: Missouri Trout from Bank or Boat",
+        "title": "Lake Taneycomo Trout Fishing: MDC Slot & Lure Rules",
         "place": "Lake Taneycomo",
         "country": "United States",
         "region": "North America",
@@ -142720,7 +142765,7 @@
       },
       {
         "id": "na-us-mo-004",
-        "title": "Current River: Smallmouth Fishing Downstream",
+        "title": "Current River Fishing MO: Trout, Smallmouth & MDC Rules",
         "place": "Current River",
         "country": "United States",
         "region": "North America",
@@ -142729,7 +142774,8 @@
         "canonicalPath": "/north-america/united-states/missouri/current-river-river-smallmouth-and-bass/",
         "contentTier": "preparation-brief",
         "fish": [
-          "Trout",
+          "Rainbow trout",
+          "Brown trout",
           "Smallmouth bass",
           "Walleye"
         ],
@@ -143323,7 +143369,7 @@
       },
       {
         "id": "na-us-ct-002",
-        "title": "Long Island Sound Inshore Fishing from Connecticut",
+        "title": "Long Island Sound CT Fishing: 2026 Striped Bass & Fluke",
         "place": "Long Island Sound / Connecticut base",
         "country": "United States",
         "region": "North America",
