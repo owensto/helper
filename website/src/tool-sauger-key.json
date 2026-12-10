@@ -1,0 +1,118 @@
+{
+ "page": "/species/sauger/",
+ "afterHeading": "How do you tell a sauger from a walleye",
+ "title": "Sauger, walleye or saugeye? Field ID key",
+ "intro": "Choose the marks you see on the fish. Every trait comes from the Missouri Department of Conservation field guide for sauger and walleye.",
+ "names": {
+  "sauger": "sauger (Sander canadensis)",
+  "walleye": "walleye (Sander vitreus)",
+  "saugeye": "saugeye hybrid (Sander vitreus × canadensis)"
+ },
+ "note": "Where sauger and walleye overlap, they can hybridize into saugeye that mix traits from both parents. Check waterbody rules before keeping fish.",
+ "traits": [
+  {
+   "id": "dorsal_spots",
+   "question": "Spread the spiny first dorsal fin and look at its dark markings.",
+   "options": [
+    {
+     "label": "Rows of distinct dark spots across the membranes; no single dark blotch at the rear base",
+     "points": {
+      "sauger": 4,
+      "walleye": 0,
+      "saugeye": 2
+     }
+    },
+    {
+     "label": "Plain dusky webbing with a dark blotch at the base of the last few dorsal spines",
+     "points": {
+      "sauger": 0,
+      "walleye": 4,
+      "saugeye": 1
+     }
+    },
+    {
+     "label": "Both dark spots or bars on the fin AND a dark blotch at the rear base",
+     "points": {
+      "sauger": 1,
+      "walleye": 1,
+      "saugeye": 4
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: sauger",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/sauger"
+  },
+  {
+   "id": "tail_tip",
+   "question": "Check the lower tip of the forked tail fin.",
+   "options": [
+    {
+     "label": "Lower tail lobe lacks a white blotch (or any pale edge is reduced)",
+     "points": {
+      "sauger": 4,
+      "walleye": 0,
+      "saugeye": 2
+     }
+    },
+    {
+     "label": "Prominent white blotch on the tip of the lower tail lobe",
+     "points": {
+      "sauger": 0,
+      "walleye": 4,
+      "saugeye": 2
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: sauger",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/sauger"
+  },
+  {
+   "id": "saddles",
+   "question": "Look along the back and upper sides for saddle marks.",
+   "options": [
+    {
+     "label": "Distinct dark blotches or saddle marks crossing the back onto the sides",
+     "points": {
+      "sauger": 4,
+      "walleye": 0,
+      "saugeye": 3
+     }
+    },
+    {
+     "label": "Olive-gold mottled sides without bold, well-defined dark saddle blotches",
+     "points": {
+      "sauger": 0,
+      "walleye": 4,
+      "saugeye": 1
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: sauger",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/sauger"
+  },
+  {
+   "id": "cheek",
+   "question": "Feel and inspect the cheek below the eye for scales.",
+   "options": [
+    {
+     "label": "Rough scales clearly present across the cheek",
+     "points": {
+      "sauger": 4,
+      "walleye": 0,
+      "saugeye": 3
+     }
+    },
+    {
+     "label": "Cheek mostly smooth with few or no scales",
+     "points": {
+      "sauger": 0,
+      "walleye": 4,
+      "saugeye": 1
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: sauger",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/sauger"
+  }
+ ]
+}

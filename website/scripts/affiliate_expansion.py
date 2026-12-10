@@ -667,6 +667,171 @@ CURATED_KITS = {
     '/tools/fish-mercury-safe-eating-chart/': {"eyebrow": "RECOMMENDED GEAR", "title": "Clean catch-and-cook tools for keeping fish fresh", "intro": "Practical field-care and kitchen tools for anglers harvesting low-mercury table fish.", "items": [{"name": "Flexible Stainless Fillet Knife with Sheath", "query": "stainless steel fish fillet knife sheath", "why": "Cleanly trims dark fatty tissue and skin when preparing fresh-caught fillets."}, {"name": "Digital Kitchen Food Scale (Ounces & Grams)", "query": "digital kitchen food scale ounces grams", "why": "Weighs raw 1 oz to 4 oz FDA/EPA serving sizes accurately before cooking."}, {"name": "Insulated Leakproof Fish Cooler Bag", "query": "insulated fish cooler bag leakproof", "why": "Chills harvested fish immediately on ice to preserve flesh quality."}, {"name": "Waterproof Instant-Read Food Thermometer", "query": "waterproof instant read digital food thermometer", "why": "Checks safe internal cooking temperatures for fish and shellfish."}]},
     '/tools/how-to-measure-a-fish/': {"eyebrow": "RECOMMENDED GEAR", "title": "Accurate fish measuring tools for legal compliance", "intro": "Flat-surface bump boards and flexible offshore tapes matched to state and federal rules.", "items": [{"name": "Rigid Aluminum Bump Board Ruler (32 in)", "query": "rigid aluminum fishing bump board ruler 32 inch", "why": "Solid nose stop gives exact straight-line pinched-tail total length and fork length."}, {"name": "Folding Kayak & Boat Bump Board (26 in)", "query": "folding fishing measuring board kayak", "why": "Stows flat in tackle crates while staying rigid during slot-limit checks."}, {"name": "Flexible Waterproof Offshore Tape (120 in)", "query": "waterproof flexible fish measuring tape 120 inch", "why": "Required for curved fork length (CFL) tuna measurements along the body contour."}, {"name": "Caliper-Style Straight-Line Measuring Stick", "query": "saltwater fish measuring stick 60 inch", "why": "Takes accurate straight-line lower-jaw fork length (LJFL) checks on pelagics."}]},
     '/tools/fish-barotrauma-descending-guide/': {"eyebrow": "RECOMMENDED GEAR", "title": "Descending devices and reef release gear", "intro": "Recompression tools, weights, and dehooking gear built to meet Pacific and Atlantic/Gulf reef rules.", "items": [{"name": "Pressure-Activated Fish Descending Device", "query": "pressure activated fish descending device", "why": "Clamps the lower jaw and releases automatically at preset target depths."}, {"name": "Inverted Barbless Fish Descender Hook", "query": "inverted barbless fish descender hook", "why": "Simple weighted release tool that frees rockfish with a firm tug at depth."}, {"name": "16 oz–32 oz Lead-Free or Bank Sinkers", "query": "16 oz bank sinker fishing weight", "why": "Meets the 16-ounce (454 g) minimum weight rule for South Atlantic snapper-grouper."}, {"name": "Blunt Saltwater Dehooking Tool", "query": "blunt saltwater fish dehooking tool", "why": "Removes embedded hooks cleanly before descending deepwater reef fish."}]},
+    '/tools/fishing-rigs-chart/': {
+        'eyebrow': 'TERMINAL TACKLE & RIGGING GEAR',
+        'title': 'Terminal tackle for building classic freshwater and saltwater rigs',
+        'intro': 'Stock hooks, sinkers, swivels, and floats so you can switch between weedless, bottom, and suspended presentations.',
+        'items': [
+            ('Barrel Swivels & Glass Beads Kit', 'fishing barrel swivels glass beads carolina rig kit', 'Protects main-line knots from sliding egg sinkers and prevents line twist.'),
+            ('Tungsten Bullet & Egg Sinker Assortment', 'tungsten bullet weights egg sinkers fishing kit', 'Covers weedless Texas rigs, Carolina rigs, and sliding fish-finder bottom setups.'),
+            ('Slip-Bobber & Bobber-Stop Assortment', 'slip bobber fishing float stops beads kit', 'Suspends live bait or jigs cleanly at exact depths deeper than rod length.'),
+            ('Drop-Shot & EWG Worm Hook Assortment', 'drop shot fishing hooks ewg worm hooks kit', 'Pairs with soft plastics for clear-water finesse and heavy-cover bass fishing.'),
+        ],
+    },
+    '/tools/fish-fillet-yield-calculator/': {
+        'eyebrow': 'FILLETING & COOLER CARE GEAR',
+        'title': 'Fillet knives, coolers, and cold-chain tools',
+        'intro': 'Chilling fish fast and cutting clean fillets maximizes usable yield and keeps table catch safe under FDA guidelines.',
+        'items': [
+            ('Flexible Stainless Fish Fillet Knife (7 in)', 'flexible stainless fish fillet knife 7 inch sheath', 'Bends cleanly along ribs and skin to maximize intact fillet recovery.'),
+            ('Cut-Resistant Fish Filleting Glove', 'cut resistant fish fillet glove food safe', 'Improves grip on wet fish while protecting your non-knife hand.'),
+            ('Rotomolded Insulated Fish Cooler (45–65 qt)', 'insulated marine fish cooler ice retention', 'Holds crushed ice and keeps harvested catch at or below 40 degrees F.'),
+            ('Waterproof Instant-Read Food Thermometer', 'waterproof instant read digital food thermometer', 'Verifies the FDA 145 degrees F internal cooking temperature for fish.'),
+        ],
+    },
+    '/tools/barometric-pressure-fishing-chart/': {
+        'eyebrow': 'MARINE WEATHER & SAFETY GEAR',
+        'title': 'Weather, barometer, and marine safety essentials',
+        'intro': 'Track local pressure trends and stay alert to NWS Small Craft Advisories and shifting fronts on open water.',
+        'items': [
+            ('Handheld Marine VHF Radio with NOAA Weather', 'handheld waterproof marine vhf radio noaa weather', 'Receives continuous NOAA Weather Radio marine forecasts and Small Craft Advisories.'),
+            ('Digital Barometer & Altimeter Fishing Watch', 'digital barometer pressure trend watch waterproof', 'Logs local inHg and hPa pressure changes directly on the water.'),
+            ('Waterproof Breathable Fishing Rain Jacket', 'waterproof breathable fishing rain jacket hood', 'Protects against squalls and wind-driven spray when low-pressure fronts arrive.'),
+            ('USCG-Approved Inflatable Life Jacket (PFD)', 'uscg approved inflatable fishing life jacket pfd', 'Keeps casting motion unrestricted while adding critical protection in rough chop.'),
+        ],
+    },
+    '/species/coho-salmon/': {
+        'eyebrow': 'COHO SALMON TACKLE',
+        'title': 'Rods, lures, and terminal gear for coho salmon',
+        'intro': 'Medium-heavy drift and casting tackle built for coastal rivers, estuaries, and Great Lakes silver salmon.',
+        'items': [
+            ('8\'6"–9\' Medium-Heavy Salmon Spinning Rod', '8ft 6 medium heavy salmon spinning rod', 'Long blank absorbs sudden headshakes and cushions light barbless hooksets.'),
+            ('Size 4–5 Inline Spinners (Single Hook)', 'salmon inline spinners size 4 single hook', 'Classic flash presentation for staging river coho; pinch barbs where required.'),
+            ('20–30 lb Braided Main Line & 12 lb Fluorocarbon Leader', '20 lb braided fishing line fluorocarbon leader', 'Casts spoons and twitching jigs cleanly while resisting abrasion near snags.'),
+            ('Rubber-Mesh Salmon Landing Net', 'rubber mesh salmon landing net long handle', 'Supports large coho cleanly for safe wild-fish release in selective fisheries.'),
+        ],
+    },
+    '/species/bluegill/': {
+        'eyebrow': 'ULTRALIGHT PANFISH GEAR',
+        'title': 'Ultralight tackle for bluegill and sunfish',
+        'intro': 'Light rods, small hooks, and sensitive floats match small bluegill mouths on ponds, weed edges, and beds.',
+        'items': [
+            ('6\'–6\'6" Ultralight Spinning Rod & Reel Combo', 'ultralight spinning rod and reel combo panfish', 'Casts tiny 1/32 oz jigs and bobber rigs cleanly while keeping hooksets fun.'),
+            ('Size 8–10 Long-Shank Aberdeen Panfish Hooks', 'size 8 aberdeen panfish fishing hooks', 'Fine wire keeps bait lively and simplifies unhooking small-mouthed bluegill.'),
+            ('1/32 oz & 1/64 oz Panfish Micro Jigs', '1/32 oz panfish micro jigs bluegill kit', 'Imitates insects and fry around docks, lily pads, and shallow gravel.'),
+            ('Slim Pencil Bobbers & Tin Split Shot', 'slim pencil fishing bobbers tin split shot', 'Signals subtle bluegill taps without spooking pressured pond fish.'),
+        ],
+    },
+    '/species/spotted-seatrout/': {
+        'eyebrow': 'INSHORE SPECKLED TROUT TACKLE',
+        'title': 'Flats and bay tackle for spotted seatrout',
+        'intro': 'Light-action inshore rods, popping corks, and soft plastics protect soft mouths over grass flats and oyster bars.',
+        'items': [
+            ('7\' Medium-Light Fast Inshore Spinning Rod', '7ft medium light inshore saltwater spinning rod', 'Forgiving tip prevents pulled hooks in soft speckled trout mouths.'),
+            ('Weighted Popping Corks with Beads', 'saltwater popping cork fishing float brass beads', 'Suspends live shrimp or soft plastics over shallow grass flats.'),
+            ('3"–4" Soft Plastic Shrimp & Paddle-Tail Swimbaits', 'saltwater soft plastic shrimp paddle tail jigs', 'Versatile inshore profiles for 1/8 oz to 1/4 oz saltwater jig heads.'),
+            ('15–20 lb Fluorocarbon Leader Spool', '20 lb fluorocarbon fishing leader saltwater', 'Stays inconspicuous in clear bay water while guarding against oyster shells.'),
+        ],
+    },
+    '/species/yellow-perch/': {
+        'eyebrow': 'YELLOW PERCH TACKLE',
+        'title': 'Open-water and ice tackle for yellow perch',
+        'intro': 'Sensitive tips, tungsten jigs, and perch rigs detect light winter and deep-basin perch bites.',
+        'items': [
+            ('6\'6" Light-Action Spinning Rod', '6ft 6 light action spinning rod perch', 'Detects gentle perch taps over mud flats and deep Great Lakes basins.'),
+            ('Tungsten Drop-Jig & Spoon Assortment (1/16–1/8 oz)', 'tungsten ice fishing jigs yellow perch kit', 'Drops quickly to deep schools and adds crisp flash for suspended fish.'),
+            ('Perch Double-Dropper Rig & Bell Sinkers', 'yellow perch fishing rig bell sinkers', 'Presents two baits cleanly right above lake-bottom structure where allowed.'),
+            ('4–6 lb Fluorocarbon Fishing Line', '4 lb fluorocarbon fishing line perch', 'Low stretch improves bite detection in deep clear water and through the ice.'),
+        ],
+    },
+    '/species/sauger/': {
+        'eyebrow': 'RIVER SAUGER TACKLE',
+        'title': 'Current-ready jigging tackle for river sauger',
+        'intro': 'Compact heavy jigs and braided main line hold bottom cleanly below river wing dams and lock-and-dam tailwaters.',
+        'items': [
+            ('6\'6"–7\' Medium-Fast Vertical Jigging Rod', '6ft 6 medium fast spinning rod walleye jigging', 'Transmits light bottom taps when vertically jigging deep tailwater holes.'),
+            ('1/4 oz to 1/2 oz Stand-Up & Round Jig Heads', '1/4 oz 3/8 oz fishing jig heads walleye sauger', 'Cuts strong winter and spring river current to keep plastics and minnows near bottom.'),
+            ('10 lb Braided Main Line & 8 lb Fluorocarbon Leader', '10 lb braided fishing line 8 lb fluorocarbon leader', 'Thin braid slices current drag while fluorocarbon handles rocky riverbeds.'),
+            ('3" Ringworm & Paddle-Tail Soft Plastics', '3 inch soft plastic ringworm grubs walleye', 'Produces subtle tail vibration in cold, stained river water.'),
+        ],
+    },
+    '/species/king-mackerel/': {
+        'eyebrow': 'KING MACKEREL TACKLE',
+        'title': 'High-speed offshore and pier tackle for king mackerel',
+        'intro': 'Long-running drags, wire leaders, and stinger rigs handle blistering runs and razor-sharp teeth.',
+        'items': [
+            ('Conventional Live-Bait Kingfish Reel (20–30 lb Class)', 'conventional saltwater live bait reel kingfish', 'High line capacity and smooth light-drag settings absorb screaming initial runs.'),
+            ('Single-Strand Stainless Wire & Stinger Rig Kit', 'king mackerel wire stinger rig treble hooks', 'Protects against razor-sharp kingfish teeth when slow-trolling live baitfish.'),
+            ('7\' Medium-Action Live-Bait Boat Rod', '7ft saltwater live bait fishing rod 15 30 lb', 'Soft tip keeps small treble stinger hooks pinned through high-speed runs.'),
+            ('Saltwater Crimping Pliers & Wire Cutters', 'saltwater fishing wire cutters crimping pliers', 'Builds clean haywire twists and trims stainless leader cleanly on deck.'),
+        ],
+    },
+    '/species/atlantic-salmon/': {
+        'eyebrow': 'ATLANTIC & LANDLOCKED SALMON GEAR',
+        'title': 'Fly and coldwater tackle for landlocked and Atlantic salmon',
+        'intro': 'Balanced fly outfits, single barbless flies, and water-temperature tools for cold northern rivers and lakes.',
+        'items': [
+            ('9\' 7-Weight or 8-Weight Fly Rod & Disc-Drag Reel', '9ft 8 weight fly rod and reel combo salmon', 'Casts wet flies and streamers cleanly across broad rivers and controls leaping fish.'),
+            ('Floating Weight-Forward & Sink-Tip Fly Line', '8 weight floating sink tip fly line', 'Adjusts swing depth for spring cold water and summer low-flow pools.'),
+            ('Single-Hook Barbless Salmon Wet Flies & Streamers', 'atlantic salmon wet flies streamers barbless', 'Matches single-hook barbless river regulations across eastern North America.'),
+            ('Pocket Fishing Stream Thermometer', 'fishing stream water thermometer aluminum', 'Checks river water temperatures against warm-water conservation thresholds.'),
+        ],
+    },
+    '/species/sockeye-salmon/': {
+        'eyebrow': 'SOCKEYE SALMON TACKLE',
+        'title': 'River drift and flossing gear for sockeye salmon',
+        'intro': 'Stout medium-heavy rods, abrasion-resistant leaders, and single-hook flies built for fast glacial salmon rivers.',
+        'items': [
+            ('8\'6"–9\' Medium-Heavy Salmon Drift Rod', '9ft medium heavy salmon drift spinning rod', 'Controls surging sockeye in swift glacial current without breaking light leaders.'),
+            ('15–20 lb Fluorocarbon Leader Spool', '15 lb fluorocarbon fishing leader salmon', 'Withstands rocky riverbeds while drifting coho and sockeye flies cleanly.'),
+            ('Size 2–1/0 Single-Hook Salmon Flies & Split Shot', 'sockeye salmon flies single hook split shot', 'Meets strict single-hook and gap-size rules on Alaska and Pacific Northwest rivers.'),
+            ('Polarized River Sunglasses & Wading Staff', 'collapsible fishing wading staff polarized sunglasses', 'Improves footing in turbid glacial currents and cuts glare on shallow gravel bars.'),
+        ],
+    },
+    '/species/white-crappie/': {
+        'eyebrow': 'WHITE CRAPPIE TACKLE',
+        'title': 'Brush-pile and dock tackle for white crappie',
+        'intro': 'Long sensitive rods and small tube jigs reach stained-water cover and protect delicate crappie mouths.',
+        'items': [
+            ('7\'–10\' Light-Action Crappie Jigging Rod', '9ft crappie jigging fishing rod light action', 'Extends cleanly over brush piles and dock pilings for vertical presentations.'),
+            ('1/16 oz & 1/8 oz Crappie Tube Jigs', 'crappie tube jigs 1/16 oz chartreuse white', 'High-visibility profiles stand out in stained reservoirs where white crappie thrive.'),
+            ('4–6 lb High-Visibility Monofilament Line', '6 lb high vis monofilament fishing line crappie', 'Makes subtle vertical slack-line bites easy to spot against dark water.'),
+            ('Slip-Float & Minnow Rigging Kit', 'slip bobber crappie minnow rig kit', 'Holds live minnows right above submerged timber at any reservoir depth.'),
+        ],
+    },
+    '/species/muskellunge/': {
+        'eyebrow': 'MUSKELLUNGE TACKLE & RELEASE GEAR',
+        'title': 'Heavy casting gear and safe-release tools for muskellunge',
+        'intro': 'Heavy rods, bite-proof leaders, and rapid unhooking tools protect giant esocids during figure-eights and release.',
+        'items': [
+            ('8\'–8\'6" Heavy-Action Musky Casting Rod', '8ft 6 heavy musky casting fishing rod', 'Throws oversized bucktails and glide baits and steers big fish cleanly into the net.'),
+            ('80–100 lb Fluorocarbon or Titanium Musky Leaders', '100 lb fluorocarbon musky fishing leaders', 'Guards against razor-sharp teeth while keeping lure action natural.'),
+            ('Oversized Coated-Mesh Musky Cradle Landing Net', 'large coated mesh musky landing net', 'Acts as an in-water holding pen while unhooking large fish safely.'),
+            ('Long-Nose Release Pliers & Mini Bolt Cutters', 'long nose musky hook remover pliers bolt cutters', 'Removes deep treble hooks quickly or cuts a stubborn hook point to save the fish.'),
+        ],
+    },
+    '/species/pink-salmon/': {
+        'eyebrow': 'PINK SALMON TACKLE',
+        'title': 'Beach and river tackle for pink salmon',
+        'intro': 'Light-to-medium casting rods and compact pink jigs shine during odd-year coastal beach and estuary runs.',
+        'items': [
+            ('8\'–8\'6" Medium-Light Salmon Spinning Rod', '8ft 6 medium light salmon spinning rod', 'Casts compact jigs and buzz-bombs long distances from Puget Sound and Alaska beaches.'),
+            ('3/8 oz–1/2 oz Pink Jigs & Casting Spoons', 'pink salmon fishing jigs buzz bomb lures', 'High-visibility pink lures that trigger aggressive strikes from schooling humpies.'),
+            ('12–15 lb Braided Line & 10 lb Fluorocarbon Leader', '12 lb braided fishing line 10 lb fluorocarbon', 'Boosts shoreline casting distance and handles quick runs in light surf.'),
+            ('Single Barbless Replacement Hooks', 'single barbless siwash replacement fishing hooks', 'Swaps out factory treble hooks to comply with selective-gear coastal rules.'),
+        ],
+    },
+    '/species/permit/': {
+        'eyebrow': 'FLATS PERMIT TACKLE',
+        'title': 'Flats fly and spinning tackle for sight-fishing permit',
+        'intro': 'Fast-action saltwater rods, clear fluorocarbon, and realistic crab presentations built for wary shallow-water fish.',
+        'items': [
+            ('9\' 9-Weight or 10-Weight Saltwater Fly Rod', '9ft 10 weight saltwater fly rod flats', 'Delivers weighted crab flies into steady trade winds with fast accuracy.'),
+            ('Large-Arbor Sealed-Drag Saltwater Fly Reel', 'sealed drag saltwater fly reel 10 weight', 'Handles blistering flats runs with 250+ yards of 30 lb backing.'),
+            ('Weighted Saltwater Permit Crab Flies (Sizes 2–6)', 'permit crab saltwater fly fishing assortment', 'Sinks cleanly to sandy troughs and turtle-grass edges without spooking fish.'),
+            ('12–16 lb Fluorocarbon Saltwater Leader & Tippet', '16 lb fluorocarbon saltwater fly tippet', 'Low-visibility abrasion resistance over coral rubble and shallow turtle grass.'),
+        ],
+    },
 }
 
 # Unambiguous fishing gear / tackle / safety / fly-tying terms matched against page prose & tables.
@@ -807,7 +972,10 @@ def selected(path, body):
             'eyebrow': kit['eyebrow'],
             'title': kit['title'],
             'intro': kit['intro'],
-            'items': [{'name': n, 'query': q, 'why': w} for n, q, w in kit['items']],
+            'items': [
+                x if isinstance(x, dict) else {'name': x[0], 'query': x[1], 'why': x[2]}
+                for x in kit['items']
+            ],
         }
     if not ELIGIBLE_PATH_RE.match(path):
         return None

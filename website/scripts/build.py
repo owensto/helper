@@ -263,6 +263,12 @@ from fish_measurement_guide import install as install_fish_measurement_guide
 install_fish_measurement_guide(pages, ROOT, add)
 from fish_barotrauma_guide import install as install_fish_barotrauma_guide
 install_fish_barotrauma_guide(pages, ROOT, add)
+from fishing_rigs_chart import install as install_fishing_rigs_chart
+install_fishing_rigs_chart(pages, ROOT, add)
+from fish_fillet_yield_calculator import install as install_fish_fillet_yield_calculator
+install_fish_fillet_yield_calculator(pages, ROOT, add)
+from barometric_pressure_chart import install as install_barometric_pressure_chart
+install_barometric_pressure_chart(pages, ROOT, add)
 from index_policy import install as install_index_policy, write_sitemaps
 install_index_policy(pages, TRIPS, CONFIG['siteUrl'], DIST)
 from preview_cards import install as install_preview_cards

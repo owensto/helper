@@ -641,6 +641,31 @@ MAX_1209_C6 = {
 }
 ANSWER_PAGES += [path for paths in MAX_1209_C6.values() for path in paths]
 
+MAX_1210_C1 = {
+    'Tides, weather and dates': [
+        '/tools/fishing-rigs-chart/',
+        '/tools/fish-fillet-yield-calculator/',
+        '/tools/barometric-pressure-fishing-chart/',
+    ],
+    'Fish and local names': [
+        '/species/yellow-perch/',
+        '/species/sauger/',
+        '/species/atlantic-salmon/',
+        '/species/muskellunge/',
+    ],
+    'Waters and trip guides': [
+        '/north-america/united-states/virginia/smith-mountain-lake-lake-and-reservoir-bass/',
+        '/north-america/united-states/minnesota/lake-vermilion-walleye-and-reservoir-fishing/',
+        '/north-america/united-states/texas/sam-rayburn-reservoir-lake-and-reservoir-bass/',
+        '/north-america/united-states/michigan/detroit-river-walleye-and-reservoir-fishing/',
+        '/north-america/united-states/utah/provo-river-river-trout-and-grayling/',
+        '/north-america/united-states/maryland/potomac-river-maryland-base-river-smallmouth-and-bass/',
+        '/north-america/united-states/south-carolina/santee-cooper-lake-marion-catfish-fishing/',
+        '/north-america/united-states/vermont/lake-memphremagog-vermont-base-coldwater-lake-fishing/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1210_C1.values() for path in paths]
+
 
 
 def feeds(dist, pages, root, origin):
@@ -730,6 +755,9 @@ def feeds(dist, pages, root, origin):
         topics.setdefault(topic, [])
         topics[topic] += paths
     for topic, paths in MAX_1209_C6.items():
+        topics.setdefault(topic, [])
+        topics[topic] += paths
+    for topic, paths in MAX_1210_C1.items():
         topics.setdefault(topic, [])
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
@@ -906,6 +934,9 @@ def recovery_links(pages):
         ('/tools/fish-mercury-safe-eating-chart/', 'FDA fish mercury safe-eating chart', 'official FDA/EPA 62-species mercury tiers, raw serving weights by age (1–4 oz) and angler-caught fish guidance'),
         ('/tools/how-to-measure-a-fish/', 'How to measure a fish & slot checker', 'Total Length (pinched tail), Fork Length, LJFL and CFL rules from FWC, TPWD and 50 CFR 635.2 plus exact NIST inch-cm conversion'),
         ('/tools/fish-barotrauma-descending-guide/', 'Fish barotrauma depth & descending device guide', 'hydrostatic pressure expansion calculator plus 50 CFR 622.188, Florida FWC, Oregon ODFW and Alaska ADF&G rules'),
+        ('/tools/fishing-rigs-chart/', 'Fishing rigs chart & selector', '8 essential freshwater and saltwater rigs (Texas, Carolina, Drop Shot, Slip Bobber, Fish Finder, Hi-Lo, Popping Cork) with diagrams'),
+        ('/tools/fish-fillet-yield-calculator/', 'Fish fillet yield & cooler care calculator', 'FAO Paper 309 skinless fillet and edible yields across 15 species plus FDA 40°F storage and 145°F cooking thresholds'),
+        ('/tools/barometric-pressure-fishing-chart/', 'Barometric pressure fishing chart & converter', 'NOAA 29.92 inHg / 1013.25 hPa standard converter plus NWS Small Craft Advisory, Gale and Storm Warning wind criteria'),
         ('/trip-types/buoy-10-salmon/', 'Buoy 10 salmon fishing', 'season plan by date, size limits and endorsements'),
         ('/trips/eglinton-river/', 'Eglinton River, New Zealand', 'Nov–May trout season, 2-fish limit and bank/wading rules'),
         ('/north-america/united-states/south-dakota/waubay-lake-ice-fishing/', 'Waubay Lake ice fishing', 'South Dakota species limits, 4-line rule and refuge checks'),

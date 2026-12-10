@@ -1,0 +1,118 @@
+{
+ "page": "/species/yellow-perch/",
+ "afterHeading": "How do you identify a yellow perch",
+ "title": "Yellow perch, walleye or white perch? Field ID key",
+ "intro": "Choose the marks you see on the fish. Every trait comes from the Missouri Department of Conservation field guide and USGS Nonindigenous Aquatic Species profile.",
+ "names": {
+  "perch": "yellow perch (Perca flavescens)",
+  "walleye": "walleye (Sander vitreus)",
+  "white_perch": "white perch (Morone americana)"
+ },
+ "note": "Yellow perch and walleye belong to the true perch family (Percidae), while white perch is a temperate bass (Moronidae) with different bag and length limits.",
+ "traits": [
+  {
+   "id": "bars",
+   "question": "Check the colour pattern along the sides.",
+   "options": [
+    {
+     "label": "Golden-yellow or brassy-green sides crossed by 6 to 8 dark vertical bars",
+     "points": {
+      "perch": 4,
+      "walleye": 0,
+      "white_perch": 0
+     }
+    },
+    {
+     "label": "Olive-gold mottled sides with vague dusky saddles and no sharp dark vertical bars",
+     "points": {
+      "perch": 0,
+      "walleye": 4,
+      "white_perch": 0
+     }
+    },
+    {
+     "label": "Plain silvery-green or silvery-grey sides with no vertical bars or dark saddles",
+     "points": {
+      "perch": 0,
+      "walleye": 0,
+      "white_perch": 4
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: yellow perch",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/yellow-perch"
+  },
+  {
+   "id": "teeth",
+   "question": "Look inside the mouth for prominent canine teeth.",
+   "options": [
+    {
+     "label": "No large prominent canine teeth; mouth reaches under the eye",
+     "points": {
+      "perch": 4,
+      "walleye": 0,
+      "white_perch": 3
+     }
+    },
+    {
+     "label": "Large, prominent canine teeth in a wide predator mouth",
+     "points": {
+      "perch": 0,
+      "walleye": 4,
+      "white_perch": 0
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: yellow perch",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/yellow-perch"
+  },
+  {
+   "id": "dorsal",
+   "question": "Inspect the two dorsal fins and any dark blotch on the spiny first dorsal.",
+   "options": [
+    {
+     "label": "Two clearly separated dorsal fins; dusky spiny dorsal with a dark blotch near the back",
+     "points": {
+      "perch": 4,
+      "walleye": 2,
+      "white_perch": 0
+     }
+    },
+    {
+     "label": "Spiny and soft dorsal fins joined at the base with no black rear blotch",
+     "points": {
+      "perch": 0,
+      "walleye": 0,
+      "white_perch": 4
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: yellow perch",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/yellow-perch"
+  },
+  {
+   "id": "tail",
+   "question": "Check the lower tip of the tail fin and the colour of the lower fins.",
+   "options": [
+    {
+     "label": "Yellowish or orange-tinted lower fins; no bright white tip on the lower tail lobe",
+     "points": {
+      "perch": 4,
+      "walleye": 0,
+      "white_perch": 1
+     }
+    },
+    {
+     "label": "Distinct white blotch on the lower tip of the tail fin",
+     "points": {
+      "perch": 0,
+      "walleye": 4,
+      "white_perch": 0
+     }
+    }
+   ],
+   "sourceLabel": "USGS NAS: Yellow Perch (Perca flavescens)",
+   "sourceUrl": "https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=820"
+  }
+ ]
+}

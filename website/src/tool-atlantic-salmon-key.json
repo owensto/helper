@@ -1,0 +1,110 @@
+{
+ "page": "/species/atlantic-salmon/",
+ "afterHeading": "Is an Atlantic salmon the same as a Pacific salmon",
+ "title": "Atlantic salmon, brown trout or steelhead? Field ID key",
+ "intro": "Choose the marks you see on the fish. Every trait comes from the Maine Department of Inland Fisheries and Wildlife and NOAA Fisheries Atlantic salmon profiles.",
+ "names": {
+  "atlantic": "Atlantic salmon / landlocked salmon (Salmo salar)",
+  "brown": "brown trout (Salmo trutta)",
+  "steelhead": "rainbow trout / steelhead (Oncorhynchus mykiss)"
+ },
+ "note": "Gulf of Maine sea-run Atlantic salmon are federally listed as Endangered under the ESA and must not be targeted or kept. Verify state or provincial landlocked rules before fishing.",
+ "traits": [
+  {
+   "id": "tail_shape",
+   "question": "Look at the rear edge of the tail fin and the spots on it.",
+   "options": [
+    {
+     "label": "Slightly forked tail with few or no dark spots on the tail fin",
+     "points": {
+      "atlantic": 4,
+      "brown": 1,
+      "steelhead": 0
+     }
+    },
+    {
+     "label": "Square tail fin with few or no spots (sometimes faint spots only on the upper edge)",
+     "points": {
+      "atlantic": 0,
+      "brown": 4,
+      "steelhead": 0
+     }
+    },
+    {
+     "label": "Tail fin covered from top to bottom in radiating rows of small black spots",
+     "points": {
+      "atlantic": 0,
+      "brown": 0,
+      "steelhead": 4
+     }
+    }
+   ],
+   "sourceLabel": "Maine IFW: Landlocked Salmon",
+   "sourceUrl": "https://www.maine.gov/ifw/fish-wildlife/fisheries/species-information/landlocked-salmon.html"
+  },
+  {
+   "id": "spots",
+   "question": "Inspect the dark markings on the back, upper sides, and adipose fin.",
+   "options": [
+    {
+     "label": "Silvery body with small X-shaped dark markings on the back and upper sides; no red-orange edge on adipose fin",
+     "points": {
+      "atlantic": 4,
+      "brown": 0,
+      "steelhead": 0
+     }
+    },
+    {
+     "label": "Dark spots ringed with pale halos plus red-orange spots on sides or adipose fin margin",
+     "points": {
+      "atlantic": 0,
+      "brown": 4,
+      "steelhead": 0
+     }
+    },
+    {
+     "label": "Dense small round black spots across back and dorsal fin, often with a pinkish side stripe",
+     "points": {
+      "atlantic": 0,
+      "brown": 0,
+      "steelhead": 4
+     }
+    }
+   ],
+   "sourceLabel": "Maine IFW: Landlocked Salmon",
+   "sourceUrl": "https://www.maine.gov/ifw/fish-wildlife/fisheries/species-information/landlocked-salmon.html"
+  },
+  {
+   "id": "life_stage",
+   "question": "Check the overall colour and jaw shape of an adult fish.",
+   "options": [
+    {
+     "label": "Bright silver in open water darkening to bronze in river before fall spawning; mature male develops a hooked lower jaw (kype)",
+     "points": {
+      "atlantic": 4,
+      "brown": 2,
+      "steelhead": 1
+     }
+    },
+    {
+     "label": "Golden-brown or brassy flanks year-round in river pools with yellow belly",
+     "points": {
+      "atlantic": 0,
+      "brown": 4,
+      "steelhead": 0
+     }
+    },
+    {
+     "label": "Silvery chrome sides with a faint rose stripe and white mouth interior",
+     "points": {
+      "atlantic": 1,
+      "brown": 0,
+      "steelhead": 4
+     }
+    }
+   ],
+   "sourceLabel": "NOAA Fisheries: Atlantic Salmon (Protected)",
+   "sourceUrl": "https://www.fisheries.noaa.gov/species/atlantic-salmon/protected"
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "page": "/species/muskellunge/",
+ "afterHeading": "How do you tell a muskie from a northern pike",
+ "title": "Muskellunge, northern pike or tiger muskie? Field ID key",
+ "intro": "Choose the marks you see on the fish. Every trait comes from the Missouri Department of Conservation muskellunge field guide and FishBase.",
+ "names": {
+  "muskie": "muskellunge (Esox masquinongy)",
+  "pike": "northern pike (Esox lucius)",
+  "tiger": "tiger muskellunge (Esox masquinongy × lucius)"
+ },
+ "note": "Many states enforce 40- to 54-inch minimum lengths and mandatory harvest registration for muskellunge. Confirm jaw pores and cheek scales before keeping any esocid.",
+ "traits": [
+  {
+   "id": "jaw_pores",
+   "question": "Turn the lower jaw up and count the sensory pores along one side of the underside.",
+   "options": [
+    {
+     "label": "6 to 9 sensory pores along each side of the lower jaw",
+     "points": {
+      "muskie": 4,
+      "pike": 0,
+      "tiger": 2
+     }
+    },
+    {
+     "label": "5 or fewer sensory pores along each side of the lower jaw",
+     "points": {
+      "muskie": 0,
+      "pike": 4,
+      "tiger": 2
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: muskellunge",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/muskellunge"
+  },
+  {
+   "id": "cheek_scales",
+   "question": "Check scale coverage on the cheek and gill cover (operculum).",
+   "options": [
+    {
+     "label": "Both the cheek and the gill cover are scaled only on their upper halves",
+     "points": {
+      "muskie": 4,
+      "pike": 0,
+      "tiger": 1
+     }
+    },
+    {
+     "label": "Cheek is completely scaled, while the gill cover is scaled only on its upper half",
+     "points": {
+      "muskie": 0,
+      "pike": 4,
+      "tiger": 3
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: muskellunge",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/muskellunge"
+  },
+  {
+   "id": "pattern",
+   "question": "Look at the background colour and body markings.",
+   "options": [
+    {
+     "label": "Dark vertical bars or dark spots on a lighter silver, tan, or pale green background",
+     "points": {
+      "muskie": 4,
+      "pike": 0,
+      "tiger": 2
+     }
+    },
+    {
+     "label": "Rows of light bean-shaped spots on a darker green body",
+     "points": {
+      "muskie": 0,
+      "pike": 4,
+      "tiger": 0
+     }
+    },
+    {
+     "label": "High-contrast dark tiger-like vertical stripes on a light body with rounded fin tips",
+     "points": {
+      "muskie": 1,
+      "pike": 0,
+      "tiger": 4
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: muskellunge",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/muskellunge"
+  },
+  {
+   "id": "tail_fins",
+   "question": "Check the tips of the forked tail fin.",
+   "options": [
+    {
+     "label": "Tail fin lobes end in relatively sharp, pointed tips",
+     "points": {
+      "muskie": 4,
+      "pike": 0,
+      "tiger": 0
+     }
+    },
+    {
+     "label": "Tail fin lobes have noticeably rounded tips",
+     "points": {
+      "muskie": 0,
+      "pike": 4,
+      "tiger": 3
+     }
+    }
+   ],
+   "sourceLabel": "FishBase: Esox masquinongy",
+   "sourceUrl": "https://www.fishbase.se/summary/2710"
+  }
+ ]
+}
