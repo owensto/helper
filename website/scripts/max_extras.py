@@ -355,6 +355,12 @@ def install(pages, root, asset_tag):
         script = '' if 'max-tools.js' in page['body'] else asset_tag('max-tools.js')
         style = '' if 'mx-tool{' in page['body'] else STYLE
         page['body'] = page['body'][:m.end()] + style + tool_html(name, root) + page['body'][m.end():] + script
+        # A tool file may carry the date its key was added, so the sitemap lastmod moves with the content.
+        tool_src = root / 'src' / ('tool-' + name + '.json')
+        if tool_src.exists():
+            added = json.loads(tool_src.read_text()).get('modified')
+            if added:
+                page['modified'] = max(page.get('modified', ''), added)
         done.append(path + ' tool ' + name)
     return done
 

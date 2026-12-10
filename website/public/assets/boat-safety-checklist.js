@@ -94,7 +94,7 @@
       items.push({
         id: 'ecos-req',
         cat: 'Engine Cut-Off Switch (46 U.S.C. 4312)',
-        req: 'Wear the ECOS lanyard or wireless link when on plane or above displacement speed',
+        req: 'If an ECOS is installed, wear the lanyard or wireless link when on plane or above displacement speed',
         detail: 'Federal law (effective April 1, 2021) requires operators of covered powerboats <26 ft with >=3 HP to use an installed ECOS link whenever operating on plane or above displacement speed (exempt while docking, idling, or inside an enclosed helm).'
       });
     }
@@ -102,7 +102,7 @@
     items.push({
       id: 'sound-req',
       cat: 'Sound-Producing Device (33 CFR 83 Subpart D)',
-      req: len === '40to65' ? 'Whistle/horn audible to 0.5 nm plus a bell (vessels >=12 m / 39.4 ft)' : 'Efficient sound-producing device (marine whistle or air horn)',
+      req: len === '40to65' ? 'Whistle audible to 0.5 nm (vessels 12 m / 39.4 ft and longer; a bell is required only from 20 m / 65.6 ft)' : 'Efficient sound-producing device (marine whistle or air horn)',
       detail: 'Navigation Rules require sound signals for meeting, crossing, overtaking, anchored, and restricted-visibility situations.'
     });
 
@@ -117,8 +117,8 @@
       items.push({
         id: 'oil-placard',
         cat: 'Pollution Placards (33 CFR 151 / 155)',
-        req: '5 x 8 in "Discharge of Oil Prohibited" placard in machinery space or bilge station (plus MARPOL garbage placard)',
-        detail: 'Federal rules require vessels 26 feet and longer with machinery spaces to post a durable 5 x 8 inch oil-discharge placard.'
+        req: '5 x 8 in "Discharge of Oil Prohibited" placard in machinery space or bilge station plus a 5 x 8 in MARPOL garbage placard',
+        detail: 'Federal rules require vessels 26 feet and longer with machinery spaces to post a durable 5 x 8 inch oil-discharge placard; all boats 26 feet and longer also post a 5 x 8 inch garbage-discharge placard.'
       });
     }
     return items;

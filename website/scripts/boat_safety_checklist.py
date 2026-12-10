@@ -81,25 +81,25 @@ LENGTH_ROWS = [
      'Not federally required',
      '1 marine 5-B (exempt if open outboard with portable tank and zero enclosed fume spaces)',
      'Coastal/Great Lakes: night VDS only (sunset to sunrise); day signals exempt',
-     'Efficient sound signal (whistle/horn); ECOS link required if >=3 HP'),
+     'Efficient sound signal (whistle/horn); wear the ECOS link if one is installed (>=3 HP)'),
     ('16 ft to <26 ft (Class 1)',
      '1 wearable PFD per person',
      '1 throwable PFD (Type IV) immediately available (canoes/kayaks exempt)',
      '1 marine 5-B (same open-outboard portable-tank exemption applies)',
      'Coastal/Great Lakes: day AND night VDS (3 unexpired flares or orange flag + electric SOS light)',
-     'Efficient sound signal; ECOS link required if >=3 HP'),
+     'Efficient sound signal; wear the ECOS link if one is installed (>=3 HP)'),
     ('26 ft to <40 ft (Class 2)',
      '1 wearable PFD per person',
      '1 throwable PFD (Type IV) immediately available',
      '2 marine 5-B OR 1 marine 20-B (1 5-B if approved fixed machinery-space system)',
      'Coastal/Great Lakes: day AND night VDS',
-     'Whistle/horn + 5 x 8 in oil discharge placard (>=26 ft with machinery space); bell if >=39.4 ft (12 m)'),
+     'Whistle/horn (a whistle is required from 12 m / 39.4 ft) + 5 x 8 in oil discharge placard (machinery space) + 5 x 8 in MARPOL garbage placard'),
     ('40 ft to 65 ft (Class 3)',
      '1 wearable PFD per person',
      '1 throwable PFD (Type IV) immediately available',
      '3 marine 5-B OR 1 20-B + 1 5-B (2 5-B or 1 20-B if fixed system)',
      'Coastal/Great Lakes: day AND night VDS',
-     'Whistle/horn + bell (>=12 m / 39.4 ft) + 5 x 8 in oil discharge placard + MARPOL garbage placard'),
+     'Whistle (no bell needed under 20 m / 65.6 ft) + 5 x 8 in oil discharge placard + 5 x 8 in MARPOL garbage placard'),
 ]
 
 HOWTO_STEPS = [
@@ -223,7 +223,7 @@ def install(pages, root, add):
         '<li class="bs-item"><strong>Throwable PFD (33 CFR 175.15):</strong> 1 immediately available Type IV throwable device (&ge;16 ft).</li>'
         '<li class="bs-item"><strong>Fire Extinguishers (33 CFR 175.320):</strong> At least 1 USCG-approved marine 5-B extinguisher (within 12-year disposable limit).</li>'
         '<li class="bs-item"><strong>Visual Distress Signals (33 CFR 175.101–140):</strong> Day and night USCG-approved VDS on coastal waters and the Great Lakes.</li>'
-        '<li class="bs-item"><strong>Engine Cut-Off Switch (46 U.S.C. 4312):</strong> Wear the ECOS link when on plane or above displacement speed (&lt;26 ft, &ge;3 HP).</li>'
+        '<li class="bs-item"><strong>Engine Cut-Off Switch (46 U.S.C. 4312):</strong> Wear the ECOS link, if one is installed, when on plane or above displacement speed (&lt;26 ft, &ge;3 HP).</li>'
         '</ul>'
         '<div class="bs-actions">'
         '<button type="button" class="btn-secondary" id="bs-print">Print Launch Checklist</button>'

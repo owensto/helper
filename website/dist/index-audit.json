@@ -115,7 +115,7 @@
       "lake-trout",
       "northern-pike"
     ],
-    "descriptionWords": 170,
+    "descriptionWords": 183,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/alaska/tanana-drainage-remote-lodge-and-expedition/",
     "reasons": []
@@ -125,12 +125,12 @@
     "place": "Naknek River",
     "eligible": true,
     "verifiedSpeciesIds": [
-      "arctic-grayling",
+      "chinook-salmon",
       "coho-salmon",
       "dolly-varden",
       "rainbow-trout"
     ],
-    "descriptionWords": 139,
+    "descriptionWords": 261,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/alaska/naknek-river-river-trout-and-grayling/",
     "reasons": []
@@ -243,9 +243,10 @@
       "chinook-salmon",
       "coho-salmon",
       "lingcod",
+      "pacific-halibut",
       "pink-salmon"
     ],
-    "descriptionWords": 145,
+    "descriptionWords": 301,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/alaska/prince-william-sound-valdez-coastal-salmon/",
     "reasons": []
@@ -424,15 +425,16 @@
   {
     "id": "na-us-wa-004",
     "place": "Olympic Peninsula / Sol Duc",
-    "eligible": false,
-    "verifiedSpeciesIds": [],
-    "descriptionWords": 0,
+    "eligible": true,
+    "verifiedSpeciesIds": [
+      "chinook-salmon",
+      "coho-salmon",
+      "rainbow-trout"
+    ],
+    "descriptionWords": 233,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/washington/olympic-peninsula-sol-duc-steelhead-and-anadromous-trout/",
-    "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
-      "Water-specific description has 0 words; at least 120 required"
-    ]
+    "reasons": []
   },
   {
     "id": "na-us-wa-005",
@@ -450,17 +452,17 @@
   {
     "id": "na-us-wa-006",
     "place": "Skagit River",
-    "eligible": false,
+    "eligible": true,
     "verifiedSpeciesIds": [
-      "coho-salmon"
+      "bull-trout",
+      "coho-salmon",
+      "dolly-varden",
+      "rainbow-trout"
     ],
-    "descriptionWords": 0,
+    "descriptionWords": 192,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/washington/skagit-river-steelhead-and-anadromous-trout/",
-    "reasons": [
-      "Only 1 verified individual target species with source links; at least 2 required",
-      "Water-specific description has 0 words; at least 120 required"
-    ]
+    "reasons": []
   },
   {
     "id": "na-us-wa-007",
@@ -472,7 +474,7 @@
       "largemouth-bass",
       "smallmouth-bass"
     ],
-    "descriptionWords": 144,
+    "descriptionWords": 243,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/washington/lake-washington-coldwater-lake-fishing/",
     "reasons": []
@@ -488,7 +490,7 @@
       "smallmouth-bass",
       "sockeye-salmon"
     ],
-    "descriptionWords": 142,
+    "descriptionWords": 186,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/washington/lake-chelan-coldwater-lake-fishing/",
     "reasons": []
@@ -519,7 +521,7 @@
       "walleye",
       "white-sturgeon"
     ],
-    "descriptionWords": 133,
+    "descriptionWords": 257,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/washington/lake-roosevelt-coldwater-lake-fishing/",
     "reasons": []
@@ -588,7 +590,7 @@
       "smallmouth-bass",
       "walleye"
     ],
-    "descriptionWords": 142,
+    "descriptionWords": 296,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/oregon/columbia-river-oregon-launches-sturgeon-fishing/",
     "reasons": []
@@ -870,17 +872,15 @@
   {
     "id": "na-us-ca-014",
     "place": "San Francisco Bay",
-    "eligible": false,
+    "eligible": true,
     "verifiedSpeciesIds": [
-      "striped-bass"
+      "striped-bass",
+      "white-sturgeon"
     ],
-    "descriptionWords": 0,
+    "descriptionWords": 241,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/california/san-francisco-bay-inshore-estuary-fishing/",
-    "reasons": [
-      "Only 1 verified individual target species with source links; at least 2 required",
-      "Water-specific description has 0 words; at least 120 required"
-    ]
+    "reasons": []
   },
   {
     "id": "na-us-ca-015",
@@ -993,7 +993,7 @@
       "smallmouth-bass",
       "striped-bass"
     ],
-    "descriptionWords": 149,
+    "descriptionWords": 200,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/arizona/lake-havasu-arizona-base-lake-and-reservoir-bass/",
     "reasons": []
@@ -1376,7 +1376,7 @@
       "cutthroat-trout",
       "rainbow-trout"
     ],
-    "descriptionWords": 143,
+    "descriptionWords": 207,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/wyoming/snake-river-jackson-river-trout-and-grayling/",
     "reasons": []
@@ -1473,7 +1473,7 @@
       "rainbow-trout",
       "sea-trout"
     ],
-    "descriptionWords": 144,
+    "descriptionWords": 231,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/colorado/south-platte-eleven-mile-canyon-river-trout-and-grayling/",
     "reasons": []
@@ -1612,7 +1612,7 @@
       "rainbow-trout",
       "sea-trout"
     ],
-    "descriptionWords": 169,
+    "descriptionWords": 192,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/utah/green-river-below-flaming-gorge-river-trout-and-grayling/",
     "reasons": []
@@ -1622,10 +1622,11 @@
     "place": "Provo River",
     "eligible": true,
     "verifiedSpeciesIds": [
+      "cutthroat-trout",
       "rainbow-trout",
       "sea-trout"
     ],
-    "descriptionWords": 169,
+    "descriptionWords": 227,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/utah/provo-river-river-trout-and-grayling/",
     "reasons": []
@@ -1677,10 +1678,13 @@
     "place": "Lake Powell / Utah base",
     "eligible": true,
     "verifiedSpeciesIds": [
-      "bluegill",
-      "striped-bass"
+      "channel-catfish",
+      "largemouth-bass",
+      "smallmouth-bass",
+      "striped-bass",
+      "walleye"
     ],
-    "descriptionWords": 142,
+    "descriptionWords": 197,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/utah/lake-powell-utah-base-lake-and-reservoir-bass/",
     "reasons": []
@@ -1724,7 +1728,7 @@
       "smallmouth-bass",
       "walleye"
     ],
-    "descriptionWords": 144,
+    "descriptionWords": 241,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/north-dakota/lake-sakakawea-walleye-and-reservoir-fishing/",
     "reasons": []
@@ -1762,9 +1766,10 @@
     "eligible": true,
     "verifiedSpeciesIds": [
       "chinook-salmon",
+      "smallmouth-bass",
       "walleye"
     ],
-    "descriptionWords": 141,
+    "descriptionWords": 198,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/south-dakota/lake-oahe-pierre-base-walleye-and-reservoir-fishing/",
     "reasons": []
@@ -2059,7 +2064,7 @@
       "walleye",
       "yellow-perch"
     ],
-    "descriptionWords": 147,
+    "descriptionWords": 186,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/minnesota/lake-vermilion-walleye-and-reservoir-fishing/",
     "reasons": []
@@ -2074,7 +2079,7 @@
       "smallmouth-bass",
       "walleye"
     ],
-    "descriptionWords": 145,
+    "descriptionWords": 243,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/minnesota/rainy-river-sturgeon-fishing/",
     "reasons": []
@@ -2119,7 +2124,7 @@
       "northern-pike",
       "walleye"
     ],
-    "descriptionWords": 138,
+    "descriptionWords": 193,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/minnesota/upper-red-lake-ice-fishing/",
     "reasons": []
@@ -2127,15 +2132,16 @@
   {
     "id": "na-us-wi-001",
     "place": "Green Bay",
-    "eligible": false,
-    "verifiedSpeciesIds": [],
-    "descriptionWords": 0,
+    "eligible": true,
+    "verifiedSpeciesIds": [
+      "smallmouth-bass",
+      "walleye",
+      "yellow-perch"
+    ],
+    "descriptionWords": 255,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/wisconsin/green-bay-walleye-and-reservoir-fishing/",
-    "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
-      "Water-specific description has 0 words; at least 120 required"
-    ]
+    "reasons": []
   },
   {
     "id": "na-us-wi-002",
@@ -2257,15 +2263,17 @@
   {
     "id": "na-us-mi-001",
     "place": "Lake Michigan / Manistee",
-    "eligible": false,
-    "verifiedSpeciesIds": [],
-    "descriptionWords": 0,
+    "eligible": true,
+    "verifiedSpeciesIds": [
+      "chinook-salmon",
+      "coho-salmon",
+      "lake-trout",
+      "rainbow-trout"
+    ],
+    "descriptionWords": 176,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/michigan/lake-michigan-manistee-great-lakes-open-water-fishing/",
-    "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
-      "Water-specific description has 0 words; at least 120 required"
-    ]
+    "reasons": []
   },
   {
     "id": "na-us-mi-002",
@@ -2356,9 +2364,12 @@
     "eligible": true,
     "verifiedSpeciesIds": [
       "muskellunge",
-      "walleye"
+      "smallmouth-bass",
+      "walleye",
+      "white-bass",
+      "yellow-perch"
     ],
-    "descriptionWords": 137,
+    "descriptionWords": 258,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/michigan/detroit-river-walleye-and-reservoir-fishing/",
     "reasons": []
@@ -2450,7 +2461,7 @@
       "white-crappie",
       "yellow-bass"
     ],
-    "descriptionWords": 149,
+    "descriptionWords": 216,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/illinois/rend-lake-panfish-and-family-fishing/",
     "reasons": []
@@ -2468,7 +2479,7 @@
       "smallmouth-bass",
       "walleye"
     ],
-    "descriptionWords": 151,
+    "descriptionWords": 182,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/illinois/kankakee-river-river-smallmouth-and-bass/",
     "reasons": []
@@ -2483,7 +2494,7 @@
       "walleye",
       "white-bass"
     ],
-    "descriptionWords": 145,
+    "descriptionWords": 172,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/illinois/illinois-river-starved-rock-area-walleye-and-reservoir-fishing/",
     "reasons": []
@@ -2542,7 +2553,7 @@
       "smallmouth-bass",
       "spotted-bass"
     ],
-    "descriptionWords": 152,
+    "descriptionWords": 225,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/indiana/white-river-central-indiana-river-smallmouth-and-bass/",
     "reasons": []
@@ -2685,7 +2696,7 @@
       "rainbow-trout",
       "sea-trout"
     ],
-    "descriptionWords": 141,
+    "descriptionWords": 228,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/missouri/lake-taneycomo-river-trout-and-grayling/",
     "reasons": []
@@ -2724,7 +2735,7 @@
       "white-bass",
       "white-crappie"
     ],
-    "descriptionWords": 227,
+    "descriptionWords": 231,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/missouri/lake-of-the-ozarks-lake-and-reservoir-bass/",
     "reasons": []
@@ -2734,10 +2745,12 @@
     "place": "Current River",
     "eligible": true,
     "verifiedSpeciesIds": [
+      "rainbow-trout",
+      "sea-trout",
       "smallmouth-bass",
       "walleye"
     ],
-    "descriptionWords": 141,
+    "descriptionWords": 220,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/missouri/current-river-river-smallmouth-and-bass/",
     "reasons": []
@@ -2961,7 +2974,7 @@
       "rock-bass",
       "yellow-perch"
     ],
-    "descriptionWords": 148,
+    "descriptionWords": 161,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/vermont/lake-memphremagog-vermont-base-coldwater-lake-fishing/",
     "reasons": []
@@ -2988,7 +3001,7 @@
       "rainbow-trout",
       "sea-trout"
     ],
-    "descriptionWords": 145,
+    "descriptionWords": 141,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/massachusetts/deerfield-river-river-trout-and-grayling/",
     "reasons": []
@@ -3116,7 +3129,7 @@
       "summer-flounder",
       "tautog"
     ],
-    "descriptionWords": 148,
+    "descriptionWords": 244,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/connecticut/long-island-sound-connecticut-base-inshore-estuary-fishing/",
     "reasons": []
@@ -3366,15 +3379,16 @@
   {
     "id": "na-us-pa-002",
     "place": "Susquehanna River / Harrisburg reach",
-    "eligible": false,
-    "verifiedSpeciesIds": [],
-    "descriptionWords": 0,
+    "eligible": true,
+    "verifiedSpeciesIds": [
+      "channel-catfish",
+      "smallmouth-bass",
+      "walleye"
+    ],
+    "descriptionWords": 184,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/pennsylvania/susquehanna-river-harrisburg-reach-river-smallmouth-and-bass/",
-    "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
-      "Water-specific description has 0 words; at least 120 required"
-    ]
+    "reasons": []
   },
   {
     "id": "na-us-pa-003",
@@ -3564,7 +3578,7 @@
       "smallmouth-bass",
       "walleye"
     ],
-    "descriptionWords": 147,
+    "descriptionWords": 246,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/maryland/potomac-river-maryland-base-river-smallmouth-and-bass/",
     "reasons": []
@@ -3592,7 +3606,7 @@
       "walleye",
       "white-crappie"
     ],
-    "descriptionWords": 146,
+    "descriptionWords": 204,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/virginia/shenandoah-river-river-smallmouth-and-bass/",
     "reasons": []
@@ -3628,13 +3642,14 @@
     "place": "Smith Mountain Lake",
     "eligible": true,
     "verifiedSpeciesIds": [
+      "black-crappie",
       "channel-catfish",
       "flathead-catfish",
       "largemouth-bass",
       "smallmouth-bass",
       "striped-bass"
     ],
-    "descriptionWords": 151,
+    "descriptionWords": 240,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/virginia/smith-mountain-lake-lake-and-reservoir-bass/",
     "reasons": []
@@ -3718,7 +3733,7 @@
       "smallmouth-bass",
       "walleye"
     ],
-    "descriptionWords": 144,
+    "descriptionWords": 191,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/west-virginia/summersville-lake-lake-and-reservoir-bass/",
     "reasons": []
@@ -3732,7 +3747,7 @@
       "rainbow-trout",
       "sea-trout"
     ],
-    "descriptionWords": 147,
+    "descriptionWords": 198,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/kentucky/cumberland-river-below-wolf-creek-dam-river-trout-and-grayling/",
     "reasons": []
@@ -3933,15 +3948,17 @@
   {
     "id": "na-us-nc-003",
     "place": "Pamlico Sound",
-    "eligible": false,
-    "verifiedSpeciesIds": [],
-    "descriptionWords": 0,
+    "eligible": true,
+    "verifiedSpeciesIds": [
+      "black-drum",
+      "red-drum",
+      "sheepshead",
+      "spotted-seatrout"
+    ],
+    "descriptionWords": 185,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/north-carolina/pamlico-sound-inshore-estuary-fishing/",
-    "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
-      "Water-specific description has 0 words; at least 120 required"
-    ]
+    "reasons": []
   },
   {
     "id": "na-us-nc-004",
@@ -4075,7 +4092,7 @@
       "white-bass",
       "white-perch"
     ],
-    "descriptionWords": 145,
+    "descriptionWords": 167,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/south-carolina/lake-murray-lake-and-reservoir-bass/",
     "reasons": []
@@ -4083,17 +4100,17 @@
   {
     "id": "na-us-sc-004",
     "place": "Santee Cooper / Lake Marion",
-    "eligible": false,
+    "eligible": true,
     "verifiedSpeciesIds": [
+      "blue-catfish",
+      "channel-catfish",
+      "flathead-catfish",
       "striped-bass"
     ],
-    "descriptionWords": 0,
+    "descriptionWords": 208,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/south-carolina/santee-cooper-lake-marion-catfish-fishing/",
-    "reasons": [
-      "Only 1 verified individual target species with source links; at least 2 required",
-      "Water-specific description has 0 words; at least 120 required"
-    ]
+    "reasons": []
   },
   {
     "id": "na-us-sc-005",
@@ -4133,7 +4150,7 @@
       "largemouth-bass",
       "striped-bass"
     ],
-    "descriptionWords": 596,
+    "descriptionWords": 233,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/georgia/lake-lanier-lake-and-reservoir-bass/",
     "reasons": []
@@ -4929,15 +4946,16 @@
   {
     "id": "na-us-tx-007",
     "place": "Matagorda Bay",
-    "eligible": false,
-    "verifiedSpeciesIds": [],
-    "descriptionWords": 0,
+    "eligible": true,
+    "verifiedSpeciesIds": [
+      "black-drum",
+      "red-drum",
+      "spotted-seatrout"
+    ],
+    "descriptionWords": 212,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/texas/matagorda-bay-inshore-estuary-fishing/",
-    "reasons": [
-      "Only 0 verified individual target species with source links; at least 2 required",
-      "Water-specific description has 0 words; at least 120 required"
-    ]
+    "reasons": []
   },
   {
     "id": "na-us-tx-008",
@@ -5000,9 +5018,10 @@
       "flathead-catfish",
       "largemouth-bass",
       "spotted-bass",
-      "white-bass"
+      "white-bass",
+      "white-crappie"
     ],
-    "descriptionWords": 145,
+    "descriptionWords": 205,
     "seasonSection": true,
     "canonicalPath": "/north-america/united-states/texas/sam-rayburn-reservoir-lake-and-reservoir-bass/",
     "reasons": []
