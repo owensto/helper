@@ -1,0 +1,126 @@
+{
+ "page": "/species/lake-sturgeon/",
+ "afterHeading": "What is a lake sturgeon",
+ "title": "Lake sturgeon, shovelnose sturgeon or pallid sturgeon? Field ID key",
+ "intro": "Check the spiracle, barbels, lower lip, and belly plates to tell lake sturgeon apart from shovelnose and federally endangered pallid sturgeon using Missouri Department of Conservation and Minnesota DNR field guides.",
+ "names": {
+  "lake": "lake sturgeon (Acipenser fulvescens)",
+  "shovelnose": "shovelnose sturgeon (Scaphirhynchus platorynchus)",
+  "pallid": "pallid sturgeon (Scaphirhynchus albus)"
+ },
+ "note": "Pallid sturgeon are federally endangered and shovelnose sturgeon are protected in waters where they overlap with pallid sturgeon. Always release any uncertain sturgeon immediately in the water.",
+ "traits": [
+  {
+   "id": "spiracle",
+   "question": "Look directly behind and slightly above the eye for a small breathing opening (spiracle).",
+   "options": [
+    {
+     "label": "Small round spiracle opening present above and behind the eye",
+     "points": {
+      "lake": 4,
+      "shovelnose": 0,
+      "pallid": 0
+     }
+    },
+    {
+     "label": "No spiracle opening behind the eye",
+     "points": {
+      "lake": 0,
+      "shovelnose": 3,
+      "pallid": 3
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: shovelnose sturgeon",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/shovelnose-sturgeon"
+  },
+  {
+   "id": "barbels",
+   "question": "Inspect the four barbels dangling in front of the mouth.",
+   "options": [
+    {
+     "label": "Four smooth barbels that are not fringed or serrated",
+     "points": {
+      "lake": 4,
+      "shovelnose": 0,
+      "pallid": 0
+     }
+    },
+    {
+     "label": "Four distinctly fringed barbels of similar thickness",
+     "points": {
+      "lake": 0,
+      "shovelnose": 4,
+      "pallid": 0
+     }
+    },
+    {
+     "label": "Weakly fringed inner barbels with bases less than half the width of the outer barbels, arranged in a crescent",
+     "points": {
+      "lake": 0,
+      "shovelnose": 0,
+      "pallid": 4
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: lake & pallid sturgeon",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/lake-sturgeon"
+  },
+  {
+   "id": "lip-lobes",
+   "question": "Count the fleshy lobes on the lower lip.",
+   "options": [
+    {
+     "label": "Lower lip has 2 lobes",
+     "points": {
+      "lake": 4,
+      "shovelnose": 0,
+      "pallid": 0
+     }
+    },
+    {
+     "label": "Lower lip has 4 lobes",
+     "points": {
+      "lake": 0,
+      "shovelnose": 3,
+      "pallid": 3
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: shovelnose sturgeon",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/shovelnose-sturgeon"
+  },
+  {
+   "id": "snout-belly",
+   "question": "Check the snout profile, tail base, and belly.",
+   "options": [
+    {
+     "label": "Short, rounded or conical snout (longer in juveniles), five rows of scutes, grayish to brown-gray body with white belly",
+     "points": {
+      "lake": 4,
+      "shovelnose": 0,
+      "pallid": 0
+     }
+    },
+    {
+     "label": "Flattened shovel-shaped snout; long, flattened tail base completely encased in bony plates; long filament on upper tail lobe",
+     "points": {
+      "lake": 0,
+      "shovelnose": 4,
+      "pallid": 0
+     }
+    },
+    {
+     "label": "Longer pointed snout; belly bare or with only scattered embedded plates; overall grayish-white color",
+     "points": {
+      "lake": 0,
+      "shovelnose": 0,
+      "pallid": 4
+     }
+    }
+   ],
+   "sourceLabel": "Minnesota DNR & MDC: sturgeon species profiles",
+   "sourceUrl": "https://www.dnr.state.mn.us/minnaqua/speciesprofile/lake_sturgeon.html"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "page": "/species/gray-rockfish/",
+ "afterHeading": "What fish is kuromenuke",
+ "title": "Gray rockfish (kuromenuke), Korean rockfish or black rockfish? Field ID key",
+ "intro": "Check the dorsal spine count, soft rays, and Pacific region to separate gray rockfish (Sebastes glaucus) from Korean rockfish and black rockfish using FishBase taxonomic summaries.",
+ "names": {
+  "gray": "gray rockfish / kuromenuke (Sebastes glaucus)",
+  "korean": "Korean rockfish (Sebastes schlegelii)",
+  "black": "black rockfish (Sebastes melanops)"
+ },
+ "note": "Local names for dark Sebastes rockfish overlap across Japan, Korea, Russia, and North America. Confirm the scientific name when checking regional size or bag limits.",
+ "traits": [
+  {
+   "id": "dorsal-spines",
+   "question": "Count the stiff spines in the first dorsal fin.",
+   "options": [
+    {
+     "label": "14 dorsal spines (distinctively higher than most 13-spine Sebastes rockfish)",
+     "points": {
+      "gray": 4,
+      "korean": 0,
+      "black": 1
+     }
+    },
+    {
+     "label": "13 dorsal spines with 11 to 13 dorsal soft rays",
+     "points": {
+      "gray": 0,
+      "korean": 4,
+      "black": 0
+     }
+    },
+    {
+     "label": "13 to 14 dorsal spines with 13 to 16 dorsal soft rays and 7 to 9 anal soft rays",
+     "points": {
+      "gray": 0,
+      "korean": 0,
+      "black": 4
+     }
+    }
+   ],
+   "sourceLabel": "FishBase: Sebastes glaucus, Sebastes schlegelii & Sebastes melanops",
+   "sourceUrl": "https://www.fishbase.se/summary/Sebastes-glaucus.html"
+  },
+  {
+   "id": "anal-soft-rays",
+   "question": "Check the anal fin soft-ray count and body shape.",
+   "options": [
+    {
+     "label": "3 anal spines with 14 to 17 dorsal soft rays; dark gray to blackish body with reduced head spines",
+     "points": {
+      "gray": 4,
+      "korean": 0,
+      "black": 0
+     }
+    },
+    {
+     "label": "3 anal spines and 6 to 8 anal soft rays; fusiform dark brown-gray body",
+     "points": {
+      "gray": 0,
+      "korean": 4,
+      "black": 0
+     }
+    },
+    {
+     "label": "3 anal spines and 7 to 9 anal soft rays; dark gray-black back with paler mottled sides and weak head spines",
+     "points": {
+      "gray": 0,
+      "korean": 0,
+      "black": 4
+     }
+    }
+   ],
+   "sourceLabel": "FishBase: Sebastes schlegelii & Sebastes melanops",
+   "sourceUrl": "https://www.fishbase.se/summary/Sebastes-schlegelii.html"
+  },
+  {
+   "id": "region",
+   "question": "Where in the North Pacific was the fish caught?",
+   "options": [
+    {
+     "label": "Northwest Pacific: Iwate Prefecture and Hokkaido (Japan), northern Sea of Japan, Sea of Okhotsk, or western Bering Sea",
+     "points": {
+      "gray": 4,
+      "korean": 1,
+      "black": 0
+     }
+    },
+    {
+     "label": "Northwest Pacific coastal rocky reefs of Japan, Korea, and northern China",
+     "points": {
+      "gray": 1,
+      "korean": 4,
+      "black": 0
+     }
+    },
+    {
+     "label": "Northeast Pacific coast from California north through Oregon, Washington, British Columbia, and Alaska",
+     "points": {
+      "gray": 0,
+      "korean": 0,
+      "black": 4
+     }
+    }
+   ],
+   "sourceLabel": "FishBase: Sebastes melanops summary",
+   "sourceUrl": "https://www.fishbase.se/summary/Sebastes-melanops.html"
+  }
+ ]
+}

@@ -116,9 +116,18 @@ def install(pages, trips, origin, dist):
             }).replace('</', '<\\/') + '</script>'
             if local.get('facts') and not local.get('answerFirst'):
                 module += '<h3>What should you check before the trip?</h3><dl>' + ''.join('<dt>' + escape(k) + '</dt><dd>' + escape(v) + '</dd>' for k, v in local['facts']) + '</dl>'
-            if local.get('faq'):
-                module += ''.join('<details><summary>' + escape(q) + '</summary><p>' + escape(a) + '</p></details>' for q, a in local['faq'])
-                module += '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in local['faq']]}).replace('</', '<\\/') + '</script>'
+            faq_items = []
+            for raw_faq in (local.get('faq') or local.get('faqs') or []):
+                if isinstance(raw_faq, dict):
+                    q, a = raw_faq.get('q', ''), raw_faq.get('a', '')
+                else:
+                    q, a = raw_faq[0], raw_faq[1]
+                if q and a:
+                    faq_items.append((q, a))
+            if faq_items:
+                module += '<h3>Frequently asked questions</h3>'
+                module += ''.join('<details><summary>' + escape(q) + '</summary><p>' + escape(a) + '</p></details>' for q, a in faq_items)
+                module += '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq_items]}).replace('</', '<\\/') + '</script>'
             module += '<details><summary>Sources (' + str(len(local['sourceUrls'])) + ')</summary><p class="small">' + ' · '.join(
                 '<a href="' + escape(u, quote=True) + '">Source ' + str(i) + '</a>'
                 for i, u in enumerate(local['sourceUrls'], 1)) + '</p></details></section>'

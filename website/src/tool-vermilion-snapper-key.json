@@ -1,0 +1,120 @@
+{
+ "page": "/species/vermilion-snapper/",
+ "afterHeading": "How do you identify a vermilion snapper",
+ "title": "Vermilion snapper, red snapper, lane snapper or yellowtail? Field ID key",
+ "intro": "Check the anal fin shape, side markings, teeth, and tail to tell vermilion snapper (beeliner) apart from red, lane, and yellowtail snapper using Florida FWC species profiles.",
+ "names": {
+  "vermilion": "vermilion snapper / beeliner (Rhomboplites aurorubens)",
+  "red": "red snapper (Lutjanus campechanus)",
+  "lane": "lane snapper (Lutjanus synagris)",
+  "yellowtail": "yellowtail snapper (Ocyurus chrysurus)"
+ },
+ "note": "Gulf and South Atlantic reefs hold all four species together, but each snapper carries separate seasons, minimum lengths, and bag limits. Verify identification before keeping any reef fish.",
+ "traits": [
+  {
+   "id": "anal-fin",
+   "question": "Check the rear tip of the anal fin (the bottom fin near the tail).",
+   "options": [
+    {
+     "label": "Pointed rear edge on the anal fin",
+     "points": {
+      "vermilion": 0,
+      "red": 4,
+      "lane": 0,
+      "yellowtail": 0
+     }
+    },
+    {
+     "label": "Rounded anal fin (not pointed)",
+     "points": {
+      "vermilion": 3,
+      "red": 0,
+      "lane": 3,
+      "yellowtail": 2
+     }
+    }
+   ],
+   "sourceLabel": "Florida FWC: red snapper & vermilion snapper profiles",
+   "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/snapper/red-snapper/"
+  },
+  {
+   "id": "markings",
+   "question": "Look for a dark spot on the side or yellow stripes along the body.",
+   "options": [
+    {
+     "label": "Vermilion-reddish back fading pale below with narrow diagonal/horizontal yellow-gold streaks and no dark side spot",
+     "points": {
+      "vermilion": 4,
+      "red": 0,
+      "lane": 0,
+      "yellowtail": 0
+     }
+    },
+    {
+     "label": "Uniform pinkish-red body with red eye and no dark spot on the sides in adults",
+     "points": {
+      "vermilion": 0,
+      "red": 4,
+      "lane": 0,
+      "yellowtail": 0
+     }
+    },
+    {
+     "label": "8 to 10 yellowish stripes on sides plus a dark eye-sized spot touching the lateral line and a black-trimmed tail edge",
+     "points": {
+      "vermilion": 0,
+      "red": 0,
+      "lane": 4,
+      "yellowtail": 0
+     }
+    },
+    {
+     "label": "Bold single yellow stripe running from mouth to tail, broadening toward a deeply forked yellow tail, and no dark side spot",
+     "points": {
+      "vermilion": 0,
+      "red": 0,
+      "lane": 0,
+      "yellowtail": 4
+     }
+    }
+   ],
+   "sourceLabel": "Florida FWC: lane snapper & yellowtail snapper profiles",
+   "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/snapper/lane-snapper/"
+  },
+  {
+   "id": "teeth-snout",
+   "question": "Inspect the teeth and overall body shape.",
+   "options": [
+    {
+     "label": "Slender, streamlined body with no large canine teeth and a diamond-shaped vomerine tooth patch",
+     "points": {
+      "vermilion": 4,
+      "red": 0,
+      "lane": 0,
+      "yellowtail": 1
+     }
+    },
+    {
+     "label": "Deep, bulky body with a long triangular snout and sharp canine teeth",
+     "points": {
+      "vermilion": 0,
+      "red": 4,
+      "lane": 0,
+      "yellowtail": 0
+     }
+    },
+    {
+     "label": "Yellow spots on the upper back and narrow pink-and-yellow stripes on lower sides",
+     "points": {
+      "vermilion": 0,
+      "red": 0,
+      "lane": 0,
+      "yellowtail": 4
+     }
+    }
+   ],
+   "sourceLabel": "Florida FWC: vermilion snapper & yellowtail snapper profiles",
+   "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/snapper/vermilion-snapper/"
+  }
+ ]
+}

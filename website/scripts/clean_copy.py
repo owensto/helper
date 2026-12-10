@@ -165,8 +165,32 @@ def install(pages, root, config):
             page['desc'] = page['desc'].replace(a, b)
         entry = lists.get(path)
         if not entry and 'class="trip-kit"' in body:
-            env = re.search(r'href="(/environments/[a-z-]+/)"', body)
-            entry = lists.get(env.group(1)) if env else None
+            slug_map = (
+                ('-catfish-fishing/', '/trip-types/catfish-fishing/'),
+                ('-sturgeon-fishing/', '/trip-types/sturgeon-fishing/'),
+                ('-river-smallmouth-and-bass/', '/trip-types/river-smallmouth-and-bass/'),
+                ('-ice-fishing/', '/environments/ice-fishing/'),
+                ('-inshore-estuary-fishing/', '/environments/estuaries-mangroves/'),
+                ('-flats-fishing/', '/environments/saltwater-flats/'),
+                ('-surf-fishing/', '/environments/surf-beaches/'),
+                ('-surf-casting/', '/environments/surf-beaches/'),
+                ('-offshore-', '/environments/offshore/'),
+                ('-bluewater-', '/environments/offshore/'),
+                ('-reef-and-bottom-', '/environments/reef-bottom/'),
+                ('-alpine-lake-fishing/', '/environments/alpine-lakes/'),
+                ('-walleye-and-reservoir-fishing/', '/environments/lakes-reservoirs/'),
+                ('-lake-and-reservoir-bass/', '/environments/lakes-reservoirs/'),
+                ('-coldwater-lake-fishing/', '/environments/lakes-reservoirs/'),
+                ('-coastal-salmon/', '/environments/estuaries-mangroves/'),
+                ('-remote-lodge-and-expedition/', '/environments/lakes-reservoirs/'),
+            )
+            for suffix, list_key in slug_map:
+                if suffix in path and list_key in lists:
+                    entry = lists[list_key]
+                    break
+            if not entry:
+                env = re.search(r'href="(/environments/[a-z-]+/)"', body)
+                entry = lists.get(env.group(1)) if env else None
         if entry:
             block = shopping_list(entry, tag, page.get('guideSourceNumbers'))
             # Put the list at the end of the main article column, else at the end of the page.

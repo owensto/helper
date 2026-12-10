@@ -907,67 +907,60 @@
       "country": "United States",
       "state": "Alaska",
       "region": "North America",
-      "status": "source-linked",
+      "status": "reviewed-source",
       "targets": [
         {
           "speciesId": "rainbow-trout",
           "commonName": "Rainbow trout",
           "sourceUrls": [
-            "https://www.newsrelease.adfg.alaska.gov/sf/FishingReports/index.cfm?ADFG=R2.reportDetail&area_key=19"
+            "https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_bristolbay.pdf",
+            "https://www.adfg.alaska.gov/index.cfm?adfg=sportlicense.main"
           ],
           "scopeNotes": [
-            "The source documents rainbow trout in the Naknek River fishery. Check the source for the exact reach or departure area."
+            "2026 ADF&G Bristol Bay PDF sets Naknek drainage rainbow trout limits (1/day <18 in Jun 8-Oct 31; 5/day <18 in Nov 1-Jun 7)."
           ],
           "status": "reviewed-source",
           "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          "evidenceTier": "primary-agency"
         },
         {
-          "speciesId": "dolly-varden",
-          "commonName": "Dolly Varden",
+          "speciesId": "chinook-salmon",
+          "commonName": "Chinook salmon",
           "sourceUrls": [
-            "https://www.wafwa.adfg.alaska.gov/sf/FishingReports/index.cfm?ADFG=R2.summary&Area_key=19&RecordID=42"
+            "https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_bristolbay.pdf"
           ],
           "scopeNotes": [
-            "The source documents dolly varden in the Naknek River fishery. Check the source for the exact reach or departure area."
+            "2026 ADF&G Bristol Bay PDF sets Naknek king salmon limits (3/day 20 in+, max 1 at 28 in+, annual 5 with max 2 >28 in)."
           ],
           "status": "reviewed-source",
           "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
-        },
-        {
-          "speciesId": "arctic-grayling",
-          "commonName": "Arctic grayling",
-          "sourceUrls": [
-            "https://newsrelease.adfg.alaska.gov/sf/FishingReports/index.cfm?ADFG=R2.archive&Area_key=19&RecordID=6901&Year=2026"
-          ],
-          "scopeNotes": [
-            "The source documents arctic grayling in the Naknek River fishery. Check the source for the exact reach or departure area."
-          ],
-          "status": "reviewed-source",
-          "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          "evidenceTier": "primary-agency"
         },
         {
           "speciesId": "coho-salmon",
           "commonName": "Coho salmon",
           "sourceUrls": [
-            "https://newsrelease.adfg.alaska.gov/static/regulations/regprocess/fisheriesboard/pdfs/2025-2026/bb/FDS25-52.pdf"
+            "https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_bristolbay.pdf"
           ],
           "scopeNotes": [
-            "The source documents coho salmon in the Naknek River fishery. Check the source for the exact reach or departure area."
+            "2026 ADF&G Bristol Bay PDF documents Bristol Bay and Naknek drainage salmon regulations."
           ],
           "status": "reviewed-source",
           "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          "evidenceTier": "primary-agency"
+        },
+        {
+          "speciesId": "dolly-varden",
+          "commonName": "Dolly Varden",
+          "sourceUrls": [
+            "https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_bristolbay.pdf"
+          ],
+          "scopeNotes": [
+            "2026 ADF&G Bristol Bay PDF covers Naknek drainage char and Dolly Varden rules."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "evidenceTier": "primary-agency"
         }
       ],
       "seasons": [],
@@ -1001,7 +994,11 @@
         "https://www.adfg.alaska.gov/sf/SARR/AWC/index.cfm?ADFG=nomSearch.nomDetails&NomID=05-079"
       ],
       "unverifiedCandidates": null,
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-11-10",
+      "researchUrls": [
+        "https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_bristolbay.pdf",
+        "https://www.adfg.alaska.gov/index.cfm?adfg=sportlicense.main"
+      ]
     },
     {
       "id": "na-us-ak-010",
@@ -1695,118 +1692,74 @@
       "country": "United States",
       "state": "Alaska",
       "region": "North America",
-      "status": "source-linked",
+      "status": "reviewed-source",
       "targets": [
         {
           "speciesId": "coho-salmon",
           "commonName": "Coho salmon",
           "sourceUrls": [
+            "https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_prince_william_sound.pdf",
             "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralPrinceWilliamSound.fishingInfo"
           ],
           "scopeNotes": [
-            "The source documents silver salmon in the Prince William Sound / Valdez fishery. Check the source for the exact reach or departure area."
+            "2026 ADF&G PWS PDF sets 6/day combo in Valdez Terminal Harvest Area and 3/day coho in general PWS salt water."
           ],
           "status": "reviewed-source",
           "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
-        },
-        {
-          "speciesId": "halibut",
-          "commonName": "Halibut",
-          "sourceUrls": [
-            "https://www.newsrelease.adfg.alaska.gov/sf/FishingReports/index.cfm?ADFG=R2.archive&Area_key=11&RecordID=7009&Year=2026",
-            "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralPrinceWilliamSound.fishingInfo"
-          ],
-          "scopeNotes": [
-            "The source documents halibut in the Prince William Sound / Valdez fishery. Check the source for the exact reach or departure area.",
-            "ADF&G describes the Prince William Sound marine fishery, including the Whittier and Valdez areas."
-          ],
-          "status": "reviewed-source",
-          "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
-        },
-        {
-          "speciesId": "rockfish",
-          "commonName": "Rockfish",
-          "sourceUrls": [
-            "https://www.newsrelease.adfg.alaska.gov/sf/FishingReports/index.cfm?ADFG=R2.archive&Area_key=11&RecordID=7009&Year=2026",
-            "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralPrinceWilliamSound.fishingInfo"
-          ],
-          "scopeNotes": [
-            "The source documents rockfish in the Prince William Sound / Valdez fishery. Check the source for the exact reach or departure area.",
-            "ADF&G describes the Prince William Sound marine fishery, including the Whittier and Valdez areas."
-          ],
-          "status": "reviewed-source",
-          "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
-        },
-        {
-          "speciesId": "lingcod",
-          "commonName": "Lingcod",
-          "sourceUrls": [
-            "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralPrinceWilliamSound.main",
-            "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralPrinceWilliamSound.fishingInfo"
-          ],
-          "scopeNotes": [
-            "The source documents lingcod in the Prince William Sound / Valdez fishery. Check the source for the exact reach or departure area.",
-            "ADF&G describes the Prince William Sound marine fishery, including the Whittier and Valdez areas."
-          ],
-          "status": "reviewed-source",
-          "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          "evidenceTier": "primary-agency"
         },
         {
           "speciesId": "chinook-salmon",
           "commonName": "Chinook salmon",
           "sourceUrls": [
-            "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralPrinceWilliamSound.main"
+            "https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_prince_william_sound.pdf"
           ],
           "scopeNotes": [
-            "The source documents king salmon in the Prince William Sound / Valdez fishery. Check the source for the exact reach or departure area."
+            "2026 ADF&G PWS PDF sets 2/day king salmon in Valdez THA and 1/day Apr 1-Sep 15 in general PWS salt water by EO."
           ],
           "status": "reviewed-source",
           "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          "evidenceTier": "primary-agency"
         },
         {
           "speciesId": "pink-salmon",
           "commonName": "Pink salmon",
           "sourceUrls": [
-            "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralPrinceWilliamSound.main"
+            "https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_prince_william_sound.pdf"
           ],
           "scopeNotes": [
-            "The source documents pink salmon in the Prince William Sound / Valdez fishery. Check the source for the exact reach or departure area."
+            "2026 ADF&G PWS PDF covers pink salmon in the 6/day, 12-possession salmon combo."
           ],
           "status": "reviewed-source",
           "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          "evidenceTier": "primary-agency"
         },
         {
-          "speciesId": "cod",
-          "commonName": "Cod",
+          "speciesId": "lingcod",
+          "commonName": "Lingcod",
           "sourceUrls": [
-            "https://www.adfg.alaska.gov/sf/FishingReports/index.cfm?ADFG=R2.archive&Area_key=11&RecordID=6828&Year=2026"
+            "https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_prince_william_sound.pdf"
           ],
           "scopeNotes": [
-            "The source documents cod in the Prince William Sound / Valdez fishery. Check the source for the exact reach or departure area."
+            "2026 ADF&G PWS PDF sets Jul 1-Dec 31 lingcod season, 1/day, 35 in min head-on (28 in head-off)."
           ],
           "status": "reviewed-source",
           "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          "evidenceTier": "primary-agency"
+        },
+        {
+          "speciesId": "pacific-halibut",
+          "commonName": "Pacific halibut",
+          "sourceUrls": [
+            "https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_prince_william_sound.pdf",
+            "https://www.fisheries.noaa.gov/alaska/recreational-fishing/sport-halibut-fishing-alaska"
+          ],
+          "scopeNotes": [
+            "2026 ADF&G PWS PDF and NOAA Fisheries set Feb 1-Dec 31 unguided 2/day halibut and federal Area 3A charter rules."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "evidenceTier": "primary-agency"
         }
       ],
       "seasons": [],
@@ -1838,7 +1791,12 @@
         "https://www.adfg.alaska.gov/static-sf/Region2/pdfpubs/Pwssal.pdf"
       ],
       "unverifiedCandidates": null,
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-11-10",
+      "researchUrls": [
+        "https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_prince_william_sound.pdf",
+        "https://www.fisheries.noaa.gov/alaska/recreational-fishing/sport-halibut-fishing-alaska",
+        "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralPrinceWilliamSound.fishingInfo"
+      ]
     },
     {
       "id": "na-us-ak-018",
@@ -2790,8 +2748,49 @@
       "country": "United States",
       "state": "Washington",
       "region": "North America",
-      "status": "unverified",
-      "targets": [],
+      "status": "reviewed-source",
+      "targets": [
+        {
+          "speciesId": "rainbow-trout",
+          "commonName": "Rainbow trout / steelhead",
+          "sourceUrls": [
+            "https://www.eregulations.com/washington/fishing/puget-sound-coastal-rivers-special-rules-s-z",
+            "https://wdfw.wa.gov/fishing/regulations/emergency-rules"
+          ],
+          "scopeNotes": [
+            "2026-2027 WDFW Sol Duc River rules (CRC 406): May 1-Mar 31 trout/steelhead with mandatory release of wild rainbow trout and cutthroat."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "evidenceTier": "primary-agency"
+        },
+        {
+          "speciesId": "chinook-salmon",
+          "commonName": "Chinook salmon",
+          "sourceUrls": [
+            "https://www.eregulations.com/washington/fishing/puget-sound-coastal-rivers-special-rules-s-z"
+          ],
+          "scopeNotes": [
+            "2026-2027 WDFW Sol Duc River rules (CRC 406) set May 1-Dec 15 Chinook and salmon retention windows."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "evidenceTier": "primary-agency"
+        },
+        {
+          "speciesId": "coho-salmon",
+          "commonName": "Coho salmon",
+          "sourceUrls": [
+            "https://www.eregulations.com/washington/fishing/puget-sound-coastal-rivers-special-rules-s-z"
+          ],
+          "scopeNotes": [
+            "2026-2027 WDFW Sol Duc River rules (CRC 406) set coho release and fall retention windows."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "evidenceTier": "primary-agency"
+        }
+      ],
       "seasons": [],
       "seasonStatus": "unverified",
       "methods": [],
@@ -2823,7 +2822,11 @@
         "https://wdfw.wa.gov/sites/default/files/publications/00210/wdfw00210.pdf"
       ],
       "unverifiedCandidates": "Steelhead",
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-11-10",
+      "researchUrls": [
+        "https://www.eregulations.com/washington/fishing/puget-sound-coastal-rivers-special-rules-s-z",
+        "https://wdfw.wa.gov/fishing/regulations/emergency-rules"
+      ]
     },
     {
       "id": "na-us-wa-005",
@@ -2874,22 +2877,61 @@
       "country": "United States",
       "state": "Washington",
       "region": "North America",
-      "status": "source-linked",
+      "status": "reviewed-source",
       "targets": [
+        {
+          "speciesId": "dolly-varden",
+          "commonName": "Dolly Varden",
+          "sourceUrls": [
+            "https://www.eregulations.com/washington/fishing/puget-sound-coastal-rivers-special-rules-s-z"
+          ],
+          "scopeNotes": [
+            "2026-2027 WDFW Skagit River rules (CRC 830): Mar 1-Aug 15 Dolly Varden/bull trout 20 in min in lower reach."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "evidenceTier": "primary-agency"
+        },
+        {
+          "speciesId": "bull-trout",
+          "commonName": "Bull trout",
+          "sourceUrls": [
+            "https://www.eregulations.com/washington/fishing/puget-sound-coastal-rivers-special-rules-s-z"
+          ],
+          "scopeNotes": [
+            "2026-2027 WDFW Skagit River rules (CRC 830) regulate lower-reach bull trout/Dolly Varden under 20 in minimum."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "evidenceTier": "primary-agency"
+        },
         {
           "speciesId": "coho-salmon",
           "commonName": "Coho salmon",
           "sourceUrls": [
-            "https://wdfw.wa.gov/fishing/locations/marine-areas/deception-pass-hope-island-skagit-bay"
+            "https://www.eregulations.com/washington/fishing/puget-sound-coastal-rivers-special-rules-s-z",
+            "https://wdfw.wa.gov/fishing/regulations/emergency-rules"
           ],
           "scopeNotes": [
-            "The source documents coho salmon in the Skagit River fishery. Check the source for the exact reach or departure area."
+            "2026-2027 WDFW Skagit River rules and emergency updates govern coho salmon openings."
           ],
           "status": "reviewed-source",
           "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          "evidenceTier": "primary-agency"
+        },
+        {
+          "speciesId": "rainbow-trout",
+          "commonName": "Rainbow trout / steelhead",
+          "sourceUrls": [
+            "https://www.eregulations.com/washington/fishing/puget-sound-coastal-rivers-special-rules-s-z",
+            "https://wdfw.wa.gov/fishing/regulations/emergency-rules"
+          ],
+          "scopeNotes": [
+            "2026-2027 WDFW Skagit River selective gear rules and emergency updates govern steelhead."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "evidenceTier": "primary-agency"
         }
       ],
       "seasons": [],
@@ -2919,7 +2961,11 @@
         "https://wdfw.wa.gov/fishing/management/steelhead/puget-sound"
       ],
       "unverifiedCandidates": null,
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-11-10",
+      "researchUrls": [
+        "https://www.eregulations.com/washington/fishing/puget-sound-coastal-rivers-special-rules-s-z",
+        "https://wdfw.wa.gov/fishing/regulations/emergency-rules"
+      ]
     },
     {
       "id": "na-us-wa-007",
@@ -9129,37 +9175,73 @@
       "country": "United States",
       "state": "Utah",
       "region": "North America",
-      "status": "source-linked",
+      "status": "reviewed-source",
       "targets": [
         {
           "speciesId": "striped-bass",
           "commonName": "Striped bass",
           "sourceUrls": [
-            "https://wildlife.utah.gov/guidebooks/2024_fishing_guidebook.pdf"
+            "https://wildlife.utah.gov/guidebooks/fishing_guidebook.pdf",
+            "https://wildlife.utah.gov/fishing"
           ],
           "scopeNotes": [
-            "The source documents striped bass in the Lake Powell / Utah base fishery. Check the source for the exact reach or departure area."
+            "2026 Utah Fishing Guidebook documents no limit on Lake Powell striped bass, dead-striper chum/bait, and gaff use."
           ],
           "status": "reviewed-source",
           "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          "evidenceTier": "primary-agency"
         },
         {
-          "speciesId": "bluegill",
-          "commonName": "Bluegill",
+          "speciesId": "smallmouth-bass",
+          "commonName": "Smallmouth bass",
           "sourceUrls": [
-            "https://wildlife.utah.gov/blog/2016/04/28/fishing-for-a-feast"
+            "https://wildlife.utah.gov/guidebooks/fishing_guidebook.pdf"
           ],
           "scopeNotes": [
-            "The source documents bluegill in the Lake Powell / Utah base fishery. Check the source for the exact reach or departure area."
+            "2026 Utah Fishing Guidebook sets a 20-fish Lake Powell smallmouth bass limit."
           ],
           "status": "reviewed-source",
           "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          "evidenceTier": "primary-agency"
+        },
+        {
+          "speciesId": "largemouth-bass",
+          "commonName": "Largemouth bass",
+          "sourceUrls": [
+            "https://wildlife.utah.gov/guidebooks/fishing_guidebook.pdf"
+          ],
+          "scopeNotes": [
+            "2026 Utah Fishing Guidebook sets a 5-fish Lake Powell largemouth bass limit."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "evidenceTier": "primary-agency"
+        },
+        {
+          "speciesId": "walleye",
+          "commonName": "Walleye",
+          "sourceUrls": [
+            "https://wildlife.utah.gov/guidebooks/fishing_guidebook.pdf"
+          ],
+          "scopeNotes": [
+            "2026 Utah Fishing Guidebook sets no limit on Lake Powell walleye."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "evidenceTier": "primary-agency"
+        },
+        {
+          "speciesId": "channel-catfish",
+          "commonName": "Channel catfish",
+          "sourceUrls": [
+            "https://wildlife.utah.gov/guidebooks/fishing_guidebook.pdf"
+          ],
+          "scopeNotes": [
+            "2026 Utah Fishing Guidebook sets a 25-fish Lake Powell channel catfish limit."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "evidenceTier": "primary-agency"
         }
       ],
       "seasons": [],
@@ -9190,7 +9272,11 @@
         "https://wildlife.utah.gov/blog/2016/04/28/fishing-for-a-feast"
       ],
       "unverifiedCandidates": null,
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-11-10",
+      "researchUrls": [
+        "https://wildlife.utah.gov/guidebooks/fishing_guidebook.pdf",
+        "https://wildlife.utah.gov/fishing"
+      ]
     },
     {
       "id": "na-us-ut-007",
@@ -9655,37 +9741,47 @@
       "country": "United States",
       "state": "South Dakota",
       "region": "North America",
-      "status": "source-linked",
+      "status": "reviewed-source",
       "targets": [
-        {
-          "speciesId": "chinook-salmon",
-          "commonName": "Chinook salmon",
-          "sourceUrls": [
-            "https://gfp.sd.gov/chinook-salmon/"
-          ],
-          "scopeNotes": [
-            "The source documents chinook salmon in the Lake Oahe / Pierre base fishery. Check the source for the exact reach or departure area."
-          ],
-          "status": "reviewed-source",
-          "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
-        },
         {
           "speciesId": "walleye",
           "commonName": "Walleye",
           "sourceUrls": [
-            "https://gfp.sd.gov/userdocs/docs/MRFMA_2019-2023_Plan_Commission_Adopted.pdf"
+            "https://gfp.sd.gov/UserDocs/nav/FishingHandbook_2026.pdf"
           ],
           "scopeNotes": [
-            "The source documents walleye in the Lake Oahe / Pierre base fishery. Check the source for the exact reach or departure area."
+            "2026 South Dakota Fishing Handbook Lake Oahe rule: 4/day (8 possession) with max 1 fish 20 in or longer year-round."
           ],
           "status": "reviewed-source",
           "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          "evidenceTier": "primary-agency"
+        },
+        {
+          "speciesId": "chinook-salmon",
+          "commonName": "Chinook salmon",
+          "sourceUrls": [
+            "https://gfp.sd.gov/chinook-salmon/",
+            "https://gfp.sd.gov/UserDocs/nav/FishingHandbook_2026.pdf"
+          ],
+          "scopeNotes": [
+            "2026 South Dakota Fishing Handbook documents 5/day trout/salmon limit and Oct 1-Nov 30 Lake Oahe salmon snagging."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "evidenceTier": "primary-agency"
+        },
+        {
+          "speciesId": "smallmouth-bass",
+          "commonName": "Smallmouth bass",
+          "sourceUrls": [
+            "https://gfp.sd.gov/UserDocs/nav/FishingHandbook_2026.pdf"
+          ],
+          "scopeNotes": [
+            "2026 South Dakota Fishing Handbook lists 5/day (10 possession) combined largemouth and smallmouth bass limit."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "evidenceTier": "primary-agency"
         }
       ],
       "seasons": [],
@@ -9715,7 +9811,11 @@
         "https://gfp.sd.gov/search/?s=click+here+makemur.com+buying+better+jail+food"
       ],
       "unverifiedCandidates": null,
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-11-10",
+      "researchUrls": [
+        "https://gfp.sd.gov/UserDocs/nav/FishingHandbook_2026.pdf",
+        "https://gfp.sd.gov/chinook-salmon/"
+      ]
     },
     {
       "id": "na-us-sd-002",
@@ -11489,67 +11589,61 @@
       "country": "United States",
       "state": "Minnesota",
       "region": "North America",
-      "status": "source-linked",
+      "status": "reviewed-source",
       "targets": [
         {
           "speciesId": "lake-sturgeon",
           "commonName": "Lake sturgeon",
           "sourceUrls": [
-            "https://files.dnr.state.mn.us/recreation/fishing/outlooks/nw-1.pdf?20260420-51="
+            "https://files.dnr.state.mn.us/rlp/regulations/fishing/fishing_regs.pdf",
+            "https://files.dnr.state.mn.us/recreation/fishing/low_rr/rr_spring.pdf"
           ],
           "scopeNotes": [
-            "The source documents lake sturgeon in the Rainy River fishery. Check the source for the exact reach or departure area."
+            "2026 Minnesota DNR border-water rules list Rainy River lake sturgeon harvest, catch-and-release, and closed windows."
           ],
           "status": "reviewed-source",
           "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          "evidenceTier": "primary-agency"
         },
         {
           "speciesId": "walleye",
           "commonName": "Walleye",
           "sourceUrls": [
-            "https://www.dnr.state.mn.us/state_parks/virtual_tour/franz_jevne/dialup.html"
+            "https://files.dnr.state.mn.us/rlp/regulations/fishing/fishing_regs.pdf",
+            "https://files.dnr.state.mn.us/recreation/fishing/low_rr/rr_spring.pdf"
           ],
           "scopeNotes": [
-            "The source documents walleye in the Rainy River fishery. Check the source for the exact reach or departure area."
+            "2026 Minnesota DNR border-water rules set Rainy River 19.5-28 in walleye slot and Mar 1-Apr 14 spring catch-and-release."
           ],
           "status": "reviewed-source",
           "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          "evidenceTier": "primary-agency"
         },
         {
           "speciesId": "northern-pike",
           "commonName": "Northern pike",
           "sourceUrls": [
-            "https://files.dnr.state.mn.us/recreation/fishing/outlooks/nw-1.pdf?20260420-51="
+            "https://files.dnr.state.mn.us/rlp/regulations/fishing/fishing_regs.pdf"
           ],
           "scopeNotes": [
-            "The source documents northern pike in the Rainy River fishery. Check the source for the exact reach or departure area."
+            "2026 Minnesota DNR sets Rainy River continuous pike season, 3 possession, 30-40 in immediate release."
           ],
           "status": "reviewed-source",
           "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          "evidenceTier": "primary-agency"
         },
         {
           "speciesId": "smallmouth-bass",
           "commonName": "Smallmouth bass",
           "sourceUrls": [
-            "https://files.dnr.state.mn.us/recreation/fishing/outlooks/nw-1.pdf?20260420-51="
+            "https://files.dnr.state.mn.us/rlp/regulations/fishing/fishing_regs.pdf"
           ],
           "scopeNotes": [
-            "The source documents smallmouth bass in the Rainy River fishery. Check the source for the exact reach or departure area."
+            "2026 Minnesota DNR lists continuous Rainy River bass season with 6 combined limit."
           ],
           "status": "reviewed-source",
           "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          "evidenceTier": "primary-agency"
         }
       ],
       "seasons": [],
@@ -11579,7 +11673,11 @@
         "https://www.dnr.state.mn.us/fishing/certified-weight.html"
       ],
       "unverifiedCandidates": null,
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-11-10",
+      "researchUrls": [
+        "https://files.dnr.state.mn.us/rlp/regulations/fishing/fishing_regs.pdf",
+        "https://files.dnr.state.mn.us/recreation/fishing/low_rr/rr_spring.pdf"
+      ]
     },
     {
       "id": "na-us-mn-008",
@@ -11825,37 +11923,35 @@
       "country": "United States",
       "state": "Minnesota",
       "region": "North America",
-      "status": "source-linked",
+      "status": "reviewed-source",
       "targets": [
         {
           "speciesId": "walleye",
           "commonName": "Walleye",
           "sourceUrls": [
-            "https://files.dnr.state.mn.us/recreation/fishing/outlooks/nw-1.pdf?20260420-51="
+            "https://www.dnr.state.mn.us/fishing/upper-red-lake-regulations.html",
+            "https://files.dnr.state.mn.us/rlp/regulations/fishing/fishing_regs.pdf"
           ],
           "scopeNotes": [
-            "The source documents walleye in the Upper Red Lake fishery. Check the source for the exact reach or departure area."
+            "2026-2027 Minnesota DNR Upper Red Lake walleye rules: 5/day open water, 4/day winter, max 1 over 17 in."
           ],
           "status": "reviewed-source",
           "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          "evidenceTier": "primary-agency"
         },
         {
           "speciesId": "northern-pike",
           "commonName": "Northern pike",
           "sourceUrls": [
-            "https://files.dnr.state.mn.us/recreation/fishing/outlooks/nw-1.pdf?20260420-51="
+            "https://files.dnr.state.mn.us/rlp/regulations/fishing/fishing_regs.pdf",
+            "https://www.dnr.state.mn.us/fishing/upper-red-lake-regulations.html"
           ],
           "scopeNotes": [
-            "The source documents northern pike in the Upper Red Lake fishery. Check the source for the exact reach or departure area."
+            "2026 Minnesota DNR Upper Red Lake pike slot: 30-40 in immediate release, possession 3 (1 over 40 in)."
           ],
           "status": "reviewed-source",
           "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          "evidenceTier": "primary-agency"
         }
       ],
       "seasons": [],
@@ -11886,7 +11982,11 @@
         "https://www.dnr.state.mn.us/news/index.html?%2Fnews%2Findex_html%3F%2Fnews%2Findex_html%3F%2Fnews%2Findex_html%3Fid=1183482145&news_categories=All&page=8"
       ],
       "unverifiedCandidates": null,
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-11-10",
+      "researchUrls": [
+        "https://files.dnr.state.mn.us/rlp/regulations/fishing/fishing_regs.pdf",
+        "https://www.dnr.state.mn.us/fishing/upper-red-lake-regulations.html"
+      ]
     },
     {
       "id": "na-us-wi-001",

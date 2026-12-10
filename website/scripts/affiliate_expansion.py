@@ -700,6 +700,51 @@ CURATED_KITS = {
             ('USCG-Approved Inflatable Life Jacket (PFD)', 'uscg approved inflatable fishing life jacket pfd', 'Keeps casting motion unrestricted while adding critical protection in rough chop.'),
         ],
     },
+    '/tools/fishing-boat-safety-checklist/': {
+        'eyebrow': 'USCG MARINE SAFETY GEAR',
+        'title': 'Core safety gear to complete your USCG launch checklist',
+        'intro': 'Check USCG approval labels, UL marine fire-extinguisher ratings, and flare expiration dates before launching.',
+        'items': [
+            ('USCG-Approved Inflatable Life Jacket (PFD)', 'uscg approved inflatable fishing life jacket pfd', 'Comfortable wearable PFD sized for adult anglers; check user weight and approval statement.'),
+            ('USCG Type IV Throwable Flotation Cushion', 'uscg approved type iv throwable flotation cushion boat', 'Meets the federal throwable requirement on recreational fishing boats 16 feet and longer.'),
+            ('USCG Marine 5-B:C Fire Extinguisher with Bracket', 'uscg approved marine fire extinguisher 5-b bracket', 'UL-rated marine extinguisher meeting 33 CFR 175.320 requirements for model year 2018+ boats.'),
+            ('USCG Electric SOS Distress Light & Orange Flag Kit', 'uscg approved electronic sos boat flare distress light flag', 'Non-pyrotechnic coastal VDS kit with no 42-month flare expiration window.'),
+            ('Pealess Marine Safety Whistle & Air Horn', 'uscg marine safety whistle air horn lanyard', 'Reliable sound-producing device for restricted visibility and navigation signals.'),
+        ],
+    },
+    '/species/gray-rockfish/': {
+        'eyebrow': 'PACIFIC ROCKFISH TACKLE',
+        'title': 'Deepwater rockfish jigs, rods, and release gear',
+        'intro': 'Heavy-duty vertical jigging setups and barotrauma descending gear suited to cool North Pacific reefs.',
+        'items': [
+            ('Medium-Heavy Conventional Jigging Rod (6\'6"–7\')', 'medium heavy conventional saltwater jigging rod 7ft', 'Handles 4–10 oz jigs and deep-reef current while telegraphing light rockfish taps.'),
+            ('30–50 lb Braided Main Line Spool', '40 lb braided fishing line 300 yards saltwater', 'Low-stretch thin diameter cuts deep reef current and improves bottom contact.'),
+            ('4–8 oz Vertical Metal Speed Jigs', 'saltwater vertical metal jigging lures 6 oz', 'Reaches deep rockfish structure quickly over rocky reefs and drop-offs.'),
+            ('Pressure-Activated Fish Descending Device', 'pressure activated fish descending device rockfish', 'Returns released deepwater rockfish safely to depth to reverse barotrauma.'),
+        ],
+    },
+    '/species/lake-sturgeon/': {
+        'eyebrow': 'STURGEON RIVER TACKLE',
+        'title': 'Heavy river rods, barbless hooks, and measuring gear for sturgeon',
+        'intro': 'Heavy-current sturgeon tackle built for bottom-pinned bait rigs and safe in-water measurement.',
+        'items': [
+            ('Heavy-Action Sturgeon Rod & Conventional Reel', 'heavy action sturgeon catfish rod conventional reel', 'High line capacity and backbone for river current and long sturgeon runs.'),
+            ('65–80 lb Braided Main Line', '65 lb braided fishing line 300 yards', 'Resists abrasion along river gravel and signals subtle bottom bites.'),
+            ('Barbless Single-Point Circle Hooks (4/0–6/0)', 'inline circle fishing hooks 5/0 6/0 sturgeon', 'Promotes clean corner-of-mouth hooksets; pinch barbs where local rules require.'),
+            ('72-Inch Waterproof Fish Measuring Tape', 'waterproof fish measuring tape 72 inch', 'Checks slot limits quickly in the water without stressing large sturgeon.'),
+        ],
+    },
+    '/species/vermilion-snapper/': {
+        'eyebrow': 'OFFSHORE REEF SNAPPER TACKLE',
+        'title': 'Bottom-fishing rigs, circle hooks, and release gear for vermilion snapper',
+        'intro': 'Multi-hook chicken rigs, small inline circle hooks, and descending gear built for deep Atlantic and Gulf reefs.',
+        'items': [
+            ('Inline Non-Offset Circle Hooks (1/0–3/0)', 'inline non offset circle hooks 2/0 saltwater', 'Smaller sizes fit vermilion snapper mouths while meeting reef-fish circle-hook rules.'),
+            ('30–40 lb Fluorocarbon Leader Spool', '30 lb fluorocarbon leader saltwater fishing', 'Abrasion-resistant leader for tying two-hook dropper rigs around hard reef structure.'),
+            ('4–12 oz Bank Sinkers', 'bank fishing sinkers 6 oz 8 oz saltwater', 'Holds bottom cleanly over 80–250 ft offshore ledges and wrecks.'),
+            ('Reef Fish Descending Device & Dehooker', 'fish descending device saltwater reef fishing', 'Recompresses released deepwater reef snappers and keeps hands clear of spines.'),
+        ],
+    },
     '/species/coho-salmon/': {
         'eyebrow': 'COHO SALMON TACKLE',
         'title': 'Rods, lures, and terminal gear for coho salmon',

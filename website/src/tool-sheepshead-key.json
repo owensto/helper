@@ -1,0 +1,102 @@
+{
+ "page": "/species/sheepshead/",
+ "afterHeading": "How do you tell a sheepshead from a black drum",
+ "title": "Sheepshead, black drum or Atlantic spadefish? Field ID key",
+ "intro": "Select the teeth, chin, fin, and bar traits you see on the fish. Every trait comes from live Florida Fish and Wildlife Conservation Commission (FWC) and Florida Museum of Natural History profiles.",
+ "names": {
+  "sheepshead": "sheepshead (Archosargus probatocephalus)",
+  "black_drum": "black drum (Pogonias cromis)",
+  "spadefish": "Atlantic spadefish (Chaetodipterus faber)"
+ },
+ "note": "Sheepshead, black drum, and Atlantic spadefish share vertical black bars around pilings and reefs, but states set separate minimum lengths and daily bag limits for each species.",
+ "traits": [
+  {
+   "id": "barbels",
+   "question": "Check the underside of the lower jaw for fleshy chin barbels (whiskers).",
+   "options": [
+    {
+     "label": "No barbels on the lower jaw",
+     "points": {
+      "sheepshead": 4,
+      "black_drum": 0,
+      "spadefish": 3
+     }
+    },
+    {
+     "label": "Prominent fleshy barbels along the lower jaw",
+     "points": {
+      "sheepshead": 0,
+      "black_drum": 4,
+      "spadefish": 0
+     }
+    }
+   ],
+   "sourceLabel": "Florida FWC: sheepshead & black drum profiles",
+   "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/porgy/sheepshead/"
+  },
+  {
+   "id": "teeth",
+   "question": "Look at the front of the mouth for human-like teeth.",
+   "options": [
+    {
+     "label": "Prominent blunt human-like incisors in front with molars and rounded grinders behind",
+     "points": {
+      "sheepshead": 4,
+      "black_drum": 0,
+      "spadefish": 0
+     }
+    },
+    {
+     "label": "No human-like front incisors; powerful pharyngeal crushing teeth set back in the throat",
+     "points": {
+      "sheepshead": 0,
+      "black_drum": 4,
+      "spadefish": 0
+     }
+    },
+    {
+     "label": "Very small terminal mouth without human-like front incisors or chin barbels",
+     "points": {
+      "sheepshead": 0,
+      "black_drum": 0,
+      "spadefish": 4
+     }
+    }
+   ],
+   "sourceLabel": "Florida FWC: black drum profile",
+   "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/drums/black-drum/"
+  },
+  {
+   "id": "dorsal-shape",
+   "question": "Check the dorsal fins and overall body outline.",
+   "options": [
+    {
+     "label": "Oval compressed body with strong, sharp spines in a continuous dorsal fin and 5 to 6 dark vertical bars",
+     "points": {
+      "sheepshead": 4,
+      "black_drum": 0,
+      "spadefish": 0
+     }
+    },
+    {
+     "label": "High-arched back with large scales and 4 to 6 vertical bars in juveniles that fade with age",
+     "points": {
+      "sheepshead": 0,
+      "black_drum": 4,
+      "spadefish": 0
+     }
+    },
+    {
+     "label": "Very deep disc-shaped compressed body; first and second dorsal fins separated, with elongated second dorsal and anal fins and concave tail",
+     "points": {
+      "sheepshead": 0,
+      "black_drum": 0,
+      "spadefish": 4
+     }
+    }
+   ],
+   "sourceLabel": "Florida FWC: Atlantic spadefish profile",
+   "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/atlantic-spadefish/"
+  }
+ ]
+}

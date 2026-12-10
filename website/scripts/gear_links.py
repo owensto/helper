@@ -29,6 +29,7 @@ def install(pages, root, add, intro, bread):
                  '<a href="/tools/fishing-rigs-chart/">Fishing rigs chart ↗</a> · '
                  '<a href="/tools/fish-fillet-yield-calculator/">Fillet yield calculator ↗</a> · '
                  '<a href="/tools/barometric-pressure-fishing-chart/">Barometric pressure chart ↗</a> · '
+                 '<a href="/tools/fishing-boat-safety-checklist/">Boat safety checklist ↗</a> · '
                  '<a href="/tools/fishing-rod-power-action-chart/">Rod power &amp; action ↗</a> · '
                  '<a href="/tools/fishing-sinker-weight-chart/">Sinker weights ↗</a> · '
                  '<a href="/tools/fly-line-weight-chart/">Fly line chart ↗</a> · '
