@@ -36,6 +36,7 @@ PLACES = {
     '/north-america/canada/regions/prairie-canada/': ('<section class="section library-section">', None),
     '/continents/': ('<section class="section library-section">', '<section class="wrap prose-block" data-recovery-hub-children>'),
     '/environments/bayous-coastal-marsh/': ('<section class="section article-section">', '<section class="wrap prose-block" data-related-collections>'),
+    '/environments/ice-fishing/': ('<section class="wrap gr-glance" aria-label="At a glance">', '<section class="guide-sources" id="sources">'),
     '/north-america/united-states/massachusetts/': ('<section class="section library-section">', '<section class="wrap prose-block" data-related-collections>'),
     '/north-america/canada/manitoba/': ('<section class="section library-section">', '<section class="wrap prose-block" data-related-collections>'),
     '/north-america/united-states/georgia/': ('<section class="section library-section">', '<section class="wrap prose-block" data-related-collections>'),

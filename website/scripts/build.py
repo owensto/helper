@@ -271,6 +271,8 @@ from barometric_pressure_chart import install as install_barometric_pressure_cha
 install_barometric_pressure_chart(pages, ROOT, add)
 from boat_safety_checklist import install as install_boat_safety_checklist
 install_boat_safety_checklist(pages, ROOT, add)
+from tools_hub import install as install_tools_hub
+print('tools hub', install_tools_hub(pages, ROOT, add))
 from index_policy import install as install_index_policy, write_sitemaps
 install_index_policy(pages, TRIPS, CONFIG['siteUrl'], DIST)
 from preview_cards import install as install_preview_cards
@@ -309,6 +311,7 @@ install_trip_chat(pages, ROOT, TRIPS, DATA, HABITATS, ARTICLES)
 # Duplicate broad-name species pages move to the one matching species page (one URL for one search).
 from species_glossary import MERGED_SPECIES
 _merged = {'/species/'+g+'/': '/species/'+s+'/' for g, s in MERGED_SPECIES.items()}
+_merged['/tides/new-hampshire/'] = '/tides/new-hampshire/atlantic-heights/'
 for old, new in _merged.items():
     assert new in pages and not pages[new].get('redirectTo'), new
     pages[old] = dict(pages[new], title='Continue to Castward', desc='This page has moved to its species guide.', body=bread('Continue')+intro('MOVED','Continue to the current guide.','The species guide holds the names, waters and rules for this fish.')+'<section class="section"><div class="wrap"><a class="btn" href="'+E(new,quote=True)+'">Open current page ↗</a></div></section>', kind='redirect', noindex=True, redirectTo=new)
@@ -341,6 +344,8 @@ print('tide links (states, pages)', install_tide_links(pages))
 print('max extras', install_max_extras(pages, ROOT, lambda name: '<script src="/assets/'+name+'?v=20261206b" defer></script>'))
 from affiliate_expansion import install as install_affiliate_expansion
 print('affiliate expansion', install_affiliate_expansion(pages, 'mediaatlas08-20'))
+from crawl_hygiene import install as install_crawl_hygiene
+print('crawl hygiene', install_crawl_hygiene(pages))
 (ROOT/'test-results').mkdir(exist_ok=True)
 (ROOT/'test-results/affiliate-items.json').write_text(json.dumps({path: p['affiliateItems'] for path,p in pages.items() if p.get('affiliateItems')},ensure_ascii=False,indent=2))
 
@@ -357,7 +362,7 @@ if CONFIG['siteUrl']:
     discovery_feeds(DIST, pages, ROOT, CONFIG['siteUrl'])
     # Filter and tool parameter URLs are canonical alternates of their base page (GSC 2026-11-20: 564 crawled alternates,
     # 412 real pages still "Discovered - currently not indexed"). Keep the crawl on real pages.
-    (DIST/'robots.txt').write_text('User-agent: *\nAllow: /\nDisallow: /trips/?\nDisallow: /glossary/?\nDisallow: /tools/tides/?\nDisallow: /tools/weather/?\nDisallow: /plan/?\nSitemap: '+CONFIG['siteUrl']+'/sitemap.xml\n')
+    (DIST/'robots.txt').write_text('User-agent: *\nAllow: /\nDisallow: /trips/?\nDisallow: /glossary/?\nDisallow: /tools/tides/?\nDisallow: /tools/weather/?\nDisallow: /plan/?\nDisallow: /atlas/?\nSitemap: '+CONFIG['siteUrl']+'/sitemap.xml\n')
 else:
     (DIST/'robots.txt').write_text('User-agent: *\nDisallow: /\n# Preview build: set SITE_URL to generate production canonical URLs and sitemap.\n')
 # Single-file review build with all rendered pages and logic embedded. No server required.

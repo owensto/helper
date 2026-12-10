@@ -3,7 +3,7 @@
   if (!data || !output) return;
   const stations = JSON.parse(data.textContent), rad = Math.PI / 180;
   function update() {
-    const q = new URLSearchParams(location.search), lat = Number(q.get('lat')), lon = Number(q.get('lon'));
+    const q = new URLSearchParams(location.search || (location.hash.startsWith('#') ? location.hash.slice(1) : '')), lat = Number(q.get('lat')), lon = Number(q.get('lon'));
     const old = output.parentNode.querySelector('.tool-station-link');
     if (!q.get('lat') || !Number.isFinite(lat) || !Number.isFinite(lon)) { if (old) old.remove(); return; }
     let best = null;

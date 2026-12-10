@@ -877,6 +877,17 @@ CURATED_KITS = {
             ('12–16 lb Fluorocarbon Saltwater Leader & Tippet', '16 lb fluorocarbon saltwater fly tippet', 'Low-visibility abrasion resistance over coral rubble and shallow turtle grass.'),
         ],
     },
+    '/tools/': {
+        'eyebrow': 'FIELD MEASUREMENT & SAFETY ESSENTIALS',
+        'title': 'Core measuring, rigging, and safety tools for every tackle bag',
+        'intro': 'Pair Castward’s 21 free calculators and safety charts with reliable field measuring tools, knot cutters, and USCG-compliant safety gear.',
+        'items': [
+            ('Aluminum Rigid Fish Bump Board Ruler', 'aluminum fishing bump board fish measuring ruler', 'Verifies exact pinched-tail Total Length and Fork Length against state slot limits.'),
+            ('Waterproof Digital Hanging Fish Scale & Drag Tester', 'waterproof digital fishing scale drag tester', 'Sets reel drag to 20–33% of line breaking strength and weighs catches accurately.'),
+            ('Stainless Braided-Line Scissors & Split-Ring Pliers', 'stainless fishing pliers braid line cutter', 'Trims clean knot tags and swaps hooks cleanly on freshwater and coastal rigs.'),
+            ('Floating Waterproof Dry Box & Barometer/Thermometer Kit', 'waterproof floating dry box fishing boat safety', 'Protects your phone, fishing licence, and tide notes on boats, kayaks, and winter ice.'),
+        ],
+    },
 }
 
 # Unambiguous fishing gear / tackle / safety / fly-tying terms matched against page prose & tables.
@@ -1079,7 +1090,7 @@ def _render_block(spec, tag):
         '<h2>' + E(spec['title']) + '</h2>'
         '<p class="cw-gear-intro">' + E(spec['intro']) + '</p>'
         '<ul class="shop-items">' + ''.join(rows) + '</ul>'
-        '<p class="cw-gear-kit-link"><a href="/g/">See the Castward video gear kit ↗</a></p>'
+        '<p class="cw-gear-kit-link"><a href="/guides/fishing-gear-quality-tiers/">Compare fishing gear quality tiers ↗</a></p>'
         '</section>'
     )
     return inner

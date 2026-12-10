@@ -1,0 +1,129 @@
+{
+ "page": "",
+ "type": "gear",
+ "title": "Ice fishing safety & gear readiness checker",
+ "intro": "Pick your ice type, travel mode, and trip setup. The checklist reflects Minnesota DNR clear-ice vs white-ice guidelines and Wisconsin DNR safety-gear recommendations.",
+ "questions": [
+  {
+   "id": "ice",
+   "label": "What kind of ice are you measuring?",
+   "options": [
+    [
+     "clear",
+     "New, clear, solid ice"
+    ],
+    [
+     "white",
+     "White ice or snow-ice (cloudy / slush-frozen)"
+    ]
+   ]
+  },
+  {
+   "id": "travel",
+   "label": "How are you traveling onto the lake?",
+   "options": [
+    [
+     "foot",
+     "On foot (walking with sled)"
+    ],
+    [
+     "atv",
+     "Snowmobile or small ATV"
+    ],
+    [
+     "truck",
+     "Car, SUV, or pickup truck"
+    ]
+   ]
+  },
+  {
+   "id": "setup",
+   "label": "What is your trip style?",
+   "options": [
+    [
+     "walk",
+     "DIY day trip on foot"
+    ],
+    [
+     "house",
+     "Guided trip or rental fish house"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "when": {
+    "ice": "clear",
+    "travel": "foot"
+   },
+   "text": "Minimum thickness reference (Minnesota DNR): at least 4 inches (10 cm) of new, clear, solid ice for ice fishing on foot; stay off under 4 inches."
+  },
+  {
+   "when": {
+    "ice": "white",
+    "travel": "foot"
+   },
+   "text": "White/snow-ice adjustment (Minnesota DNR): double the clear-ice guideline—at least 8 inches (20 cm) for walking on white ice, which is about half as strong as clear ice."
+  },
+  {
+   "when": {
+    "ice": "clear",
+    "travel": "atv"
+   },
+   "text": "Minimum thickness reference (Minnesota DNR): 5 to 7 inches (13–18 cm) of new, clear ice for a snowmobile or small ATV (7 to 8 inches for a side-by-side ATV)."
+  },
+  {
+   "when": {
+    "ice": "white",
+    "travel": "atv"
+   },
+   "text": "White/snow-ice adjustment (Minnesota DNR): double the clear-ice guideline—at least 10 to 14 inches (25–36 cm) for a snowmobile or small ATV on white ice."
+  },
+  {
+   "when": {
+    "ice": "clear",
+    "travel": "truck"
+   },
+   "text": "Minimum thickness reference (Minnesota DNR): 9 to 10 inches for a small car/SUV, 11 to 12 inches for a medium SUV or small truck, 13 inches for a medium truck, and 16 to 17 inches for a heavy-duty truck (20+ inches with a wheelhouse shelter)."
+  },
+  {
+   "when": {
+    "ice": "white",
+    "travel": "truck"
+   },
+   "text": "White/snow-ice adjustment (Minnesota DNR): double the clear-ice guideline for any vehicle load; wait for local resort and bait-shop road reports before driving onto white or snow-covered ice."
+  },
+  {
+   "when": {},
+   "text": "Wear accessible ice claws or ice picks around your neck, carry a throw rope, keep a charged phone in a waterproof bag or case, and wear a life jacket or flotation suit (Wisconsin DNR)."
+  },
+  {
+   "when": {},
+   "text": "Dress warmly in layers, never go alone, tell someone your lake location and return time, and avoid inlets, outlets, narrows, and current where ice thins unpredictably (Wisconsin DNR)."
+  },
+  {
+   "when": {
+    "setup": "walk"
+   },
+   "text": "Bring an ice spud bar or auger to check thickness every 150 feet as you walk out, plus insulated waterproof boots and a dry spare change of clothes in your vehicle."
+  },
+  {
+   "when": {
+    "setup": "house"
+   },
+   "text": "Confirm with your guide or fish-house operator what tackle, auger, heater fuel, bait, and transport are provided, and verify your state fishing licence and line limit before arrival."
+  }
+ ],
+ "note": "No ice is ever 100% safe. Thickness varies across the same lake; check thickness repeatedly and consult local bait shops or resorts for current conditions.",
+ "sources": [
+  {
+   "label": "Minnesota DNR ice thickness guidelines",
+   "url": "https://www.dnr.state.mn.us/safety/ice/thickness.html"
+  },
+  {
+   "label": "Wisconsin DNR ice safety",
+   "url": "https://dnr.wisconsin.gov/Education/OutdoorSkills/IceSafety"
+  }
+ ]
+}

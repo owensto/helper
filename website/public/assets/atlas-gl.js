@@ -7,7 +7,8 @@
   const form = $('.atlas-filters'), panel = $('.atlas-trip-panel'), message = $('.atlas-map-message');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const fields = ['search', 'environment', 'species', 'month', 'style'];
-  let area=null, preview, sheetObserver, sheetTouched=false, initialTrip=new URLSearchParams(location.search).get('trip');
+  const _initParams = () => new URLSearchParams(location.search || (location.hash.startsWith('#') ? location.hash.slice(1) : ''));
+  let area=null, preview, sheetObserver, sheetTouched=false, initialTrip=_initParams().get('trip');
   let trips = [], matches = [], water = '', page = 0, map, ready = false, selected, returnFocus, hover;
   const size = 24;
   const node = (tag, text, className) => {
@@ -190,7 +191,7 @@
       const response = await fetch(root.dataset.catalog);
       if (!response.ok) throw new Error('Catalog unavailable');
       trips = (await response.json()).trips;
-      const params = new URLSearchParams(location.search);
+      const params = _initParams();
       fields.forEach(name => {if (params.has(name)) form.elements.namedItem(name).value = params.get(name);});
       setWater(['Freshwater','Saltwater','Ice','Brackish'].includes(params.get('water')) ? params.get('water') : '');
       form.addEventListener('input', filter);

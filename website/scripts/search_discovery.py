@@ -679,6 +679,20 @@ MAX_1210_C1 = {
 }
 ANSWER_PAGES += [path for paths in MAX_1210_C1.values() for path in paths]
 
+MAX_1210_C2 = {
+    'Tides, weather and dates': [
+        '/tools/',
+    ],
+    'Waters and trip guides': [
+        '/environments/ice-fishing/',
+        '/north-america/united-states/ohio/maumee-river-walleye-and-reservoir-fishing/',
+        '/north-america/united-states/new-hampshire/lake-winnipesaukee-coldwater-lake-fishing/',
+        '/north-america/united-states/alabama/pickwick-lake-alabama-base-lake-and-reservoir-bass/',
+        '/north-america/united-states/florida/suwannee-river-river-smallmouth-and-bass/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1210_C2.values() for path in paths]
+
 
 
 def feeds(dist, pages, root, origin):
@@ -771,6 +785,9 @@ def feeds(dist, pages, root, origin):
         topics.setdefault(topic, [])
         topics[topic] += paths
     for topic, paths in MAX_1210_C1.items():
+        topics.setdefault(topic, [])
+        topics[topic] += paths
+    for topic, paths in MAX_1210_C2.items():
         topics.setdefault(topic, [])
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
@@ -950,6 +967,7 @@ def recovery_links(pages):
         ('/tools/fishing-rigs-chart/', 'Fishing rigs chart & selector', '8 essential freshwater and saltwater rigs (Texas, Carolina, Drop Shot, Slip Bobber, Fish Finder, Hi-Lo, Popping Cork) with diagrams'),
         ('/tools/fish-fillet-yield-calculator/', 'Fish fillet yield & cooler care calculator', 'FAO Paper 309 skinless fillet and edible yields across 15 species plus FDA 40°F storage and 145°F cooking thresholds'),
         ('/tools/barometric-pressure-fishing-chart/', 'Barometric pressure fishing chart & converter', 'NOAA 29.92 inHg / 1013.25 hPa standard converter plus NWS Small Craft Advisory, Gale and Storm Warning wind criteria'),
+        ('/tools/', 'All 21 fishing calculators, charts & field tools', 'one-page hub for every NOAA, USCG, FDA, FAO and DNR fishing calculator, converter and safety chart'),
         ('/tools/fishing-boat-safety-checklist/', 'Fishing boat safety checklist (USCG)', 'interactive federal equipment checklist by boat length (<16 to 65 ft): PFDs, Type IV throwables, 5-B/20-B extinguishers, ECOS law and coastal VDS'),
         ('/trip-types/buoy-10-salmon/', 'Buoy 10 salmon fishing', 'season plan by date, size limits and endorsements'),
         ('/trips/eglinton-river/', 'Eglinton River, New Zealand', 'Nov–May trout season, 2-fish limit and bank/wading rules'),
