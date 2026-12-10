@@ -1,0 +1,118 @@
+{
+ "page": "/species/white-bass/",
+ "afterHeading": "How do you tell a white bass from a striped bass",
+ "title": "White bass, striped bass or hybrid (wiper)? Field ID key",
+ "intro": "Choose the marks you see on the fish. Every trait comes from the Missouri Department of Conservation field guide, Minnesota DNR, and Texas Parks and Wildlife profiles.",
+ "names": {
+  "white": "white bass (Morone chrysops)",
+  "striped": "striped bass (Morone saxatilis)",
+  "hybrid": "hybrid striped bass / wiper (Morone chrysops × saxatilis)"
+ },
+ "note": "State bag and length limits often separate white bass from striped bass and hybrids. Verify waterbody rules before keeping fish.",
+ "traits": [
+  {
+   "id": "tongue",
+   "question": "Check the tooth patches on the back of the tongue.",
+   "options": [
+    {
+     "label": "One single heart-shaped tooth patch on the upper surface of the tongue",
+     "points": {
+      "white": 4,
+      "striped": 0,
+      "hybrid": 1
+     }
+    },
+    {
+     "label": "Two separate parallel tooth patches on the back of the tongue",
+     "points": {
+      "white": 0,
+      "striped": 4,
+      "hybrid": 3
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: white bass",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/white-bass"
+  },
+  {
+   "id": "body",
+   "question": "Look at the body depth and the profile right behind the head.",
+   "options": [
+    {
+     "label": "Deep, laterally compressed body with a strongly arched back concave behind the head",
+     "points": {
+      "white": 3,
+      "striped": 0,
+      "hybrid": 3
+     }
+    },
+    {
+     "label": "Slender, streamlined body (depth less than one-third of total length) without a concave dip behind the head",
+     "points": {
+      "white": 0,
+      "striped": 4,
+      "hybrid": 0
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: white bass",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/white-bass"
+  },
+  {
+   "id": "stripes",
+   "question": "Check the dark horizontal stripes along the silver sides.",
+   "options": [
+    {
+     "label": "Faint, narrow olive-gray horizontal streaks, usually unbroken",
+     "points": {
+      "white": 3,
+      "striped": 0,
+      "hybrid": 0
+     }
+    },
+    {
+     "label": "Bold, distinct dark continuous horizontal stripes",
+     "points": {
+      "white": 0,
+      "striped": 3,
+      "hybrid": 1
+     }
+    },
+    {
+     "label": "Bold dark stripes that are frequently broken, jagged, or offset along the flank",
+     "points": {
+      "white": 0,
+      "striped": 0,
+      "hybrid": 4
+     }
+    }
+   ],
+   "sourceLabel": "Minnesota DNR: white bass profile",
+   "sourceUrl": "https://www.dnr.state.mn.us/fish/whitebass/index.html"
+  },
+  {
+   "id": "size",
+   "question": "What is the approximate weight of the adult fish?",
+   "options": [
+    {
+     "label": "Under 3 to 5 lb (typical white bass adult range)",
+     "points": {
+      "white": 2,
+      "striped": 1,
+      "hybrid": 1
+     }
+    },
+    {
+     "label": "Over 5 lb and heavy-bodied (or approaching 15–20+ lb)",
+     "points": {
+      "white": 0,
+      "striped": 3,
+      "hybrid": 2
+     }
+    }
+   ],
+   "sourceLabel": "Missouri Department of Conservation: white bass",
+   "sourceUrl": "https://mdc.mo.gov/discover-nature/field-guide/white-bass"
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "page": "/species/cutthroat-trout/",
+ "afterHeading": "How do you tell a cutthroat trout from a rainbow trout",
+ "title": "Cutthroat trout or rainbow trout? Field ID key",
+ "intro": "Choose the marks you see on the fish. Every trait comes from the Alaska Department of Fish and Game, Washington Department of Fish and Wildlife, and FishBase profiles for Oncorhynchus clarkii and Oncorhynchus mykiss.",
+ "names": {
+  "cutthroat": "cutthroat trout (Oncorhynchus clarkii)",
+  "rainbow": "rainbow trout (Oncorhynchus mykiss)"
+ },
+ "note": "Cutthroat and rainbow trout can hybridize where their ranges overlap, producing intermediate marks. Check local state trout rules before keeping fish.",
+ "traits": [
+  {
+   "id": "throat",
+   "question": "Check underneath the lower jaw folds (throat).",
+   "options": [
+    {
+     "label": "Red, orange, or yellow slash marks under the lower jaw",
+     "points": {
+      "cutthroat": 4,
+      "rainbow": 0
+     }
+    },
+    {
+     "label": "No bright red or orange slashes under the lower jaw",
+     "points": {
+      "cutthroat": 0,
+      "rainbow": 3
+     }
+    }
+   ],
+   "sourceLabel": "Alaska Department of Fish and Game: coastal cutthroat trout",
+   "sourceUrl": "https://www.adfg.alaska.gov/index.cfm?adfg=cutthroat.main"
+  },
+  {
+   "id": "jaw",
+   "question": "How far back does the upper jaw (maxillary) extend relative to the eye?",
+   "options": [
+    {
+     "label": "Upper jaw extends past the rear edge of the eye",
+     "points": {
+      "cutthroat": 3,
+      "rainbow": 0
+     }
+    },
+    {
+     "label": "Upper jaw ends at or under the back edge of the eye (does not reach past it)",
+     "points": {
+      "cutthroat": 0,
+      "rainbow": 3
+     }
+    }
+   ],
+   "sourceLabel": "FishBase: Oncorhynchus clarkii",
+   "sourceUrl": "https://www.fishbase.se/summary/2688"
+  },
+  {
+   "id": "tongue_teeth",
+   "question": "Check the base of the tongue (basibranchial plate) gently if inspecting a retained fish.",
+   "options": [
+    {
+     "label": "Small basibranchial teeth present at the base of the tongue",
+     "points": {
+      "cutthroat": 3,
+      "rainbow": 0
+     }
+    },
+    {
+     "label": "No basibranchial teeth at the base of the tongue",
+     "points": {
+      "cutthroat": 0,
+      "rainbow": 2
+     }
+    }
+   ],
+   "sourceLabel": "FishBase: Oncorhynchus clarkii",
+   "sourceUrl": "https://www.fishbase.se/summary/2688"
+  },
+  {
+   "id": "side_stripe",
+   "question": "What color band runs along the side of adult freshwater fish?",
+   "options": [
+    {
+     "label": "Silvery, olive, or golden-brown body without a distinct pink-red mid-side band (or faint rose wash on flanks)",
+     "points": {
+      "cutthroat": 2,
+      "rainbow": 0
+     }
+    },
+    {
+     "label": "Distinct pink to reddish stripe running along the lateral line from gill cover toward the tail",
+     "points": {
+      "cutthroat": 0,
+      "rainbow": 3
+     }
+    }
+   ],
+   "sourceLabel": "Washington Department of Fish and Wildlife: cutthroat trout",
+   "sourceUrl": "https://wdfw.wa.gov/species-habitats/species/oncorhynchus-clarkii"
+  }
+ ]
+}

@@ -257,6 +257,12 @@ from fish_water_temp_chart import install as install_fish_water_temp_chart
 install_fish_water_temp_chart(pages, ROOT, add)
 from fishing_drag_calculator import install as install_fishing_drag_calculator
 install_fishing_drag_calculator(pages, ROOT, add)
+from fish_mercury_chart import install as install_fish_mercury_chart
+install_fish_mercury_chart(pages, ROOT, add)
+from fish_measurement_guide import install as install_fish_measurement_guide
+install_fish_measurement_guide(pages, ROOT, add)
+from fish_barotrauma_guide import install as install_fish_barotrauma_guide
+install_fish_barotrauma_guide(pages, ROOT, add)
 from index_policy import install as install_index_policy, write_sitemaps
 install_index_policy(pages, TRIPS, CONFIG['siteUrl'], DIST)
 from preview_cards import install as install_preview_cards

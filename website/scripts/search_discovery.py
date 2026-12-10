@@ -616,6 +616,31 @@ MAX_1209_C5 = {
 }
 ANSWER_PAGES += [path for paths in MAX_1209_C5.values() for path in paths]
 
+MAX_1209_C6 = {
+    'Tides, weather and dates': [
+        '/tools/fish-mercury-safe-eating-chart/',
+        '/tools/how-to-measure-a-fish/',
+        '/tools/fish-barotrauma-descending-guide/',
+    ],
+    'Fish and local names': [
+        '/species/cutthroat-trout/',
+        '/species/bonefish/',
+        '/species/white-bass/',
+        '/species/mutton-snapper/',
+    ],
+    'Waters and trip guides': [
+        '/north-america/united-states/illinois/illinois-river-starved-rock-area-walleye-and-reservoir-fishing/',
+        '/north-america/united-states/wyoming/snake-river-jackson-river-trout-and-grayling/',
+        '/north-america/united-states/massachusetts/deerfield-river-river-trout-and-grayling/',
+        '/north-america/united-states/kentucky/cumberland-river-below-wolf-creek-dam-river-trout-and-grayling/',
+        '/north-america/united-states/wisconsin/green-bay-walleye-and-reservoir-fishing/',
+        '/north-america/united-states/michigan/lake-michigan-manistee-great-lakes-open-water-fishing/',
+        '/north-america/united-states/north-carolina/pamlico-sound-inshore-estuary-fishing/',
+        '/north-america/united-states/pennsylvania/susquehanna-river-harrisburg-reach-river-smallmouth-and-bass/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1209_C6.values() for path in paths]
+
 
 
 def feeds(dist, pages, root, origin):
@@ -702,6 +727,9 @@ def feeds(dist, pages, root, origin):
         topics.setdefault(topic, [])
         topics[topic] += paths
     for topic, paths in MAX_1209_C5.items():
+        topics.setdefault(topic, [])
+        topics[topic] += paths
+    for topic, paths in MAX_1209_C6.items():
         topics.setdefault(topic, [])
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
@@ -875,6 +903,9 @@ def recovery_links(pages):
         ('/tools/fishing-line-diameter-chart/', 'Fishing line diameter and braid-to-mono chart', 'exact NIST mm-to-inch conversions, mono/fluoro/braid equivalents and official IGFA metric line classes'),
         ('/tools/fish-water-temperature-chart/', 'Fish water temperature chart', 'freshwater spawning triggers, Florida FWC feeding ranges and coldwater trout thermal limits'),
         ('/tools/fishing-drag-calculator/', 'Fishing reel drag calculator', '20%–33% strike drag tension in lbs, oz and kg plus spool-radius drag physics'),
+        ('/tools/fish-mercury-safe-eating-chart/', 'FDA fish mercury safe-eating chart', 'official FDA/EPA 62-species mercury tiers, raw serving weights by age (1–4 oz) and angler-caught fish guidance'),
+        ('/tools/how-to-measure-a-fish/', 'How to measure a fish & slot checker', 'Total Length (pinched tail), Fork Length, LJFL and CFL rules from FWC, TPWD and 50 CFR 635.2 plus exact NIST inch-cm conversion'),
+        ('/tools/fish-barotrauma-descending-guide/', 'Fish barotrauma depth & descending device guide', 'hydrostatic pressure expansion calculator plus 50 CFR 622.188, Florida FWC, Oregon ODFW and Alaska ADF&G rules'),
         ('/trip-types/buoy-10-salmon/', 'Buoy 10 salmon fishing', 'season plan by date, size limits and endorsements'),
         ('/trips/eglinton-river/', 'Eglinton River, New Zealand', 'Nov–May trout season, 2-fish limit and bank/wading rules'),
         ('/north-america/united-states/south-dakota/waubay-lake-ice-fishing/', 'Waubay Lake ice fishing', 'South Dakota species limits, 4-line rule and refuge checks'),

@@ -1,0 +1,79 @@
+{
+ "page": "/species/bonefish/",
+ "afterHeading": "How do you tell a bonefish from a ladyfish",
+ "title": "Bonefish or ladyfish? Field ID key",
+ "intro": "Choose the marks you see on the fish. Every trait comes from the Florida Fish and Wildlife Conservation Commission and Florida Museum Discover Fishes profiles.",
+ "names": {
+  "bonefish": "bonefish (Albula vulpes)",
+  "ladyfish": "ladyfish (Elops saurus)"
+ },
+ "note": "Bonefish in Florida state waters are catch-and-release only. Handle fish wet and minimize air exposure before release.",
+ "traits": [
+  {
+   "id": "snout",
+   "question": "Look at the snout and mouth position from the side.",
+   "options": [
+    {
+     "label": "Long, conical snout overhanging the lower jaw (mouth sits underneath the snout)",
+     "points": {
+      "bonefish": 4,
+      "ladyfish": 0
+     }
+    },
+    {
+     "label": "Terminal mouth at the very front of the head with a large gape reaching past the eye",
+     "points": {
+      "bonefish": 0,
+      "ladyfish": 4
+     }
+    }
+   ],
+   "sourceLabel": "Florida FWC: bonefish species profile",
+   "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/bonefish/"
+  },
+  {
+   "id": "markings",
+   "question": "Check the upper sides above the lateral line.",
+   "options": [
+    {
+     "label": "Bluish or greenish back with dark horizontal streaks and faint cross-bands extending down to the lateral line",
+     "points": {
+      "bonefish": 3,
+      "ladyfish": 0
+     }
+    },
+    {
+     "label": "Uniform bright silver sides with bluish-green back and no dark cross-bands",
+     "points": {
+      "bonefish": 0,
+      "ladyfish": 2
+     }
+    }
+   ],
+   "sourceLabel": "Florida FWC: bonefish species profile",
+   "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/bonefish/"
+  },
+  {
+   "id": "fin_tips",
+   "question": "Look at the dorsal and caudal (tail) fin margins.",
+   "options": [
+    {
+     "label": "Deeply forked tail and single dorsal fin whose outer tips are shaded with black",
+     "points": {
+      "bonefish": 3,
+      "ladyfish": 0
+     }
+    },
+    {
+     "label": "Deeply forked tail and dorsal fin without black-shaded margins",
+     "points": {
+      "bonefish": 0,
+      "ladyfish": 2
+     }
+    }
+   ],
+   "sourceLabel": "Florida Museum Discover Fishes: bonefish",
+   "sourceUrl": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/bonefish/"
+  }
+ ]
+}

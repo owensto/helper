@@ -1,0 +1,79 @@
+{
+ "page": "/species/mutton-snapper/",
+ "afterHeading": "How do you tell a mutton snapper from a lane snapper",
+ "title": "Mutton snapper or lane snapper? Field ID key",
+ "intro": "Choose the marks you see on the fish. Every trait comes from the Florida Fish and Wildlife Conservation Commission and Florida Museum Discover Fishes profiles.",
+ "names": {
+  "mutton": "mutton snapper (Lutjanus analis)",
+  "lane": "lane snapper (Lutjanus synagris)"
+ },
+ "note": "Mutton snapper carry a higher minimum length limit than lane snapper in Florida and federal waters. Confirm species before harvest.",
+ "traits": [
+  {
+   "id": "anal_fin",
+   "question": "Look at the rear tip of the anal fin underneath the tail base.",
+   "options": [
+    {
+     "label": "Pointed anal fin",
+     "points": {
+      "mutton": 4,
+      "lane": 0
+     }
+    },
+    {
+     "label": "Rounded anal fin",
+     "points": {
+      "mutton": 0,
+      "lane": 4
+     }
+    }
+   ],
+   "sourceLabel": "Florida FWC: mutton snapper species profile",
+   "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/snapper/mutton-snapper/"
+  },
+  {
+   "id": "cheek_stripe",
+   "question": "Check below the eye and across the gill cover.",
+   "options": [
+    {
+     "label": "Blue stripe below the eye following the contour of the gill cover",
+     "points": {
+      "mutton": 3,
+      "lane": 0
+     }
+    },
+    {
+     "label": "No distinct blue stripe running below the eye along the gill cover",
+     "points": {
+      "mutton": 0,
+      "lane": 2
+     }
+    }
+   ],
+   "sourceLabel": "Florida FWC: mutton snapper species profile",
+   "sourceUrl": "https://myfwc.com/wildlifehabitats/profiles/saltwater/snapper/mutton-snapper/"
+  },
+  {
+   "id": "vomerine",
+   "question": "Check the vomerine tooth patch on the roof of the mouth (for retained fish) and side spot.",
+   "options": [
+    {
+     "label": "Chevron (V-shaped) vomerine tooth patch; dark spot on side just above lateral line; red hue on lower fins",
+     "points": {
+      "mutton": 3,
+      "lane": 0
+     }
+    },
+    {
+     "label": "Smaller reef snapper with yellow horizontal stripes on sides and a dark spot above the lateral line",
+     "points": {
+      "mutton": 0,
+      "lane": 3
+     }
+    }
+   ],
+   "sourceLabel": "Florida Museum Discover Fishes: mutton snapper",
+   "sourceUrl": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/mutton-snapper/"
+  }
+ ]
+}
