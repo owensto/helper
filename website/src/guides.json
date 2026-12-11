@@ -3878,6 +3878,27 @@
       "status": "text-inspected",
       "checked": "2026-12-08",
       "scopeNote": "Dry season December–April; wet season June–October. Clothing choices are Castward planning advice."
+    },
+    "cr2-simms-fit": {
+      "title": "Simms: Size and fit guide",
+      "url": "https://www.simmsfishing.com/pages/waders-size-chart",
+      "checked": "2026-12-11",
+      "scopeNote": "Girth, inseam and bootie size measurements.",
+      "status": "text-inspected",
+      "publisher": "Simms",
+      "shortTitle": "Size and fit guide",
+      "group": "Manufacturer"
+    },
+    "cr2-orvis-fit": {
+      "title": "Orvis wader size charts",
+      "url": "https://www.orvis.com/wader-sizing-information.html",
+      "checked": "2026-12-11",
+      "status": "text-inspected",
+      "type": "reference",
+      "scopeNote": "Men’s stockingfoot chart excerpt; body girth, pant inseam and US bootie ranges. Boot chart uses its own size conversion.",
+      "publisher": "Orvis",
+      "shortTitle": "wader size charts",
+      "group": "Manufacturer"
     }
   },
   "trips": {
@@ -9864,8 +9885,8 @@
           "id": "feet",
           "title": "What is the difference between stockingfoot and bootfoot waders?",
           "sources": [
-            "simms-fit",
-            "gr-orvis-size"
+            "cr2-simms-fit",
+            "cr2-orvis-fit"
           ],
           "pros": [
             "Stockingfoot: choose a separate boot for your foot shape and river approach.",
@@ -9914,8 +9935,8 @@
           "id": "measure",
           "title": "Which measurements do waders need?",
           "sources": [
-            "simms-fit",
-            "gr-orvis-size"
+            "cr2-simms-fit",
+            "cr2-orvis-fit"
           ],
           "steps": [
             {
@@ -9944,11 +9965,11 @@
           "id": "size-chart",
           "title": "How do you read the maker’s size chart?",
           "sources": [
-            "simms-fit",
-            "gr-orvis-size"
+            "cr2-simms-fit",
+            "cr2-orvis-fit"
           ],
           "paragraphs": [
-            "These are selected men’s stockingfoot sizes, in inches and US shoe sizes. Use the linked full chart for women’s, short, long, and other fits."
+            "The checker compares only the six rows below. It does not cover every model, size or body shape. Simms uses crotch-to-floor inseam; Orvis uses pant inseam. Measure again when you change the maker."
           ],
           "table": {
             "heads": [
@@ -9995,7 +10016,7 @@
                 "US 10–12"
               ]
             ],
-            "caption": "Selected manufacturer rows. The labels describe body fit, not interchangeable garment dimensions."
+            "caption": "Selected men’s stockingfoot rows from Simms and Orvis; checked 2026-12-11. Lengths use inches; feet use US men’s shoe sizes. These are body measurements, not garment dimensions."
           },
           "callouts": [
             {
@@ -10003,7 +10024,8 @@
               "text": "Do not squeeze a foot into a small bootie to get the right chest size. Ask the maker about another cut or size.",
               "kind": "tip"
             }
-          ]
+          ],
+          "type": "wader-fit-checker"
         },
         {
           "id": "between-sizes",
@@ -10042,15 +10064,15 @@
             ]
           },
           "sources": [
-            "simms-fit",
-            "gr-orvis-size"
+            "cr2-simms-fit",
+            "cr2-orvis-fit"
           ]
         },
         {
           "id": "fit-check",
           "title": "How should waders fit when you move?",
           "sources": [
-            "simms-fit"
+            "cr2-simms-fit"
           ],
           "checklist": [
             "Wear your fishing socks and expected base layers.",
@@ -10064,7 +10086,7 @@
           "id": "winter-boot-check",
           "title": "How do you check wading boots with winter socks?",
           "sources": [
-            "simms-fit"
+            "cr2-simms-fit"
           ],
           "paragraphs": [
             "The wader’s stockingfoot and the separate boot have different size charts. Use the chart for the exact model, then test the combination. Do not turn one maker’s size-up advice into a rule for every boot."
@@ -10313,6 +10335,10 @@
       ],
       "faq": [
         {
+          "q": "Does the wader size checker choose a guaranteed fit?",
+          "a": "No. It compares your largest chest, waist or hip measurement, inseam and US men’s shoe size with six selected stockingfoot chart rows. A missing match does not mean the maker has no size for you. Check its full chart and try the exact model with your fishing layers."
+        },
+        {
           "q": "What is the difference between stockingfoot and bootfoot waders?",
           "a": "Stockingfoot waders end in a neoprene sock and need a separate wading boot. Bootfoot waders have the boot built on. Stockingfoot lets you choose the boot and the sole; bootfoot is one piece to pull on."
         },
@@ -10360,12 +10386,12 @@
       "plannerNote": "Record the wader size, boot size and permitted sole before you buy or reserve equipment.",
       "revision": "Rebuilt with original guide imagery, checked sources, concise tables and practical steps.",
       "rich": true,
-      "updated": "2026-12-05",
+      "updated": "2026-12-11",
       "hero": {
         "name": "waders",
         "alt": "An angler in olive chest waders with a belt and staff in a shallow river."
       },
-      "quickAnswer": "Stockingfoot waders end in a neoprene sock and need a separate wading boot; bootfoot waders have the boot built on. Stockingfoot lets you choose the sole, which matters because Alaska fresh waters, Maryland State waters and Yellowstone National Park prohibit felt soles. Buy by the maker’s chest, inseam and foot measurements, tried over your real layers.",
+      "quickAnswer": "Choose fishing waders by your largest chest, waist or hip measurement, then check inseam and foot size in the same maker’s chart. Stockingfoot waders need separate boots; bootfoot waders include them. Use the checker below to compare six selected men’s stockingfoot rows. A chart match still needs a fit check with your fishing layers.",
       "facts": [
         {
           "label": "Start with",
@@ -10381,10 +10407,8 @@
         }
       ],
       "quickSources": [
-        "simms-fit",
-        "c2-ak-felt",
-        "c2-md-felt",
-        "c2-ynp-felt"
+        "cr2-simms-fit",
+        "cr2-orvis-fit"
       ],
       "answerFirst": true,
       "published": "2026-11-10"

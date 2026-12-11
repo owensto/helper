@@ -226,6 +226,9 @@ def render_rich(guide, content, root, origin, path):
         body += '<section class="gr-section" id="' + E(section['id']) + '"><div class="gr-section-heading"><span class="gr-index" aria-hidden="true">' + f'{number:02}' + '</span><h2>' + E(section['title']) + '</h2></div>'
         paragraphs = section.get('paragraphs', [])
         body += ''.join('<p class="gr-lede">' + E(p) + (citations(section.get('sources', []), numbers) if i == len(paragraphs) - 1 else '') + '</p>' for i, p in enumerate(paragraphs))
+        if section.get('type') == 'wader-fit-checker':
+            from wader_fit import render as render_wader_fit
+            body += render_wader_fit(section['table']['rows'])
         if section.get('type') == 'ice-rental-worksheet':
             from ice_rental import render as render_ice_rental
             body += render_ice_rental()
