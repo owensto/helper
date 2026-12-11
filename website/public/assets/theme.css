@@ -291,7 +291,7 @@ hr {
   align-items: center;
   gap: clamp(8px, 1.3vw, 20px);
 }
-.header-inner .nav :is(a, button.cw-planner-action) {
+.header-inner .nav :where(a, button.cw-planner-action) {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
@@ -305,7 +305,7 @@ hr {
   border-bottom: 2px solid transparent;
   transition: color .15s ease, border-color .15s ease;
 }
-.header-inner .nav :is(a, button.cw-planner-action):hover {
+.header-inner .nav :where(a, button.cw-planner-action):hover {
   color: var(--forest);
   border-bottom-color: var(--amber);
 }
@@ -1541,7 +1541,7 @@ body[data-page=home] .short-tile b {
   .header-inner .nav.open {
     display: flex;
   }
-  .header-inner .nav :is(a, button.cw-planner-action) {
+  .header-inner .nav :where(a, button.cw-planner-action) {
     font-family: var(--font-display);
     font-size: 1.5rem;
     font-weight: 600;
