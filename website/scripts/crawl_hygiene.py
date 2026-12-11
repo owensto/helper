@@ -6,6 +6,37 @@ core copy, JSON-LD, and lastmod dates untouched (14-day stability cooldown safe)
 """
 import re
 
+
+def planner_controls(markup):
+    """Open the personal planner with native form controls, not crawlable links.
+
+    One empty form outside main avoids nested forms. Fragments retain the existing
+    destination/kit state without creating another query URL. No script is needed
+    to open the planner; its interactive checklist still uses the existing app.
+    """
+    count = 0
+
+    def replace(match):
+        nonlocal count
+        pre, href, post, inner = match.groups()
+        if _norm_path(href) != '/plan/':
+            return match.group(0)
+        attrs = re.sub(r'\s+rel="[^"]*"', '', pre + post)
+        class_attr = re.search(r'class="([^"]*)"', attrs)
+        if class_attr:
+            attrs = attrs[:class_attr.end(1)] + ' cw-planner-action' + attrs[class_attr.end(1):]
+        else:
+            attrs += ' class="cw-planner-action"'
+        href = href.replace('/plan/?', '/plan/#', 1)
+        count += 1
+        return ('<button' + attrs + ' type="submit" form="cw-planner"'
+                ' formaction="' + href + '">' + inner + '</button>')
+
+    result = ANCHOR_RE.sub(replace, markup)
+    if count:
+        result = result.replace('</body>', '<form id="cw-planner" action="/plan/" method="get" hidden></form></body>')
+    return result
+
 QUERY_ROUTES = ('glossary', 'tools/tides', 'tools/weather', 'atlas', 'trips', 'plan')
 QUERY_HREF_RE = re.compile(
     r'href="/(' + '|'.join(QUERY_ROUTES) + r')/\?([^"]+)"'

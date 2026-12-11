@@ -344,7 +344,7 @@ print('tide links (states, pages)', install_tide_links(pages))
 print('max extras', install_max_extras(pages, ROOT, lambda name: '<script src="/assets/'+name+'?v=20261206b" defer></script>'))
 from affiliate_expansion import install as install_affiliate_expansion
 print('affiliate expansion', install_affiliate_expansion(pages, 'mediaatlas08-20'))
-from crawl_hygiene import install as install_crawl_hygiene
+from crawl_hygiene import install as install_crawl_hygiene, planner_controls
 print('crawl hygiene', install_crawl_hygiene(pages))
 (ROOT/'test-results').mkdir(exist_ok=True)
 (ROOT/'test-results/affiliate-items.json').write_text(json.dumps({path: p['affiliateItems'] for path,p in pages.items() if p.get('affiliateItems')},ensure_ascii=False,indent=2))
@@ -353,7 +353,10 @@ for path,p in pages.items():
     p['body']=p['body'].replace('/assets/ice-packing.js"', '/assets/ice-packing.js?v='+ASSET_VERSIONS['ice-packing.js']+'"')
     p['body']=p['body'].replace('/assets/trip-types.js\"', '/assets/trip-types.js?v='+ASSET_VERSIONS['trip-types.js']+'\"')
     target=DIST/(path.strip('/')+'/index.html' if path!='/' else 'index.html')
-    target.parent.mkdir(parents=True,exist_ok=True);target.write_text(dedupe_schema(doc(path,p)))
+    markup = dedupe_schema(doc(path,p))
+    if not p.get('noindex') and not p.get('redirectTo'):
+        markup = planner_controls(markup)
+    target.parent.mkdir(parents=True,exist_ok=True);target.write_text(markup)
 shutil.copyfile(DIST/'404/index.html',DIST/'404.html')
 (DIST/'assets/favicon.svg').write_text(LOGO.replace('currentColor','#193a2c'))
 # Metadata becomes indexable only after a real canonical origin is supplied.
