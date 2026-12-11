@@ -641,13 +641,13 @@ body[data-page=home] > .site-footer { margin-top: 0; }
   padding-top: 16px;
   border-top: 1px solid rgba(255, 255, 255, .22);
 }
-.hero-quick-links a {
+.hero-quick-links :where(a, button.cw-planner-action) {
   min-height: 44px;
   font-size: 0.9rem;
   font-weight: 600;
   color: #eef4ee;
 }
-.hero-quick-links a:hover { color: var(--sand); }
+.hero-quick-links :where(a, button.cw-planner-action):hover { color: var(--sand); }
 
 .home-tools, .home-waters, .home-discover { padding: 52px 0; }
 .home-tool-card {

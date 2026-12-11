@@ -73,8 +73,8 @@ body{background:var(--paper)}h1,h2,h3,h4{font-weight:700;letter-spacing:-.015em}
 .home-hero h1{font-size:clamp(46px,6.4vw,86px);line-height:.96;max-width:14ch;margin:0}
 .home-hero p{font-size:clamp(16px,1.5vw,19px);line-height:1.55;max-width:48ch;margin:18px 0 26px;color:#edf2ea}
 .hero-quick-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:24px;padding-top:18px;border-top:1px solid rgba(255,255,255,.22)}
-.hero-quick-links a{font-size:13px;font-weight:500;color:#eef3ec;padding:8px 0;min-height:40px;display:inline-flex;align-items:center}
-.hero-quick-links a:hover{color:#f3d29c;text-decoration:underline;text-underline-offset:4px}
+.hero-quick-links :where(a, button.cw-planner-action){font-size:13px;font-weight:500;color:#eef3ec;padding:8px 0;min-height:40px;display:inline-flex;align-items:center}
+.hero-quick-links :where(a, button.cw-planner-action):hover{color:#f3d29c;text-decoration:underline;text-underline-offset:4px}
 
 .home-tools{padding:56px 0;border-bottom:1px solid var(--line)}
 .home-tools .section-head,.home-waters .section-head,.shorts-strip .section-head{margin-bottom:24px}

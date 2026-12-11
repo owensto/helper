@@ -89,6 +89,9 @@ MERGED_SPECIES = {
     **{g + '-group': g for g in ('lake-trout', 'brook-trout', 'mahi-mahi', 'swordfish', 'giant-trevally', 'zander', 'grayling', 'tarpon', 'blue-marlin', 'bonefish', 'permit', 'sea-trout')},
     'pompano-group': 'florida-pompano',
     'goonch-catfish': 'goonch',
+    'tiger-fish': 'tigerfish',
+    'whitespotted-char': 'white-spotted-char',
+    'dorado': 'golden-dorado',
 }
 
 
