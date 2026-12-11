@@ -3,14 +3,14 @@ import json
 from html import escape as E
 
 PATH = '/tools/'
-MODIFIED = '2026-12-10'
+MODIFIED = '2026-12-11'
 TITLE = 'Fishing Calculators, Charts & Field Tools | Castward'
 DESC = 'Browse 21 free fishing calculators, safety charts, tide tools, and licence finders built from NOAA, USCG, FDA, FAO, and state DNR data.'
 
 TOOLS = [
     # (path, category, name, summary, units, source_label, source_url)
     ('/tools/tides/', 'conditions', 'Live Tide Lookup',
-     'Check 3-day NOAA CO-OPS high and low tide times, tide range, and coastal station heights for any coastline.',
+     'Check 3-day NOAA station predictions where available, or a labelled modelled sea-level estimate elsewhere. Check the source shown in each result.',
      'Feet / metres (MLLW), local clock', 'NOAA CO-OPS', 'https://tidesandcurrents.noaa.gov/'),
     ('/tools/weather/', 'conditions', 'Fishing Weather Forecast',
      'Read 7-day hourly wind speed, gusts, rain, sunrise/sunset, and NWS regional Small Craft Advisory thresholds.',
@@ -88,7 +88,7 @@ FAQS = [
     ('Where do the numbers and rules in Castward tools come from?',
      'Every formula, threshold, and regulation links directly to its primary agency or technical standard, including NOAA CO-OPS, the National Weather Service, NASA lunar data, the U.S. Coast Guard (33 CFR Part 175 and Part 83), US FDA/EPA seafood advice, FAO Fisheries Technical Paper 309, NIST unit definitions, and state fish and wildlife agencies.'),
     ('Do Castward fishing calculators work offline on the water?',
-     'Yes for all 19 reference charts and calculators: knot selectors, rig charts, fish weight, spool capacity, line diameter, reel drag, sinker weights, fly line weights, barometric conversion, fillet yield, mercury chart, water temperature, fish measurement, barotrauma depth, safe ice thickness, and boat safety checklist run entirely in local browser JavaScript. Only live weather and live non-station tide lookups require a data connection.'),
+     'Load your chosen reference page and its scripts before leaving your connection. Local calculations can then work in that open tab. Live weather, place searches, and fresh tide requests need a connection. Offline reopening is not guaranteed; save or print the reference table you need before your trip.'),
     ('Does Castward rate days as good or bad for fishing?',
      'No. Castward publishes measured astronomical moon phases (NASA), NOAA CO-OPS tide predictions, and National Weather Service wind and pressure thresholds without invented bite ratings or solunar scores.'),
     ('Where can I check local tide tables and state fishing licences?',
@@ -171,26 +171,47 @@ def install(pages, root, add):
         'const btns=[...document.querySelectorAll("[data-tools-filter]")];'
         'const cards=[...document.querySelectorAll("[data-tool-cat]")];'
         'const out=document.getElementById("tools-hub-count");'
-        'btns.forEach(b=>b.addEventListener("click",()=>{'
-        'const cat=b.dataset.toolsFilter;let n=0;'
-        'btns.forEach(x=>{const on=x===b;x.classList.toggle("active",on);x.setAttribute("aria-pressed",String(on));});'
-        'cards.forEach(c=>{const show=cat==="all"||c.dataset.toolCat===cat;c.hidden=!show;if(show)n++;});'
+        'const search=document.getElementById("tools-hub-search");'
+        'const empty=document.getElementById("tools-hub-empty");'
+        'let cat="all";'
+        'function update(){let n=0;'
+        'const terms=search.value.toLowerCase().trim().split(/\\s+/).filter(Boolean);'
+        'cards.forEach(c=>{const show=(cat==="all"||c.dataset.toolCat===cat)&&terms.every(t=>c.textContent.toLowerCase().includes(t));c.hidden=!show;if(show)n++;});'
+        'empty.hidden=n!==0;'
         'if(out)out.textContent="Showing "+n+" of "+cards.length+" fishing tools";'
-        '}));})();</script>'
+        '}'
+        'btns.forEach(b=>b.addEventListener("click",()=>{'
+        'cat=b.dataset.toolsFilter;'
+        'btns.forEach(x=>{const on=x===b;x.classList.toggle("active",on);x.setAttribute("aria-pressed",String(on));});update();}));'
+        'search.addEventListener("input",update);'
+        'document.getElementById("tools-hub-reset").addEventListener("click",()=>{search.value="";btns[0].click();search.focus();});'
+        '})();</script>'
     )
 
     body = (
         '<div class="wrap breadcrumbs"><a href="/">Home</a> / Fishing Tools &amp; Calculators</div>'
         '<div class="wrap page-intro">'
-        '<span class="eyebrow">FIELD CALCULATORS &amp; REFERENCE CHARTS · UPDATED 2026-12-10</span>'
+        '<span class="eyebrow">FIELD CALCULATORS &amp; REFERENCE CHARTS · UPDATED 2026-12-11</span>'
         '<h1>Free Fishing Calculators, Charts &amp; Field Tools</h1>'
-        '<p>Castward provides 21 free, offline-ready fishing calculators, interactive reference charts, and coastal condition tools grounded in primary data from NOAA CO-OPS, the U.S. Coast Guard (33 CFR Part 175), FDA fish-consumption tables, FAO Technical Paper 309, NASA lunar ephemerides, and state fish and wildlife agencies—all free with no account required.</p>'
+        '<p>Find a fishing tool by task, unit, or source. These 21 free calculators and charts cover tackle, fish measurements, tides, weather, and safety references. Compare the inputs and sources below, then open the tool you need. NOAA station predictions cover supported U.S. locations; live weather and tide requests need an internet connection.</p>'
         '</div>'
         '<section class="section" style="padding-top:8px"><div class="wrap">'
-        '<div class="filter-row"><div class="chips" role="group" aria-label="Filter fishing tools by category">'
+        '<h2>Find the tool for your task</h2>'
+        '<div class="filter-row"><label for="tools-hub-search">Search tools, units, or sources</label>'
+        '<input id="tools-hub-search" type="search" placeholder="Try braid, NOAA, or mm" aria-controls="tools-hub-results" style="width:100%;max-width:36rem;min-height:44px;margin:8px 0;padding:10px">'
+        '<button id="tools-hub-reset" type="button" class="chip">Reset filters</button>'
+        '<div class="chips" role="group" aria-label="Filter fishing tools by category">'
         + filter_btns +
         '</div><p id="tools-hub-count" class="small" role="status" aria-live="polite">Showing 21 of 21 fishing tools</p></div>'
-        '<div class="grid-3 cw-tools-grid">' + ''.join(cards) + '</div>'
+        '<p id="tools-hub-empty" hidden>No matching tool. Try a shorter search or reset the filters.</p>'
+        '<div id="tools-hub-results" class="grid-3 cw-tools-grid">' + ''.join(cards) + '</div>'
+        '<h2>What the source data can tell you</h2>'
+        '<div class="field-table-scroll" role="region" tabindex="0" aria-label="Source coverage and limits">'
+        '<table><thead><tr><th scope="col">Source</th><th scope="col">Useful data</th><th scope="col">Limit</th></tr></thead><tbody>'
+        '<tr><th scope="row"><a href="https://tidesandcurrents.noaa.gov/">NOAA CO-OPS</a></th><td>U.S. station tide predictions and water levels</td><td>A station prediction does not describe every coastline. Check the station and datum.</td></tr>'
+        '<tr><th scope="row"><a href="https://www.nist.gov/pml/owm/metric-si/unit-conversion">NIST</a></th><td>Unit conversion factors and rounding guidance</td><td>A unit conversion does not improve the precision of your original measurement.</td></tr>'
+        '<tr><th scope="row"><a href="https://www.dnr.state.mn.us/safety/ice/thickness.html">Minnesota DNR</a></th><td>Ice thickness guidelines for new, clear ice</td><td>Thickness varies across a lake. The DNR does not measure lake ice thickness.</td></tr>'
+        '</tbody></table></div>'
         '</div></section>'
         '<section class="section soft"><div class="wrap">'
         '<h2>Related Planning Directories</h2>'
