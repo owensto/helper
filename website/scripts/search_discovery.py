@@ -693,6 +693,17 @@ MAX_1210_C2 = {
 }
 ANSWER_PAGES += [path for paths in MAX_1210_C2.values() for path in paths]
 
+MAX_1210_PM = {
+    'Waters and trip guides': [
+        '/north-america/canada/manitoba/clear-lake-riding-mountain-area-coldwater-lake-fishing/',
+        '/north-america/united-states/oregon/crane-prairie-reservoir-coldwater-lake-fishing/',
+        '/north-america/united-states/alaska/quartz-lake-ice-fishing/',
+        '/north-america/united-states/montana/beaverhead-river-river-trout-and-grayling/',
+        '/north-america/united-states/montana/bitterroot-river-river-trout-and-grayling/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1210_PM.values() for path in paths]
+
 
 
 def feeds(dist, pages, root, origin):
@@ -788,6 +799,9 @@ def feeds(dist, pages, root, origin):
         topics.setdefault(topic, [])
         topics[topic] += paths
     for topic, paths in MAX_1210_C2.items():
+        topics.setdefault(topic, [])
+        topics[topic] += paths
+    for topic, paths in MAX_1210_PM.items():
         topics.setdefault(topic, [])
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
