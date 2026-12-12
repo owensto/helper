@@ -530,24 +530,28 @@ FREEDAYS = HUB + 'free-fishing-days/'
 
 
 def free_page(recs):
+    import free_days_finder as fdf
     rows = sorted((r for r in recs if r.get('country') == 'United States' and (r.get('freeDays') or {}).get('has') == 'yes'), key=lambda r: r['name'])
-    missing = sorted(r['name'] for r in recs if r.get('country') == 'United States' and not r.get('freeDays') and r['id'] != 'us-federal')
+    rows = fdf.apply_updates(rows)
     with27 = [r['name'] for r in rows if r['freeDays'].get('dates2027')]
     open_v = [r['name'] for r in rows if r['freeDays'].get('nonResidents') == 'yes']
     res_only = [r['name'] for r in rows if r['freeDays'].get('nonResidents') == 'no']
-    newest = max(r['freeDays']['checked'] for r in rows)
-    answer = (f'{len(rows)} US states have free fishing days: days when you can fish in public waters without a fishing licence. '
-              f'{len(with27)} states have published their 2027 dates. For the other states, this table gives the state rule and the 2026 dates. '
-              f'{len(open_v)} states open the days to visitors and {len(res_only)} limit them to residents. '
-              f'Bag limits, size limits and seasons still apply on a free day.')
+    newest = max(
+        [r['freeDays']['checked'] for r in rows] + [x['checked'] for x in fdf.NO_STATEWIDE_FREE_DAY]
+    )
+    answer = (f'{len(rows)} US states hold free fishing days when you can fish public waters without a fishing license; '
+              f'Alaska and Hawaii list no statewide adult free day. {len(with27)} states have published 2027 dates, '
+              f'and the table lists each state’s rule and 2026 dates. {len(open_v)} states include visitors; '
+              f'{len(res_only)} limit access to residents. Size and bag limits still apply.')
+    controls, empty_state, finder_assets = fdf.render_finder(rows)
     body = STYLE + COMPARE_STYLE + (f'<div class="wrap lic-page lic2 lic-cmp"><nav class="breadcrumbs"><a href="/">Home</a> / <a href="{HUB}">Fishing licenses</a> / Free fishing days</nav>'
-            f'<header><span class="eyebrow">FISHING TRIPS · UNITED STATES</span><h1>Free fishing days 2027 by state</h1><p class="lic-answer">{E(answer)}</p></header>')
+            f'<header><span class="eyebrow">FISHING TRIPS · UNITED STATES</span><h1>Free fishing days 2027 by state</h1><p class="lic-answer">{E(answer)}</p>'
+            f'<p class="small">Updated {nice_date(newest)} · By <a href="/about/">Castward</a></p></header>')
     body += ('<ul class="lic-facts">'
-             f'<li><span>States with free fishing days</span><b>{len(rows)}</b><span>From each state agency</span></li>'
+             f'<li><span>States with free fishing days</span><b>{len(rows)}</b><span>Plus 2 states without statewide free days</span></li>'
              f'<li><span>2027 dates published</span><b>{len(with27)}</b><span>The others publish later</span></li>'
              f'<li><span>Open to visitors</span><b>{len(open_v)}</b><span>{len(res_only)} states: residents only</span></li></ul>')
-    body += ('<p class="free-tools"><label>Find a state <input type="search" placeholder="Texas" data-free-q></label>'
-             '<label><input type="checkbox" data-free-v> Open to visitors only</label><label><input type="checkbox" data-free-27> 2027 dates published</label></p>')
+    body += controls
     body += ('<div class="lic-scroll"><table data-free><thead><tr><th>State</th><th>2027 dates</th><th>2026 dates</th><th>State rule</th><th>Visitors</th></tr></thead><tbody>')
     who = {'yes': 'Yes', 'no': 'Residents only'}
     for r in rows:
@@ -557,9 +561,14 @@ def free_page(recs):
         rule = E(f['rule']) if f.get('rule') else '<span>Set each year by the agency</span>'
         if f.get('notes'):
             rule += f'<span>{E(f["notes"])}</span>'
-        body += (f'<tr data-n="{E(r["name"].lower())}" data-v="{1 if f.get("nonResidents") == "yes" else 0}" data-y="{1 if f.get("dates2027") else 0}"><th scope="row"><a class="link" href="{page_path(r)}">{E(r["name"])}</a></th><td>{d27}</td><td>{d26}</td><td>{rule}</td>'
+        vis_code = f.get('nonResidents') if f.get('nonResidents') in ('yes', 'no') else 'unknown'
+        pub_months = ','.join(fdf.extract_published_months(f.get('dates2027', ''), f.get('dates2026', '')))
+        body += (f'<tr data-n="{E(r["name"].lower())}" data-m="{E(pub_months)}" data-v="{vis_code}" data-y="{1 if f.get("dates2027") else 0}">'
+                 f'<th scope="row"><a class="link" href="{page_path(r)}">{E(r["name"])}</a></th><td>{d27}</td><td>{d26}</td><td>{rule}</td>'
                  f'<td>{who.get(f.get("nonResidents"), "Ask the agency")}<span>{link(f["source"], "Official source")}</span></td></tr>')
     body += '</tbody></table></div>'
+    body += empty_state
+    body += fdf.render_no_free_day_section()
     plan = ('<section class="lic-step"><h2>Plan a trip on a free fishing day</h2><div class="lic-card"><ul>'
             f'<li>{len(open_v)} states open their free days to visitors from other states: {E(", ".join(open_v))}.</li>')
     if res_only:
@@ -575,8 +584,6 @@ def free_page(recs):
     plan += ('<li>A free day removes the licence only. Some states keep species tags, report cards, trout permits or park entry fees. The rule column shows what each agency says.</li>'
              f'<li>For the other days of a trip, <a class="link" href="{COMPARE}">compare non-resident licence prices for 3 days, 7 days and a full year</a>.</li></ul></div></section>')
     body += plan
-    if missing:
-        body += f'<p class="small">Not confirmed from an official source: {E(", ".join(missing))}. These states are not in the table.</p>'
     faq = [
         ('What is a free fishing day?',
          'A free fishing day is a day when a state lets people fish in its public waters without a fishing licence. Bag limits, size limits, seasons and gear rules still apply.'),
@@ -586,21 +593,22 @@ def free_page(recs):
          f'In {len(open_v)} states the free days are open to visitors. ' + (f'{len(res_only)} states limit them to residents: {", ".join(res_only)}. ' if res_only else '') + 'For the other states, ask the agency before you travel.'),
         ('Do I need a trout stamp or tag on a free fishing day?',
          'It depends on the state. Some states also remove the stamp or permit for the day. Other states still require report cards, tags or special permits. Read the rule for the state in the table and confirm on the official source.'),
+        ('Do Alaska and Hawaii have free fishing days?',
+         'Neither Alaska nor Hawaii lists a statewide adult free fishing day. In Alaska, resident children under 18, non-resident children under 16, and eligible Alaska resident seniors (60+) or disabled veterans with an ADF&G Identification Card are exempt from paid licenses, though annual-limit species still require a free Harvest Record Card. In Hawaii, residents do not need a general marine fishing license, while non-residents age 15 and older need a Nonresident Recreational Marine Fishing License and freshwater game fishing requires a license except for seniors 65+ and children under 9.'),
     ]
+    extra_sources = fdf.extra_source_items()
+    all_source_items = [(r['freeDays']['source'], r['name'] + ': official free fishing day source') for r in rows] + extra_sources
     body += '<section class="lic-step lic-more"><h2>Questions</h2>' + ''.join(
         '<details><summary>' + E(q) + '</summary><p>' + E(a) + '</p></details>' for q, a in faq)
-    body += '<details class="lic-sources"><summary>Sources (' + str(len(rows)) + ')</summary><ol>' + ''.join(
-        f'<li>{link(r["freeDays"]["source"], r["name"] + ": official free fishing day source")}</li>' for r in rows) + '</ol></details></section>'
+    body += '<details class="lic-sources"><summary>Sources (' + str(len(all_source_items)) + ')</summary><ol>' + ''.join(
+        f'<li>{link(url, label)}</li>' for url, label in all_source_items) + '</ol></details></section>'
     body += (f'<p class="small">Dates and rules come from each state agency. The last check of a row was on {nice_date(newest)}. Agencies can change a date; confirm on the official source before you travel. '
              f'To cite this table: Castward, “Free fishing days 2027 by state”, castward.app{FREEDAYS}.</p></div>')
-    body += ('<style>.free-tools{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin:0 0 14px}.free-tools input[type=search]{font-size:16px;padding:10px 12px;border-radius:10px;border:1px solid rgba(20,46,38,.3);margin-left:6px}</style>'
-             '<script>(()=>{const t=document.querySelector("[data-free]");if(!t)return;const q=document.querySelector("[data-free-q]"),v=document.querySelector("[data-free-v]"),y=document.querySelector("[data-free-27]");'
-             'const f=()=>{const s=q.value.trim().toLowerCase();[...t.tBodies[0].rows].forEach(r=>{r.hidden=!(r.dataset.n.includes(s)&&(!v.checked||r.dataset.v==="1")&&(!y.checked||r.dataset.y==="1"));});};'
-             '[q,v,y].forEach(e=>e.addEventListener("input",f));})();</script>')
+    body += finder_assets
     schema = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
         {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}
     body += '<script type="application/ld+json">' + json.dumps(schema, ensure_ascii=False).replace('</', '<\\/') + '</script>'
-    return body, [r['freeDays']['source'] for r in rows], newest
+    return body, [u for u, _ in all_source_items], newest
 
 
 def install(pages, root, add, trips):
