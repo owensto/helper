@@ -344,6 +344,8 @@ print('tide links (states, pages)', install_tide_links(pages))
 print('max extras', install_max_extras(pages, ROOT, lambda name: '<script src="/assets/'+name+'?v=20261206b" defer></script>'))
 from affiliate_expansion import install as install_affiliate_expansion
 print('affiliate expansion', install_affiliate_expansion(pages, 'mediaatlas08-20'))
+from discovery_catalogs import install as install_discovery_catalogs
+print('discovery catalogs', install_discovery_catalogs(pages, ROOT))
 from crawl_hygiene import install as install_crawl_hygiene, planner_controls
 print('crawl hygiene', install_crawl_hygiene(pages))
 (ROOT/'test-results').mkdir(exist_ok=True)

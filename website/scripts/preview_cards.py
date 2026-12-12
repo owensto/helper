@@ -51,8 +51,15 @@ def install(pages):
     destination_pictures = {}
     for path, page in pages.items():
         pictures = re.findall(r'<picture\b.*?</picture>', page['body'], re.S)
-        if pictures:
-            destination_pictures[path] = next((p for p in pictures if '/media/trips/' in p or '/media/previews/' in p), pictures[0])
+        preferred = next((p for p in pictures if '/media/trips/' in p or '/media/previews/' in p), None)
+        if preferred:
+            destination_pictures[path] = preferred
+            continue
+        guide_img = re.search(r'<img\b[^>]*src="/media/guides/[^"]+"[^>]*>', page['body'])
+        if guide_img:
+            destination_pictures[path] = '<picture class="scene-picture">' + guide_img.group(0) + '</picture>'
+        elif pictures:
+            destination_pictures[path] = pictures[0]
     for page in pages.values():
         body = page['body']
         if not any(kind in body for kind in CARD_CLASSES):
