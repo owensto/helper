@@ -1,0 +1,14 @@
+.sight-planner{padding:1.25rem;border:1px solid #758779;border-radius:12px;background:#f3f6ef;color:#183a2c;margin:1.5rem 0}
+.sf-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.sf-grid label{display:block;font-weight:600;min-width:0}
+.sf-grid select{display:block;box-sizing:border-box;width:100%;min-height:44px;margin-top:.4rem;padding:.6rem;background:#fff;color:#183a2c;border:1px solid #758779;border-radius:4px;font:inherit}
+.sf-actions{margin-top:.9rem;display:flex;flex-wrap:wrap;gap:.6rem}
+.sight-planner .btn{margin:0;min-height:44px}
+.sight-planner :focus-visible{outline:3px solid #bd5c15;outline-offset:3px}
+#sf-result{margin-top:1rem;border-top:1px solid #758779;padding-top:.85rem}
+#sf-result h3{margin:0 0 .6rem;font-size:1.1rem}
+.sf-dl{display:grid;grid-template-columns:160px 1fr;gap:.45rem 1rem;margin:0 0 .75rem}
+.sf-dl dt{font-weight:700}
+.sf-dl dd{margin:0}
+@media(max-width:720px){.sf-grid{grid-template-columns:1fr}.sf-dl{grid-template-columns:1fr;gap:.2rem}.sf-dl dt{margin-top:.45rem}}
+@media print{.sight-planner button{display:none}}

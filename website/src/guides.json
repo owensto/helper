@@ -2015,7 +2015,7 @@
       "title": "Red drum",
       "shortTitle": "Red drum",
       "group": "Government/agency",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "status": "text-inspected",
       "scopeNote": "Tailing definition, 1-4 foot shallow vegetated habitat, wade and fly sight-casting. No local tide or light threshold."
     },
@@ -3899,6 +3899,66 @@
       "publisher": "Orvis",
       "shortTitle": "wader size charts",
       "group": "Manufacturer"
+    },
+    "d26-scdnr-red": {
+      "url": "https://www.dnr.sc.gov/marine/species/reddrum.html",
+      "publisher": "South Carolina DNR",
+      "title": "Red Drum (Sciaenops ocellatus)",
+      "shortTitle": "Red Drum species profile",
+      "group": "Government/agency",
+      "checked": "2026-12-12",
+      "status": "text-inspected",
+      "scopeNote": "Juvenile marsh-grass edge and oyster-reef foraging; forage species (grass shrimp, mud/fiddler crabs, menhaden)."
+    },
+    "d26-fwc-red": {
+      "url": "https://myfwc.com/wildlifehabitats/profiles/saltwater/drums/red-drum/",
+      "publisher": "Florida FWC",
+      "title": "Red Drum",
+      "shortTitle": "Red Drum profile",
+      "group": "Government/agency",
+      "checked": "2026-12-12",
+      "status": "text-inspected",
+      "scopeNote": "Copper-bronze body, ocellated tail spot, no chin barbels, seagrass and sand/mud/oyster habitats."
+    },
+    "d26-fwc-bonefish": {
+      "url": "https://myfwc.com/wildlifehabitats/profiles/saltwater/bonefish/",
+      "publisher": "Florida FWC",
+      "title": "Bonefish",
+      "shortTitle": "Bonefish profile",
+      "group": "Government/agency",
+      "checked": "2026-12-12",
+      "status": "text-inspected",
+      "scopeNote": "Shallow inshore flats often less than 1 foot deep over lush seagrass or white sand; keen eyesight and skittish behavior."
+    },
+    "d26-tpwd-lmb": {
+      "url": "https://tpwd.texas.gov/huntwild/wild/species/lmb/",
+      "publisher": "TPWD",
+      "title": "Largemouth Bass (Micropterus salmoides)",
+      "shortTitle": "Largemouth Bass profile",
+      "group": "Government/agency",
+      "checked": "2026-12-12",
+      "status": "text-inspected",
+      "scopeNote": "Prefers clear quiet water; spring spawning nests built in 2 to 8 feet when water reaches about 60 F."
+    },
+    "d26-fwc-lmb": {
+      "url": "https://myfwc.com/wildlifehabitats/profiles/freshwater/largemouth-bass/",
+      "publisher": "Florida FWC",
+      "title": "Largemouth Bass",
+      "shortTitle": "Largemouth Bass profile",
+      "group": "Government/agency",
+      "checked": "2026-12-12",
+      "status": "text-inspected",
+      "scopeNote": "Spring spawning behavior where males fan out a bed and guard eggs and fry."
+    },
+    "d26-noaa-tides": {
+      "url": "https://tidesandcurrents.noaa.gov/",
+      "publisher": "NOAA CO-OPS",
+      "title": "Tides and Currents",
+      "shortTitle": "NOAA Tides and Currents",
+      "group": "Government/agency",
+      "checked": "2026-12-12",
+      "status": "text-inspected",
+      "scopeNote": "Official station-by-station water-level and tide predictions for US coasts."
     }
   },
   "trips": {
@@ -15626,26 +15686,28 @@
       "category": "FISHING METHOD / REDFISH",
       "destination": "texas-inshore-redfish",
       "hero": {
-        "route": "/trip-types/sight-fishing/"
+        "name": "sight-fishing-tailing-redfish",
+        "alt": "Copper-bronze redfish tailing head-down over shallow seagrass with its dark tail spot above calm sunrise water while a wading angler watches from a distance"
       },
-      "updated": "2026-12-06",
+      "updated": "2026-12-12",
       "published": "2026-11-10",
-      "quickAnswer": "Sight fishing means finding the fish before you cast. A tailing redfish feeds in shallow water with its head down in the grass and its tail exposed to the air, as Texas Parks and Wildlife describes. Red drum prefer water 1 to 4 feet deep along bay edges. The useful tide depends on the flat, so plan by place.",
+      "quickAnswer": "Sight fishing means spotting a fish before you cast. A tailing redfish feeds head-down in shallow grass with its tail above the surface, as Texas Parks and Wildlife describes, usually in 1 to 4 feet of water along bay edges. Beginners start with polarized lenses, a quiet approach, and short accurate casts.",
       "quickSources": [
-        "d17-tpwd-red"
+        "d17-tpwd-red",
+        "d26-fwc-red"
       ],
       "facts": [
         {
-          "label": "Look for",
-          "value": "A feeding posture"
+          "label": "Tailing cue",
+          "value": "Head down in grass, tail above water"
         },
         {
-          "label": "Choose first",
-          "value": "The named flat"
+          "label": "Shallow depth",
+          "value": "1–4 ft redfish (TPWD); <1 ft bonefish (FWC)"
         },
         {
           "label": "Check locally",
-          "value": "Tide and access"
+          "value": "Nearest NOAA tide station & access"
         }
       ],
       "relatedGuides": [
@@ -15662,7 +15724,8 @@
             "Pause before the cast. Locate the fish’s head and leave space for the fly or lure to reach it. Ask your guide to explain the approach before you start moving across the flat."
           ],
           "sources": [
-            "d17-tpwd-red"
+            "d17-tpwd-red",
+            "d26-fwc-red"
           ]
         },
         {
@@ -15696,6 +15759,69 @@
           ],
           "sources": [
             "d17-tpwd-red"
+          ]
+        },
+        {
+          "id": "planner",
+          "nav": "Conditions planner",
+          "title": "Sight-fishing conditions and species planner",
+          "type": "sight-fishing-planner",
+          "paragraphs": [
+            "Choose a fishery, access method, and light condition below to review state-agency habitat depths, visual cues, and approach checks before you step onto a flat or shoreline."
+          ],
+          "table": {
+            "caption": "State-agency sight-fishing habitats, visual cues, and forage (checked 12 December 2026)",
+            "heads": [
+              "Fishery",
+              "Documented shallow habitat",
+              "Visual cue & behavior",
+              "Primary agency source"
+            ],
+            "rows": [
+              [
+                "Red drum (Texas)",
+                "1 to 4 feet along bay edges with submerged vegetation",
+                "Head-down tailing in grass or exposed backs; moves with tides and temperature",
+                {
+                  "text": "TPWD Red Drum",
+                  "url": "https://tpwd.texas.gov/huntwild/wild/species/reddrum/"
+                }
+              ],
+              [
+                "Red drum (South Carolina)",
+                "Shallow tidal creeks, salt-marsh grass edges, and oyster reefs",
+                "Bottom foraging along marsh grass edges for shrimp, mud crabs, and fiddler crabs",
+                {
+                  "text": "SCDNR Red Drum",
+                  "url": "https://www.dnr.sc.gov/marine/species/reddrum.html"
+                }
+              ],
+              [
+                "Bonefish (Florida)",
+                "Often less than 1 foot over lush seagrass or white sand flats",
+                "Small skittish schools with keen eyesight prowling grass and sand flats",
+                {
+                  "text": "Florida FWC Bonefish",
+                  "url": "https://myfwc.com/wildlifehabitats/profiles/saltwater/bonefish/"
+                }
+              ],
+              [
+                "Largemouth bass (freshwater)",
+                "Clear quiet water; spring nests in 2 to 8 feet near 60°F (Texas)",
+                "Cruising shallow silhouettes or males fanning and guarding visible beds",
+                {
+                  "text": "TPWD Largemouth Bass",
+                  "url": "https://tpwd.texas.gov/huntwild/wild/species/lmb/"
+                }
+              ]
+            ]
+          },
+          "sources": [
+            "d17-tpwd-red",
+            "d26-scdnr-red",
+            "d26-fwc-bonefish",
+            "d26-tpwd-lmb",
+            "d26-fwc-lmb"
           ]
         },
         {
@@ -15736,7 +15862,9 @@
             "Choose the place before you choose the tide. A flat that floods on one coast can be dry or too deep at the same stage on another, so a tide rule from one marsh is not a prescription for the next. NOAA publishes predictions by station; use the station nearest your flat.",
             "Ask your guide which station, flat and access window apply. Write down the time to leave as well as the time to arrive. A tide prediction does not show every small channel on your walking route."
           ],
-          "sources": [],
+          "sources": [
+            "d26-noaa-tides"
+          ],
           "checklist": [
             "Name the flat and the tide station.",
             "Agree on the approach and return route.",
@@ -15847,6 +15975,10 @@
         {
           "q": "How shallow is the water where redfish feed?",
           "a": "Texas Parks and Wildlife says red drum prefer shallow water 1 to 4 feet deep along bay edges with submerged vegetation, and are often in water so shallow that their backs are exposed. It gives no set depth for tailing."
+        },
+        {
+          "q": "What fish can beginners sight fish in freshwater or saltwater?",
+          "a": "In saltwater, anglers commonly sight fish shallow red drum (1 to 4 feet over grass flats, TPWD) and bonefish (often under 1 foot over seagrass or sand, FWC). In clear freshwater, anglers spot cruising or spring-nesting largemouth bass in 2 to 8 feet of water (TPWD). Always check local seasonal rules first."
         }
       ]
     },

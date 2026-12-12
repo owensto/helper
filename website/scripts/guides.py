@@ -229,6 +229,9 @@ def render_rich(guide, content, root, origin, path):
         if section.get('type') == 'wader-fit-checker':
             from wader_fit import render as render_wader_fit
             body += render_wader_fit(section['table']['rows'])
+        if section.get('type') == 'sight-fishing-planner':
+            from sight_fishing_planner import render as render_sight_planner
+            body += render_sight_planner()
         if section.get('type') == 'ice-rental-worksheet':
             from ice_rental import render as render_ice_rental
             body += render_ice_rental()
