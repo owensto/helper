@@ -324,6 +324,8 @@ def jurisdiction_page(r, trips, near=()):
                        ('Licence-free days', 'freeFishingDays'), ('What to confirm before the trip', 'checkOfficial')):
         if r.get(key):
             more += f'<details><summary>{title}</summary><p>{E(r[key])}</p></details>'
+    if r.get('country') == 'United States' and (r.get('freeDays') or {}).get('has') == 'yes':
+        more += f'<p class="lic-note">Compare {E(name)} with every other state in <a class="link" href="{FREEDAYS}">free fishing days by state</a>: 2027 dates, rules and visitor access.</p>'
     faq = [(f'Do I need a fishing licence in {name}?', r['summary'])]
     vis = [o for o in r.get('options', []) if o.get('who') in ('non-resident', 'any') and money(o)]
     if vis:
@@ -594,7 +596,7 @@ def free_page(recs):
         ('Do I need a trout stamp or tag on a free fishing day?',
          'It depends on the state. Some states also remove the stamp or permit for the day. Other states still require report cards, tags or special permits. Read the rule for the state in the table and confirm on the official source.'),
         ('Do Alaska and Hawaii have free fishing days?',
-         'Neither Alaska nor Hawaii lists a statewide adult free fishing day. In Alaska, resident children under 18, non-resident children under 16, and eligible Alaska resident seniors (60+) or disabled veterans with an ADF&G Identification Card are exempt from paid licenses, though annual-limit species still require a free Harvest Record Card. In Hawaii, residents do not need a general marine fishing license, while non-residents age 15 and older need a Nonresident Recreational Marine Fishing License and freshwater game fishing requires a license except for seniors 65+ and children under 9.'),
+         'Neither Alaska nor Hawaii lists a statewide adult free fishing day. In Alaska, resident children under 18, non-resident children under 16, and eligible Alaska resident seniors (60+) or disabled veterans with an ADF&G Identification Card are exempt from paid licenses, though annual-limit species still require a free Harvest Record Card. In Hawaii, residents do not need a general marine fishing license, while non-residents age 15 and older need a Nonresident Recreational Marine Fishing License and freshwater game fishing requires a license (free for seniors 65+); children under 9 may fish without one when a licensed angler is with them.'),
     ]
     extra_sources = fdf.extra_source_items()
     all_source_items = [(r['freeDays']['source'], r['name'] + ': official free fishing day source') for r in rows] + extra_sources

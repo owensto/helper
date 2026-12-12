@@ -65,11 +65,12 @@ NO_STATEWIDE_FREE_DAY = [
             'Hawaii does not list a statewide free fishing day. '
             'Hawaii residents do not need a general marine fishing license for ocean fishing, '
             'while non-residents age 15 or older need a Nonresident Recreational Marine Fishing License. '
-            'Freshwater game fishing requires a license, with free exemptions for seniors age 65 or older and children under 9.'
+            'Freshwater game fishing requires a license. Seniors age 65 or older get it free, and children under 9 may fish without one when a licensed angler is with them.'
         ),
         'sources': [
             ('https://dlnr.hawaii.gov/dar/fishing/freshwater-game-fishing-license/', 'Hawaii DLNR DAR: freshwater game fishing license'),
             ('https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/', 'Hawaii DLNR DAR: marine fishing regulations'),
+            ('https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/special-provisions-licenses-and-permits/', 'Hawaii DLNR DAR: license special provisions'),
         ],
         'checked': '2026-12-11',
     },
