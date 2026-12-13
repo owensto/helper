@@ -26,7 +26,7 @@
   // Quests: one short goal at a time, with a coin reward. Own key; the older keys keep their formats.
   // Depth, supplies, workshop, stars, daily set and session best. Own key.
   const META_KEY = 'castward-more-v1';
-  let meta = C.moreRestore(read(META_KEY)), tune = C.tune(meta), session = null, sessionResult = '';
+  let meta = C.moreRestore(read(META_KEY)), tune = C.tune(meta), session = null, sessionResult = '', lastDerby = null, rival = null;
   const saveMeta = () => { write(META_KEY, meta); tune = C.tune(meta); };
   const depthOpen = () => log.total >= C.unlocks.depth;
   const QUEST_KEY = 'castward-quests-v1', questCtx = () => ({ total: log.total, depth: depthOpen(), complete: Object.keys(log.collected).length >= G.species.length });
@@ -372,7 +372,13 @@
     quest.best = Math.max(quest.best, streak);
     const questDone = C.questEvent(quest, ev, questCtx()); if (questDone) { career.coins += questDone.coins; career.xp += 40; } write(QUEST_KEY, quest);
     const dz = C.dailyEvent(career, meta, date, ev, (log.daily[date] || 0) >= 3, questCtx()), stars = C.starsClaim(career, meta, sp.water, log.collected, book);
-    if (session) { session.w += sz.weight; session.n++; }
+    if (session) { session.w += sz.weight; session.n++; if (sz.weight > (session.bestW || 0)) { session.bestW = sz.weight; session.bestName = sp.name; } }
+    let beatRival = false, rivalDiff = 0;
+    if (rival && rival.kind === 'catch' && !rival.beaten && sz.weight > rival.weightKg) {
+      rival.beaten = true; beatRival = true; rivalDiff = sz.weight - rival.weightKg;
+      floaters.push({ text: 'CROWN CLAIMED!', u: hooked.u, d: .24, age: 0, col: '#ffd678' });
+      renderRival();
+    }
     const xp = Math.max(10, Math.round((career.xp - xp0) * C.xpScale(before))); career.xp = xp0 + xp;
     const lv = C.level(career), opened = lv > before ? places.filter(p => p.level > before && p.level <= lv) : [];
     const news = []; if (log.total === C.unlocks.depth) news.push('<b>New</b> Choose the hook depth before each cast');
@@ -380,7 +386,7 @@
     const rankNow = C.rank(C.rankPoints(log.collected, book)).name, newRank = rankNow !== rankWas ? rankNow : '';
     if (bestSpecies && !isNew) floaters.push({ text: 'New record!', u: hooked.u, d: .3, age: 0, col: '#ffd678' });
     castDone();
-    lastCatch = { xp, sp, sz, entry, isNew, bestSpecies, bestWeight, reward, extra, questDone, opened, dz, stars, news, newRank, gold, smooth, clean, quick, light: LIGHTS[light].name, levelUp: lv > before, dailyDone: challenge && log.daily[date] === 3 };
+    lastCatch = { xp, sp, sz, entry, isNew, bestSpecies, bestWeight, reward, extra, questDone, opened, dz, stars, news, newRank, gold, smooth, clean, quick, beatRival, rivalDiff, streakNow: streak, light: LIGHTS[light].name, levelUp: lv > before, dailyDone: challenge && log.daily[date] === 3 };
     { const q = proj(hooked.u, .16); burst(q.x, q.y - H * .1, sp.rarity === 'legendary' || gold ? '#f3cf6e' : sp.rarity === 'rare' ? '#9fd6e0' : '#eaf2e6', sp.rarity === 'common' && !gold ? 14 : 36); }
     lift = { sp, u: hooked.u, dir: hooked.dir || 1, big: hooked.big, t: 0, card: false };
     loadFish(sp.id); splashAt(hooked.u, .12, still() ? 4 : 14, 1.5);
@@ -649,6 +655,14 @@
   function showCard() {
     const k = lastCatch, sp = k.sp, card = $('cc-card');
     $('cc-card-rarity').textContent = (k.isNew ? 'New species · ' : k.bestSpecies ? 'New record · ' : '') + (k.gold ? 'Trophy fish · ' : '') + sp.rarity.charAt(0).toUpperCase() + sp.rarity.slice(1); $('cc-card-rarity').dataset.rarity = sp.rarity;
+    const crownEl = $('cc-card-crown');
+    if (crownEl) {
+      if (k.beatRival) { crownEl.textContent = '👑 CROWN CLAIMED! You beat the rival catch by +' + lb(k.rivalDiff) + '!'; crownEl.hidden = false; }
+      else if (rival && rival.kind === 'catch' && !rival.beaten) { crownEl.textContent = '⚔️ Rival target: ' + lb(rival.weightKg) + ' — need +' + lb(Math.max(.05, rival.weightKg - k.sz.weight)) + ' more to take the crown'; crownEl.hidden = false; }
+      else crownEl.hidden = true;
+    }
+    const chBtn = $('cc-challenge');
+    if (chBtn) { chBtn.textContent = k.beatRival ? '👑 Send Revenge Challenge' : '⚔️ Challenge a buddy'; chBtn.classList.toggle('revenge', !!k.beatRival); }
     $('cc-card-img').parentNode.dataset.glow = k.gold || sp.rarity === 'legendary' ? 'gold' : sp.rarity === 'rare' ? 'rare' : '';
     $('cc-card-name').textContent = sp.name;
     $('cc-card-size').innerHTML = '<b>' + imperial(k.sz) + '</b> <span>' + k.sz.length + ' cm · ' + k.sz.weight.toFixed(2) + ' kg</span>';
@@ -676,37 +690,138 @@
     img.alt = sp.name; img.src = FISH_ART + sp.id + '-' + size + '.webp';
   }
   function hideCard() { $('cc-card').hidden = true; }
-  // A picture of the catch to share: the scene, the fish, the size. It says that this is a game catch.
+  // A viral trophy card of the catch: the scene, the fish, streak, crown badge, and a beat-this-catch challenge CTA.
   function shareCanvas() {
     const k = lastCatch; if (!k) return null;
     const c = document.createElement('canvas'), w = c.width = 1080, h = c.height = 1350, g = c.getContext('2d'), body = getComputedStyle(document.body).fontFamily, disp = '"Barlow Condensed",sans-serif';
     const sc = Math.max(w / bg.width, h / bg.height); g.fillStyle = '#1b332d'; g.fillRect(0, 0, w, h); g.drawImage(bg, (w - bg.width * sc) / 2, (h - bg.height * sc) / 2, bg.width * sc, bg.height * sc);
-    const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, 'rgba(8,22,18,.62)'); gr.addColorStop(.3, 'rgba(8,22,18,.2)'); gr.addColorStop(.62, 'rgba(8,22,18,.72)'); gr.addColorStop(1, 'rgba(8,22,18,.94)'); g.fillStyle = gr; g.fillRect(0, 0, w, h);
+    const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, 'rgba(8,22,18,.68)'); gr.addColorStop(.3, 'rgba(8,22,18,.22)'); gr.addColorStop(.62, 'rgba(8,22,18,.76)'); gr.addColorStop(1, 'rgba(8,22,18,.96)'); g.fillStyle = gr; g.fillRect(0, 0, w, h);
     const fit = (text, font, size, max) => { do { g.font = font.replace('%', size); size -= 4; } while (g.measureText(text).width > max && size > 24); };
-    g.textAlign = 'center'; g.fillStyle = '#f7f2e2'; g.font = '700 46px ' + disp; g.fillText('CAST & CATCH', w / 2, 104);
-    g.fillStyle = '#fff'; g.beginPath(); if (g.roundRect) g.roundRect(80, 160, 920, 600, 40); else g.rect(80, 160, 920, 600); g.fill();
+    g.textAlign = 'center'; g.fillStyle = '#f7f2e2'; g.font = '700 44px ' + disp; g.fillText('CAST & CATCH · CASTWARD.APP/PLAY', w / 2, 92);
+    if (k.beatRival || k.gold || k.sp.rarity === 'legendary' || (k.streakNow && k.streakNow >= 2)) {
+      const pill = k.beatRival ? '👑 CROWN CLAIMED · BEAT THE RIVAL' : (k.gold ? '🏆 TROPHY CATCH' : k.sp.rarity === 'legendary' ? '⭐ LEGENDARY CATCH' : '') + (k.streakNow >= 2 ? (k.gold || k.sp.rarity === 'legendary' ? '  ·  ' : '') + '🔥 ' + k.streakNow + '-FISH STREAK' : '');
+      g.fillStyle = '#f3cf7a'; g.beginPath(); if (g.roundRect) g.roundRect(190, 108, 700, 44, 22); else g.rect(190, 108, 700, 44); g.fill();
+      g.fillStyle = '#1b1406'; g.font = '800 24px ' + body; g.fillText(pill, w / 2, 138);
+    }
+    g.fillStyle = '#fff'; g.beginPath(); if (g.roundRect) g.roundRect(80, 174, 920, 586, 40); else g.rect(80, 174, 920, 586); g.fill();
+    if (k.gold || k.sp.rarity === 'legendary' || k.beatRival) { g.strokeStyle = '#f3cf7a'; g.lineWidth = 8; g.stroke(); }
     const pic = $('cc-card-img');
-    if (!pic.hidden && pic.complete && pic.naturalWidth) { const r = Math.min(840 / pic.naturalWidth, 540 / pic.naturalHeight), pw = pic.naturalWidth * r, ph = pic.naturalHeight * r; g.drawImage(pic, 540 - pw / 2, 460 - ph / 2, pw, ph); }
-    else { g.save(); g.translate(540, 460); drawFish(g, k.sp, 700); g.restore(); }
+    if (!pic.hidden && pic.complete && pic.naturalWidth) { const r = Math.min(840 / pic.naturalWidth, 520 / pic.naturalHeight), pw = pic.naturalWidth * r, ph = pic.naturalHeight * r; g.drawImage(pic, 540 - pw / 2, 467 - ph / 2, pw, ph); }
+    else { g.save(); g.translate(540, 467); drawFish(g, k.sp, 700); g.restore(); }
     const tags = [k.isNew ? 'New species' : '', k.sp.rarity.charAt(0).toUpperCase() + k.sp.rarity.slice(1), k.reward.trophy ? 'Trophy size' : '', k.light ? 'Caught at ' + k.light.toLowerCase() : ''].filter(Boolean).join('  ·  ');
-    g.fillStyle = '#f3cf7a'; g.font = '700 34px ' + body; g.fillText(tags.toUpperCase(), w / 2, 850);
-    g.fillStyle = '#fff'; fit(k.sp.name.toUpperCase(), '700 %px ' + disp, 150, 980); g.fillText(k.sp.name.toUpperCase(), w / 2, 990);
-    g.fillStyle = '#f7f2e2'; g.font = '700 62px ' + body; g.fillText(imperial(k.sz), w / 2, 1082);
-    g.globalAlpha = .8; g.font = '500 34px ' + body; g.fillText(k.sz.length + ' cm · ' + k.sz.weight.toFixed(2) + ' kg · ' + k.entry.water, w / 2, 1138); g.globalAlpha = 1;
-    g.fillStyle = 'rgba(255,255,255,.22)'; g.fillRect(140, 1186, 800, 2);
-    g.fillStyle = '#f7f2e2'; g.font = '600 36px ' + body; g.fillText('A game catch. Play free: castward.app/play', w / 2, 1252);
+    g.fillStyle = '#f3cf7a'; g.font = '700 34px ' + body; g.fillText(tags.toUpperCase(), w / 2, 842);
+    g.fillStyle = '#fff'; fit(k.sp.name.toUpperCase(), '700 %px ' + disp, 150, 980); g.fillText(k.sp.name.toUpperCase(), w / 2, 982);
+    g.fillStyle = '#f7f2e2'; g.font = '700 62px ' + body; g.fillText(imperial(k.sz), w / 2, 1074);
+    g.globalAlpha = .84; g.font = '500 34px ' + body; g.fillText(k.sz.length + ' cm · ' + k.sz.weight.toFixed(2) + ' kg · ' + k.entry.water + ' · ' + Object.keys(log.collected).length + '/' + G.species.length + ' Fish Log', w / 2, 1132); g.globalAlpha = 1;
+    g.fillStyle = 'rgba(243,207,122,.35)'; g.fillRect(140, 1178, 800, 2);
+    g.fillStyle = '#f3cf7a'; g.font = '800 36px ' + body; g.fillText('⚔️ CAN YOU BEAT THIS CATCH? · CASTWARD.APP/PLAY', w / 2, 1244);
+    g.globalAlpha = .72; g.fillStyle = '#f7f2e2'; g.font = '500 24px ' + body; g.fillText('A Cast & Catch game catch · Free in your browser', w / 2, 1292); g.globalAlpha = 1;
     return c;
+  }
+  function catchMeter(sp, sz, gold) {
+    const pct = clamp((sz.length - sp.min) / Math.max(1, sp.max - sp.min), 0, 1), filled = Math.max(1, Math.min(5, Math.ceil(pct * 5)));
+    const sq = sp.rarity === 'legendary' || gold ? '🟨' : sp.rarity === 'rare' ? '🟦' : '🟩';
+    return sq.repeat(filled) + '⬜'.repeat(5 - filled) + (gold ? '🏆' : sp.rarity === 'legendary' ? '⭐' : '🎣');
+  }
+  function challengeLink(k = lastCatch) {
+    if (!k) return location.origin + '/play/';
+    return location.origin + '/play/?challenge=' + encodeURIComponent(k.sp.id + ':' + k.sz.weight.toFixed(2) + ':' + water + ':' + (k.streakNow || streak || 1));
+  }
+  function challengeText(k = lastCatch) {
+    if (!k) return '';
+    const head = k.beatRival ? '👑 I just stole the crown in Cast & Catch!' : '🎣 Cast & Catch · Can you beat my catch?';
+    const tier = (k.gold ? 'Trophy ' : '') + (k.sp.rarity === 'legendary' ? 'Legendary ' : k.sp.rarity === 'rare' ? 'Rare ' : '');
+    const st = (k.streakNow || streak) >= 2 ? ' · 🔥 ' + (k.streakNow || streak) + '-fish streak' : '';
+    return [
+      head,
+      '🐟 ' + lb(k.sz.weight) + ' ' + k.sp.name + ' (' + tier.trim() + (tier ? ' · ' : '') + k.entry.water + ')',
+      catchMeter(k.sp, k.sz, k.gold) + st + ' · ' + Object.keys(log.collected).length + '/' + G.species.length + ' Fish Log',
+      '⚔️ Beat my catch free: ' + challengeLink(k),
+    ].join('\n');
+  }
+  async function challengeBuddy() {
+    const k = lastCatch, btn = $('cc-challenge'); if (!k || !btn) return;
+    const orig = btn.textContent, text = challengeText(k), url = challengeLink(k);
+    const say = msg => { btn.textContent = msg; setTimeout(() => { btn.textContent = orig; }, 2600); };
+    try {
+      if (navigator.share) { await navigator.share({ title: 'Beat my Cast & Catch trophy!', text, url }); say('Challenge sent!'); return; }
+    } catch (e) { if (e && e.name === 'AbortError') return; }
+    try { await navigator.clipboard.writeText(text); say('Challenge link copied!'); toast('Challenge copied — paste it to a friend!'); }
+    catch { say('Link ready'); }
   }
   function shareCatch() {
     const k = lastCatch, c = shareCanvas(), btn = $('cc-share'); if (!c) return;
-    const say = text => { btn.textContent = text; setTimeout(() => { btn.textContent = 'Share this catch'; }, 2600); };
+    const say = text => { btn.textContent = text; setTimeout(() => { btn.textContent = 'Save trophy card (PNG)'; }, 2600); };
     c.toBlob(async blob => {
       if (!blob) return say('The picture could not be made.');
-      const name = 'cast-and-catch-' + k.sp.id + '.png', url = location.origin + '/play/', text = 'I landed a ' + imperial(k.sz).replace(' · ', ', ') + ' ' + k.sp.name.toLowerCase() + ' in Cast & Catch, a free fishing game.';
+      const name = 'cast-and-catch-' + k.sp.id + '.png', url = challengeLink(k), text = challengeText(k);
       try { const file = new File([blob], name, { type: 'image/png' }); if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], title: 'Cast & Catch', text, url }); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
       const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
-      try { await navigator.clipboard.writeText(text + ' ' + url); say('Picture saved. Link copied.'); } catch { say('Picture saved.'); }
+      try { await navigator.clipboard.writeText(text); say('Card saved + challenge copied!'); } catch { say('Card saved.'); }
     }, 'image/png');
+  }
+  function derbyRank(w, n) {
+    if (w >= 45 || n >= 7) return { icon: '👑', name: 'Master Angler' };
+    if (w >= 20 || n >= 5) return { icon: '⚓', name: 'Captain' };
+    if (w >= 6 || n >= 3) return { icon: '🎣', name: 'Guide' };
+    return { icon: '🪝', name: 'Deckhand' };
+  }
+  function derbyShareText(d = lastDerby) {
+    if (!d) return '';
+    const rk = derbyRank(d.w, d.n), url = location.origin + '/play/?derby=' + encodeURIComponent(d.w.toFixed(2) + ':' + d.n + ':' + d.water + ':' + d.date);
+    const bar = '🎣'.repeat(Math.min(6, d.n)) + (d.n > 6 ? '+' : '') || '🌊';
+    return [
+      '🏆 Cast & Catch 90s Daily Derby · ' + d.date,
+      rk.icon + ' ' + rk.name + ' · ' + lb(d.w) + ' (' + d.n + ' fish on ' + G.waters[d.water].name + ')',
+      d.bestName ? '🐟 Biggest: ' + lb(d.bestW) + ' ' + d.bestName : '',
+      bar,
+      '⚔️ Beat my 90s bag free: ' + url,
+    ].filter(Boolean).join('\n');
+  }
+  async function shareDerby(btn) {
+    if (!lastDerby) return;
+    const text = derbyShareText(lastDerby);
+    try { if (navigator.share) { await navigator.share({ title: 'Cast & Catch 90s Daily Derby', text }); if (btn) btn.textContent = 'Challenge sent!'; return; } } catch (e) { if (e && e.name === 'AbortError') return; }
+    try { await navigator.clipboard.writeText(text); if (btn) btn.textContent = 'Derby scorecard copied!'; toast('Derby scorecard copied — challenge a friend!'); } catch {}
+  }
+  function parseChallengeParams() {
+    try {
+      const p = new URLSearchParams(location.search);
+      const ch = p.get('challenge');
+      if (ch) {
+        const [spId, wRaw, wtr, stRaw] = ch.split(':'), weightKg = parseFloat(wRaw);
+        const sp = G.species.find(s => s.id === spId);
+        if (isFinite(weightKg) && weightKg > 0 && G.waters[wtr]) {
+          return { kind: 'catch', spId, spName: sp ? sp.name : 'fish', weightKg, water: wtr, streak: parseInt(stRaw, 10) || 1, beaten: false };
+        }
+      }
+      const db = p.get('derby');
+      if (db) {
+        const [wRaw, nRaw, wtr, dt] = db.split(':'), weightKg = parseFloat(wRaw), count = parseInt(nRaw, 10) || 0;
+        if (isFinite(weightKg) && weightKg >= 0 && G.waters[wtr]) {
+          return { kind: 'derby', weightKg, count, water: wtr, date: dt || today(), beaten: false };
+        }
+      }
+    } catch {}
+    return null;
+  }
+  function renderRival() {
+    const el = $('cc-rival'), tx = $('cc-rival-text'), go = $('cc-rival-go');
+    if (!el || !tx) return;
+    if (!rival) { el.hidden = true; return; }
+    el.hidden = false;
+    el.classList.toggle('won', !!rival.beaten);
+    if (rival.kind === 'catch') {
+      if (go) go.hidden = true;
+      tx.textContent = rival.beaten
+        ? '👑 Crown claimed! You beat the ' + lb(rival.weightKg) + ' ' + rival.spName + ' rival catch.'
+        : '⚔️ Rival Challenge: Land over ' + lb(rival.weightKg) + ' on ' + G.waters[rival.water].name + ' (rival: ' + rival.spName + ')';
+    } else {
+      if (go) go.hidden = !!rival.beaten || !!session;
+      tx.textContent = rival.beaten
+        ? '👑 Derby Crown claimed! You beat ' + lb(rival.weightKg) + ' in 90s!'
+        : '🏆 Derby Challenge: Beat ' + lb(rival.weightKg) + ' (' + rival.count + ' fish) in 90s on ' + G.waters[rival.water].name;
+    }
   }
   function again() { hideCard(); lift = null; toReady(); hud(); canvas.focus({ preventScroll: true }); }
 
@@ -743,15 +858,41 @@
   }
   function sessionHud() {
     const el = $('cc-session'); root.dataset.session = session ? '1' : ''; if (!el) return;
-    el.hidden = !session; if (session) el.innerHTML = '<b>' + clock(session.left) + '</b><span>' + lb(session.w) + ' · ' + session.n + ' fish</span>';
+    el.hidden = !session;
+    if (session) {
+      const rk = session.mode === 'derby' ? derbyRank(session.w, session.n) : null;
+      el.innerHTML = '<b>' + (rk ? '🏆 ' : '') + clock(session.left) + '</b><span>' + lb(session.w) + ' · ' + session.n + ' fish' + (rk ? ' · ' + rk.name : '') + '</span>';
+    }
+    const db = $('cc-derby-btn');
+    if (db) { db.textContent = session && session.mode === 'derby' ? '🏆 Derby live' : '🏆 Daily Derby'; db.disabled = !!session; }
+    renderRival();
+  }
+  function startDerby() {
+    if (session) return;
+    if (phase === 'landed') again();
+    session = { left: 90, w: 0, n: 0, bestW: 0, bestName: '', mode: 'derby', water };
+    sessionResult = '';
+    hud(); toast('🏆 90s Daily Derby! Land the heaviest bag!'); buzz([35, 35, 70]); tone(784, .12, 'triangle', .1);
   }
   function startSession() {
     if (C.level(career) < C.unlocks.session || session) return;
-    session = { left: 180, w: 0, n: 0 }; sessionResult = ''; if (phase === 'landed') again(); hud(); toast('3 minutes. The most weight wins.');
+    session = { left: 180, w: 0, n: 0, bestW: 0, bestName: '', mode: 'session', water }; sessionResult = ''; if (phase === 'landed') again(); hud(); toast('3 minutes. The most weight wins.');
   }
   function endSession() {
     const s = session, r = C.sessionEnd(career, meta, s.w, s.n); session = null; saveMeta(); save();
-    sessionResult = '<p class="cc-result"><b>Session over: ' + s.n + ' fish, ' + lb(s.w) + '</b><br>' + (r.best ? 'A new best. ' : meta.best ? 'Your best: ' + lb(meta.best) + '. ' : '') + '+' + r.coins + ' coins</p>';
+    if (s.mode === 'derby') {
+      const rk = derbyRank(s.w, s.n);
+      let beat = false;
+      if (rival && rival.kind === 'derby' && !rival.beaten && s.w > rival.weightKg) { rival.beaten = true; beat = true; renderRival(); }
+      lastDerby = { w: s.w, n: s.n, bestW: s.bestW || 0, bestName: s.bestName || '', water: s.water || water, date: today(), coins: r.coins, beat };
+      sessionResult = '<div class="cc-derby-card"><h4>' + rk.icon + ' 90s Daily Derby: ' + esc(rk.name) + '</h4>'
+        + (beat ? '<p><b>👑 CROWN CLAIMED! You beat the rival derby bag!</b></p>' : '')
+        + '<p><b>' + lb(s.w) + '</b> total · ' + s.n + ' fish on ' + esc(G.waters[lastDerby.water].name) + (s.bestName ? ' · Biggest: ' + lb(s.bestW) + ' ' + esc(s.bestName) : '') + '</p>'
+        + '<p>' + (r.best ? '🏆 New personal best! ' : meta.best ? 'Best bag: ' + lb(meta.best) + '. ' : '') + '+' + r.coins + ' coins</p>'
+        + '<button type="button" class="cc-derby-share" data-act="share-derby">⚔️ Share Derby Scorecard &amp; Challenge Friends</button></div>';
+    } else {
+      sessionResult = '<p class="cc-result"><b>Session over: ' + s.n + ' fish, ' + lb(s.w) + '</b><br>' + (r.best ? 'A new best. ' : meta.best ? 'Your best: ' + lb(meta.best) + '. ' : '') + '+' + r.coins + ' coins</p>';
+    }
     if (phase === 'lost') toReady(); hud(); buzz([60, 60, 160]); openSheet('cc-goals-sheet', renderGoals); sessionResult = '';
   }
   function renderGoals() {
@@ -798,6 +939,8 @@
     const b = e.target.closest('[data-act]'); if (!b) return;
     if (b.dataset.act === 'swap') { if (C.questSwap(career, quest, meta, questCtx())) { write(QUEST_KEY, quest); saveMeta(); save(); hud(); renderGoals(); } }
     else if (b.dataset.act === 'session') { $('cc-goals-sheet').close(); startSession(); }
+    else if (b.dataset.act === 'derby') { $('cc-goals-sheet').close(); startDerby(); }
+    else if (b.dataset.act === 'share-derby') { shareDerby(b); }
   };
   if ($('cc-shop-more')) $('cc-shop-more').onclick = e => {
     const b = e.target.closest('button'); if (!b) return;
@@ -810,6 +953,11 @@
   $('cc-again').onclick = again;
   $('cc-card').addEventListener('click', e => { if (e.target === e.currentTarget && performance.now() - cardAt > 600) again(); });
   if ($('cc-share')) $('cc-share').onclick = shareCatch;
+  if ($('cc-challenge')) $('cc-challenge').onclick = challengeBuddy;
+  if ($('cc-derby-btn')) $('cc-derby-btn').onclick = startDerby;
+  if ($('cc-daily-derby')) $('cc-daily-derby').onclick = () => { $('cc-stage').scrollIntoView({ block: 'start', behavior: still() ? 'auto' : 'smooth' }); startDerby(); };
+  if ($('cc-rival-go')) $('cc-rival-go').onclick = startDerby;
+  if ($('cc-rival-close')) $('cc-rival-close').onclick = () => { rival = null; renderRival(); };
   $('cc-card-log').onclick = () => openSheet('cc-log-sheet');
   if ($('cc-daily-go')) $('cc-daily-go').onclick = () => { setWater(daily.water, null); renderDaily(); $('cc-stage').scrollIntoView({ block: 'start', behavior: still() ? 'auto' : 'smooth' }); };
 
@@ -847,13 +995,15 @@
   if (logSection) new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { renderLog(); o.disconnect(); } }, { rootMargin: '300px' }).observe(logSection);
 
   /* ---------- Start ---------- */
-  const startPlace = places.find(p => p.id === career.place);
-  let startWater = startPlace ? startPlace.water : (() => { try { return localStorage.getItem('castward-water'); } catch { return null; } })();
+  rival = parseChallengeParams();
+  const startPlace = rival ? null : places.find(p => p.id === career.place);
+  let startWater = rival ? rival.water : startPlace ? startPlace.water : (() => { try { return localStorage.getItem('castward-water'); } catch { return null; } })();
   if (!G.waters[startWater]) startWater = 'river';
-  resize(); setWater(startWater, startPlace || null); renderLog(); renderDaily();
+  resize(); setWater(startWater, startPlace || null); renderLog(); renderDaily(); renderRival();
   if (!meta.starsSeeded) { let got = 0; for (const w of WATER_ORDER) got += C.starsClaim(career, meta, w, log.collected, book).coins; meta.starsSeeded = true; saveMeta(); if (got) { save(); hud(); setTimeout(() => toast('Stars for your Fish Log: +' + got + ' coins'), 3200); } }
-  if (dailyBonus && log.total) setTimeout(() => toast('Welcome back. Day ' + career.streak + ': coins added.'), 900);
+  if (rival) setTimeout(() => toast(rival.kind === 'catch' ? '⚔️ Beat ' + lb(rival.weightKg) + ' to steal the crown!' : '🏆 Beat ' + lb(rival.weightKg) + ' in 90s Daily Derby!'), 700);
+  else if (dailyBonus && log.total) setTimeout(() => toast('Welcome back. Day ' + career.streak + ': coins added.'), 900);
   // Test hooks: read the state, or move the clock by hand (browser tests run with a throttled frame clock).
-  window.CastwardPlay = { advance(sec, quiet) { for (let left = sec; left > 1e-6; left -= 1 / 60) step(Math.min(1 / 60, left)); if (!quiet) draw(); }, bench(n = 120) { const t0 = performance.now(); for (let i = 0; i < n; i++) { t += 1 / 60; draw(); } return (performance.now() - t0) / n; }, shareCanvas, light(n) { light = n % LIGHTS.length; lightCasts = 0; bake(); hud(); }, meta: () => JSON.parse(JSON.stringify(meta)), depth: setDepth, session: startSession, grant(n) { career.coins += n; career.xp += 0; save(); hud(); }, buy(kind, id) { const ok = kind === 'gear' ? C.buy(career, id) : kind === 'up' ? C.upgrade(career, meta, id) : kind === 'sup' ? C.supply(career, meta, id) : (meta.setup = id, true); saveMeta(); save(); hud(); return ok; }, gold() { const f = addGold(); f.u = .1; f.d = .5; f.alpha = 1; hint(); return f.sp.id; }, quest(id) { quest.id = id; quest.n = 0; quest.ids = []; hud(); }, state: () => ({ net: F && F.net ? { t: F.net.t, good: netGood() } : null, wear: F ? F.wear : 0, loose: F ? F.loose : 0, hard: F ? F.hard : 0, hookGold: !!(hooked && hooked.gold), session: session ? { ...session } : null, depthOpen: depthOpen(), owned: career.owned.slice(), strikeT: wait && wait.seq ? wait.stepT : 0, streak, quest: { id: quest.id, n: quest.n, done: quest.done }, flow: F ? F.flow : 0, gold: fish.filter(f => f.gold).length, lostT: lost ? lost.t : 0, level: C.level(career), xp: career.xp, light: LIGHTS[light].name, rarity: hooked ? hooked.sp.rarity : '', size: hooked ? hooked.spec.size : 0, reason: lost ? lost.reason : '', phase, water, tension: F ? F.tension : 0, mode: F ? F.mode : '', kind: F ? F.kind : '', jump: F ? F.jump : 0, dist: F ? F.dist : 0, fish: fish.map(f => { const p = proj(f.u, f.d); return { x: Math.round(p.x), y: Math.round(p.y), state: f.state, id: f.sp.id }; }), total: log.total, coins: career.coins }) };
+  window.CastwardPlay = { advance(sec, quiet) { for (let left = sec; left > 1e-6; left -= 1 / 60) step(Math.min(1 / 60, left)); if (!quiet) draw(); }, bench(n = 120) { const t0 = performance.now(); for (let i = 0; i < n; i++) { t += 1 / 60; draw(); } return (performance.now() - t0) / n; }, shareCanvas, challengeText, challengeLink, derby: startDerby, rival: () => rival, light(n) { light = n % LIGHTS.length; lightCasts = 0; bake(); hud(); }, meta: () => JSON.parse(JSON.stringify(meta)), depth: setDepth, session: startSession, grant(n) { career.coins += n; career.xp += 0; save(); hud(); }, buy(kind, id) { const ok = kind === 'gear' ? C.buy(career, id) : kind === 'up' ? C.upgrade(career, meta, id) : kind === 'sup' ? C.supply(career, meta, id) : (meta.setup = id, true); saveMeta(); save(); hud(); return ok; }, gold() { const f = addGold(); f.u = .1; f.d = .5; f.alpha = 1; hint(); return f.sp.id; }, quest(id) { quest.id = id; quest.n = 0; quest.ids = []; hud(); }, state: () => ({ net: F && F.net ? { t: F.net.t, good: netGood() } : null, wear: F ? F.wear : 0, loose: F ? F.loose : 0, hard: F ? F.hard : 0, hookGold: !!(hooked && hooked.gold), session: session ? { ...session } : null, depthOpen: depthOpen(), owned: career.owned.slice(), strikeT: wait && wait.seq ? wait.stepT : 0, streak, quest: { id: quest.id, n: quest.n, done: quest.done }, flow: F ? F.flow : 0, gold: fish.filter(f => f.gold).length, lostT: lost ? lost.t : 0, level: C.level(career), xp: career.xp, light: LIGHTS[light].name, rarity: hooked ? hooked.sp.rarity : '', size: hooked ? hooked.spec.size : 0, reason: lost ? lost.reason : '', phase, water, tension: F ? F.tension : 0, mode: F ? F.mode : '', kind: F ? F.kind : '', jump: F ? F.jump : 0, dist: F ? F.dist : 0, fish: fish.map(f => { const p = proj(f.u, f.d); return { x: Math.round(p.x), y: Math.round(p.y), state: f.state, id: f.sp.id }; }), total: log.total, coins: career.coins }) };
   wake();
 })();

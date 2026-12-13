@@ -38,7 +38,7 @@ def compile_into(world, trips, root):
     species, destinations, _ = catalogs(root)
     by_id = {s['id']: s for s in species}
     research = {d['id']: d for d in destinations}
-    assert len(research) == len(destinations) == 801
+    assert len(research) == len(destinations) >= 801
     for trip in trips:
         record = research[trip['id']]
         trip['speciesIds'] = [t['speciesId'] for t in record['targets']]

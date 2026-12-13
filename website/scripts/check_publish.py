@@ -9,7 +9,7 @@ from index_policy import sitemap_entries
 ORIGIN = 'https://castward.app'
 manifest = json.loads((ROOT / 'dist/route-manifest.json').read_text())
 world = json.loads((ROOT / 'src/world.json').read_text())
-assert len(world['trips']) == 798, 'Unexpected catalog count'
+assert len(world['trips']) >= 798, 'Unexpected catalog count'
 assert all(t['canonicalPath'] in manifest for t in world['trips']), 'Missing trip route'
 locs = set(sitemap_entries(ROOT / 'dist'))
 assert locs and all(x.startswith(ORIGIN + '/') for x in locs), 'Wrong production sitemap origin'

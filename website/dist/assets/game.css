@@ -110,6 +110,29 @@
 .cc-primary,.cc-secondary{font:700 16px/1 var(--font);min-height:52px;width:100%;border:0;border-radius:10px;background:#1f3d33;color:#fff;cursor:pointer}
 .cc-primary:hover,.cc-secondary:hover{background:#2b5445}
 .cc-secondary{width:auto;padding:0 22px;min-height:46px;font-size:14px}
+/* Viral Challenge, Crown & Daily Derby */
+.cc-rival{position:absolute;left:50%;top:60px;transform:translateX(-50%);z-index:3;display:flex;align-items:center;gap:10px;max-width:calc(100% - 28px);padding:8px 12px 8px 14px;border-radius:999px;background:linear-gradient(135deg,#2a1f0b,#4d330c);border:1.5px solid #f3cf7a;color:#fdf7e2;font:700 12px/1.25 var(--font);box-shadow:0 10px 28px rgba(0,0,0,.42)}
+.cc-rival[hidden]{display:none}
+.cc-rival.won{background:linear-gradient(135deg,#123a29,#1d5e41);border-color:#7fd08e}
+#cc-rival-go{font:700 11px/1 var(--font);padding:6px 11px;border-radius:999px;border:0;background:#f3cf7a;color:#1d1a10;cursor:pointer;white-space:nowrap}
+#cc-rival-close{width:24px;height:24px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;font-size:15px;line-height:1;cursor:pointer;flex:none}
+.cc[data-phase=fight] .cc-rival,.cc[data-phase=landed] .cc-rival{visibility:hidden}
+.cc-tools button.cc-derby-btn{background:linear-gradient(135deg,#b57818,#d99a2b);color:#171207;border-color:rgba(255,235,175,.55);font-weight:800}
+.cc-tools button.cc-derby-btn:hover{background:linear-gradient(135deg,#c9871d,#eab03e);color:#120d04}
+.cc-card-crown{margin:0 0 8px;padding:8px 12px;border-radius:10px;background:linear-gradient(135deg,#f6d77d,#e8ae3d);color:#1f1606;font:800 13px/1.3 var(--font);letter-spacing:.02em}
+.cc-card-crown[hidden]{display:none}
+.cc-card-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:2px}
+.cc-challenge{font:700 15px/1.1 var(--font);min-height:52px;width:100%;border:1.5px solid #c98f28;border-radius:10px;background:#fbf2d8;color:#4a3006;cursor:pointer;padding:0 12px}
+.cc-challenge:hover{background:#f5e4b4}
+.cc-challenge.revenge{background:linear-gradient(135deg,#f3cf7a,#dfa030);color:#1f1505;border-color:#b57b18}
+.cc-daily-btns{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.cc-derby-sec{background:#9f6814;color:#fff}
+.cc-derby-sec:hover{background:#b97b1b}
+.cc-derby-card{background:linear-gradient(145deg,#132c24,#1d4236);color:#f7f2e2;border-radius:12px;padding:14px 16px;margin:8px 0 12px;border:1px solid rgba(243,207,122,.45)}
+.cc-derby-card h4{margin:0 0 6px;font:700 22px/1.05 var(--display);text-transform:uppercase;color:#f3cf7a;letter-spacing:.02em}
+.cc-derby-card p{margin:4px 0;font-size:13.5px;color:#edf2ec}
+.cc-derby-card .cc-derby-share{margin-top:10px;background:#f3cf7a!important;color:#1d1607!important;width:100%}
+@media(max-width:520px){.cc-card-actions{grid-template-columns:1fr}}
 .cc-card-links{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin-top:12px}
 .cc-card-links a,.cc-card-links button{font:600 13px/1.3 var(--font);color:var(--ink);background:none;border:0;padding:4px 0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .cc-small{font-size:12px;line-height:1.5;color:var(--muted);margin:8px 0 0}
