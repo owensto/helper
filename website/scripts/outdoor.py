@@ -14,37 +14,32 @@ def install(pages, root, header, footer, brand, featured, trip_card, trips):
         + photo('hero', eager=True)
         + '<div class="hero-shade"></div>'
         + '<div class="wrap outdoor-hero-copy">'
-        + '<span class="hero-eyebrow">CASTWARD FISHING ATLAS · FREE ANGLER COMMAND CENTER</span>'
+        + '<span class="hero-eyebrow">CASTWARD · GLOBAL FISHING ATLAS</span>'
         + '<h1><span class="line-mask"><span>Out there.</span></span><span class="line-mask"><span>On the water.</span></span></h1>'
-        + '<p>Find verified waters, check live NOAA tides and 7-day wind, match knots and rigs, and check official state licences — free, zero account.</p>'
+        + '<p>Location-specific fishing trips, packing lists, state licences, and live NOAA tides for any water around the globe.</p>'
         + '<form class="hero-finder" action="/search/" method="get" role="search" aria-label="Search fishing trips, species, tides, and tools">'
-        + '<label class="sr-only" for="hero-water-search">Search by state, river, lake, or fish species</label>'
-        + '<input id="hero-water-search" name="q" type="search" placeholder="Search any state, fish, or water (e.g. Lake Erie walleye, California licence, red drum)...">'
+        + '<label class="sr-only" for="hero-water-search">Search state, fish, ZIP, or water</label>'
+        + '<input id="hero-water-search" name="q" type="search" placeholder="Search state, fish, ZIP, or water…">'
         + '<button class="hero-finder-btn" type="submit">Find Water →</button>'
         + '</form>'
         + '<div class="hero-actions">'
         + '<a class="quiet-button solid" href="/near-me/">Fish near me <span aria-hidden="true">→</span></a>'
-        + '<a class="quiet-button" href="/tools/">21 free tools <span aria-hidden="true">↗</span></a>'
-        + '<a class="quiet-button" href="/tides/">272 NOAA tide charts <span aria-hidden="true">↗</span></a>'
-        + '<a class="quiet-button" href="/atlas/">World atlas <span aria-hidden="true">↗</span></a>'
+        + '<a class="quiet-button" href="/trips/">Global trip guides <span aria-hidden="true">↗</span></a>'
         + '</div>'
         + '<nav class="hero-quick-links" aria-label="Quick tools">'
-        + '<a href="/tools/weather/">7-day weather</a>'
-        + '<a href="/tools/fishing-knots/">SVG knots</a>'
-        + '<a href="/tools/fishing-rigs-chart/">Rigs selector</a>'
-        + '<a href="/tools/fish-weight-calculator/">Fish weight</a>'
-        + '<a href="/tools/fishing-calendar/">Moon calendar</a>'
-        + '<a href="/fishing-licenses/">State licences</a>'
-        + '<a href="/plan/">Packing planner</a>'
+        + '<a href="/tides/">Tide charts</a>'
+        + '<a href="/tools/weather/">Weather</a>'
+        + '<a href="/fishing-licenses/">Licences</a>'
+        + '<a href="/guides/">Packing lists</a>'
+        + '<a href="/tools/">Field tools</a>'
         + '</nav>'
         + '</div></section>'
         + '<section class="home-proof-bar" aria-label="Castward verified fishing data">'
         + '<div class="wrap home-proof-grid">'
-        + '<a class="proof-stat" href="/trips/"><b>804</b><span>Verified trip guides</span></a>'
+        + '<a class="proof-stat" href="/trips/"><b>804</b><span>Global trip guides</span></a>'
         + '<a class="proof-stat" href="/species/"><b>759</b><span>Fish species profiles</span></a>'
         + '<a class="proof-stat" href="/tides/"><b>272</b><span>NOAA tide stations</span></a>'
         + '<a class="proof-stat" href="/fishing-licenses/"><b>191</b><span>Licence jurisdictions</span></a>'
-        + '<a class="proof-stat" href="/tools/"><b>21</b><span>Free field calculators</span></a>'
         + '</div></section>'
     )
     # Section 1: Interactive Free Field Toolkit (all 4 angler moments, zero account)
@@ -110,39 +105,42 @@ def install(pages, root, header, footer, brand, featured, trip_card, trips):
         + '</div></section>'
         + tool_tabs_js
     )
-    # Section 2: Waters + 3 featured trips
-    water_items = [
-        ('inshore', 'Inshore & flats', '/environments/estuaries-mangroves/', 'Estuaries, marshes, and shallow coastal edges.'),
-        ('coast', 'Offshore', '/environments/offshore/', 'Open-water runs, reefs, and pelagic structure.'),
-        ('stream', 'Rivers & streams', '/environments/rivers-streams/', 'Moving water, drift floats, and wading access.'),
-        ('ice', 'Ice fishing', '/environments/ice-fishing/', 'Winter lakes, shelter setups, and cold layering.'),
+    # Section 2: Global destinations, location trips & packing guides
+    region_pills = [
+        ('/north-america/', 'North America (557)'),
+        ('/continents/europe/', 'Europe (102)'),
+        ('/continents/asia/', 'Asia (44)'),
+        ('/continents/oceania/', 'Oceania (36)'),
+        ('/continents/africa/', 'Africa (34)'),
+        ('/continents/south-america/', 'South America (31)'),
     ]
     selected = [t for t in featured if t.get('planId') in ['US-NC-002', 'US-GA-002', 'US-FL-001']]
     home += (
         '<section class="section home-waters"><div class="wrap">'
-        + '<div class="section-head"><div><span class="eyebrow">EXPLORE WATERS &amp; TRIPS</span><h2>Choose your water, then pick a destination.</h2></div>'
-        + '<div class="section-links"><a class="link" href="/trips/">All trips ↗</a><a class="link" href="/north-america/">North America ↗</a><a class="link" href="/continents/">World atlas ↗</a></div></div>'
-        + '<div class="home-habitat-strip">'
-        + ''.join(f'<a class="home-habitat-tile" href="{url}"><div class="home-habitat-img">{preview_photo(url, fallback=key)}</div><div class="home-habitat-body"><h3>{title}</h3><p>{desc}</p></div></a>' for key, title, url, desc in water_items)
+        + '<div class="section-head"><div><span class="eyebrow">GLOBAL TRIPS &amp; LOCAL GUIDES</span><h2>Location-specific trips &amp; packing guides.</h2></div>'
+        + '<div class="section-links"><a class="link" href="/trips/">All 804 trips ↗</a><a class="link" href="/atlas/">World atlas ↗</a></div></div>'
+        + '<div class="home-region-pills">'
+        + ''.join(f'<a class="species-chip" href="{url}">{label}</a>' for url, label in region_pills)
         + '</div>'
         + '<div class="world-grid home-featured-grid">' + ''.join(trip_card(t) for t in selected) + '</div>'
         + '</div></section>'
     )
-    # Section 3: Top species + gear guides
+    # Section 3: Top species + location packing lists
     top_species = [
         ('/species/largemouth-bass/', 'Largemouth bass'),
         ('/species/rainbow-trout/', 'Rainbow trout'),
         ('/species/lake-trout/', 'Lake trout'),
-        ('/species/brook-trout/', 'Brook trout'),
         ('/species/red-drum/', 'Red drum'),
         ('/species/walleye/', 'Walleye'),
         ('/species/northern-pike/', 'Northern pike'),
         ('/species/tarpon/', 'Tarpon'),
+        ('/species/copper-shark/', 'Copper shark'),
     ]
     top_guides = [
-        ('/guides/fishing-gear-quality-tiers/', 'GEAR BUYING', 'Fishing gear tiers: what is worth the upgrade?'),
-        ('/guides/alaska-fishing-packing-list/', 'PACKING LIST', 'Alaska fishing trip packing list'),
-        ('/guides/florida-keys-fishing-packing-list/', 'PACKING LIST', 'Florida Keys fishing packing list'),
+        ('/guides/alaska-fishing-packing-list/', 'ALASKA PACKING LIST', 'Alaska fishing trip packing list & gear rules'),
+        ('/guides/florida-keys-fishing-packing-list/', 'FLORIDA KEYS PACKING LIST', 'Florida Keys flats & offshore packing list'),
+        ('/guides/minnesota-ice-fishing-packing-list/', 'ICE FISHING PACKING LIST', 'Minnesota ice fishing shelter & cold-layer list'),
+        ('/guides/one-week-fishing-trip-checklist/', 'GLOBAL TRIP CHECKLIST', 'One-week fishing trip checklist & dry-ice guide'),
     ]
     home += (
         '<section class="section home-discover"><div class="wrap home-discover-grid">'
@@ -183,6 +181,6 @@ def install(pages, root, header, footer, brand, featured, trip_card, trips):
             p['body']=image+p['body']
             p.update(trip_metadata(trip_by_path.get(path, {})))
     pages['/about/']['body']+=credits().replace('<section class="section">','<section class="section" id="photo-credits">',1)
-    footer=f'''<footer class="site-footer"><div class="wrap"><div class="footer-grid"><div>{brand}<p class="footer-desc">Choose your water, check local tides and licences, and pack only what the trip requires.</p></div><div class="footer-col"><h3>Explore</h3><ul><li><a href="/trips/">All trips</a></li><li><a href="/atlas/">World atlas</a></li><li><a href="/environments/">Waters</a></li><li><a href="/species/">Fish species</a></li><li><a href="/trip-types/">Trip styles</a></li><li><a href="/local-classics/">Local classics</a></li><li><a href="/north-america/">North America</a></li><li><a href="/continents/">Continents</a></li><li><a href="/countries/">Countries</a></li></ul></div><div class="footer-col"><h3>Tools</h3><ul><li><a href="/tools/">All 21 tools &amp; charts</a></li><li><a href="/near-me/">Fish near me</a></li><li><a href="/tides/">Tide charts</a></li><li><a href="/tools/tides/">Live tide lookup</a></li><li><a href="/tools/weather/">Fishing weather</a></li><li><a href="/tools/fishing-calendar/">Fishing calendar</a></li><li><a href="/fishing-licenses/">Fishing licences</a></li><li><a href="/play/">Cast &amp; Catch game</a></li></ul></div><div class="footer-col"><h3>Field Guides</h3><ul><li><a href="/guides/">All field guides</a></li><li><a href="/videos/">Videos &amp; Shorts</a></li><li><a href="https://www.youtube.com/@castwardapp" target="_blank" rel="noopener">YouTube (@castwardapp)</a></li><li><a href="/seasons/">Fishing seasons</a></li><li><a href="/fishing-lingo/">Local lingo</a></li><li><a href="/glossary/">Local glossary</a></li><li><a href="/for-guides/">For operators</a></li><li><a href="/tools/fishing-knots/">Fishing knots guide</a></li><li><a href="/tools/fish-weight-calculator/">Fish weight calculator</a></li></ul></div></div></div><div class="wrap"><div class="footer-legal-bar"><nav class="footer-legal-links" aria-label="Sister sites"><span>More free tools:</span><a href="https://needlenook.app/" rel="noopener">NeedleNook</a><a href="https://bakedai.app/" rel="noopener">BakedAI</a><a href="https://mydrinkai.app/" rel="noopener">MyDrinkAI</a><a href="https://www.homeessentialgadgets.com/" rel="noopener">Home Essential Gadgets</a><a href="https://checkmyhabits.com/" rel="noopener">CheckMyHabits</a><a href="https://bizaistart.com/" rel="noopener">BizAIStart</a><a href="https://www.buzzingmoney.com/" rel="noopener">BuzzingMoney</a></nav></div></div></footer><div id="toast" class="toast" role="status" aria-live="polite"></div>'''
+    footer=f'''<footer class="site-footer"><div class="wrap"><div class="footer-grid"><div>{brand}<p class="footer-desc">Location-specific fishing trips, packing lists, official licences, and live NOAA tides around the globe.</p></div><div class="footer-col"><h3>Explore</h3><ul><li><a href="/trips/">All 804 trips</a></li><li><a href="/atlas/">World atlas</a></li><li><a href="/environments/">Waters</a></li><li><a href="/species/">Fish species</a></li><li><a href="/trip-types/">Trip styles</a></li><li><a href="/north-america/">North America</a></li><li><a href="/continents/">Continents</a></li><li><a href="/countries/">Countries</a></li></ul></div><div class="footer-col"><h3>Field Tools</h3><ul><li><a href="/tools/">All 21 tools &amp; charts</a></li><li><a href="/near-me/">Fish near me</a></li><li><a href="/tides/">45-day NOAA tides</a></li><li><a href="/tools/tides/">Live ZIP tide lookup</a></li><li><a href="/tools/weather/">7-day fishing weather</a></li><li><a href="/tools/fishing-calendar/">Fishing calendar</a></li><li><a href="/fishing-licenses/">Fishing licences</a></li><li><a href="/tools/fish-weight-calculator/">3D fish weight calculator</a></li></ul></div><div class="footer-col"><h3>Packing &amp; Guides</h3><ul><li><a href="/guides/">All field &amp; packing guides</a></li><li><a href="/guides/alaska-fishing-packing-list/">Alaska packing list</a></li><li><a href="/guides/florida-keys-fishing-packing-list/">Florida Keys packing list</a></li><li><a href="/guides/minnesota-ice-fishing-packing-list/">Minnesota ice packing list</a></li><li><a href="/videos/">Videos &amp; Shorts</a></li><li><a href="https://www.youtube.com/@castwardapp" target="_blank" rel="noopener">YouTube (@castwardapp)</a></li><li><a href="/about/">About Castward</a></li><li><a href="/affiliate-disclosure/">Affiliate disclosure</a></li></ul></div></div></div><div class="wrap"><div class="footer-legal-bar"><p class="small">Data sourced from NOAA CO-OPS, NWS, NASA, USCG, US FDA &amp; state/national fisheries agencies. Check official local regulations before fishing.</p></div></div></footer><div id="toast" class="toast" role="status" aria-live="polite"></div>'''
     pages['/404/']['body']='<section class="lost-water">'+photo('hero',eager=True)+'<div class="wrap"><span class="eyebrow">404 · OFF THE CHART</span><h1>A little off course.</h1><p>That page is not here, but there is still good water ahead.</p><div class="hero-actions"><a class="quiet-button solid" href="/">Back to home <span aria-hidden="true">→</span></a><a class="quiet-button" href="/near-me/">Fish near me <span aria-hidden="true">↗</span></a><a class="quiet-button" href="/atlas/">Open the atlas <span aria-hidden="true">↗</span></a><a class="quiet-button" href="/search/">Search Castward <span aria-hidden="true">↗</span></a></div></div></section>'
     return header,footer

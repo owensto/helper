@@ -26,7 +26,13 @@ STYLE = '''<style>
 .fw-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.85rem}
 .fw-svg-wrap{background:#fff;border:1px solid #d7dccb;border-radius:12px;padding:1rem;margin:1rem 0;overflow-x:auto}
 .fw-svg-wrap svg{max-width:100%;height:auto;display:block;margin:0 auto}
-@media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
+.fw-3d-card{margin:1.15rem 0;border-radius:16px;overflow:hidden;border:1px solid #26483b;background:#0d211b;color:#f4f2eb;box-shadow:0 12px 28px rgba(10,28,22,.16)}
+.fw-3d-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:12px 16px;border-bottom:1px solid rgba(255,255,255,.1);font-size:12.5px}
+.fw-3d-head b{color:#f0cf82;letter-spacing:.04em;text-transform:uppercase;font-size:11px}
+.fw-3d-stage{position:relative;width:100%;height:260px;touch-action:none;cursor:grab}
+.fw-3d-stage:active{cursor:grabbing}
+.fw-3d-stage canvas{display:block;width:100%;height:100%}
+@media print{.site-header,.site-footer,.field-local-nav,.fw-actions,.fw-3d-card{display:none!important}}
 </style>'''
 
 
@@ -110,6 +116,10 @@ def install(pages, root, add):
 <div class="fw-field" data-fw-girth-wrap><label for="fw-girth">Girth (<span data-fw-len-unit>in</span>)</label><input id="fw-girth" data-fw-girth type="number" min="1" max="150" step="0.25" value="20.25"></div>
 </div>
 <div class="fw-out" data-fw-output aria-live="polite"><p class="small">Example loaded: 26 in × 20.25 in girth = 13.33 lb (TPWD ShareLunker bass example).</p></div>
+<div class="fw-3d-card" data-fish-3d>
+<div class="fw-3d-head"><b>Interactive 3D Fish Model</b><span data-fish-3d-readout>Drag to rotate 360° · Morphs live with length &amp; girth</span></div>
+<div class="fw-3d-stage"><canvas aria-label="Interactive 3D fish model showing length and girth proportions"></canvas></div>
+</div>
 <div class="fw-actions"><button type="button" class="btn btn-ghost" data-fw-print>Print pocket weight chart</button></div>
 <noscript><p class="small">Enable JavaScript for instant calculation, or use the official agency formula table below.</p></noscript>
 </section>
@@ -188,5 +198,6 @@ def install(pages, root, add):
         '<link rel="stylesheet" href="' + asset(root, 'tide-stations.css') + '">'
         '<link rel="stylesheet" href="' + asset(root, 'fishing-calendar.css') + '">'
         '<script src="' + asset(root, 'fish-weight.js') + '" defer></script>'
+        '<script src="' + asset(root, 'fish-3d.js') + '" defer></script>'
     )
     pages[PATH]['modified'] = REVIEWED

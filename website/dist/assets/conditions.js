@@ -304,11 +304,25 @@
     }
     tool.querySelector('form').addEventListener('submit', async event => {
       event.preventDefault(); const run = ++searchRevision; results.replaceChildren();
+      const q = tool.querySelector('#place-search').value.trim();
+      if (!q) { status.textContent = 'Enter a 5-digit ZIP code, town, or coast.'; return; }
       status.textContent = 'Search places…';
       try {
-        const data = await json('https://geocoding-api.open-meteo.com/v1/search', {name:tool.querySelector('#place-search').value.trim(), count:8, language:'en', format:'json'});
+        const zipMatch = /^(\d{5})(?:-\d{4})?$/.exec(q);
+        if (zipMatch) {
+          const zr = await fetch('https://api.zippopotam.us/us/' + zipMatch[1], { signal: AbortSignal.timeout(8000) });
+          if (zr.ok) {
+            const zd = await zr.json();
+            const zp = (zd.places || [])[0];
+            if (run === searchRevision && zp && zp.latitude && zp.longitude) {
+              show({ lat: Number(zp.latitude), lon: Number(zp.longitude), name: `${zp['place name']}, ${zp['state abbreviation']} (${zipMatch[1]})`, pick: true });
+              return;
+            }
+          }
+        }
+        const data = await json('https://geocoding-api.open-meteo.com/v1/search', {name:q, count:8, language:'en', format:'json'});
         if (run !== searchRevision) return;
-        status.textContent = data.results?.length ? 'Choose a place.' : 'No places found. Try a nearby town.';
+        status.textContent = data.results?.length ? 'Choose a place.' : 'No places found. Try a 5-digit ZIP code or nearby town.';
         for (const p of data.results || []) {
           const button = document.createElement('button'); button.type = 'button';
           const name = [p.name, p.admin1, p.country].filter(Boolean).join(', '); button.textContent = name;
