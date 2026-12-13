@@ -26,12 +26,12 @@ def install(pages, root, header, footer, brand, featured, trip_card, trips):
         + '<a class="quiet-button solid" href="/near-me/">Fish near me <span aria-hidden="true">→</span></a>'
         + '<a class="quiet-button" href="/trips/">Global trip guides <span aria-hidden="true">↗</span></a>'
         + '</div>'
-        + '<nav class="hero-quick-links" aria-label="Quick tools">'
-        + '<a href="/tides/">Tide charts</a>'
-        + '<a href="/tools/weather/">Weather</a>'
-        + '<a href="/fishing-licenses/">Licences</a>'
-        + '<a href="/guides/">Packing lists</a>'
-        + '<a href="/tools/">Field tools</a>'
+        + '<nav class="hero-quick-links" aria-label="Quick-launch angler tools">'
+        + '<a href="#instant-trip-finder">Filter 804 trips →</a>'
+        + '<a href="/tides/">272 NOAA tide charts</a>'
+        + '<a href="/tools/fishing-knots/">3D knot tier</a>'
+        + '<a href="/tools/fish-weight-calculator/">3D fish weight</a>'
+        + '<a href="/play/">90s Weekly Derby 🏆</a>'
         + '</nav>'
         + '</div></section>'
         + '<section class="home-proof-bar" aria-label="Castward verified fishing data">'
@@ -236,6 +236,42 @@ def install(pages, root, header, footer, brand, featured, trip_card, trips):
         + '</ul>'
         + '<div class="home-inline-links"><a class="link" href="/guides/">All field guides ↗</a><a class="link" href="/trip-types/">Trip styles ↗</a></div></div>'
         + '</div></section>'
+    )
+    # Section 3b: Visible GEO FAQ Accordion + matching FAQPage JSON-LD
+    home_faqs = [
+        (
+            'How does Castward calculate live tides and fishing weather?',
+            'Castward pulls official 45-day high and low tide predictions from 272 NOAA CO-OPS coastal stations alongside 7-day Open-Meteo wind, barometric pressure, and sunrise forecasts so you can check moving water before launching.',
+        ),
+        (
+            'Do I still need to check local state or country fishing licence rules?',
+            'Yes. Castward links directly to official fisheries agencies across 191 state, provincial, and national jurisdictions, but emergency closures, slot limits, and season openings can change—always verify current regulations with the issuing agency before fishing.',
+        ),
+        (
+            'Which free interactive tools work without creating an account?',
+            'All 21 Castward field tools—including the Instant Trip Finder, 3D Step-by-Step Knot Tier, 3D Fish Weight Calculator, Line Spool & Drag Calculators, Packing Lists, and the 90-second Cast & Catch Weekly Derby—run free in your browser with zero login.',
+        ),
+    ]
+    import json as _json
+    faq_ld = _json.dumps({
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        'mainEntity': [
+            {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}}
+            for q, a in home_faqs
+        ],
+    }, ensure_ascii=False).replace('<', '\\u003c')
+    home += (
+        '<section class="section home-faq-section" aria-labelledby="cw-home-faq-title"><div class="wrap">'
+        + '<span class="eyebrow">VERIFIED FISHING ATLAS ANSWERS</span>'
+        + '<h2 id="cw-home-faq-title">Frequently asked questions</h2>'
+        + '<div class="home-faq-list">'
+        + ''.join(
+            f'<details class="home-faq-item"{" open" if i == 0 else ""}><summary>{q}</summary><p>{a}</p></details>'
+            for i, (q, a) in enumerate(home_faqs)
+        )
+        + '</div></div></section>'
+        + f'<script type="application/ld+json">{faq_ld}</script>'
     )
     # Section 4: ONE compact video strip (max 4 Shorts) linking to /videos/
     home += shorts
