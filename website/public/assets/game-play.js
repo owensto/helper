@@ -844,6 +844,9 @@
     const { rows } = dailyRows(), done = rows.filter(r => r.n >= r.need).length;
     $('cc-daily-text').innerHTML = rows.map((r, i) => (i + 1) + '. ' + esc(r.text) + ': ' + r.n + ' of ' + r.need + ' (' + r.coins + ' coins)').join('<br>') + '<br>All three pay ' + C.dailyBonus + ' coins more.';
     $('cc-daily-count').textContent = done + ' of 3'; $('cc-daily-go').hidden = rows[0].n >= 3 || (water === daily.water && !place);
+    const fill = $('cc-daily-fill'), bar = $('cc-daily-bar');
+    if (fill) fill.style.width = Math.round((done / 3) * 100) + '%';
+    if (bar) bar.setAttribute('aria-valuenow', String(done));
   }
   // The rig bar: hook depth and lure, before the cast. It opens after the third fish.
   function renderRig() {
@@ -861,7 +864,9 @@
     el.hidden = !session;
     if (session) {
       const rk = session.mode === 'derby' ? derbyRank(session.w, session.n) : null;
-      el.innerHTML = '<b>' + (rk ? '🏆 ' : '') + clock(session.left) + '</b><span>' + lb(session.w) + ' · ' + session.n + ' fish' + (rk ? ' · ' + rk.name : '') + '</span>';
+      const totalSec = session.mode === 'derby' ? 90 : 180;
+      const pct = Math.max(0, Math.min(100, Math.round((session.left / totalSec) * 100)));
+      el.innerHTML = '<b>' + (rk ? '🏆 ' : '') + clock(session.left) + '</b><span>' + lb(session.w) + ' · ' + session.n + ' fish' + (rk ? ' · ' + rk.name : '') + '</span><i class="cc-derby-meter" aria-hidden="true"><u style="width:' + pct + '%"></u></i>';
     }
     const db = $('cc-derby-btn');
     if (db) { db.textContent = session && session.mode === 'derby' ? '🏆 Derby live' : '🏆 Daily Derby'; db.disabled = !!session; }
