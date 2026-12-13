@@ -28,6 +28,17 @@ STYLE = '''<style>
 .fk-card h3{margin-top:0}
 .fk-svg-wrap{background:#fbfcf8;border:1px solid #d7dccb;border-radius:12px;padding:1rem;margin:1rem 0;overflow-x:auto}
 .fk-svg-wrap svg{max-width:100%;height:auto;display:block;margin:0 auto}
+.knot-3d-card{margin:1.15rem 0;border-radius:16px;overflow:hidden;border:1px solid #26483b;background:#0d221c;color:#f4f2eb;box-shadow:0 12px 28px rgba(10,28,22,.16)}
+.knot-3d-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:12px 16px;border-bottom:1px solid rgba(255,255,255,.1);font-size:12.5px}
+.knot-3d-head b{color:#f0cf82;letter-spacing:.05em;text-transform:uppercase;font-size:11px}
+.knot-3d-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;align-items:end;padding:12px 16px;background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.08)}
+.knot-3d-controls label{display:flex;flex-direction:column;gap:4px;font-size:11.5px;font-weight:600;color:#d6e4dc}
+.knot-3d-controls select{padding:7px 9px;background:#143027;color:#f4f2eb;border:1px solid rgba(255,255,255,.2);border-radius:8px;font-size:13px}
+.knot-3d-controls button{padding:8px 12px;border-radius:8px;border:1px solid rgba(240,207,130,.45);background:rgba(240,207,130,.12);color:#f0cf82;font-weight:700;font-size:12px;cursor:pointer}
+.knot-3d-stage{position:relative;width:100%;height:260px;touch-action:none;cursor:grab}
+.knot-3d-stage:active{cursor:grabbing}
+.knot-3d-stage canvas{display:block;width:100%;height:100%}
+.knot-3d-cap{padding:11px 16px;background:rgba(255,255,255,.05);font-size:13px;line-height:1.45;color:#eef5f0;border-top:1px solid rgba(255,255,255,.08)}
 </style>'''
 
 
@@ -190,6 +201,16 @@ def install(pages, root, add):
 </select></div>
 </div>
 <div class="fk-out" data-fk-output aria-live="polite"><p class="small">Select your line and connection above to view the recommended knot.</p></div>
+<div class="knot-3d-card" data-knot-3d>
+<div class="knot-3d-head"><b>Interactive 3D Step-by-Step Knot Tier</b><span>Drag 360° · Scrub or play steps 1 → 4</span></div>
+<div class="knot-3d-controls">
+<label>Knot to visualize<select data-knot-3d-select><option value="palomar" selected>Palomar Knot (braid / mono / fluoro)</option><option value="clinch">Improved Clinch Knot (hooks &amp; lures)</option><option value="uni">Uni Knot (all-purpose hitch)</option><option value="doubleuni">Double Uni Knot (braid to leader)</option></select></label>
+<label>Scrub tying progress<input type="range" min="0" max="100" value="0" data-knot-3d-step></label>
+<button type="button" data-knot-3d-play>Pause animation</button>
+</div>
+<div class="knot-3d-stage" data-knot-3d-stage aria-label="Interactive 3D fishing knot tying visualization"></div>
+<div class="knot-3d-cap" data-knot-3d-caption>Step 1: Double 5 inches of line and pass the loop cleanly through the hook eye.</div>
+</div>
 <noscript><p class="small">Enable JavaScript for the selector, or use the 6-knot comparison table below.</p></noscript>
 </section>
 
@@ -274,5 +295,6 @@ def install(pages, root, add):
         '<link rel="stylesheet" href="' + asset(root, 'tide-stations.css') + '">'
         '<link rel="stylesheet" href="' + asset(root, 'fishing-calendar.css') + '">'
         '<script src="' + asset(root, 'fishing-knots.js') + '" defer></script>'
+        '<script src="' + asset(root, 'knot-3d.js') + '" defer></script>'
     )
     pages[PATH]['modified'] = REVIEWED
