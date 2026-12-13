@@ -39,10 +39,10 @@ LOADS = [
     {"id": "sled-atv", "label": "Snowmobile or small ATV", "clearMin": 5, "clearMax": 7, "stationary": "10 inches (<1,100 lb machine + rider)"},
     {"id": "utv", "label": "Side-by-side ATV / UTV", "clearMin": 7, "clearMax": 8, "stationary": "13 inches (1,100–2,200 lb loaded)"},
     {"id": "car-suv", "label": "Small car or SUV", "clearMin": 9, "clearMax": 10, "stationary": "16 inches (2,200–4,400 lb loaded)"},
-    {"id": "mid-suv", "label": "Medium SUV or small truck", "clearMin": 11, "clearMax": 12, "stationary": "16–18 inches (check GVW)"},
+    {"id": "mid-suv", "label": "Medium SUV or small truck", "clearMin": 11, "clearMax": 12, "stationary": "16 inches for loaded weight over 2,200 and under 4,400 lb; 18 inches over 4,400 and under 6,600 lb"},
     {"id": "med-truck", "label": "Medium truck", "clearMin": 13, "clearMax": 13, "stationary": "18 inches (4,400–6,600 lb loaded)"},
     {"id": "hd-truck", "label": "Heavy-duty truck", "clearMin": 16, "clearMax": 17, "stationary": "22 inches (3/4-ton 4x4 up to 11,000 lb GVW)"},
-    {"id": "wheelhouse", "label": "Heavy-duty truck with wheelhouse shelter", "clearMin": 20, "clearMax": None, "stationary": "22+ inches; park vehicles >=50 ft apart and move every 2 hours"}
+    {"id": "wheelhouse", "label": "Heavy-duty truck with wheelhouse shelter", "clearMin": 20, "clearMax": None, "stationary": "The DNR table gives no stationary minimum for a truck plus wheelhouse; its 22-inch figure applies to a 3/4-ton 4x4 vehicle with maximum GVW 11,000 lb"}
 ]
 
 

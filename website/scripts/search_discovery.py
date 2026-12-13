@@ -746,7 +746,7 @@ FIXED_GEO_QA = [
     (
         'What should I know before my first tarpon fishing trip?',
         '/guides/first-tarpon-fishing-trip/',
-        'Confirm your region, skiff or pass method, and weather backup with your captain. Under Florida FWC rules, tarpon are catch-and-release only, fish over 40 inches must remain in the water, gear is hook-and-line only, and multiple hooks with natural bait are prohibited. One annual tarpon tag applies only to a record attempt.'
+        'Confirm your region, skiff or pass method, and weather backup with your captain. Under Florida FWC rules, tarpon are catch-and-release only, fish over 40 inches must remain in the water except for a tagged state or world record attempt, gear is hook-and-line only, and multiple hooks with natural bait are prohibited. One annual tarpon tag applies only to a record attempt.'
     ),
     (
         'How do I prepare for lake trout ice fishing?',
@@ -761,7 +761,7 @@ FIXED_GEO_QA = [
     (
         'What should I know before an Atlantic salmon fishing trip?',
         '/species/atlantic-salmon/',
-        'Confirm the named river, open dates, catch-and-release or retention tag rules, single-barbless fly-only restrictions, and whether non-residents must hire a licensed guide. For example, Newfoundland and Labrador sets a non-resident salmon licence at CAD 80 plus vendor fee and HST and requires guides on scheduled salmon rivers.'
+        'Confirm the named river, open dates, catch-and-release or retention tag rules, single-barbless fly-only restrictions, and whether non-residents must hire a licensed guide. For example, Newfoundland and Labrador lists a non-resident salmon licence at CAD 80. On scheduled salmon waters in Newfoundland and southern Labrador, a licensed guide or qualifying resident direct relative must accompany you; northern Labrador has separate outfitter rules.'
     ),
 ]
 

@@ -31,9 +31,11 @@
     var iceNote = isWhite
       ? thickness + ' (doubled for white / refrozen snow ice per MN DNR; white ice is about half as strong as clear ice).'
       : thickness + ' of new, clear solid ice (MN DNR travel guideline; double if snow-melt white ice is present).';
-    var parkingNote = 'Park vehicles at least 50 feet apart and move every 2 hours. Stationary load (>2 hours): ' + (load ? load.stationary : '6 inches') + '.';
-    var coNote = 'In any heated shelter, keep fresh-air vents open, inspect propane lines, and carry a battery-powered carbon monoxide detector (MN DNR).';
-    var regsNote = 'Lake of the Woods MN border waters: walleye/sauger open through April 14 (6 combined, max 4 walleye; 19.5\u201328 in protected slot, 1 over 28 in). Border-water shelters must be removed by March 31 at 11:59 p.m.';
+    var parkingNote = 'Park vehicles at least 50 feet apart and move every 2 hours. For stationary loads over 2 hours but under 7 days, use the DNR effective-thickness table and actual loaded weight. ' + (isWhite
+      ? 'Do not use the clear-ice stationary figures as measured white-ice thickness.'
+      : (load ? load.stationary : 'Check the DNR stationary-load table.') + '.');
+    var coNote = 'MN DNR advises keeping shelter vents clear, testing a carbon monoxide detector regularly, and using only heaters designated for indoor use.';
+    var regsNote = 'Lake of the Woods MN border waters: walleye/sauger open through April 14 (6 combined, max 4 walleye; walleye 19.5\u201328 in must be released, only 1 walleye over 28 in). Border-water shelters must be removed by March 31 at 11:59 p.m.';
     return {
       format: fmt,
       load: load,

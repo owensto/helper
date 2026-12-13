@@ -37,3 +37,12 @@ test('falls back safely on unknown selections', () => {
   assert.equal(plan.load.id, 'foot');
   assert.equal(plan.thicknessText, '4 inches');
 });
+
+test('does not present clear-ice parked-load figures as white-ice minimums', () => {
+  for (const load of SAMPLE.loads) {
+    const plan = buildPlan(SAMPLE, { format: 'sleeper-house', load: load.id, ice: 'white' });
+    assert.match(plan.parkingNote, /Do not use the clear-ice stationary figures/);
+    assert.doesNotMatch(plan.parkingNote, /(?:6|10|22\+) inches/);
+    assert.match(plan.parkingNote, /under 7 days/);
+  }
+});
