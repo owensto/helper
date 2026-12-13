@@ -1903,7 +1903,7 @@
           "https://files.dnr.state.mn.us/rlp/regulations/fishing/fishing_regs.pdf",
           "https://www.dnr.state.mn.us/licenses/fishing/index.html"
         ],
-        "checked_date": "2026-12-07",
+        "checked_date": "2026-12-13",
         "is_current_legal_advice": false
       },
       "format": "Overnight or multi-day; ice house",
@@ -1916,28 +1916,42 @@
           "title": "Minnesota DNR — Fishing Regulations",
           "url": "https://www.dnr.state.mn.us/fishing/regs.html",
           "publisher_type": "State fisheries agency",
-          "access": "Live checked 2026-12-07"
+          "access": "Live checked 2026-12-13"
         },
         {
           "source_id": "S_MN_PDF",
           "title": "Minnesota DNR — Fishing Regulations Handbook PDF",
           "url": "https://files.dnr.state.mn.us/rlp/regulations/fishing/fishing_regs.pdf",
           "publisher_type": "State fisheries agency",
-          "access": "Live checked 2026-12-07"
+          "access": "Live checked 2026-12-13"
+        },
+        {
+          "source_id": "S_MN_ICE",
+          "title": "Minnesota DNR — General Ice Thickness Guidelines",
+          "url": "https://www.dnr.state.mn.us/safety/ice/thickness.html",
+          "publisher_type": "State safety agency",
+          "access": "Live checked 2026-12-13"
+        },
+        {
+          "source_id": "S_MN_CO",
+          "title": "Minnesota DNR — Carbon Monoxide Poisoning in Ice Shelters",
+          "url": "https://www.dnr.state.mn.us/safety/ice/carbon-monoxide-poisoning-ice-shelters.html",
+          "publisher_type": "State safety agency",
+          "access": "Live checked 2026-12-13"
         },
         {
           "source_id": "S_MN_LIC",
           "title": "Minnesota DNR — Fishing Licenses & Shelter Licenses",
           "url": "https://www.dnr.state.mn.us/licenses/fishing/index.html",
           "publisher_type": "State fisheries agency",
-          "access": "Live checked 2026-12-07"
+          "access": "Live checked 2026-12-13"
         }
       ],
-      "notes": "Always check local ice-thickness reports before driving onto frozen lakes; Minnesota DNR recommends at least 4 inches of clear new ice for walking and 12–15 inches for a medium pickup.",
+      "notes": "Always verify live local ice-thickness reports before driving onto frozen lakes. Minnesota DNR general guidelines for new, clear ice list at least 4 inches for walking, 5–7 inches for a snowmobile or small ATV, 9–10 inches for a small car or SUV, 13 inches for a medium truck, 16–17 inches for a heavy-duty truck, and 20+ inches for a heavy-duty truck pulling a wheelhouse shelter. Double these thicknesses on white ice.",
       "uncertainties": [],
       "slug": "lake-of-the-woods-sleeper-house",
-      "definition": "An overnight heated ice-fishing shelter trip on the Minnesota side of Lake of the Woods targeting winter walleye, sauger, northern pike, and burbot on the Canada–US border water.",
-      "fishingNotes": "The research describes fishing through holes from a heated rental house. Ask how the operator transports guests and equipment, prepares the holes, and responds if access changes. December–March is a cited service window, not evidence that ice is safe on a particular day or route.",
+      "definition": "An overnight heated ice-fishing house rental on the Minnesota side of Lake of the Woods targeting winter walleye, sauger, northern pike, and burbot on the Canada–US border water. Unlike a mobile guided day trip, a sleeper house stays set on a plowed resort spot with bunks, a vented heater, and drilled holes inside.",
+      "fishingNotes": "Anglers fish inside a heated cabin through floor holes using jigging rods and rattle reels while resort staff plow access roads and check heaters. Before booking, confirm how the resort transports guests and gear, whether rods, electronics, and live bait are included, and what happens if wind, slush, or thin ice delays road access.",
       "bring": [
         "Cold-weather layers and boots for travel outside the heated house.",
         "Bedding, food, and cookware only as specified by the actual rental.",
@@ -1950,16 +1964,20 @@
       ],
       "faq": [
         {
-          "question": "Does a December date prove the ice route is open?",
-          "answer": "No. A calendar window does not establish safe access. The operator must confirm the route and transport plan from actual conditions."
+          "question": "How do I choose between a guided ice fishing trip and a rental fish house?",
+          "answer": "Book a guided day trip when you want mobile hole-hopping, sonar coaching, tackle, and a guide moving you onto active fish. Book a rental sleeper fish house when you want heated overnight bunks, multi-day comfort, and rattle-reel fishing on a pre-set plowed spot and can rig your own lines."
         },
         {
-          "question": "What seasonal window does the evidence support?",
-          "answer": "December to March, subject to ice conditions. A seasonal account does not confirm current availability. Use the linked authority for current rules."
+          "question": "How thick must ice be for a sleeper fish house and truck in Minnesota?",
+          "answer": "Minnesota DNR general guidelines for new, clear ice list at least 4 inches for walking, 13 inches for a medium truck, 16–17 inches for a heavy-duty truck, and 20+ inches for a heavy-duty truck with a wheelhouse shelter. Double these thicknesses on white snow-refrozen ice, park vehicles at least 50 feet apart, and check local ice reports before driving out."
         },
         {
-          "question": "What must I confirm before I book this trip?",
-          "answer": "Confirm the beds, heat, ventilation, toilet arrangement, and emergency contact. Ask whether rods, bait, holes, and transport are part of the rental. Confirm the operator’s access decision and cancellation terms before travel. Castward has no confirmed guide inventory for this trip type."
+          "question": "Does a rental sleeper house include rods, bait, bedding, and transport?",
+          "answer": "Inclusions vary by resort. Before booking, confirm in writing whether the rate covers lake transport, drilled holes, heater propane, bunks and bedding, cookware, bathroom setup, rods, electronics, and live bait."
+        },
+        {
+          "question": "What carbon monoxide safety checks matter in a heated sleeper house?",
+          "answer": "Minnesota DNR advises keeping fresh-air vents unobstructed, inspecting propane heaters and vents before sleeping, never using unvented cookstoves for overnight heat, and bringing your own battery-powered carbon monoxide detector."
         }
       ],
       "glossary": [
@@ -1982,7 +2000,7 @@
       ],
       "plannerDestination": "na-us-mn-001",
       "review": {
-        "checked": "2026-11-10",
+        "checked": "2026-12-13",
         "status": "source-linked editorial guide",
         "fieldTested": false,
         "availabilityChecked": false

@@ -138,6 +138,31 @@ def install(pages, root, origin, add, trips, types):
             body += link('#' + anchor, label)
         body += '</aside><article class="type-prose">'
         body += '<section id="meaning"><span class="eyebrow">THE LOCAL MEANING</span><h2>What it is.</h2>' + paragraphs(kind['definition']) + citations(kind) + '</section>'
+        if kind['slug'] == 'lake-of-the-woods-sleeper-house':
+            from sleeper_house_planner import render as render_sleeper_planner
+            body += (
+                '<section id="trip-planner"><span class="eyebrow">GUIDED TRIP VS. SLEEPER HOUSE</span>'
+                '<h2>How do you choose between a guided ice fishing trip and a rental fish house?</h2>'
+                '<p>Choose a guided day trip when you want mobile hole-hopping, sonar coaching, and a guide moving you onto active walleye or lake trout. '
+                'Choose a rental sleeper fish house on Lake of the Woods for heated overnight shelter, bunks, and multi-day comfort on a plowed resort road. '
+                'Always check Minnesota DNR clear-ice thickness minimums (4 inches walking; 20+ inches truck with wheelhouse).</p>'
+                + render_sleeper_planner()
+                + '<h3>Guided day trip vs. sleeper fish house vs. DIY shelter</h3>'
+                '<div class="type-table-wrap"><table><thead><tr><th>Trip format</th><th>Mobility</th><th>Shelter &amp; overnight stay</th><th>What to confirm in writing</th></tr></thead><tbody>'
+                '<tr><th scope="row">Guided day trip</th><td>High — guide moves you across depths or reefs if fish shut off</td><td>Day shelter or portable flip-over; sleep on shore</td><td>Rods, flasher/sonar, live bait, ice transport, hours, and fish cleaning</td></tr>'
+                '<tr><th scope="row">Sleeper fish house rental</th><td>Low — pre-set hard-sided cabin on one plowed spot</td><td>Heated overnight cabin with bunks, cooktop, and drilled holes</td><td>Bedding, cookware, vented heater, CO detector, toilet setup, transport, and ice-delay terms</td></tr>'
+                '<tr><th scope="row">DIY portable shelter</th><td>Highest — haul your own sled by foot, snowmobile, or ATV</td><td>Pop-up hub or flip-over sled; check MN shelter licence rules</td><td>Lake access fees, live local ice-thickness checks, and March 31 border removal deadline</td></tr>'
+                '</tbody></table></div>'
+                '<h3>Minnesota DNR clear-ice thickness &amp; Lake of the Woods winter rules</h3>'
+                '<div class="type-table-wrap"><table><thead><tr><th>Guideline or rule</th><th>Official threshold (new, clear ice)</th><th>White ice / stationary note</th><th>Primary source</th></tr></thead><tbody>'
+                '<tr><th scope="row">On foot / walking</th><td>4 inches minimum (under 4 in: stay off)</td><td>8 in white ice; 6 in stationary &gt;2 hr</td><td><a href="https://www.dnr.state.mn.us/safety/ice/thickness.html">MN DNR Ice Thickness ↗</a></td></tr>'
+                '<tr><th scope="row">Snowmobile or small ATV</th><td>5–7 inches</td><td>10–14 in white ice; 10 in stationary (&lt;1,100 lb)</td><td><a href="https://www.dnr.state.mn.us/safety/ice/thickness.html">MN DNR Ice Thickness ↗</a></td></tr>'
+                '<tr><th scope="row">Small car or SUV</th><td>9–10 inches</td><td>18–20 in white ice; park &ge;50 ft apart, move every 2 hr</td><td><a href="https://www.dnr.state.mn.us/safety/ice/thickness.html">MN DNR Ice Thickness ↗</a></td></tr>'
+                '<tr><th scope="row">Medium truck</th><td>13 inches</td><td>26 in white ice; 18 in stationary (4,400–6,600 lb)</td><td><a href="https://www.dnr.state.mn.us/safety/ice/thickness.html">MN DNR Ice Thickness ↗</a></td></tr>'
+                '<tr><th scope="row">Heavy-duty truck + wheelhouse</th><td>20+ inches (16–17 in truck alone)</td><td>40+ in white ice; 22 in stationary 3/4-ton 4x4</td><td><a href="https://www.dnr.state.mn.us/safety/ice/thickness.html">MN DNR Ice Thickness ↗</a></td></tr>'
+                '<tr><th scope="row">Lake of the Woods walleye/sauger</th><td>Open through April 14; 6 combined (max 4 walleye)</td><td>19.5–28 in protected slot (1 over 28 in); border shelters off by March 31 11:59 p.m.</td><td><a href="https://www.dnr.state.mn.us/fishing/regs.html">MN DNR Fishing Regs ↗</a></td></tr>'
+                '</tbody></table></div></section>'
+            )
         body += '<section id="species"><h2>Know the species.</h2><div class="type-table-wrap"><table><thead><tr><th>Local name</th><th>Standard name</th></tr></thead><tbody>'
         for s in kind['species']:
             body += '<tr><td>' + E(s['local_name']) + '</td><td>' + E(s['standard_name']) + (('<small>' + E(s['role']) + '</small>') if s.get('role') else '') + '</td></tr>'
@@ -179,7 +204,7 @@ def install(pages, root, origin, add, trips, types):
             lead + '. Official season, waters, and trip plan.',
         ) if len(x) <= 158), lead[:155].rstrip(' ,.;:') + '.')
         add(path, kind['name'] + ': species, season and trip plan | Castward', desc, body, 'trip-type')
-        pages[path]['modified'] = '2026-11-10'
+        pages[path]['modified'] = '2026-12-13' if kind['slug'] == 'lake-of-the-woods-sleeper-house' else '2026-11-10'
 
     # Add evidence-scoped type links to canonical profiles without changing their tier.
     for trip in trips:

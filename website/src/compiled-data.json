@@ -839,6 +839,30 @@
       "label": "California Department of Fish and Wildlife — Hat Creek Wild Trout Area",
       "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=209090&inline"
     },
+    "world-gov-adfg-bristol-bay": {
+      "label": "Alaska Department of Fish and Game — Bristol Bay Sport Fishing",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=byareasouthwestbristolbay.fishinginfo"
+    },
+    "world-gov-tpwd-baffin-bay": {
+      "label": "Texas Parks & Wildlife — Upper Laguna Madre & Baffin Bay Fishing",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits"
+    },
+    "world-gov-fwc-apalachicola": {
+      "label": "Florida FWC — Northwest Florida Saltwater Fishing Regulations",
+      "url": "https://myfwc.com/fishing/saltwater/recreational/"
+    },
+    "world-gov-ldwf-chandeleur": {
+      "label": "Louisiana Dept. of Wildlife & Fisheries — Saltwater Fishing Regulations",
+      "url": "https://www.wlf.louisiana.gov/page/recreational-saltwater-finfish"
+    },
+    "world-gov-al-reef-snapper": {
+      "label": "Outdoor Alabama — Marine Resources & Artificial Reef Permit Zones",
+      "url": "https://www.outdooralabama.com/saltwater-fishing/artificial-reefs"
+    },
+    "world-gov-mass-nantucket": {
+      "label": "MassWildlife & DMF — Massachusetts Saltwater Fishing Regulations",
+      "url": "https://www.mass.gov/info-details/recreational-saltwater-fishing-regulations"
+    },
     "world-release-caha": {
       "label": "National Park Service — Fishing at Cape Hatteras",
       "url": "https://www.nps.gov/caha/planyourvisit/fishing.htm"
@@ -4403,8 +4427,16 @@
       "label": "Fishery source for Lake Nipissing",
       "url": "https://www.ontario.ca/page/lake-nipissing-management"
     },
-    "world-species-d3282b8c7ef7": {
+    "world-species-80c97ad6108b": {
       "label": "Fishery source for Lake Simcoe",
+      "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-16"
+    },
+    "world-species-3b4e7cb05d96": {
+      "label": "Fishery source for Lake Simcoe",
+      "url": "https://www.ontario.ca/page/ice-fishing"
+    },
+    "world-species-d3282b8c7ef7": {
+      "label": "Fishery source for Lake Simcoe / open-water trip",
       "url": "https://www.ontario.ca/files/2025-10/stdprod-093556.pdf"
     },
     "world-species-77efc9416f68": {
@@ -5110,6 +5142,22 @@
     "world-species-9f5320035563": {
       "label": "Fishery source for St. Brandon",
       "url": "https://www.sportquestholidays.com/destinations/mauritius-fishing/"
+    },
+    "world-species-dee4c1e057c8": {
+      "label": "Fishery source for Bristol Bay",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=byareasouthwestbristolbay.fishinginfo"
+    },
+    "world-species-66d8654691bb": {
+      "label": "Fishery source for Baffin Bay",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits"
+    },
+    "world-species-c466f4dd9a57": {
+      "label": "Fishery source for Gulf Shores & Orange Beach",
+      "url": "https://www.outdooralabama.com/saltwater-fishing/artificial-reefs"
+    },
+    "world-species-3c6859ea24cf": {
+      "label": "Fishery source for Nantucket",
+      "url": "https://www.mass.gov/info-details/recreational-saltwater-fishing-regulations"
     },
     "world-species-4bcb19cb3069": {
       "label": "Fishery source for Kabinakagami Lake / White River air base",
@@ -49714,8 +49762,9 @@
       "name": "Lake Simcoe",
       "region": "Canada",
       "species": [
-        "Yellow perch",
-        "Smallmouth bass"
+        "Lake trout",
+        "Lake whitefish",
+        "Yellow perch"
       ],
       "styles": [
         "ice"
@@ -49725,7 +49774,7 @@
       "tripProfile": "na-ca-on-003",
       "technicalGear": true,
       "guideUrl": "/north-america/canada/ontario/lake-simcoe-ice-fishing/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Current access and locally assessed ice conditions, not a month-only safety claim.",
+      "seasonNote": "Lake Simcoe (Ontario FMZ 16) winter lake trout, lake whitefish, and lake herring (cisco) open January 1 to March 15; yellow perch is open all year, and FMZ 16 ice huts must be removed by March 15.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -49734,7 +49783,7 @@
       "operator": {
         "name": "Fishery source for Lake Simcoe",
         "type": "Research source",
-        "url": "https://www.ontario.ca/files/2025-10/stdprod-093556.pdf",
+        "url": "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-16",
         "note": "A research resource, not a booked trip or Atlas operator partnership. Confirm all inclusions and availability independently."
       },
       "coordinates": [
@@ -49744,104 +49793,82 @@
       "locationPrecision": "place-area",
       "locationSource": "https://www.openstreetmap.org/relation/9984807",
       "speciesIds": [
-        "yellow-perch",
-        "smallmouth-bass"
+        "lake-trout",
+        "lake-whitefish",
+        "yellow-perch"
       ],
       "speciesEvidence": [
+        {
+          "speciesId": "lake-trout",
+          "commonName": "Lake trout",
+          "sourceUrls": [
+            "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-16",
+            "https://www.ontario.ca/page/ice-fishing"
+          ],
+          "scopeNotes": [
+            "Ontario FMZ 16 Lake Simcoe exception opens lake trout January 1 to March 15 (limit S-2 / C-1)."
+          ],
+          "status": "reviewed-source",
+          "seasons": [
+            "January 1 to March 15 (winter ice season); second Saturday in May to September 30"
+          ],
+          "seasonStatus": "agency-verified",
+          "methods": [
+            "Ice jigging"
+          ],
+          "methodStatus": "agency-verified"
+        },
+        {
+          "speciesId": "lake-whitefish",
+          "commonName": "Lake whitefish",
+          "sourceUrls": [
+            "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-16",
+            "https://www.ontario.ca/page/ice-fishing"
+          ],
+          "scopeNotes": [
+            "Ontario FMZ 16 Lake Simcoe exception opens lake whitefish January 1 to March 15 with special limit S-2 / C-1."
+          ],
+          "status": "reviewed-source",
+          "seasons": [
+            "January 1 to March 15 (winter ice season); second Saturday in May to September 30"
+          ],
+          "seasonStatus": "agency-verified",
+          "methods": [
+            "Ice jigging"
+          ],
+          "methodStatus": "agency-verified"
+        },
         {
           "speciesId": "yellow-perch",
           "commonName": "Yellow perch",
           "sourceUrls": [
-            "https://www.ontario.ca/files/2025-10/stdprod-093556.pdf"
+            "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-16",
+            "https://www.ontario.ca/page/ice-fishing"
           ],
           "scopeNotes": [
-            "The source documents perch in the Lake Simcoe fishery. Check the source for the exact reach or departure area."
+            "Ontario FMZ 16 Lake Simcoe exception sets yellow perch open all year with limit S-50/day (100 possession) and C-25/day (50 possession)."
           ],
           "status": "reviewed-source",
-          "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
-        },
-        {
-          "speciesId": "smallmouth-bass",
-          "commonName": "Smallmouth bass",
-          "sourceUrls": [
-            "https://www.ontario.ca/files/2025-10/stdprod-093556.pdf"
+          "seasons": [
+            "Open all year"
           ],
-          "scopeNotes": [
-            "The source documents smallmouth bass in the Lake Simcoe fishery. Check the source for the exact reach or departure area."
+          "seasonStatus": "agency-verified",
+          "methods": [
+            "Ice jigging"
           ],
-          "status": "reviewed-source",
-          "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          "methodStatus": "agency-verified"
         }
       ],
       "speciesReview": {
         "status": "source-linked",
         "reviewed": "2026-11-10",
-        "seasonStatus": "unverified",
+        "seasonStatus": "agency-verified",
         "methodStatus": "unverified"
       },
       "speciesResearchUrls": [
-        "https://www.ontario.ca/document/ontario-fishing-regulations-summary",
-        "https://www.ontario.ca/page/fisheries-management-zone-16-fmz-16",
-        "https://www.ontario.ca/files/2025-10/stdprod-093556.pdf",
-        "https://experience.simcoe.ca/things-to-do/summer/fishing/",
-        "https://ontariofishfinder.com/lakes/lake-simcoe-749193/",
-        "https://www.destinationontario.com/en-ca/articles/lake-simcoe-four-season-fishing-hot-spot",
-        "https://www.ontario.ca/document/lake-simcoe-15-year-monitoring-report/aquatic-life",
-        "https://www.fishingsimcoe.com/fish-species",
-        "https://lastlake.ca/lakes/simcoe/",
-        "https://files.ontario.ca/environment-and-energy/parks-and-protected-areas/mnr_bpp0251.pdf",
-        "https://data.ontario.ca/en/dataset/recreational-fishing-regulations-data",
-        "https://www.ontario.ca/page/ministers-10-year-report-lake-simcoe",
-        "https://www.exploregeorgina.ca/see-and-do/outdoor-activities/fishing",
-        "https://files.ontario.ca/environment-and-energy/parks-and-protected-areas/P4488-MD-Doc.pdf",
-        "https://ontarioangling.com/lake-simcoe/",
-        "https://laws-lois.justice.gc.ca/PDF/SOR-2007-237.pdf",
-        "https://www.publicdocs.mnr.gov.on.ca/srb/Pubs/TR-51.pdf",
-        "https://www.reddit.com/r/FishingOntario/comments/1qrjfpa/ice_fishing_lake_simcoe/",
-        "https://de.wikipedia.org/wiki/Lake_Simcoe",
-        "https://www.reddit.com/r/FishingOntario/comments/1ajke65",
-        "https://www.reddit.com/r/FishingForBeginners/comments/1xa9fcc/i_suck_or_the_water_sucks/",
-        "https://www.reddit.com/r/FishingOntario/comments/1r15kng/ice_fishing_location_tips/",
-        "https://en.wikipedia.org/wiki/Kempenfelt_Bay",
-        "https://www.reddit.com/r/barrie/comments/cfo6d4",
-        "https://www.reddit.com/r/FishingOntario/comments/1qu0oct/ice_fishing_lake_simcoe/",
-        "https://en.wikipedia.org/wiki/Lake_Simcoe",
-        "https://www.reddit.com/r/FishingOntario/comments/1lfv090",
-        "https://www.reddit.com/r/FishingOntario/comments/1o3ji7c",
-        "https://www.reddit.com/r/FishingOntario/comments/1vs4bxv/been_bass_fishing_my_whole_life_moved_to_barrie/",
-        "https://www.reddit.com/r/FishingOntario/comments/10id4wt",
-        "https://www.reddit.com/r/FishingOntario/comments/if09k1",
-        "https://en.wikipedia.org/wiki/Cook%27s_Bay_%28Ontario%29",
-        "https://en.wikipedia.org/wiki/Severn_Sound",
-        "https://www.reddit.com/r/Guelph/comments/1537weu",
-        "https://en.wikipedia.org/wiki/Musselman_Lake%2C_Ontario",
-        "https://apnews.com/article/a0175a1c3f5ae258822aa7cece89ed56",
-        "https://apnews.com/article/5f592f6b8a4acd3541b7c4c1cf97354a",
-        "https://apnews.com/article/e1d0bab613342737115c0033c06a72a8",
-        "https://news.ontario.ca/en/bulletin/1006315/ontario_protecting_lake_simcoe_fish_populations",
-        "https://uat.ontariogovernment.ca/page/fisheries-management-zone-16-fmz-16",
         "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-16",
-        "https://www.lioapplications.lrc.gov.on.ca/services/FishONLine/StockingList.aspx?diagnostics=false&fmz=16&json=true&lang=en&stock=AllSpecies",
-        "https://www.ontario.ca/document/lake-simcoe-protection-plan/aquatic-life",
-        "https://files.ontario.ca/mnrf-fishing-regulations-summary-en-2019-12-13.pdf",
-        "https://www.fishingsimcoe.com/fish-species/lake-trout",
-        "https://www.hookedontario.ca/waters/lake-simcoe-cooks-bay-ice-village",
-        "https://www.reddit.com/r/FishingOntario/comments/1w8a5ck/i_built_a_free_site_that_shows_every_mnrf/",
-        "https://www.reddit.com/r/FishingOntario/comments/1ivwvho",
-        "https://www.reddit.com/r/uwaterloo/comments/1d75gi5",
-        "https://www.reddit.com/r/FishingOntario/comments/1qni1qx/want_to_take_a_couple_softies_ice_fishing_where/",
-        "https://www.reddit.com/r/uwaterloo/comments/1wjyzbr/fishing_with_nerds_lake_simcoe_tomorrow_morning/",
-        "https://www.reddit.com/r/FishingOntario/comments/11mw7pv",
-        "https://www.reddit.com/r/askTO/comments/1hwkjyq",
-        "https://www.reddit.com/r/FishingOntario/comments/1h0w8yf",
-        "https://en.wikipedia.org/wiki/Lake_Simcoe_Region_Conservation_Authority",
-        "https://en.wikipedia.org/wiki/Canadian_Ice_Fishing_Championship"
+        "https://www.ontario.ca/page/ice-fishing",
+        "https://www.ontario.ca/page/fisheries-management-zone-16-fmz-16"
       ]
     },
     {
@@ -49868,7 +49895,7 @@
         "bank-wading"
       ],
       "operator": {
-        "name": "Fishery source for Lake Simcoe",
+        "name": "Fishery source for Lake Simcoe / open-water trip",
         "type": "Research source",
         "url": "https://www.ontario.ca/files/2025-10/stdprod-093556.pdf",
         "note": "A research resource, not a booked trip or Atlas operator partnership. Confirm all inclusions and availability independently."
@@ -86339,6 +86366,680 @@
         "https://www.fishandgame.org.nz/freshwater-fishing-in-new-zealand/fishing-knowledge-hub/what-you-could-catch/",
         "https://www.fishandgame.org.nz/assets/About-us/Corporate-documents/Sports-Fish-and-Game-Management-Plan-for-West-Coast-Region.pdf",
         "https://www.newzealandfishinglodges.com/"
+      ]
+    },
+    {
+      "id": "bristol-bay-alaska-sockeye",
+      "name": "Bristol Bay, Alaska",
+      "region": "United States",
+      "species": [
+        "Sockeye salmon",
+        "Rainbow trout",
+        "Arctic grayling",
+        "Coho salmon"
+      ],
+      "styles": [
+        "guidedboat",
+        "guidedwade",
+        "float"
+      ],
+      "defaultStyle": "guidedboat",
+      "climate": "cold",
+      "tripProfile": "bristol-bay-alaska-sockeye",
+      "technicalGear": true,
+      "guideUrl": "/trips/bristol-bay-alaska-sockeye/",
+      "seasonNote": "June brings early kings and mouse-eating leopard rainbows; late June through July delivers massive sockeye salmon runs; August through late September peaks for coho salmon and trophy rainbow trout feeding behind spawning salmon.",
+      "seasonWindows": [
+        {
+          "months": [
+            6,
+            7
+          ],
+          "label": "Peak sockeye salmon & early rainbow trout",
+          "source": "gov-adfg-bristol-bay"
+        },
+        {
+          "months": [
+            8,
+            9
+          ],
+          "label": "Coho salmon & trophy fall rainbow trout",
+          "source": "gov-adfg-bristol-bay"
+        }
+      ],
+      "tripTypeIds": [],
+      "tripStyleIds": [
+        "fly-fishing",
+        "river-float",
+        "remote-lodge",
+        "bank-wading",
+        "river-fishing"
+      ],
+      "operator": {
+        "name": "Alaska Department of Fish and Game — Bristol Bay Sport Fishing",
+        "type": "Research source",
+        "url": "https://www.adfg.alaska.gov/index.cfm?adfg=byareasouthwestbristolbay.fishinginfo",
+        "note": "A research resource, not a booked trip or Atlas operator partnership. Confirm all inclusions and availability independently."
+      },
+      "coordinates": [
+        -156.6614,
+        58.6883
+      ],
+      "locationPrecision": "waterbody",
+      "locationSource": "USGS GNIS / ADF&G Bristol Bay",
+      "speciesIds": [
+        "sockeye-salmon",
+        "rainbow-trout",
+        "arctic-grayling",
+        "coho-salmon"
+      ],
+      "speciesEvidence": [
+        {
+          "speciesId": "sockeye-salmon",
+          "commonName": "Sockeye salmon",
+          "sourceUrls": [
+            "https://www.adfg.alaska.gov/index.cfm?adfg=byareasouthwestbristolbay.fishinginfo"
+          ],
+          "scopeNotes": [
+            "Source-linked from official state fisheries agency reference. Confirm exact local access and current regulations before departure."
+          ],
+          "status": "existing-source-linked",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "rainbow-trout",
+          "commonName": "Rainbow trout",
+          "sourceUrls": [
+            "https://www.adfg.alaska.gov/index.cfm?adfg=byareasouthwestbristolbay.fishinginfo"
+          ],
+          "scopeNotes": [
+            "Source-linked from official state fisheries agency reference. Confirm exact local access and current regulations before departure."
+          ],
+          "status": "existing-source-linked",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "arctic-grayling",
+          "commonName": "Arctic grayling",
+          "sourceUrls": [
+            "https://www.adfg.alaska.gov/index.cfm?adfg=byareasouthwestbristolbay.fishinginfo"
+          ],
+          "scopeNotes": [
+            "Source-linked from official state fisheries agency reference. Confirm exact local access and current regulations before departure."
+          ],
+          "status": "existing-source-linked",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "coho-salmon",
+          "commonName": "Coho salmon",
+          "sourceUrls": [
+            "https://www.adfg.alaska.gov/index.cfm?adfg=byareasouthwestbristolbay.fishinginfo"
+          ],
+          "scopeNotes": [
+            "Source-linked from official state fisheries agency reference. Confirm exact local access and current regulations before departure."
+          ],
+          "status": "existing-source-linked",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        }
+      ],
+      "speciesReview": {
+        "status": "source-linked",
+        "reviewed": "2026-12-12",
+        "seasonStatus": "unverified",
+        "methodStatus": "unverified"
+      },
+      "speciesResearchUrls": [
+        "https://www.adfg.alaska.gov/index.cfm?adfg=byareasouthwestbristolbay.fishinginfo"
+      ]
+    },
+    {
+      "id": "baffin-bay-texas-trophy-trout",
+      "name": "Baffin Bay, Texas",
+      "region": "United States",
+      "species": [
+        "Spotted seatrout",
+        "Red drum"
+      ],
+      "styles": [
+        "guidedwade",
+        "skiff"
+      ],
+      "defaultStyle": "guidedwade",
+      "climate": "warm",
+      "tripProfile": "baffin-bay-texas-trophy-trout",
+      "technicalGear": true,
+      "guideUrl": "/trips/baffin-bay-texas-trophy-trout/",
+      "seasonNote": "Late winter through May (February–May) is prime for giant trophy spotted seatrout along shallow warm-water drop-offs and rocks; summer and fall deliver sight-casting to redfish and black drum in clear shallow grass flats.",
+      "seasonWindows": [
+        {
+          "months": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "label": "Peak trophy spotted seatrout wade season",
+          "source": "gov-tpwd-baffin-bay"
+        },
+        {
+          "months": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "label": "Summer & fall redfish flats",
+          "source": "gov-tpwd-baffin-bay"
+        }
+      ],
+      "tripTypeIds": [],
+      "tripStyleIds": [
+        "inshore-flats",
+        "fly-fishing",
+        "bank-wading"
+      ],
+      "operator": {
+        "name": "Texas Parks & Wildlife — Upper Laguna Madre & Baffin Bay Fishing",
+        "type": "Research source",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits",
+        "note": "A research resource, not a booked trip or Atlas operator partnership. Confirm all inclusions and availability independently."
+      },
+      "coordinates": [
+        -97.5719,
+        27.2747
+      ],
+      "locationPrecision": "waterbody",
+      "locationSource": "USGS GNIS / TPWD Baffin Bay",
+      "speciesIds": [
+        "spotted-seatrout",
+        "red-drum"
+      ],
+      "speciesEvidence": [
+        {
+          "speciesId": "spotted-seatrout",
+          "commonName": "Spotted seatrout",
+          "sourceUrls": [
+            "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits"
+          ],
+          "scopeNotes": [
+            "Source-linked from official state fisheries agency reference. Confirm exact local access and current regulations before departure."
+          ],
+          "status": "existing-source-linked",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "red-drum",
+          "commonName": "Red drum",
+          "sourceUrls": [
+            "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits"
+          ],
+          "scopeNotes": [
+            "Source-linked from official state fisheries agency reference. Confirm exact local access and current regulations before departure."
+          ],
+          "status": "existing-source-linked",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        }
+      ],
+      "speciesReview": {
+        "status": "source-linked",
+        "reviewed": "2026-12-12",
+        "seasonStatus": "unverified",
+        "methodStatus": "unverified"
+      },
+      "speciesResearchUrls": [
+        "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits"
+      ]
+    },
+    {
+      "id": "apalachicola-bay-florida-inshore",
+      "name": "Apalachicola Bay, Florida",
+      "region": "United States",
+      "species": [
+        "Red drum",
+        "Spotted seatrout"
+      ],
+      "styles": [
+        "skiff",
+        "guidedboat",
+        "bank"
+      ],
+      "defaultStyle": "skiff",
+      "climate": "warm",
+      "tripProfile": "apalachicola-bay-florida-inshore",
+      "technicalGear": true,
+      "guideUrl": "/trips/apalachicola-bay-florida-inshore/",
+      "seasonNote": "Spring and fall (March–May and September–November) deliver peak redfish and speckled trout action on oyster bars and flats; June through August brings sight-fishing for tripletail along crab-trap buoys and migrating tarpon along St. George Island beaches.",
+      "seasonWindows": [
+        {
+          "months": [
+            3,
+            4,
+            5,
+            9,
+            10,
+            11
+          ],
+          "label": "Prime redfish & speckled trout on oyster bars",
+          "source": "gov-fwc-apalachicola"
+        },
+        {
+          "months": [
+            6,
+            7,
+            8
+          ],
+          "label": "Summer tripletail & beachfront tarpon",
+          "source": "gov-fwc-apalachicola"
+        }
+      ],
+      "tripTypeIds": [],
+      "tripStyleIds": [
+        "inshore-flats",
+        "fly-fishing",
+        "sight-fishing",
+        "bank-wading"
+      ],
+      "operator": {
+        "name": "Florida FWC — Northwest Florida Saltwater Fishing Regulations",
+        "type": "Research source",
+        "url": "https://myfwc.com/fishing/saltwater/recreational/",
+        "note": "A research resource, not a booked trip or Atlas operator partnership. Confirm all inclusions and availability independently."
+      },
+      "coordinates": [
+        -84.9877,
+        29.7041
+      ],
+      "locationPrecision": "waterbody",
+      "locationSource": "USGS GNIS / FWC Apalachicola Bay",
+      "speciesIds": [
+        "red-drum",
+        "spotted-seatrout"
+      ],
+      "speciesEvidence": [
+        {
+          "speciesId": "red-drum",
+          "commonName": "Red drum",
+          "sourceUrls": [
+            "https://myfwc.com/fishing/saltwater/recreational/"
+          ],
+          "scopeNotes": [
+            "Source-linked from official state fisheries agency reference. Confirm exact local access and current regulations before departure."
+          ],
+          "status": "existing-source-linked",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "spotted-seatrout",
+          "commonName": "Spotted seatrout",
+          "sourceUrls": [
+            "https://myfwc.com/fishing/saltwater/recreational/"
+          ],
+          "scopeNotes": [
+            "Source-linked from official state fisheries agency reference. Confirm exact local access and current regulations before departure."
+          ],
+          "status": "existing-source-linked",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        }
+      ],
+      "speciesReview": {
+        "status": "source-linked",
+        "reviewed": "2026-12-12",
+        "seasonStatus": "unverified",
+        "methodStatus": "unverified"
+      },
+      "speciesResearchUrls": [
+        "https://myfwc.com/fishing/saltwater/recreational/"
+      ]
+    },
+    {
+      "id": "chandeleur-islands-louisiana-marsh",
+      "name": "Chandeleur Islands, Louisiana",
+      "region": "United States",
+      "species": [
+        "Spotted seatrout",
+        "Red drum"
+      ],
+      "styles": [
+        "guidedboat",
+        "skiff",
+        "guidedwade"
+      ],
+      "defaultStyle": "guidedboat",
+      "climate": "warm",
+      "tripProfile": "chandeleur-islands-louisiana-marsh",
+      "technicalGear": true,
+      "guideUrl": "/trips/chandeleur-islands-louisiana-marsh/",
+      "seasonNote": "May through October is prime for mothership wade-fishing trips when calm Gulf weather lets skiffs work clear leeward grass flats and surf-side sandbars for speckled trout, redfish, and jack crevalle.",
+      "seasonWindows": [
+        {
+          "months": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "label": "Prime mothership & grass-flat wading season",
+          "source": "gov-ldwf-chandeleur"
+        }
+      ],
+      "tripTypeIds": [],
+      "tripStyleIds": [
+        "inshore-flats",
+        "surf-pier",
+        "fly-fishing",
+        "bank-wading"
+      ],
+      "operator": {
+        "name": "Louisiana Dept. of Wildlife & Fisheries — Saltwater Fishing Regulations",
+        "type": "Research source",
+        "url": "https://www.wlf.louisiana.gov/page/recreational-saltwater-finfish",
+        "note": "A research resource, not a booked trip or Atlas operator partnership. Confirm all inclusions and availability independently."
+      },
+      "coordinates": [
+        -88.8317,
+        29.8394
+      ],
+      "locationPrecision": "waterbody",
+      "locationSource": "USGS GNIS / LDWF Chandeleur Islands",
+      "speciesIds": [
+        "spotted-seatrout",
+        "red-drum"
+      ],
+      "speciesEvidence": [
+        {
+          "speciesId": "spotted-seatrout",
+          "commonName": "Spotted seatrout",
+          "sourceUrls": [
+            "https://www.wlf.louisiana.gov/page/recreational-saltwater-finfish"
+          ],
+          "scopeNotes": [
+            "Source-linked from official state fisheries agency reference. Confirm exact local access and current regulations before departure."
+          ],
+          "status": "existing-source-linked",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "red-drum",
+          "commonName": "Red drum",
+          "sourceUrls": [
+            "https://www.wlf.louisiana.gov/page/recreational-saltwater-finfish"
+          ],
+          "scopeNotes": [
+            "Source-linked from official state fisheries agency reference. Confirm exact local access and current regulations before departure."
+          ],
+          "status": "existing-source-linked",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        }
+      ],
+      "speciesReview": {
+        "status": "source-linked",
+        "reviewed": "2026-12-12",
+        "seasonStatus": "unverified",
+        "methodStatus": "unverified"
+      },
+      "speciesResearchUrls": [
+        "https://www.wlf.louisiana.gov/page/recreational-saltwater-finfish"
+      ]
+    },
+    {
+      "id": "gulf-shores-alabama-reef-inshore",
+      "name": "Gulf Shores & Orange Beach, Alabama",
+      "region": "United States",
+      "species": [
+        "Amberjack",
+        "Red drum",
+        "Spotted seatrout"
+      ],
+      "styles": [
+        "charter",
+        "guidedboat",
+        "bank"
+      ],
+      "defaultStyle": "charter",
+      "climate": "warm",
+      "tripProfile": "gulf-shores-alabama-reef-inshore",
+      "technicalGear": true,
+      "guideUrl": "/trips/gulf-shores-alabama-reef-inshore/",
+      "seasonNote": "June through August is peak red snapper and king mackerel season on offshore reefs; spring and fall offer prime cobia, triggerfish, bull redfish at Perdido Pass, and calm inshore speckled trout in Wolf Bay and Perdido Bay.",
+      "seasonWindows": [
+        {
+          "months": [
+            6,
+            7,
+            8
+          ],
+          "label": "Federal red snapper & summer reef charters",
+          "source": "gov-al-reef-snapper"
+        },
+        {
+          "months": [
+            3,
+            4,
+            5,
+            9,
+            10,
+            11
+          ],
+          "label": "Spring cobia, fall bull redfish & inshore bays",
+          "source": "gov-al-reef-snapper"
+        }
+      ],
+      "tripTypeIds": [],
+      "tripStyleIds": [
+        "inshore-flats",
+        "offshore-bluewater",
+        "bottom-combo",
+        "bank-wading"
+      ],
+      "operator": {
+        "name": "Outdoor Alabama — Marine Resources & Artificial Reef Permit Zones",
+        "type": "Research source",
+        "url": "https://www.outdooralabama.com/saltwater-fishing/artificial-reefs",
+        "note": "A research resource, not a booked trip or Atlas operator partnership. Confirm all inclusions and availability independently."
+      },
+      "coordinates": [
+        -87.5542,
+        30.2697
+      ],
+      "locationPrecision": "waterbody",
+      "locationSource": "USGS GNIS / Outdoor Alabama Perdido Pass",
+      "speciesIds": [
+        "amberjack",
+        "red-drum",
+        "spotted-seatrout"
+      ],
+      "speciesEvidence": [
+        {
+          "speciesId": "amberjack",
+          "commonName": "Amberjack",
+          "sourceUrls": [
+            "https://www.outdooralabama.com/saltwater-fishing/artificial-reefs"
+          ],
+          "scopeNotes": [
+            "Source-linked from official state fisheries agency reference. Confirm exact local access and current regulations before departure."
+          ],
+          "status": "existing-source-linked",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "red-drum",
+          "commonName": "Red drum",
+          "sourceUrls": [
+            "https://www.outdooralabama.com/saltwater-fishing/artificial-reefs"
+          ],
+          "scopeNotes": [
+            "Source-linked from official state fisheries agency reference. Confirm exact local access and current regulations before departure."
+          ],
+          "status": "existing-source-linked",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "spotted-seatrout",
+          "commonName": "Spotted seatrout",
+          "sourceUrls": [
+            "https://www.outdooralabama.com/saltwater-fishing/artificial-reefs"
+          ],
+          "scopeNotes": [
+            "Source-linked from official state fisheries agency reference. Confirm exact local access and current regulations before departure."
+          ],
+          "status": "existing-source-linked",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        }
+      ],
+      "speciesReview": {
+        "status": "source-linked",
+        "reviewed": "2026-12-12",
+        "seasonStatus": "unverified",
+        "methodStatus": "unverified"
+      },
+      "speciesResearchUrls": [
+        "https://www.outdooralabama.com/saltwater-fishing/artificial-reefs"
+      ]
+    },
+    {
+      "id": "nantucket-massachusetts-striped-bass",
+      "name": "Nantucket, Massachusetts",
+      "region": "United States",
+      "species": [
+        "Striped bass",
+        "Atlantic bonito"
+      ],
+      "styles": [
+        "guidedboat",
+        "bank"
+      ],
+      "defaultStyle": "guidedboat",
+      "climate": "cool",
+      "tripProfile": "nantucket-massachusetts-striped-bass",
+      "technicalGear": true,
+      "guideUrl": "/trips/nantucket-massachusetts-striped-bass/",
+      "seasonNote": "Late May through June brings migrating striped bass onto warm flats and rips; July and August hold bluefish and Atlantic bonito along Great Point and Tuckernuck; September through mid-October is the legendary fall run for screaming false albacore and fattening stripers.",
+      "seasonWindows": [
+        {
+          "months": [
+            5,
+            6,
+            7
+          ],
+          "label": "Spring–summer striped bass & bluefish rips",
+          "source": "gov-mass-nantucket"
+        },
+        {
+          "months": [
+            8,
+            9,
+            10
+          ],
+          "label": "Atlantic bonito, false albacore & fall run",
+          "source": "gov-mass-nantucket"
+        }
+      ],
+      "tripTypeIds": [],
+      "tripStyleIds": [
+        "offshore-bluewater",
+        "surf-pier",
+        "fly-fishing",
+        "bank-wading"
+      ],
+      "operator": {
+        "name": "MassWildlife & DMF — Massachusetts Saltwater Fishing Regulations",
+        "type": "Research source",
+        "url": "https://www.mass.gov/info-details/recreational-saltwater-fishing-regulations",
+        "note": "A research resource, not a booked trip or Atlas operator partnership. Confirm all inclusions and availability independently."
+      },
+      "coordinates": [
+        -70.0486,
+        41.3901
+      ],
+      "locationPrecision": "waterbody",
+      "locationSource": "USGS GNIS / Mass DMF Great Point Nantucket",
+      "speciesIds": [
+        "striped-bass",
+        "atlantic-bonito"
+      ],
+      "speciesEvidence": [
+        {
+          "speciesId": "striped-bass",
+          "commonName": "Striped bass",
+          "sourceUrls": [
+            "https://www.mass.gov/info-details/recreational-saltwater-fishing-regulations"
+          ],
+          "scopeNotes": [
+            "Source-linked from official state fisheries agency reference. Confirm exact local access and current regulations before departure."
+          ],
+          "status": "existing-source-linked",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
+          "speciesId": "atlantic-bonito",
+          "commonName": "Atlantic bonito",
+          "sourceUrls": [
+            "https://www.mass.gov/info-details/recreational-saltwater-fishing-regulations"
+          ],
+          "scopeNotes": [
+            "Source-linked from official state fisheries agency reference. Confirm exact local access and current regulations before departure."
+          ],
+          "status": "existing-source-linked",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        }
+      ],
+      "speciesReview": {
+        "status": "source-linked",
+        "reviewed": "2026-12-12",
+        "seasonStatus": "unverified",
+        "methodStatus": "unverified"
+      },
+      "speciesResearchUrls": [
+        "https://www.mass.gov/info-details/recreational-saltwater-fishing-regulations"
       ]
     },
     {
@@ -138304,6 +139005,318 @@
       "decision": "consider"
     },
     {
+      "id": "bristol-bay-alaska-sockeye-kit-1",
+      "name": "8-weight and 6-weight fly outfits",
+      "group": "Trip-specific decisions",
+      "why": "8wt for sockeye/coho and heavy streamers; 6wt with floating line for beads, eggs, and dry flies. Covers every drainage condition from heavy salmon current to technical trout seams.",
+      "query": "8 weight fly rod saltwater freshwater salmon",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "bristol-bay-alaska-sockeye",
+      "qty": "one",
+      "confirm": true,
+      "decision": "confirm"
+    },
+    {
+      "id": "bristol-bay-alaska-sockeye-kit-2",
+      "name": "Rubber-soled wading boots (non-felt)",
+      "group": "Trip-specific decisions",
+      "why": "Rubber lug sole with aluminum bars or carbide studs; felt is illegal in Alaska. Mandatory under Alaska statewide invasive-species rules.",
+      "query": "rubber sole wading boots fishing",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "bristol-bay-alaska-sockeye",
+      "qty": "one",
+      "confirm": false,
+      "decision": "must"
+    },
+    {
+      "id": "bristol-bay-alaska-sockeye-kit-3",
+      "name": "Waterproof 40–50 lb soft duffel & storm shell",
+      "group": "Trip-specific decisions",
+      "why": "Soft-sided waterproof duffel (no hard rollers) plus 3-layer Gore-Tex wading jacket. Floatplane cargo holds require soft bags and Bristol Bay weather shifts fast.",
+      "query": "waterproof duffel bag fishing travel",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "bristol-bay-alaska-sockeye",
+      "qty": "one",
+      "confirm": false,
+      "decision": "must"
+    },
+    {
+      "id": "bristol-bay-alaska-sockeye-kit-4",
+      "name": "Alaska sport fishing licence & king stamp check",
+      "group": "Trip-specific decisions",
+      "why": "Current ADF&G resident or non-resident sport licence plus King Salmon Stamp if targeting kings. Required on all Bristol Bay waters; confirm current drainage bag limits and single-hook rules before arrival.",
+      "query": "waterproof fishing license holder lanyard",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "bristol-bay-alaska-sockeye",
+      "qty": "one",
+      "confirm": false,
+      "decision": "must"
+    },
+    {
+      "id": "baffin-bay-texas-trophy-trout-kit-1",
+      "name": "7'0\" medium-light fast casting or spinning rod",
+      "group": "Trip-specific decisions",
+      "why": "Paired with 20–30 lb braid and 20 lb fluorocarbon leader for long casts into coastal wind. Delivers accurate casts with soft plastics, suspending twitchbaits, and topwaters while wading.",
+      "query": "inshore saltwater spinning rod medium light",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "baffin-bay-texas-trophy-trout",
+      "qty": "one",
+      "confirm": true,
+      "decision": "confirm"
+    },
+    {
+      "id": "baffin-bay-texas-trophy-trout-kit-2",
+      "name": "Hard-sole wade boots & ray guards",
+      "group": "Trip-specific decisions",
+      "why": "Puncture-resistant wade boots (plus breathable stockingfoot waders Nov–Mar). Protects against jagged worm-rock reefs and southern stingrays.",
+      "query": "saltwater wading boots stingray guards",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "baffin-bay-texas-trophy-trout",
+      "qty": "one",
+      "confirm": false,
+      "decision": "must"
+    },
+    {
+      "id": "baffin-bay-texas-trophy-trout-kit-3",
+      "name": "Polarized amber/copper sunglasses & buff",
+      "group": "Trip-specific decisions",
+      "why": "Wrap-around polarized lenses tuned for green-brown bay water. Essential for spotting submerged rock ledges, grass transitions, and cruising redfish.",
+      "query": "polarized fishing sunglasses copper lens",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "baffin-bay-texas-trophy-trout",
+      "qty": "one",
+      "confirm": false,
+      "decision": "must"
+    },
+    {
+      "id": "baffin-bay-texas-trophy-trout-kit-4",
+      "name": "Fluorocarbon leader, pliers & wade stringer/lip grip",
+      "group": "Trip-specific decisions",
+      "why": "20 lb fluorocarbon leader, corrosion-resistant pliers, and catch-and-release landing net or lip grip. Protects line around serpulid worm rocks and speeds safe release of trophy speckled trout.",
+      "query": "saltwater fishing pliers 20lb fluorocarbon leader",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "baffin-bay-texas-trophy-trout",
+      "qty": "one",
+      "confirm": true,
+      "decision": "confirm"
+    },
+    {
+      "id": "apalachicola-bay-florida-inshore-kit-1",
+      "name": "7'0\" medium-fast inshore spinning outfit",
+      "group": "Trip-specific decisions",
+      "why": "2500–3000 reel, 15 lb braid, 20–25 lb fluorocarbon leader. Handles oyster-bar abrasion around slot redfish, trout, and tripletail.",
+      "query": "inshore saltwater spinning combo 3000",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "apalachicola-bay-florida-inshore",
+      "qty": "one",
+      "confirm": true,
+      "decision": "confirm"
+    },
+    {
+      "id": "apalachicola-bay-florida-inshore-kit-2",
+      "name": "Weedless paddle tails, topwaters & popping corks",
+      "group": "Trip-specific decisions",
+      "why": "3–4 inch soft plastics on 1/8–1/4 oz jigheads plus walk-the-dog topwaters. Lets you fish shallow oyster reefs cleanly without constant snags.",
+      "query": "saltwater paddle tail swimbait jighead",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "apalachicola-bay-florida-inshore",
+      "qty": "one",
+      "confirm": false,
+      "decision": "consider"
+    },
+    {
+      "id": "apalachicola-bay-florida-inshore-kit-3",
+      "name": "UPF sun protection & polarized green/amber shades",
+      "group": "Trip-specific decisions",
+      "why": "Long-sleeve UPF 50 shirt, sun gloves, brimmed hat, polarized sunglasses. Essential for glare off open Gulf bays and sight-casting tripletail.",
+      "query": "upf 50 fishing hoodie sun shirt",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "apalachicola-bay-florida-inshore",
+      "qty": "one",
+      "confirm": false,
+      "decision": "must"
+    },
+    {
+      "id": "apalachicola-bay-florida-inshore-kit-4",
+      "name": "Fluorocarbon leader, dehooking tool & FWC licence check",
+      "group": "Trip-specific decisions",
+      "why": "20–30 lb fluorocarbon leader, stainless dehooking pliers, and current Florida saltwater licence unless covered by a licensed charter. Oyster bars abrade light braid quickly and saltwater shoreline or private-boat anglers need an FWC licence.",
+      "query": "saltwater dehooking tool fluorocarbon leader",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "apalachicola-bay-florida-inshore",
+      "qty": "one",
+      "confirm": true,
+      "decision": "confirm"
+    },
+    {
+      "id": "chandeleur-islands-louisiana-marsh-kit-1",
+      "name": "Two 7'0\" inshore rods (spinning & casting) or 8wt fly rod",
+      "group": "Trip-specific decisions",
+      "why": "Always bring a backup rod; 15–20 lb braid and 20–30 lb fluorocarbon leader. There is no tackle shop 25 miles offshore if a rod tip breaks on day one.",
+      "query": "saltwater travel fishing rod inshore",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "chandeleur-islands-louisiana-marsh",
+      "qty": "one",
+      "confirm": false,
+      "decision": "must"
+    },
+    {
+      "id": "chandeleur-islands-louisiana-marsh-kit-2",
+      "name": "Hard-sole wade boots & wading belt",
+      "group": "Trip-specific decisions",
+      "why": "Zip-up neoprene/rubber-sole flats boots with plier holster and lip grip. Long wades over oyster shell patches and stingray-inhabited sandbars.",
+      "query": "flats fishing wading boots neoprene",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "chandeleur-islands-louisiana-marsh",
+      "qty": "one",
+      "confirm": false,
+      "decision": "must"
+    },
+    {
+      "id": "chandeleur-islands-louisiana-marsh-kit-3",
+      "name": "Topwater plugs, gold spoons & soft plastics",
+      "group": "Trip-specific decisions",
+      "why": "Bone/chartreuse walk-the-dog topwaters, 1/4–1/2 oz gold weedless spoons, shrimp lures. Proven producers across shallow turtle-grass flats and outer surf troughs.",
+      "query": "saltwater topwater lure fishing",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "chandeleur-islands-louisiana-marsh",
+      "qty": "one",
+      "confirm": false,
+      "decision": "consider"
+    },
+    {
+      "id": "chandeleur-islands-louisiana-marsh-kit-4",
+      "name": "Dry bag, wading lip grip & Louisiana saltwater licence",
+      "group": "Trip-specific decisions",
+      "why": "Waterproof boat dry bag, floating pliers/lip grip, and current LDWF saltwater licence. Mothership skiff runs soak open gear bags, and barrier-island waders need hands-free tackle and valid Louisiana credentials.",
+      "query": "waterproof dry bag saltwater fishing",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "chandeleur-islands-louisiana-marsh",
+      "qty": "one",
+      "confirm": false,
+      "decision": "must"
+    },
+    {
+      "id": "gulf-shores-alabama-reef-inshore-kit-1",
+      "name": "Non-marking deck shoes & polarized sunglasses",
+      "group": "Trip-specific decisions",
+      "why": "Light-colored grip soles that won't scuff boat fiberglass; polarized blue/grey lenses. Standard offshore charter safety and glare protection over bright Gulf water.",
+      "query": "non marking fishing deck shoes",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "gulf-shores-alabama-reef-inshore",
+      "qty": "one",
+      "confirm": false,
+      "decision": "must"
+    },
+    {
+      "id": "gulf-shores-alabama-reef-inshore-kit-2",
+      "name": "Motion-sickness prep & UPF sun layer",
+      "group": "Trip-specific decisions",
+      "why": "Take seasickness medication the night before if prone; pack breathable UPF sun hoodie. Summer Gulf swells and midday sun drain energy fast on 6–8 hour runs.",
+      "query": "upf 50 fishing hoodie sun protection",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "gulf-shores-alabama-reef-inshore",
+      "qty": "one",
+      "confirm": false,
+      "decision": "must"
+    },
+    {
+      "id": "gulf-shores-alabama-reef-inshore-kit-3",
+      "name": "Hard cooler with ice left in vehicle",
+      "group": "Trip-specific decisions",
+      "why": "45–65 qt cooler stocked with ice at the marina parking lot. Keeps freshly filleted snapper and triggerfish cold on the drive home.",
+      "query": "insulated fishing cooler 50 quart",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "gulf-shores-alabama-reef-inshore",
+      "qty": "one",
+      "confirm": false,
+      "decision": "consider"
+    },
+    {
+      "id": "gulf-shores-alabama-reef-inshore-kit-4",
+      "name": "Confirm captain tackle, reef permit & venting/descending gear",
+      "group": "Trip-specific decisions",
+      "why": "Confirm whether the charter provides offshore rods, Alabama Reef Fish Endorsement coverage, and required descending or venting tools. Federal Gulf reef-fish rules require barotrauma descending or venting gear onboard for reef species.",
+      "query": "fish descending device saltwater reef fishing",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "gulf-shores-alabama-reef-inshore",
+      "qty": "one",
+      "confirm": true,
+      "decision": "confirm"
+    },
+    {
+      "id": "nantucket-massachusetts-striped-bass-kit-1",
+      "name": "7'6\" medium-heavy spinning rod (boat) or 9–10' surf rod (beach)",
+      "group": "Trip-specific decisions",
+      "why": "4000–5000 sealed saltwater reel with smooth drag, 20–30 lb braid, 20 lb fluoro leader. Needed to handle blistering 100-yard runs from false albacore and heavy rip currents.",
+      "query": "sealed saltwater spinning reel 4000",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "nantucket-massachusetts-striped-bass",
+      "qty": "one",
+      "confirm": true,
+      "decision": "confirm"
+    },
+    {
+      "id": "nantucket-massachusetts-striped-bass-kit-2",
+      "name": "Epoxy jigs, metal tins & slim minnow plugs",
+      "group": "Trip-specific decisions",
+      "why": "3/4–1.5 oz resin/epoxy jigs and narrow silver metals matching sand eels and anchovies. Cuts through New England ocean wind and matches finicky fall-run baitfish.",
+      "query": "epoxy jig fishing lure false albacore",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "nantucket-massachusetts-striped-bass",
+      "qty": "one",
+      "confirm": false,
+      "decision": "consider"
+    },
+    {
+      "id": "nantucket-massachusetts-striped-bass-kit-3",
+      "name": "Windproof spray jacket & polarized grey/green glasses",
+      "group": "Trip-specific decisions",
+      "why": "Breathable foul-weather shell for rip spray and chilly autumn mornings. Nantucket Sound chop and autumn winds soak anglers quickly on center consoles.",
+      "query": "saltwater boat spray jacket waterproof",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "nantucket-massachusetts-striped-bass",
+      "qty": "one",
+      "confirm": false,
+      "decision": "must"
+    },
+    {
+      "id": "nantucket-massachusetts-striped-bass-kit-4",
+      "name": "Inline circle hooks, dehooking pliers & MA saltwater permit",
+      "group": "Trip-specific decisions",
+      "why": "Inline non-offset circle hooks for any natural bait, long-nose pliers, and current Massachusetts recreational saltwater permit. Massachusetts DMF requires inline circle hooks when using natural bait for striped bass and enforces slot limits.",
+      "query": "inline circle hooks saltwater striped bass",
+      "essential": true,
+      "scope": "trip",
+      "tripId": "nantucket-massachusetts-striped-bass",
+      "qty": "one",
+      "confirm": false,
+      "decision": "must"
+    },
+    {
       "id": "kabinakagami-lake-fly-in-kit-1",
       "name": "Access and transfer plan",
       "group": "Trip-specific decisions",
@@ -148085,8 +149098,9 @@
         "canonicalPath": "/north-america/canada/ontario/lake-simcoe-ice-fishing/",
         "contentTier": "preparation-brief",
         "fish": [
-          "Yellow perch",
-          "Smallmouth bass"
+          "Lake trout",
+          "Lake whitefish",
+          "Yellow perch"
         ],
         "candidateTargets": "Perch / lake trout candidates",
         "tripTypeIds": [],
@@ -156124,6 +157138,153 @@
         ]
       },
       {
+        "id": "bristol-bay-alaska-sockeye",
+        "title": "Bristol Bay, Alaska: Fly-In Sockeye Salmon & Rainbow Trout",
+        "place": "Bristol Bay",
+        "country": "United States",
+        "region": "North America",
+        "state": "Alaska",
+        "subregion": "Alaska",
+        "canonicalPath": "/trips/bristol-bay-alaska-sockeye/",
+        "contentTier": "detailed-guide",
+        "fish": [
+          "Sockeye salmon",
+          "Rainbow trout",
+          "Arctic grayling",
+          "Coho salmon"
+        ],
+        "candidateTargets": null,
+        "tripTypeIds": [],
+        "tripTypeNames": [],
+        "tripStyleIds": [
+          "fly-fishing",
+          "river-float",
+          "remote-lodge",
+          "bank-wading",
+          "river-fishing"
+        ]
+      },
+      {
+        "id": "baffin-bay-texas-trophy-trout",
+        "title": "Baffin Bay, Texas: Trophy Spotted Seatrout & Redfish Flats",
+        "place": "Baffin Bay",
+        "country": "United States",
+        "region": "North America",
+        "state": "Texas",
+        "subregion": "Texas",
+        "canonicalPath": "/trips/baffin-bay-texas-trophy-trout/",
+        "contentTier": "detailed-guide",
+        "fish": [
+          "Spotted seatrout",
+          "Red drum"
+        ],
+        "candidateTargets": null,
+        "tripTypeIds": [],
+        "tripTypeNames": [],
+        "tripStyleIds": [
+          "inshore-flats",
+          "fly-fishing",
+          "bank-wading"
+        ]
+      },
+      {
+        "id": "apalachicola-bay-florida-inshore",
+        "title": "Apalachicola Bay, Florida: Redfish, Speckled Trout & Tripletail",
+        "place": "Apalachicola Bay",
+        "country": "United States",
+        "region": "North America",
+        "state": "Florida",
+        "subregion": "Florida",
+        "canonicalPath": "/trips/apalachicola-bay-florida-inshore/",
+        "contentTier": "detailed-guide",
+        "fish": [
+          "Red drum",
+          "Spotted seatrout"
+        ],
+        "candidateTargets": null,
+        "tripTypeIds": [],
+        "tripTypeNames": [],
+        "tripStyleIds": [
+          "inshore-flats",
+          "fly-fishing",
+          "sight-fishing",
+          "bank-wading"
+        ]
+      },
+      {
+        "id": "chandeleur-islands-louisiana-marsh",
+        "title": "Chandeleur Islands, Louisiana: Mothership Wade-Fishing for Redfish & Trout",
+        "place": "Chandeleur Islands",
+        "country": "United States",
+        "region": "North America",
+        "state": "Louisiana",
+        "subregion": "Louisiana",
+        "canonicalPath": "/trips/chandeleur-islands-louisiana-marsh/",
+        "contentTier": "detailed-guide",
+        "fish": [
+          "Spotted seatrout",
+          "Red drum"
+        ],
+        "candidateTargets": null,
+        "tripTypeIds": [],
+        "tripTypeNames": [],
+        "tripStyleIds": [
+          "inshore-flats",
+          "surf-pier",
+          "fly-fishing",
+          "bank-wading"
+        ]
+      },
+      {
+        "id": "gulf-shores-alabama-reef-inshore",
+        "title": "Gulf Shores & Orange Beach, Alabama: Red Snapper Reefs & Inshore Pass",
+        "place": "Gulf Shores & Orange Beach",
+        "country": "United States",
+        "region": "North America",
+        "state": "Alabama",
+        "subregion": "Alabama",
+        "canonicalPath": "/trips/gulf-shores-alabama-reef-inshore/",
+        "contentTier": "detailed-guide",
+        "fish": [
+          "Amberjack",
+          "Red drum",
+          "Spotted seatrout"
+        ],
+        "candidateTargets": null,
+        "tripTypeIds": [],
+        "tripTypeNames": [],
+        "tripStyleIds": [
+          "inshore-flats",
+          "offshore-bluewater",
+          "bottom-combo",
+          "bank-wading"
+        ]
+      },
+      {
+        "id": "nantucket-massachusetts-striped-bass",
+        "title": "Nantucket, Massachusetts: Great Point Striped Bass, Bonito & False Albacore",
+        "place": "Nantucket",
+        "country": "United States",
+        "region": "North America",
+        "state": "Massachusetts",
+        "subregion": "Massachusetts",
+        "canonicalPath": "/trips/nantucket-massachusetts-striped-bass/",
+        "contentTier": "detailed-guide",
+        "fish": [
+          "Striped bass",
+          "Atlantic bonito"
+        ],
+        "candidateTargets": null,
+        "tripTypeIds": [],
+        "tripTypeNames": [],
+        "tripStyleIds": [
+          "offshore-bluewater",
+          "surf-pier",
+          "fly-fishing",
+          "bank-wading"
+        ]
+      },
+      {
         "id": "kabinakagami-lake-fly-in",
         "title": "Kabinakagami Lake: Fly-In Lodge Fishing in Ontario",
         "place": "Kabinakagami Lake / White River air base",
@@ -158031,8 +159192,8 @@
   ],
   "continentalCoverage": {
     "North America": {
-      "profiles": 551,
-      "guides": 24,
+      "profiles": 557,
+      "guides": 30,
       "sourceBriefs": 48,
       "preparationBriefs": 479,
       "countries": 16

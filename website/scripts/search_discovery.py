@@ -704,6 +704,67 @@ MAX_1210_PM = {
 }
 ANSWER_PAGES += [path for paths in MAX_1210_PM.values() for path in paths]
 
+MAX_1213_C1 = {
+    'Waters and trip guides': [
+        '/trip-types/lake-of-the-woods-sleeper-house/',
+        '/north-america/canada/ontario/lake-simcoe-ice-fishing/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1213_C1.values() for path in paths]
+
+FIXED_GEO_QA = [
+    (
+        'What should I pack for a Minnesota ice fishing rental house?',
+        '/guides/minnesota-ice-fishing-packing-list/',
+        'Pack warm outer layers, waterproof insulated boots, dry spare socks, food, water, ice picks, and your Minnesota fishing license. Add bedding and cookware for a sleeper house unless listed in writing. Minnesota DNR advises at least 4 inches of new, clear ice for foot travel and 20+ inches for a heavy-duty truck with a wheelhouse.'
+    ),
+    (
+        'How do I choose between a guided ice fishing trip and a rental fish house?',
+        '/trip-types/lake-of-the-woods-sleeper-house/',
+        'Choose a guided day trip when you want mobile hole-hopping, sonar coaching, tackle, and a guide moving you onto active fish. Choose a rental sleeper fish house on Lake of the Woods for heated overnight shelter, bunks, and multi-day comfort when you can rig your own lines. Verify MN DNR ice minimums and written inclusions.'
+    ),
+    (
+        'What should I wear for my first ice fishing trip?',
+        '/environments/ice-fishing/',
+        'Dress in moisture-wicking wool or synthetic base layers, an insulating fleece mid-layer, windproof insulated bibs and parka, waterproof insulated boots with room for warm socks, and a warm hat and gloves. Keep dry spare socks and wearable ice picks accessible, and check local ice reports before stepping onto frozen water.'
+    ),
+    (
+        'How do I plan a beginner rainbow trout fishing trip?',
+        '/species/rainbow-trout/',
+        'Start on a stocked public lake, gentle tailwater, or beginner river access listed by your state agency. Confirm open dates, valid licence and trout stamp, and whether bait or single barbless hooks apply. Match light spinning or 4-to-5-weight fly tackle to current depth, and review rainbow trout biology and state rules first.'
+    ),
+    (
+        'Where should a beginner look for largemouth bass?',
+        '/species/largemouth-bass/',
+        'Start at a public pier or shoreline next to aquatic plants, weed edges, lily pads, and fallen wood, which Minnesota DNR highlights as primary largemouth bass cover. In hot summer weather, move casts toward deeper, cooler drop-offs and shaded edges rather than fishing only warm shallow banks.'
+    ),
+    (
+        'What does tailing redfish mean for sight fishing?',
+        '/trip-types/sight-fishing/',
+        'A tailing redfish is a red drum tipping head-down to forage for crabs and shrimp in shallow grass flats, lifting its tail above the surface. Texas Parks and Wildlife notes this typically happens in 1 to 4 feet of water along vegetated bay edges, giving sight-fishing anglers a clear visual target.'
+    ),
+    (
+        'What should I know before my first tarpon fishing trip?',
+        '/guides/first-tarpon-fishing-trip/',
+        'Confirm your region, skiff or pass method, and weather backup with your captain. Under Florida FWC rules, tarpon are catch-and-release only, fish over 40 inches must remain in the water, gear is hook-and-line only, and multiple hooks with natural bait are prohibited. One annual tarpon tag applies only to a record attempt.'
+    ),
+    (
+        'How do I prepare for lake trout ice fishing?',
+        '/north-america/canada/ontario/lake-simcoe-ice-fishing/',
+        'Confirm the winter open season and local ice reports first—for example, Ontario FMZ 16 opens Lake Simcoe lake trout and lake whitefish January 1 to March 15 (limit S-2 / C-1) with mandatory ice hut removal by March 15. Use medium-heavy ice rods, tube jigs or spoons for deep basins, flasher/sonar, and verified ice-safety gear.'
+    ),
+    (
+        'What is sight fishing and how do beginners start?',
+        '/trip-types/sight-fishing/',
+        'Sight fishing means spotting a fish, shadow, wake, or tail before casting rather than blind-casting. Beginners start with polarized sunglasses, a dark-underbrim hat, angled sun behind the shoulder, quiet wading or poling, and short accurate casts placed ahead of moving fish in clear shallow water.'
+    ),
+    (
+        'What should I know before an Atlantic salmon fishing trip?',
+        '/species/atlantic-salmon/',
+        'Confirm the named river, open dates, catch-and-release or retention tag rules, single-barbless fly-only restrictions, and whether non-residents must hire a licensed guide. For example, Newfoundland and Labrador sets a non-resident salmon licence at CAD 80 plus vendor fee and HST and requires guides on scheduled salmon rivers.'
+    ),
+]
+
 
 
 def feeds(dist, pages, root, origin):
@@ -804,9 +865,14 @@ def feeds(dist, pages, root, origin):
     for topic, paths in MAX_1210_PM.items():
         topics.setdefault(topic, [])
         topics[topic] += paths
+    for topic, paths in MAX_1213_C1.items():
+        topics.setdefault(topic, [])
+        topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
     topics['Tide charts'] = ['/tides/'] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)
-    lines=['# Castward','','> Fishing trip guides, water guides, gear comparisons, and planning tools.','','Castward publishes destination and preparation information. Each fee, date and limit names the fisheries agency page it came from and the date we checked it. Confirm current rules with the cited fisheries authority.','','Full text answers and FAQs for the main pages: '+origin+'/llms-full.txt','How we check facts and correct errors: '+origin+'/about/']
+    lines=['# Castward','','> Fishing trip guides, water guides, gear comparisons, and planning tools.','','Castward publishes destination and preparation information. Each fee, date and limit names the fisheries agency page it came from and the date we checked it. Confirm current rules with the cited fisheries authority.','','Full text answers and FAQs for the main pages: '+origin+'/llms-full.txt','How we check facts and correct errors: '+origin+'/about/','','## Quick answers to common fishing trip questions','']
+    for q_text, q_path, q_ans in FIXED_GEO_QA:
+        lines.append(f'- **{q_text}** {q_ans} ({origin + q_path})')
     seen=set()
     for topic, paths in topics.items():
         lines += ['', '## ' + topic, '']

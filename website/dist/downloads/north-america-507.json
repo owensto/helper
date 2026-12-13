@@ -110385,8 +110385,9 @@
       ],
       "climate": "cold",
       "fish": [
-        "Yellow perch",
-        "Smallmouth bass"
+        "Lake trout",
+        "Lake whitefish",
+        "Yellow perch"
       ],
       "candidateTargets": "Perch / lake trout candidates",
       "summary": "See Lake Simcoe in winter on a guided ice fishing outing. Spend an Ontario day watching the line for a bite beneath the ice.",
@@ -110394,16 +110395,21 @@
       "evidenceDepth": "Production brief; local fishery claims not yet verified",
       "catalogOrigin": "north-america-production-import",
       "sourceIds": [
-        "species-d3282b8c7ef7"
+        "species-80c97ad6108b",
+        "species-3b4e7cb05d96"
       ],
       "evidence": [
         {
-          "source": "species-d3282b8c7ef7",
-          "claim": "Yellow perch is documented in the linked fishery source. Check its named water or departure area."
+          "source": "species-80c97ad6108b",
+          "claim": "Lake trout is documented in the linked fishery source. Check its named water or departure area."
         },
         {
-          "source": "species-d3282b8c7ef7",
-          "claim": "Smallmouth bass is documented in the linked fishery source. Check its named water or departure area."
+          "source": "species-80c97ad6108b",
+          "claim": "Lake whitefish is documented in the linked fishery source. Check its named water or departure area."
+        },
+        {
+          "source": "species-80c97ad6108b",
+          "claim": "Yellow perch is documented in the linked fishery source. Check its named water or departure area."
         }
       ],
       "related": [
@@ -110418,7 +110424,7 @@
         "fieldTested": false,
         "independentExpertReviewed": false
       },
-      "season": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Current access and locally assessed ice conditions, not a month-only safety claim.",
+      "season": "Lake Simcoe (Ontario FMZ 16) winter lake trout, lake whitefish, and lake herring (cisco) open January 1 to March 15; yellow perch is open all year, and FMZ 16 ice huts must be removed by March 15.",
       "seasonWindows": [],
       "sections": [
         {
@@ -110509,124 +110515,167 @@
         "ice-fishing"
       ],
       "speciesIds": [
-        "yellow-perch",
-        "smallmouth-bass"
+        "lake-trout",
+        "lake-whitefish",
+        "yellow-perch"
       ],
       "speciesEvidence": [
+        {
+          "speciesId": "lake-trout",
+          "commonName": "Lake trout",
+          "sourceUrls": [
+            "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-16",
+            "https://www.ontario.ca/page/ice-fishing"
+          ],
+          "scopeNotes": [
+            "Ontario FMZ 16 Lake Simcoe exception opens lake trout January 1 to March 15 (limit S-2 / C-1)."
+          ],
+          "status": "reviewed-source",
+          "seasons": [
+            "January 1 to March 15 (winter ice season); second Saturday in May to September 30"
+          ],
+          "seasonStatus": "agency-verified",
+          "methods": [
+            "Ice jigging"
+          ],
+          "methodStatus": "agency-verified"
+        },
+        {
+          "speciesId": "lake-whitefish",
+          "commonName": "Lake whitefish",
+          "sourceUrls": [
+            "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-16",
+            "https://www.ontario.ca/page/ice-fishing"
+          ],
+          "scopeNotes": [
+            "Ontario FMZ 16 Lake Simcoe exception opens lake whitefish January 1 to March 15 with special limit S-2 / C-1."
+          ],
+          "status": "reviewed-source",
+          "seasons": [
+            "January 1 to March 15 (winter ice season); second Saturday in May to September 30"
+          ],
+          "seasonStatus": "agency-verified",
+          "methods": [
+            "Ice jigging"
+          ],
+          "methodStatus": "agency-verified"
+        },
         {
           "speciesId": "yellow-perch",
           "commonName": "Yellow perch",
           "sourceUrls": [
-            "https://www.ontario.ca/files/2025-10/stdprod-093556.pdf"
+            "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-16",
+            "https://www.ontario.ca/page/ice-fishing"
           ],
           "scopeNotes": [
-            "The source documents perch in the Lake Simcoe fishery. Check the source for the exact reach or departure area."
+            "Ontario FMZ 16 Lake Simcoe exception sets yellow perch open all year with limit S-50/day (100 possession) and C-25/day (50 possession)."
           ],
           "status": "reviewed-source",
-          "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
-        },
-        {
-          "speciesId": "smallmouth-bass",
-          "commonName": "Smallmouth bass",
-          "sourceUrls": [
-            "https://www.ontario.ca/files/2025-10/stdprod-093556.pdf"
+          "seasons": [
+            "Open all year"
           ],
-          "scopeNotes": [
-            "The source documents smallmouth bass in the Lake Simcoe fishery. Check the source for the exact reach or departure area."
+          "seasonStatus": "agency-verified",
+          "methods": [
+            "Ice jigging"
           ],
-          "status": "reviewed-source",
-          "seasons": [],
-          "seasonStatus": "unverified",
-          "methods": [],
-          "methodStatus": "unverified"
+          "methodStatus": "agency-verified"
         }
       ],
       "speciesReview": {
         "status": "source-linked",
         "reviewed": "2026-11-10",
-        "seasonStatus": "unverified",
+        "seasonStatus": "agency-verified",
         "methodStatus": "unverified"
       },
       "speciesResearchUrls": [
-        "https://www.ontario.ca/document/ontario-fishing-regulations-summary",
-        "https://www.ontario.ca/page/fisheries-management-zone-16-fmz-16",
-        "https://www.ontario.ca/files/2025-10/stdprod-093556.pdf",
-        "https://experience.simcoe.ca/things-to-do/summer/fishing/",
-        "https://ontariofishfinder.com/lakes/lake-simcoe-749193/",
-        "https://www.destinationontario.com/en-ca/articles/lake-simcoe-four-season-fishing-hot-spot",
-        "https://www.ontario.ca/document/lake-simcoe-15-year-monitoring-report/aquatic-life",
-        "https://www.fishingsimcoe.com/fish-species",
-        "https://lastlake.ca/lakes/simcoe/",
-        "https://files.ontario.ca/environment-and-energy/parks-and-protected-areas/mnr_bpp0251.pdf",
-        "https://data.ontario.ca/en/dataset/recreational-fishing-regulations-data",
-        "https://www.ontario.ca/page/ministers-10-year-report-lake-simcoe",
-        "https://www.exploregeorgina.ca/see-and-do/outdoor-activities/fishing",
-        "https://files.ontario.ca/environment-and-energy/parks-and-protected-areas/P4488-MD-Doc.pdf",
-        "https://ontarioangling.com/lake-simcoe/",
-        "https://laws-lois.justice.gc.ca/PDF/SOR-2007-237.pdf",
-        "https://www.publicdocs.mnr.gov.on.ca/srb/Pubs/TR-51.pdf",
-        "https://www.reddit.com/r/FishingOntario/comments/1qrjfpa/ice_fishing_lake_simcoe/",
-        "https://de.wikipedia.org/wiki/Lake_Simcoe",
-        "https://www.reddit.com/r/FishingOntario/comments/1ajke65",
-        "https://www.reddit.com/r/FishingForBeginners/comments/1xa9fcc/i_suck_or_the_water_sucks/",
-        "https://www.reddit.com/r/FishingOntario/comments/1r15kng/ice_fishing_location_tips/",
-        "https://en.wikipedia.org/wiki/Kempenfelt_Bay",
-        "https://www.reddit.com/r/barrie/comments/cfo6d4",
-        "https://www.reddit.com/r/FishingOntario/comments/1qu0oct/ice_fishing_lake_simcoe/",
-        "https://en.wikipedia.org/wiki/Lake_Simcoe",
-        "https://www.reddit.com/r/FishingOntario/comments/1lfv090",
-        "https://www.reddit.com/r/FishingOntario/comments/1o3ji7c",
-        "https://www.reddit.com/r/FishingOntario/comments/1vs4bxv/been_bass_fishing_my_whole_life_moved_to_barrie/",
-        "https://www.reddit.com/r/FishingOntario/comments/10id4wt",
-        "https://www.reddit.com/r/FishingOntario/comments/if09k1",
-        "https://en.wikipedia.org/wiki/Cook%27s_Bay_%28Ontario%29",
-        "https://en.wikipedia.org/wiki/Severn_Sound",
-        "https://www.reddit.com/r/Guelph/comments/1537weu",
-        "https://en.wikipedia.org/wiki/Musselman_Lake%2C_Ontario",
-        "https://apnews.com/article/a0175a1c3f5ae258822aa7cece89ed56",
-        "https://apnews.com/article/5f592f6b8a4acd3541b7c4c1cf97354a",
-        "https://apnews.com/article/e1d0bab613342737115c0033c06a72a8",
-        "https://news.ontario.ca/en/bulletin/1006315/ontario_protecting_lake_simcoe_fish_populations",
-        "https://uat.ontariogovernment.ca/page/fisheries-management-zone-16-fmz-16",
         "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-16",
-        "https://www.lioapplications.lrc.gov.on.ca/services/FishONLine/StockingList.aspx?diagnostics=false&fmz=16&json=true&lang=en&stock=AllSpecies",
-        "https://www.ontario.ca/document/lake-simcoe-protection-plan/aquatic-life",
-        "https://files.ontario.ca/mnrf-fishing-regulations-summary-en-2019-12-13.pdf",
-        "https://www.fishingsimcoe.com/fish-species/lake-trout",
-        "https://www.hookedontario.ca/waters/lake-simcoe-cooks-bay-ice-village",
-        "https://www.reddit.com/r/FishingOntario/comments/1w8a5ck/i_built_a_free_site_that_shows_every_mnrf/",
-        "https://www.reddit.com/r/FishingOntario/comments/1ivwvho",
-        "https://www.reddit.com/r/uwaterloo/comments/1d75gi5",
-        "https://www.reddit.com/r/FishingOntario/comments/1qni1qx/want_to_take_a_couple_softies_ice_fishing_where/",
-        "https://www.reddit.com/r/uwaterloo/comments/1wjyzbr/fishing_with_nerds_lake_simcoe_tomorrow_morning/",
-        "https://www.reddit.com/r/FishingOntario/comments/11mw7pv",
-        "https://www.reddit.com/r/askTO/comments/1hwkjyq",
-        "https://www.reddit.com/r/FishingOntario/comments/1h0w8yf",
-        "https://en.wikipedia.org/wiki/Lake_Simcoe_Region_Conservation_Authority",
-        "https://en.wikipedia.org/wiki/Canadian_Ice_Fishing_Championship"
+        "https://www.ontario.ca/page/ice-fishing",
+        "https://www.ontario.ca/page/fisheries-management-zone-16-fmz-16"
       ],
       "localDescription": {
         "place": "Lake Simcoe",
-        "reviewed": "2026-11-10",
-        "paragraphs": [
-          "The fishery source record for Lake Simcoe, Canada, identifies Yellow perch and Smallmouth bass. These are documented species in the linked research, not a promised catch list. Check the source's named water and scope when you select the target; a regional reference does not establish the same fishing opportunity at every access point.",
-          "For Lake Simcoe, compare a guided winter perch program with other proposed fish objectives as separate arrangements. Ask the provider to connect the target with current access, shelter and supplied equipment. A smallmouth record does not establish that a winter service targets that fish. Confirm transport and the conditions that would change the day. The source list cannot certify safe ice or justify buying a complete winter setup before the service is clear.",
-          "The local planning question is: Separate guided winter programs by target and confirm equipment provision."
-        ],
+        "reviewed": "2026-12-13",
+        "answerFirst": true,
+        "season": "Lake Simcoe (Ontario FMZ 16) winter lake trout, lake whitefish, and lake herring (cisco) open January 1 to March 15; yellow perch is open all year, and FMZ 16 ice huts must be removed by March 15.",
         "sourceUrls": [
-          "https://www.ontario.ca/files/2025-10/stdprod-093556.pdf"
+          "https://www.ontario.ca/document/ontario-fishing-regulations-summary/fisheries-management-zone-16",
+          "https://www.ontario.ca/page/ice-fishing",
+          "https://www.ontario.ca/page/fisheries-management-zone-16-fmz-16"
+        ],
+        "paragraphs": [
+          "Lake Simcoe sits in Ontario Fisheries Management Zone 16, where winter lake trout, lake whitefish, and lake herring open January 1 to March 15 with Sport limits of 2 fish each (Conservation 1). Yellow perch stays open all year, up to 2 ice lines are allowed, and huts come off by March 15.",
+          "To prepare for lake trout ice fishing on Lake Simcoe, confirm safe ice with a local hut operator first because the main basin freezes later than sheltered bays such as Cook's Bay. Lake trout and whitefish hold over deep basin mud and shoal edges, while yellow perch school in shallower bays; Ontario sets a Lake Simcoe yellow perch exception of 50 per day (100 in possession) on a Sport licence and 25 per day (50 in possession) on a Conservation licence. Smallmouth and largemouth bass are closed all winter in FMZ 16 (open fourth Saturday in June to November 30).",
+          "Ontario allows 2 lines while ice fishing on most waters, provided you stay within 60 metres (197 feet) and keep a clear, unobstructed view of both lines; mechanical spring hook-setting devices are prohibited within 30 metres (98 feet) of water. If you bring your own non-fabric hut or a fabric tent covering 7 square metres (75.4 square feet) or more in FMZ 16, free Ontario ice-hut registration is required with your registration number displayed at least 6.3 cm (2.5 inches) high on the outside, and all FMZ 16 huts must be removed by March 15 or earlier before breakup."
+        ],
+        "facts": [
+          [
+            "Lake trout (winter season & limit)",
+            "Open January 1 to March 15 (and 2nd Saturday in May to September 30); Sport 2, Conservation 1"
+          ],
+          [
+            "Lake whitefish & lake herring",
+            "Open January 1 to March 15; Lake Simcoe exception limit Sport 2, Conservation 1 (each species)"
+          ],
+          [
+            "Yellow perch (Lake Simcoe exception)",
+            "Open all year; Sport 50 in 1 day (100 possession), Conservation 25 in 1 day (50 possession)"
+          ],
+          [
+            "Ice fishing lines & hook-setters",
+            "Up to 2 lines within 60 m (197 ft) with clear view; no mechanical spring hook-setters within 30 m (98 ft)"
+          ],
+          [
+            "FMZ 16 ice hut registration",
+            "Free registration required for non-fabric huts or fabric tents >=7 m² (75.4 ft²); display number >=6.3 cm (2.5 in) high"
+          ],
+          [
+            "FMZ 16 ice hut removal deadline",
+            "Remove all ice huts by March 15 (or earlier before ice breakup); bass closed Dec 1 to late June"
+          ]
+        ],
+        "factSources": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "faqs": [
+          [
+            "When is lake trout ice fishing open on Lake Simcoe?",
+            "Under Ontario FMZ 16 Lake Simcoe exceptions, lake trout, lake whitefish, and lake herring (cisco) are open from January 1 to March 15 in winter, and again from the second Saturday in May to September 30."
+          ],
+          [
+            "What are the Lake Simcoe winter catch limits for lake trout, whitefish, and perch?",
+            "Sport licence limits are 2 lake trout, 2 lake whitefish, 2 lake herring, and 50 yellow perch per day (100 in possession). Conservation licence limits are 1 lake trout, 1 lake whitefish, 1 lake herring, and 25 yellow perch per day (50 in possession)."
+          ],
+          [
+            "How many lines can you use while ice fishing on Lake Simcoe?",
+            "Ontario allows 2 lines when ice fishing on most waters, as long as you remain within 60 metres (197 feet) of every line or tip-up with a clear, unobstructed view at all times."
+          ],
+          [
+            "When must ice huts be removed from Lake Simcoe?",
+            "Lake Simcoe is in Ontario Fisheries Management Zone 16, where ice huts must be removed by March 15—or earlier before ice breakup."
+          ],
+          [
+            "Do I need to register a portable ice tent on Lake Simcoe?",
+            "In FMZ 16, Ontario requires free ice-hut registration for any hut made of material other than fabric, or any fabric tent covering 7 square metres (75.4 square feet) or more when erected. Display the number at least 6.3 cm (2.5 inches) high on the exterior."
+          ],
+          [
+            "Can you ice fish for smallmouth bass on Lake Simcoe in winter?",
+            "No. In Ontario FMZ 16, largemouth and smallmouth bass are open only from the fourth Saturday in June to November 30, so bass are closed during the winter ice season."
+          ]
         ]
       },
       "indexAssessment": {
         "eligible": true,
         "verifiedSpeciesIds": [
-          "smallmouth-bass",
+          "lake-trout",
+          "lake-whitefish",
           "yellow-perch"
         ],
-        "descriptionWords": 141,
+        "descriptionWords": 255,
         "seasonSection": true,
         "canonicalPath": "/north-america/canada/ontario/lake-simcoe-ice-fishing/",
         "reasons": []
