@@ -35210,16 +35210,17 @@
       "evidenceDepth": "Production brief; local fishery claims not yet verified",
       "catalogOrigin": "north-america-production-import",
       "sourceIds": [
+        "species-075741e10efa",
         "species-c31610c2651b",
         "species-cec2ba7b9f55"
       ],
       "evidence": [
         {
-          "source": "species-c31610c2651b",
+          "source": "species-075741e10efa",
           "claim": "Smallmouth bass is documented in the linked fishery source. Check its named water or departure area."
         },
         {
-          "source": "species-cec2ba7b9f55",
+          "source": "species-075741e10efa",
           "claim": "Walleye is documented in the linked fishery source. Check its named water or departure area."
         }
       ],
@@ -35235,7 +35236,7 @@
         "fieldTested": false,
         "independentExpertReviewed": false
       },
-      "season": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Water level, temperature, structure, target and launch accessibility.",
+      "season": "Open year-round for walleye and smallmouth bass; Lake Sharpe walleye 15-inch minimum applies September 1 through June 30 and is lifted July 1 through August 31 (1 fish 20 inches or longer daily year-round).",
       "seasonWindows": [],
       "sections": [
         {
@@ -35335,7 +35336,9 @@
           "speciesId": "smallmouth-bass",
           "commonName": "Smallmouth bass",
           "sourceUrls": [
-            "https://gfp.sd.gov/parks/detail/west-bend-recreation-area/"
+            "https://gfp.sd.gov/UserDocs/nav/FishingHandbook_2026.pdf",
+            "https://gfp.sd.gov/parks/detail/west-bend-recreation-area/",
+            "https://gfp.sd.gov/UserDocs/nav/lakesharpe.pdf"
           ],
           "scopeNotes": [
             "The source documents smallmouth bass in the Lake Sharpe fishery. Check the source for the exact reach or departure area."
@@ -35350,7 +35353,9 @@
           "speciesId": "walleye",
           "commonName": "Walleye",
           "sourceUrls": [
-            "https://gfp.sd.gov/UserDocs/nav/lakesharpe.pdf"
+            "https://gfp.sd.gov/UserDocs/nav/FishingHandbook_2026.pdf",
+            "https://gfp.sd.gov/UserDocs/nav/lakesharpe.pdf",
+            "https://gfp.sd.gov/parks/detail/west-bend-recreation-area/"
           ],
           "scopeNotes": [
             "The source documents walleye in the Lake Sharpe fishery. Check the source for the exact reach or departure area."
@@ -35388,15 +35393,78 @@
       ],
       "localDescription": {
         "place": "Lake Sharpe",
-        "reviewed": "2026-11-10",
-        "paragraphs": [
-          "The fishery source record for Lake Sharpe, United States, identifies Smallmouth bass and Walleye. These are documented species in the linked research, not a promised catch list. Check the source's named water and scope when you select the target; a regional reference does not establish the same fishing opportunity at every access point.",
-          "Lake Sharpe should receive a separate itinerary from nearby Oahe. Ask the provider to identify the launch, intended reservoir stretch and choice between smallmouth and walleye. Compare how the proposed presentation affects the equipment supplied. Keep any current or release question attached to the named area instead of transferring advice from the neighboring reservoir. The source record supports fishery context, not a live assessment of access or boat conditions.",
-          "The local planning question is: Distinguish riverine reservoir conditions and launch selection from neighboring Oahe advice."
-        ],
+        "reviewed": "2026-12-13",
+        "answerFirst": true,
+        "season": "Open year-round for walleye and smallmouth bass; Lake Sharpe walleye 15-inch minimum applies September 1 through June 30 and is lifted July 1 through August 31 (1 fish 20 inches or longer daily year-round).",
         "sourceUrls": [
-          "https://gfp.sd.gov/parks/detail/west-bend-recreation-area/",
-          "https://gfp.sd.gov/UserDocs/nav/lakesharpe.pdf"
+          "https://gfp.sd.gov/UserDocs/nav/FishingHandbook_2026.pdf",
+          "https://gfp.sd.gov/UserDocs/nav/lakesharpe.pdf",
+          "https://gfp.sd.gov/parks/detail/west-bend-recreation-area/"
+        ],
+        "paragraphs": [
+          "South Dakota GFP sets Lake Sharpe walleye and sauger limits at 4 per day (8 in possession), with a 15-inch minimum from September 1 through June 30 and no minimum length in July and August. Only one walleye 20 inches or longer may be kept daily year-round; smallmouth and largemouth bass allow 5 per day.",
+          "Lake Sharpe is a narrow, current-driven Missouri River reservoir running between Oahe Dam at Pierre and Big Bend Dam at Fort Thompson, so boat control, sandbar edges, and tailrace current matter more than deep-basin trolling on neighboring Lake Oahe. Key public access includes the Oahe tailrace ramps near Pierre and West Bend Recreation Area along the middle reservoir.",
+          "Before launching, check two mandatory GFP safety and conservation rules in the 2026 South Dakota Fishing Handbook. First, Stanley County enforces a no-boating zone south of the Lake Oahe Powerhouse from the T-Dike downstream 2,100 feet inside the buoys, plus no-wake zones inside Oahe Marina and on the Bad River mouth up to the pedestrian footbridge. Second, Lake Sharpe is an Aquatic Invasive Species infested water (zebra mussel, Asian clam, Eurasian watermilfoil, rudd, purple loosestrife, and common reed), requiring full plug removal and draining before transport."
+        ],
+        "facts": [
+          [
+            "Walleye / sauger / saugeye daily & possession limit",
+            "4 fish daily, 8 in possession (combined); no more than 1 fish 20 inches or longer per day year-round"
+          ],
+          [
+            "Lake Sharpe seasonal walleye length rule",
+            "15-inch minimum length September 1 through June 30; no minimum length restriction during July and August"
+          ],
+          [
+            "Smallmouth & largemouth bass limit",
+            "5 fish daily (any combination), 10 in possession; open year-round on Missouri River Inland Waters"
+          ],
+          [
+            "Channel, flathead & blue catfish",
+            "Channel catfish 10 daily (20 poss.); flathead 5 daily (max 1 >=30 in); blue catfish 1 daily (1 poss.)"
+          ],
+          [
+            "Stanley County boat safety zones",
+            "No-boating zone south of Oahe Powerhouse (T-Dike to 2,100 ft downstream inside buoys); no-wake in Oahe Marina & Bad River mouth"
+          ],
+          [
+            "AIS infested water status",
+            "Listed infested with zebra mussel, Asian clam, Eurasian watermilfoil, rudd, purple loosestrife, and common reed — drain & pull plugs"
+          ]
+        ],
+        "factSources": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "faqs": [
+          [
+            "What is the walleye size limit on Lake Sharpe in South Dakota?",
+            "Under the 2026 South Dakota Fishing Handbook, Lake Sharpe has a 15-inch minimum length limit for walleye from September 1 through June 30, and no minimum length restriction during July and August. The daily cap of at most 1 walleye 20 inches or longer applies all year."
+          ],
+          [
+            "How many walleye can you keep on Lake Sharpe?",
+            "The combined daily limit for walleye, sauger, and saugeye on Lake Sharpe is 4 fish per day and 8 in possession, including no more than 1 fish 20 inches or longer in any single day statewide."
+          ],
+          [
+            "What is the smallmouth bass limit on Lake Sharpe?",
+            "Lake Sharpe follows South Dakota Missouri River Inland Waters limits of 5 largemouth or smallmouth bass per day in any combination and 10 in possession, with no closed season."
+          ],
+          [
+            "Are there no-boating or no-wake zones near Oahe Dam on Lake Sharpe?",
+            "Yes. Stanley County enforces a no-boating zone south of the Lake Oahe Powerhouse from the T-Dike south 2,100 feet inside the buoys, and no-wake zones inside Oahe Marina and from the Bad River mouth to the pedestrian footbridge."
+          ],
+          [
+            "Is Lake Sharpe an Aquatic Invasive Species infested water?",
+            "Yes. South Dakota GFP lists Lake Sharpe as infested with zebra mussels, Asian clams, Eurasian watermilfoil, rudd, purple loosestrife, and common reed, so anglers must pull drain plugs, drain all water, and clean boats and gear before leaving the access."
+          ],
+          [
+            "How is Lake Sharpe different from Lake Oahe for trip planning?",
+            "Lake Sharpe sits immediately downstream of Oahe Dam with stronger riverine current, shallower sandbar structure, and a seasonal 15-inch walleye minimum (Sept–June), whereas Lake Oahe has no 15-inch minimum and deeper coldwater basin structure."
+          ]
         ]
       },
       "indexAssessment": {
@@ -35405,7 +35473,7 @@
           "smallmouth-bass",
           "walleye"
         ],
-        "descriptionWords": 138,
+        "descriptionWords": 200,
         "seasonSection": true,
         "canonicalPath": "/north-america/united-states/south-dakota/lake-sharpe-walleye-and-reservoir-fishing/",
         "reasons": []
@@ -57630,15 +57698,17 @@
       "evidenceDepth": "Production brief; local fishery claims not yet verified",
       "catalogOrigin": "north-america-production-import",
       "sourceIds": [
-        "species-225b1b31bd4f"
+        "species-ae0daace6f01",
+        "species-225b1b31bd4f",
+        "species-a87b3c64ca58"
       ],
       "evidence": [
         {
-          "source": "species-225b1b31bd4f",
+          "source": "species-ae0daace6f01",
           "claim": "Brown trout is documented in the linked fishery source. Check its named water or departure area."
         },
         {
-          "source": "species-225b1b31bd4f",
+          "source": "species-ae0daace6f01",
           "claim": "Brook trout is documented in the linked fishery source. Check its named water or departure area."
         }
       ],
@@ -57654,7 +57724,7 @@
         "fieldTested": false,
         "independentExpertReviewed": false
       },
-      "season": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Flow releases, runoff, temperature and local presentation windows.",
+      "season": "Mainstem Batten Kill (NY line to Depot St. Bridge in Manchester): open second Saturday in April through October 31 (catch-and-release only for trout), closed to all fishing November 1 to opening day; East Branch open for harvest through September 30 and catch-and-release in October.",
       "seasonWindows": [],
       "sections": [
         {
@@ -57755,7 +57825,9 @@
           "speciesId": "sea-trout",
           "commonName": "Brown trout",
           "sourceUrls": [
-            "https://www.vtfishandwildlife.com/fish/fishing-opportunities/vermonts-fall-fishing"
+            "https://legislature.vermont.gov/statutes/section/10APPENDIX/002/00122",
+            "https://www.vtfishandwildlife.com/fish/fishing-opportunities/vermonts-fall-fishing",
+            "https://www.vtfishandwildlife.com/updated-fishing-regulations-overview"
           ],
           "scopeNotes": [
             "The source documents brown trout in the Battenkill / Vermont reach fishery. Check the source for the exact reach or departure area."
@@ -57770,7 +57842,9 @@
           "speciesId": "brook-trout",
           "commonName": "Brook trout",
           "sourceUrls": [
-            "https://www.vtfishandwildlife.com/fish/fishing-opportunities/vermonts-fall-fishing"
+            "https://legislature.vermont.gov/statutes/section/10APPENDIX/002/00122",
+            "https://www.vtfishandwildlife.com/fish/fishing-opportunities/vermonts-fall-fishing",
+            "https://www.vtfishandwildlife.com/updated-fishing-regulations-overview"
           ],
           "scopeNotes": [
             "The source documents brook trout in the Battenkill / Vermont reach fishery. Check the source for the exact reach or departure area."
@@ -57806,14 +57880,78 @@
       ],
       "localDescription": {
         "place": "Battenkill / Vermont reach",
-        "reviewed": "2026-11-10",
-        "paragraphs": [
-          "The fishery source record for Battenkill / Vermont reach, United States, identifies brown trout (Salmo trutta) and Brook trout. These are documented species in the linked research, not a promised catch list. Check the source's named water and scope when you select the target; a regional reference does not establish the same fishing opportunity at every access point.",
-          "The Vermont Battenkill trip needs a Vermont reach and a specific access agreement. Ask the provider to distinguish that section from the New York stretch before discussing the trout presentation. Brook and brown trout provide the species context, but they do not establish public entry at every bank. Confirm the walk, any wading and suitable footwear. Keep the route and current conditions beside the tackle choice instead of using a whole-river shortcut.",
-          "The local planning question is: Differentiate the Vermont stretch from New York and research wading access."
-        ],
+        "reviewed": "2026-12-13",
+        "answerFirst": true,
+        "season": "Mainstem Batten Kill (NY line to Depot St. Bridge in Manchester): open second Saturday in April through October 31 (catch-and-release only for trout), closed to all fishing November 1 to opening day; East Branch open for harvest through September 30 and catch-and-release in October.",
         "sourceUrls": [
-          "https://www.vtfishandwildlife.com/fish/fishing-opportunities/vermonts-fall-fishing"
+          "https://legislature.vermont.gov/statutes/section/10APPENDIX/002/00122",
+          "https://www.vtfishandwildlife.com/fish/fishing-opportunities/vermonts-fall-fishing",
+          "https://www.vtfishandwildlife.com/updated-fishing-regulations-overview"
+        ],
+        "paragraphs": [
+          "Under Vermont 10 V.S.A. App. § 122, the 20.6-mile mainstem Batten Kill from the New York line to the Depot Street Bridge in Manchester is catch-and-release only for trout from the second Saturday in April through October 31 and closed to all fishing November 1 to opening day. Upstream East Branch allows harvest through September 30.",
+          "Confirm your exact bridge landmark before rigging because the Depot Street Bridge (Route 11/30) in Manchester divides two distinct regulation zones. Downstream to the New York border, every brook, brown, and rainbow trout must be released immediately all season, and stepping into the river between November 1 and the Friday before the second Saturday in April is closed to protect wild fall-spawning brown and brook trout.",
+          "Upstream from the downstream side of the Depot Street Bridge approximately 5.0 miles to the US Route 7 Bridge south of East Dorset, the East Branch of the Batten Kill allows open-water harvest of up to 8 trout daily with no size limit from the second Saturday in April through September 30, then switches to catch-and-release only from October 1 through October 31. Downstream of the Vermont–New York state line, New York fishing licence and NYSDEC rules apply."
+        ],
+        "facts": [
+          [
+            "Mainstem Batten Kill (NY line to Depot St. Bridge, ~20.6 mi)",
+            "Open second Saturday in April through October 31; catch-and-release only for all trout (daily limit 0)"
+          ],
+          [
+            "Mainstem winter closure",
+            "Closed to all fishing November 1 through the Friday before the second Saturday in April"
+          ],
+          [
+            "East Branch Batten Kill (Depot St. Bridge to US Rt. 7, ~5.0 mi)",
+            "Second Saturday in April–September 30: no size limit, 8 trout daily; October 1–31: catch-and-release only (0)"
+          ],
+          [
+            "General VT stream trout aggregate",
+            "Maximum combination of 8 brook, brown, and rainbow trout daily on standard Vermont rivers/streams"
+          ],
+          [
+            "Wild trout focus",
+            "Vermont Fish & Wildlife highlights clear spring-influenced runs holding wild brown and brook trout"
+          ],
+          [
+            "NY state-line boundary",
+            "Vermont rules end at the New York border; downstream stretches require a New York licence and NYSDEC check"
+          ]
+        ],
+        "factSources": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "faqs": [
+          [
+            "Can you keep trout on the Battenkill River in Vermont?",
+            "Not on the 20.6-mile mainstem from the New York State line upstream to the Depot Street Bridge (Route 11/30) in Manchester, which is catch-and-release only under 10 V.S.A. App. § 122. Upstream on the East Branch to US Route 7, harvest of up to 8 trout daily is open from the second Saturday in April through September 30."
+          ],
+          [
+            "Is the Battenkill River open to winter fishing in Vermont?",
+            "No on the mainstem. Vermont 10 V.S.A. App. § 122 closes the Batten Kill River from the New York State line to the Depot Street Bridge in Manchester to all fishing from November 1 through the Friday before the second Saturday in April."
+          ],
+          [
+            "When does trout season open on the Vermont Battenkill?",
+            "Trout season opens on the second Saturday in April and runs through October 31 on both the mainstem (catch-and-release all season) and the East Branch (catch-and-release October 1–31)."
+          ],
+          [
+            "Where is the boundary between the mainstem and East Branch Battenkill rules?",
+            "The dividing line is the downstream side of the Depot Street Bridge (Route 11/30) in Manchester. Downstream 20.6 miles to the NY line is catch-and-release; upstream 5.0 miles to the US Route 7 Bridge south of East Dorset follows the East Branch schedule."
+          ],
+          [
+            "What trout species live in the Vermont reach of the Battenkill?",
+            "Vermont Fish & Wildlife documents wild brown trout and native brook trout as the primary coldwater targets in the Vermont Battenkill system."
+          ],
+          [
+            "Does a Vermont fishing licence cover the New York stretch of the Battenkill?",
+            "No. Vermont licences and 10 V.S.A. App. § 122 stop at the New York State line; crossing into Washington County, New York requires a New York freshwater fishing licence."
+          ]
         ]
       },
       "indexAssessment": {
@@ -57822,7 +57960,7 @@
           "brook-trout",
           "sea-trout"
         ],
-        "descriptionWords": 145,
+        "descriptionWords": 205,
         "seasonSection": true,
         "canonicalPath": "/north-america/united-states/vermont/battenkill-vermont-reach-river-trout-and-grayling/",
         "reasons": []
@@ -57864,26 +58002,29 @@
       "evidenceDepth": "Production brief; local fishery claims not yet verified",
       "catalogOrigin": "north-america-production-import",
       "sourceIds": [
+        "species-ae0daace6f01",
         "species-c7ff509a90e7",
+        "species-a87b3c64ca58",
+        "species-e45b4f4a29e7",
         "species-d79802aa14b6",
         "species-a6461cff8bc2",
         "species-3c1b44158142"
       ],
       "evidence": [
         {
-          "source": "species-c7ff509a90e7",
+          "source": "species-ae0daace6f01",
           "claim": "Brown trout is documented in the linked fishery source. Check its named water or departure area."
         },
         {
-          "source": "species-d79802aa14b6",
+          "source": "species-ae0daace6f01",
           "claim": "Yellow perch is documented in the linked fishery source. Check its named water or departure area."
         },
         {
-          "source": "species-a6461cff8bc2",
+          "source": "species-ae0daace6f01",
           "claim": "Muskellunge is documented in the linked fishery source. Check its named water or departure area."
         },
         {
-          "source": "species-3c1b44158142",
+          "source": "species-ae0daace6f01",
           "claim": "Carp is documented in the linked fishery source. Check its named water or departure area."
         }
       ],
@@ -57899,7 +58040,7 @@
         "fieldTested": false,
         "independentExpertReviewed": false
       },
-      "season": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Flow releases, runoff, temperature and local presentation windows.",
+      "season": "Upper Trophy Trout and inland reaches open second Saturday in April through October 31 for trout; Lake Champlain reach below Vergennes Dam has no closed trout season; muskellunge is catch-and-release year-round with artificials only.",
       "seasonWindows": [],
       "sections": [
         {
@@ -58002,7 +58143,10 @@
           "speciesId": "sea-trout",
           "commonName": "Brown trout",
           "sourceUrls": [
-            "https://vtfishandwildlife.com/fish/fishing-opportunities/sportfish-of-vermont/brown-trout"
+            "https://legislature.vermont.gov/statutes/section/10APPENDIX/002/00122",
+            "https://vtfishandwildlife.com/fish/fishing-opportunities/sportfish-of-vermont/brown-trout",
+            "https://www.vtfishandwildlife.com/updated-fishing-regulations-overview",
+            "https://www.vtfishandwildlife.com/fish/fishing-opportunities/sportfish-of-vermont/brown-trout"
           ],
           "scopeNotes": [
             "The source documents brown trout in the Otter Creek fishery. Check the source for the exact reach or departure area."
@@ -58017,7 +58161,10 @@
           "speciesId": "yellow-perch",
           "commonName": "Yellow perch",
           "sourceUrls": [
-            "https://vtfishandwildlife.com/fish/fishing-opportunities/sportfish-of-vermont/yellow-perch"
+            "https://legislature.vermont.gov/statutes/section/10APPENDIX/002/00122",
+            "https://vtfishandwildlife.com/fish/fishing-opportunities/sportfish-of-vermont/yellow-perch",
+            "https://www.vtfishandwildlife.com/updated-fishing-regulations-overview",
+            "https://www.vtfishandwildlife.com/fish/fishing-opportunities/sportfish-of-vermont/brown-trout"
           ],
           "scopeNotes": [
             "The source documents perch in the Otter Creek fishery. Check the source for the exact reach or departure area."
@@ -58032,7 +58179,10 @@
           "speciesId": "muskellunge",
           "commonName": "Muskellunge",
           "sourceUrls": [
-            "https://vtfishandwildlife.com/vermont-angler-science-reporting"
+            "https://legislature.vermont.gov/statutes/section/10APPENDIX/002/00122",
+            "https://vtfishandwildlife.com/vermont-angler-science-reporting",
+            "https://www.vtfishandwildlife.com/updated-fishing-regulations-overview",
+            "https://www.vtfishandwildlife.com/fish/fishing-opportunities/sportfish-of-vermont/brown-trout"
           ],
           "scopeNotes": [
             "The source documents muskellunge in the Otter Creek fishery. Check the source for the exact reach or departure area."
@@ -58047,7 +58197,10 @@
           "speciesId": "carp",
           "commonName": "Carp",
           "sourceUrls": [
-            "https://vtfishandwildlife.com/newsroom/three-record-setting-fish-caught-in-vermont-in-2017"
+            "https://legislature.vermont.gov/statutes/section/10APPENDIX/002/00122",
+            "https://vtfishandwildlife.com/newsroom/three-record-setting-fish-caught-in-vermont-in-2017",
+            "https://www.vtfishandwildlife.com/updated-fishing-regulations-overview",
+            "https://www.vtfishandwildlife.com/fish/fishing-opportunities/sportfish-of-vermont/brown-trout"
           ],
           "scopeNotes": [
             "The source documents carp in the Otter Creek fishery. Check the source for the exact reach or departure area."
@@ -58082,16 +58235,78 @@
       ],
       "localDescription": {
         "place": "Otter Creek",
-        "reviewed": "2026-11-10",
-        "paragraphs": [
-          "The fishery source record for Otter Creek, United States, identifies brown trout (Salmo trutta), Yellow perch and Muskellunge. These are documented species in the linked research, not a promised catch list. Check the source's named water and scope when you select the target; a regional reference does not establish the same fishing opportunity at every access point.",
-          "For Otter Creek, identify the stretch before choosing among trout, perch and muskellunge. The mixed source record is a reason to ask a more precise location question, not a reason to pack three complete systems. Ask the provider to connect the target with the actual access and presentation. Confirm the route and return arrangement. A single creek name does not establish identical fish, seasonal opportunities or bank access along its length.",
-          "The local planning question is: Identify the actual reach before choosing target, tackle and seasonal language."
-        ],
+        "reviewed": "2026-12-13",
+        "answerFirst": true,
+        "season": "Upper Trophy Trout and inland reaches open second Saturday in April through October 31 for trout; Lake Champlain reach below Vergennes Dam has no closed trout season; muskellunge is catch-and-release year-round with artificials only.",
         "sourceUrls": [
-          "https://vtfishandwildlife.com/fish/fishing-opportunities/sportfish-of-vermont/brown-trout",
-          "https://vtfishandwildlife.com/fish/fishing-opportunities/sportfish-of-vermont/yellow-perch",
-          "https://vtfishandwildlife.com/vermont-angler-science-reporting"
+          "https://legislature.vermont.gov/statutes/section/10APPENDIX/002/00122",
+          "https://www.vtfishandwildlife.com/updated-fishing-regulations-overview",
+          "https://www.vtfishandwildlife.com/fish/fishing-opportunities/sportfish-of-vermont/brown-trout"
+        ],
+        "paragraphs": [
+          "Vermont 10 V.S.A. App. § 122 splits Otter Creek into three rule zones: a 2-mile Danby–Mt. Tabor Trophy Trout stretch (2 trout daily, second Saturday in April through October 31), general inland reaches (8 trout daily; 50 panfish aggregate), and Lake Champlain waters below Vergennes Dam. Muskellunge is catch-and-release only statewide with artificials.",
+          "Choose your reach before packing tackle because Otter Creek shifts from coldwater mountain trout stream in Danby and Wallingford to broad low-gradient warmwater river through Middlebury and Vergennes. In the Trophy Trout section from the Vermont Railway Bridge north of the fishing access upstream roughly 2 miles to the Danby–Mt. Tabor Forest Road #10 Bridge, trout harvest drops to 2 fish per day in aggregate with no minimum length.",
+          "Below the top of the dam in the city of Vergennes, Otter Creek is regulated as part of Lake Champlain: trout have no closed season with a 12-inch minimum and 3-fish limit, and yellow perch, bluegill, pumpkinseed, bullhead, and rock bass have no daily limit. Above Vergennes Dam, Vermont inland panfish rules set a 50-fish daily aggregate limit (no more than 25 black and white crappie combined). Across every reach of Otter Creek, muskellunge is strictly catch-and-release with artificial lures and flies only."
+        ],
+        "facts": [
+          [
+            "Trophy Trout stretch (Danby & Mt. Tabor, ~2 mi)",
+            "VT Railway Bridge north of access to Forest Rd. #10 Bridge: 2nd Sat in April–Oct 31; no size limit; 2 trout daily"
+          ],
+          [
+            "General inland Otter Creek trout reaches",
+            "Open second Saturday in April through October 31; no size restriction; 8 trout daily aggregate"
+          ],
+          [
+            "Lake Champlain zone (mouth to Vergennes Dam)",
+            "Trout open all year (12-inch minimum, 3 daily); yellow perch, bluegill, pumpkinseed, bullhead & rock bass: no daily limit"
+          ],
+          [
+            "Inland panfish aggregate limit (above Vergennes)",
+            "50 panfish daily total (yellow perch, bluegill, pumpkinseed, rock bass, bullhead, crappie), max 25 crappie combined"
+          ],
+          [
+            "Muskellunge (all Otter Creek reaches)",
+            "No closed season; catch-and-release only (daily limit 0) using artificial lures and flies only"
+          ],
+          [
+            "Multi-species river transition",
+            "Coldwater brown/brook/rainbow trout upstream; yellow perch, bass, carp, and muskellunge in lower slow reaches"
+          ]
+        ],
+        "factSources": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2
+        ],
+        "faqs": [
+          [
+            "Where is the Trophy Trout section on Otter Creek in Vermont?",
+            "Under 10 V.S.A. App. § 122, Otter Creek in Danby and Mt. Tabor is a Trophy Trout Stream from the Vermont Railway Bridge north of the fishing access upstream roughly 2 miles to the Danby–Mt. Tabor Forest Road #10 Bridge, with a 2-trout daily limit from the second Saturday in April through October 31."
+          ],
+          [
+            "Where do Lake Champlain fishing rules start on Otter Creek?",
+            "Lake Champlain regulations apply on Otter Creek from its confluence with Lake Champlain upstream to the top of the dam in the city of Vergennes."
+          ],
+          [
+            "Can you harvest muskellunge from Otter Creek?",
+            "No. Under Vermont 10 V.S.A. App. § 122, muskellunge is catch-and-release only (daily limit 0) statewide on both general waters and Lake Champlain, and may only be targeted with artificial lures and flies."
+          ],
+          [
+            "What is the yellow perch and panfish limit on Otter Creek?",
+            "Above the Vergennes Dam, Vermont sets an inland panfish aggregate limit of 50 fish per day (including yellow perch, bluegill, pumpkinseed, rock bass, bullhead, and crappie), with no more than 25 black and white crappie combined. Below Vergennes Dam in the Lake Champlain zone, yellow perch has no daily limit."
+          ],
+          [
+            "What is the trout limit on Otter Creek outside the Trophy Trout stretch?",
+            "Standard inland river reaches of Otter Creek follow Vermont general river rules: open from the second Saturday in April through October 31 with no size restriction and a maximum aggregate limit of 8 brook, brown, and rainbow trout per day."
+          ],
+          [
+            "What fish species can you target across Otter Creek?",
+            "Upper Danby and Rutland stretches hold brown, brook, and rainbow trout, while middle and lower stretches toward Vergennes and Lake Champlain support yellow perch, smallmouth and largemouth bass, common carp, and catch-and-release muskellunge."
+          ]
         ]
       },
       "indexAssessment": {
@@ -58101,7 +58316,7 @@
           "sea-trout",
           "yellow-perch"
         ],
-        "descriptionWords": 144,
+        "descriptionWords": 208,
         "seasonSection": true,
         "canonicalPath": "/north-america/united-states/vermont/otter-creek-river-trout-and-grayling/",
         "reasons": []
@@ -62462,20 +62677,22 @@
       "evidenceDepth": "Production brief; local fishery claims not yet verified",
       "catalogOrigin": "north-america-production-import",
       "sourceIds": [
+        "species-b23812ac5eb8",
         "species-41cd6e043936",
+        "species-82f36cc6eef9",
         "species-fc86b3246405"
       ],
       "evidence": [
         {
-          "source": "species-41cd6e043936",
+          "source": "species-b23812ac5eb8",
           "claim": "Lake trout is documented in the linked fishery source. Check its named water or departure area."
         },
         {
-          "source": "species-41cd6e043936",
+          "source": "species-b23812ac5eb8",
           "claim": "Brown trout is documented in the linked fishery source. Check its named water or departure area."
         },
         {
-          "source": "species-fc86b3246405",
+          "source": "species-b23812ac5eb8",
           "claim": "Chinook salmon is documented in the linked fishery source. Check its named water or departure area."
         }
       ],
@@ -62491,7 +62708,7 @@
         "fieldTested": false,
         "independentExpertReviewed": false
       },
-      "season": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Port-specific weather, target movement, depths and departure options.",
+      "season": "Open all year for Chinook salmon, coho salmon, and brown trout on Lake Ontario; lake trout opens December 1 through September 30; Oswego River tributary seasonal hook and night-closure rules apply September 1 through March 31.",
       "seasonWindows": [],
       "sections": [
         {
@@ -62591,7 +62808,9 @@
           "speciesId": "lake-trout",
           "commonName": "Lake trout",
           "sourceUrls": [
-            "https://dec.ny.gov/things-to-do/freshwater-fishing/places-to-fish/great-lakes-niagara-river-st-lawrence-river/trolling-lake-ontario-trout-salmon"
+            "https://dec.ny.gov/things-to-do/freshwater-fishing/regulations/great-lakes-tributaries",
+            "https://dec.ny.gov/things-to-do/freshwater-fishing/places-to-fish/great-lakes-niagara-river-st-lawrence-river/trolling-lake-ontario-trout-salmon",
+            "https://dec.ny.gov/things-to-do/freshwater-fishing/regulations/border-waters-special-regulations"
           ],
           "scopeNotes": [
             "The source documents lake trout in the Lake Ontario / Oswego fishery. Check the source for the exact reach or departure area."
@@ -62606,7 +62825,9 @@
           "speciesId": "sea-trout",
           "commonName": "Brown trout",
           "sourceUrls": [
-            "https://dec.ny.gov/things-to-do/freshwater-fishing/places-to-fish/great-lakes-niagara-river-st-lawrence-river/trolling-lake-ontario-trout-salmon"
+            "https://dec.ny.gov/things-to-do/freshwater-fishing/regulations/great-lakes-tributaries",
+            "https://dec.ny.gov/things-to-do/freshwater-fishing/places-to-fish/great-lakes-niagara-river-st-lawrence-river/trolling-lake-ontario-trout-salmon",
+            "https://dec.ny.gov/things-to-do/freshwater-fishing/regulations/border-waters-special-regulations"
           ],
           "scopeNotes": [
             "The source documents brown trout in the Lake Ontario / Oswego fishery. Check the source for the exact reach or departure area."
@@ -62621,7 +62842,10 @@
           "speciesId": "chinook-salmon",
           "commonName": "Chinook salmon",
           "sourceUrls": [
-            "https://dec.ny.gov/news/press-releases/2024/8/dec-highlights-outstanding-great-lakes-fishing-opportunities"
+            "https://dec.ny.gov/things-to-do/freshwater-fishing/regulations/great-lakes-tributaries",
+            "https://dec.ny.gov/news/press-releases/2024/8/dec-highlights-outstanding-great-lakes-fishing-opportunities",
+            "https://dec.ny.gov/things-to-do/freshwater-fishing/places-to-fish/great-lakes-niagara-river-st-lawrence-river/trolling-lake-ontario-trout-salmon",
+            "https://dec.ny.gov/things-to-do/freshwater-fishing/regulations/border-waters-special-regulations"
           ],
           "scopeNotes": [
             "The source documents chinook salmon in the Lake Ontario / Oswego fishery. Check the source for the exact reach or departure area."
@@ -62661,15 +62885,78 @@
       ],
       "localDescription": {
         "place": "Lake Ontario / Oswego",
-        "reviewed": "2026-11-10",
-        "paragraphs": [
-          "The fishery source record for Lake Ontario / Oswego, United States, identifies Lake trout, brown trout (Salmo trutta) and Chinook salmon. These are documented species in the linked research, not a promised catch list. Check the source's named water and scope when you select the target; a regional reference does not establish the same fishing opportunity at every access point.",
-          "An Oswego Lake Ontario charter needs a target-led equipment agreement. Ask whether the program concerns Chinook, lake trout or brown trout, and which trolling gear stays aboard. Confirm the marina, boarding instructions and return time before transporting your own outfit. The port identifies the departure, not a guaranteed fishing area or catch. Keep any weather alternative explicit so a changed route does not silently replace the original target program.",
-          "The local planning question is: Clarify port, target program and charter-supplied trolling equipment."
-        ],
+        "reviewed": "2026-12-13",
+        "answerFirst": true,
+        "season": "Open all year for Chinook salmon, coho salmon, and brown trout on Lake Ontario; lake trout opens December 1 through September 30; Oswego River tributary seasonal hook and night-closure rules apply September 1 through March 31.",
         "sourceUrls": [
+          "https://dec.ny.gov/things-to-do/freshwater-fishing/regulations/great-lakes-tributaries",
           "https://dec.ny.gov/things-to-do/freshwater-fishing/places-to-fish/great-lakes-niagara-river-st-lawrence-river/trolling-lake-ontario-trout-salmon",
-          "https://dec.ny.gov/news/press-releases/2024/8/dec-highlights-outstanding-great-lakes-fishing-opportunities"
+          "https://dec.ny.gov/things-to-do/freshwater-fishing/regulations/border-waters-special-regulations"
+        ],
+        "paragraphs": [
+          "Lake Ontario off Oswego is open year-round for Chinook salmon, coho salmon, and brown trout with a 15-inch minimum and 3-fish combined daily limit under NYSDEC Great Lakes rules. Lake trout opens December 1 to September 30 (2 per day, maximum 1 between 25 and 30 inches). Ontario waters require a separate Canadian licence.",
+          "NYSDEC trolling guidance keys offshore Oswego depth to water temperature and forage schools of alewife and rainbow smelt: lake trout prefer 42–52 °F (48 °F optimum), Chinook and coho salmon prefer 52–58 °F (53 °F optimum), and brown trout prefer 54–63 °F (58 °F optimum). Standard Great Lakes downrigger setups use 8.5-to-10.5-foot medium or medium-heavy rods with reels holding 250 to 400 yards of 15-pound monofilament so big Chinook runs do not spool the rig.",
+          "Before stepping onto a boat or fishing the Oswego River harbor mouth, separate open-lake and tributary rules. On the Oswego River from the Utica Street Bridge upstream to the Varick Dam, NYSDEC seasonal tributary regulations run September 1 through March 31: fishing is prohibited from 30 minutes after sunset to 30 minutes before sunrise, and lures are limited to one free-swinging single-point hook. In tributaries, the 3-fish trout and salmon combination may include at most 1 brown trout and 1 rainbow trout/steelhead (25-inch minimum in tributaries versus 21 inches in the lake)."
+        ],
+        "facts": [
+          [
+            "Chinook, coho & brown trout (open lake)",
+            "Open all year; 15-inch minimum; 3 fish daily in combination (max 2 rainbow/steelhead at 21-in min in lake)"
+          ],
+          [
+            "Lake trout (Lake Ontario)",
+            "Open December 1 to September 30 (closed Oct 1–Nov 30); no minimum length; 2 daily, max 1 between 25 and 30 inches"
+          ],
+          [
+            "Atlantic salmon & walleye",
+            "Atlantic salmon: open all year, 25-inch minimum, 1 daily; walleye: May 1–March 15, 18-inch minimum, 3 daily"
+          ],
+          [
+            "Preferred trolling temperatures (NYSDEC)",
+            "Lake trout 42–52 °F (opt 48 °F); Chinook & coho 52–58 °F (opt 53 °F); brown trout 54–63 °F (opt 58 °F)"
+          ],
+          [
+            "Oswego River seasonal rules (Sept 1–Mar 31)",
+            "Utica St. Bridge to Varick Dam: closed 30 min after sunset to 30 min before sunrise; single-point hook rules; max 1 brown & 1 steelhead"
+          ],
+          [
+            "Ontario border-water licence rule",
+            "No NY–Ontario reciprocal licence on Lake Ontario; crossing into Canadian waters requires an Ontario fishing licence"
+          ]
+        ],
+        "factSources": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2
+        ],
+        "faqs": [
+          [
+            "What is the daily limit for Chinook salmon and brown trout on Lake Ontario out of Oswego?",
+            "Under NYSDEC Great Lakes regulations, Chinook salmon, coho salmon, brown trout, and rainbow trout/steelhead share a 3-fish combined daily limit on Lake Ontario, with a 15-inch minimum for Chinook, coho, and brown trout (21 inches for rainbow/steelhead in the lake, max 2)."
+          ],
+          [
+            "When is lake trout season closed on Lake Ontario?",
+            "NYSDEC closes Lake Ontario lake trout from October 1 through November 30 to protect spawning fish. The open season runs December 1 through September 30 with a 2-fish daily limit and no more than 1 fish between 25 and 30 inches."
+          ],
+          [
+            "What water temperatures do Lake Ontario salmon and trout hold in?",
+            "NYSDEC lists optimum trolling temperatures at 48 °F for lake trout (42–52 °F range), 53 °F for Chinook and coho salmon (52–58 °F), and 58 °F for brown trout (54–63 °F), tracking alewife and rainbow smelt schools."
+          ],
+          [
+            "Does a New York fishing licence cover the Canadian side of Lake Ontario?",
+            "No. NYSDEC border-water tables confirm there is no reciprocal licence agreement with Ontario on Lake Ontario, so anglers must stay in New York waters unless holding a valid Ontario licence."
+          ],
+          [
+            "Are Oswego River rules different from open Lake Ontario?",
+            "Yes. From September 1 through March 31, the Oswego River from the Utica Street Bridge to the Varick Dam is closed to fishing from 30 minutes after sunset to 30 minutes before sunrise, requires single-point hooks, and limits the 3-fish salmonid bag to at most 1 brown trout and 1 rainbow/steelhead (25-inch minimum)."
+          ],
+          [
+            "What rod and line capacity does NYSDEC recommend for Lake Ontario downrigger trolling?",
+            "NYSDEC recommends 8.5-to-10.5-foot medium or medium-heavy downrigger rods paired with reels holding 250 to 400 yards of 15-pound-test monofilament to handle deep water and long Chinook salmon runs."
+          ]
         ]
       },
       "indexAssessment": {
@@ -62679,7 +62966,7 @@
           "lake-trout",
           "sea-trout"
         ],
-        "descriptionWords": 141,
+        "descriptionWords": 227,
         "seasonSection": true,
         "canonicalPath": "/north-america/united-states/new-york/lake-ontario-oswego-great-lakes-open-water-fishing/",
         "reasons": []

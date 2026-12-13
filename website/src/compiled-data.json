@@ -3603,13 +3603,25 @@
       "label": "Fishery source for Lake Champlain / Vermont base",
       "url": "https://www.vtfishandwildlife.com/sites/fishandwildlife/files/documents/Learn%20More/Library/REPORTS%20AND%20DOCUMENTS/FISHERIES%20MANAGEMENT/STRATEGIC%20PLAN%20FOR%20LAKE%20CHAMPLAIN%20FISHERIES.pdf"
     },
+    "world-species-ae0daace6f01": {
+      "label": "Fishery source for Battenkill / Vermont reach",
+      "url": "https://legislature.vermont.gov/statutes/section/10APPENDIX/002/00122"
+    },
     "world-species-225b1b31bd4f": {
       "label": "Fishery source for Battenkill / Vermont reach",
       "url": "https://www.vtfishandwildlife.com/fish/fishing-opportunities/vermonts-fall-fishing"
     },
+    "world-species-a87b3c64ca58": {
+      "label": "Fishery source for Battenkill / Vermont reach",
+      "url": "https://www.vtfishandwildlife.com/updated-fishing-regulations-overview"
+    },
     "world-species-c7ff509a90e7": {
       "label": "Fishery source for Otter Creek",
       "url": "https://vtfishandwildlife.com/fish/fishing-opportunities/sportfish-of-vermont/brown-trout"
+    },
+    "world-species-e45b4f4a29e7": {
+      "label": "Fishery source for Otter Creek",
+      "url": "https://www.vtfishandwildlife.com/fish/fishing-opportunities/sportfish-of-vermont/brown-trout"
     },
     "world-species-d79802aa14b6": {
       "label": "Fishery source for Otter Creek",
@@ -3702,6 +3714,10 @@
     "world-species-82f36cc6eef9": {
       "label": "Fishery source for West Branch Delaware River",
       "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/regulations/border-waters-special-regulations"
+    },
+    "world-species-b23812ac5eb8": {
+      "label": "Fishery source for Lake Ontario / Oswego",
+      "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/regulations/great-lakes-tributaries"
     },
     "world-species-41cd6e043936": {
       "label": "Fishery source for Lake Ontario / Oswego",
@@ -19499,7 +19515,7 @@
       "tripProfile": "na-us-sd-003",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/south-dakota/lake-sharpe-walleye-and-reservoir-fishing/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Water level, temperature, structure, target and launch accessibility.",
+      "seasonNote": "Open year-round for walleye and smallmouth bass; Lake Sharpe walleye 15-inch minimum applies September 1 through June 30 and is lifted July 1 through August 31 (1 fish 20 inches or longer daily year-round).",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -19507,9 +19523,9 @@
         "bank-wading"
       ],
       "operator": {
-        "name": "Fishery source for Lake Sharpe",
+        "name": "Fishery source for Lake Oahe / Pierre base",
         "type": "Research source",
-        "url": "https://gfp.sd.gov/parks/detail/west-bend-recreation-area/",
+        "url": "https://gfp.sd.gov/UserDocs/nav/FishingHandbook_2026.pdf",
         "note": "A research resource, not a booked trip or Atlas operator partnership. Confirm all inclusions and availability independently."
       },
       "coordinates": [
@@ -19527,7 +19543,9 @@
           "speciesId": "smallmouth-bass",
           "commonName": "Smallmouth bass",
           "sourceUrls": [
-            "https://gfp.sd.gov/parks/detail/west-bend-recreation-area/"
+            "https://gfp.sd.gov/UserDocs/nav/FishingHandbook_2026.pdf",
+            "https://gfp.sd.gov/parks/detail/west-bend-recreation-area/",
+            "https://gfp.sd.gov/UserDocs/nav/lakesharpe.pdf"
           ],
           "scopeNotes": [
             "The source documents smallmouth bass in the Lake Sharpe fishery. Check the source for the exact reach or departure area."
@@ -19542,7 +19560,9 @@
           "speciesId": "walleye",
           "commonName": "Walleye",
           "sourceUrls": [
-            "https://gfp.sd.gov/UserDocs/nav/lakesharpe.pdf"
+            "https://gfp.sd.gov/UserDocs/nav/FishingHandbook_2026.pdf",
+            "https://gfp.sd.gov/UserDocs/nav/lakesharpe.pdf",
+            "https://gfp.sd.gov/parks/detail/west-bend-recreation-area/"
           ],
           "scopeNotes": [
             "The source documents walleye in the Lake Sharpe fishery. Check the source for the exact reach or departure area."
@@ -28835,7 +28855,7 @@
       "tripProfile": "na-us-vt-002",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/vermont/battenkill-vermont-reach-river-trout-and-grayling/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Flow releases, runoff, temperature and local presentation windows.",
+      "seasonNote": "Mainstem Batten Kill (NY line to Depot St. Bridge in Manchester): open second Saturday in April through October 31 (catch-and-release only for trout), closed to all fishing November 1 to opening day; East Branch open for harvest through September 30 and catch-and-release in October.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -28846,7 +28866,7 @@
       "operator": {
         "name": "Fishery source for Battenkill / Vermont reach",
         "type": "Research source",
-        "url": "https://www.vtfishandwildlife.com/fish/fishing-opportunities/vermonts-fall-fishing",
+        "url": "https://legislature.vermont.gov/statutes/section/10APPENDIX/002/00122",
         "note": "A research resource, not a booked trip or Atlas operator partnership. Confirm all inclusions and availability independently."
       },
       "coordinates": [
@@ -28864,7 +28884,9 @@
           "speciesId": "sea-trout",
           "commonName": "Brown trout",
           "sourceUrls": [
-            "https://www.vtfishandwildlife.com/fish/fishing-opportunities/vermonts-fall-fishing"
+            "https://legislature.vermont.gov/statutes/section/10APPENDIX/002/00122",
+            "https://www.vtfishandwildlife.com/fish/fishing-opportunities/vermonts-fall-fishing",
+            "https://www.vtfishandwildlife.com/updated-fishing-regulations-overview"
           ],
           "scopeNotes": [
             "The source documents brown trout in the Battenkill / Vermont reach fishery. Check the source for the exact reach or departure area."
@@ -28879,7 +28901,9 @@
           "speciesId": "brook-trout",
           "commonName": "Brook trout",
           "sourceUrls": [
-            "https://www.vtfishandwildlife.com/fish/fishing-opportunities/vermonts-fall-fishing"
+            "https://legislature.vermont.gov/statutes/section/10APPENDIX/002/00122",
+            "https://www.vtfishandwildlife.com/fish/fishing-opportunities/vermonts-fall-fishing",
+            "https://www.vtfishandwildlife.com/updated-fishing-regulations-overview"
           ],
           "scopeNotes": [
             "The source documents brook trout in the Battenkill / Vermont reach fishery. Check the source for the exact reach or departure area."
@@ -28933,7 +28957,7 @@
       "tripProfile": "na-us-vt-003",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/vermont/otter-creek-river-trout-and-grayling/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Flow releases, runoff, temperature and local presentation windows.",
+      "seasonNote": "Upper Trophy Trout and inland reaches open second Saturday in April through October 31 for trout; Lake Champlain reach below Vergennes Dam has no closed trout season; muskellunge is catch-and-release year-round with artificials only.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -28942,9 +28966,9 @@
         "river-fishing"
       ],
       "operator": {
-        "name": "Fishery source for Otter Creek",
+        "name": "Fishery source for Battenkill / Vermont reach",
         "type": "Research source",
-        "url": "https://vtfishandwildlife.com/fish/fishing-opportunities/sportfish-of-vermont/brown-trout",
+        "url": "https://legislature.vermont.gov/statutes/section/10APPENDIX/002/00122",
         "note": "A research resource, not a booked trip or Atlas operator partnership. Confirm all inclusions and availability independently."
       },
       "coordinates": [
@@ -28964,7 +28988,10 @@
           "speciesId": "sea-trout",
           "commonName": "Brown trout",
           "sourceUrls": [
-            "https://vtfishandwildlife.com/fish/fishing-opportunities/sportfish-of-vermont/brown-trout"
+            "https://legislature.vermont.gov/statutes/section/10APPENDIX/002/00122",
+            "https://vtfishandwildlife.com/fish/fishing-opportunities/sportfish-of-vermont/brown-trout",
+            "https://www.vtfishandwildlife.com/updated-fishing-regulations-overview",
+            "https://www.vtfishandwildlife.com/fish/fishing-opportunities/sportfish-of-vermont/brown-trout"
           ],
           "scopeNotes": [
             "The source documents brown trout in the Otter Creek fishery. Check the source for the exact reach or departure area."
@@ -28979,7 +29006,10 @@
           "speciesId": "yellow-perch",
           "commonName": "Yellow perch",
           "sourceUrls": [
-            "https://vtfishandwildlife.com/fish/fishing-opportunities/sportfish-of-vermont/yellow-perch"
+            "https://legislature.vermont.gov/statutes/section/10APPENDIX/002/00122",
+            "https://vtfishandwildlife.com/fish/fishing-opportunities/sportfish-of-vermont/yellow-perch",
+            "https://www.vtfishandwildlife.com/updated-fishing-regulations-overview",
+            "https://www.vtfishandwildlife.com/fish/fishing-opportunities/sportfish-of-vermont/brown-trout"
           ],
           "scopeNotes": [
             "The source documents perch in the Otter Creek fishery. Check the source for the exact reach or departure area."
@@ -28994,7 +29024,10 @@
           "speciesId": "muskellunge",
           "commonName": "Muskellunge",
           "sourceUrls": [
-            "https://vtfishandwildlife.com/vermont-angler-science-reporting"
+            "https://legislature.vermont.gov/statutes/section/10APPENDIX/002/00122",
+            "https://vtfishandwildlife.com/vermont-angler-science-reporting",
+            "https://www.vtfishandwildlife.com/updated-fishing-regulations-overview",
+            "https://www.vtfishandwildlife.com/fish/fishing-opportunities/sportfish-of-vermont/brown-trout"
           ],
           "scopeNotes": [
             "The source documents muskellunge in the Otter Creek fishery. Check the source for the exact reach or departure area."
@@ -29009,7 +29042,10 @@
           "speciesId": "carp",
           "commonName": "Carp",
           "sourceUrls": [
-            "https://vtfishandwildlife.com/newsroom/three-record-setting-fish-caught-in-vermont-in-2017"
+            "https://legislature.vermont.gov/statutes/section/10APPENDIX/002/00122",
+            "https://vtfishandwildlife.com/newsroom/three-record-setting-fish-caught-in-vermont-in-2017",
+            "https://www.vtfishandwildlife.com/updated-fishing-regulations-overview",
+            "https://www.vtfishandwildlife.com/fish/fishing-opportunities/sportfish-of-vermont/brown-trout"
           ],
           "scopeNotes": [
             "The source documents carp in the Otter Creek fishery. Check the source for the exact reach or departure area."
@@ -30743,7 +30779,7 @@
       "tripProfile": "na-us-ny-004",
       "technicalGear": true,
       "guideUrl": "/north-america/united-states/new-york/lake-ontario-oswego-great-lakes-open-water-fishing/",
-      "seasonNote": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Port-specific weather, target movement, depths and departure options.",
+      "seasonNote": "Open all year for Chinook salmon, coho salmon, and brown trout on Lake Ontario; lake trout opens December 1 through September 30; Oswego River tributary seasonal hook and night-closure rules apply September 1 through March 31.",
       "seasonWindows": [],
       "tripTypeIds": [],
       "tripStyleIds": [
@@ -30752,7 +30788,7 @@
       "operator": {
         "name": "Fishery source for Lake Ontario / Oswego",
         "type": "Research source",
-        "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/places-to-fish/great-lakes-niagara-river-st-lawrence-river/trolling-lake-ontario-trout-salmon",
+        "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/regulations/great-lakes-tributaries",
         "note": "A research resource, not a booked trip or Atlas operator partnership. Confirm all inclusions and availability independently."
       },
       "coordinates": [
@@ -30771,7 +30807,9 @@
           "speciesId": "lake-trout",
           "commonName": "Lake trout",
           "sourceUrls": [
-            "https://dec.ny.gov/things-to-do/freshwater-fishing/places-to-fish/great-lakes-niagara-river-st-lawrence-river/trolling-lake-ontario-trout-salmon"
+            "https://dec.ny.gov/things-to-do/freshwater-fishing/regulations/great-lakes-tributaries",
+            "https://dec.ny.gov/things-to-do/freshwater-fishing/places-to-fish/great-lakes-niagara-river-st-lawrence-river/trolling-lake-ontario-trout-salmon",
+            "https://dec.ny.gov/things-to-do/freshwater-fishing/regulations/border-waters-special-regulations"
           ],
           "scopeNotes": [
             "The source documents lake trout in the Lake Ontario / Oswego fishery. Check the source for the exact reach or departure area."
@@ -30786,7 +30824,9 @@
           "speciesId": "sea-trout",
           "commonName": "Brown trout",
           "sourceUrls": [
-            "https://dec.ny.gov/things-to-do/freshwater-fishing/places-to-fish/great-lakes-niagara-river-st-lawrence-river/trolling-lake-ontario-trout-salmon"
+            "https://dec.ny.gov/things-to-do/freshwater-fishing/regulations/great-lakes-tributaries",
+            "https://dec.ny.gov/things-to-do/freshwater-fishing/places-to-fish/great-lakes-niagara-river-st-lawrence-river/trolling-lake-ontario-trout-salmon",
+            "https://dec.ny.gov/things-to-do/freshwater-fishing/regulations/border-waters-special-regulations"
           ],
           "scopeNotes": [
             "The source documents brown trout in the Lake Ontario / Oswego fishery. Check the source for the exact reach or departure area."
@@ -30801,7 +30841,10 @@
           "speciesId": "chinook-salmon",
           "commonName": "Chinook salmon",
           "sourceUrls": [
-            "https://dec.ny.gov/news/press-releases/2024/8/dec-highlights-outstanding-great-lakes-fishing-opportunities"
+            "https://dec.ny.gov/things-to-do/freshwater-fishing/regulations/great-lakes-tributaries",
+            "https://dec.ny.gov/news/press-releases/2024/8/dec-highlights-outstanding-great-lakes-fishing-opportunities",
+            "https://dec.ny.gov/things-to-do/freshwater-fishing/places-to-fish/great-lakes-niagara-river-st-lawrence-river/trolling-lake-ontario-trout-salmon",
+            "https://dec.ny.gov/things-to-do/freshwater-fishing/regulations/border-waters-special-regulations"
           ],
           "scopeNotes": [
             "The source documents chinook salmon in the Lake Ontario / Oswego fishery. Check the source for the exact reach or departure area."
