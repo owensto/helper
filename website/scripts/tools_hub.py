@@ -237,3 +237,68 @@ def install(pages, root, add):
     add(PATH, TITLE, DESC, body, 'tool')
     pages[PATH]['modified'] = MODIFIED
     return len(TOOLS)
+
+
+def install_context_ribbons(pages, trip_paths):
+    """Append a compact, task-matched Free Field Tools ribbon on species, trip, water, and licence pages."""
+    species_links = [
+        ('/tools/fish-weight-calculator/', 'Fish weight calculator', 'Length & girth'),
+        ('/tools/how-to-measure-a-fish/', 'Measure & slot checker', 'Total vs fork length'),
+        ('/tools/fish-fillet-yield-calculator/', 'Fillet yield & cooler care', 'FAO / FDA'),
+        ('/tools/fish-mercury-safe-eating-chart/', 'FDA mercury chart', '62 seafood choices'),
+        ('/tools/fishing-knots/', 'Fishing knots guide', '6 SVG knots'),
+        ('/tools/fishing-hook-size-chart/', 'Hook size & circle rules', '#16 to 10/0'),
+    ]
+    trip_base = [
+        ('/tools/weather/', '7-day fishing weather', 'Wind, pressure, rain'),
+        ('/tools/fishing-knots/', 'Fishing knots guide', '6 SVG knots'),
+        ('/tools/fishing-rigs-chart/', 'Fishing rigs selector', '8 core rigs'),
+        ('/fishing-licenses/', 'Official licence fees', '50 states & world'),
+        ('/tools/', 'All 21 free tools', 'No account needed'),
+    ]
+    licence_links = [
+        ('/near-me/', 'Fish near me planner', 'Local waters + forecast'),
+        ('/tools/weather/', '7-day fishing weather', 'Wind & barometric'),
+        ('/tides/', '45-day NOAA tide charts', '272 coastal stations'),
+        ('/tools/how-to-measure-a-fish/', 'Measure & slot checker', 'Legal length guide'),
+        ('/tools/fishing-knots/', 'Fishing knots guide', '6 SVG knots'),
+        ('/tools/', 'All 21 free tools', 'Calculators & charts'),
+    ]
+
+    def _render(eyebrow, heading, links):
+        items = ''.join(
+            f'<a class="cw-ctx-tool" href="{E(u, quote=True)}"><b>{E(name)}</b><span>{E(meta)}</span></a>'
+            for u, name, meta in links
+        )
+        return (
+            '<section class="wrap section cw-context-tools" aria-label="Free fishing tools">'
+            f'<div class="section-head"><div><span class="eyebrow">{E(eyebrow)}</span><h2>{E(heading)}</h2></div>'
+            '<a class="link" href="/tools/">All 21 free tools ↗</a></div>'
+            f'<div class="cw-ctx-tools-grid">{items}</div>'
+            '</section>'
+        )
+
+    species_html = _render('FREE FIELD TOOLS · NO ACCOUNT', 'Free tools for this species', species_links)
+    licence_html = _render('FREE FIELD TOOLS · NO ACCOUNT', 'Plan the rest of your trip free', licence_links)
+    count = 0
+    for path, p in pages.items():
+        if p.get('redirectTo') or p.get('noindex') or 'cw-context-tools' in p.get('body', ''):
+            continue
+        if path.startswith('/species/') and path != '/species/':
+            p['body'] += species_html
+            count += 1
+        elif path.startswith('/fishing-licenses/') and path != '/fishing-licenses/':
+            p['body'] += licence_html
+            count += 1
+        elif path in trip_paths or (path.startswith('/environments/') and path != '/environments/'):
+            low = path.lower()
+            extra = (
+                ('/tools/ice-thickness-safety-chart/', 'Safe ice thickness checker', 'MN DNR clear vs white ice')
+                if 'ice' in low else
+                ('/tools/tides/', 'Live NOAA tide lookup', 'Stations & sea level')
+                if any(k in low for k in ('coast', 'offshore', 'salt', 'estuar', 'mangrove', 'flat', 'surf', 'keys', 'bay', 'sound', 'gulf', 'ocean', 'reef', 'inshore')) else
+                ('/tools/fish-water-temperature-chart/', 'Fish water temp chart', 'Feeding & spawn bands')
+            )
+            p['body'] += _render('FREE FIELD TOOLS · NO ACCOUNT', 'Free field tools for this water', [extra] + trip_base)
+            count += 1
+    return count

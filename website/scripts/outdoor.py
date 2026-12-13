@@ -19,31 +19,82 @@ def install(pages, root, header, footer, brand, featured, trip_card, trips):
         + '<p>Find a place to fish, check tides and weather, and pack only what the water requires.</p>'
         + '<div class="hero-actions">'
         + '<a class="quiet-button solid" href="/near-me/">Fish near me <span aria-hidden="true">→</span></a>'
-        + '<a class="quiet-button" href="/atlas/">Open the world atlas <span aria-hidden="true">↗</span></a>'
+        + '<a class="quiet-button" href="/tools/">21 free tools <span aria-hidden="true">↗</span></a>'
+        + '<a class="quiet-button" href="/atlas/">World atlas <span aria-hidden="true">↗</span></a>'
         + '</div>'
         + '<nav class="hero-quick-links" aria-label="Quick tools">'
         + '<a href="/tides/">Tide charts</a>'
         + '<a href="/tools/weather/">Weather</a>'
+        + '<a href="/tools/fishing-knots/">Knots</a>'
+        + '<a href="/tools/fish-weight-calculator/">Fish weight</a>'
         + '<a href="/tools/fishing-calendar/">Fishing calendar</a>'
         + '<a href="/fishing-licenses/">Licences</a>'
         + '<a href="/plan/">Packing planner</a>'
         + '</nav>'
         + '</div></section>'
     )
-    # Section 1: Plan a trip / core tools
-    tools_items = [
-        ('/near-me/', 'TRIP FINDER', 'Fish near me', 'Pick a town, water type, and target fish for a local plan and 7-day forecast.'),
-        ('/tides/', 'NOAA CO-OPS', 'Tide charts', '45-day high and low tide tables for 73 coastal stations plus live lookup.'),
-        ('/tools/weather/', '7-DAY FORECAST', 'Fishing weather', 'Hourly wind, gusts, rain, barometric pressure, and sunrise times.'),
-        ('/tools/fishing-calendar/', 'NASA MOON DATA', 'Fishing calendar', '2026–2027 moon phases, spring tides, and neap tides in your time zone.'),
-        ('/fishing-licenses/', 'OFFICIAL RULES', 'Fishing licences', 'Direct state, province, and country licence fees, permits, and official links.'),
+    # Section 1: Interactive Free Field Toolkit (all 4 angler moments, zero account)
+    toolkit_groups = [
+        ('trip', 'Before you go', [
+            ('/near-me/', 'TRIP FINDER', 'Fish near me', 'Pick a town, water type, and target fish for a local plan and 7-day forecast.'),
+            ('/tides/', 'NOAA CO-OPS', 'Tide charts', '45-day high and low tide tables for 272 coastal stations plus live lookup.'),
+            ('/tools/weather/', '7-DAY FORECAST', 'Fishing weather', 'Hourly wind, gusts, rain, barometric pressure, and sunrise times.'),
+            ('/tools/fishing-calendar/', 'NASA MOON DATA', 'Fishing calendar', '2026–2027 moon phases, spring tides, and neap tides in your time zone.'),
+            ('/fishing-licenses/', 'OFFICIAL RULES', 'Fishing licences', 'Direct state, province, and country licence fees, permits, and official links.'),
+        ]),
+        ('tackle', 'Rigging & tackle', [
+            ('/tools/fishing-knots/', 'SVG STEPS', 'Fishing knots guide', '6 agency-sourced knots (Palomar, Improved Clinch, Uni, Double Uni, Blood, Surgeon’s Loop).'),
+            ('/tools/fishing-rigs-chart/', 'RIG SELECTOR', 'Fishing rigs chart', 'Compare 8 freshwater and saltwater rigs with hook size, sinker oz, and leader rules.'),
+            ('/tools/fishing-hook-size-chart/', 'CIRCLE HOOKS', 'Hook size chart', 'Match #16 to 10/0 hook gaps to target species and non-offset circle-hook rules.'),
+            ('/tools/fishing-line-spool-calculator/', 'IGFA / NIST', 'Line spool calculator', 'Compute reel capacity, braid-to-mono backing yardage, and line diameters.'),
+            ('/tools/fishing-drag-calculator/', '20–33% RULE', 'Reel drag calculator', 'Set accurate drag tension at full and half spool in pounds, ounces, and kg.'),
+        ]),
+        ('fish', 'Catch, measure & keep', [
+            ('/tools/fish-weight-calculator/', 'DNR FORMULAS', 'Fish weight calculator', 'Estimate catch-and-release weight from length and girth with state DNR formulas.'),
+            ('/tools/how-to-measure-a-fish/', 'SLOT CHECKER', 'How to measure a fish', 'Compare Total, Fork, and Curved Fork Length against legal slot limits.'),
+            ('/tools/fish-fillet-yield-calculator/', 'FAO PAPER 309', 'Fillet yield calculator', 'Estimate skinless fillet weight across 15 species plus FDA cooler-care rules.'),
+            ('/tools/fish-mercury-safe-eating-chart/', 'US FDA / EPA', 'Mercury safe-eating chart', 'Filter 62 seafood choices and weekly raw serving portions by age group.'),
+            ('/tools/fish-water-temperature-chart/', 'SPAWN BANDS', 'Water temperature chart', 'Compare active feeding and spawning temperature bands plus thermal closures.'),
+        ]),
+        ('safety', 'Ice & boat safety', [
+            ('/tools/ice-thickness-safety-chart/', 'MINNESOTA DNR', 'Safe ice thickness checker', 'Check clear-ice load minimums, doubled white-ice rules, and cold-water gear.'),
+            ('/tools/fishing-boat-safety-checklist/', 'USCG 33 CFR', 'Boat safety checklist', 'Build a federal USCG equipment checklist by boat length, water, and fuel type.'),
+            ('/tools/barometric-pressure-fishing-chart/', 'NOAA / NWS', 'Barometric pressure chart', 'Convert inHg, hPa/mb, and kPa and check NWS coastal small-craft wind thresholds.'),
+            ('/tools/fish-barotrauma-descending-guide/', '50 CFR 622', 'Barotrauma depth guide', 'Calculate Boyle’s Law pressure expansion by depth and descending-device rules.'),
+            ('/tools/', 'ALL 21 TOOLS', 'Full field toolkit', 'Search and filter every free Castward calculator, unit converter, and agency chart.'),
+        ]),
     ]
+    tool_tabs = ''.join(
+        f'<button type="button" class="home-tool-tab{" active" if i == 0 else ""}" data-home-tool-tab="{gid}" aria-pressed="{"true" if i == 0 else "false"}">{label}</button>'
+        for i, (gid, label, _) in enumerate(toolkit_groups)
+    )
+    tool_panels = ''.join(
+        f'<div class="home-tool-grid" data-home-tool-panel="{gid}"{" hidden" if i > 0 else ""}>'
+        + ''.join(
+            f'<a class="home-tool-card" href="{url}"><span class="eyebrow">{tag}</span><h3>{title}</h3><p>{desc}</p><span class="card-arrow" aria-hidden="true">Open ↗</span></a>'
+            for url, tag, title, desc in items
+        )
+        + '</div>'
+        for i, (gid, _, items) in enumerate(toolkit_groups)
+    )
+    tool_tabs_js = (
+        '<script>(function(){'
+        'var tabs=[].slice.call(document.querySelectorAll("[data-home-tool-tab]"));'
+        'var panels=[].slice.call(document.querySelectorAll("[data-home-tool-panel]"));'
+        'tabs.forEach(function(b){b.addEventListener("click",function(){'
+        'var id=b.getAttribute("data-home-tool-tab");'
+        'tabs.forEach(function(x){var on=x===b;x.classList.toggle("active",on);x.setAttribute("aria-pressed",String(on));});'
+        'panels.forEach(function(p){p.hidden=p.getAttribute("data-home-tool-panel")!==id;});'
+        '});});})();</script>'
+    )
     home += (
         '<section class="section home-tools"><div class="wrap">'
-        + '<div class="section-head"><div><span class="eyebrow">FIELD TOOLS</span><h2>Plan your day on the water.</h2></div><a class="link" href="/plan/">Build a packing checklist ↗</a></div>'
-        + '<div class="home-tool-grid">'
-        + ''.join(f'<a class="home-tool-card" href="{url}"><span class="eyebrow">{tag}</span><h3>{title}</h3><p>{desc}</p><span class="card-arrow" aria-hidden="true">Open ↗</span></a>' for url, tag, title, desc in tools_items)
-        + '</div></div></section>'
+        + '<div class="section-head"><div><span class="eyebrow">FREE FIELD TOOLS · NO ACCOUNT NEEDED</span><h2>Plan, rig, and check your day on the water.</h2></div>'
+        + '<div class="section-links"><a class="link" href="/tools/">All 21 free tools ↗</a><a class="link" href="/plan/">Packing checklist ↗</a></div></div>'
+        + '<div class="home-tool-tabs" role="group" aria-label="Switch field tools by task">' + tool_tabs + '</div>'
+        + tool_panels
+        + '</div></section>'
+        + tool_tabs_js
     )
     # Section 2: Waters + 3 featured trips
     water_items = [

@@ -79,7 +79,20 @@ body{background:var(--paper)}h1,h2,h3,h4{font-weight:700;letter-spacing:-.015em}
 .home-tools{padding:56px 0;border-bottom:1px solid var(--line)}
 .home-tools .section-head,.home-waters .section-head,.shorts-strip .section-head{margin-bottom:24px}
 .home-tools h2,.home-waters h2,.home-discover h2,.shorts-strip h2{font-size:clamp(28px,3.2vw,42px);line-height:1.08}
+.home-tool-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.home-tool-tab{appearance:none;border:1px solid var(--line);background:var(--white);color:var(--ink);font:inherit;font-size:13px;font-weight:600;padding:10px 16px;min-height:42px;border-radius:999px;cursor:pointer;transition:background .16s,border-color .16s,color .16s}
+.home-tool-tab:hover{border-color:var(--forest);color:var(--forest)}
+.home-tool-tab.active{background:var(--forest);border-color:var(--forest);color:#fff}
 .home-tool-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.home-tool-grid[hidden]{display:none}
+.cw-context-tools{padding:44px 0;border-top:1px solid var(--line)}
+.cw-context-tools .section-head{margin-bottom:18px}
+.cw-context-tools h2{font-size:clamp(24px,2.8vw,34px);line-height:1.12}
+.cw-ctx-tools-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.cw-ctx-tool{display:flex;flex-direction:column;gap:4px;padding:14px 16px;background:var(--white);border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;transition:border-color .16s,transform .16s}
+.cw-ctx-tool:hover{border-color:var(--forest);transform:translateY(-1px);color:var(--ink)}
+.cw-ctx-tool b{font-size:15px;line-height:1.25;color:var(--forest)}
+.cw-ctx-tool span{font-size:12.5px;color:var(--muted)}
 .home-tool-card{display:flex;flex-direction:column;gap:8px;padding:20px;background:var(--white);border:1px solid var(--line);border-radius:10px;color:var(--ink);transition:border-color .18s,transform .18s,box-shadow .18s}
 .home-tool-card:hover{border-color:var(--forest);transform:translateY(-2px);box-shadow:0 8px 20px rgba(20,46,38,.08);color:var(--ink)}
 .home-tool-card h3{font-size:20px;line-height:1.15;margin:0}
@@ -133,6 +146,7 @@ body[data-page=home] .short-tile b{margin-top:0;font-size:13.5px;line-height:1.3
   .home-hero p{font-size:15px;margin:14px 0 20px}
   .home-tools,.home-waters,.home-discover{padding:36px 0}
   .home-tool-grid{grid-template-columns:1fr;gap:10px}
+  .cw-ctx-tools-grid{grid-template-columns:1fr;gap:10px}
   .home-tool-card{padding:16px}
   .home-habitat-strip{grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px}
   .home-habitat-body{padding:12px}
