@@ -714,6 +714,7 @@ ANSWER_PAGES += [path for paths in MAX_1213_C1.values() for path in paths]
 
 MAX_1213_C2 = {
     'Waters and trip guides': [
+        '/north-america/united-states/utah/weber-river-river-trout-and-grayling/',
         '/north-america/united-states/new-york/lake-ontario-oswego-great-lakes-open-water-fishing/',
         '/north-america/united-states/vermont/battenkill-vermont-reach-river-trout-and-grayling/',
         '/north-america/united-states/vermont/otter-creek-river-trout-and-grayling/',
