@@ -27760,16 +27760,17 @@
       "evidenceDepth": "Production brief; local fishery claims not yet verified",
       "catalogOrigin": "north-america-production-import",
       "sourceIds": [
+        "species-8e1392c87c92",
         "species-e0138e8b1f5b",
         "species-90c16192002a"
       ],
       "evidence": [
         {
-          "source": "species-e0138e8b1f5b",
+          "source": "species-8e1392c87c92",
           "claim": "Rainbow trout is documented in the linked fishery source. Check its named water or departure area."
         },
         {
-          "source": "species-90c16192002a",
+          "source": "species-8e1392c87c92",
           "claim": "Brown trout is documented in the linked fishery source. Check its named water or departure area."
         }
       ],
@@ -27785,7 +27786,7 @@
         "fieldTested": false,
         "independentExpertReviewed": false
       },
-      "season": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Flow releases, runoff, temperature and local presentation windows.",
+      "season": "Upper Green River near Pinedale stays open year-round under Wyoming Area 4 rules (artificial flies and lures only from Warren Bridge to Swain’s Bridge); downstream below Fontenelle Dam closes October 1 through December 31 for the first mile.",
       "seasonWindows": [],
       "sections": [
         {
@@ -27886,7 +27887,9 @@
           "speciesId": "rainbow-trout",
           "commonName": "Rainbow trout",
           "sourceUrls": [
-            "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-daniel-mcloughlin"
+            "https://wgfd.wyo.gov/media/33248/download?inline",
+            "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-daniel-mcloughlin",
+            "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-fear-ferry-island"
           ],
           "scopeNotes": [
             "The source documents rainbow trout in the Green River / Pinedale fishery. Check the source for the exact reach or departure area."
@@ -27901,6 +27904,8 @@
           "speciesId": "sea-trout",
           "commonName": "Brown trout",
           "sourceUrls": [
+            "https://wgfd.wyo.gov/media/33248/download?inline",
+            "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-daniel-mcloughlin",
             "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-fear-ferry-island"
           ],
           "scopeNotes": [
@@ -27915,7 +27920,7 @@
       ],
       "speciesReview": {
         "status": "source-linked",
-        "reviewed": "2026-11-10",
+        "reviewed": "2026-12-13",
         "seasonStatus": "unverified",
         "methodStatus": "unverified"
       },
@@ -27940,15 +27945,78 @@
       ],
       "localDescription": {
         "place": "Green River / Pinedale",
-        "reviewed": "2026-11-10",
-        "paragraphs": [
-          "The fishery source record for Green River / Pinedale, United States, identifies Rainbow trout and brown trout (Salmo trutta). These are documented species in the linked research, not a promised catch list. Check the source's named water and scope when you select the target; a regional reference does not establish the same fishing opportunity at every access point.",
-          "For the Green River near Pinedale, keep the Wyoming reach separate from the better-known Utah tailwater itinerary. Ask for the actual launch or bank section and the proposed trout presentation. Confirm the return transport and equipment supply around that choice. The shared river name is not a reason to copy another state's tackle list. Brown and rainbow trout records do not resolve local access or current conditions.",
-          "The local planning question is: Do not inherit the Utah tailwater gear plan; research the Wyoming reach and launch choices."
-        ],
+        "reviewed": "2026-12-13",
+        "answerFirst": true,
+        "season": "Upper Green River near Pinedale stays open year-round under Wyoming Area 4 rules (artificial flies and lures only from Warren Bridge to Swain’s Bridge); downstream below Fontenelle Dam closes October 1 through December 31 for the first mile.",
         "sourceUrls": [
+          "https://wgfd.wyo.gov/media/33248/download?inline",
           "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-daniel-mcloughlin",
           "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-fear-ferry-island"
+        ],
+        "paragraphs": [
+          "Wyoming’s 2026 Area 4 regulations limit Green River stream trout to 3 per day or in possession, with no more than 1 over 16 inches, and prohibit live baitfish drainage-wide. From Warren Bridge (U.S. 191) downstream to Swain’s (Wood’s) Bridge near Pinedale, fishing is restricted to artificial flies and lures only.",
+          "The upper Green River around Pinedale and Daniel is a high-desert freestone fishery managed separately from both Fontenelle tailwater and Utah’s Flaming Gorge section. Wyoming Game and Fish maintains signed Public Access Areas along the valley—including Daniel / McLoughlin and Fear / Ferry Island—giving wade and drift-boat anglers legal river access through private ranch corridors.",
+          "Check two downstream exceptions if your itinerary extends south toward Fontenelle Reservoir: the first mile below Fontenelle Dam to the USGS gauge at Weeping Rocks Campground closes October 1 through December 31, and the reach from Sweetwater County Road 8 Bridge (4.5 miles below Fontenelle Dam) to the Big Sandy River limits anglers to 1 trout over 20 inches on artificial flies and lures only."
+        ],
+        "facts": [
+          [
+            "Area 4 stream trout limit (2026)",
+            "3 trout/day or in possession (brown, rainbow, cutthroat, grayling, golden, salmon, hybrids; excludes brook, lake trout, splake); max 1 over 16 inches"
+          ],
+          [
+            "Pinedale special gear reach (Exception #8)",
+            "Green River from Warren Bridge (U.S. Highway 191) downstream to Swain’s (Wood’s) Bridge (Sublette County Road 23-179): artificial flies and lures only"
+          ],
+          [
+            "Fontenelle Dam seasonal closure (Exception #9)",
+            "Green River from Fontenelle Dam downstream ~1 mile to USGS gauge (cable crossing) at Weeping Rocks Campground: closed October 1 through December 31"
+          ],
+          [
+            "Lower tailwater trophy rule (Exception #10)",
+            "Sweetwater County Road 8 Bridge (4.5 mi below Fontenelle Dam) to Big Sandy River: 1 trout/day or in possession, minimum 20 inches, artificial flies and lures only"
+          ],
+          [
+            "Live baitfish & invasive suppression",
+            "Live baitfish use or possession prohibited in Area 4; burbot, northern pike, walleye, and yellow perch have unlimited harvest and must be killed immediately"
+          ],
+          [
+            "WGFD Public Access Areas near Pinedale",
+            "Signed public corridors include Daniel / McLoughlin and Fear / Ferry Island along the upper Green River in Sublette County"
+          ]
+        ],
+        "faqs": [
+          [
+            "What is the trout limit on the Green River near Pinedale, Wyoming?",
+            "Under the 2026 Wyoming Fishing Regulations (Drainage Area 4), the general stream limit is 3 trout per day or in possession (combined brown, rainbow, cutthroat, and other listed trout), with no more than 1 trout exceeding 16 inches."
+          ],
+          [
+            "Where is the Green River near Pinedale artificial flies and lures only?",
+            "Area 4 Exception #8 restricts the Green River from Warren Bridge (U.S. Highway 191) downstream to Swain’s (Wood’s) Bridge on Sublette County Road 23-179 in Sublette County to artificial flies and lures only."
+          ],
+          [
+            "Can you use live baitfish on the Green River in Wyoming Area 4?",
+            "No. Wyoming Game and Fish prohibits the use or possession of live baitfish in Area 4."
+          ],
+          [
+            "What are the rules if you catch burbot, northern pike, or walleye in Area 4?",
+            "In Drainage Area 4, burbot (ling), northern pike, walleye, and yellow perch are designated nongame fish with unlimited harvest and must be killed immediately regardless of size."
+          ],
+          [
+            "Is any part of the Green River below Fontenelle Dam closed in fall?",
+            "Yes. Area 4 Exception #9 closes the Green River from Fontenelle Dam downstream approximately 1 mile to the USGS gauge (cable crossing) at Weeping Rocks Campground from October 1 through December 31."
+          ],
+          [
+            "What is the trophy trout rule between Fontenelle Dam and Big Sandy River?",
+            "From Sweetwater County Road 8 Bridge (4.5 miles below Fontenelle Dam) downstream to the Big Sandy River, the creel limit is 1 trout per day or in possession, all trout under 20 inches must be released immediately, and only artificial flies and lures are allowed."
+          ]
+        ],
+        "factSources": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
         ]
       },
       "indexAssessment": {
@@ -27957,7 +28025,7 @@
           "rainbow-trout",
           "sea-trout"
         ],
-        "descriptionWords": 144,
+        "descriptionWords": 173,
         "seasonSection": true,
         "canonicalPath": "/north-america/united-states/wyoming/green-river-pinedale-river-trout-and-grayling/",
         "reasons": []
@@ -49148,12 +49216,14 @@
       "evidenceDepth": "Production brief; local fishery claims not yet verified",
       "catalogOrigin": "north-america-production-import",
       "sourceIds": [
-        "species-074e1b086991",
-        "species-9e9d96a2e61a"
+        "species-9e9d96a2e61a",
+        "species-f314a6780adf",
+        "species-dc5491a929a5",
+        "species-0be312142611"
       ],
       "evidence": [
         {
-          "source": "species-074e1b086991",
+          "source": "species-9e9d96a2e61a",
           "claim": "Brown trout is documented in the linked fishery source. Check its named water or departure area."
         },
         {
@@ -49161,7 +49231,7 @@
           "claim": "Rainbow trout is documented in the linked fishery source. Check its named water or departure area."
         },
         {
-          "source": "species-074e1b086991",
+          "source": "species-9e9d96a2e61a",
           "claim": "Coho salmon is documented in the linked fishery source. Check its named water or departure area."
         }
       ],
@@ -49177,7 +49247,7 @@
         "fieldTested": false,
         "independentExpertReviewed": false
       },
-      "season": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Port-specific weather, target movement, depths and departure options.",
+      "season": "Spring near-shore boat fishing starts after ice-out mid-February to April (coho peak March to mid-May); Skamania steelhead enter tributaries mid-August through March, and winter steelhead spawn March to mid-April.",
       "seasonWindows": [],
       "sections": [
         {
@@ -49277,7 +49347,10 @@
           "speciesId": "sea-trout",
           "commonName": "Brown trout",
           "sourceUrls": [
-            "https://www.in.gov/dnr/fish-and-wildlife/education-programs/learn-to-fish/fishing-tips-and-videos/fishing-tips-when-and-where/"
+            "https://www.in.gov/dnr/fish-and-wildlife/fishing/lake-michigan-fishing/",
+            "https://www.in.gov/dnr/fish-and-wildlife/files/fw-fishing_lake_michigan.pdf",
+            "https://www.law.cornell.edu/regulations/indiana/312-IAC-9-7-13",
+            "https://www.law.cornell.edu/regulations/indiana/312-IAC-9-7-18"
           ],
           "scopeNotes": [
             "The source documents brown trout in the Lake Michigan / Michigan City fishery. Check the source for the exact reach or departure area."
@@ -49292,7 +49365,10 @@
           "speciesId": "rainbow-trout",
           "commonName": "Rainbow trout",
           "sourceUrls": [
-            "https://www.in.gov/dnr/fish-and-wildlife/fishing/lake-michigan-fishing/"
+            "https://www.in.gov/dnr/fish-and-wildlife/fishing/lake-michigan-fishing/",
+            "https://www.in.gov/dnr/fish-and-wildlife/files/fw-fishing_lake_michigan.pdf",
+            "https://www.law.cornell.edu/regulations/indiana/312-IAC-9-7-13",
+            "https://www.law.cornell.edu/regulations/indiana/312-IAC-9-7-18"
           ],
           "scopeNotes": [
             "The source documents steelhead in the Lake Michigan / Michigan City fishery. Check the source for the exact reach or departure area."
@@ -49307,7 +49383,10 @@
           "speciesId": "coho-salmon",
           "commonName": "Coho salmon",
           "sourceUrls": [
-            "https://www.in.gov/dnr/fish-and-wildlife/education-programs/learn-to-fish/fishing-tips-and-videos/fishing-tips-when-and-where/"
+            "https://www.in.gov/dnr/fish-and-wildlife/fishing/lake-michigan-fishing/",
+            "https://www.in.gov/dnr/fish-and-wildlife/files/fw-fishing_lake_michigan.pdf",
+            "https://www.law.cornell.edu/regulations/indiana/312-IAC-9-7-13",
+            "https://www.law.cornell.edu/regulations/indiana/312-IAC-9-7-18"
           ],
           "scopeNotes": [
             "The source documents coho salmon in the Lake Michigan / Michigan City fishery. Check the source for the exact reach or departure area."
@@ -49321,7 +49400,7 @@
       ],
       "speciesReview": {
         "status": "source-linked",
-        "reviewed": "2026-11-10",
+        "reviewed": "2026-12-13",
         "seasonStatus": "unverified",
         "methodStatus": "unverified"
       },
@@ -49345,15 +49424,79 @@
       ],
       "localDescription": {
         "place": "Lake Michigan / Michigan City",
-        "reviewed": "2026-11-10",
-        "paragraphs": [
-          "The fishery source record for Lake Michigan / Michigan City, United States, identifies brown trout (Salmo trutta), Rainbow trout and Coho salmon. These are documented species in the linked research, not a promised catch list. Check the source's named water and scope when you select the target; a regional reference does not establish the same fishing opportunity at every access point.",
-          "The Michigan City itinerary needs its Indiana departure details even though the lake is shared with neighboring states. Ask the captain to distinguish the proposed coho program from the trout alternatives, then confirm the equipment aboard. Save the marina, boarding instructions and expected return time. A charter description from another port does not establish this trip's route or duration. Keep any changed-weather alternative specific to the same agreed target.",
-          "The local planning question is: Differentiate the Indiana departure experience without copying neighboring-state charter pages."
-        ],
+        "reviewed": "2026-12-13",
+        "answerFirst": true,
+        "season": "Spring near-shore boat fishing starts after ice-out mid-February to April (coho peak March to mid-May); Skamania steelhead enter tributaries mid-August through March, and winter steelhead spawn March to mid-April.",
         "sourceUrls": [
-          "https://www.in.gov/dnr/fish-and-wildlife/education-programs/learn-to-fish/fishing-tips-and-videos/fishing-tips-when-and-where/",
-          "https://www.in.gov/dnr/fish-and-wildlife/fishing/lake-michigan-fishing/"
+          "https://www.in.gov/dnr/fish-and-wildlife/fishing/lake-michigan-fishing/",
+          "https://www.in.gov/dnr/fish-and-wildlife/files/fw-fishing_lake_michigan.pdf",
+          "https://www.law.cornell.edu/regulations/indiana/312-IAC-9-7-13",
+          "https://www.law.cornell.edu/regulations/indiana/312-IAC-9-7-18"
+        ],
+        "paragraphs": [
+          "Indiana rules under 312 IAC 9-7-13 and 9-7-18 set Lake Michigan limits at 5 combined trout and salmon per day (minimum 14 inches, no more than 3 lake trout) and 15 yellow perch per day with no minimum size. You need an Indiana fishing license plus a trout and salmon stamp.",
+          "Michigan City gives Indiana anglers direct harbor access to southern Lake Michigan and Trail Creek’s ten public stream sites. According to Indiana DNR, spring boat season begins as ice leaves between mid-February and April, and from March through mid-May most trolling stays within two miles of shore where coho salmon make up close to 90 percent of the catch.",
+          "Before casting on the pier or creek, verify two local rules: while fishing on Indiana waters of Lake Michigan you may not possess more than a single day’s bag limit of trout and salmon or more than 15 yellow perch, even with a neighboring-state license. On Trail Creek, all fishing is prohibited below or within 100 feet above the Sea Lamprey Barrier."
+        ],
+        "facts": [
+          [
+            "Trout & salmon aggregate limit (312 IAC 9-7-13)",
+            "5 fish/day combined (no more than 3 lake trout); 14-inch minimum length; single day’s bag limit max possession while on Lake Michigan"
+          ],
+          [
+            "Yellow perch limit (312 IAC 9-7-18)",
+            "15/day, max 15 in possession while fishing Indiana waters of Lake Michigan; no minimum size limit or closed season"
+          ],
+          [
+            "Required licence & stamp",
+            "Indiana fishing license plus Indiana trout and salmon stamp when targeting trout or salmon on Lake Michigan and tributaries"
+          ],
+          [
+            "Spring near-shore boat window",
+            "Begins after ice-out mid-February to April; March to mid-May activity centers within 2 miles of shore (coho near 90% of catch)"
+          ],
+          [
+            "Steelhead tributary runs",
+            "Summer-run Skamania steelhead enter tributaries by mid-August through March; winter-run steelhead spawn March to mid-April"
+          ],
+          [
+            "Michigan City & Trail Creek access",
+            "City of Michigan City pier, basin, and launch ramp; 10 public sites on Trail Creek; no fishing below or within 100 ft above Sea Lamprey Barrier"
+          ]
+        ],
+        "faqs": [
+          [
+            "What is the Indiana Lake Michigan trout and salmon daily bag limit?",
+            "Under 312 IAC 9-7-13(e), anglers may take 5 trout and salmon in aggregate per day from Lake Michigan and its tributaries, of which no more than 3 may be lake trout, with a 14-inch minimum length."
+          ],
+          [
+            "What is the yellow perch limit in Indiana waters of Lake Michigan?",
+            "Under 312 IAC 9-7-18, you may not take or possess more than 15 yellow perch while fishing on Indiana’s portion of Lake Michigan, with no minimum size limit or closed season."
+          ],
+          [
+            "Do you need a trout and salmon stamp to fish out of Michigan City?",
+            "Yes. Indiana DNR requires a valid Indiana fishing license plus an Indiana trout and salmon fishing stamp whenever you target trout or salmon on Lake Michigan or its tributaries."
+          ],
+          [
+            "When is spring coho salmon trolling best off Michigan City?",
+            "Indiana DNR notes boat fishing along the southern shoreline usually starts after ice-out from mid-February to April, with March through mid-May producing peak near-shore coho action within two miles of shore."
+          ],
+          [
+            "When do steelhead run up Trail Creek in Michigan City?",
+            "Summer-run Skamania steelhead begin entering Indiana tributaries by mid-August and continue through March, while winter-run Michigan-strain steelhead enter from fall into spring and spawn March to mid-April."
+          ],
+          [
+            "Are there closed fishing zones on Trail Creek near Michigan City?",
+            "Yes. Indiana DNR prohibits fishing below or within 100 feet above the Sea Lamprey Barrier on Trail Creek; check posted signs and private shoreline boundaries before wading."
+          ]
+        ],
+        "factSources": [
+          2,
+          3,
+          1,
+          0,
+          0,
+          1
         ]
       },
       "indexAssessment": {
@@ -49363,7 +49506,7 @@
           "rainbow-trout",
           "sea-trout"
         ],
-        "descriptionWords": 144,
+        "descriptionWords": 172,
         "seasonSection": true,
         "canonicalPath": "/north-america/united-states/indiana/lake-michigan-michigan-city-great-lakes-open-water-fishing/",
         "reasons": []
@@ -70665,6 +70808,7 @@
       ],
       "climate": "mixed",
       "fish": [
+        "Blue catfish",
         "Largemouth bass",
         "Striped bass"
       ],
@@ -70674,16 +70818,21 @@
       "evidenceDepth": "Production brief; local fishery claims not yet verified",
       "catalogOrigin": "north-america-production-import",
       "sourceIds": [
-        "species-6db4ceef08f3",
-        "species-ac96b7a8120f"
+        "species-ec3963e26daa",
+        "species-c0efaed00346",
+        "species-6ebf42664e94"
       ],
       "evidence": [
         {
-          "source": "species-6db4ceef08f3",
+          "source": "species-ec3963e26daa",
+          "claim": "Blue catfish is documented in the linked fishery source. Check its named water or departure area."
+        },
+        {
+          "source": "species-ec3963e26daa",
           "claim": "Largemouth bass is documented in the linked fishery source. Check its named water or departure area."
         },
         {
-          "source": "species-ac96b7a8120f",
+          "source": "species-ec3963e26daa",
           "claim": "Striped bass is documented in the linked fishery source. Check its named water or departure area."
         }
       ],
@@ -70699,7 +70848,7 @@
         "fieldTested": false,
         "independentExpertReviewed": false
       },
-      "season": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Current, water level, depth and chosen species.",
+      "season": "Blue catfish and largemouth bass are fished year-round; American and hickory shad peak mid-April to early May near the Richmond fall line; striped bass shift from fall-line topwater in spring to downstream of I-295 in fall.",
       "seasonWindows": [],
       "sections": [
         {
@@ -70792,15 +70941,35 @@
         "river-fishing"
       ],
       "speciesIds": [
+        "blue-catfish",
         "largemouth-bass",
         "striped-bass"
       ],
       "speciesEvidence": [
         {
+          "speciesId": "blue-catfish",
+          "commonName": "Blue catfish",
+          "sourceUrls": [
+            "https://dwr.virginia.gov/waterbody/james-river-tidal/",
+            "https://dwr.virginia.gov/fishing/regulations/tidal-waters/",
+            "https://dwr.virginia.gov/fishing/regulations/general/"
+          ],
+          "scopeNotes": [
+            "Virginia DWR documents a trophy blue catfish fishery in the tidal James River from Hog Island to Richmond (1 fish over 32 inches per day; no limit under 32 inches)."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
           "speciesId": "largemouth-bass",
           "commonName": "Largemouth bass",
           "sourceUrls": [
-            "https://dwr.virginia.gov/wp-content/uploads/media/2023-fishing-regulations.pdf"
+            "https://dwr.virginia.gov/waterbody/james-river-tidal/",
+            "https://dwr.virginia.gov/fishing/regulations/tidal-waters/",
+            "https://dwr.virginia.gov/fishing/regulations/general/"
           ],
           "scopeNotes": [
             "The source documents largemouth bass in the James River / tidal reach fishery. Check the source for the exact reach or departure area."
@@ -70815,7 +70984,9 @@
           "speciesId": "striped-bass",
           "commonName": "Striped bass",
           "sourceUrls": [
-            "https://dwr.virginia.gov/blog/cpo-recruits-learn-to-drive-safely-and-identify-fish/"
+            "https://dwr.virginia.gov/waterbody/james-river-tidal/",
+            "https://dwr.virginia.gov/fishing/regulations/tidal-waters/",
+            "https://dwr.virginia.gov/fishing/regulations/general/"
           ],
           "scopeNotes": [
             "The source documents striped bass in the James River / tidal reach fishery. Check the source for the exact reach or departure area."
@@ -70829,7 +71000,7 @@
       ],
       "speciesReview": {
         "status": "source-linked",
-        "reviewed": "2026-11-10",
+        "reviewed": "2026-12-13",
         "seasonStatus": "unverified",
         "methodStatus": "unverified"
       },
@@ -70854,24 +71025,88 @@
       ],
       "localDescription": {
         "place": "James River / tidal reach",
-        "reviewed": "2026-11-10",
-        "paragraphs": [
-          "The fishery source record for James River / tidal reach, United States, identifies Largemouth bass and Striped bass. These are documented species in the linked research, not a promised catch list. Check the source's named water and scope when you select the target; a regional reference does not establish the same fishing opportunity at every access point.",
-          "For the tidal James, identify the proposed reach and whether the outing uses a boat or bank access. Ask the provider to distinguish the largemouth-bass objective from the striped-bass objective. Keep the presentation and supplied tackle tied to that choice. A river-wide species record does not establish conditions at a particular tide or permission at every shoreline. Confirm the departure and return arrangement before treating the two access modes as interchangeable.",
-          "The local planning question is: Research boat versus bank opportunities and tackle suited to the actual guided program."
-        ],
+        "reviewed": "2026-12-13",
+        "answerFirst": true,
+        "season": "Blue catfish and largemouth bass are fished year-round; American and hickory shad peak mid-April to early May near the Richmond fall line; striped bass shift from fall-line topwater in spring to downstream of I-295 in fall.",
         "sourceUrls": [
-          "https://dwr.virginia.gov/wp-content/uploads/media/2023-fishing-regulations.pdf",
-          "https://dwr.virginia.gov/blog/cpo-recruits-learn-to-drive-safely-and-identify-fish/"
+          "https://dwr.virginia.gov/waterbody/james-river-tidal/",
+          "https://dwr.virginia.gov/fishing/regulations/tidal-waters/",
+          "https://dwr.virginia.gov/fishing/regulations/general/"
+        ],
+        "paragraphs": [
+          "Virginia DWR sets a possession limit of 1 blue catfish larger than 32 inches per person per day on the tidal James River from Hog Island to Richmond, with no creel limit on blue catfish under 32 inches. River herring possession is illegal year-round, and freshwater-saltwater licensing divides at Hog Point to College Creek.",
+          "Below Richmond’s fall line, the tidal James combines trophy blue catfish—where Virginia DWR reports hundreds of 30-to-60-pound fish caught annually—with nationally known largemouth bass creeks (Dutch Gap barge pit, Herring Creek, Powell Creek, and Gray’s Creek) and seasonal runs of striped bass and shad. Public freshwater boat access includes Ancarrow Landing in Richmond, Osborne Landing in Henrico County, and Dutch Gap.",
+          "Verify which agency sets your target’s rules before heading out: Virginia DWR regulates inland freshwater species, while saltwater limits below the fall line—including striped bass and the VMRC moratorium prohibiting possession of blueback herring and alewife—are set by the Virginia Marine Resources Commission."
+        ],
+        "facts": [
+          [
+            "Blue catfish limit (Hog Island to Richmond)",
+            "1 blue catfish larger than 32 inches per person per day; no creel limit for blue catfish under 32 inches in Virginia’s tidal rivers"
+          ],
+          [
+            "Freshwater / saltwater licence line",
+            "Line connecting Hog Point on Hog Island (Surry County) and the downstream point of the mouth of College Creek (James City County)"
+          ],
+          [
+            "River herring moratorium (VMRC)",
+            "Possession of river herring (blueback herring and alewife) is illegal on Virginia tidal waters; incidental catches must be released immediately"
+          ],
+          [
+            "Tidal bass & shad hotspots",
+            "Bass: Dutch Gap barge pit, Herring Creek, Powell Creek, Gray’s Creek; spring American and hickory shad peak near Richmond fall line mid-April to early May"
+          ],
+          [
+            "Striped bass seasonal shift",
+            "Spring near Richmond fall line; fall downstream of I-295 Bridge and larger tidal tributaries from Appomattox River down; saltwater limits set by VMRC"
+          ],
+          [
+            "Freshwater public boat ramps",
+            "Ancarrow Landing (Richmond), Osborne Landing (Henrico County), and Dutch Gap"
+          ]
+        ],
+        "faqs": [
+          [
+            "What is the blue catfish limit on the tidal James River?",
+            "Virginia DWR enforces a possession limit of 1 blue catfish larger than 32 inches per person per day on the tidal James River from Hog Island to Richmond, and sets no creel limit on blue catfish under 32 inches."
+          ],
+          [
+            "Where is the freshwater-saltwater fishing licence line on the James River?",
+            "Virginia DWR defines the James River freshwater-saltwater license boundary as a line connecting Hog Point on Hog Island (Surry County) and the downstream point of the mouth of College Creek (James City County)."
+          ],
+          [
+            "Can you keep river herring for catfish bait on the tidal James River?",
+            "No. Under a Virginia Marine Resources Commission moratorium enacted January 1, 2012, it is illegal to possess river herring (blueback herring or alewife) on Virginia tidal waters; all caught must be released immediately."
+          ],
+          [
+            "Where are the main public boat ramps on the freshwater tidal James River?",
+            "Virginia DWR lists primary public freshwater boat access at Ancarrow Landing in Richmond, Osborne Landing in Henrico County, and Dutch Gap."
+          ],
+          [
+            "When is the spring shad run on the tidal James River?",
+            "Virginia DWR notes that the spring American shad and hickory shad run typically peaks near the Richmond fall line from mid-April to early May."
+          ],
+          [
+            "Which agency sets striped bass limits on the tidal James River?",
+            "Below the fall line in Virginia’s Chesapeake Bay tidal rivers, striped bass and other saltwater species limits are regulated by the Virginia Marine Resources Commission (mrc.virginia.gov)."
+          ]
+        ],
+        "factSources": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
         ]
       },
       "indexAssessment": {
         "eligible": true,
         "verifiedSpeciesIds": [
+          "blue-catfish",
           "largemouth-bass",
           "striped-bass"
         ],
-        "descriptionWords": 145,
+        "descriptionWords": 162,
         "seasonSection": true,
         "canonicalPath": "/north-america/united-states/virginia/james-river-tidal-reach-catfish-fishing/",
         "reasons": []
@@ -71274,16 +71509,16 @@
       "evidenceDepth": "Production brief; local fishery claims not yet verified",
       "catalogOrigin": "north-america-production-import",
       "sourceIds": [
-        "species-64273ce3a28d",
-        "species-7bd2b930eb10"
+        "species-5a4c14364026",
+        "species-ea2cbf61fdf8"
       ],
       "evidence": [
         {
-          "source": "species-64273ce3a28d",
+          "source": "species-5a4c14364026",
           "claim": "Walleye is documented in the linked fishery source. Check its named water or departure area."
         },
         {
-          "source": "species-7bd2b930eb10",
+          "source": "species-5a4c14364026",
           "claim": "Smallmouth bass is documented in the linked fishery source. Check its named water or departure area."
         }
       ],
@@ -71299,7 +71534,7 @@
         "fieldTested": false,
         "independentExpertReviewed": false
       },
-      "season": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Flow, temperature, launch/exit arrangements and target evidence.",
+      "season": "Open year-round for smallmouth bass and walleye under 2026 WV DNR rules; confirm river flows and rapids hazards before floating, and check the June 13–14, 2026 West Virginia Free Fishing Days.",
       "seasonWindows": [],
       "sections": [
         {
@@ -71401,7 +71636,8 @@
           "speciesId": "walleye",
           "commonName": "Walleye",
           "sourceUrls": [
-            "https://wvdnr.gov/winter-fishing-guide/amp/"
+            "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf",
+            "https://wvdnr.gov/fishing/fishing-regulations/"
           ],
           "scopeNotes": [
             "The source documents walleye in the New River fishery. Check the source for the exact reach or departure area."
@@ -71416,7 +71652,8 @@
           "speciesId": "smallmouth-bass",
           "commonName": "Smallmouth bass",
           "sourceUrls": [
-            "https://wvdnr.gov/summer-fishing-guide-5-west-virginia-lakes-and-streams-worth-exploring/amp/"
+            "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf",
+            "https://wvdnr.gov/fishing/fishing-regulations/"
           ],
           "scopeNotes": [
             "The source documents smallmouth bass in the New River fishery. Check the source for the exact reach or departure area."
@@ -71430,7 +71667,7 @@
       ],
       "speciesReview": {
         "status": "source-linked",
-        "reviewed": "2026-11-10",
+        "reviewed": "2026-12-13",
         "seasonStatus": "unverified",
         "methodStatus": "unverified"
       },
@@ -71455,15 +71692,77 @@
       ],
       "localDescription": {
         "place": "New River",
-        "reviewed": "2026-11-10",
-        "paragraphs": [
-          "The fishery source record for New River, United States, identifies Walleye and Smallmouth bass. These are documented species in the linked research, not a promised catch list. Check the source's named water and scope when you select the target; a regional reference does not establish the same fishing opportunity at every access point.",
-          "For the New River, compare a guided raft-supported fishing trip with an independent paddle plan as different arrangements. Ask the provider to name the segment and connect the smallmouth or walleye objective with that water. Confirm the craft, return transport and actual fishing time. A scenic or whitewater excursion does not automatically include a fishing program. Keep the equipment and personal requirements specific to the agreed route and service.",
-          "The local planning question is: Distinguish guided raft-supported fishing from independent paddling and research exact sections."
-        ],
+        "reviewed": "2026-12-13",
+        "answerFirst": true,
+        "season": "Open year-round for smallmouth bass and walleye under 2026 WV DNR rules; confirm river flows and rapids hazards before floating, and check the June 13–14, 2026 West Virginia Free Fishing Days.",
         "sourceUrls": [
-          "https://wvdnr.gov/winter-fishing-guide/amp/",
-          "https://wvdnr.gov/summer-fishing-guide-5-west-virginia-lakes-and-streams-worth-exploring/amp/"
+          "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf",
+          "https://wvdnr.gov/fishing/fishing-regulations/"
+        ],
+        "paragraphs": [
+          "West Virginia’s 2026 Fishing Regulations protect New River black bass in a 14-to-22-inch slot limit (6 per day, only 1 over 22 inches) and enforce a 12-mile catch-and-release section from Sandstone I-64 to Grandview Sandbar. Walleye carry a 20-to-30-inch slot (2 per day, 1 over 30) plus a 5-mile catch-and-release zone below Sandstone Falls.",
+          "Those boundary lines matter on every float because the New River switches rules across short stretches between Hinton, Sandstone, and the Gauley confluence. The 14-to-22-inch black bass slot runs from the New–Gauley confluence upstream to the West Virginia–Virginia state line, excluding Bluestone Lake (dam upstream to Indian Creek) and the 12-mile catch-and-release stretch accessed off Route 20 at Sandstone and Route 41 at Quinnimont.",
+          "Plan your craft and shuttle around WV DNR’s published river mileages and portage warnings: Sandstone to Meadow Creek is 3.25 miles (with a no-portage falls danger upstream of Meadow Creek), Meadow Creek to Glade Creek is 5.5 miles, Glade Creek to Grandview Sandbar is 4.4 miles, and Grandview Sandbar to McCreery is 2.1 miles."
+        ],
+        "facts": [
+          [
+            "Black bass slot limit (New River)",
+            "14 to 22 inches must be returned at once; 6/day creel limit (only 1 over 22 inches); New–Gauley confluence to WV/VA line, excluding Bluestone Lake and C&R reach"
+          ],
+          [
+            "Black bass catch-and-release reach",
+            "12-mile section from I-64 bridge at Sandstone downstream to NPS Grandview Sandbar access near Quinnimont (Route 20 / Route 41 access); 0 possession"
+          ],
+          [
+            "Walleye slot limit (New River & tribs)",
+            "20 to 30 inches must be returned at once; 2/day creel limit (only 1 over 30 inches), excluding Sandstone no-harvest reach"
+          ],
+          [
+            "Walleye catch-and-release reach",
+            "5-mile section from Meadow Creek public access site upstream to the base of Sandstone Falls (Raleigh & Summers counties); 0 possession"
+          ],
+          [
+            "Published float mileages (WV DNR p. 22)",
+            "Sandstone–Meadow Creek 3.25 mi (falls danger, no portage); Meadow Creek–Glade Creek 5.5 mi; Glade Creek–Grandview Sandbar 4.4 mi; Grandview–McCreery 2.1 mi"
+          ],
+          [
+            "2026 WV Free Fishing Days",
+            "June 13–14, 2026 (no fishing license required statewide; all length and creel regulations still apply)"
+          ]
+        ],
+        "faqs": [
+          [
+            "What is the smallmouth bass slot limit on West Virginia’s New River?",
+            "Under the 2026 WV DNR Fishing Regulations, all black bass (smallmouth, spotted, and largemouth) measuring 14 to 22 inches must be returned at once, with a daily creel limit of 6 fish and only 1 over 22 inches from the Gauley confluence to the Virginia line (excluding Bluestone Lake and the Sandstone–Grandview catch-and-release reach)."
+          ],
+          [
+            "Where is the New River catch-and-release bass section?",
+            "The 12-mile black bass catch-and-release zone runs from the I-64 bridge at Sandstone downstream to the National Park Service Grandview Sandbar access site near Quinnimont, accessed via State Route 20 and State Route 41."
+          ],
+          [
+            "What is the walleye limit on the New River in West Virginia?",
+            "On the New River and its tributaries outside the Sandstone Falls no-harvest zone, WV DNR enforces a 20-to-30-inch no-harvest slot limit and a daily creel limit of 2 walleye, only 1 of which may exceed 30 inches."
+          ],
+          [
+            "Where is the New River walleye catch-and-release area?",
+            "All walleye caught in the 5-mile section from the Meadow Creek public access site upstream to the base of Sandstone Falls in Raleigh and Summers counties must be returned immediately, with zero walleye allowed in possession."
+          ],
+          [
+            "How long are the main fishing floats below Sandstone on the New River?",
+            "WV DNR lists Sandstone to Meadow Creek at 3.25 miles (noting a falls hazard with no portage upstream of Meadow Creek), Meadow Creek to Glade Creek at 5.5 miles, Glade Creek to Grandview Sandbar at 4.4 miles, and Grandview Sandbar to McCreery at 2.1 miles."
+          ],
+          [
+            "Does the New River bass slot limit apply inside Bluestone Lake?",
+            "No. WV DNR explicitly excludes Bluestone Lake (from the dam upstream to the mouth of Indian Creek) as well as the 12-mile Sandstone-to-Grandview catch-and-release reach from the 14-to-22-inch New River slot limit."
+          ]
+        ],
+        "factSources": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
         ]
       },
       "indexAssessment": {
@@ -71472,7 +71771,7 @@
           "smallmouth-bass",
           "walleye"
         ],
-        "descriptionWords": 138,
+        "descriptionWords": 178,
         "seasonSection": true,
         "canonicalPath": "/north-america/united-states/west-virginia/new-river-river-smallmouth-and-bass/",
         "reasons": []
@@ -95298,15 +95597,18 @@
       "evidenceDepth": "Production brief; local fishery claims not yet verified",
       "catalogOrigin": "north-america-production-import",
       "sourceIds": [
+        "species-870812f45e4f",
+        "species-f6830978f586",
+        "species-8495c4ae29b5",
         "species-2bfb5cf3138f"
       ],
       "evidence": [
         {
-          "source": "species-2bfb5cf3138f",
+          "source": "species-870812f45e4f",
           "claim": "Spotted seatrout is documented in the linked fishery source. Check its named water or departure area."
         },
         {
-          "source": "species-2bfb5cf3138f",
+          "source": "species-870812f45e4f",
           "claim": "Red drum is documented in the linked fishery source. Check its named water or departure area."
         }
       ],
@@ -95322,7 +95624,7 @@
         "fieldTested": false,
         "independentExpertReviewed": false
       },
-      "season": "Dates have not been verified for this opportunity. Before choosing travel dates, check: Tide, salinity, wind, temperature and target movement.",
+      "season": "Spotted seatrout and red drum stay open year-round under TPWD 2026–2027 saltwater rules; flounder closes November 1 through December 14 (0 bag limit).",
       "seasonWindows": [],
       "sections": [
         {
@@ -95422,6 +95724,9 @@
           "speciesId": "spotted-seatrout",
           "commonName": "Spotted seatrout",
           "sourceUrls": [
+            "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/seatrout-bag-length-limits",
+            "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits",
+            "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/flounder-bag-length-limits",
             "https://tpwd.texas.gov/fishboat/fish/didyouknow/coastal/lagunamadre.phtml"
           ],
           "scopeNotes": [
@@ -95437,6 +95742,9 @@
           "speciesId": "red-drum",
           "commonName": "Red drum",
           "sourceUrls": [
+            "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/seatrout-bag-length-limits",
+            "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits",
+            "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/flounder-bag-length-limits",
             "https://tpwd.texas.gov/fishboat/fish/didyouknow/coastal/lagunamadre.phtml"
           ],
           "scopeNotes": [
@@ -95451,7 +95759,7 @@
       ],
       "speciesReview": {
         "status": "source-linked",
-        "reviewed": "2026-11-10",
+        "reviewed": "2026-12-13",
         "seasonStatus": "unverified",
         "methodStatus": "unverified"
       },
@@ -95476,14 +95784,79 @@
       ],
       "localDescription": {
         "place": "Lower Laguna Madre / South Padre base",
-        "reviewed": "2026-11-10",
-        "paragraphs": [
-          "The fishery source record for Lower Laguna Madre / South Padre base, United States, identifies Spotted seatrout and Red drum. These are documented species in the linked research, not a promised catch list. Check the source's named water and scope when you select the target; a regional reference does not establish the same fishing opportunity at every access point.",
-          "A Lower Laguna Madre plan from South Padre needs a precise choice between boat-based fishing and any proposed wading. Ask the provider to connect the red-drum or spotted-seatrout objective with the intended access and presentation. Keep wind and shallow-water navigation in the current route discussion. Confirm footwear and supplied tackle only after that choice. A species record does not establish a safe wading location or an unrestricted boat route.",
-          "The local planning question is: Research shallow-water navigation, wind and guided boat versus wading preparation."
-        ],
+        "reviewed": "2026-12-13",
+        "answerFirst": true,
+        "season": "Spotted seatrout and red drum stay open year-round under TPWD 2026–2027 saltwater rules; flounder closes November 1 through December 14 (0 bag limit).",
         "sourceUrls": [
+          "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/seatrout-bag-length-limits",
+          "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits",
+          "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/flounder-bag-length-limits",
           "https://tpwd.texas.gov/fishboat/fish/didyouknow/coastal/lagunamadre.phtml"
+        ],
+        "paragraphs": [
+          "Texas Parks and Wildlife sets 2026–2027 Lower Laguna Madre limits at 3 spotted seatrout per day (15 to 20 inches) and 3 red drum per day (20 to 28 inches), with a 1-fish annual oversized tag option over 28 inches for each. Southern flounder closes November 1 through December 14.",
+          "TPWD notes that the Laguna Madre system is the only hyper-saline coastal lagoon in North America and holds roughly 80 percent of Texas’s remaining seagrass beds. Separated from the Upper Laguna Madre by the 20-mile Saltillo Flats (Land Bridge) and linked by the Gulf Intracoastal Waterway Land Cut, these clear shallow grass flats reward shallow-draft poling skiffs and careful wading around Port Isabel and South Padre Island.",
+          "Before you launch or wade, confirm you carry a Texas fishing license with a saltwater endorsement—required to land fish in both Texas state waters (out to 9 nautical miles) and adjacent federal waters. Double-check tide level and wind direction with your guide before choosing between drift-fishing deeper grass edges and poling skinny flats."
+        ],
+        "facts": [
+          [
+            "Spotted seatrout limit (2026–2027)",
+            "3/day (6 possession); 15–20 inch slot; 1 fish over 28 inches per license year with Spotted Seatrout Tag (+1 with Bonus Tag) in addition to daily bag"
+          ],
+          [
+            "Red drum limit (2026–2027)",
+            "3/day (6 possession); 20–28 inch slot; 1 fish over 28 inches per license year with Red Drum Tag (+1 with Bonus Tag) in addition to daily bag"
+          ],
+          [
+            "Black drum limit (2026–2027)",
+            "5/day (10 possession); 14–30 inch slot; max 1 fish over 52 inches per day (counts toward daily bag and possession)"
+          ],
+          [
+            "Flounder season & limit",
+            "5/day, 15-inch minimum (possession equals daily bag); closed November 1 through December 14 (0 bag limit)"
+          ],
+          [
+            "Required licence",
+            "Texas fishing license with saltwater endorsement required to land saltwater finfish in state or federal waters"
+          ],
+          [
+            "Lagoon habitat profile",
+            "Only hyper-saline coastal lagoon in North America; roughly 80% of Texas’s remaining seagrass habitat; linked to Upper Laguna Madre via the GIWW Land Cut"
+          ]
+        ],
+        "faqs": [
+          [
+            "What is the spotted seatrout slot limit in the Lower Laguna Madre?",
+            "Under TPWD regulations valid September 1, 2026 through August 31, 2027, the daily bag limit is 3 spotted seatrout (6 in possession) between 15 and 20 inches, plus one fish over 28 inches per license year with a completed Spotted Seatrout Tag (and one with a Bonus Tag)."
+          ],
+          [
+            "What is the red drum (redfish) limit on South Padre Island flats?",
+            "The TPWD red drum daily bag limit is 3 fish (6 in possession) within a 20-to-28-inch slot. One red drum over 28 inches per license year may be kept with a completed Red Drum Tag (plus one with a Bonus Red Drum Tag) in addition to the daily bag."
+          ],
+          [
+            "When is flounder fishing closed in the Lower Laguna Madre?",
+            "Texas closes all flounder harvest from November 1 through December 14 with a zero bag limit. Outside that closure, the limit is 5 flounder per day with a 15-inch minimum length and possession equal to the daily bag."
+          ],
+          [
+            "What fishing licence do you need for Lower Laguna Madre?",
+            "You need a valid Texas fishing license with a saltwater endorsement to land saltwater fish in Texas public coastal waters out to 9 nautical miles or in federal waters landed in Texas."
+          ],
+          [
+            "Why are Lower Laguna Madre flats so clear and shallow?",
+            "TPWD describes the Laguna Madre as North America’s only hyper-saline coastal lagoon, with low freshwater inflow, limited rainfall, and high evaporation that support roughly 80 percent of Texas’s remaining seagrass beds."
+          ],
+          [
+            "What is the black drum limit in Texas coastal waters?",
+            "TPWD sets the black drum daily bag limit at 5 fish (10 in possession) within a 14-to-30-inch slot, with no more than 1 black drum over 52 inches kept per person per day as part of the daily bag and possession limit."
+          ]
+        ],
+        "factSources": [
+          0,
+          1,
+          1,
+          2,
+          0,
+          3
         ]
       },
       "indexAssessment": {
@@ -95492,7 +95865,7 @@
           "red-drum",
           "spotted-seatrout"
         ],
-        "descriptionWords": 142,
+        "descriptionWords": 172,
         "seasonSection": true,
         "canonicalPath": "/north-america/united-states/texas/lower-laguna-madre-south-padre-base-inshore-estuary-fishing/",
         "reasons": []

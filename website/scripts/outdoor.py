@@ -98,7 +98,7 @@ def install(pages, root, header, footer, brand, featured, trip_card, trips):
     pages['/']['body']=home
     pages['/']['photoPreload']='<link rel="preload" as="font" href="/assets/fonts/fraunces-latin.woff2" type="font/woff2" crossorigin><link rel="preload" as="font" href="/assets/fonts/source-sans-3-latin.woff2" type="font/woff2" crossorigin><link rel="preload" as="image" type="image/avif" media="(min-width: 601px)" imagesrcset="/media/scenes/hero-640.avif 640w, /media/scenes/hero-1280.avif 1280w, /media/scenes/hero-1536.avif 1536w" imagesizes="100vw" fetchpriority="high"><link rel="preload" as="image" type="image/avif" media="(max-width: 600px)" imagesrcset="/media/scenes/hero-mobile-480.avif 480w, /media/scenes/hero-mobile-800.avif 800w, /media/scenes/hero-mobile-1120.avif 1120w" imagesizes="100vw" fetchpriority="high">'
     for path,key in [('/trips/','river'),('/videos/','stream'),('/guides/','ice')]:
-        pages[path]['body']='<div class="collection-photo">'+photo(key,eager=True)+'</div>'+pages[path]['body']
+        pages[path]['body']='<div class="collection-photo">'+preview_photo(path,fallback=key,eager=True)+'</div>'+pages[path]['body']
     trip_by_path={t.get('canonicalPath','/trips/'+t['id']+'/'):t for t in trips}
     def hero_for(path, trip):
         # A trip uses its own scene; any other article uses the scene made for that page, then a scene matched to its topic.

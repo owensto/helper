@@ -7729,7 +7729,9 @@
           "speciesId": "rainbow-trout",
           "commonName": "Rainbow trout",
           "sourceUrls": [
-            "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-daniel-mcloughlin"
+            "https://wgfd.wyo.gov/media/33248/download?inline",
+            "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-daniel-mcloughlin",
+            "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-fear-ferry-island"
           ],
           "scopeNotes": [
             "The source documents rainbow trout in the Green River / Pinedale fishery. Check the source for the exact reach or departure area."
@@ -7744,6 +7746,8 @@
           "speciesId": "sea-trout",
           "commonName": "Brown trout",
           "sourceUrls": [
+            "https://wgfd.wyo.gov/media/33248/download?inline",
+            "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-daniel-mcloughlin",
             "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-fear-ferry-island"
           ],
           "scopeNotes": [
@@ -7761,6 +7765,7 @@
       "methods": [],
       "methodStatus": "unverified",
       "sourceUrls": [
+        "https://wgfd.wyo.gov/media/33248/download?inline",
         "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-daniel-mcloughlin",
         "https://wgfd.wyo.gov/Public-Access/Public-Access-Areas/green-river-fear-ferry-island"
       ],
@@ -7784,7 +7789,7 @@
         "https://wgfd.wyo.gov/sites/default/files/content/PDF/Fishing/GR_ANGLERNEWS_2019.pdf"
       ],
       "unverifiedCandidates": null,
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-12-13"
     },
     {
       "id": "na-us-wy-005",
@@ -14100,7 +14105,10 @@
           "speciesId": "sea-trout",
           "commonName": "Brown trout",
           "sourceUrls": [
-            "https://www.in.gov/dnr/fish-and-wildlife/education-programs/learn-to-fish/fishing-tips-and-videos/fishing-tips-when-and-where/"
+            "https://www.in.gov/dnr/fish-and-wildlife/fishing/lake-michigan-fishing/",
+            "https://www.in.gov/dnr/fish-and-wildlife/files/fw-fishing_lake_michigan.pdf",
+            "https://www.law.cornell.edu/regulations/indiana/312-IAC-9-7-13",
+            "https://www.law.cornell.edu/regulations/indiana/312-IAC-9-7-18"
           ],
           "scopeNotes": [
             "The source documents brown trout in the Lake Michigan / Michigan City fishery. Check the source for the exact reach or departure area."
@@ -14115,7 +14123,10 @@
           "speciesId": "rainbow-trout",
           "commonName": "Rainbow trout",
           "sourceUrls": [
-            "https://www.in.gov/dnr/fish-and-wildlife/fishing/lake-michigan-fishing/"
+            "https://www.in.gov/dnr/fish-and-wildlife/fishing/lake-michigan-fishing/",
+            "https://www.in.gov/dnr/fish-and-wildlife/files/fw-fishing_lake_michigan.pdf",
+            "https://www.law.cornell.edu/regulations/indiana/312-IAC-9-7-13",
+            "https://www.law.cornell.edu/regulations/indiana/312-IAC-9-7-18"
           ],
           "scopeNotes": [
             "The source documents steelhead in the Lake Michigan / Michigan City fishery. Check the source for the exact reach or departure area."
@@ -14130,7 +14141,10 @@
           "speciesId": "coho-salmon",
           "commonName": "Coho salmon",
           "sourceUrls": [
-            "https://www.in.gov/dnr/fish-and-wildlife/education-programs/learn-to-fish/fishing-tips-and-videos/fishing-tips-when-and-where/"
+            "https://www.in.gov/dnr/fish-and-wildlife/fishing/lake-michigan-fishing/",
+            "https://www.in.gov/dnr/fish-and-wildlife/files/fw-fishing_lake_michigan.pdf",
+            "https://www.law.cornell.edu/regulations/indiana/312-IAC-9-7-13",
+            "https://www.law.cornell.edu/regulations/indiana/312-IAC-9-7-18"
           ],
           "scopeNotes": [
             "The source documents coho salmon in the Lake Michigan / Michigan City fishery. Check the source for the exact reach or departure area."
@@ -14147,8 +14161,10 @@
       "methods": [],
       "methodStatus": "unverified",
       "sourceUrls": [
-        "https://www.in.gov/dnr/fish-and-wildlife/education-programs/learn-to-fish/fishing-tips-and-videos/fishing-tips-when-and-where/",
-        "https://www.in.gov/dnr/fish-and-wildlife/fishing/lake-michigan-fishing/"
+        "https://www.in.gov/dnr/fish-and-wildlife/fishing/lake-michigan-fishing/",
+        "https://www.in.gov/dnr/fish-and-wildlife/files/fw-fishing_lake_michigan.pdf",
+        "https://www.law.cornell.edu/regulations/indiana/312-IAC-9-7-13",
+        "https://www.law.cornell.edu/regulations/indiana/312-IAC-9-7-18"
       ],
       "researchSourceUrls": [
         "https://www.in.gov/dnr/fish-and-wildlife/fishing/lake-michigan-fishing/",
@@ -14169,7 +14185,7 @@
         "https://www.in.gov/idem/lakemichigan/lake-michigan-protection-restoration"
       ],
       "unverifiedCandidates": null,
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-12-13"
     },
     {
       "id": "na-us-in-002",
@@ -20266,10 +20282,29 @@
       "status": "source-linked",
       "targets": [
         {
+          "speciesId": "blue-catfish",
+          "commonName": "Blue catfish",
+          "sourceUrls": [
+            "https://dwr.virginia.gov/waterbody/james-river-tidal/",
+            "https://dwr.virginia.gov/fishing/regulations/tidal-waters/",
+            "https://dwr.virginia.gov/fishing/regulations/general/"
+          ],
+          "scopeNotes": [
+            "Virginia DWR documents a trophy blue catfish fishery in the tidal James River from Hog Island to Richmond (1 fish over 32 inches per day; no limit under 32 inches)."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
           "speciesId": "largemouth-bass",
           "commonName": "Largemouth bass",
           "sourceUrls": [
-            "https://dwr.virginia.gov/wp-content/uploads/media/2023-fishing-regulations.pdf"
+            "https://dwr.virginia.gov/waterbody/james-river-tidal/",
+            "https://dwr.virginia.gov/fishing/regulations/tidal-waters/",
+            "https://dwr.virginia.gov/fishing/regulations/general/"
           ],
           "scopeNotes": [
             "The source documents largemouth bass in the James River / tidal reach fishery. Check the source for the exact reach or departure area."
@@ -20284,7 +20319,9 @@
           "speciesId": "striped-bass",
           "commonName": "Striped bass",
           "sourceUrls": [
-            "https://dwr.virginia.gov/blog/cpo-recruits-learn-to-drive-safely-and-identify-fish/"
+            "https://dwr.virginia.gov/waterbody/james-river-tidal/",
+            "https://dwr.virginia.gov/fishing/regulations/tidal-waters/",
+            "https://dwr.virginia.gov/fishing/regulations/general/"
           ],
           "scopeNotes": [
             "The source documents striped bass in the James River / tidal reach fishery. Check the source for the exact reach or departure area."
@@ -20301,8 +20338,9 @@
       "methods": [],
       "methodStatus": "unverified",
       "sourceUrls": [
-        "https://dwr.virginia.gov/wp-content/uploads/media/2023-fishing-regulations.pdf",
-        "https://dwr.virginia.gov/blog/cpo-recruits-learn-to-drive-safely-and-identify-fish/"
+        "https://dwr.virginia.gov/waterbody/james-river-tidal/",
+        "https://dwr.virginia.gov/fishing/regulations/tidal-waters/",
+        "https://dwr.virginia.gov/fishing/regulations/general/"
       ],
       "researchSourceUrls": [
         "https://dwr.virginia.gov/wp-content/uploads/media/2024-fishing-regulations.pdf",
@@ -20324,7 +20362,7 @@
         "https://dwr.virginia.gov/wildlife-watching/wildlife-cams/"
       ],
       "unverifiedCandidates": null,
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-12-13"
     },
     {
       "id": "na-us-va-007",
@@ -20495,7 +20533,8 @@
           "speciesId": "walleye",
           "commonName": "Walleye",
           "sourceUrls": [
-            "https://wvdnr.gov/winter-fishing-guide/amp/"
+            "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf",
+            "https://wvdnr.gov/fishing/fishing-regulations/"
           ],
           "scopeNotes": [
             "The source documents walleye in the New River fishery. Check the source for the exact reach or departure area."
@@ -20510,7 +20549,8 @@
           "speciesId": "smallmouth-bass",
           "commonName": "Smallmouth bass",
           "sourceUrls": [
-            "https://wvdnr.gov/summer-fishing-guide-5-west-virginia-lakes-and-streams-worth-exploring/amp/"
+            "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf",
+            "https://wvdnr.gov/fishing/fishing-regulations/"
           ],
           "scopeNotes": [
             "The source documents smallmouth bass in the New River fishery. Check the source for the exact reach or departure area."
@@ -20527,8 +20567,8 @@
       "methods": [],
       "methodStatus": "unverified",
       "sourceUrls": [
-        "https://wvdnr.gov/winter-fishing-guide/amp/",
-        "https://wvdnr.gov/summer-fishing-guide-5-west-virginia-lakes-and-streams-worth-exploring/amp/"
+        "https://wvdnr.gov/wp-content/uploads/2026/02/Pub_Regs_Fishing_2026_DNR_WILD_pp.pdf",
+        "https://wvdnr.gov/fishing/fishing-regulations/"
       ],
       "researchSourceUrls": [
         "https://wvdnr.gov/top-wv-lakes-and-streams-for-fall-fishing-adventures/amp/",
@@ -20550,7 +20590,7 @@
         "https://wvdnr.gov/lands-waters/wildlife-management-areas/district-4-wildlife-management-areas/"
       ],
       "unverifiedCandidates": null,
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-12-13"
     },
     {
       "id": "na-us-wv-002",
@@ -26412,6 +26452,9 @@
           "speciesId": "spotted-seatrout",
           "commonName": "Spotted seatrout",
           "sourceUrls": [
+            "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/seatrout-bag-length-limits",
+            "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits",
+            "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/flounder-bag-length-limits",
             "https://tpwd.texas.gov/fishboat/fish/didyouknow/coastal/lagunamadre.phtml"
           ],
           "scopeNotes": [
@@ -26427,6 +26470,9 @@
           "speciesId": "red-drum",
           "commonName": "Red drum",
           "sourceUrls": [
+            "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/seatrout-bag-length-limits",
+            "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits",
+            "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/flounder-bag-length-limits",
             "https://tpwd.texas.gov/fishboat/fish/didyouknow/coastal/lagunamadre.phtml"
           ],
           "scopeNotes": [
@@ -26444,6 +26490,9 @@
       "methods": [],
       "methodStatus": "unverified",
       "sourceUrls": [
+        "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/seatrout-bag-length-limits",
+        "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits",
+        "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/flounder-bag-length-limits",
         "https://tpwd.texas.gov/fishboat/fish/didyouknow/coastal/lagunamadre.phtml"
       ],
       "researchSourceUrls": [
@@ -26466,7 +26515,7 @@
         "https://tpwd.texas.gov/fishboat/fish/programs/fishrecords/featurecatch/gallery.phtml?i=25_2"
       ],
       "unverifiedCandidates": null,
-      "reviewed": "2026-11-10"
+      "reviewed": "2026-12-13"
     },
     {
       "id": "na-us-tx-005",

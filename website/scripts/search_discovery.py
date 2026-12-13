@@ -723,6 +723,17 @@ MAX_1213_C2 = {
 }
 ANSWER_PAGES += [path for paths in MAX_1213_C2.values() for path in paths]
 
+MAX_1213_C3 = {
+    'Waters and trip guides': [
+        '/north-america/united-states/texas/lower-laguna-madre-south-padre-base-inshore-estuary-fishing/',
+        '/north-america/united-states/indiana/lake-michigan-michigan-city-great-lakes-open-water-fishing/',
+        '/north-america/united-states/virginia/james-river-tidal-reach-catfish-fishing/',
+        '/north-america/united-states/west-virginia/new-river-river-smallmouth-and-bass/',
+        '/north-america/united-states/wyoming/green-river-pinedale-river-trout-and-grayling/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1213_C3.values() for path in paths]
+
 FIXED_GEO_QA = [
     (
         'What should I pack for a Minnesota ice fishing rental house?',
@@ -880,6 +891,9 @@ def feeds(dist, pages, root, origin):
         topics.setdefault(topic, [])
         topics[topic] += paths
     for topic, paths in MAX_1213_C2.items():
+        topics.setdefault(topic, [])
+        topics[topic] += paths
+    for topic, paths in MAX_1213_C3.items():
         topics.setdefault(topic, [])
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
