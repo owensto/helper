@@ -167,11 +167,9 @@
       { timeout: 8000 }
     );
   });
-  const last = read()[0];
-  if (last) {
-    if ('IntersectionObserver' in window) {
-      const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); show(last, false); } });
-      io.observe(root);
-    } else show(last, false);
-  }
+  const initialPlace = read()[0] || { lat: 24.5551, lon: -81.78, name: 'Key West, FL (33040)' };
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); show(initialPlace, false); } }, { rootMargin: '200px 0px' });
+    io.observe(root);
+  } else show(initialPlace, false);
 })();

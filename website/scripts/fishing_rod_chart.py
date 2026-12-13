@@ -33,7 +33,17 @@ STYLE = '''<style>
 .fw-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.85rem}
 .fw-svg-wrap{background:#fff;border:1px solid #d7dccb;border-radius:12px;padding:1rem;margin:1rem 0;overflow-x:auto}
 .fw-svg-wrap svg{max-width:100%;height:auto;display:block;margin:0 auto}
-@media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
+.rod-3d-card{margin:1.15rem 0;border-radius:16px;overflow:hidden;border:1px solid #26483b;background:#0c201a;color:#f4f2eb;box-shadow:0 12px 28px rgba(10,28,22,.16)}
+.rod-3d-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:12px 16px;border-bottom:1px solid rgba(255,255,255,.1);font-size:12.5px}
+.rod-3d-head b{color:#f0cf82;letter-spacing:.05em;text-transform:uppercase;font-size:11px}
+.rod-3d-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;padding:12px 16px;background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.08)}
+.rod-3d-controls label{display:flex;flex-direction:column;gap:4px;font-size:11.5px;font-weight:600;color:#d6e4dc}
+.rod-3d-controls select,.rod-3d-controls input[type=range]{width:100%;font-size:13px;border-radius:8px}
+.rod-3d-controls select{padding:7px 9px;background:#143027;color:#f4f2eb;border:1px solid rgba(255,255,255,.2)}
+.rod-3d-stage{position:relative;width:100%;height:260px;touch-action:none;cursor:grab}
+.rod-3d-stage:active{cursor:grabbing}
+.rod-3d-stage canvas{display:block;width:100%;height:100%}
+@media print{.site-header,.site-footer,.field-local-nav,.fw-actions,.rod-3d-card{display:none!important}}
 </style>'''
 
 
@@ -102,6 +112,15 @@ def install(pages, root, add):
 </select></div>
 </div>
 <div class="fw-out" data-rod-output aria-live="polite"><p class="small">Default selection: Largemouth &amp; smallmouth bass (all-around) — Medium to Medium-Heavy power, Fast action, 6 ft 6 in to 7 ft 6 in.</p></div>
+<div class="rod-3d-card" data-rod-3d>
+<div class="rod-3d-head"><b>Interactive 3D Rod-Bend Physics Simulator</b><span data-rod-3d-readout>Med-Heavy · Fast · 8.0 lb pull · Drag to orbit 3D</span></div>
+<div class="rod-3d-controls">
+<label>Rod power<select data-rod-3d-power><option value="ul">Ultralight (UL)</option><option value="l">Light (L)</option><option value="ml">Medium-Light (ML)</option><option value="m">Medium (M)</option><option value="mh" selected>Medium-Heavy (MH)</option><option value="h">Heavy (H)</option><option value="xh">Extra-Heavy (XH)</option></select></label>
+<label>Rod action<select data-rod-3d-action><option value="xf">Extra-Fast (tip 25%)</option><option value="f" selected>Fast (top 1/3)</option><option value="mf">Moderate-Fast</option><option value="m">Moderate (top 1/2)</option><option value="s">Slow (full parabolic)</option></select></label>
+<label>Live fish pull (0–25 lb)<input type="range" min="0" max="25" step="0.5" value="8" data-rod-3d-load></label>
+</div>
+<div class="rod-3d-stage" data-rod-3d-stage aria-label="Interactive 3D fishing rod blank flexing under live load"></div>
+</div>
 <div class="fw-actions"><button type="button" class="btn btn-ghost" data-rod-print>Print rod power &amp; action chart</button></div>
 <noscript><p class="small">Enable JavaScript to use the interactive selector, or read the complete power and action tables below.</p></noscript>
 </section>
@@ -202,5 +221,6 @@ def install(pages, root, add):
         '<link rel="stylesheet" href="' + asset(root, 'tide-stations.css') + '">'
         '<link rel="stylesheet" href="' + asset(root, 'fishing-calendar.css') + '">'
         '<script src="' + asset(root, 'fishing-rod.js') + '" defer></script>'
+        '<script src="' + asset(root, 'rod-bend-3d.js') + '" defer></script>'
     )
     pages[PATH]['modified'] = REVIEWED
