@@ -898,19 +898,60 @@ def feeds(dist, pages, root, origin):
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
     topics['Tide charts'] = ['/tides/'] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)
-    lines=['# Castward','','> Fishing trip guides, water guides, gear comparisons, and planning tools.','','Castward publishes destination and preparation information. Each fee, date and limit names the fisheries agency page it came from and the date we checked it. Confirm current rules with the cited fisheries authority.','','Full text answers and FAQs for the main pages: '+origin+'/llms-full.txt','How we check facts and correct errors: '+origin+'/about/','','## Quick answers to common fishing trip questions','']
-    for q_text, q_path, q_ans in FIXED_GEO_QA:
+    lines=['# Castward','','> Global fishing atlas with 804 verified trip guides, 759 species profiles, 272 NOAA CO-OPS tide stations, 191 licence jurisdictions, and 21 free browser field tools.','','Castward publishes destination and preparation information. Each fee, date and limit names the fisheries agency page it came from and the date we checked it. Confirm current rules with the cited fisheries authority.','','Full text corpus, all trip/species summaries, and FAQs: '+origin+'/llms-full.txt','How we check facts and correct errors: '+origin+'/about/','','## Interactive Trip Finder, Tides, Solunar & 3D Rigging Tools','']
+    flagship_tools = [
+        ('/trips/', 'Instant Trip Finder (804 Verified Waters): Filter global fishing trips by species, water type, and month with packing lists and Amazon gear kits.'),
+        ('/near-me/', 'Fish Near Me Local Planner: Enter a town or ZIP for nearby verified waters, 7-day weather, and local tide stations.'),
+        ('/tides/', '45-Day NOAA CO-OPS Tide Charts: Official high and low tide tables across 272 coastal stations.'),
+        ('/tools/tides/', 'Live ZIP Tide Lookup: Instant nearest-station NOAA tidal predictions and tidal swing windows.'),
+        ('/tools/weather/', '7-Day Fishing Weather & Barometric Pressure: Hourly wind, gusts, rain, sunrise/sunset, and pressure trends.'),
+        ('/tools/fishing-calendar/', 'NASA Solunar & Moon Phase Fishing Calendar: 2026–2027 moon phases, spring tides, and neap tides.'),
+        ('/tools/fishing-knots/', '3D Step-by-Step Fishing Knot Tier: Interactive 3D & SVG knot tying for Palomar, Improved Clinch, Uni, Double Uni, Blood, and Surgeon’s Loop.'),
+        ('/tools/fish-weight-calculator/', '3D Fish Weight Calculator: Estimate fish weight from length and girth with interactive 3D species sizing.'),
+        ('/tools/fishing-rigs-chart/', 'Fishing Rigs Selector: Compare 8 freshwater and saltwater rigs with hook size, sinker weight, and leader specs.'),
+        ('/tools/fishing-line-spool-calculator/', 'Line Spool & Backing Calculator: IGFA/NIST reel capacity and braid-to-mono backing yardage math.'),
+        ('/tools/fishing-drag-calculator/', 'Reel Drag Calculator: Accurate 20–33% drag tension settings at full and half spool.'),
+        ('/fishing-licenses/', 'Official Fishing Licences (191 Jurisdictions): Direct links to official state, provincial, and national licence agencies.'),
+        ('/play/', 'Cast & Catch Free Fishing Game & 90s Weekly Derby: 34 real species across 6 waters with shareable derby scorecards.'),
+    ]
+    for path, note in flagship_tools:
+        if path in pages:
+            lines.append(f'- [{pages[path]["title"].removesuffix(" | Castward")}]({origin+path}): {note}')
+    lines += ['', '## Quick answers to common fishing trip questions', '']
+    for q_text, q_path, q_ans in FIXED_GEO_QA[:16]:
         lines.append(f'- **{q_text}** {q_ans} ({origin + q_path})')
+    # Compact high-signal index for /llms.txt (< 55 KB); full index + answers preserved in /llms-full.txt.
+    compact_lines = list(lines)
+    compact_seen = {p for p, _ in flagship_tools}
+    for topic, paths in topics.items():
+        added = []
+        for path in paths:
+            if path in compact_seen or path not in pages or pages[path].get('noindex') or pages[path].get('redirectTo'):
+                continue
+            compact_seen.add(path)
+            desc = pages[path]['desc'].replace('\n', ' ').strip()
+            if len(desc) > 130:
+                desc = desc[:127].rstrip() + '...'
+            added.append(f'- [{pages[path]["title"].removesuffix(" | Castward")}]({origin+path}): {desc}')
+            if len(added) >= 8:
+                break
+        if added:
+            compact_lines += ['', '## ' + topic, ''] + added
+    compact_lines += ['', '## Full Corpus & Sitemaps', '', f'- Full text answers, all guides, and FAQs: {origin}/llms-full.txt', f'- XML Sitemap index: {origin}/sitemap.xml', f'- Robots & AI crawler policy: {origin}/robots.txt']
+    (dist/'llms.txt').write_text('\n'.join(compact_lines)+'\n')
+    # Preserve complete unabridged /llms-full.txt corpus untouched.
+    full_lines = ['# Castward','','> Fishing trip guides, water guides, gear comparisons, and planning tools.','','Full text answers and FAQs for the main pages: '+origin+'/llms-full.txt','How we check facts and correct errors: '+origin+'/about/','','## Quick answers to common fishing trip questions','']
+    for q_text, q_path, q_ans in FIXED_GEO_QA:
+        full_lines.append(f'- **{q_text}** {q_ans} ({origin + q_path})')
     seen=set()
     for topic, paths in topics.items():
-        lines += ['', '## ' + topic, '']
+        full_lines += ['', '## ' + topic, '']
         for path in paths:
             if path in seen or path not in pages or pages[path].get('noindex') or pages[path].get('redirectTo'):
                 continue
             seen.add(path)
-            lines.append(f'- [{pages[path]["title"].removesuffix(" | Castward")}]({origin+path}): {pages[path]["desc"]}')
-    (dist/'llms.txt').write_text('\n'.join(lines)+'\n')
-    full=lines+['','## Guide answers','']
+            full_lines.append(f'- [{pages[path]["title"].removesuffix(" | Castward")}]({origin+path}): {pages[path]["desc"]}')
+    full=full_lines+['','## Guide answers','']
     for g in guides:
         full += ['### '+g['title'],origin+'/guides/'+g['slug']+'/', 'Updated '+g.get('updated','2026-11-10'),g.get('quickAnswer',g['description']),'']
     for water_id, g in catalog.get('waters', {}).items():

@@ -369,7 +369,10 @@ if CONFIG['siteUrl']:
     discovery_feeds(DIST, pages, ROOT, CONFIG['siteUrl'])
     # Filter and tool parameter URLs are canonical alternates of their base page (GSC 2026-11-20: 564 crawled alternates,
     # 412 real pages still "Discovered - currently not indexed"). Keep the crawl on real pages.
-    (DIST/'robots.txt').write_text('User-agent: *\nAllow: /\nDisallow: /trips/?\nDisallow: /glossary/?\nDisallow: /tools/tides/?\nDisallow: /tools/weather/?\nDisallow: /plan/?\nDisallow: /atlas/?\nSitemap: '+CONFIG['siteUrl']+'/sitemap.xml\n')
+    ai_bots = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'PerplexityBot', 'ClaudeBot', 'anthropic-ai', 'Google-Extended', 'Applebot-Extended']
+    disallows = 'Disallow: /trips/?\nDisallow: /glossary/?\nDisallow: /tools/tides/?\nDisallow: /tools/weather/?\nDisallow: /plan/?\nDisallow: /atlas/?\n'
+    robots_blocks = [f'User-agent: *\nAllow: /\n{disallows}'] + [f'User-agent: {bot}\nAllow: /\n{disallows}' for bot in ai_bots]
+    (DIST/'robots.txt').write_text('\n'.join(robots_blocks) + 'Sitemap: ' + CONFIG['siteUrl'] + '/sitemap.xml\n')
 else:
     (DIST/'robots.txt').write_text('User-agent: *\nDisallow: /\n# Preview build: set SITE_URL to generate production canonical URLs and sitemap.\n')
 # Single-file review build with all rendered pages and logic embedded. No server required.

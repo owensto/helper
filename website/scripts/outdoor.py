@@ -253,6 +253,26 @@ def install(pages, root, header, footer, brand, featured, trip_card, trips):
         ),
     ]
     import json as _json
+    webapp_ld = _json.dumps({
+        '@context': 'https://schema.org',
+        '@type': 'WebApplication',
+        'name': 'Castward Instant Trip Finder & Fishing Gear Studio',
+        'url': 'https://castward.app/',
+        'applicationCategory': 'SportsApplication',
+        'operatingSystem': 'Any (web browser)',
+        'isAccessibleForFree': True,
+        'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},
+        'description': 'Free global fishing atlas and field command center with Instant Trip Finder across 804 verified waters, 272 NOAA CO-OPS 45-day tide stations, 3D knot tier and fish weight calculators, official licence lookup across 191 jurisdictions, and the Cast & Catch 90s Weekly Derby.',
+        'featureList': [
+            'Instant Trip Finder across 804 verified global waters (/trips/)',
+            '45-day NOAA CO-OPS tide charts across 272 coastal stations (/tides/)',
+            '7-day fishing weather, wind, and barometric pressure forecast (/tools/weather/)',
+            'Interactive 3D Step-by-Step Fishing Knot Tier (/tools/fishing-knots/)',
+            'Interactive 3D Fish Weight Calculator (/tools/fish-weight-calculator/)',
+            'Official fishing licence verification across 191 jurisdictions (/fishing-licenses/)',
+            'Cast & Catch free browser fishing game and 90s Weekly Derby (/play/)',
+        ],
+    }, ensure_ascii=False).replace('<', '\\u003c')
     faq_ld = _json.dumps({
         '@context': 'https://schema.org',
         '@type': 'FAQPage',
@@ -271,6 +291,7 @@ def install(pages, root, header, footer, brand, featured, trip_card, trips):
             for i, (q, a) in enumerate(home_faqs)
         )
         + '</div></div></section>'
+        + f'<script type="application/ld+json">{webapp_ld}</script>'
         + f'<script type="application/ld+json">{faq_ld}</script>'
     )
     # Section 4: ONE compact video strip (max 4 Shorts) linking to /videos/
