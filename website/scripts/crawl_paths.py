@@ -19,10 +19,18 @@ SOURCES_PER_TARGET = 3
 
 
 def _section(page, heading, intro, items, marker):
+    before = page.get('modified')
     _append_section(page, '<section class="wrap prose-block" data-crawl-paths="' + marker + '"><h2>' + escape(heading) + '</h2>'
                     + ('<p>' + escape(intro) + '</p>' if intro else '')
                     + '<ul class="recovery-hub-grid">' + ''.join(items) + '</ul></section>')
-    page['modified'] = max(page.get('modified', ''), DATE)
+    if marker in ('tides', 'hub'):
+        # Licence pages show the date their rules were checked. A link list is not a new check.
+        if before is None:
+            page.pop('modified', None)
+        else:
+            page['modified'] = before
+    else:
+        page['modified'] = max(page.get('modified', ''), DATE)
 
 
 def _link(path, label):
@@ -46,7 +54,7 @@ def install(pages, root, trips, holds=(), origin=''):
         stations = sorted((p for p in pages if p.startswith(hub) and p != hub and kept(p) and p not in have),
                           key=lambda p: pages[p]['placeName'])
         if stations:
-            _section(pages[licence], 'Tide charts for ' + state + ' salt water',
+            _section(pages[licence], 'Tide charts for ' + state + ' tidal water',
                      'Each chart uses NOAA tide predictions for one station. Open the station nearest your launch.',
                      ['<li>' + _link(p, pages[p]['placeName'] + ' tides') + '</li>' for p in stations], 'tides')
             counts['stations'] += len(stations)
