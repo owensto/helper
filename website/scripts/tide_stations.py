@@ -117,6 +117,8 @@ def install(pages, root, add, trips):
         short = name.split(',')[0]
         if sum(t['state'] == s['state'] and t['name'].split(',')[0] == short for t in stations) > 1:
             short = name
+        elif short.count('(') > short.count(')'):
+            short += ')'  # the comma was inside the brackets, e.g. 'Miami (Virginia Key, Biscayne Bay)'
         days = {}
         for t, v, k in rows:
             days.setdefault(t[:10], []).append((t, v, k))
@@ -311,7 +313,7 @@ def install(pages, root, add, trips):
 
         tiles = '<div><small>Stations</small><strong>' + str(len(group)) + '</strong><span>NOAA predictions</span></div>'
         if len(ranged) > 1:
-            tiles += '<div><small>Largest mean range</small><strong>%.2f ft</strong><span>' % big['datums']['MN'] + E(big['name'].split(',')[0]) + '</span></div><div><small>Smallest mean range</small><strong>%.2f ft</strong><span>' % small['datums']['MN'] + E(small['name'].split(',')[0]) + '</span></div>'
+            tiles += '<div><small>Largest mean range</small><strong>%.2f ft</strong><span>' % big['datums']['MN'] + E(big['name'].split(',')[0] + (')' if big['name'].split(',')[0].count('(') > big['name'].split(',')[0].count(')') else '')) + '</span></div><div><small>Smallest mean range</small><strong>%.2f ft</strong><span>' % small['datums']['MN'] + E(small['name'].split(',')[0] + (')' if small['name'].split(',')[0].count('(') > small['name'].split(',')[0].count(')') else '')) + '</span></div>'
         if next_moon:
             tiles += '<div><small>Next ' + next_moon[0].lower() + '</small><strong>' + next_moon[1] + '</strong><span>larger tides</span></div>'
         cmp_rows = ''.join('<tr><th scope="row"><span class="state-num">' + str(order[s['id']]) + '</span> <a href="' + s['path'] + '">' + E(s['name']) + '</a><small>NOAA ' + s['id'] + '</small></th><td class="pills">' + ''.join('<span class="pill pill-' + k + '"><b>' + ('High' if k == 'H' else 'Low') + '</b> ' + clock(t_) + ' <i>%.1f ft</i></span>' % v_ for t_, v_, k in [r for r in s['rows'] if r[0][:10] == s['rows'][0][0][:10]]) + '</td><td class="range">' + ('<span class="bar"><i style="width:%d%%"></i></span><em>%.2f ft</em>' % (round(100 * s['datums']['MN'] / max_mn), s['datums']['MN']) if s['datums'].get('MN') else '<em>no value</em>') + '</td></tr>' for s in sorted(group, key=lambda s: -(s['datums'].get('MN') or 0)))
