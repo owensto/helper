@@ -769,6 +769,7 @@ MAX_1214_C4 = {
     ],
 }
 ANSWER_PAGES += [path for paths in MAX_1214_C4.values() for path in paths]
+ANSWER_PAGES.append('/fishing-licenses/ph/')
 
 FIXED_GEO_QA = [
     (

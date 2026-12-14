@@ -364,7 +364,7 @@
     {
       "id": "ca-british-columbia",
       "name": "British Columbia",
-      "title": "BC Fishing License: British Columbia Fees & Ages | Castward",
+      "title": "BC Fishing Licence (2026): Fees, Under-16 & 65+ Tidal Rules",
       "country": "Canada",
       "region": "British Columbia",
       "authority": {
@@ -372,7 +372,7 @@
         "url": "https://www2.gov.bc.ca/gov/content/sports-culture/recreation/fishing-hunting/fishing/recreational-freshwater-fishing-licence"
       },
       "buyUrl": "https://www2.gov.bc.ca/buy-hunting-fishing-licences",
-      "summary": "Visitors aged 16 and older need a provincial freshwater licence. Tidal waters require a separate federal licence at every age.",
+      "summary": "British Columbia requires two separate 2026 fishing licences (April 1–March 31): a BC freshwater licence for ages 16+ (residents CAD 41.15, seniors 65+ CAD 5.71, visitors CAD 22.86–91.44; under 16 free) and a federal DFO tidal licence at every age (juveniles $0).",
       "whoNeedsOne": [
         "Freshwater anglers aged 16 and older, residents and visitors.",
         "All tidal anglers, including children."
@@ -569,7 +569,7 @@
       ],
       "checked": "2026-12-08",
       "checkOfficial": "Listed freshwater fees and tidal fees exclude applicable taxes. Confirm water-specific restrictions before purchase.",
-      "contentModified": "2026-12-05",
+      "contentModified": "2026-12-14",
       "faq": [
         {
           "q": "Do seniors need a fishing licence in British Columbia?",
@@ -758,7 +758,8 @@
           "checked": "2026-12-05"
         }
       ],
-      "description": "2026 BC fishing license fees: freshwater CAD 41.15 resident / 62.87–91.44 visitor annual (1-day 11.43–22.86); tidal CAD 25.86 resident / 8.62–124.41 visitor."
+      "description": "2026 BC fishing license fees & ages: freshwater CAD 41.15 (65+ $5.71, <16 free; visitor $22.86–$91.44); DFO tidal CAD 25.86 (65+ $13.54, <16 $0).",
+      "h1": "British Columbia Fishing Licence (2026): Fees, Ages & Tidal Rules"
     },
     {
       "id": "ca-manitoba",
@@ -39778,7 +39779,7 @@
         "url": "https://bfar4a.da.gov.ph/ra-8550/"
       },
       "buyUrl": null,
-      "summary": "The Philippines sells no national recreational fishing licence. The Fisheries Code (RA 10654, Section 86) requires a licence or permit from BFAR or the local government to catch fish, but says fishing for leisure that is not for commercial, occupation or livelihood purposes \"may be allowed\". Waters up to 15 km from the coast are municipal waters, so the city or municipal government decides the local rule.",
+      "summary": "The Philippines sells no national recreational fishing licence. Under Republic Act 10654 Section 86, non-commercial leisure fishing may be allowed, while cities and municipalities regulate waters within 15 km of shore, enforce ₱20,000+ MPA sanctuary fines, and set local LGU permits.",
       "whoNeedsOne": [
         "Anyone who catches fish for sale, as an occupation or for a livelihood needs a licence or permit from BFAR or the local government (RA 10654, Section 86).",
         "Commercial fishing in municipal waters is only for people in the registry of municipal fisherfolk (Section 86(b))."
@@ -39837,10 +39838,10 @@
       ],
       "checked": "2026-12-10",
       "checkOfficial": "Confirm the local ordinance, foreign-visitor eligibility, protected-area or marine-sanctuary rules, and whether your charter operator holds the permits for the trip.",
-      "contentModified": "2026-12-05",
-      "title": "Philippines Fishing License: Do Visitors Need One?",
-      "h1": "Philippines fishing licence: rules for anglers and visitors",
-      "description": "No national recreational fishing licence is sold in the Philippines. Check RA 10654 leisure rules, 15 km municipal waters, MPAs and Laguna de Bay.",
+      "contentModified": "2026-12-14",
+      "title": "Philippines Fishing License (2026): Do Visitors Need One?",
+      "h1": "Philippines Fishing License (2026): RA 10654 & Visitor Rules",
+      "description": "No national recreational fishing license is sold in the Philippines. Check 2026 RA 10654 leisure rules, 15 km LGU permits, Sec. 91 & ₱20,000 MPA fines.",
       "tripPlanning": {
         "rows": [
           {
@@ -39965,6 +39966,60 @@
         {
           "q": "Do I need a permit to fish in Laguna de Bay or freshwater lakes?",
           "a": "For Laguna de Bay, Republic Act No. 4850 (Section 4(k)) gives the Laguna Lake Development Authority exclusive jurisdiction to issue permits and collect fees for regulated lake activities. For other inland rivers and lakes, check with the city or municipal government that manages the water under RA 8550."
+        }
+      ],
+      "feeTables": [
+        {
+          "title": "Philippines RA 10654 & RA 8550 Fishing Zones, Permits & Statutory Fines",
+          "intro": "Because no national recreational fishing card exists, check which legal water zone and statutory threshold governs your outing before fishing.",
+          "columns": [
+            "Water zone or rule",
+            "Governing authority & permit",
+            "Statutory threshold or penalty (RA 10654 / RA 8550 / RA 10067)"
+          ],
+          "rows": [
+            [
+              "Municipal & shore waters (0–15 km)",
+              "City or Municipal LGU (Agriculture / Fisheries Office)",
+              "Non-commercial leisure fishing \"may be allowed\" (Sec. 86), subject to town ordinances and local fees"
+            ],
+            [
+              "National / offshore waters (>15 km)",
+              "Bureau of Fisheries and Aquatic Resources (BFAR)",
+              "Commercial & vessel permits required; seasonal closures enforced under RA 10654 Sec. 100"
+            ],
+            [
+              "Foreign nationals (Section 91)",
+              "Charter operator + LGU written clearance",
+              "RA 10654 Sec. 91 bars unauthorized foreign fishing; confirm charter & municipal authorization in writing"
+            ],
+            [
+              "Marine Protected Areas & sanctuaries",
+              "LGU / DENR / PAMB sanctuary boards",
+              "All fishing prohibited (Sec. 101); municipal administrative fines start at ₱20,000 + gear confiscation"
+            ],
+            [
+              "Tubbataha Reefs Natural Park",
+              "Tubbataha Protected Area Management Board",
+              "Strictly no-take under RA 10067 Sec. 19 & 26; entry requires TPAMB permit"
+            ],
+            [
+              "Laguna de Bay freshwater basin",
+              "Laguna Lake Development Authority (LLDA)",
+              "Exclusive fishery permit & fee jurisdiction under Republic Act No. 4850 Sec. 4(k)"
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Republic Act No. 10654 (Amended Philippine Fisheries Code)",
+              "url": "https://lawphil.net/statutes/repacts/ra2015/ra_10654_2015.html"
+            },
+            {
+              "title": "Republic Act No. 8550 (Philippine Fisheries Code of 1998)",
+              "url": "https://lawphil.net/statutes/repacts/ra1998/ra_8550_1998.html"
+            }
+          ],
+          "checked": "2026-12-14"
         }
       ]
     },

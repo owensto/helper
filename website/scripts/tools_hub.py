@@ -242,11 +242,11 @@ def install(pages, root, add):
 def install_context_ribbons(pages, trip_paths):
     """Append a compact, task-matched Free Field Tools ribbon on species, trip, water, and licence pages."""
     species_links = [
-        ('/tools/fish-weight-calculator/', 'Fish weight calculator', 'Length & girth'),
+        ('/tools/fish-weight-calculator/', '3D fish weight calculator', 'Length & girth'),
+        ('/tools/fishing-rod-power-action-chart/', 'Rod power & action matcher', 'Power, action & line'),
         ('/tools/how-to-measure-a-fish/', 'Measure & slot checker', 'Total vs fork length'),
         ('/tools/fish-fillet-yield-calculator/', 'Fillet yield & cooler care', 'FAO / FDA'),
-        ('/tools/fish-mercury-safe-eating-chart/', 'FDA mercury chart', '62 seafood choices'),
-        ('/tools/fishing-knots/', 'Fishing knots guide', '6 SVG knots'),
+        ('/tools/fishing-knots/', '3D fishing knots guide', '6 step-by-step knots'),
         ('/tools/fishing-hook-size-chart/', 'Hook size & circle rules', '#16 to 10/0'),
     ]
     trip_base = [
@@ -290,7 +290,7 @@ def install_context_ribbons(pages, trip_paths):
         elif path.startswith('/fishing-licenses/') and path != '/fishing-licenses/':
             p['body'] += licence_html
             count += 1
-        elif path in trip_paths or (path.startswith('/environments/') and path != '/environments/'):
+        elif path in trip_paths or (path.startswith('/environments/') and path != '/environments/') or (path.startswith('/trip-types/') and path != '/trip-types/'):
             low = path.lower()
             extra = (
                 ('/tools/ice-thickness-safety-chart/', 'Safe ice thickness checker', 'MN DNR clear vs white ice')
