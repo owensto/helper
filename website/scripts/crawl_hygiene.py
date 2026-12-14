@@ -86,7 +86,13 @@ def install(pages):
     }
 
     for path, page in pages.items():
-        if page.get('noindex') or page.get('redirectTo'):
+        if page.get('redirectTo'):
+            continue
+        if page.get('noindex'):
+            # Held pages are still crawled. Give them the same #hash links, so they
+            # do not add robots-blocked ?query URLs. Nothing else on them changes.
+            page['body'], n_q = QUERY_HREF_RE.subn(r'href="/\1/#\2"', page['body'])
+            stats['query_rewrites'] += n_q
             continue
         body = page['body']
 
