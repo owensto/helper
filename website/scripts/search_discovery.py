@@ -757,6 +757,19 @@ MAX_1214_C3 = {
 }
 ANSWER_PAGES += [path for paths in MAX_1214_C3.values() for path in paths]
 
+MAX_1214_C4 = {
+    'Waters and trip guides': [
+        '/north-america/canada/british-columbia/quesnel-lake-remote-lodge-and-expedition/',
+        '/north-america/canada/manitoba/red-river-lockport-catfish-fishing/',
+        '/north-america/canada/northwest-territories/great-slave-lake-remote-lodge-and-expedition/',
+        '/north-america/canada/ontario/french-river-large-freshwater-predators/',
+        '/north-america/canada/ontario/grand-river-ontario-river-trout-and-grayling/',
+        '/north-america/canada/ontario/lake-nipigon-remote-lodge-and-expedition/',
+        '/north-america/canada/saskatchewan/cree-lake-remote-lodge-and-expedition/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1214_C4.values() for path in paths]
+
 FIXED_GEO_QA = [
     (
         'What should I pack for a Minnesota ice fishing rental house?',
@@ -923,6 +936,9 @@ def feeds(dist, pages, root, origin):
         topics.setdefault(topic, [])
         topics[topic] += paths
     for topic, paths in MAX_1214_C3.items():
+        topics.setdefault(topic, [])
+        topics[topic] += paths
+    for topic, paths in MAX_1214_C4.items():
         topics.setdefault(topic, [])
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
