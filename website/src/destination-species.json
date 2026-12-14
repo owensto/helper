@@ -11348,6 +11348,23 @@
       "status": "source-linked",
       "targets": [
         {
+          "speciesId": "walleye",
+          "commonName": "Walleye",
+          "sourceUrls": [
+            "https://files.dnr.state.mn.us/rlp/regulations/fishing/fishing_regs.pdf",
+            "https://www.dnr.state.mn.us/lakefind/lake.html?id=11014700",
+            "https://www.dnr.state.mn.us/licenses/fishing/index.html"
+          ],
+          "scopeNotes": [
+            "Minnesota DNR enforces a 18–23 inch protected walleye slot (possession limit 6, max 1 over 23 inches) on Lake Winnibigoshish and connected waters."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
+        {
           "speciesId": "yellow-perch",
           "commonName": "Yellow perch",
           "sourceUrls": [
@@ -12392,10 +12409,12 @@
           "speciesId": "sea-trout",
           "commonName": "Brown trout",
           "sourceUrls": [
-            "https://apps.dnr.wi.gov/water/waterDetail.aspx?key=17513"
+            "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/20.pdf",
+            "https://dnr.wisconsin.gov/topic/fishing/regulations",
+            "https://dnr.wisconsin.gov/topic/Fishing/lakesuperior"
           ],
           "scopeNotes": [
-            "The source documents brown trout in the Bois Brule River fishery. Check the source for the exact reach or departure area."
+            "Wisconsin NR 20.20(16) sets specific brown trout bag and minimum length limits for the lower Bois Brule River and Highway S–B artificials reach."
           ],
           "status": "reviewed-source",
           "seasons": [],
@@ -12886,6 +12905,23 @@
       "region": "North America",
       "status": "source-linked",
       "targets": [
+        {
+          "speciesId": "rainbow-trout",
+          "commonName": "Rainbow trout (steelhead)",
+          "sourceUrls": [
+            "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/LED/digests/2026-Michigan-Fishing-Regulations_web_accessible.pdf?rev=757205538cf14691943cd322ed6bc9b2",
+            "https://www.michigan.gov/dnr/things-to-do/fishing/fishing-regulations",
+            "https://www.michigan.gov/dnr/things-to-do/fishing/license-info"
+          ],
+          "scopeNotes": [
+            "2026 Michigan Fishing Regulations allow up to 5 rainbow trout (max 1 steelhead 20 inches or greater) year-round on the Muskegon River from Croton Dam to M-120."
+          ],
+          "status": "reviewed-source",
+          "seasons": [],
+          "seasonStatus": "unverified",
+          "methods": [],
+          "methodStatus": "unverified"
+        },
         {
           "speciesId": "chinook-salmon",
           "commonName": "Chinook salmon",
@@ -15164,7 +15200,9 @@
           "speciesId": "walleye",
           "commonName": "Walleye",
           "sourceUrls": [
-            "https://www.iowadnr.gov/things-do/fishing/where-fish/rivers-streams/mississippi-river"
+            "https://www.iowadnr.gov/things-do/fishing/where-fish/rivers-streams/mississippi-river",
+            "https://www.legis.iowa.gov/docs/iac/chapter/571.81.pdf",
+            "https://www.iowadnr.gov/things-do/fishing/regulations-laws"
           ],
           "scopeNotes": [
             "The source documents walleye in the Mississippi River / Pool 9 Iowa base fishery. Check the source for the exact reach or departure area."
@@ -21763,7 +21801,9 @@
           "speciesId": "crappie",
           "commonName": "Crappie",
           "sourceUrls": [
-            "https://comptroller.aem.tn.extglb.tn.gov/twra/fishing/weekly-fishing-report.html"
+            "https://comptroller.aem.tn.extglb.tn.gov/twra/fishing/weekly-fishing-report.html",
+            "https://www.tn.gov/twra/fishing/where-to-fish/west-tennessee-r1/reelfoot-lake.html",
+            "https://gooutdoorstennessee.com/"
           ],
           "scopeNotes": [
             "The source documents crappie in the Reelfoot Lake fishery. Check the source for the exact reach or departure area."

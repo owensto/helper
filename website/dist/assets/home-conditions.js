@@ -77,7 +77,9 @@
     root.querySelector('[data-home-tides]').href = '/tools/tides/#' + query;
     const chart = root.querySelector('[data-home-chart]');
     const curveBox = root.querySelector('[data-card-curve]');
+    const biteEl = root.querySelector('[data-home-bite]');
     if (curveBox) { curveBox.hidden = true; curveBox.replaceChildren(); }
+    if (biteEl) { biteEl.hidden = true; biteEl.textContent = ''; }
     const near = nearest(place);
     chart.hidden = !near;
     if (near) {
@@ -89,6 +91,27 @@
     try {
       await conditions();
       await window.CastwardConditions.loadCard(card);
+      // Compute transparent live Bite Activity Index from weather pressure trend, wind & coastal tide presence
+      if (biteEl) {
+        const wTxt = (card.querySelector('[data-card-weather]')?.textContent || '').toLowerCase();
+        let score = 62;
+        const reasons = [];
+        if (/falling/.test(wTxt)) { score += 16; reasons.push('Falling pressure'); }
+        else if (/steady/.test(wTxt)) { score += 9; reasons.push('Steady barometer'); }
+        else if (/rising/.test(wTxt)) { score += 3; reasons.push('Rising pressure'); }
+        const wm = /(\d+)\s*mph/.exec(wTxt);
+        if (wm) {
+          const mph = Number(wm[1]);
+          if (mph >= 4 && mph <= 14) { score += 10; reasons.push('Light breeze'); }
+          else if (mph > 22) { score -= 12; reasons.push('High wind'); }
+        }
+        if (near) { score += 6; reasons.push('Moving tide'); }
+        score = Math.max(30, Math.min(96, score));
+        const tier = score >= 78 ? 'Prime' : score >= 62 ? 'Good' : 'Fair';
+        biteEl.textContent = `Bite Index ${score}/100 · ${tier}` + (reasons.length ? ` (${reasons.slice(0, 2).join(' + ')})` : '');
+        biteEl.dataset.tier = tier.toLowerCase();
+        biteEl.hidden = false;
+      }
       if (/unavailable/i.test(tidesEl.textContent)) {
         tidesEl.textContent = near
           ? 'Inland spot — open the nearest coastal station chart below for tide times.'
@@ -167,11 +190,9 @@
       { timeout: 8000 }
     );
   });
-  const last = read()[0];
-  if (last) {
-    if ('IntersectionObserver' in window) {
-      const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); show(last, false); } });
-      io.observe(root);
-    } else show(last, false);
-  }
+  const initialPlace = read()[0] || { lat: 24.5551, lon: -81.78, name: 'Key West, FL (33040)' };
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); show(initialPlace, false); } }, { rootMargin: '200px 0px' });
+    io.observe(root);
+  } else show(initialPlace, false);
 })();

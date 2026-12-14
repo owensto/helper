@@ -76,7 +76,7 @@ def install(pages, root, header, footer, brand, featured, trip_card, trips):
         + '<div class="derby-progress-track" role="progressbar" aria-label="Weekly derby progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" id="cw-derby-bar"><div class="derby-progress-fill" id="cw-derby-fill"></div></div>'
         + '</div>'
         + '<div class="derby-actions">'
-        + '<a class="quiet-button solid" id="cw-derby-play" href="/play/?challenge=tarpon:88.0:coast:3">Play 90s Weekly Derby →</a>'
+        + '<a class="quiet-button solid" id="cw-derby-play" href="/play/?challenge=tarpon:88.0:coast:3" rel="nofollow">Play 90s Weekly Derby →</a>'
         + '<button type="button" class="quiet-button derby-copy-btn" id="cw-derby-copy">⚔️ Copy Buddy Challenge Link</button>'
         + '</div>'
         + '<div class="derby-links"><a href="/play/">Open Cast &amp; Catch Game ↗</a><a id="cw-derby-guide" href="/species/tarpon/">Read real species guide ↗</a></div>'
