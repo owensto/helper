@@ -1,4 +1,4 @@
-"""Indexation hygiene pass: remove crawlable ?query alternates and noindex links from indexable HTML.
+"""Indexation hygiene pass: remove crawlable ?query alternates and noindex links.
 
 Runs at the end of scripts/build.py after search_holds.json, index_policy.py, and redirects
 have finalized every page's noindex and redirectTo state. Preserves titles, meta descriptions,
@@ -88,12 +88,8 @@ def install(pages):
     for path, page in pages.items():
         if page.get('redirectTo'):
             continue
-        if page.get('noindex'):
-            # Held pages are still crawled. Give them the same #hash links, so they
-            # do not add robots-blocked ?query URLs. Nothing else on them changes.
-            page['body'], n_q = QUERY_HREF_RE.subn(r'href="/\1/#\2"', page['body'])
-            stats['query_rewrites'] += n_q
-            continue
+        # Excluded pages can still be crawled. Apply the same link policy so
+        # their related cards do not keep sending crawlers to other held URLs.
         body = page['body']
 
         # 1. Convert crawlable ?query internal links to #hash fragments (JS supports both ? and #) and strip internal ?utm_ duplicates.

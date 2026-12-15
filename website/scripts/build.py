@@ -360,7 +360,7 @@ for path,p in pages.items():
     p['body']=p['body'].replace('/assets/trip-types.js\"', '/assets/trip-types.js?v='+ASSET_VERSIONS['trip-types.js']+'\"')
     target=DIST/(path.strip('/')+'/index.html' if path!='/' else 'index.html')
     markup = dedupe_schema(doc(path,p))
-    if not p.get('noindex') and not p.get('redirectTo'):
+    if not p.get('redirectTo'):
         markup = planner_controls(markup)
     target.parent.mkdir(parents=True,exist_ok=True);target.write_text(markup)
 shutil.copyfile(DIST/'404/index.html',DIST/'404.html')
