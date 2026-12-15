@@ -4,7 +4,7 @@ import json
 from html import escape as E
 
 PATH = '/tools/fishing-knots/'
-REVIEWED = '2026-12-09'
+REVIEWED = '2026-12-15'
 
 UT_URL = 'https://wildlife.utah.gov/blog/2025/02/21/learn-to-fish-by-tying-knots'
 NJ_URL = 'https://www.nj.gov/dep/fgw/pdf/basicfishingbook.pdf'
@@ -39,6 +39,8 @@ STYLE = '''<style>
 .knot-3d-stage:active{cursor:grabbing}
 .knot-3d-stage canvas{display:block;width:100%;height:100%}
 .knot-3d-cap{padding:11px 16px;background:rgba(255,255,255,.05);font-size:13px;line-height:1.45;color:#eef5f0;border-top:1px solid rgba(255,255,255,.08)}
+.tool-hero-figure{margin:1.1rem 0 1.4rem;border-radius:14px;overflow:hidden;border:1px solid #d7dccb;background:#fff}
+.tool-hero-figure img{display:block;width:100%;height:auto;max-height:320px;object-fit:cover}
 </style>'''
 
 
@@ -213,6 +215,7 @@ def install(pages, root, add):
 </div>
 <noscript><p class="small">Enable JavaScript for the selector, or use the 6-knot comparison table below.</p></noscript>
 </section>
+<figure class="tool-hero-figure"><img src="/media/tools/fishing-knots-1200.webp" srcset="/media/tools/fishing-knots-640.webp 640w, /media/tools/fishing-knots-1200.webp 1200w" sizes="(max-width:760px) calc(100vw - 32px), 920px" width="1200" height="800" alt="Braided fishing line and clear fluorocarbon leader tied to a brass swivel and matte bronze fishing hook on cedar boat decking" loading="lazy" decoding="async"></figure>
 
 <section id="comparison"><h2>Six essential fishing knots compared</h2>
 <div class="field-table-scroll"><table class="cal-table"><thead><tr><th>Knot</th><th>Best use</th><th>Works well with</th><th>Turns / structure</th><th>Primary agency source</th></tr></thead><tbody>

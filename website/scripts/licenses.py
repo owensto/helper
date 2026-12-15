@@ -6,6 +6,11 @@ Australian state, UK nation and country) and optional src/trip-permits.json
 """
 import json, re
 from html import escape as E
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+LIC_IMG_PATH = ROOT / 'src/license-images.json'
+LICENSE_IMAGES = json.loads(LIC_IMG_PATH.read_text()).get('images', {}) if LIC_IMG_PATH.exists() else {}
 
 HUB = '/fishing-licenses/'
 MONTH = 'November 2026'
@@ -265,6 +270,18 @@ def jurisdiction_page(r, trips, near=()):
     else:
         ticket = f'<div><small>Official source</small><span>{E(r.get("authority", {}).get("name") or name)}</span></div>'
     body += f'<aside class="lic-ticket">{ticket}{buy_button(r)}<em>Checked against official sources on {checked}.</em></aside></header>'
+    pic = LICENSE_IMAGES.get(r['id'])
+    if pic:
+        srcset = ', '.join(f'{url} {w}w' for url, w in pic['srcset'])
+        body += (
+            '<style>.lic-hero{margin:0 0 28px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--white)}'
+            '.lic-hero img{display:block;width:100%;height:auto;max-height:360px;object-fit:cover}'
+            '@media(max-width:820px){.lic-hero img{max-height:220px}}</style>'
+            f'<figure class="lic-hero"><img src="{E(pic["src"], quote=True)}" '
+            f'srcset="{E(srcset, quote=True)}" sizes="(max-width:820px) calc(100vw - 32px), 960px" '
+            f'width="{pic["width"]}" height="{pic["height"]}" alt="{E(pic["alt"], quote=True)}" '
+            f'fetchpriority="high" decoding="async"></figure>'
+        )
     if r.get('tripPlanning'):
         plan = r['tripPlanning']
         body += '<style>.lic-plan table{width:100%;border-collapse:collapse}.lic-plan th,.lic-plan td{text-align:left;vertical-align:top;padding:12px;border-bottom:1px solid var(--line)}.lic-plan thead{background:var(--white)}.lic-checklist{list-style:none;padding:0}.lic-checklist label{display:flex;align-items:flex-start;gap:12px;margin:16px 0}.lic-checklist input{width:18px;height:18px;flex:0 0 18px;margin:4px 0 0}.lic-checklist input:checked+span{text-decoration:line-through}@media(max-width:640px){.lic-plan thead{display:none}.lic-plan table,.lic-plan tbody,.lic-plan tr,.lic-plan th,.lic-plan td{display:block}.lic-plan tr{padding:12px 0;border-bottom:1px solid var(--line)}.lic-plan th,.lic-plan td{padding:4px 0;border:0}}</style>'

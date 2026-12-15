@@ -790,12 +790,12 @@ FIXED_GEO_QA = [
     (
         'How do I plan a beginner rainbow trout fishing trip?',
         '/species/rainbow-trout/',
-        'Start on a stocked public lake, gentle tailwater, or beginner river access listed by your state agency. Confirm open dates, valid licence and trout stamp, and whether bait or single barbless hooks apply. Match light spinning or 4-to-5-weight fly tackle to current depth, and review rainbow trout biology and state rules first.'
+        'Start on a stocked public lake or accessible stream listed by your state agency (such as WDFW, TPWD, or CDFW planting schedules). Minnesota DNR recommends a 4- to 5-foot ultralight fast-action spinning rod, 4- to 6-pound line, No. 10 to No. 14 bronze hooks with split shot or silver spinners, and approaching pools quietly from downstream.'
     ),
     (
         'Where should a beginner look for largemouth bass?',
         '/species/largemouth-bass/',
-        'Start at a public pier or shoreline next to aquatic plants, weed edges, lily pads, and fallen wood, which Minnesota DNR highlights as primary largemouth bass cover. In hot summer weather, move casts toward deeper, cooler drop-offs and shaded edges rather than fishing only warm shallow banks.'
+        'Look along shallow protective cover in lakes, ponds, reservoirs, and slow river backwaters: aquatic weed beds, lily pads, fallen logs, submerged roots, rock ledges, and man-made structures. Texas Parks and Wildlife and the Missouri Department of Conservation note that adults ambush prey from cover and feed most actively at dawn and dusk.'
     ),
     (
         'What does tailing redfish mean for sight fishing?',
@@ -820,7 +820,7 @@ FIXED_GEO_QA = [
     (
         'What should I know before an Atlantic salmon fishing trip?',
         '/species/atlantic-salmon/',
-        'Confirm the named river, open dates, catch-and-release or retention tag rules, single-barbless fly-only restrictions, and whether non-residents must hire a licensed guide. For example, Newfoundland and Labrador lists a non-resident salmon licence at CAD 80. On scheduled salmon waters in Newfoundland and southern Labrador, a licensed guide or qualifying resident direct relative must accompany you; northern Labrador has separate outfitter rules.'
+        'First verify where fishing is legal: NOAA Fisheries notes commercial and recreational fishing for sea-run Atlantic salmon is prohibited in the United States under ESA Endangered status. On scheduled Newfoundland and Labrador rivers (2026–27 DFO guide), a non-resident licence is CAD 80 plus $3 vendor fee and HST, non-residents south of 52°N need a licensed guide or resident relative, only one single barbless artificial fly is allowed, and warm-water closures apply above 20.0°C.'
     ),
 ]
 

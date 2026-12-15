@@ -4,7 +4,7 @@ import json
 from html import escape as E
 
 PATH = '/tools/fish-weight-calculator/'
-REVIEWED = '2026-12-09'
+REVIEWED = '2026-12-15'
 
 WI_URL = 'https://dnr.wisconsin.gov/topic/Fishing/questions/estfishweight'
 SC_URL = 'https://www.dnr.sc.gov/marine/tagfish/weight.html'
@@ -32,7 +32,9 @@ STYLE = '''<style>
 .fw-3d-stage{position:relative;width:100%;height:260px;touch-action:none;cursor:grab}
 .fw-3d-stage:active{cursor:grabbing}
 .fw-3d-stage canvas{display:block;width:100%;height:100%}
-@media print{.site-header,.site-footer,.field-local-nav,.fw-actions,.fw-3d-card{display:none!important}}
+.tool-hero-figure{margin:1.1rem 0 1.4rem;border-radius:14px;overflow:hidden;border:1px solid #d7dccb;background:#fff}
+.tool-hero-figure img{display:block;width:100%;height:auto;max-height:320px;object-fit:cover}
+@media print{.site-header,.site-footer,.field-local-nav,.fw-actions,.fw-3d-card,.tool-hero-figure{display:none!important}}
 </style>'''
 
 
@@ -123,6 +125,7 @@ def install(pages, root, add):
 <div class="fw-actions"><button type="button" class="btn btn-ghost" data-fw-print>Print pocket weight chart</button></div>
 <noscript><p class="small">Enable JavaScript for instant calculation, or use the official agency formula table below.</p></noscript>
 </section>
+<figure class="tool-hero-figure"><img src="/media/tools/fish-weight-calculator-1200.webp" srcset="/media/tools/fish-weight-calculator-640.webp 640w, /media/tools/fish-weight-calculator-1200.webp 1200w" sizes="(max-width:760px) calc(100vw - 32px), 920px" width="1200" height="800" alt="Aluminum fish measuring bump board, soft cloth girth tape, and matte fishing pliers on wet boat decking beside clear water" loading="lazy" decoding="async"></figure>
 
 <section id="formulas"><h2>Official state agency fish weight formulas</h2>
 <p>Every formula below comes directly from a live state fisheries agency publication. Measurements are in inches and results are in pounds.</p>

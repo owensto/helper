@@ -19327,18 +19327,6 @@
       "methodStatus": "unverified",
       "regulationNotes": [
         {
-          "region": "Northern Territory",
-          "agency": "Northern Territory Government",
-          "url": "https://nt.gov.au/marine/recreational-fishing",
-          "note": "Check the rules for the exact water, date, licence and fish identification. This link does not establish an open season."
-        },
-        {
-          "region": "New South Wales",
-          "agency": "NSW fisheries",
-          "url": "https://www.dpi.nsw.gov.au/fishing/recreational/fishing-rules-and-regs",
-          "note": "Check the rules for the exact water, date, licence and fish identification. This link does not establish an open season."
-        },
-        {
           "region": "Canada",
           "agency": "Fisheries and Oceans Canada",
           "url": "https://www.dfo-mpo.gc.ca/fisheries-peches/recreational-recreative/index-eng.html",
@@ -19355,6 +19343,12 @@
           "agency": "NOAA Fisheries",
           "url": "https://www.fisheries.noaa.gov/topic/resources-fishing",
           "note": "Check the rules for the exact water, date, licence and fish identification. This link does not establish an open season."
+        },
+        {
+          "region": "United States (Gulf of Maine DPS)",
+          "agency": "NOAA Fisheries",
+          "url": "https://www.fisheries.noaa.gov/species/atlantic-salmon/protected",
+          "note": "Commercial and recreational fishing for sea-run Atlantic salmon is prohibited in the United States under ESA Endangered status."
         }
       ],
       "referenceRole": "game fish",
@@ -19562,9 +19556,76 @@
           [
             "DFO: current guide and river status",
             "https://www.nfl.dfo-mpo.gc.ca/NL/AG/anglersguide"
+          ],
+          [
+            "NOAA Fisheries: Atlantic Salmon (Protected)",
+            "https://www.fisheries.noaa.gov/species/atlantic-salmon/protected"
           ]
         ],
-        "updated": "2026-12-10"
+        "updated": "2026-12-15",
+        "tables": [
+          {
+            "question": "What rules and costs apply to an Atlantic salmon fishing trip?",
+            "intro": "Rules differ sharply by jurisdiction—including a complete recreational harvest prohibition in U.S. sea-run waters versus tightly regulated scheduled rivers in Atlantic Canada.",
+            "columns": [
+              "Rule / check",
+              "Newfoundland & Labrador (2026–27)",
+              "United States (Sea-run)",
+              "Primary source"
+            ],
+            "rows": [
+              [
+                "Recreational fishing status",
+                "Open on scheduled salmon rivers by river class, season, and in-season status",
+                "Commercial and recreational fishing for Atlantic salmon is prohibited (ESA Endangered Gulf of Maine DPS)",
+                "DFO Canada; NOAA Fisheries"
+              ],
+              [
+                "Visitor licence cost",
+                "Non-resident individual or family salmon licence: CAD $80 (+ $3 vendor fee & HST)",
+                "Not applicable — recreational sea-run fishery closed",
+                "DFO 2026–27 Salmon Licence Fees"
+              ],
+              [
+                "Guide requirement",
+                "Non-residents on scheduled waters south of 52°N need a licensed guide or resident direct relative",
+                "Not applicable",
+                "DFO Annex 4"
+              ],
+              [
+                "Legal tackle",
+                "One single barbless artificial fly only; no bait, added weight, or spinner attached to the fly",
+                "Not applicable",
+                "DFO Gear Type Rules"
+              ],
+              [
+                "Warm-water closures",
+                "DFO considers 10:01 a.m. to 1 hr pre-sunrise closures when water exceeds 20.0°C for 2–3 days (Class 0 trigger >18°C)",
+                "Not applicable",
+                "DFO Annex 3 Environmental Protocol"
+              ]
+            ],
+            "sources": [
+              [
+                "DFO: 2026–27 salmon licence fees",
+                "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-salmon-licence-fees"
+              ],
+              [
+                "DFO: permitted salmon tackle",
+                "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-gear-type-salmon-angling-scheduled-salmon-rivers"
+              ],
+              [
+                "DFO: warm-water protocol",
+                "https://www.nfl.dfo-mpo.gc.ca/en/anglers-guide-2026-2027-annexes-annex-3-environmental-protocol-atlantic-salmon-recreational-fishery"
+              ],
+              [
+                "NOAA Fisheries: Atlantic Salmon (Protected)",
+                "https://www.fisheries.noaa.gov/species/atlantic-salmon/protected"
+              ]
+            ],
+            "note": "Quebec, New Brunswick, Nova Scotia, Iceland, Norway, and Scotland publish separate river-specific salmon permit and tag rules."
+          }
+        ]
       },
       "updated": "2026-12-10"
     },
@@ -148810,20 +148871,206 @@
       "methodStatus": "unverified",
       "regulationNotes": [
         {
+          "region": "Texas",
+          "agency": "Texas Parks and Wildlife Department",
+          "url": "https://tpwd.texas.gov/huntwild/wild/species/lmb/",
+          "note": "Check statewide bag and size limits plus lake-specific exceptions before keeping any largemouth bass."
+        },
+        {
+          "region": "Florida",
+          "agency": "Florida Fish and Wildlife Conservation Commission",
+          "url": "https://myfwc.com/wildlifehabitats/profiles/freshwater/largemouth-bass/",
+          "note": "Florida bass and largemouth bass are regulated together under current freshwater rules; check water-specific slot limits."
+        },
+        {
+          "region": "Missouri",
+          "agency": "Missouri Department of Conservation",
+          "url": "https://mdc.mo.gov/discover-nature/field-guide/largemouth-bass",
+          "note": "Confirm current statewide and lake-specific bass length limits and licence requirements before fishing."
+        },
+        {
           "region": "Canada",
           "agency": "Fisheries and Oceans Canada",
           "url": "https://www.dfo-mpo.gc.ca/fisheries-peches/recreational-recreative/index-eng.html",
-          "note": "Check the rules for the exact water, date, licence and fish identification. This link does not establish an open season."
-        },
-        {
-          "region": "United States marine waters",
-          "agency": "NOAA Fisheries",
-          "url": "https://www.fisheries.noaa.gov/topic/resources-fishing",
-          "note": "Check the rules for the exact water, date, licence and fish identification. This link does not establish an open season."
+          "note": "Check provincial seasons, possession limits, and sanctuary dates before fishing Canadian bass waters."
         }
       ],
       "referenceRole": "game fish",
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "searchAnswer": {
+        "title": "Largemouth bass: where beginners find them & ID",
+        "description": "Where should a beginner look for largemouth bass? Target shallow weeds, fallen logs, and rock ledges at dawn or dusk, with TPWD, FWC, MDC & USGS data.",
+        "answer": "Beginners should look for largemouth bass (Micropterus salmoides) along shallow protective cover in lakes, ponds, and slow river backwaters: aquatic weed beds, lily pads, fallen logs, submerged roots, and rock ledges. Texas Parks and Wildlife and the Missouri Department of Conservation note that adults ambush prey from cover and feed most actively at dawn and dusk.",
+        "question": "Where should a beginner look for largemouth bass?",
+        "facts": [
+          [
+            "Scientific name",
+            "Micropterus salmoides (Missouri Department of Conservation also notes Micropterus nigricans as a synonym)"
+          ],
+          [
+            "Primary beginner cover",
+            "Protective shoreline and littoral cover including submerged logs, tree roots, rock ledges, aquatic vegetation, and man-made structures in quiet water (TPWD; USGS NAS)"
+          ],
+          [
+            "Best feeding windows",
+            "Most active at dawn and dusk in warm, moderately clear lakes, ponds, reservoirs, and quiet river backwaters with little or no current (Missouri Department of Conservation)"
+          ],
+          [
+            "How to identify it",
+            "Upper jaw extends far beyond the rear edge of the eye; deeply notched dorsal fin nearly separates 9 spines from 12–13 soft rays; dark horizontal band along green-olive flanks (TPWD; Florida FWC)"
+          ],
+          [
+            "Typical size & growth",
+            "Missouri Department of Conservation lists typical adults at 10–20 inches and 0.5–4.5 lb (max ~24 in / 15 lb in MO); TPWD notes growth of 4–6 in year 1, 8–12 in year 2, and ~16 in by year 3"
+          ],
+          [
+            "Spring spawning window",
+            "Spawns in spring when water reaches about 60°F (February–May in Texas; mid-April–June in Missouri) over firm, silt-free bottoms in quiet water 1–15 ft deep (TPWD; MDC)"
+          ],
+          [
+            "Diet",
+            "Fry eat zooplankton and insect larvae; adults are ambush predators feeding mainly on fish, crayfish, large insects, and occasional frogs (TPWD; MDC)"
+          ],
+          [
+            "Lifespan",
+            "Commonly 10–15 years in Missouri and averaging up to 16 years in Texas waters (MDC; TPWD)"
+          ]
+        ],
+        "factSources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/largemouth-bass",
+          "https://tpwd.texas.gov/huntwild/wild/species/lmb/",
+          "https://mdc.mo.gov/discover-nature/field-guide/largemouth-bass",
+          "https://tpwd.texas.gov/huntwild/wild/species/lmb/",
+          "https://mdc.mo.gov/discover-nature/field-guide/largemouth-bass",
+          "https://tpwd.texas.gov/huntwild/wild/species/lmb/",
+          "https://tpwd.texas.gov/huntwild/wild/species/lmb/",
+          "https://mdc.mo.gov/discover-nature/field-guide/largemouth-bass"
+        ],
+        "tables": [
+          {
+            "question": "Where should a beginner cast for largemouth bass by water and season?",
+            "intro": "Every habitat cue and spawning depth below comes directly from published state and federal fisheries profiles.",
+            "columns": [
+              "Situation",
+              "Where to look first",
+              "Water & depth cues",
+              "Primary agency source"
+            ],
+            "rows": [
+              [
+                "Bank & pond shoreline",
+                "Aquatic weed beds, lily pads, submerged logs, roots, and rock ledges",
+                "Quiet, moderately clear shallow littoral zones with little current",
+                "TPWD & USGS NAS"
+              ],
+              [
+                "Low-light feeding",
+                "Shallow vegetation edges, fallen timber, and man-made structures",
+                "Most active at dawn and dusk; adults ambush from cover",
+                "Missouri Dept. of Conservation"
+              ],
+              [
+                "Spring spawn",
+                "Sheltered coves over firm rock, gravel, or submerged logs (avoiding soft mud or waves)",
+                "Begins near 60°F; nests sit in 2–8 ft (TX) or <1–15 ft (MO)",
+                "TPWD & Missouri Dept. of Conservation"
+              ],
+              [
+                "Open-water lakes",
+                "Submerged underwater structure or schooling bass off main-lake edges",
+                "Warm eutrophic lakes, reservoirs, and quiet backwaters",
+                "Florida FWC & USGS NAS"
+              ],
+              [
+                "Rivers & creeks",
+                "Permanent stream pools and calm backwaters out of heavy current",
+                "Low-flow pockets behind logs and undercut bank structure",
+                "Missouri Dept. of Conservation"
+              ]
+            ],
+            "sources": [
+              [
+                "Texas Parks and Wildlife Department: Largemouth Bass",
+                "https://tpwd.texas.gov/huntwild/wild/species/lmb/"
+              ],
+              [
+                "Florida FWC: Florida Bass / Largemouth Bass",
+                "https://myfwc.com/wildlifehabitats/profiles/freshwater/largemouth-bass/"
+              ],
+              [
+                "Missouri Department of Conservation: Largemouth Bass",
+                "https://mdc.mo.gov/discover-nature/field-guide/largemouth-bass"
+              ],
+              [
+                "USGS NAS: Largemouth Bass Factsheet",
+                "https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=401"
+              ]
+            ],
+            "note": "Check your state freshwater fishing licence and lake-specific bass length limits before fishing."
+          }
+        ],
+        "sections": [
+          {
+            "question": "How do you tell a largemouth bass from a smallmouth or spotted bass?",
+            "answer": "Close the mouth and check where the upper jaw ends: on a largemouth bass, the jaw reaches clearly past the rear edge of the eye. Florida FWC and Missouri Department of Conservation also note a deep dip nearly separating the spiny and soft dorsal fins, a smooth tongue, and a broad dark horizontal band along olive-green sides.",
+            "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/largemouth-bass/"
+          },
+          {
+            "question": "When and where do largemouth bass spawn?",
+            "answer": "Texas Parks and Wildlife reports that spawning starts in spring once water temperatures reach about 60°F (as early as February in southern Texas, or mid-April to June farther north in Missouri). Males fan nests on firm gravel, rock, or beside submerged logs in calm water, then guard eggs and newly hatched fry.",
+            "source": "https://tpwd.texas.gov/huntwild/wild/species/lmb/"
+          }
+        ],
+        "faq": [
+          [
+            "Where should a beginner look for largemouth bass from the bank?",
+            "Cast parallel to shoreline cover in quiet water: aquatic weed edges, lily pads, fallen logs, tree roots, rock ledges, and docks. Texas Parks and Wildlife and USGS NAS both note that largemouth bass concentrate along littoral structure to ambush prey."
+          ],
+          [
+            "What time of day are largemouth bass most active?",
+            "The Missouri Department of Conservation notes that largemouth bass are most active at dawn and dusk, especially in warm, moderately clear lakes, ponds, and slow river backwaters."
+          ],
+          [
+            "How can I tell a largemouth bass from a smallmouth bass?",
+            "With the mouth closed, a largemouth bass's upper jaw extends past the rear margin of the eye and its spiny and soft dorsal fins are separated by a deep notch (TPWD; Florida FWC)."
+          ],
+          [
+            "What water temperature triggers largemouth bass spawning?",
+            "Texas Parks and Wildlife reports that spawning begins in spring when water temperatures reach about 60°F, with males building nests in 2 to 8 feet of quiet water."
+          ],
+          [
+            "What do largemouth bass eat?",
+            "Young fry eat zooplankton and insect larvae, while adult largemouth bass are ambush predators that feed primarily on fish, crayfish, large insects, and occasional frogs (TPWD; MDC)."
+          ],
+          [
+            "Do largemouth bass live in fast-moving river current?",
+            "They prefer quiet water with little or no current. In streams and rivers, the Missouri Department of Conservation notes they hold in permanent pools and calm backwaters rather than rapid riffles."
+          ]
+        ],
+        "sources": [
+          [
+            "Texas Parks and Wildlife Department: Largemouth Bass",
+            "https://tpwd.texas.gov/huntwild/wild/species/lmb/"
+          ],
+          [
+            "Florida FWC: Florida Bass / Largemouth Bass",
+            "https://myfwc.com/wildlifehabitats/profiles/freshwater/largemouth-bass/"
+          ],
+          [
+            "Missouri Department of Conservation: Largemouth Bass",
+            "https://mdc.mo.gov/discover-nature/field-guide/largemouth-bass"
+          ],
+          [
+            "USGS NAS: Largemouth Bass Factsheet",
+            "https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=401"
+          ],
+          [
+            "FishBase: Micropterus salmoides summary",
+            "https://www.fishbase.se/summary/3385"
+          ]
+        ],
+        "updated": "2026-12-15"
+      }
     },
     {
       "id": "largemouth-yellowfish",
@@ -201791,16 +202038,7 @@
       "sourceUrls": [
         "https://www.fishbase.se/summary/239"
       ],
-      "seasons": [
-        {
-          "region": "Madison River, Montana",
-          "text": "Late June to early July.",
-          "sourceUrls": [
-            "https://www.flyfisherman.com/editorial/west-yellowstones-major-insect-hatches/498156"
-          ],
-          "scope": "Documented fishing pattern; not a legal open season."
-        }
-      ],
+      "seasons": [],
       "seasonStatus": "source-linked",
       "methods": [],
       "methodStatus": "unverified",
@@ -201810,18 +202048,6 @@
           "agency": "Alaska Department of Fish and Game",
           "url": "https://www.adfg.alaska.gov/index.cfm?adfg=fishregulations.sport",
           "note": "Check the current area rules, emergency orders and fish identification before the trip."
-        },
-        {
-          "region": "Northern Territory",
-          "agency": "Northern Territory Government",
-          "url": "https://nt.gov.au/marine/recreational-fishing",
-          "note": "Check the rules for the exact water, date, licence and fish identification. This link does not establish an open season."
-        },
-        {
-          "region": "New South Wales",
-          "agency": "NSW fisheries",
-          "url": "https://www.dpi.nsw.gov.au/fishing/recreational/fishing-rules-and-regs",
-          "note": "Check the rules for the exact water, date, licence and fish identification. This link does not establish an open season."
         },
         {
           "region": "Canada",
@@ -201840,6 +202066,12 @@
           "agency": "NOAA Fisheries",
           "url": "https://www.fisheries.noaa.gov/topic/resources-fishing",
           "note": "Check the rules for the exact water, date, licence and fish identification. This link does not establish an open season."
+        },
+        {
+          "region": "Washington",
+          "agency": "Washington Department of Fish and Wildlife",
+          "url": "https://wdfw.wa.gov/species-habitats/species/oncorhynchus-mykiss",
+          "note": "Check current lake stocking schedules, statewide bag limits, and river selective-gear rules before fishing."
         }
       ],
       "referenceRole": "game fish",
@@ -201985,10 +202217,75 @@
           [
             "California Department of Fish and Wildlife: fish planting schedule",
             "https://nrm.dfg.ca.gov/FishPlants/"
+          ],
+          [
+            "Washington Department of Fish and Wildlife: Rainbow trout",
+            "https://wdfw.wa.gov/species-habitats/species/oncorhynchus-mykiss"
           ]
         ],
-        "updated": "2026-12-04",
+        "updated": "2026-12-15",
         "tables": [
+          {
+            "question": "How do you plan a beginner rainbow trout fishing trip?",
+            "intro": "Start with stocked public waters and light spinning gear backed by state fisheries beginner guides.",
+            "columns": [
+              "Planning step",
+              "Beginner standard",
+              "Key agency detail",
+              "Primary source"
+            ],
+            "rows": [
+              [
+                "Choose the water",
+                "Stocked public lakes, community ponds, or accessible stream pools",
+                "WDFW stocks millions of rainbow trout statewide; TPWD and CDFW publish public stocking schedules",
+                "WDFW; TPWD; CDFW"
+              ],
+              [
+                "Rod, reel & line",
+                "4 to 5 ft ultralight fast-action spinning rod with 4–6 lb test line",
+                "Light-duty spinning or spin-cast reel casts small baits and spinners cleanly",
+                "Minnesota DNR"
+              ],
+              [
+                "Hooks & bait",
+                "No. 10 to No. 14 regular-shank bronze hooks with small split shot",
+                "Hook half a nightcrawler once at either end so it drifts naturally in pools",
+                "Minnesota DNR"
+              ],
+              [
+                "Beginner lures",
+                "Small inline spinners, jigs, and minnow imitators",
+                "Minnesota DNR suggests silver as a starting spinner color for rainbow trout",
+                "Minnesota DNR"
+              ],
+              [
+                "Approach & rules",
+                "Approach stream pools quietly from downstream; verify local licence & trout stamp",
+                "Check whether your water allows bait or requires artificials/catch-and-release dates",
+                "Minnesota DNR; ADFG"
+              ]
+            ],
+            "sources": [
+              [
+                "Minnesota DNR: how to catch a trout",
+                "https://www.dnr.state.mn.us/gofishing/how-catch-trout.html"
+              ],
+              [
+                "Washington Department of Fish and Wildlife: Rainbow trout",
+                "https://wdfw.wa.gov/species-habitats/species/oncorhynchus-mykiss"
+              ],
+              [
+                "Texas Parks and Wildlife: 2026-2027 trout stocking schedule",
+                "https://tpwd.texas.gov/fishboat/fish/management/stocking/trout_stocking.phtml"
+              ],
+              [
+                "California Department of Fish and Wildlife: fish planting schedule",
+                "https://nrm.dfg.ca.gov/FishPlants/"
+              ]
+            ],
+            "note": "Always check your state trout stamp, daily bag limit, and single-hook or bait restrictions before rigging up."
+          },
           {
             "question": "What gear does a beginner need for a rainbow trout trip?",
             "intro": "Minnesota DNR describes this as an acceptable first trout outfit for streams. Check the bait and hook rules of your own water before you pack.",
