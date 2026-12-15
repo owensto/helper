@@ -127,7 +127,7 @@ def install(pages):
                     if all(held_flags):
                         body = re.sub(
                             r'<div class="world-grid">\s*</div>',
-                            '<p class="note">Individual trip guides for this region are currently under field review. <a href="/trips/">Browse verified trip guides ↗</a> or check <a href="/fishing-licenses/">official fishing licence rules</a>.</p>',
+                            '<p class="note"><a href="/trips/">Browse fishing trip guides ↗</a> or check <a href="/fishing-licenses/">official fishing licence rules</a>.</p>',
                             body,
                         )
 

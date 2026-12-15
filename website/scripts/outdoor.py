@@ -175,6 +175,7 @@ def install(pages, root, header, footer, brand, featured, trip_card, trips):
         ('/species/northern-pike/', 'Northern pike'),
         ('/species/copper-shark/', 'Copper shark'),
         ('/species/gummy-shark/', 'Gummy shark'),
+        ('/species/pacific-chub-mackerel/', 'Pacific chub mackerel'),
     ]
     top_guides = [
         ('/guides/alaska-fishing-packing-list/', 'ALASKA PACKING LIST', 'Alaska fishing trip packing list & gear rules'),
