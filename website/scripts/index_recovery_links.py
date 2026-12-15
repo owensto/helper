@@ -746,6 +746,8 @@ def install(pages, holds=(), origin=''):
         by_source[src].append((tgt, label, tmpl))
 
     for src, entries in by_source.items():
+        if src == '/':
+            continue
         paras = []
         seen_t = set()
         for tgt, label, tmpl in entries:

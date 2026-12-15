@@ -96,7 +96,7 @@ body{background:var(--paper)}h1,h2,h3,h4{font-weight:700;letter-spacing:-.015em}
 .home-tool-tab{appearance:none;border:1px solid var(--line);background:var(--white);color:var(--ink);font:inherit;font-size:13px;font-weight:600;padding:10px 16px;min-height:42px;border-radius:999px;cursor:pointer;transition:background .16s,border-color .16s,color .16s,box-shadow .16s}
 .home-tool-tab:hover{border-color:var(--forest);color:var(--forest)}
 .home-tool-tab.active{background:var(--forest);border-color:var(--forest);color:#fff;box-shadow:0 4px 12px rgba(23,58,47,.18)}
-.home-tool-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.home-tool-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .home-tool-grid[hidden]{display:none}
 .cw-context-tools{padding:44px 0;border-top:1px solid var(--line)}
 .cw-context-tools .section-head{margin-bottom:18px}
@@ -229,10 +229,43 @@ body[data-page=home] .short-tile b{margin-top:0;font-size:13.5px;line-height:1.3
   .cw-tf-card, .home-finder-count, .home-finder-results, .derby-progress-fill, .derby-actions .quiet-button { animation: none !important; transition: none !important; }
 }
 
-/* Sprint 6: Visible GEO FAQ Accordion */
-.home-faq-section { padding: 26px 0 18px; }
-.home-faq-section h2 { margin: 4px 0 14px; font-size: clamp(22px, 2.4vw, 28px); }
-.home-faq-list { display: grid; gap: 10px; }
-.home-faq-item { border: 1px solid #d4dfd8; border-radius: 14px; background: #ffffff; padding: 14px 18px; }
-.home-faq-item summary { cursor: pointer; font-weight: 700; font-size: 15px; color: #122d23; }
-.home-faq-item p { margin: 9px 0 0; font-size: 14.5px; line-height: 1.55; color: #3d5449; }
+/* Authority UX 2026-12-14: Hero intent funnel, field access card, unified discovery & closing band */
+.hero-funnel-bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px;max-width:680px}
+.hero-funnel-pill{display:inline-flex;align-items:center;min-height:40px;padding:8px 16px;border-radius:999px;font-size:13.5px;font-weight:600;color:#f4f2eb;background:rgba(13,37,30,.64);border:1px solid rgba(255,255,255,.32);backdrop-filter:blur(8px);text-decoration:none;transition:background .16s,border-color .16s,color .16s}
+.hero-funnel-pill:hover{background:#fffef9;border-color:#fffef9;color:#173a2f}
+.hero-funnel-pill.primary{background:#fffef9;border-color:#fffef9;color:#173a2f;font-weight:700}
+.hero-funnel-pill.primary:hover{background:#e5c37a;border-color:#e5c37a;color:#11261f}
+.hero-proof-inline{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.22);font-size:13px;color:#dfe8e1}
+.hero-proof-inline b{color:#f1dca8;font-weight:700;margin-right:3px}
+
+.home-command{padding:44px 0;border-bottom:1px solid var(--line)}
+.home-field-panel{background:var(--white);border:1px solid #d4dfd8;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:14px;box-shadow:0 10px 26px rgba(17,46,36,.05);min-width:0}
+.home-field-panel h2{margin:0;font-size:clamp(20px,2.2vw,26px);line-height:1.15}
+.home-field-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.home-field-list a{display:flex;flex-direction:column;gap:2px;padding:11px 14px;border:1px solid #dfe7e1;border-radius:12px;background:#fafcfa;color:var(--ink);text-decoration:none;transition:border-color .16s,background .16s,transform .16s}
+.home-field-list a:hover{border-color:var(--forest);background:#f1f6f3;transform:translateX(2px);color:var(--ink)}
+.home-field-list b{font-size:14.5px;line-height:1.25;color:var(--forest)}
+.home-field-list span{font-size:12.5px;line-height:1.35;color:var(--muted)}
+
+.home-discover-split{margin-top:42px;padding-top:34px;border-top:1px solid var(--line)}
+.home-discover-col h3{font-size:clamp(22px,2.4vw,30px);line-height:1.12;margin:6px 0 0}
+
+.home-closing{padding:48px 0 56px}
+.home-shorts-block .section-head{margin-bottom:22px}
+.home-shorts-block h2{font-size:clamp(26px,3vw,38px);line-height:1.1}
+.home-faq-block{margin-top:44px;padding-top:36px;border-top:1px solid var(--line)}
+.home-faq-block h2{margin:6px 0 16px;font-size:clamp(24px,2.6vw,32px);line-height:1.15}
+.home-faq-list{display:grid;gap:10px}
+.home-faq-item{border:1px solid #d4dfd8;border-radius:14px;background:#ffffff;padding:14px 18px}
+.home-faq-item summary{cursor:pointer;font-weight:700;font-size:15px;color:#122d23}
+.home-faq-item p{margin:9px 0 0;font-size:14.5px;line-height:1.55;color:#3d5449}
+
+@media(max-width:760px){
+  .hero-funnel-bar{gap:6px}
+  .hero-funnel-pill{padding:7px 12px;font-size:13px;min-height:38px}
+  .hero-proof-inline{gap:6px 14px;font-size:12px}
+  .home-command,.home-closing{padding:32px 0}
+  .home-finder-panel,.home-field-panel{padding:18px}
+  .home-discover-split{margin-top:28px;padding-top:24px}
+  .home-faq-block{margin-top:30px;padding-top:24px}
+}

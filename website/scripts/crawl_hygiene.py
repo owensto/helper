@@ -101,7 +101,7 @@ def install(pages):
         body, n_u = INTERNAL_UTM_RE.subn(r'href="\1"', body)
         stats['query_rewrites'] += n_q + n_u
 
-        # 2. Omit held noindex world/trip cards only when the page still keeps >=1 indexable card.
+        # 2. Omit held noindex world/trip cards so indexable pages never show dead linkless ghost cards or generic stock fallback photos.
         if 'world-card' in body or 'trip-card' in body:
             cards = list(TRIP_CARD_RE.finditer(body))
             if cards:
@@ -112,7 +112,7 @@ def install(pages):
                             return True
                     return False
                 held_flags = [_is_held_card(m.group(0)) for m in cards]
-                if any(held_flags) and not all(held_flags):
+                if any(held_flags):
                     out_parts = []
                     pos = 0
                     for m, is_held in zip(cards, held_flags):
@@ -124,6 +124,12 @@ def install(pages):
                         pos = m.end()
                     out_parts.append(body[pos:])
                     body = ''.join(out_parts)
+                    if all(held_flags):
+                        body = re.sub(
+                            r'<div class="world-grid">\s*</div>',
+                            '<p class="note">Individual trip guides for this region are currently under field review. <a href="/trips/">Browse verified trip guides ↗</a> or check <a href="/fishing-licenses/">official fishing licence rules</a>.</p>',
+                            body,
+                        )
 
         # 3. On directory lists (/atlas/ static fallback & /fishing-licenses/ grid), omit <li> items targeting noindex.
         if path in ('/atlas/', '/fishing-licenses/'):

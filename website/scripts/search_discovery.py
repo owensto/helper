@@ -1071,7 +1071,7 @@ def related_collections(pages):
         paths.sort()
         if len(paths) < 2:
             parent = family.rsplit('/', 1)[0] + '/'
-            if parent in pages and not pages[parent].get('noindex'):
+            if parent != '/' and parent in pages and not pages[parent].get('noindex'):
                 for target in paths:
                     pages[parent]['body'] += '<section class="wrap prose-block" data-related-collections><h2>Explore this region</h2><p><a href="' + escape(target, quote=True) + '">' + escape(pages[target]['title'].removesuffix(' | Castward')) + '</a></p></section>'
             continue
@@ -1169,21 +1169,5 @@ def recovery_links(pages):
         ('/north-america/united-states/south-dakota/waubay-lake-ice-fishing/', 'Waubay Lake ice fishing', 'South Dakota species limits, 4-line rule and refuge checks'),
         ('/trips/g-bhutan-manas-river-lodge/', 'Manas River, Bhutan', 'mahseer permits, guide rule and barbless fly setup'),
     ]
-    def _home_list(rows):
-        out = []
-        for target, label, note in rows:
-            p = pages[target]
-            preview_only = p.get('indexAssessment', {}).get('reasons') == ['Production canonical origin is not configured']
-            assert (not p.get('noindex') or preview_only) and not p.get('redirectTo'), target
-            out.append('<li><a href="' + target + '">' + label + '</a>: ' + note + '</li>')
-        return '<ul>' + ''.join(out) + '</ul>'
-    pages['/']['body'] += (
-        '<section class="wrap prose-block" id="rules-and-fish-guides">'
-        '<h2>Fish, licence and trip guides with agency tables</h2>'
-        '<p>Each guide takes its limits, fees, dates or marks from the fisheries agency and links the primary source.</p>'
-        '<h3>Fish species and size limits</h3>' + _home_list(home_species) +
-        '<h3>Fishing licences and permits</h3>' + _home_list(home_licences) +
-        '<h3>Trip plans and lunar calendar</h3>' + _home_list(home_trips) +
-        '</section>'
-    )
-    pages['/']['modified'] = max(pages['/'].get('modified', ''), '2026-12-05')
+    # Authority UX 2026-12-14: keep / focused (<=5 sections); individual species, licence, and tool hubs carry full link directories.
+    return

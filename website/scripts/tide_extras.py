@@ -438,12 +438,7 @@ def install_links(pages):
     ok = lambda p: p in pages and (not pages[p].get('noindex')) and not pages[p].get('redirectTo')
     states = sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3 and ok(p))
     name = lambda p: pages[p]['title'].split(' tide charts')[0]
-    home = pages['/']
-    block = ('<section class="wrap home-tides" id="tide-charts"><h2><a href="/tides/">Tide charts by state</a></h2><p>Pick your coast for today’s high and low tides, the next 45 days and a month you can print.</p><nav aria-label="Tide charts by state">'
-             + ''.join('<a href="' + p + '">' + E(name(p)) + '</a>' for p in states) + '</nav></section>')
-    at = home['body'].find('<section class="section home-tools"')
-    assert at >= 0, 'home page: no place for the tide links'
-    home['body'] = home['body'][:at] + block + home['body'][at:]
+    # Authority UX 2026-12-14: / links directly to /tides/ in header, hero funnel, command panel, tools, and footer; keep state-level tide links on /tides/ and inner TOP_PAGES.
     for path, (lead, targets) in TOP_PAGES.items():
         assert path in pages and not pages[path].get('redirectTo'), path
         hub = '<a href="/tides/">tide charts for US coasts</a>'

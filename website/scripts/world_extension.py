@@ -150,8 +150,15 @@ for h in HABITATS:
     add('/environments/'+h['id']+'/',h['title']+' | Fishing Atlas',h['summary'],body,'article')
 
 # Local trip guides: attributed evidence -> seasonal context -> original planning -> specific kit.
+INDEXABLE_TRIPS=[x for x in TRIPS if x.get('indexEligible')]
 for t in TRIPS:
-    related=[TBY[i] for i in t['related'] if i in TBY]
+    related=[TBY[i] for i in t['related'] if i in TBY and TBY[i].get('indexEligible')]
+    if len(related)<3:
+        seen={t['id']}|{x['id'] for x in related}
+        same_h=set(t.get('habitats',[]))
+        pool=[x for x in INDEXABLE_TRIPS if x['id'] not in seen]
+        pool.sort(key=lambda x:(x.get('state')!=t.get('state'),x.get('country')!=t.get('country'),x.get('region')!=t.get('region'),not (same_h & set(x.get('habitats',[]))),x['id']))
+        related.extend(pool[:3-len(related)])
     body=bread(t['place'],('/trips/','Trip guides'))+intro(E(t['region']+' / '+t['country']),E(t['title']),E(t['summary']))
     body+='<div class="wrap">'+review_line(len(set(t['sourceIds'])),t)+'<div class="trip-facts">'+''.join(f'<div><span>{E(label)}</span><b>{E(value)}</b></div>' for label,value in [('Water',t['water']),('Environment',' · '.join(t['habitats'])),('Method',' · '.join(t['methods'])),('Access',' · '.join(t['access']))])+'</div></div>'
     if t.get('contentTier')=='preparation-brief':

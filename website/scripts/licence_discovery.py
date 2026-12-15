@@ -47,7 +47,7 @@ def install(pages, root, trips):
              'Each guide links to the agency for prices, visitor options and local rules.</p>'
              '<ul class="licence-discovery-list">' + ''.join('<li>' + anchor(r) + '</li>' for r in targets) +
              '</ul><p><a href="/fishing-licenses/">All states, provinces and countries</a></p></section>')
-    for path in ('/', '/tools/fishing-calendar/'):
+    for path in ('/tools/fishing-calendar/',):
         pages[path]['body'] += block
         pages[path]['atlasAssets'] = pages[path].get('atlasAssets', '') + '<style>.licence-discovery-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.65rem 1.5rem;padding-left:1.25rem}.licence-discovery-list a{display:inline-block;padding:.25rem 0}</style>'
     by_country = {'United States': [r for r in us.values() if r['id'] != 'us-federal']}
