@@ -954,6 +954,7 @@ def feeds(dist, pages, root, origin):
         ('/tools/fishing-calendar/', 'NASA Solunar & Moon Phase Fishing Calendar: 2026–2027 moon phases, spring tides, and neap tides.'),
         ('/tools/fishing-knots/', '3D Step-by-Step Fishing Knot Tier: Interactive 3D & SVG knot tying for Palomar, Improved Clinch, Uni, Double Uni, Blood, and Surgeon’s Loop.'),
         ('/tools/fish-weight-calculator/', '3D Fish Weight Calculator: Estimate fish weight from length and girth with interactive 3D species sizing.'),
+        ('/tools/fishing-hook-size-chart/', 'Fishing Hook Size Chart & Circle Hook Selector: #16–10/0 gap sizing and mandatory ASMFC, Florida FWC, VMRC, and NOAA non-offset circle-hook rules.'),
         ('/tools/fishing-rigs-chart/', 'Fishing Rigs Selector: Compare 8 freshwater and saltwater rigs with hook size, sinker weight, and leader specs.'),
         ('/tools/fishing-line-spool-calculator/', 'Line Spool & Backing Calculator: IGFA/NIST reel capacity and braid-to-mono backing yardage math.'),
         ('/tools/fishing-drag-calculator/', 'Reel Drag Calculator: Accurate 20–33% drag tension settings at full and half spool.'),

@@ -41,6 +41,8 @@ STYLE = '''<style>
 .knot-3d-cap{padding:11px 16px;background:rgba(255,255,255,.05);font-size:13px;line-height:1.45;color:#eef5f0;border-top:1px solid rgba(255,255,255,.08)}
 .tool-hero-figure{margin:1.1rem 0 1.4rem;border-radius:14px;overflow:hidden;border:1px solid #d7dccb;background:#fff}
 .tool-hero-figure img{display:block;width:100%;height:auto;max-height:320px;object-fit:cover}
+.geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
+.geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 </style>'''
 
 
@@ -185,6 +187,7 @@ def install(pages, root, add):
 <p class="tide-lead">Choose your line type and connection below to get the exact agency-recommended fishing knot, wrap count, and cinching rule. The knots on this page come from public angler guides published by the <a href="''' + UT_URL + '''">Utah DWR</a>, <a href="''' + NJ_URL + '''">NJDEP Fish &amp; Wildlife</a>, <a href="''' + IA_URL + '''">Iowa DNR</a>, <a href="''' + FWS_URL + '''">U.S. Fish &amp; Wildlife Service</a>, and <a href="''' + NY_URL + '''">NYSDEC</a>.</p></div></section>
 <section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Knot guide sections"><a href="#selector">Knot selector</a> · <a href="#comparison">6-knot table</a> · <a href="#diagrams">Diagrams &amp; steps</a> · <a href="#vocabulary">Knot terms</a> · <a href="#knots-faq">Questions</a></nav>
+<aside class="geo-answer-box" aria-label="Quick answer"><p><strong>Quick answer:</strong> Learn three core fishing knots first: Palomar for braided line and hooks, Improved Clinch (5–6 turns) for mono or fluorocarbon lures, and Uni or Double Uni for leaders—always moistening coils before cinching, per <a href="''' + UT_URL + '''">Utah DWR</a>, <a href="''' + FWS_URL + '''">USFWS</a>, and <a href="''' + IA_URL + '''">Iowa DNR</a>.</p></aside>
 
 <section id="selector" class="fk-box" data-fk-selector>
 <h2>Interactive fishing knot selector</h2>

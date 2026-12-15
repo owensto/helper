@@ -34,6 +34,8 @@ STYLE = '''<style>
 .fw-3d-stage canvas{display:block;width:100%;height:100%}
 .tool-hero-figure{margin:1.1rem 0 1.4rem;border-radius:14px;overflow:hidden;border:1px solid #d7dccb;background:#fff}
 .tool-hero-figure img{display:block;width:100%;height:auto;max-height:320px;object-fit:cover}
+.geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
+.geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions,.fw-3d-card,.tool-hero-figure{display:none!important}}
 </style>'''
 
@@ -101,6 +103,7 @@ def install(pages, root, add):
 <p class="tide-lead">Estimate a fish’s weight in pounds and kilograms without hanging it on a scale. This calculator runs six official state fisheries agency formulas from the <a href="''' + WI_URL + '''">Wisconsin DNR</a>, <a href="''' + SC_URL + '''">South Carolina DNR</a>, and <a href="''' + TX_URL + '''">Texas Parks &amp; Wildlife Department</a>—covering general sportfish, trout, bass, walleye, northern pike, and sunfish.</p></div></section>
 <section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Calculator sections"><a href="#calculator">Calculator</a> · <a href="#formulas">Agency formulas</a> · <a href="#reference-chart">Length-weight chart</a> · <a href="#how-to-measure">How to measure</a> · <a href="#weight-faq">Questions</a></nav>
+<aside class="geo-answer-box" aria-label="Quick answer"><p><strong>Quick answer:</strong> To estimate fish weight in pounds from inches without a scale, calculate (Girth &times; Girth &times; Length) &divide; 800 per <a href="''' + SC_URL + '''">South Carolina DNR</a> and <a href="''' + TX_URL + '''">TPWD</a>, or use <a href="''' + WI_URL + '''">Wisconsin DNR</a> length-only formulas for walleye (L&sup3; &divide; 2,700), pike (L&sup3; &divide; 3,500), and sunfish (L&sup3; &divide; 1,200).</p></aside>
 <section id="calculator" class="fw-box" data-fw-calc>
 <h2>Interactive fish weight calculator</h2>
 <p class="small">Select your species formula, choose inches or centimeters, and enter your measurements. Runs offline in your browser.</p>

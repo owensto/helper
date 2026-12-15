@@ -81,16 +81,52 @@ def install_shorts(pages, root):
             pages[path]['modified'] = max(pages[path].get('modified', ''), short['updated'])
         by_page.setdefault(path, []).append(short)
     for path, rows in by_page.items():
+        # Deduplicate Shorts by video id while preserving order.
+        unique_rows = []
+        seen_ids = set()
+        for s in rows:
+            if s['id'] not in seen_ids:
+                seen_ids.add(s['id'])
+                unique_rows.append(s)
+        rows = unique_rows
+        schema_script = ''
+        if not pages[path].get('noindex') and not pages[path].get('redirectTo') and 'class="reel-card"' not in pages[path].get('body', ''):
+            vschema = []
+            for s in rows:
+                up = s.get('upload_date')
+                if not up:
+                    continue
+                vid_id = s['id']
+                desc = (s.get('description') or f"Watch {s['title']} — short fishing video from Castward paired with the companion angler guide.").strip()
+                item = {
+                    '@context': 'https://schema.org',
+                    '@type': 'VideoObject',
+                    'name': s['title'],
+                    'description': desc[:480],
+                    'thumbnailUrl': f'https://i.ytimg.com/vi/{vid_id}/hqdefault.jpg',
+                    'contentUrl': f'https://www.youtube.com/shorts/{vid_id}',
+                    'embedUrl': f'https://www.youtube-nocookie.com/embed/{vid_id}',
+                    'uploadDate': up,
+                    'inLanguage': 'en',
+                    'isFamilyFriendly': True,
+                    'publisher': {'@type': 'Organization', 'name': 'Castward', 'url': 'https://castward.app/'},
+                }
+                if s.get('seconds'):
+                    item['duration'] = f"PT{int(round(float(s['seconds'])))}S"
+                vschema.append(item)
+            if vschema:
+                payload = vschema[0] if len(vschema) == 1 else vschema
+                schema_script = '<script type="application/ld+json">' + json.dumps(payload).replace('</', '<\\/') + '</script>'
         if len(rows) == 1 and not rows[0].get('collapsed'):
             s = rows[0]
             vid = E(s['id'], quote=True)
-            pages[path]['body'] += f'''<section class="wrap section page-shorts" data-seo-skip aria-label="Watch"><div class="section-head"><div><span class="eyebrow">CASTWARD SHORT</span><h2>{E(s['title'])}</h2></div><a class="link" href="/videos/">All Shorts ↗</a></div><details class="page-short-item"><summary>Watch this fishing story</summary><div class="page-short-body"><iframe width="315" height="560" style="max-width:100%;border:0" loading="lazy" src="https://www.youtube-nocookie.com/embed/{vid}" title="{E(s['title'],quote=True)}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><p><a class="link" href="https://www.youtube.com/shorts/{vid}" rel="noopener">Watch on YouTube ↗</a></p></div></details></section>'''
+            pages[path]['body'] += f'''<section class="wrap section page-shorts" data-seo-skip aria-label="Watch"><div class="section-head"><div><span class="eyebrow">CASTWARD SHORT</span><h2>{E(s['title'])}</h2></div><a class="link" href="/videos/">All Shorts ↗</a></div><details class="page-short-item"><summary>Watch this fishing story</summary><div class="page-short-body"><iframe width="315" height="560" style="max-width:100%;border:0" loading="lazy" src="https://www.youtube-nocookie.com/embed/{vid}" title="{E(s['title'],quote=True)}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><p><a class="link" href="https://www.youtube.com/shorts/{vid}" rel="noopener">Watch on YouTube ↗</a></p></div></details></section>{schema_script}'''
         else:
             items = []
             for s in rows:
                 vid = E(s['id'], quote=True)
                 items.append(f'''<details class="page-short-item"><summary>{E(s['title'])}</summary><div class="page-short-body"><iframe width="315" height="560" style="max-width:100%;border:0" loading="lazy" src="https://www.youtube-nocookie.com/embed/{vid}" title="{E(s['title'],quote=True)}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><p><a class="link" href="https://www.youtube.com/shorts/{vid}" rel="noopener">Watch on YouTube ↗</a></p></div></details>''')
-            pages[path]['body'] += f'''<section class="wrap section page-shorts" data-seo-skip aria-label="Watch"><div class="section-head"><div><span class="eyebrow">CASTWARD SHORTS ({len(rows)})</span><h2>Watch related fishing stories</h2></div><a class="link" href="/videos/">All Shorts ↗</a></div><div class="page-shorts-grid">{''.join(items)}</div></section>'''
+            pages[path]['body'] += f'''<section class="wrap section page-shorts" data-seo-skip aria-label="Watch"><div class="section-head"><div><span class="eyebrow">CASTWARD SHORTS ({len(rows)})</span><h2>Watch related fishing stories</h2></div><a class="link" href="/videos/">All Shorts ↗</a></div><div class="page-shorts-grid">{''.join(items)}</div></section>{schema_script}'''
     if moved_home_shorts and '/videos/' in pages:
         items = []
         for s in moved_home_shorts:

@@ -4,7 +4,7 @@ import json
 from html import escape as E
 
 PATH = '/tools/fishing-hook-size-chart/'
-REVIEWED = '2026-12-09'
+REVIEWED = '2026-12-15'
 
 ASMFC_URL = 'https://asmfc.org/species/atlantic-striped-bass/'
 FWC_URL = 'https://myfwc.com/fishing/saltwater/recreational/gear-rules/'
@@ -28,6 +28,8 @@ STYLE = '''<style>
 .fw-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.85rem}
 .fw-svg-wrap{background:#fff;border:1px solid #d7dccb;border-radius:12px;padding:1rem;margin:1rem 0;overflow-x:auto}
 .fw-svg-wrap svg{max-width:100%;height:auto;display:block;margin:0 auto}
+.geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
+.geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
 </style>'''
 
@@ -84,6 +86,7 @@ def install(pages, root, add):
 <p class="tide-lead">Match hook size (#16 through 10/0) and hook style to your target fish and bait, and check mandatory U.S. non-offset circle-hook regulations from <a href="''' + ASMFC_URL + '''">ASMFC</a>, <a href="''' + FWC_URL + '''">Florida FWC</a>, <a href="''' + VMRC_URL + '''">Virginia VMRC</a>, and <a href="''' + NOAA_URL + '''">NOAA Fisheries</a>.</p></div></section>
 <section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Hook chart sections"><a href="#selector">Hook selector</a> · <a href="#size-chart">Size chart (#16–10/0)</a> · <a href="#circle-rules">Circle-hook laws</a> · <a href="#anatomy">Anatomy &amp; steps</a> · <a href="#hook-faq">Questions</a></nav>
+<aside class="geo-answer-box" aria-label="Quick answer"><p><strong>Quick answer:</strong> Fishing hook sizes grow from #16 down to #1, then continue larger from 1/0 through 10/0+. Use #10–#6 for panfish, 1/0–4/0 for bass or inshore bait, and mandatory non-offset circle hooks where required by <a href="''' + ASMFC_URL + '''">ASMFC</a>, <a href="''' + FWC_URL + '''">Florida FWC</a>, and <a href="''' + NOAA_URL + '''">NOAA Fisheries</a>.</p></aside>
 
 <section id="selector" class="fw-box" data-hook-tool>
 <h2>Interactive fishing hook size selector</h2>

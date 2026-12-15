@@ -4,7 +4,7 @@ import json
 from html import escape as E
 
 PATH = '/tools/fishing-drag-calculator/'
-REVIEWED = '2026-12-09'
+REVIEWED = '2026-12-15'
 
 IGFA_URL = 'https://igfa.org/international-angling-rules/'
 NIST_URL = 'https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8'
@@ -28,6 +28,8 @@ STYLE = '''<style>
 .fw-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.85rem}
 .fw-svg-wrap{background:#fff;border:1px solid #d7dccb;border-radius:12px;padding:1rem;margin:1rem 0;overflow-x:auto}
 .fw-svg-wrap svg{max-width:100%;height:auto;display:block;margin:0 auto}
+.geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
+.geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
 </style>'''
 
@@ -95,6 +97,7 @@ def install(pages, root, add):
 <p class="tide-lead">Calculate exact reel drag tension in pounds, ounces, and kilograms using the 20%–33% breaking-strength rule, spool-radius torque physics, and <a href="''' + NIST_URL + '''">NIST</a> unit conversions—paired with <a href="''' + IGFA_URL + '''">IGFA line classes</a> and <a href="''' + NY_URL + '''">NYSDEC</a> / <a href="''' + NJ_URL + '''">NJDEP</a> tackle basics.</p></div></section>
 <section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Drag calculator sections"><a href="#calculator">Drag calculator</a> · <a href="#physics">Spool-radius physics</a> · <a href="#drag-chart">4–130 lb chart</a> · <a href="#how-to-set">How to test drag</a> · <a href="#drag-faq">Questions</a></nav>
+<aside class="geo-answer-box" aria-label="Quick answer"><p><strong>Quick answer:</strong> Set fishing reel strike drag to 25%–33% of your weakest line or leader breaking strength (20% for soft mouths or light wire hooks). Measure through every rod guide at 45 degrees using a scale; <a href="''' + IGFA_URL + '''">IGFA</a> line classes and <a href="''' + NIST_URL + '''">NIST</a> conversions guide the chart below.</p></aside>
 
 <section id="calculator" class="fw-box" data-drag-tool>
 <h2>Interactive fishing reel drag calculator</h2>

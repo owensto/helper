@@ -4,7 +4,7 @@ import json
 from html import escape as E
 
 PATH = '/tools/fishing-rigs-chart/'
-REVIEWED = '2026-12-10'
+REVIEWED = '2026-12-15'
 
 TPWD_GUIDE_PDF = 'https://tpwd.texas.gov/publications/pwdpubs/media/pwd_bk_k0700_0639d.pdf'
 TPWD_LEARN_URL = 'https://tpwd.texas.gov/education/angler-education/learn-to-fish'
@@ -28,6 +28,8 @@ STYLE = '''<style>
 .fw-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.85rem}
 .fw-svg-wrap{background:#fff;border:1px solid #d7dccb;border-radius:12px;padding:1rem;margin:1rem 0;overflow-x:auto}
 .fw-svg-wrap svg{max-width:100%;height:auto;display:block;margin:0 auto}
+.geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
+.geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
 </style>'''
 
@@ -205,6 +207,7 @@ def install(pages, root, add):
 <p class="tide-lead">Compare 8 essential freshwater and saltwater fishing rigs—Texas, Carolina, Drop Shot, Slip Bobber, Basic Bobber, Fish Finder, Hi-Lo, and Popping Cork—with line-order diagrams, knot pairings, and tackle basics from <a href="''' + TPWD_LEARN_URL + '''">TPWD</a>, plus learn-to-fish pages from <a href="''' + NYSDEC_LEARN_URL + '''">NYSDEC</a> and <a href="''' + MNDNR_LEARN_URL + '''">Minnesota DNR</a>.</p></div></section>
 <section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Fishing rigs sections"><a href="#rig-selector">Rig selector</a> · <a href="#rig-diagrams">4-rig diagram</a> · <a href="#rig-table">Complete 8-rig chart</a> · <a href="#how-to-rig">How to pick a rig</a> · <a href="#rig-faq">Questions</a></nav>
+<aside class="geo-answer-box" aria-label="Quick answer"><p><strong>Quick answer:</strong> Match your fishing rig to cover and depth: Texas rigs slide weedlessly through brush, Carolina and Fish Finder rigs hold open bottom or current, Drop Shots suspend finesse plastics off rock, and <a href="''' + TPWD_GUIDE_PDF + '''">TPWD</a> places split shot roughly 4 inches above bobber-rig hooks.</p></aside>
 
 <section id="rig-selector" class="fw-box" data-rigs-tool>
 <h2>Interactive fishing rig selector</h2>
