@@ -265,18 +265,6 @@ def install(pages, root, add, trips, data):
         if s['id'] == 'common-dace' and not answer:
             body = heading('Species / Common dace', 'Common dace (Leuciscus leuciscus)', 'Common dace is Leuciscus leuciscus, a slender silver fish of European rivers. Look for a forked tail, a pointed head and a small mouth set slightly below the snout. In summer, it uses flowing water over gravel and pebbles. Compare these features together before relying on a local name.')
             body += '<div class="wrap"><p class="small">Updated November 17, 2026 · ' + link('https://doris.ffessm.fr/Especes/Leuciscus-leuciscus-Vandoise-2166', 'DORIS: common dace identification and habitat') + '</p></div>'
-        if s['id'] == 'largemouth-bass':
-            body = heading('Species / Largemouth bass', 'Largemouth bass', 'For a first largemouth bass trip, start at a public pier or shoreline beside aquatic plants. Look for weed edges, lily pads and fallen wood. Minnesota DNR identifies these as useful places to find bass. In hot summer weather, also look toward deeper, cooler water rather than staying only in the shallows.')
-            body += '<div class="wrap"><p class="small">Updated November 17, 2026 · ' + link('/about/', 'Castward') + '</p><section><h2>Where should a beginner look for largemouth bass?</h2><div class="field-table-scroll"><table><thead><tr><th>Place</th><th>What to look for</th></tr></thead><tbody><tr><td>Public pier or bank</td><td>Nearby rushes, lily pads or submerged plants</td></tr><tr><td>Wooded shoreline</td><td>Fallen trees and branches that provide cover</td></tr><tr><td>Hot summer water</td><td>Deeper, cooler areas</td></tr></tbody></table></div><p>Use this as a place-selection checklist, not a catch forecast.</p></section>'
-            questions = [
-                ('Can I catch largemouth bass from shore?', 'Yes. A pier or bank beside aquatic plants gives you a useful starting point.'),
-                ('Should I look for bass in open water or cover?', 'Start near plants or fallen wood. These features provide cover.'),
-                ('Are the shallows always the best choice?', 'No. During hot summer days, Minnesota DNR suggests deeper, cooler water.'),
-                ('What simple bait can a beginner try?', 'Minnesota DNR suggests a piece of worm under a bobber for shore fishing beside aquatic plants. Check local bait rules first.'),
-                ('Where can I check the rules for my trip?', 'Use the official fisheries links below for the chosen water and date. Local rules can differ from statewide rules.')
-            ]
-            body += '<section><h2>What else should a first-time bass angler know?</h2>' + ''.join('<details><summary>' + E(q) + '</summary><p>' + E(a) + '</p></details>' for q, a in questions) + '</section><details><summary>Sources (2)</summary><ul><li>' + link('https://www.dnr.state.mn.us/gofishing/how-catch-largemouth-bass.html', 'Minnesota DNR: where and how to catch largemouth bass') + '</li><li>' + link('https://www.dnr.state.mn.us/minnaqua/speciesprofile/largemouthbass.html', 'Minnesota DNR: shore access and beginner bait') + '</li></ul><p class="small">Checked November 2026</p></details><p>' + link('/environments/lakes-reservoirs/', 'Choose a lake trip') + ' · ' + link('/atlas/', 'Find a water on the map') + ' · ' + link('/fishing-licenses/', 'Check the licence') + '</p></div>'
-            body += '<script type="application/ld+json">' + json.dumps({'@context':'https://schema.org','@type':'FAQPage','mainEntity':[{'@type':'Question','name':q,'acceptedAnswer':{'@type':'Answer','text':a}} for q,a in questions]}).replace('</','<\\/') + '</script>'
         if s['id'] in ('dolly-varden', 'lake-trout', 'northern-pike', 'rainbow-trout', 'coho-salmon'):
             body += '<p class="wrap">For an Alaska trip, check the ' + link('/fishing-licenses/us-alaska/', 'Alaska visitor fishing licence and king salmon stamp rules') + ' before you choose your permit.</p>'
         if s['id'] in ('rainbow-trout', 'cutthroat-trout', 'mountain-whitefish'):
@@ -378,8 +366,6 @@ def install(pages, root, add, trips, data):
             pages[species_url(s['id'])].update(title=answer['title'], desc=answer['description'], modified=answer['updated'])
         if s['id'] == 'cachama':
             pages[species_url(s['id'])].update(title='Cachama fish (Colossoma macropomum): tambaqui', desc='Cachama is Colossoma macropomum, also called tambaqui, black pacu or gamitana. Check its native river basins, regional names and linked destinations.', modified='2026-11-18')
-        if s['id'] == 'largemouth-bass':
-            pages[species_url(s['id'])].update(desc='Find largemouth bass from a pier or bank near weeds, lily pads and fallen wood. Use the beginner habitat table, bait advice and official rules.', modified='2026-11-17')
         if s['id'] == 'tarakihi' and not s.get('searchAnswer'):
             pages[species_url(s['id'])].update(title='Tarakihi (Nemadactylus macropterus): names and ID', desc='Tarakihi is Nemadactylus macropterus, or jackass morwong. Check its dark shoulder band, long pectoral-fin ray, local names and fishing destinations.', modified='2026-11-17')
         if s['id'] == 'common-dace' and not s.get('searchAnswer'):
