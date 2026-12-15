@@ -160,6 +160,10 @@ def install(pages):
             return '<span class="cw-held-label">' + inner + '</span>'
 
         body = ANCHOR_RE.sub(_clean_anchor, body)
+        if page.get('noindex') and path.startswith('/species/'):
+            trip_paths = (_norm_path(href) for href in HREF_RE.findall(body))
+            if not any(p and p.startswith('/trips/') and p != '/trips/' for p in trip_paths):
+                body = body.replace(' Open a trip for its species sources, access and season details.', '')
         page['body'] = body
 
     return stats

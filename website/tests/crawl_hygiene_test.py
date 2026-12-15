@@ -40,6 +40,19 @@ class CrawlHygieneTests(unittest.TestCase):
         install(pages)
         self.assertEqual(pages['/old/']['body'], original)
 
+    def test_species_instruction_requires_a_remaining_trip_link(self):
+        instruction = ' Open a trip for its species sources, access and season details.'
+        for held in (True, False):
+            with self.subTest(trip_held=held):
+                pages = {
+                    '/species/test/': {'noindex': True, 'body':
+                        '<p>Find this fish at the waters below.' + instruction + '</p>'
+                        '<a href="/trips/test/">Test water</a>'},
+                    '/trips/test/': {'noindex': held, 'body': ''},
+                }
+                install(pages)
+                self.assertEqual(instruction in pages['/species/test/']['body'], not held)
+
 
 if __name__ == '__main__':
     unittest.main()
