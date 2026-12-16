@@ -4,7 +4,7 @@ import json
 from html import escape as E
 
 PATH = '/tools/fish-barotrauma-descending-guide/'
-REVIEWED = '2026-12-09'
+REVIEWED = '2026-12-16'
 
 ECFR_SA_URL = 'https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-I/section-622.188'
 ECFR_GULF_URL = 'https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-B/section-622.30'
@@ -30,6 +30,8 @@ STYLE = '''<style>
 .fw-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.85rem}
 .fw-svg-wrap{background:#fff;border:1px solid #d7dccb;border-radius:12px;padding:1rem;margin:1rem 0;overflow-x:auto}
 .fw-svg-wrap svg{max-width:100%;height:auto;display:block;margin:0 auto}
+.geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
+.geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
 </style>'''
 
@@ -99,6 +101,7 @@ def install(pages, root, add):
 <p class="tide-lead">Calculate hydrostatic pressure and swim-bladder gas expansion by capture depth (feet, fathoms, or meters) and check official US descending-device rules from <a href="''' + ECFR_SA_URL + '''">50 CFR &sect; 622.188</a>, <a href="''' + FWC_URL + '''">Florida FWC</a>, <a href="''' + ODFW_PDF_URL + '''">Oregon ODFW</a>, and <a href="''' + ADFG_URL + '''">Alaska ADF&amp;G</a>.</p></div></section>
 <section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Barotrauma guide sections"><a href="#calculator">Depth calculator</a> · <a href="#pressure-chart">Depth-pressure chart</a> · <a href="#agency-rules">US agency rules</a> · <a href="#how-to-descend">How to descend a fish</a> · <a href="#baro-faq">Questions</a></nav>
+<aside class="geo-answer-box" aria-label="Quick answer"><p><strong>Quick answer:</strong> Seawater pressure increases by roughly 1 atmosphere (atm) every 33 feet, expanding swim-bladder gas proportionally when reef or rockfish surface. Federal South Atlantic (<a href="''' + ECFR_SA_URL + '''">50 CFR &sect; 622.188</a>), Gulf (<a href="''' + ECFR_GULF_URL + '''">50 CFR &sect; 622.30</a>), <a href="''' + FWC_URL + '''">Florida FWC</a>, <a href="''' + ODFW_PDF_URL + '''">Oregon ODFW</a>, and <a href="''' + ADFG_URL + '''">Alaska ADF&amp;G</a> rules require descending or venting gear to return deep-caught fish safely.</p></aside>
 
 <section id="calculator" class="fw-box" data-baro-tool>
 <h2>Interactive barotrauma depth-pressure &amp; rules checker</h2>

@@ -4,7 +4,7 @@ import json
 from html import escape as E
 
 PATH = '/tools/barometric-pressure-fishing-chart/'
-REVIEWED = '2026-12-10'
+REVIEWED = '2026-12-16'
 
 NOAA_PRESSURE_URL = 'https://www.noaa.gov/jetstream/atmosphere/air-pressure'
 NOAA_AIRMASS_URL = 'https://www.noaa.gov/jetstream/synoptic/air-masses'
@@ -27,6 +27,8 @@ STYLE = '''<style>
 .fw-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.85rem}
 .fw-svg-wrap{background:#fff;border:1px solid #d7dccb;border-radius:12px;padding:1rem;margin:1rem 0;overflow-x:auto}
 .fw-svg-wrap svg{max-width:100%;height:auto;display:block;margin:0 auto}
+.geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
+.geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
 </style>'''
 
@@ -97,6 +99,7 @@ def install(pages, root, add):
 <p class="tide-lead">Convert barometric pressure between inches of mercury (inHg), hectopascals (hPa), millibars (mb), and mmHg using <a href="''' + NIST_URL + '''">NIST SP 811</a> and <a href="''' + NOAA_PRESSURE_URL + '''">NOAA JetStream</a>, and check forecast winds against official <a href="''' + NWS_CWD_URL + '''">NWS Small Craft Advisory and Gale Warning thresholds</a>.</p></div></section>
 <section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Barometric pressure sections"><a href="#pressure-calc">Pressure &amp; wind converter</a> · <a href="#pressure-table">inHg to hPa reference chart</a> · <a href="#nws-warnings">NWS marine warning table</a> · <a href="#how-to-read">How to read pressure</a> · <a href="#pressure-faq">Questions</a></nav>
+<aside class="geo-answer-box" aria-label="Quick answer"><p><strong>Quick answer:</strong> <a href="''' + NOAA_PRESSURE_URL + '''">NOAA JetStream</a> defines standard sea-level barometric pressure as 29.92 inHg (1013.25 hPa / mb, or 760 mmHg). Convert exact readings using <a href="''' + NIST_URL + '''">NIST SP 811</a> factors (1 inHg = 33.8639 hPa) and check forecast winds against <a href="''' + NWS_CWD_URL + '''">NWS Small Craft Advisory</a> thresholds (20–33 kt by region) before launching.</p></aside>
 
 <section id="pressure-calc" class="fw-box" data-pressure-tool>
 <h2>Interactive barometric pressure converter &amp; NWS wind checker</h2>

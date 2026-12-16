@@ -48,9 +48,15 @@ def asset(root, name):
 def install(pages, root, add, trips, data):
     for tool in ('weather', 'tides'):
         title = tool.title()
+        geo_answer = (
+            '<aside class="geo-answer-box" style="background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem" aria-label="Quick answer"><p style="margin:0;color:#1b2a1f;line-height:1.55"><strong>Quick answer:</strong> Check 7-day hourly wind speed, wind gusts, precipitation, barometric pressure, and sunrise or sunset times before launching on any lake, river, or coast. Forecasts come from <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0) and <a href="https://www.geonames.org/">GeoNames</a>; always verify official NWS marine forecasts and local advisories before heading out.</p></aside>'
+            if tool == 'weather' else
+            f'<aside class="geo-answer-box" style="background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem" aria-label="Quick answer"><p style="margin:0;color:#1b2a1f;line-height:1.55"><strong>Quick answer:</strong> Check predicted high and low tide times and <a href="{_DATUM}">Mean Lower Low Water (MLLW)</a> heights from the nearest <a href="https://tidesandcurrents.noaa.gov/">NOAA CO-OPS</a> station before wading flats or launching boats. Water flows fastest between tides, with larger <a href="{_SPRING}">spring-tide ranges</a> at new and full moons and moderate neap tides seven days later.</p></aside>'
+        )
         body = f'''<section class="wrap conditions-tool" data-conditions-tool="{tool}">
 <span class="eyebrow">CASTWARD / FIELD TOOLS</span><h1>{"Fishing weather forecast" if tool == "weather" else "Tide times for fishing"}</h1>
 <p>{'Seven days of weather. Check the wind, rain and pressure before you choose your day.' if tool == 'weather' else 'Three days of tides. Find a nearby NOAA station or view a modelled sea-level estimate.'}</p>
+{geo_answer}
 <form class="conditions-search" novalidate><label for="place-search">Find by ZIP code, town, or coast</label><div class="conditions-controls"><input id="place-search" name="place" type="search" minlength="2" maxlength="100" placeholder="90210, Key West, Seattle, Homer…" autocomplete="postal-code"><button class="btn" type="submit">Search</button><button class="btn outline" type="button" data-locate>Use my location</button></div></form>
 <div data-place-results aria-label="Place results"></div><div class="conditions-places" data-places></div>
 <div class="conditions-controls"><label for="conditions-units">Units</label><select id="conditions-units"><option value="us">°F / mph / ft</option><option value="metric">°C / km/h / m</option></select><a data-other-tool href="/tools/{'tides' if tool == 'weather' else 'weather'}/">{'Tides' if tool == 'weather' else 'Weather'} ↗</a></div>
@@ -75,7 +81,7 @@ def install(pages, root, add, trips, data):
             st = [[tidy(s['name']) + ', ' + s['state'], '/tides/' + slug(STATES[s['state']]) + '/' + slug(tidy(s['name'])) + '/', s['lat'], s['lon']] for s in json.loads((root/'src/tide-stations.json').read_text())['stations']]
             pages['/tools/tides/']['body'] += '<script type="application/json" data-tool-stations>' + json.dumps(st, separators=(',', ':')).replace('</', '<\\/') + '</script>'
             pages['/tools/tides/']['atlasAssets'] += '<script src="'+asset(root, 'tide-tool-link.js')+'" defer></script>'
-        pages['/tools/'+tool+'/']['modified'] = '2026-12-09'
+        pages['/tools/'+tool+'/']['modified'] = '2026-12-16'
 
     from tide_stations import STATES, slug, tidy
     TIDE_ST = [[tidy(s['name']) + ', ' + s['state'], '/tides/' + slug(STATES[s['state']]) + '/' + slug(tidy(s['name'])) + '/', s['lat'], s['lon']] for s in json.loads((root/'src/tide-stations.json').read_text())['stations']]

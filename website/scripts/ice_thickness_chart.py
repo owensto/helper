@@ -4,7 +4,7 @@ import json
 from html import escape as E
 
 PATH = '/tools/ice-thickness-safety-chart/'
-REVIEWED = '2026-12-09'
+REVIEWED = '2026-12-16'
 
 MN_URL = 'https://www.dnr.state.mn.us/safety/ice/thickness.html'
 MI_URL = 'https://www.michigan.gov/dnr/education/safety-info/ice-safety'
@@ -25,6 +25,8 @@ STYLE = '''<style>
 .fw-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.85rem}
 .fw-svg-wrap{background:#fff;border:1px solid #d7dccb;border-radius:12px;padding:1rem;margin:1rem 0;overflow-x:auto}
 .fw-svg-wrap svg{max-width:100%;height:auto;display:block;margin:0 auto}
+.geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
+.geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
 </style>'''
 
@@ -95,6 +97,7 @@ def install(pages, root, add):
 <p class="tide-lead">Check whether lake ice meets the <a href="''' + MN_URL + '''">Minnesota DNR</a> thickness guidelines, with ice-quality and safety-gear advice from <a href="''' + MI_URL + '''">Michigan DNR</a> and <a href="''' + WI_URL + '''">Wisconsin DNR</a>, before stepping or driving onto frozen water. All base numbers below apply to <strong>new, clear ice only</strong>; double every threshold for white (snow) ice, and remember that no ice is ever 100% safe.</p></div></section>
 <section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Ice safety sections"><a href="#checker">Checker</a> · <a href="#chart">Thickness chart</a> · <a href="#safety-kit">Safety kit</a> · <a href="#how-to-check">How to test ice</a> · <a href="#ice-faq">Questions</a></nav>
+<aside class="geo-answer-box" aria-label="Quick answer"><p><strong>Quick answer:</strong> <a href="''' + MN_URL + '''">Minnesota DNR</a> new, clear-ice guidelines call for at least 4 inches to walk, 5–7 inches for a snowmobile or small ATV, 9–10 inches for a small car, and 13–17 inches for pickup trucks. Double every threshold on white snow ice, avoid slush and moving water, and wear ice picks.</p></aside>
 
 <section id="checker" class="fw-box" data-ice-tool>
 <h2>Interactive ice thickness &amp; white-ice checker</h2>

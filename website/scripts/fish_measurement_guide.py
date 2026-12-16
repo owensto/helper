@@ -4,7 +4,7 @@ import json
 from html import escape as E
 
 PATH = '/tools/how-to-measure-a-fish/'
-REVIEWED = '2026-12-09'
+REVIEWED = '2026-12-16'
 
 FWC_URL = 'https://myfwc.com/fishing/saltwater/recreational/measurement/'
 TPWD_URL = 'https://tpwd.texas.gov/regulations/outdoor-annual/fishing/measurement-tips'
@@ -27,6 +27,8 @@ STYLE = '''<style>
 .fw-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.85rem}
 .fw-svg-wrap{background:#fff;border:1px solid #d7dccb;border-radius:12px;padding:1rem;margin:1rem 0;overflow-x:auto}
 .fw-svg-wrap svg{max-width:100%;height:auto;display:block;margin:0 auto}
+.geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
+.geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
 </style>'''
 
@@ -86,6 +88,7 @@ def install(pages, root, add):
 <p class="tide-lead">Compare official <a href="''' + FWC_URL + '''">Florida FWC</a>, <a href="''' + TPWD_URL + '''">TPWD</a>, and federal <a href="''' + ECFR_URL + '''">50 CFR § 635.2</a> measurement rules (TL, FL, LJFL, CFL), convert inches to centimeters with exact <a href="''' + NIST_URL + '''">NIST</a> factors, and verify minimum or slot limits offline.</p></div></section>
 <section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Fish measurement sections"><a href="#calculator">Length &amp; slot checker</a> · <a href="#methods-table">4 official methods</a> · <a href="#inch-cm">Inches to cm chart</a> · <a href="#how-to-measure">How to measure</a> · <a href="#measure-faq">Questions</a></nav>
+<aside class="geo-answer-box" aria-label="Quick answer"><p><strong>Quick answer:</strong> State and federal agencies enforce four fish measurement methods: Total Length (TL, closed mouth to pinched tail tip), Fork Length (FL, snout to tail fork center), Lower Jaw Fork Length (LJFL, billfish), and Curved Fork Length (CFL, Atlantic tunas) per <a href="''' + FWC_URL + '''">Florida FWC</a>, <a href="''' + TPWD_URL + '''">TPWD</a>, and <a href="''' + ECFR_URL + '''">50 CFR &sect; 635.2</a>; 1 inch equals 2.54 cm.</p></aside>
 
 <section id="calculator" class="fw-box" data-measure-tool>
 <h2>Interactive fish length converter &amp; legal slot checker</h2>

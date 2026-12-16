@@ -4,7 +4,7 @@ import json
 from html import escape as E
 
 PATH = '/tools/fishing-boat-safety-checklist/'
-REVIEWED = '2026-12-10'
+REVIEWED = '2026-12-16'
 
 USCG_GUIDE_PDF = 'https://www.uscgboating.org/assets/1/AssetManager/Boaters-Guide-to-Federal-Requirements-for-Receational-Boats-20231108.pdf'
 USCG_FIRE_FAQ = 'https://uscgboating.org/recreational-boaters/fire-extinguisher-faq.php'
@@ -29,6 +29,8 @@ STYLE = '''<style>
 .bs-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.9rem}
 .bs-svg-wrap{background:#fff;border:1px solid #d7dccb;border-radius:12px;padding:1rem;margin:1rem 0;overflow-x:auto}
 .bs-svg-wrap svg{max-width:100%;height:auto;display:block;margin:0 auto}
+.geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
+.geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.bs-actions{display:none!important}}
 </style>'''
 
@@ -193,6 +195,7 @@ def install(pages, root, add):
         '</div></section>'
 
         '<section class="wrap prose-block" id="checklist">'
+        f'<aside class="geo-answer-box" aria-label="Quick answer"><p><strong>Quick answer:</strong> Under <a href="{USCG_GUIDE_PDF}">U.S. Coast Guard federal rules</a> (33 CFR Part 175, Part 83, and 46 U.S.C. 4312), recreational fishing boats need one wearable <a href="{USCG_PFD_URL}">USCG-approved life jacket</a> per person, a Type IV throwable at 16+ feet, an <a href="{USCG_ECOS_URL}">ECOS link</a> under 26 feet, <a href="{USCG_FIRE_FAQ}">marine fire extinguishers</a> when fuel hazards exist, sound devices, and coastal distress signals.</p></aside>'
         '<h2>Interactive USCG Safety Checklist Builder</h2>'
         '<p>Choose your boat length, water type, fuel setup, and model year to generate your exact federal launch checklist. Checkboxes save automatically in your browser.</p>'
         '<div class="bs-box">'

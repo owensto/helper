@@ -4,7 +4,7 @@ import json
 from html import escape as E
 
 PATH = '/tools/fishing-sinker-weight-chart/'
-REVIEWED = '2026-12-09'
+REVIEWED = '2026-12-16'
 
 NIST_URL = 'https://www.nist.gov/document/2027-hb-44-appendix-c'
 NH_URL = 'https://gc.nh.gov/rsa/html/XVIII/211/211-13-b.htm'
@@ -31,6 +31,8 @@ STYLE = '''<style>
 .fw-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.85rem}
 .fw-svg-wrap{background:#fff;border:1px solid #d7dccb;border-radius:12px;padding:1rem;margin:1rem 0;overflow-x:auto}
 .fw-svg-wrap svg{max-width:100%;height:auto;display:block;margin:0 auto}
+.geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
+.geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
 </style>'''
 
@@ -121,6 +123,7 @@ def install(pages, root, add):
 <p class="tide-lead">Convert fishing sinker and jig weights instantly between fractional ounces, grams, and grains using exact <a href="''' + NIST_URL + '''">NIST mass conversions</a>, match sinker shapes to current and bottom type, and check verified state and National Park non-lead sinker laws.</p></div></section>
 <section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Sinker chart sections"><a href="#converter">Weight converter</a> · <a href="#weight-table">Oz to grams chart</a> · <a href="#shapes">Sinker shapes</a> · <a href="#lead-rules">Lead-free laws</a> · <a href="#how-to-rig">How to rig</a> · <a href="#sinker-faq">Questions</a></nav>
+<aside class="geo-answer-box" aria-label="Quick answer"><p><strong>Quick answer:</strong> Convert fractional fishing sinker ounces to grams using exact <a href="''' + NIST_URL + '''">NIST mass factors</a> (1 oz = 28.35 g; 1/4 oz = 7.09 g; 1/2 oz = 14.17 g; 1 oz = 437.5 grains). Before rigging split shot or jigs, verify non-lead laws in <a href="''' + NH_URL + '''">New Hampshire</a>, <a href="''' + ME_URL + '''">Maine</a>, <a href="''' + VT_URL + '''">Vermont</a>, <a href="''' + NY_URL + '''">New York</a>, and <a href="''' + NPS_URL + '''">Yellowstone National Park</a>.</p></aside>
 
 <section id="converter" class="fw-box" data-sinker-tool>
 <h2>Interactive fishing weight converter &amp; lead-law checker</h2>

@@ -4,7 +4,7 @@ import json
 from html import escape as E
 
 PATH = '/tools/fly-line-weight-chart/'
-REVIEWED = '2026-12-09'
+REVIEWED = '2026-12-16'
 
 PA_FLY = 'https://www.pa.gov/agencies/fishandboat/fishing/basics/fly-fishing'
 TPWD_BOOK = 'https://tpwd.texas.gov/publications/pwdpubs/media/pwd_bk_k0700_0639d.pdf'
@@ -28,6 +28,8 @@ STYLE = '''<style>
 .fw-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.85rem}
 .fw-svg-wrap{background:#fff;border:1px solid #d7dccb;border-radius:12px;padding:1rem;margin:1rem 0;overflow-x:auto}
 .fw-svg-wrap svg{max-width:100%;height:auto;display:block;margin:0 auto}
+.geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
+.geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
 </style>'''
 
@@ -114,6 +116,7 @@ def install(pages, root, add):
 <p class="tide-lead">Match 1-wt through 12-wt fly lines by standardized AFFTA 30-foot grain weight (converted to exact <a href="''' + NIST_URL + '''">NIST grams</a>) and size 0X–8X tippets by standard millimeter diameter. Grounded in fly-fishing basics from <a href="''' + PA_FLY + '''">Pennsylvania Fish &amp; Boat Commission</a>, <a href="''' + TPWD_BOOK + '''">TPWD</a>, <a href="''' + NY_CATSKILLS + '''">NYSDEC</a>, and <a href="''' + FFI_URL + '''">Fly Fishers International</a>.</p></div></section>
 <section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Fly line chart sections"><a href="#matcher">Line &amp; tippet matcher</a> · <a href="#affta-chart">AFFTA grain chart</a> · <a href="#taper-diagram">WF vs DT diagram</a> · <a href="#tippet-chart">Tippet X-size chart</a> · <a href="#how-to-rig">How to rig</a> · <a href="#fly-faq">Questions</a></nav>
+<aside class="geo-answer-box" aria-label="Quick answer"><p><strong>Quick answer:</strong> Standardized AFFTA fly line weights measure the first 30 feet of line in grains—from 1-weight (60 gr / 3.89 g) to 5-weight (140 gr / 9.07 g) for all-around trout and 8-weight (210 gr / 13.61 g) for salmon or flats—paired with 0X–8X tippets scaled to fly size per <a href="''' + NIST_URL + '''">NIST</a>, <a href="''' + NY_CATSKILLS + '''">NYSDEC</a>, and <a href="''' + TPWD_BOOK + '''">TPWD</a> guides.</p></aside>
 
 <section id="matcher" class="fw-box" data-fly-tool>
 <h2>Interactive fly line weight &amp; tippet X-size calculator</h2>
