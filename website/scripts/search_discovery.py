@@ -957,7 +957,13 @@ def feeds(dist, pages, root, origin):
         ('/tools/fishing-hook-size-chart/', 'Fishing Hook Size Chart & Circle Hook Selector: #16–10/0 gap sizing and mandatory ASMFC, Florida FWC, VMRC, and NOAA non-offset circle-hook rules.'),
         ('/tools/fishing-rigs-chart/', 'Fishing Rigs Selector: Compare 8 freshwater and saltwater rigs with hook size, sinker weight, and leader specs.'),
         ('/tools/fishing-line-spool-calculator/', 'Line Spool & Backing Calculator: IGFA/NIST reel capacity and braid-to-mono backing yardage math.'),
+        ('/tools/fishing-line-diameter-chart/', 'Line Diameter & Braid-to-Mono Chart: NIST mm-to-inch converter, braid equivalents (20 lb braid ≈ 6 lb mono), and IGFA 1–60 kg line classes.'),
         ('/tools/fishing-drag-calculator/', 'Reel Drag Calculator: Accurate 20–33% drag tension settings at full and half spool.'),
+        ('/tools/fishing-rod-power-action-chart/', 'Rod Power & Action Chart: Interactive 3D bend simulator and MN DNR/NYSDEC/VA DWR species rod setups.'),
+        ('/tools/fish-fillet-yield-calculator/', 'Fish Fillet Yield Calculator: FAO Paper 309 skinless fillet percentages (29%–57%) and FDA 40°F/145°F safe seafood rules.'),
+        ('/tools/fish-mercury-safe-eating-chart/', 'FDA & EPA Fish Mercury Chart: 62-species Best/Good/Avoid servings calculator (1–4 oz raw by age) and angler-caught 1-serving rule.'),
+        ('/tools/fish-water-temperature-chart/', 'Fish Water Temperature Chart: FWC/MN DNR/MDC/TPWD spawning and feeding triggers plus 70°F coldwater trout alerts.'),
+        ('/tools/fishing-boat-safety-checklist/', 'USCG Fishing Boat Safety Checklist: Federal 33 CFR Part 175/83 & ECOS requirements by boat length (<16 to 65 ft).'),
         ('/fishing-licenses/', 'Official Fishing Licences (191 Jurisdictions): Direct links to official state, provincial, and national licence agencies.'),
         ('/play/', 'Cast & Catch Free Fishing Game & 90s Weekly Derby: 34 real species across 6 waters with shareable derby scorecards.'),
     ]

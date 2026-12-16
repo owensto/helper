@@ -4,7 +4,7 @@ import json
 from html import escape as E
 
 PATH = '/tools/fish-fillet-yield-calculator/'
-REVIEWED = '2026-12-10'
+REVIEWED = '2026-12-15'
 
 FAO_MAIN_URL = 'https://www.fao.org/4/t0219e/T0219E00.htm'
 FAO_P3_URL = 'https://www.fao.org/4/t0219e/T0219E03.htm'
@@ -29,6 +29,8 @@ STYLE = '''<style>
 .fw-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.85rem}
 .fw-svg-wrap{background:#fff;border:1px solid #d7dccb;border-radius:12px;padding:1rem;margin:1rem 0;overflow-x:auto}
 .fw-svg-wrap svg{max-width:100%;height:auto;display:block;margin:0 auto}
+.geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
+.geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
 </style>'''
 
@@ -120,6 +122,7 @@ def install(pages, root, add):
 <p class="tide-lead">Calculate expected skinless fillet weight, total edible flesh, and 4-oz adult raw servings from whole-fish weight using <a href="''' + FAO_MAIN_URL + '''">FAO Fisheries Technical Paper 309</a> recovery benchmarks and <a href="''' + FDA_SEAFOOD_URL + '''">FDA safe seafood storage rules</a>.</p></div></section>
 <section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Fish fillet yield sections"><a href="#yield-calc">Fillet yield calculator</a> · <a href="#yield-chart">FAO species yield table</a> · <a href="#fda-care">FDA cooler &amp; cooking rules</a> · <a href="#how-to-yield">4-step workflow</a> · <a href="#yield-faq">Questions</a></nav>
+<aside class="geo-answer-box" aria-label="Quick answer"><p><strong>Quick answer:</strong> Per <a href="''' + FAO_MAIN_URL + '''">FAO Fisheries Technical Paper 309</a>, skinless fillet yield from whole fish runs about 29%–36% for lean groundfish (cod, haddock, pollock) and 46%–57% for Pacific salmon, skipjack tuna, and mackerel. Follow <a href="''' + FDA_SEAFOOD_URL + '''">FDA rules</a>: chill at or below 40&deg;F within 2 hours (1 hour over 90&deg;F) and cook to 145&deg;F.</p></aside>
 
 <section id="yield-calc" class="fw-box" data-yield-tool>
 <h2>Interactive FAO fish fillet yield calculator</h2>

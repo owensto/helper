@@ -4,7 +4,7 @@ import json
 from html import escape as E
 
 PATH = '/tools/fishing-line-spool-calculator/'
-REVIEWED = '2026-12-09'
+REVIEWED = '2026-12-15'
 
 IGFA_URL = 'https://igfa.org/international-angling-rules/'
 MRRP_URL = 'https://mrrp.myfwc.com/'
@@ -27,6 +27,8 @@ STYLE = '''<style>
 .fw-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.85rem}
 .fw-svg-wrap{background:#fff;border:1px solid #d7dccb;border-radius:12px;padding:1rem;margin:1rem 0;overflow-x:auto}
 .fw-svg-wrap svg{max-width:100%;height:auto;display:block;margin:0 auto}
+.geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
+.geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
 </style>'''
 
@@ -83,6 +85,7 @@ def install(pages, root, add):
 <p class="tide-lead">Convert any reel’s printed monofilament capacity into exact braided, fluorocarbon, or alternate mono yardage—and calculate how many yards of mono backing to wind first so your topshot finishes cleanly 1/8 inch below the spool rim. Uses pure spool-volume math alongside <a href="''' + IGFA_URL + '''">IGFA line rules</a> and <a href="''' + MRRP_URL + '''">Florida FWC line recycling guidance</a>.</p></div></section>
 <section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Line calculator sections"><a href="#calculator">Calculator</a> · <a href="#comparison">Mono vs Braid vs Fluoro</a> · <a href="#igfa">IGFA rules</a> · <a href="#how-to-spool">How to spool</a> · <a href="#line-faq">Questions</a></nav>
+<aside class="geo-answer-box" aria-label="Quick answer"><p><strong>Quick answer:</strong> Estimate reel line capacity for a new diameter using spool-volume math: L<sub>2</sub> = L<sub>1</sub> &times; (d<sub>1</sub> &divide; d<sub>2</sub>)&sup2;. Wind monofilament backing first so slick braid cannot slip on the arbor, join with a Double Uni knot, stop 1/8 inch below the rim, and check <a href="''' + IGFA_URL + '''">IGFA line rules</a> for records.</p></aside>
 
 <section id="calculator" class="fw-box" data-line-tool>
 <h2>Interactive reel line capacity &amp; braid backing calculator</h2>

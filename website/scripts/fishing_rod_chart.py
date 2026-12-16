@@ -4,7 +4,7 @@ import json
 from html import escape as E
 
 PATH = '/tools/fishing-rod-power-action-chart/'
-REVIEWED = '2026-12-09'
+REVIEWED = '2026-12-15'
 
 MN_TROUT = 'https://www.dnr.state.mn.us/gofishing/how-catch-trout.html'
 MN_WALLEYE = 'https://www.dnr.state.mn.us/gofishing/how-catch-walleye.html'
@@ -43,6 +43,8 @@ STYLE = '''<style>
 .rod-3d-stage{position:relative;width:100%;height:260px;touch-action:none;cursor:grab}
 .rod-3d-stage:active{cursor:grabbing}
 .rod-3d-stage canvas{display:block;width:100%;height:100%}
+.geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
+.geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions,.rod-3d-card{display:none!important}}
 </style>'''
 
@@ -94,6 +96,7 @@ def install(pages, root, add):
 <p class="tide-lead">Match rod power (Ultralight through Extra-Heavy) and rod action (Slow through Extra-Fast) to your target species, line weight, and lure size. Grounded in species tackle guides from <a href="''' + MN_WALLEYE + '''">Minnesota DNR</a>, <a href="''' + NY_BASICS + '''">NYSDEC</a>, and <a href="''' + VA_REGS + '''">Virginia DWR</a>.</p></div></section>
 <section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Rod chart sections"><a href="#matcher">Rod matcher</a> · <a href="#power-chart">Power chart</a> · <a href="#action-chart">Action bend guide</a> · <a href="#agency-setups">Agency setups</a> · <a href="#how-to-pick">How to choose</a> · <a href="#rod-faq">Questions</a></nav>
+<aside class="geo-answer-box" aria-label="Quick answer"><p><strong>Quick answer:</strong> Rod power (Ultralight to Extra-Heavy) measures how much force bends the blank; rod action (Slow to Extra-Fast) shows where it flexes. For all-around freshwater fishing, pair a 6 ft 6 in to 7 ft Medium-power, Fast-action spinning rod with 6–10 lb line per <a href="''' + MN_WALLEYE + '''">Minnesota DNR</a> and <a href="''' + NY_BASICS + '''">NYSDEC</a> guides.</p></aside>
 
 <section id="matcher" class="fw-box" data-rod-tool>
 <h2>Interactive fishing rod power &amp; action matcher</h2>

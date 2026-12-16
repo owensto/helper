@@ -4,7 +4,7 @@ import json
 from html import escape as E
 
 PATH = '/tools/fish-water-temperature-chart/'
-REVIEWED = '2026-12-09'
+REVIEWED = '2026-12-15'
 
 FWC_TEMP = 'https://myfwc.com/fishing/freshwater/fishing-tips/temperatures/'
 MT_HOOT = 'https://fwp.mt.gov/news/current-closures-restrictions/waterbody-closures'
@@ -41,6 +41,8 @@ STYLE = '''<style>
 .fw-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.85rem}
 .fw-svg-wrap{background:#fff;border:1px solid #d7dccb;border-radius:12px;padding:1rem;margin:1rem 0;overflow-x:auto}
 .fw-svg-wrap svg{max-width:100%;height:auto;display:block;margin:0 auto}
+.geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
+.geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
 </style>'''
 
@@ -236,6 +238,7 @@ def install(pages, root, add):
 <p class="tide-lead">Check which freshwater game fish are spawning, actively feeding, or entering heat stress at your current water temperature. Each range marked with an agency name comes from <a href="''' + FWC_TEMP + '''">Florida FWC</a>, <a href="''' + MN_PIKE + '''">Minnesota DNR</a>, <a href="''' + MDC_WALLEYE + '''">Missouri Department of Conservation</a>, <a href="''' + TPWD_WALLEYE + '''">Texas Parks &amp; Wildlife</a>, and <a href="''' + MT_HOOT + '''">Montana FWP</a>.</p></div></section>
 <section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Water temperature sections"><a href="#temp-finder">Temp finder</a> · <a href="#spectrum">Visual chart</a> · <a href="#species-table">Species table</a> · <a href="#coldwater-rules">Trout &amp; Hoot Owl</a> · <a href="#how-to-use">How to use</a> · <a href="#temp-faq">Questions</a></nav>
+<aside class="geo-answer-box" aria-label="Quick answer"><p><strong>Quick answer:</strong> Freshwater spawning triggers climb with spring warming: walleye and perch at 45–52&deg;F, crappie at 56–65&deg;F, bass at 60–75&deg;F, and bluegill/channel catfish above 70&deg;F per <a href="''' + FWC_TEMP + '''">Florida FWC</a>, <a href="''' + MN_PIKE + '''">MN DNR</a>, <a href="''' + MDC_WALLEYE + '''">MDC</a>, and <a href="''' + TPWD_WALLEYE + '''">TPWD</a>. Coldwater trout face stress near 70&deg;F; check <a href="''' + MT_HOOT + '''">state Hoot Owl closures</a>.</p></aside>
 
 <section id="temp-finder" class="fw-box" data-wt-tool>
 <h2>Interactive water temperature &amp; species finder</h2>

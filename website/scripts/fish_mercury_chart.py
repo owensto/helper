@@ -4,7 +4,7 @@ import json
 from html import escape as E
 
 PATH = '/tools/fish-mercury-safe-eating-chart/'
-REVIEWED = '2026-12-09'
+REVIEWED = '2026-12-15'
 
 FDA_URL = 'https://www.fda.gov/food/consumers/advice-about-eating-fish'
 EPA_URL = 'https://www.epa.gov/choose-fish-and-shellfish-wisely/epa-fda-advice-about-eating-fish-and-shellfish'
@@ -29,6 +29,8 @@ STYLE = '''<style>
 .tier-best{color:#1b4d3e;font-weight:700}
 .tier-good{color:#8a5300;font-weight:700}
 .tier-avoid{color:#8b1e1e;font-weight:700}
+.geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
+.geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
 </style>'''
 
@@ -168,6 +170,7 @@ def install(pages, root, add):
 <p class="tide-lead">Check the official <a href="''' + FDA_URL + '''">FDA</a> and <a href="''' + EPA_URL + '''">EPA</a> mercury category for 62 store-bought and sport-caught fish, calculate exact raw serving weights by age (1 oz to 4 oz), and check the angler-caught fish rule before cooking your catch.</p></div></section>
 <section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Fish mercury chart sections"><a href="#calculator">Servings calculator</a> · <a href="#age-table">Serving sizes by age</a> · <a href="#fda-chart">Complete 62-fish FDA chart</a> · <a href="#how-to-use">How to plan servings</a> · <a href="#mercury-faq">Questions</a></nav>
+<aside class="geo-answer-box" aria-label="Quick answer"><p><strong>Quick answer:</strong> Under <a href="''' + FDA_URL + '''">FDA</a> and <a href="''' + EPA_URL + '''">EPA</a> guidance, adults can eat 2–3 raw 4-oz servings/week from Best Choices (salmon, trout, catfish, cod, perch) or 1 serving/week from Good Choices, while avoiding 7 high-mercury species (shark, swordfish, king mackerel, marlin, bigeye tuna, Gulf tilefish, orange roughy). For angler-caught fish without a local advisory, limit to 1 serving/week.</p></aside>
 
 <section id="calculator" class="fw-box" data-mercury-tool>
 <h2>Interactive FDA/EPA safe fish servings calculator</h2>

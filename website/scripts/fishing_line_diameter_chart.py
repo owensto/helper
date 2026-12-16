@@ -4,7 +4,7 @@ import json
 from html import escape as E
 
 PATH = '/tools/fishing-line-diameter-chart/'
-REVIEWED = '2026-12-09'
+REVIEWED = '2026-12-15'
 
 IGFA_URL = 'https://igfa.org/international-angling-rules/'
 NIST_URL = 'https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9'
@@ -28,6 +28,8 @@ STYLE = '''<style>
 .fw-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.85rem}
 .fw-svg-wrap{background:#fff;border:1px solid #d7dccb;border-radius:12px;padding:1rem;margin:1rem 0;overflow-x:auto}
 .fw-svg-wrap svg{max-width:100%;height:auto;display:block;margin:0 auto}
+.geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
+.geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
 </style>'''
 
@@ -125,6 +127,7 @@ def install(pages, root, add):
 <p class="tide-lead">Compare typical monofilament, fluorocarbon, and braided fishing line diameters, convert millimeters to inches using exact <a href="''' + NIST_URL + '''">NIST SP 811</a> math (1 in = 25.4 mm), and check official <a href="''' + IGFA_URL + '''">IGFA metric line classes</a> (1 kg / 2 lb through 60 kg / 130 lb).</p></div></section>
 <section class="wrap cal-page">
 <nav class="field-local-nav" aria-label="Line diameter sections"><a href="#converter">Diameter converter</a> · <a href="#diameter-chart">Braid-to-mono chart</a> · <a href="#igfa-classes">IGFA classes</a> · <a href="#materials">Line comparison</a> · <a href="#how-to-match">How to match</a> · <a href="#diam-faq">Questions</a></nav>
+<aside class="geo-answer-box" aria-label="Quick answer"><p><strong>Quick answer:</strong> Typical 20 lb braided line measures about 0.23 mm (0.0091 in)—matching 6 lb monofilament diameter—while 30 lb braid (~0.28 mm) matches 8 lb mono. Convert exact spool millimeters to inches by dividing by 25.4 per <a href="''' + NIST_URL + '''">NIST SP 811</a>, and verify metric <a href="''' + IGFA_URL + '''">IGFA line classes</a> (1–60 kg).</p></aside>
 
 <section id="converter" class="fw-box" data-diam-tool>
 <h2>Interactive fishing line diameter &amp; braid-to-mono converter</h2>
