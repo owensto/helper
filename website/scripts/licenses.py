@@ -434,21 +434,38 @@ def compare_rows(recs):
 
 
 def compare_page(recs):
+    import non_resident_finder as nrf
     rows = compare_rows(recs)
     d3 = sorted((x['d3'][0], x['r']['name']) for x in rows if x['d3'])
     d7 = sorted((x['d7'][0], x['r']['name']) for x in rows if x['d7'])
     yr = sorted((x['year'][0], x['r']['name']) for x in rows if x['year'])
     med = lambda v: v[len(v) // 2][0]
     newest = max(x['r']['checked'] for x in rows)
-    answer = (f'For a fishing trip to another state, the licence costs from {usd(d3[0][0])} ({d3[0][1]}) to {usd(d3[-1][0])} ({d3[-1][1]}) for a 3-day weekend, '
-              f'and from {usd(d7[0][0])} ({d7[0][1]}) to {usd(d7[-1][0])} ({d7[-1][1]}) for a week. The median price is {usd(med(d3))} for 3 days and {usd(med(d7))} for 7 days. '
-              f'Each price is from the state agency.')
+    answer = (f'Out-of-state US fishing licenses cost {usd(d3[0][0])} ({d3[0][1]}) to {usd(d3[-1][0])} ({d3[-1][1]}) for a 3-day weekend, '
+              f'{usd(d7[0][0])} ({d7[0][1]}) to {usd(d7[-1][0])} ({d7[-1][1]}) for a 7-day week, and {usd(yr[0][0])} to {usd(yr[-1][0])} '
+              f'annually across {len(yr)} listed states. Median prices are {usd(med(d3))} (3-day), {usd(med(d7))} (7-day), and {usd(med(yr))} (year).')
     body = STYLE + COMPARE_STYLE + (f'<div class="wrap lic-page lic2 lic-cmp"><nav class="breadcrumbs"><a href="/">Home</a> / <a href="{HUB}">Fishing licenses</a> / Non-resident prices</nav>'
-            f'<header><span class="eyebrow">FISHING TRIPS · UNITED STATES</span><h1>Non-resident fishing license cost by state</h1><p class="lic-answer">{E(answer)}</p></header>')
+            f'<header><span class="eyebrow">FISHING TRIPS · UNITED STATES</span><h1>Non-resident fishing license cost by state</h1>'
+            f'<div class="geo-answer-box" style="margin:12px 0 0;padding:14px 16px;background:#f7f4ec;border-left:4px solid #173a2f;border-radius:8px;max-width:68ch">'
+            f'<p class="lic-answer" style="margin:0">{E(answer)}</p></div></header>')
+    pic = LICENSE_IMAGES.get('non-resident-prices')
+    if pic:
+        srcset = ', '.join(f'{url} {w}w' for url, w in pic['srcset'])
+        body += (
+            '<style>.lic-hero{margin:0 0 24px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--white)}'
+            '.lic-hero img{display:block;width:100%;height:auto;max-height:340px;object-fit:cover}'
+            '@media(max-width:820px){.lic-hero img{max-height:210px}}</style>'
+            f'<figure class="lic-hero"><img src="{E(pic["src"], quote=True)}" '
+            f'srcset="{E(srcset, quote=True)}" sizes="(max-width:820px) calc(100vw - 32px), 960px" '
+            f'width="{pic["width"]}" height="{pic["height"]}" alt="{E(pic["alt"], quote=True)}" '
+            f'fetchpriority="high" decoding="async"></figure>'
+        )
     body += ('<ul class="lic-facts">'
              f'<li><span>Weekend trip, 3 days</span><b>{usd(d3[0][0])} to {usd(d3[-1][0])}</b><span>Median {usd(med(d3))}</span></li>'
              f'<li><span>Week trip, 7 days</span><b>{usd(d7[0][0])} to {usd(d7[-1][0])}</b><span>Median {usd(med(d7))}</span></li>'
              f'<li><span>Full year</span><b>{usd(yr[0][0])} to {usd(yr[-1][0])}</b><span>Median {usd(med(yr))}, {len(yr)} states with a listed price</span></li></ul>')
+    calc_widget, empty_state, calc_footer = nrf.render_calculator(rows, page_path, usd)
+    body += calc_widget
     has_free = any(x['r'].get('freeDays') for x in rows)
     body += ('<div class="lic-scroll"><table data-lic-sort><thead><tr><th aria-sort="ascending">State</th><th aria-sort="none">Weekend, 3 days</th>'
              '<th aria-sort="none">Week, 7 days</th><th aria-sort="none">Full year</th>' + ('<th>Free fishing days</th>' if has_free else '') + '</tr></thead><tbody>')
@@ -481,9 +498,15 @@ def compare_page(recs):
                 if 'residents only' in f.get('notes', '').lower():
                     who = ''
                 fd = f'<td>{E(when)}<span>{E(" ".join(i for i in (who, f.get("notes", "")) if i))} {link(f["source"], "Source")}</span></td>'
-        body += (f'<tr><td data-v="{E(r["name"], quote=True)}"><a class="link" href="{page_path(r)}">{E(r["name"])}</a><span>Checked {nice_date(r["checked"])}</span></td>'
+        exp_type = nrf.classify_expiry(x['ann'])
+        d3_v = x['d3'][0] if x['d3'] else 99999
+        d7_v = x['d7'][0] if x['d7'] else 99999
+        yr_v = x['year'][0] if x['year'] else 99999
+        body += (f'<tr data-id="{E(r["id"], quote=True)}" data-n="{E(r["name"], quote=True)}" '
+                 f'data-exp="{exp_type}" data-d3="{d3_v}" data-d7="{d7_v}" data-yr="{yr_v}">'
+                 f'<td data-v="{E(r["name"], quote=True)}"><a class="link" href="{page_path(r)}">{E(r["name"])}</a><span>Checked {nice_date(r["checked"])}</span></td>'
                  f'{trip_cell(x["d3"])}{trip_cell(x["d7"])}{year}{fd}</tr>')
-    body += '</tbody></table></div>'
+    body += '</tbody></table></div>' + empty_state
     body += ('<section class="lic-step"><h2>How to read the table</h2><div class="lic-box lic-yes"><ul>'
              '<li>Each price is for an adult who does not live in the state.</li>'
              '<li>The trip price is the lowest-priced licence that covers all days of the trip. The name of that licence is below the price.</li>'
@@ -526,6 +549,8 @@ def compare_page(recs):
          f'{low3["r"]["name"]} has the lowest price in this table: {usd(low3["d3"][0])} for the {low3["d3"][1]} licence, which is the lowest-priced licence there that covers 3 days. {high3["r"]["name"]} has the highest: {usd(high3["d3"][0])} for the {high3["d3"][1]} licence. Trout, salmon and saltwater stamps are not in these prices.'),
         ('Do I need a licence for each state I fish in?',
          'Yes. Each state sells its own licence. A licence from one state is not valid in another state, except on some shared border waters. The state page shows the rule for each place.'),
+        ('How can I compare out-of-state fishing license costs for two states?',
+         'Use the calculator at the top of this page to select your destination state, trip length (3-day weekend, 7-day week, or full year), and an optional second state. It pulls base adult non-resident fees directly from state agency schedules and shows the exact dollar difference before species stamps.'),
     ]
     body += '<section class="lic-step lic-more"><h2>Questions</h2>' + ''.join(
         '<details><summary>' + E(q) + '</summary><p>' + E(a) + '</p></details>' for q, a in faq)
@@ -538,6 +563,7 @@ def compare_page(recs):
              'h.addEventListener("click",()=>{const up=h.getAttribute("aria-sort")!=="ascending";hs.forEach(x=>x.hasAttribute("aria-sort")&&x.setAttribute("aria-sort","none"));'
              'h.setAttribute("aria-sort",up?"ascending":"descending");const rs=[...t.tBodies[0].rows];rs.sort((a,b)=>{const x=a.cells[i].dataset.v,y=b.cells[i].dataset.v;'
              'const n=isNaN(x)||isNaN(y)?x.localeCompare(y):x-y;return up?n:-n});rs.forEach(r=>t.tBodies[0].append(r));});});})();</script>')
+    body += calc_footer
     schema = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
         {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}
     body += '<script type="application/ld+json">' + json.dumps(schema, ensure_ascii=False).replace('</', '<\\/') + '</script>'
