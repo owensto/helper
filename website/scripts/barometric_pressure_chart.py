@@ -2,6 +2,7 @@
 import hashlib
 import json
 from html import escape as E
+from tool_images import TOOL_HERO_CSS, tool_hero_figure
 
 PATH = '/tools/barometric-pressure-fishing-chart/'
 REVIEWED = '2026-12-16'
@@ -30,6 +31,7 @@ STYLE = '''<style>
 .geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
 .geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
+''' + TOOL_HERO_CSS + '''
 </style>'''
 
 
@@ -122,6 +124,7 @@ def install(pages, root, add):
 <div class="fw-actions"><button type="button" class="btn btn-ghost" data-bp-print>Print barometric pressure chart</button></div>
 <noscript><p class="small">Enable JavaScript for instant conversion, or read the inHg-to-hPa and NWS marine warning tables below.</p></noscript>
 </section>
+''' + tool_hero_figure('barometric-pressure-fishing-chart') + '''
 
 <section id="pressure-table"><h2>Barometric pressure conversion chart (inHg, hPa / mb &amp; mmHg)</h2>
 <p>NOAA JetStream defines standard sea-level pressure as <strong>29.92 inHg</strong> or <strong>1013.25 hPa / mb</strong>. Castward does not assign unverified "good" or "bad" fishing day scores to pressure numbers; instead, track pressure trends alongside cloud cover, wind speed, water temperature, and official marine forecasts.</p>

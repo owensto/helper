@@ -2,6 +2,7 @@
 import hashlib
 import json
 from html import escape as E
+from tool_images import TOOL_HERO_CSS, tool_hero_figure
 
 PATH = '/tools/fish-fillet-yield-calculator/'
 REVIEWED = '2026-12-15'
@@ -32,6 +33,7 @@ STYLE = '''<style>
 .geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
 .geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
+''' + TOOL_HERO_CSS + '''
 </style>'''
 
 
@@ -141,6 +143,7 @@ def install(pages, root, add):
 <div class="fw-actions"><button type="button" class="btn btn-ghost" data-fy-print>Print fillet yield chart</button></div>
 <noscript><p class="small">Enable JavaScript for live calculations, or multiply whole weight by the FAO percentage in the table below.</p></noscript>
 </section>
+''' + tool_hero_figure('fish-fillet-yield-calculator') + '''
 
 <section id="yield-chart"><h2>FAO Fisheries Technical Paper 309 fillet &amp; edible yield table</h2>
 <p>Every percentage below is taken from the selected-value monographs in <a href="''' + FAO_MAIN_URL + '''">FAO Fisheries Technical Paper 309</a> (Torry Research Station). FAO marks six of these values as tentative (printed in square brackets in the paper): the skinless fillet values for Pacific salmon, skipjack tuna, tunas and Pacific herring, and the edible flesh values for common carp and whiting. The tuna fillet value comes from one albacore figure. Actual angler recovery varies with fish spawning condition, trim style (skin-on vs skinless, pin-bones removed), and knife technique.</p>

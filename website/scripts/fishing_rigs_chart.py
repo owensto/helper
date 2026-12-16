@@ -2,6 +2,7 @@
 import hashlib
 import json
 from html import escape as E
+from tool_images import TOOL_HERO_CSS, tool_hero_figure
 
 PATH = '/tools/fishing-rigs-chart/'
 REVIEWED = '2026-12-15'
@@ -31,6 +32,7 @@ STYLE = '''<style>
 .geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
 .geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
+''' + TOOL_HERO_CSS + '''
 </style>'''
 
 
@@ -230,6 +232,7 @@ def install(pages, root, add):
 <div class="fw-actions"><button type="button" class="btn btn-ghost" data-rig-print>Print fishing rigs chart</button></div>
 <noscript><p class="small">Enable JavaScript for instant filtering, or read the full 8-rig comparison table below.</p></noscript>
 </section>
+''' + tool_hero_figure('fishing-rigs-chart') + '''
 
 <section id="rig-diagrams"><h2>How the 4 core fishing rigs are ordered on your line</h2>
 <p>Every rig changes where the weight sits relative to the hook—directly above (Texas), separated by a swivel and leader (Carolina / Fish Finder), below the hook (Drop Shot / Hi-Lo), or suspended under a float (Slip Bobber / Popping Cork). Use lead-free sinkers where possible, as advised by the <a href="''' + TPWD_GUIDE_PDF + '''">TPWD Basic Fishing Guide</a>.</p>

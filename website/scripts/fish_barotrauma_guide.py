@@ -2,6 +2,7 @@
 import hashlib
 import json
 from html import escape as E
+from tool_images import TOOL_HERO_CSS, tool_hero_figure
 
 PATH = '/tools/fish-barotrauma-descending-guide/'
 REVIEWED = '2026-12-16'
@@ -33,6 +34,7 @@ STYLE = '''<style>
 .geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
 .geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
+''' + TOOL_HERO_CSS + '''
 </style>'''
 
 
@@ -125,6 +127,7 @@ def install(pages, root, add):
 <div class="fw-actions"><button type="button" class="btn btn-ghost" data-baro-print>Print barotrauma &amp; descending guide</button></div>
 <noscript><p class="small">Enable JavaScript for custom depth calculations, or check the static depth-pressure and US agency rules tables below.</p></noscript>
 </section>
+''' + tool_hero_figure('fish-barotrauma-descending-guide') + '''
 
 <section id="pressure-chart"><h2>Depth, hydrostatic pressure &amp; swim-bladder expansion chart</h2>
 <p>Conversions use exact <a href="''' + NIST_URL + '''">NIST SP 811</a> units (1 fathom = 6 ft; 1 ft = 0.3048 m). Seawater pressure increases by roughly 1 atmosphere (atm) every 33 feet (~10 meters).</p>

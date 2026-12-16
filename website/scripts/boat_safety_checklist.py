@@ -2,6 +2,7 @@
 import hashlib
 import json
 from html import escape as E
+from tool_images import TOOL_HERO_CSS, tool_hero_figure
 
 PATH = '/tools/fishing-boat-safety-checklist/'
 REVIEWED = '2026-12-16'
@@ -32,6 +33,7 @@ STYLE = '''<style>
 .geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
 .geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.bs-actions{display:none!important}}
+''' + TOOL_HERO_CSS + '''
 </style>'''
 
 
@@ -235,6 +237,7 @@ def install(pages, root, add):
         '</div>'
         + BOAT_SVG +
         '</section>'
+        + '<div class="wrap">' + tool_hero_figure('fishing-boat-safety-checklist') + '</div>' +
 
         '<section class="wrap prose-block" id="length-table">'
         '<h2>USCG Federal Minimum Equipment Table by Boat Length</h2>'

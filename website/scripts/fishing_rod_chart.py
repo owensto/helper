@@ -2,6 +2,7 @@
 import hashlib
 import json
 from html import escape as E
+from tool_images import TOOL_HERO_CSS, tool_hero_figure
 
 PATH = '/tools/fishing-rod-power-action-chart/'
 REVIEWED = '2026-12-15'
@@ -46,6 +47,7 @@ STYLE = '''<style>
 .geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
 .geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions,.rod-3d-card{display:none!important}}
+''' + TOOL_HERO_CSS + '''
 </style>'''
 
 
@@ -127,6 +129,7 @@ def install(pages, root, add):
 <div class="fw-actions"><button type="button" class="btn btn-ghost" data-rod-print>Print rod power &amp; action chart</button></div>
 <noscript><p class="small">Enable JavaScript to use the interactive selector, or read the complete power and action tables below.</p></noscript>
 </section>
+''' + tool_hero_figure('fishing-rod-power-action-chart') + '''
 
 <section id="power-chart"><h2>Fishing rod power chart (Ultralight to Extra-Heavy)</h2>
 <p>Power is not standardized across every rod brand, so always confirm the exact line-test and lure-weight range printed above your rod’s handle. The chart below shows typical ranges used across freshwater and inshore rods.</p>

@@ -2,6 +2,7 @@
 import hashlib
 import json
 from html import escape as E
+from tool_images import TOOL_HERO_CSS, tool_hero_figure
 
 PATH = '/tools/fishing-sinker-weight-chart/'
 REVIEWED = '2026-12-16'
@@ -34,6 +35,7 @@ STYLE = '''<style>
 .geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
 .geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
+''' + TOOL_HERO_CSS + '''
 </style>'''
 
 
@@ -161,6 +163,7 @@ def install(pages, root, add):
 <div class="fw-actions"><button type="button" class="btn btn-ghost" data-sk-print>Print sinker weight chart</button></div>
 <noscript><p class="small">Enable JavaScript to use the live converter, or use the exact NIST conversion table below (1 oz = 28.3495 g = 437.5 grains).</p></noscript>
 </section>
+''' + tool_hero_figure('fishing-sinker-weight-chart') + '''
 
 <section id="weight-table"><h2>Fishing sinker &amp; jig weight chart (ounces, grams &amp; grains)</h2>
 <p>Exact NIST conversion: <code>1 oz = 28.349523125 g = 437.5 grains</code>. Note that numbered split-shot sizes (such as BB, #7, or #4) vary slightly by manufacturer and non-lead alloy, so match rigs by actual ounce or gram mass.</p>

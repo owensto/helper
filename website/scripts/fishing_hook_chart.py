@@ -2,6 +2,7 @@
 import hashlib
 import json
 from html import escape as E
+from tool_images import TOOL_HERO_CSS, tool_hero_figure
 
 PATH = '/tools/fishing-hook-size-chart/'
 REVIEWED = '2026-12-15'
@@ -31,6 +32,7 @@ STYLE = '''<style>
 .geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
 .geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
+''' + TOOL_HERO_CSS + '''
 </style>'''
 
 
@@ -111,6 +113,7 @@ def install(pages, root, add):
 <div class="fw-actions"><button type="button" class="btn btn-ghost" data-hook-print>Print pocket hook size chart</button></div>
 <noscript><p class="small">Enable JavaScript for the interactive selector, or use the complete #16–10/0 chart below.</p></noscript>
 </section>
+''' + tool_hero_figure('fishing-hook-size-chart') + '''
 
 <section id="size-chart"><h2>Fishing hook size chart (#16 to 10/0)</h2>
 <p>Hook numbers get <strong>larger as the number drops from #16 down to #1</strong>, then continue getting <strong>larger as the aught number rises from 1/0 to 10/0</strong>. Exact millimeter dimensions vary slightly by manufacturer and pattern (Aberdeen, Octopus, Circle, or EWG), so use the gap ranges below as practical tackle-box references.</p>

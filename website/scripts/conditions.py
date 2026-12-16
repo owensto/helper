@@ -4,6 +4,7 @@ import json
 import math
 from html import escape as E
 from urllib.parse import urlencode
+from tool_images import TOOL_HERO_CSS, tool_hero_figure
 
 SAFETY = 'Tide and weather data are forecasts. Check official marine forecasts before you go.'
 
@@ -62,7 +63,7 @@ def install(pages, root, add, trips, data):
 <div class="conditions-controls"><label for="conditions-units">Units</label><select id="conditions-units"><option value="us">°F / mph / ft</option><option value="metric">°C / km/h / m</option></select><a data-other-tool href="/tools/{'tides' if tool == 'weather' else 'weather'}/">{'Tides' if tool == 'weather' else 'Weather'} ↗</a></div>
 <p data-conditions-status role="status">Enter your destination to see its forecast.</p><div data-conditions-output><div class="forecast-welcome"><span class="eyebrow">CHECK BEFORE YOU GO</span><h2>Check the forecast<br>for your water.</h2><p>Search for your destination, or try one of the places below.</p><div class="conditions-controls"><button type="button" data-example="keys">Key West ↗</button><button type="button" data-example="bozeman">Bozeman ↗</button></div></div></div>
 <p class="conditions-safety">{SAFETY}</p><p class="conditions-source">Data: <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0), <a href="https://www.geonames.org/">GeoNames</a> and <a href="https://tidesandcurrents.noaa.gov/">NOAA CO-OPS</a>.</p>
-<noscript><p>These tools need JavaScript to fetch current forecasts.</p></noscript>{EXTRA[tool]}</section>'''
+<noscript><p>These tools need JavaScript to fetch current forecasts.</p></noscript><style>{TOOL_HERO_CSS}</style>{tool_hero_figure(tool)}{EXTRA[tool]}</section>'''
         webapp_ld = {
             '@context': 'https://schema.org',
             '@type': 'WebApplication',

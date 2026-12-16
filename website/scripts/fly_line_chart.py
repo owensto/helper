@@ -2,6 +2,7 @@
 import hashlib
 import json
 from html import escape as E
+from tool_images import TOOL_HERO_CSS, tool_hero_figure
 
 PATH = '/tools/fly-line-weight-chart/'
 REVIEWED = '2026-12-16'
@@ -31,6 +32,7 @@ STYLE = '''<style>
 .geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
 .geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
+''' + TOOL_HERO_CSS + '''
 </style>'''
 
 
@@ -152,6 +154,7 @@ def install(pages, root, add):
 <div class="fw-actions"><button type="button" class="btn btn-ghost" data-fl-print>Print fly line &amp; tippet chart</button></div>
 <noscript><p class="small">Enable JavaScript to use the interactive matcher, or read the complete AFFTA grain weight and tippet X-size tables below.</p></noscript>
 </section>
+''' + tool_hero_figure('fly-line-weight-chart') + '''
 
 <section id="affta-chart"><h2>AFFTA / AFTMA fly line weight chart (first 30 feet)</h2>
 <p>Every standard single-hand fly line is weighed across its first 30 feet (excluding any short level front tip). Grams are calculated with the exact NIST factor <code>1 grain = 0.06479891 g</code>.</p>

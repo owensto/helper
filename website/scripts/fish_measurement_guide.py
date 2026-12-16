@@ -2,6 +2,7 @@
 import hashlib
 import json
 from html import escape as E
+from tool_images import TOOL_HERO_CSS, tool_hero_figure
 
 PATH = '/tools/how-to-measure-a-fish/'
 REVIEWED = '2026-12-16'
@@ -30,6 +31,7 @@ STYLE = '''<style>
 .geo-answer-box{background:#eef3e7;border-left:4px solid #173a2f;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
 .geo-answer-box p{margin:0;color:#1b2a1f;line-height:1.55}
 @media print{.site-header,.site-footer,.field-local-nav,.fw-actions{display:none!important}}
+''' + TOOL_HERO_CSS + '''
 </style>'''
 
 
@@ -118,6 +120,7 @@ def install(pages, root, add):
 <div class="fw-actions"><button type="button" class="btn btn-ghost" data-meas-print>Print fish measurement guide</button></div>
 <noscript><p class="small">Enable JavaScript for instant unit conversion and slot checks, or use the official rules and inch-to-centimeter tables below.</p></noscript>
 </section>
+''' + tool_hero_figure('how-to-measure-a-fish') + '''
 
 <section id="methods-table"><h2>The 4 official fish length standards</h2>
 ''' + MEASURE_SVG + '''
