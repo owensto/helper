@@ -3,13 +3,23 @@ import json
 from html import escape as E
 from urllib.parse import urlencode
 
+import re
+
 TAG = 'mediaatlas08-20'
 
 
-def _buy(item, cls='btn', label='Shop on Amazon ↗'):
-    href = 'https://www.amazon.com/s?' + urlencode({'k': item['search_query'], 'tag': TAG})
+def _slug(text, limit=32):
+    return re.sub(r'[^a-z0-9]+', '-', str(text or '').lower()).strip('-')[:limit] or 'tackle'
+
+
+def _buy(item, cls='btn', label='Shop on Amazon ↗', page_slug='gear'):
+    prod_slug = _slug(item.get('slug') or item.get('name'), 32)
+    ascsubtag = f'castward_{_slug(page_slug, 28)}_{prod_slug}'[:96]
+    href = 'https://www.amazon.com/s?' + urlencode({'k': item['search_query'], 'tag': TAG, 'ascsubtag': ascsubtag})
     return ('<a class="' + cls + '" href="' + E(href, quote=True) + '" target="_blank" '
             'rel="sponsored nofollow noopener noreferrer" data-outbound="shopping" '
+            'data-amz-product="' + E(prod_slug, quote=True) + '" '
+            'data-track-src="amz:' + E(prod_slug, quote=True) + '" '
             'aria-label="Shop on Amazon: ' + E(item['name'], quote=True) + '">' + label + '</a>')
 
 

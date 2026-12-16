@@ -187,6 +187,7 @@ def doc(path,p,preview=False):
     boot_scripts = f'<script src="/assets/{datafile}" defer></script><script src="/assets/engine.js" defer></script>' if needs_boot else ''
     preview_assets = (f'<link rel="stylesheet" href="/assets/preview-cards.css?v={ASSET_VERSIONS["preview-cards.css"]}"><script src="/assets/preview-cards.js?v={ASSET_VERSIONS["preview-cards.js"]}" defer></script>' if 'data-preview-media' in body_html else '')
     font_preloads = '' if 'fraunces-latin.woff2' in p.get('photoPreload', '') else '<link rel="preload" as="font" href="/assets/fonts/fraunces-latin.woff2" type="font/woff2" crossorigin><link rel="preload" as="font" href="/assets/fonts/source-sans-3-latin.woff2" type="font/woff2" crossorigin>'
+    font_preloads += '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&display=swap">'
     guide_css = '<link rel="stylesheet" href="/assets/guides.css"><script src="/assets/guide-references.js" defer></script>' if p.get('guideStyle') else ''
     if p.get('richGuide') or 'class="ice-packing"' in body_html:
         guide_css += '<link rel="stylesheet" href="/assets/guide-rich.css?v='+ASSET_VERSIONS['guide-rich.css']+'">'
@@ -352,6 +353,71 @@ from crawl_paths import install as install_crawl_paths
 print('crawl paths', install_crawl_paths(pages, ROOT, TRIPS, _holds, CONFIG['siteUrl']))
 from crawl_hygiene import install as install_crawl_hygiene, planner_controls
 print('crawl hygiene', install_crawl_hygiene(pages))
+
+def _build_full_directory_page(pages_map):
+    buckets = [
+        ('Interactive Fishing Tools & Calculators', lambda p: p.startswith('/tools/') and p != '/tools/'),
+        ('Field & Packing Guides', lambda p: p.startswith('/guides/') and p != '/guides/'),
+        ('Fish Species Profiles & ID Keys', lambda p: p.startswith('/species/') and p != '/species/'),
+        ('Fishing Licences & Regulations', lambda p: p.startswith('/fishing-licenses/') and p != '/fishing-licenses/'),
+        ('North America Waters & Trip Guides', lambda p: p.startswith('/north-america/') and p != '/north-america/'),
+        ('Global Trip Guides & Destinations', lambda p: p.startswith(('/trips/', '/destinations/', '/countries/', '/continents/')) and p not in ('/trips/', '/destinations/', '/countries/', '/continents/')),
+        ('Trip Types & Environments', lambda p: p.startswith(('/trip-types/', '/environments/')) and p not in ('/trip-types/', '/environments/')),
+        ('NOAA Tide Stations', lambda p: p.startswith('/tides/') and p != '/tides/'),
+        ('Fishing Near Me Locations', lambda p: p.startswith('/near-me/') and p != '/near-me/'),
+    ]
+    indexable = sorted(
+        (path, page)
+        for path, page in pages_map.items()
+        if not page.get('noindex') and not page.get('redirectTo') and path not in ('/', '/directory/', '/404/')
+    )
+    used = set()
+    sections = []
+    for label, pred in buckets:
+        items = [(path, page) for path, page in indexable if pred(path) and path not in used]
+        for path, _ in items:
+            used.add(path)
+        if not items:
+            continue
+        links_html = ''.join(
+            f'<li><a href="{E(path, quote=True)}">{E(page["title"].removesuffix(" | Castward"))}</a></li>'
+            for path, page in items
+        )
+        sections.append(
+            f'<section class="section" style="padding:24px 0;border-top:1px solid var(--line)">'
+            f'<h2>{E(label)} ({len(items)})</h2>'
+            f'<ul style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:6px 18px;list-style:none;padding:0;margin:14px 0 0;font-size:0.9rem">{links_html}</ul>'
+            f'</section>'
+        )
+    rest = [(path, page) for path, page in indexable if path not in used]
+    if rest:
+        links_html = ''.join(
+            f'<li><a href="{E(path, quote=True)}">{E(page["title"].removesuffix(" | Castward"))}</a></li>'
+            for path, page in rest
+        )
+        sections.append(
+            f'<section class="section" style="padding:24px 0;border-top:1px solid var(--line)">'
+            f'<h2>Hubs, Glossary &amp; Reference Pages ({len(rest)})</h2>'
+            f'<ul style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:6px 18px;list-style:none;padding:0;margin:14px 0 0;font-size:0.9rem">{links_html}</ul>'
+            f'</section>'
+        )
+    body = (
+        bread('Full site directory')
+        + intro(
+            'COMPLETE HTML SITE INDEX',
+            f'All {len(indexable)} Castward fishing guides, tools, species & licences',
+            'Direct crawlable HTML directory linking every published fishing calculator, field guide, species profile, NOAA tide station, licence rulebook, and trip guide on Castward.',
+        )
+        + '<div class="wrap">' + ''.join(sections) + '</div>'
+    )
+    add(
+        '/directory/',
+        'Full Site Directory: All Fishing Guides, Species & Tools | Castward',
+        f'Browse all {len(indexable)} published Castward fishing guides, calculators, species ID profiles, licence rules, and NOAA tide stations in one HTML directory.',
+        body,
+    )
+
+_build_full_directory_page(pages)
 (ROOT/'test-results').mkdir(exist_ok=True)
 (ROOT/'test-results/affiliate-items.json').write_text(json.dumps({path: p['affiliateItems'] for path,p in pages.items() if p.get('affiliateItems')},ensure_ascii=False,indent=2))
 

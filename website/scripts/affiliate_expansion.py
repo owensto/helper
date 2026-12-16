@@ -19,27 +19,27 @@ DISCLOSURE = (
 # Curated route-specific gear blocks for flagship pages where tools/trips/guides call for specific equipment.
 CURATED_KITS = {
     '/tools/fish-weight-calculator/': {
-        'eyebrow': 'MEASURING & HANDLING GEAR',
-        'title': 'Gear for measuring and weighing your catch',
-        'intro': 'Accurate length and girth measurements make the calculator sharper and keep catch-and-release fish healthy.',
+        'eyebrow': 'PRO TACKLE SETUP · WEIGHING & SONAR',
+        'title': 'Pro Tackle Setup for Weighing, Measuring & Locating Fish',
+        'intro': 'Pair your length-girth weight estimate with field-proven scales, bump boards, and castable sonar.',
         'items': [
-            ('Flexible Waterproof Fish Measuring Tape', 'fishing soft measuring tape waterproof girth length', 'Wraps cleanly around girth and measures total length on wet, slippery fish.'),
-            ('Rigid Bump Board Fish Ruler', 'aluminum fishing bump board ruler 36 inch', 'Gives fast, flat total-length readings for slot-limit verification on boats and kayaks.'),
-            ('Digital Hanging Fish Scale', 'waterproof digital hanging fish scale 50 lb', 'Confirms exact weight when you want a verified number alongside the length-girth estimate.'),
-            ('Rubber-Mesh Catch-and-Release Landing Net', 'rubber mesh fishing landing net catch and release', 'Protects fish slime coats and prevents treble hooks from tangling during quick measurements.'),
-            ('Stainless Fish Lip Gripper', 'stainless steel fish lip gripper lanyard', 'Holds toothy or thrashing fish steadily while you unhook and measure without dropping them.'),
+            ('Rapala Touch Screen Digital Fish Scale (50 lb)', 'Rapala Touch Screen digital fishing scale 50 lb', 'Locks in exact catch weights and tracks multi-fish bag totals on boats or banks.'),
+            ('Garmin Striker Cast GPS Castable Sonar', 'Garmin Striker Cast GPS Fish Finder', 'Maps depth contours, water temperature, and fish arches directly from shore, dock, or kayak.'),
+            ('Rigid Aluminum Fishing Bump Board Ruler (36 in)', 'aluminum fishing bump board ruler 36 inch', 'Gives fast, flat total-length readings for slot-limit verification and weight-formula accuracy.'),
+            ('Flexible Waterproof Fish Girth & Length Tape', 'fishing soft measuring tape waterproof girth length', 'Wraps cleanly around girth on wet, slippery fish without harming slime coats.'),
+            ('Rubber-Mesh Catch-and-Release Landing Net', 'rubber mesh fishing landing net catch and release', 'Protects fish scales and prevents treble hooks from tangling during quick measurements.'),
         ],
     },
     '/tools/fishing-knots/': {
-        'eyebrow': 'KNOT & LINE TOOLS',
-        'title': 'Tools for tying and trimming stronger knots',
-        'intro': 'Clean tag trims, fresh leader spools, and a safe way to snug hooks down make knot strength far more consistent.',
+        'eyebrow': 'PRO TACKLE SETUP · LINE & LEADERS',
+        'title': 'Pro Tackle Setup for Stronger Mainline-to-Leader Knots',
+        'intro': 'Matched braided mainline, fluorocarbon leaders, and flush braid cutters make Palomar, Uni, and FG knots hold under heavy drag.',
         'items': [
-            ('Stainless Fishing Line Nippers', 'stainless fishing line nippers braid cutter lanyard', 'Flush-cuts mono, fluorocarbon, and braid tag ends neatly without fraying the knot.'),
+            ('PowerPro Spectra Braided Fishing Line (15–30 lb)', 'PowerPro Spectra braided fishing line 300 yard', 'Zero-stretch braided mainline built for crisp Palomar, Uni, and FG-to-leader connections.'),
+            ('Seaguar Blue Label Fluorocarbon Leader', 'Seaguar Blue Label fluorocarbon fishing leader', 'High-abrasion, low-visibility 100% fluorocarbon leader material trusted for Double Uni and FG knots.'),
+            ('Stainless Braid-Cutting Fishing Line Nippers', 'stainless fishing line nippers braid cutter lanyard', 'Flush-cuts braid, fluorocarbon, and mono tag ends cleanly without fraying fibers.'),
+            ('Long-Nose Aluminum Pliers with Braid Cutters', 'long nose aluminum fishing pliers braid cutter sheath', 'Cinches heavy leader knots safely without pulling against sharp hook points.'),
             ('Quick Fishing Knot-Tying Tool', 'fishing knot tying tool nail knot tie fast', 'Guides consistent wraps for nail, clinch, and snell knots with cold or wet hands.'),
-            ('Braided Fishing Line Spool', '15 lb braided fishing line 300 yard spool', 'Low-stretch main line suited to Palomar, Uni, and FG-to-leader connections.'),
-            ('Fluorocarbon Leader Spool', '10 lb fluorocarbon fishing leader line spool', 'Abrasion-resistant, low-visibility leader material for tying to braid with Double Uni or FG knots.'),
-            ('Long-Nose Fishing Pliers with Braid Cutters', 'long nose aluminum fishing pliers braid cutter sheath', 'Snugs heavy leader knots safely and trims tag ends without pulling against sharp hook points.'),
         ],
     },
     '/tools/fishing-hook-size-chart/': {
@@ -319,14 +319,140 @@ CURATED_KITS = {
         ],
     },
     '/tools/fishing-rod-power-action-chart/': {
-        'eyebrow': 'RODS & LINE MATCHING GEAR',
-        'title': 'Spinning, casting, and protective rod gear',
-        'intro': 'Once you match rod power and action to your fishery, pair the blank with balanced line and transport protection.',
+        'eyebrow': 'PRO TACKLE SETUP · RODS & COMBOS',
+        'title': 'Pro Tackle Setup Matched to Rod Power & Action',
+        'intro': 'Pair your target power and action blank with proven freshwater or saltwater combos, braided mainline, and fluorocarbon leader.',
         'items': [
-            ('Medium Fast-Action 7-Foot Spinning Rod', '7 foot medium fast action graphite spinning rod', 'Versatile all-around blank covering bass, walleye, and inshore jigs cleanly.'),
-            ('Ultralight Fast-Action Trout Spinning Rod', 'ultralight fast action trout spinning rod 5 ft 6 in', 'Delivers light 1/32–1/8 oz spinners and split-shot bait rigs without snapping 4-lb line.'),
-            ('Medium-Heavy Baitcasting Rod (7 ft)', '7 foot medium heavy fast baitcasting rod', 'Handles heavier Texas rigs, pike spoons, and cover fishing with crisp hookset backbone.'),
-            ('Protective Fishing Rod Sleeve & Travel Tube', 'fishing rod sock sleeve hard travel tube', 'Prevents tip-guide cracks and tangles inside vehicle trunks and airline check-in bags.'),
+            ('Ugly Stik GX2 Medium Spinning Rod & Reel Combo', 'Ugly Stik GX2 spinning rod and reel combo', 'Field-proven freshwater workhorse blank with clear-tip sensitivity for bass, walleye, and trout.'),
+            ('Penn Battle III Inshore Saltwater Spinning Combo', 'Penn Battle III saltwater spinning rod and reel combo', 'Full metal body and HT-100 carbon drag built for redfish, striped bass, snook, and pier surf.'),
+            ('PowerPro Spectra Braided Fishing Line (15–20 lb)', 'PowerPro Spectra braided fishing line 300 yard', 'Thin diameter maximizes casting distance and transmits subtle bottom bites through fast-action tips.'),
+            ('Seaguar Blue Label Fluorocarbon Leader', 'Seaguar Blue Label fluorocarbon fishing leader', 'Low-visibility abrasion buffer between braided mainline and terminal lures around rock and wood.'),
+            ('Costa Polarized Copper/Amber Fishing Sunglasses', 'Costa Del Mar polarized fishing sunglasses', 'Cuts surface glare so you can read shallow structure, weed edges, and cruising fish.'),
+        ],
+    },
+    '/species/largemouth-bass/': {
+        'eyebrow': 'PRO TACKLE SETUP · LARGEMOUTH BASS',
+        'title': 'Pro Tackle Setup for Largemouth Bass',
+        'intro': 'Proven braid-to-fluoro line, versatile medium-heavy blanks, polarized sight optics, and catch-weighing tools for ponds and reservoirs.',
+        'items': [
+            ('PowerPro Spectra Braided Line (20–30 lb)', 'PowerPro Spectra braided fishing line 30 lb', 'Slices heavy lily pads, grass mats, and submerged wood with zero stretch on Texas rigs and frogs.'),
+            ('Seaguar Blue Label Fluorocarbon Leader (12–15 lb)', 'Seaguar Blue Label fluorocarbon leader 15 lb', 'Stealthy clear-water leader for jigs, shaky heads, crankbaits, and finesse plastics.'),
+            ('Ugly Stik GX2 / Medium-Heavy Bass Spinning Combo', 'Ugly Stik GX2 spinning rod and reel combo', 'Dependable all-around bass setup covering soft plastics, topwaters, and spinnerbaits.'),
+            ('Costa Polarized Copper/Amber Fishing Sunglasses', 'Costa Del Mar polarized fishing sunglasses copper', 'Reveals shallow bedding fish, submerged timber, and weed-edge drop-offs in bright sun.'),
+            ('Rapala Touch Screen Digital Fish Scale', 'Rapala Touch Screen digital fishing scale', 'Verifies personal-best bass weights cleanly before quick catch-and-release.'),
+            ('Garmin Striker Cast GPS Fish Finder', 'Garmin Striker Cast GPS Fish Finder', 'Maps shore-accessible drop-offs, brush piles, and thermocline depths from bank or kayak.'),
+        ],
+    },
+    '/species/smallmouth-bass/': {
+        'eyebrow': 'PRO TACKLE SETUP · SMALLMOUTH BASS',
+        'title': 'Pro Tackle Setup for River & Lake Smallmouth Bass',
+        'intro': 'Clear rocky rivers and northern lakes call for thin braided mainline, invisible fluorocarbon leaders, and high-contrast polarized lenses.',
+        'items': [
+            ('PowerPro Spectra Braided Line (10–15 lb)', 'PowerPro Spectra braided fishing line 15 lb', 'Casts light Ned rigs, tubes, and jerkbaits far across clear rocky shoals.'),
+            ('Seaguar Blue Label Fluorocarbon Leader (8–10 lb)', 'Seaguar Blue Label fluorocarbon leader 8 lb', 'Resists zebra-mussel and river-boulder abrasion while staying nearly invisible.'),
+            ('Ugly Stik GX2 Medium-Light Spinning Combo', 'Ugly Stik GX2 medium light spinning combo', 'Forgiving tip cushions acrobatic smallmouth jumps on light line.'),
+            ('Costa Polarized Copper Fishing Sunglasses', 'Costa Del Mar polarized fishing sunglasses copper', 'Spots cruising bronzebacks over gravel bars, boulders, and clear tailraces.'),
+            ('Rapala Digital Fish Scale', 'Rapala digital fishing scale waterproof', 'Confirms exact smallmouth weights fast while minimizing air exposure.'),
+        ],
+    },
+    '/species/rainbow-trout/': {
+        'eyebrow': 'PRO TACKLE SETUP · RAINBOW TROUT',
+        'title': 'Pro Tackle Setup for Stream & Lake Rainbow Trout',
+        'intro': 'Light spinning setups, clear fluorocarbon leader, polarized amber optics, and rubber-mesh nets for delicate catch-and-release trout.',
+        'items': [
+            ('Ugly Stik GX2 Ultralight Trout Spinning Combo', 'Ugly Stik GX2 ultralight spinning rod reel combo', 'Throws 1/16 oz inline spinners, spoons, and trout magnets cleanly on light line.'),
+            ('Seaguar Blue Label Fluorocarbon Leader (4–6 lb)', 'Seaguar Blue Label fluorocarbon leader 6 lb', 'Ultra-clear, abrasion-resistant leader for pressured tailwaters and clear lakes.'),
+            ('Costa Polarized Amber/Copper Fishing Sunglasses', 'Costa Del Mar polarized fishing sunglasses amber', 'Cuts riffle glare to read pocket water seams and rising trout.'),
+            ('Rubber-Mesh Trout Catch-and-Release Landing Net', 'rubber mesh trout landing net magnetic release', 'Protects delicate trout scales and keeps barbless hooks tangle-free.'),
+        ],
+    },
+    '/species/walleye/': {
+        'eyebrow': 'PRO TACKLE SETUP · WALLEYE',
+        'title': 'Pro Tackle Setup for Jigging & Trolling Walleye',
+        'intro': 'Sensitivity is everything for light walleye bites—pair thin hi-vis braid with fluorocarbon leader and castable depth sonar.',
+        'items': [
+            ('PowerPro Spectra Braided Line (10–15 lb)', 'PowerPro Spectra braided fishing line 10 lb', 'Zero-stretch mainline transmits subtle bottom taps on 1/8–3/8 oz walleye jigs.'),
+            ('Seaguar Blue Label Fluorocarbon Leader (8–10 lb)', 'Seaguar Blue Label fluorocarbon leader 10 lb', 'Prevents bite-offs on sharp walleye teeth and rocky reef structure.'),
+            ('Garmin Striker Cast GPS Fish Finder', 'Garmin Striker Cast GPS Fish Finder', 'Locates rock humps, weed-edge transitions, and suspended schools along breaklines.'),
+            ('Rapala Touch Screen Digital Fish Scale', 'Rapala Touch Screen digital fishing scale', 'Checks keeper weights and trophy walleye catches accurately in cold spray.'),
+        ],
+    },
+    '/species/red-drum/': {
+        'eyebrow': 'PRO TACKLE SETUP · REDFISH (RED DRUM)',
+        'title': 'Pro Tackle Setup for Inshore Redfish & Flats',
+        'intro': 'Saltwater-sealed drag, 20-lb braid, abrasion-proof fluorocarbon leader, and copper polarized optics for tailing redfish.',
+        'items': [
+            ('Penn Battle III Inshore Saltwater Spinning Combo', 'Penn Battle III saltwater spinning combo 3000 4000', 'Full metal frame and sealed drag stand up to marsh salt and bull-red runs.'),
+            ('PowerPro Spectra Braided Line (20 lb)', 'PowerPro Spectra braided fishing line 20 lb 300 yard', 'Long casting reach across oyster bars, grass flats, and tidal drains.'),
+            ('Seaguar Blue Label Fluorocarbon Leader (20–30 lb)', 'Seaguar Blue Label fluorocarbon leader 25 lb', 'Protects against crushed oyster shells and dock pilings along coastal marshes.'),
+            ('Costa Polarized Green-Mirror Copper Sunglasses', 'Costa Del Mar polarized fishing sunglasses green mirror', 'Cuts coastal glare to sight-cast tailing reds in shallow backwater.'),
+        ],
+    },
+    '/species/striped-bass/': {
+        'eyebrow': 'PRO TACKLE SETUP · STRIPED BASS',
+        'title': 'Pro Tackle Setup for Coastal & Reservoir Striped Bass',
+        'intro': 'Heavy-duty saltwater spinning gear, braided mainline, and abrasion-proof leaders built for surf rips, jetties, and schooling stripers.',
+        'items': [
+            ('Penn Battle III 4000–5000 Saltwater Spinning Combo', 'Penn Battle III saltwater spinning combo 4000 5000', 'Reliable high-drag reel for surf casting, tidal rips, and bridge currents.'),
+            ('PowerPro Spectra Braided Line (30 lb)', 'PowerPro Spectra braided fishing line 30 lb', 'Cuts crosswind along beaches and pulls stripers clear of jetty rocks.'),
+            ('Seaguar Blue Label Fluorocarbon Leader (30–40 lb)', 'Seaguar Blue Label fluorocarbon leader 40 lb', 'Handles rough gill plates, boulder fields, and heavy bucktail jigs.'),
+            ('Costa Polarized Saltwater Fishing Sunglasses', 'Costa Del Mar polarized fishing sunglasses', 'Spots surface blitzes, bait pods, and current seams in bright coastal glare.'),
+            ('Rapala Digital Fish Scale', 'Rapala digital fishing scale 50 lb', 'Weighs slot and trophy striped bass quickly before release.'),
+        ],
+    },
+    '/species/snook/': {
+        'eyebrow': 'PRO TACKLE SETUP · COMMON SNOOK',
+        'title': 'Pro Tackle Setup for Mangrove & Inlet Snook',
+        'intro': 'Razor-sharp gill plates and mangrove roots punish light tackle—step up to saltwater spinning reels, 20–30 lb braid, and heavy fluoro.',
+        'items': [
+            ('Penn Battle III 3000–4000 Saltwater Spinning Combo', 'Penn Battle III saltwater spinning combo 3000 4000', 'Smooth carbon drag stops blistering first runs into mangrove roots and bridge pilings.'),
+            ('PowerPro Spectra Braided Line (20–30 lb)', 'PowerPro Spectra braided fishing line 20 lb', 'Precision accuracy for skipping soft plastics under shaded docks and overhangs.'),
+            ('Seaguar Blue Label Fluorocarbon Leader (30–40 lb)', 'Seaguar Blue Label fluorocarbon leader 30 lb', 'Essential bite-tippet insurance against snook gill plates and barnacles.'),
+            ('Costa Polarized Copper/Green-Mirror Sunglasses', 'Costa Del Mar polarized fishing sunglasses green mirror', 'Reveals laid-up snook along shadowed mangrove pockets and beach troughs.'),
+        ],
+    },
+    '/species/channel-catfish/': {
+        'eyebrow': 'PRO TACKLE SETUP · CHANNEL CATFISH',
+        'title': 'Pro Tackle Setup for River & Lake Channel Catfish',
+        'intro': 'Durable medium-heavy blanks, abrasion-resistant braid, digital scales, and castable sonar for deep channel holes.',
+        'items': [
+            ('Ugly Stik GX2 Medium-Heavy Spinning Combo', 'Ugly Stik GX2 medium heavy spinning rod reel combo', 'Tough composite blank built for heavy bottom sinkers, cut bait, and hard river runs.'),
+            ('PowerPro Spectra Braided Line (30 lb)', 'PowerPro Spectra braided fishing line 30 lb', 'Resists submerged logjams and gravel-bar abrasion on bottom rigs.'),
+            ('Garmin Striker Cast GPS Fish Finder', 'Garmin Striker Cast GPS Fish Finder', 'Pinpoints deep channel drop-offs and submerged timber from the riverbank.'),
+            ('Rapala Touch Screen Digital Fish Scale (50 lb)', 'Rapala Touch Screen digital fishing scale 50 lb', 'Accurate digital scale for heavy river channel cats and flatheads.'),
+        ],
+    },
+    '/species/chinook-salmon/': {
+        'eyebrow': 'PRO TACKLE SETUP · CHINOOK SALMON',
+        'title': 'Pro Tackle Setup for River & Coastal Chinook Salmon',
+        'intro': 'Heavy-current kings test drag smoothness and knot integrity—pair 30–50 lb braid with fluorocarbon leaders and saltwater-sealed reels.',
+        'items': [
+            ('Penn Battle III 4000–5000 Spinning Combo', 'Penn Battle III spinning rod and reel combo 4000', 'High-capacity spool and smooth carbon drag built for screaming river king runs.'),
+            ('PowerPro Spectra Braided Line (30–50 lb)', 'PowerPro Spectra braided fishing line 40 lb', 'High knot strength for heavy spinners, back-bouncing rigs, and estuary trolling.'),
+            ('Seaguar Blue Label Fluorocarbon Leader (20–30 lb)', 'Seaguar Blue Label fluorocarbon leader 25 lb', 'Clear, abrasion-resistant leader for fast glacial rivers and rocky coastal bays.'),
+            ('Rapala Touch Screen Digital Fish Scale (50 lb)', 'Rapala Touch Screen digital fishing scale 50 lb', 'Logs verified Chinook salmon weights cleanly on the boat or gravel bar.'),
+        ],
+    },
+    '/species/black-crappie/': {
+        'eyebrow': 'PRO TACKLE SETUP · BLACK CRAPPIE',
+        'title': 'Pro Tackle Setup for Brush-Pile Black Crappie',
+        'intro': 'Ultralight sensitivity, clear fluorocarbon leaders, and castable sonar to pinpoint suspended brush-pile slabs.',
+        'items': [
+            ('Ugly Stik GX2 Ultralight Spinning Combo', 'Ugly Stik GX2 ultralight spinning rod reel combo', 'Soft tip prevents tearing paper-thin crappie mouths on light jig hooksets.'),
+            ('Seaguar Blue Label Fluorocarbon Leader (4–6 lb)', 'Seaguar Blue Label fluorocarbon leader 4 lb', 'Invisible leader for 1/32–1/16 oz crappie jigs in clear impoundments.'),
+            ('Garmin Striker Cast GPS Fish Finder', 'Garmin Striker Cast GPS Fish Finder', 'Spots submerged brush piles, bridge pilings, and suspended crappie schools fast.'),
+            ('Costa Polarized Amber Fishing Sunglasses', 'Costa Del Mar polarized fishing sunglasses amber', 'Tracks shallow spawning beds and submerged timber in spring.'),
+        ],
+    },
+    '/species/bluegill/': {
+        'eyebrow': 'PRO TACKLE SETUP · BLUEGILL & PANFISH',
+        'title': 'Pro Tackle Setup for Pond & Lake Bluegill',
+        'intro': 'Fun, durable ultralight combos, light fluorocarbon, and polarized lenses for sight-fishing shallow beds.',
+        'items': [
+            ('Ugly Stik GX2 Ultralight Spinning Combo', 'Ugly Stik GX2 ultralight spinning rod reel combo', 'Nearly indestructible light blank ideal for bobbers, micro jigs, and family pond trips.'),
+            ('Seaguar Blue Label Fluorocarbon Leader (4 lb)', 'Seaguar Blue Label fluorocarbon leader 4 lb', 'Low-visibility light leader that boosts bites in clear neighborhood ponds.'),
+            ('Costa Polarized Copper/Amber Sunglasses', 'Costa Del Mar polarized fishing sunglasses amber', 'Helps spot shallow bluegill spawning beds along sand and gravel flats.'),
+            ('Garmin Striker Cast GPS Fish Finder', 'Garmin Striker Cast GPS Fish Finder', 'Finds weed edges and deeper summer panfish basins from the bank or dock.'),
         ],
     },
     '/tools/fishing-sinker-weight-chart/': {
@@ -1019,8 +1145,12 @@ class Prose(HTMLParser):
             self.parts.append(data)
 
 
+def _slug_token(text, limit=32):
+    return re.sub(r'[^a-z0-9]+', '-', str(text or '').lower()).strip('-')[:limit] or 'tackle'
+
+
 def selected(path, body):
-    if 'amazon.com/' in body:
+    if 'data-affiliate-items=' in body:
         return None
     if path in CURATED_KITS:
         kit = CURATED_KITS[path]
@@ -1033,6 +1163,8 @@ def selected(path, body):
                 for x in kit['items']
             ],
         }
+    if 'amazon.com/' in body:
+        return None
     if not ELIGIBLE_PATH_RE.match(path):
         return None
     # Skip pure index/directory pages inside /north-america/ when they have no specific gear mentions;
@@ -1072,16 +1204,21 @@ def selected(path, body):
     }
 
 
-def _render_block(spec, tag):
+def _render_block(spec, tag, path='/'):
+    page_slug = _slug_token(path.strip('/').split('/')[-1] if path.strip('/') else 'home', 28)
     rows = []
     for x in spec['items']:
-        href = 'https://www.amazon.com/s?' + urlencode({'k': x['query'], 'tag': tag})
+        prod_slug = _slug_token(x.get('slug') or x['name'], 32)
+        ascsubtag = f'castward_{page_slug}_{prod_slug}'[:96]
+        href = 'https://www.amazon.com/s?' + urlencode({'k': x['query'], 'tag': tag, 'ascsubtag': ascsubtag})
         rows.append(
             '<li class="shop-item">'
             '<div><h3>' + E(x['name']) + '</h3><p>' + E(x['why']) + '</p></div>'
             '<a class="category-link" href="' + E(href, quote=True) + '" target="_blank" '
             'rel="sponsored nofollow noopener noreferrer" data-outbound="shopping" '
-            'aria-label="Shop on Amazon: ' + E(x['name'], quote=True) + '">Shop on Amazon ↗</a>'
+            'data-amz-product="' + E(prod_slug, quote=True) + '" '
+            'data-track-src="amz:' + E(prod_slug, quote=True) + '" '
+            'aria-label="Shop on Amazon: ' + E(x['name'], quote=True) + '">Check Price on Amazon ↗</a>'
             '</li>'
         )
     inner = (
@@ -1091,6 +1228,8 @@ def _render_block(spec, tag):
         '<p class="cw-gear-intro">' + E(spec['intro']) + '</p>'
         '<ul class="shop-items">' + ''.join(rows) + '</ul>'
         '<p class="cw-gear-kit-link"><a href="/guides/fishing-gear-quality-tiers/">Compare fishing gear quality tiers ↗</a></p>'
+        '<p class="cw-gear-disclosure">As an Amazon Associate, we earn from qualifying purchases. '
+        '<a href="/affiliate-disclosure/">Affiliate disclosure</a> — verify local tackle regulations before buying.</p>'
         '</section>'
     )
     return inner
@@ -1118,7 +1257,7 @@ def install(pages, tag):
         spec = selected(path, page['body'])
         if not spec:
             continue
-        block = _render_block(spec, tag)
+        block = _render_block(spec, tag, path)
         page['body'] = _insert_block(page['body'], block)
         page['affiliateItems'] = spec['items']
         count += 1
