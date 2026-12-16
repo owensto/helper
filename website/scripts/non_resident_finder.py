@@ -12,7 +12,7 @@ def classify_expiry(ann):
     dur = (ann or {}).get('duration') or ''
     if re.search(r'december 31|calendar year', dur, re.I):
         return 'calendar'
-    if re.search(r'^(365 days|1 year|12 months)$', dur.strip(), re.I):
+    if re.search(r'\b(365 days|1 year|12 months)\b', dur, re.I):
         return 'rolling'
     return 'fixed'
 

@@ -394,10 +394,21 @@ def usd(p):
     return f'${int(p)}' if float(p).is_integer() else f'${float(p):.2f}'
 
 
+NON_ADULT_OPTION_RE = re.compile(
+    r'\b(youth|junior|senior|student|military|disabled|veteran|child|kid|first-time|lifetime)\b',
+    re.I,
+)
+
+
 def trip_cost(r, n):
     """Lowest adult non-resident licence cost for a trip of n days, from the record's own options.
     Returns (total, label, extra lines) or None."""
-    opts = [o for o in r.get('options', []) if o.get('tripDays')]
+    opts = [
+        o for o in r.get('options', [])
+        if o.get('tripDays')
+        and o.get('who', 'non-resident') != 'resident'
+        and not NON_ADULT_OPTION_RE.search(o.get('name') or '')
+    ]
     need = lambda kind, days=None: [x for x in r.get('extras', []) if kind in (x.get('withCompare') or []) and not (days == 1 and x.get('exemptOneDay'))]
     plus = lambda kind, days=None: sum(x['price'] for x in need(kind, days))
     cands = []
@@ -514,8 +525,8 @@ def compare_page(recs):
              '<li>Stamps for one species or one water, such as trout, salmon or saltwater, are not in the price. The state page lists them.</li>'
              '<li>Most rows show the freshwater licence. Where a state sells the coastal licence as the main visitor product, the licence name shows it.</li>'
              '<li>Each row links to the state page, which has all visitor options, the rules and the official link to buy.</li></ul></div></section>')
-    fixed = [x['r']['name'] for x in rows if x['ann'] and re.search(r'december 31|calendar year', x['ann']['duration'], re.I)]
-    rolling = [x['r']['name'] for x in rows if x['ann'] and re.search(r'^(365 days|1 year|12 months)$', x['ann']['duration'], re.I)]
+    fixed = [x['r']['name'] for x in rows if x['ann'] and nrf.classify_expiry(x['ann']) == 'calendar']
+    rolling = [x['r']['name'] for x in rows if x['ann'] and nrf.classify_expiry(x['ann']) == 'rolling']
     hol = '<section class="lic-step"><h2>Holiday and end-of-year trips</h2><div class="lic-box lic-yes"><ul>'
     if fixed:
         hol += (f'<li>In {len(fixed)} states the annual licence in this table ends on 31 December: {E(", ".join(fixed))}. '
