@@ -404,7 +404,7 @@ def _build_full_directory_page(pages_map):
     body = (
         bread('Full site directory')
         + intro(
-            'COMPLETE SITE INDEX',
+            'Complete site index',
             f'All {len(indexable)} Castward fishing guides, tools, species & licences',
             'Browse every published Castward fishing calculator, field guide, species profile, NOAA tide station, licence rulebook, and trip guide in one place.',
         )

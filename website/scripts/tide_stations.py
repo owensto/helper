@@ -317,7 +317,26 @@ def install(pages, root, add, trips):
         if next_moon:
             tiles += '<div><small>Next ' + next_moon[0].lower() + '</small><strong>' + next_moon[1] + '</strong><span>larger tides</span></div>'
         cmp_rows = ''.join('<tr><th scope="row"><span class="state-num">' + str(order[s['id']]) + '</span> <a href="' + s['path'] + '">' + E(s['name']) + '</a><small>NOAA ' + s['id'] + '</small></th><td class="pills">' + ''.join('<span class="pill pill-' + k + '"><b>' + ('High' if k == 'H' else 'Low') + '</b> ' + clock(t_) + ' <i>%.1f ft</i></span>' % v_ for t_, v_, k in [r for r in s['rows'] if r[0][:10] == s['rows'][0][0][:10]]) + '</td><td class="range">' + ('<span class="bar"><i style="width:%d%%"></i></span><em>%.2f ft</em>' % (round(100 * s['datums']['MN'] / max_mn), s['datums']['MN']) if s['datums'].get('MN') else '<em>no value</em>') + '</td></tr>' for s in sorted(group, key=lambda s: -(s['datums'].get('MN') or 0)))
+        if len(ranged) > 1:
+            big_short = big['name'].split(',')[0] + (')' if big['name'].split(',')[0].count('(') > big['name'].split(',')[0].count(')') else '')
+            small_short = small['name'].split(',')[0] + (')' if small['name'].split(',')[0].count('(') > small['name'].split(',')[0].count(')') else '')
+            moon_clause = (' The next ' + next_moon[0].lower() + ' on ' + next_moon[1] + ' brings larger <a href="' + SPRING_URL + '">spring tides</a>.') if next_moon else ''
+            geo_box = ('<aside class="geo-answer-box" aria-label="Quick answer"><p><strong>Quick answer:</strong> '
+                       + E(g) + ' has ' + str(len(group)) + ' official NOAA CO-OPS tide ' + many + ' on Castward with 45-day local times and heights in feet above <a href="' + DATUM_URL + '">MLLW</a>. '
+                       + 'Mean tide range runs from %.2f ft at %s to %.2f ft at %s.' % (small['datums']['MN'], E(small_short), big['datums']['MN'], E(big_short))
+                       + moon_clause + '</p></aside>')
+        else:
+            moon_clause = (' The next ' + next_moon[0].lower() + ' on ' + next_moon[1] + ' brings larger <a href="' + SPRING_URL + '">spring tides</a>.') if next_moon else ''
+            geo_box = ('<aside class="geo-answer-box" aria-label="Quick answer"><p><strong>Quick answer:</strong> '
+                       + E(g) + ' includes ' + str(len(group)) + ' official NOAA CO-OPS tide ' + many + ' on Castward with 45-day local high and low times measured in feet above <a href="' + DATUM_URL + '">MLLW</a>.'
+                       + moon_clause + ' Open any station card below for hourly tide windows and a printable 45-day chart.</p></aside>')
+        state_ld = {'@context': 'https://schema.org', '@graph': [
+            {'@type': 'Article', 'headline': g + ' tide charts', 'mainEntityOfPage': 'https://castward.app' + path, 'dateModified': today, 'author': {'@type': 'Organization', 'name': 'Castward', 'url': 'https://castward.app/about/'}, 'citation': [DATUM_URL, SPRING_URL]},
+            {'@type': 'Dataset', 'name': g + ' NOAA tide predictions', 'description': 'Predicted 45-day high and low tide times and heights in feet above MLLW across ' + str(len(group)) + ' NOAA CO-OPS ' + many + ' in ' + g + '.', 'url': 'https://castward.app' + path, 'temporalCoverage': first_day + '/' + last, 'variableMeasured': 'Predicted tide height, feet above MLLW', 'isBasedOn': DATUM_URL, 'isAccessibleForFree': True, 'creator': {'@type': 'Organization', 'name': 'Castward', 'url': 'https://castward.app/about/'}},
+            {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a_}} for q, a_ in faq]},
+        ]}
         body = ('<div class="tide-page" data-tide-state><section class="tide-hero"><div class="wrap"><span class="eyebrow"><a href="/tides/">TIDE CHARTS</a> / ' + E(g.upper()) + '</span><h1>' + E(g) + ' tide charts</h1>'
+                + geo_box +
                 '<p class="tide-lead">Tide times for ' + str(len(group)) + ' NOAA tide ' + many + ' in ' + E(g) + '. Each card gives the tides on ' + day_label(first_day) + ' and the mean tide range. Open a station for its 45-day tide chart.</p>'
                 + X.state_text(g, group, pr).replace('<p>', '<p class="tide-lead">', 1) + '<div class="tide-stats">' + tiles + '</div></div></section>'
                 '<div class="wrap tide-body"><section class="state-top"><div><h2>' + E(g) + ' tide times by station</h2>'
@@ -328,7 +347,7 @@ def install(pages, root, add, trips):
                 + ('<section><h2>Fishing trips near these stations</h2><ul class="tide-links state-trips">' + ''.join('<li><a href="' + tr.get('canonicalPath', '/trips/' + tr['id'] + '/') + '">' + E(tr['title']) + '</a></li>' for tr in trips_near[:8]) + '</ul></section>' if trips_near else '')
                 + '<section><h2>Before you fish in ' + E(g) + '</h2><div class="state-next">' + ('<a href="' + lic + '"><strong>' + E(g) + ' fishing licence</strong><span>Who needs one, prices and the official link</span></a>' if lic in pages else '<a href="/fishing-licenses/"><strong>Fishing licence</strong><span>Prices and official links</span></a>') + '<a href="/tools/weather/"><strong>Fishing weather forecast</strong><span>Wind, rain and pressure for 7 days</span></a><a href="/tools/fishing-calendar/"><strong>Fishing calendar</strong><span>New moon and full moon dates</span></a><a href="/tools/tides/"><strong>Tide times for any coast</strong><span>For a place with no station here</span></a></div><p><a class="btn" href="/tides/">All tide charts</a></p></section>'
                 '<section><h2>' + E(g) + ' tide questions</h2>' + ''.join('<details><summary>' + E(q) + '</summary><p>' + E(a_) + '</p></details>' for q, a_ in faq) + '</section></div>'
-                '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a_}} for q, a_ in faq]}).replace('</', '<\\/') + '</script></div>')
+                '<script type="application/ld+json">' + json.dumps(state_ld).replace('</', '<\\/') + '</script></div>')
         add(path, g + ' tide charts: tide times by station', 'Tide charts for ' + g + ': tide times today and the mean tide range for ' + str(len(group)) + ' NOAA ' + many + ', each with a 45-day tide table.', body, 'tool')
         pages[path]['atlasAssets'] = assets
         pages[path]['modified'] = today

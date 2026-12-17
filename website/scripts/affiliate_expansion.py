@@ -19,7 +19,7 @@ DISCLOSURE = (
 # Curated route-specific gear blocks for flagship pages where tools/trips/guides call for specific equipment.
 CURATED_KITS = {
     '/tools/fish-weight-calculator/': {
-        'eyebrow': 'PRO TACKLE SETUP · WEIGHING & SONAR',
+        'eyebrow': 'Pro tackle setup: weighing and sonar',
         'title': 'Pro Tackle Setup for Weighing, Measuring & Locating Fish',
         'intro': 'Pair your length-girth weight estimate with field-proven scales, bump boards, and castable sonar.',
         'items': [
@@ -31,7 +31,7 @@ CURATED_KITS = {
         ],
     },
     '/tools/fishing-knots/': {
-        'eyebrow': 'PRO TACKLE SETUP · LINE & LEADERS',
+        'eyebrow': 'Pro tackle setup: line and leaders',
         'title': 'Pro Tackle Setup for Stronger Mainline-to-Leader Knots',
         'intro': 'Matched braided mainline, fluorocarbon leaders, and flush braid cutters make Palomar, Uni, and FG knots hold under heavy drag.',
         'items': [
@@ -319,7 +319,7 @@ CURATED_KITS = {
         ],
     },
     '/tools/fishing-rod-power-action-chart/': {
-        'eyebrow': 'PRO TACKLE SETUP · RODS & COMBOS',
+        'eyebrow': 'Pro tackle setup: rods and combos',
         'title': 'Pro Tackle Setup Matched to Rod Power & Action',
         'intro': 'Pair your target power and action blank with proven freshwater or saltwater combos, braided mainline, and fluorocarbon leader.',
         'items': [
@@ -331,7 +331,7 @@ CURATED_KITS = {
         ],
     },
     '/species/largemouth-bass/': {
-        'eyebrow': 'PRO TACKLE SETUP · LARGEMOUTH BASS',
+        'eyebrow': 'Pro tackle setup: largemouth bass',
         'title': 'Pro Tackle Setup for Largemouth Bass',
         'intro': 'Proven braid-to-fluoro line, versatile medium-heavy blanks, polarized sight optics, and catch-weighing tools for ponds and reservoirs.',
         'items': [
@@ -344,7 +344,7 @@ CURATED_KITS = {
         ],
     },
     '/species/smallmouth-bass/': {
-        'eyebrow': 'PRO TACKLE SETUP · SMALLMOUTH BASS',
+        'eyebrow': 'Pro tackle setup: smallmouth bass',
         'title': 'Pro Tackle Setup for River & Lake Smallmouth Bass',
         'intro': 'Clear rocky rivers and northern lakes call for thin braided mainline, invisible fluorocarbon leaders, and high-contrast polarized lenses.',
         'items': [
@@ -356,7 +356,7 @@ CURATED_KITS = {
         ],
     },
     '/species/rainbow-trout/': {
-        'eyebrow': 'PRO TACKLE SETUP · RAINBOW TROUT',
+        'eyebrow': 'Pro tackle setup: rainbow trout',
         'title': 'Pro Tackle Setup for Stream & Lake Rainbow Trout',
         'intro': 'Light spinning setups, clear fluorocarbon leader, polarized amber optics, and rubber-mesh nets for delicate catch-and-release trout.',
         'items': [
@@ -367,7 +367,7 @@ CURATED_KITS = {
         ],
     },
     '/species/walleye/': {
-        'eyebrow': 'PRO TACKLE SETUP · WALLEYE',
+        'eyebrow': 'Pro tackle setup: walleye',
         'title': 'Pro Tackle Setup for Jigging & Trolling Walleye',
         'intro': 'Sensitivity is everything for light walleye bites—pair thin hi-vis braid with fluorocarbon leader and castable depth sonar.',
         'items': [
@@ -378,7 +378,7 @@ CURATED_KITS = {
         ],
     },
     '/species/red-drum/': {
-        'eyebrow': 'PRO TACKLE SETUP · REDFISH (RED DRUM)',
+        'eyebrow': 'Pro tackle setup: redfish (red drum)',
         'title': 'Pro Tackle Setup for Inshore Redfish & Flats',
         'intro': 'Saltwater-sealed drag, 20-lb braid, abrasion-proof fluorocarbon leader, and copper polarized optics for tailing redfish.',
         'items': [
@@ -389,7 +389,7 @@ CURATED_KITS = {
         ],
     },
     '/species/striped-bass/': {
-        'eyebrow': 'PRO TACKLE SETUP · STRIPED BASS',
+        'eyebrow': 'Pro tackle setup: striped bass',
         'title': 'Pro Tackle Setup for Coastal & Reservoir Striped Bass',
         'intro': 'Heavy-duty saltwater spinning gear, braided mainline, and abrasion-proof leaders built for surf rips, jetties, and schooling stripers.',
         'items': [
@@ -401,7 +401,7 @@ CURATED_KITS = {
         ],
     },
     '/species/snook/': {
-        'eyebrow': 'PRO TACKLE SETUP · COMMON SNOOK',
+        'eyebrow': 'Pro tackle setup: common snook',
         'title': 'Pro Tackle Setup for Mangrove & Inlet Snook',
         'intro': 'Razor-sharp gill plates and mangrove roots punish light tackle—step up to saltwater spinning reels, 20–30 lb braid, and heavy fluoro.',
         'items': [
@@ -412,7 +412,7 @@ CURATED_KITS = {
         ],
     },
     '/species/channel-catfish/': {
-        'eyebrow': 'PRO TACKLE SETUP · CHANNEL CATFISH',
+        'eyebrow': 'Pro tackle setup: channel catfish',
         'title': 'Pro Tackle Setup for River & Lake Channel Catfish',
         'intro': 'Durable medium-heavy blanks, abrasion-resistant braid, digital scales, and castable sonar for deep channel holes.',
         'items': [
@@ -423,7 +423,7 @@ CURATED_KITS = {
         ],
     },
     '/species/chinook-salmon/': {
-        'eyebrow': 'PRO TACKLE SETUP · CHINOOK SALMON',
+        'eyebrow': 'Pro tackle setup: chinook salmon',
         'title': 'Pro Tackle Setup for River & Coastal Chinook Salmon',
         'intro': 'Heavy-current kings test drag smoothness and knot integrity—pair 30–50 lb braid with fluorocarbon leaders and saltwater-sealed reels.',
         'items': [
@@ -434,7 +434,7 @@ CURATED_KITS = {
         ],
     },
     '/species/black-crappie/': {
-        'eyebrow': 'PRO TACKLE SETUP · BLACK CRAPPIE',
+        'eyebrow': 'Pro tackle setup: black crappie',
         'title': 'Pro Tackle Setup for Brush-Pile Black Crappie',
         'intro': 'Ultralight sensitivity, clear fluorocarbon leaders, and castable sonar to pinpoint suspended brush-pile slabs.',
         'items': [
@@ -445,7 +445,7 @@ CURATED_KITS = {
         ],
     },
     '/species/bluegill/': {
-        'eyebrow': 'PRO TACKLE SETUP · BLUEGILL & PANFISH',
+        'eyebrow': 'Pro tackle setup: bluegill and panfish',
         'title': 'Pro Tackle Setup for Pond & Lake Bluegill',
         'intro': 'Fun, durable ultralight combos, light fluorocarbon, and polarized lenses for sight-fishing shallow beds.',
         'items': [
@@ -453,6 +453,95 @@ CURATED_KITS = {
             ('Seaguar Blue Label Fluorocarbon Leader (4 lb)', 'Seaguar Blue Label fluorocarbon leader 4 lb', 'Low-visibility light leader that boosts bites in clear neighborhood ponds.'),
             ('Costa Polarized Copper/Amber Sunglasses', 'Costa Del Mar polarized fishing sunglasses amber', 'Helps spot shallow bluegill spawning beds along sand and gravel flats.'),
             ('Garmin Striker Cast GPS Fish Finder', 'Garmin Striker Cast GPS Fish Finder', 'Finds weed edges and deeper summer panfish basins from the bank or dock.'),
+        ],
+    },
+    '/north-america/united-states/texas/lake-fork-lake-and-reservoir-bass/': {
+        'eyebrow': 'Pro tackle setup: Lake Fork bass',
+        'title': 'Pro Tackle Setup for Lake Fork Trophy Largemouth Bass',
+        'intro': 'Submerged timber and heavy hydrilla demand abrasion-resistant braid, strong fluorocarbon leaders, and accurate slot-limit bump boards.',
+        'items': [
+            ('PowerPro Spectra Braided Line (30–50 lb)', 'PowerPro Spectra braided fishing line 40 lb', 'Pulls big Texas bass clear of standing timber, stumps, and thick hydrilla mats.'),
+            ('Seaguar Blue Label Fluorocarbon Leader (15–20 lb)', 'Seaguar Blue Label fluorocarbon leader 15 lb', 'Resists submerged timber abrasion while staying clear on Carolina rigs, jigs, and swimbaits.'),
+            ('Rigid Aluminum Fishing Bump Board Ruler (36 in)', 'aluminum fishing bump board ruler 36 inch', 'Checks Lake Fork 16–24 inch slot-limit measurements quickly and accurately before release.'),
+            ('Costa Polarized Copper/Amber Fishing Sunglasses', 'Costa Del Mar polarized fishing sunglasses copper', 'Reveals shallow spawning flats, timber lanes, and grass edges in bright East Texas sun.'),
+            ('Rapala Touch Screen Digital Fish Scale (50 lb)', 'Rapala Touch Screen digital fishing scale 50 lb', 'Weighs trophy bass cleanly before quick live release.'),
+        ],
+    },
+    '/north-america/united-states/florida/lake-okeechobee-lake-and-reservoir-bass/': {
+        'eyebrow': 'Pro tackle setup: Lake Okeechobee bass',
+        'title': 'Pro Tackle Setup for Lake Okeechobee Grass & Shiner Bass',
+        'intro': 'Dense bulrushes, cattails, and floating mats call for heavy braided line, circle-hook shiner tackle, and polarized shallow-water optics.',
+        'items': [
+            ('PowerPro Spectra Braided Line (50–65 lb)', 'PowerPro Spectra braided fishing line 50 lb', 'Cuts cleanly through heavy hydrilla, Kissimmee grass, and reed mats on flipping and shiner rigs.'),
+            ('Seaguar Blue Label Fluorocarbon Leader (20 lb)', 'Seaguar Blue Label fluorocarbon leader 20 lb', 'Tough shock leader for swim jigs, topwater frogs, and wild shiner drifts along grass walls.'),
+            ('Inline Non-Offset Circle Hooks (5/0–6/0)', 'inline non offset circle hooks 5/0 6/0 freshwater', 'Sets cleanly in the corner of the jaw when drifting live wild shiners around cover.'),
+            ('Costa Polarized Copper/Amber Fishing Sunglasses', 'Costa Del Mar polarized fishing sunglasses copper', 'Spots submerged grass pockets, clean-water lanes, and bedding bass across shallow flats.'),
+        ],
+    },
+    '/species/landlocked-salmon/': {
+        'eyebrow': 'Pro tackle setup: landlocked salmon',
+        'title': 'Pro Tackle Setup for Coldwater Landlocked Salmon',
+        'intro': 'Clear northern lakes and tailrace rivers reward light fluorocarbon leaders, medium-light spinning rods, and knot-friendly rubber nets.',
+        'items': [
+            ('Ugly Stik GX2 Medium-Light Spinning Combo', 'Ugly Stik GX2 medium light spinning combo', 'Forgiving tip absorbs hard aerial leaps from lake and river landlocked salmon.'),
+            ('Seaguar Blue Label Fluorocarbon Leader (6–8 lb)', 'Seaguar Blue Label fluorocarbon leader 8 lb', 'Low-visibility leader for smelt-pattern streamers, spoons, and cold-water trolling.'),
+            ('PowerPro Spectra Braided Line (10–15 lb)', 'PowerPro Spectra braided fishing line 10 lb', 'Thin mainline for long shoreline casts and deep spring thermocline sensitivity.'),
+            ('Rubber-Mesh Catch-and-Release Landing Net', 'rubber mesh trout landing net catch and release', 'Protects fragile scales and prevents treble hooks from tangling during quick releases.'),
+        ],
+    },
+    '/species/peacock-bass/': {
+        'eyebrow': 'Pro tackle setup: peacock bass',
+        'title': 'Pro Tackle Setup for Aggressive Peacock Bass',
+        'intro': 'Explosive canal and tropical-river strikes test drag smoothness, braided mainline strength, and heavy fluorocarbon abrasion resistance.',
+        'items': [
+            ('PowerPro Spectra Braided Line (20–30 lb)', 'PowerPro Spectra braided fishing line 30 lb', 'Zero-stretch hooksets on topwater prop baits, jerkbaits, and fast-moving jigs.'),
+            ('Seaguar Blue Label Fluorocarbon Leader (20–30 lb)', 'Seaguar Blue Label fluorocarbon leader 25 lb', 'Protects against concrete canal pilings, riprap, and submerged tropical timber.'),
+            ('Penn Battle III 3000 Spinning Combo', 'Penn Battle III saltwater spinning combo 3000', 'Smooth carbon drag stops blistering first runs from trophy butterfly and speckled peacocks.'),
+            ('Costa Polarized Copper/Amber Fishing Sunglasses', 'Costa Del Mar polarized fishing sunglasses copper', 'Spots cruising pairs along sunny canal banks, bridge shadows, and shallow sandbars.'),
+        ],
+    },
+    '/species/atlantic-cod/': {
+        'eyebrow': 'Pro tackle setup: Atlantic cod',
+        'title': 'Pro Tackle Setup for Deep-Water Atlantic Cod',
+        'intro': 'Heavy jigs over deep rocky ledges call for low-stretch braid to feel subtle bottom bites and strong saltwater reels.',
+        'items': [
+            ('PowerPro Spectra Braided Line (40–50 lb)', 'PowerPro Spectra braided fishing line 50 lb', 'Thin diameter cuts strong North Atlantic drift current so jigs stay vertical on bottom.'),
+            ('Seaguar Blue Label Fluorocarbon Leader (40–50 lb)', 'Seaguar Blue Label fluorocarbon leader 50 lb', 'Abrasion-resistant shock leader for rocky banks, wrecks, and heavy metal diamond jigs.'),
+            ('Penn Battle III 5000–6000 Saltwater Spinning Combo', 'Penn Battle III saltwater spinning combo 5000', 'Rigid metal body and sealed drag built for cold saltwater spray and deep bottom lifts.'),
+            ('Long-Nose Aluminum Fishing Pliers', 'long nose aluminum fishing pliers braid cutter sheath', 'Unhooks heavy jig trebles safely in cold wet hands on rolling boat decks.'),
+        ],
+    },
+    '/species/cobia/': {
+        'eyebrow': 'Pro tackle setup: cobia',
+        'title': 'Pro Tackle Setup for Sight-Fishing & Reef Cobia',
+        'intro': 'Cruising coastal cobia demand polarized sight optics, heavy saltwater drag, 40–50 lb braided line, and thick fluorocarbon leaders.',
+        'items': [
+            ('Penn Battle III 5000–6000 Saltwater Spinning Combo', 'Penn Battle III saltwater spinning combo 5000', 'High-capacity reel and carbon drag engineered for powerful cobia runs near buoys and wrecks.'),
+            ('PowerPro Spectra Braided Line (40–50 lb)', 'PowerPro Spectra braided fishing line 40 lb', 'Long accurate casts ahead of cruising cobia with zero-stretch lifting power.'),
+            ('Seaguar Blue Label Fluorocarbon Leader (40–60 lb)', 'Seaguar Blue Label fluorocarbon leader 50 lb', 'Stands up to rough cobia jaws, channel markers, and reef structure.'),
+            ('Costa Polarized Copper/Green-Mirror Sunglasses', 'Costa Del Mar polarized fishing sunglasses green mirror', 'Essential for spotting brown cobia silhouettes along weed lines, rays, and tide rips.'),
+        ],
+    },
+    '/species/arctic-char/': {
+        'eyebrow': 'Pro tackle setup: Arctic char',
+        'title': 'Pro Tackle Setup for Coldwater Arctic Char',
+        'intro': 'Remote northern rivers and frigid lakes reward dependable medium spinning gear, clear fluorocarbon leaders, and warm polarized optics.',
+        'items': [
+            ('Ugly Stik GX2 Medium Spinning Rod & Reel Combo', 'Ugly Stik GX2 medium spinning rod reel combo', 'Dependable travel-tough rod for heavy spoons, spinners, and cold glacial river current.'),
+            ('PowerPro Spectra Braided Line (15–20 lb)', 'PowerPro Spectra braided fishing line 15 lb', 'Casts heavy metal spoons into arctic wind while transmitting crisp strikes.'),
+            ('Seaguar Blue Label Fluorocarbon Leader (10–12 lb)', 'Seaguar Blue Label fluorocarbon leader 12 lb', 'Low-visibility leader for gin-clear tundra rivers and rocky lake shorelines.'),
+            ('Costa Polarized Amber/Copper Fishing Sunglasses', 'Costa Del Mar polarized fishing sunglasses amber', 'Cuts low-angle northern glare to read gravel seams and holding char.'),
+        ],
+    },
+    '/species/white-stumpnose/': {
+        'eyebrow': 'Pro tackle setup: white stumpnose',
+        'title': 'Pro Tackle Setup for Surf & Estuary White Stumpnose',
+        'intro': 'Surf troughs and coastal lagoons call for corrosion-resistant spinning reels, sensitive braid, and abrasion-proof fluorocarbon leaders.',
+        'items': [
+            ('Penn Battle III 3000–4000 Saltwater Spinning Combo', 'Penn Battle III saltwater spinning combo 4000', 'Sealed saltwater drag and full metal body built for sand, surf spray, and estuary tides.'),
+            ('PowerPro Spectra Braided Line (15–20 lb)', 'PowerPro Spectra braided fishing line 20 lb', 'Thin mainline for long surf casts over sandbanks and fast bite detection on light baits.'),
+            ('Seaguar Blue Label Fluorocarbon Leader (15–20 lb)', 'Seaguar Blue Label fluorocarbon leader 20 lb', 'Resists reef edges, mussel beds, and crushing stumpnose jaws.'),
+            ('Stainless Braid-Cutting Fishing Line Nippers', 'stainless fishing line nippers braid cutter lanyard', 'Trims leader knots cleanly when re-rigging prawn or mussel baits in the surf.'),
         ],
     },
     '/tools/fishing-sinker-weight-chart/': {
@@ -1228,8 +1317,6 @@ def _render_block(spec, tag, path='/'):
         '<p class="cw-gear-intro">' + E(spec['intro']) + '</p>'
         '<ul class="shop-items">' + ''.join(rows) + '</ul>'
         '<p class="cw-gear-kit-link"><a href="/guides/fishing-gear-quality-tiers/">Compare fishing gear quality tiers ↗</a></p>'
-        '<p class="cw-gear-disclosure">As an Amazon Associate, we earn from qualifying purchases. '
-        '<a href="/affiliate-disclosure/">Affiliate disclosure</a> — verify local tackle regulations before buying.</p>'
         '</section>'
     )
     return inner

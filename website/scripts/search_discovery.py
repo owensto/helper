@@ -115,7 +115,7 @@ MAX_1206_C3 = {
 MAX_1206_C4 = {
     'Fishing licences': ['/fishing-licenses/' + j + '/' for j in ('us-oklahoma', 'us-wyoming', 'us-arkansas', 'us-kentucky', 'au-south-australia', 'us-alaska', 'us-michigan')],
     'Fish and local names': ['/species/apache-trout/'],
-    'Tides, weather and dates': ['/tides/', '/seasons/'],
+    'Tides, weather and dates': ['/tides/', '/seasons/', '/tides/florida/', '/tides/california/', '/tides/texas/', '/tides/alaska/', '/tides/massachusetts/', '/tides/north-carolina/', '/tides/washington/', '/tides/new-york/'],
     'Waters and trip guides': ['/north-america/', '/north-america/united-states/minnesota/'],
 }
 ANSWER_PAGES += [path for paths in MAX_1206_C4.values() for path in paths]
