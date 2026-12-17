@@ -404,16 +404,16 @@ def _build_full_directory_page(pages_map):
     body = (
         bread('Full site directory')
         + intro(
-            'COMPLETE HTML SITE INDEX',
+            'COMPLETE SITE INDEX',
             f'All {len(indexable)} Castward fishing guides, tools, species & licences',
-            'Direct crawlable HTML directory linking every published fishing calculator, field guide, species profile, NOAA tide station, licence rulebook, and trip guide on Castward.',
+            'Browse every published Castward fishing calculator, field guide, species profile, NOAA tide station, licence rulebook, and trip guide in one place.',
         )
         + '<div class="wrap">' + ''.join(sections) + '</div>'
     )
     add(
         '/directory/',
-        'Full Site Directory: All Fishing Guides, Species & Tools | Castward',
-        f'Browse all {len(indexable)} published Castward fishing guides, calculators, species ID profiles, licence rules, and NOAA tide stations in one HTML directory.',
+        'Castward Site Directory: Guides, Species, Licences & Tools',
+        f'Browse all {len(indexable)} published Castward fishing guides, calculators, species ID profiles, licence rules, and NOAA tide stations in one directory.',
         body,
     )
 
