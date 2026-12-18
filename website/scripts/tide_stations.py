@@ -23,15 +23,15 @@ def word_count(text):
     return len(re.findall(r"[A-Za-z0-9]+(?:[.'’-][A-Za-z0-9]+)*", text))
 
 
-def station_answer(short, state, sid, pattern, mn, n_days, top_ft):
+def station_answer(short, state, sid, pattern, mn, top_ft):
     """40–60 word NOAA answer. The same plain text is the Article description."""
     if mn is None:
         range_bit = 'NOAA does not list a mean tide range for this station.'
     else:
         range_bit = 'NOAA lists a mean tide range of %.2f feet.' % mn
-    high_bit = 'The highest tide in this %d-day table is %.1f feet.' % (n_days, top_ft)
+    high_bit = 'The highest tide in this table is %.1f feet.' % top_ft
     variants = [
-        '%s tide times come from NOAA CO-OPS station %s in %s. The station shows %s on most days, with heights in feet above MLLW. %s %s' % (short, sid, state, pattern, range_bit, high_bit),
+        '%s tide times come from NOAA CO-OPS station %s in %s. The station shows %s, with heights in feet above MLLW. %s %s' % (short, sid, state, pattern, range_bit, high_bit),
         '%s tide times come from NOAA CO-OPS station %s in %s. Heights are in feet above MLLW. The station shows %s. %s %s' % (short, sid, state, pattern, range_bit, high_bit),
         '%s tide times come from NOAA CO-OPS station %s in %s. Heights are in feet above MLLW. %s %s' % (short, sid, state, range_bit, high_bit),
     ]
@@ -172,8 +172,21 @@ def install(pages, root, add, trips):
                       + '</td><td class="range"><span class="bar"><i style="width:%d%%"></i></span><em data-v="%.1f">%.1f ft</em></td></tr>' % (round(100 * ranges[day] / widest), ranges[day], ranges[day]))
         top = max(rows, key=lambda r: r[1])
         low = min(rows, key=lambda r: r[1])
-        per_day = round(len(rows) / len(days))
-        pattern = 'two high tides and two low tides' if per_day >= 4 else ('one high tide and one low tide' if per_day <= 2 else 'a mix of one and two high tides')
+        two_days = one_days = 0
+        for items in days.values():
+            highs = sum(k == 'H' for _, _, k in items)
+            lows = sum(k == 'L' for _, _, k in items)
+            if highs == 2 and lows == 2:
+                two_days += 1
+            elif highs == 1 and lows == 1:
+                one_days += 1
+        if two_days * 2 > len(days):
+            pattern = 'two high tides and two low tides on most days'
+        elif one_days * 2 > len(days):
+            pattern = 'one high tide and one low tide on most days'
+        else:
+            pattern = 'a mix of one and two high tides'
+        tide_count_label = '2 high, 2 low' if pattern.startswith('two') else ('1 high, 1 low' if pattern.startswith('one') else 'Mixed')
         mn, gt = s['datums'].get('MN'), s['datums'].get('GT')
         kind = 'a harmonic station: NOAA computes its predictions from the tidal constituents measured there' if s['type'] == 'R' else 'a subordinate station: NOAA computes its predictions from a reference station' + (' (' + E(all_names.get(s['reference_id'], 'station ' + s['reference_id'])) + ', ' + s['reference_id'] + ')' if s.get('reference_id') else '') + ' with time and height offsets'
         noaa = 'https://tidesandcurrents.noaa.gov/noaatidepredictions.html?id=' + s['id']
@@ -194,7 +207,7 @@ def install(pages, root, add, trips):
         spring = [day_label(p['utc'][:10]) + ' (' + ('new' if p['phase'] == 'new' else 'full') + ' moon)' for p in moon if p['phase'] in ('new', 'full') and today <= p['utc'][:10] <= last]
         faq = [('What are the tide times at ' + short + ' today?', 'On ' + day_label(first_day) + ' the NOAA predictions for ' + name + ' are: ' + '; '.join(('high' if k == 'H' else 'low') + ' tide at ' + clock(t) + ' (' + ('%.1f' % v) + ' ft)' for t, v, k in days[first_day]) + '. The table on this page gives the next ' + str(len(days)) + ' days.'),
                ('When are the best fishing times at ' + short + ' by tide and moon?', X.windows_answer(win[0], day_label)),
-               ('How many tides a day does ' + short + ' have?', 'The NOAA predictions for this station show ' + pattern + ' on most days in this period.')]
+               ('How many tides a day does ' + short + ' have?', 'The NOAA predictions for this station show ' + pattern + ' in this period.')]
         if mn:
             faq.append(('What is the tidal range at ' + short + '?', 'NOAA gives a mean range of tide of %.2f feet for station %s. In the next %d days the predicted tides go from %.1f feet to %.1f feet above MLLW.' % (mn, s['id'], len(days), low[1], top[1])))
         faq += [('When are the biggest tides at ' + short + '?', 'NOAA explains that tidal ranges are slightly larger at new moon and full moon. In this period those dates are ' + ', '.join(spring) + ' (Universal Time dates). The highest predicted tide in the table is %.1f feet on %s.' % (top[1], day_label(top[0][:10]))),
@@ -210,12 +223,12 @@ def install(pages, root, add, trips):
             return ''.join(out)
         moon_names = {'new': ('🌑', 'New moon'), 'first-quarter': ('🌓', 'First quarter'), 'full': ('🌕', 'Full moon'), 'last-quarter': ('🌗', 'Last quarter')}
         moon_html = ''.join('<li><span>' + moon_names[p['phase']][0] + '</span><strong>' + moon_names[p['phase']][1] + '</strong><small>' + day_label(p['utc'][:10]) + (' · larger tides' if p['phase'] in ('new', 'full') else ' · smaller tides') + '</small></li>' for p in moon if today <= p['utc'][:10] <= last)
-        answer = station_answer(short, state, s['id'], pattern, mn, len(days), top[1])
+        answer = station_answer(short, state, s['id'], pattern, mn, top[1])
         answer_words = word_count(answer)
         assert 40 <= answer_words <= 60, (s['path'], answer_words, answer)
         answer_html = station_answer_html(answer, noaa, s['id'])
         next_spring = next((day_label(p['utc'][:10]) for p in moon if p['phase'] in ('new', 'full') and today <= p['utc'][:10] <= last), '—')
-        stats = ('<div><small>Mean tide range</small><strong data-v="%.2f">%.2f ft</strong></div>' % (mn, mn) if mn else '<div><small>Tides on most days</small><strong>' + ('2 high, 2 low' if per_day >= 4 else ('1 high, 1 low' if per_day <= 2 else 'Mixed')) + '</strong></div>') + '<div><small>Highest in ' + str(len(days)) + ' days</small><strong data-v="%.1f">%.1f ft</strong><span>%s</span></div>' % (top[1], top[1], day_label(top[0][:10])) + '<div><small>Lowest in ' + str(len(days)) + ' days</small><strong data-v="%.1f">%.1f ft</strong><span>%s</span></div>' % (low[1], low[1], day_label(low[0][:10])) + '<div><small>Next new or full moon</small><strong>' + next_spring + '</strong><span>larger tides</span></div>'
+        stats = ('<div><small>Mean tide range</small><strong data-v="%.2f">%.2f ft</strong></div>' % (mn, mn) if mn else '<div><small>Tides on most days</small><strong>' + tide_count_label + '</strong></div>') + '<div><small>Highest in ' + str(len(days)) + ' days</small><strong data-v="%.1f">%.1f ft</strong><span>%s</span></div>' % (top[1], top[1], day_label(top[0][:10])) + '<div><small>Lowest in ' + str(len(days)) + ' days</small><strong data-v="%.1f">%.1f ft</strong><span>%s</span></div>' % (low[1], low[1], day_label(low[0][:10])) + '<div><small>Next new or full moon</small><strong>' + next_spring + '</strong><span>larger tides</span></div>'
         osm = 'https://www.openstreetmap.org/?mlat=%.4f&amp;mlon=%.4f#map=12/%.4f/%.4f' % (s['lat'], s['lon'], s['lat'], s['lon'])
         weather = '<section class="conditions-card tide-weather" data-conditions-card data-lat="%s" data-lon="%s" data-salt="false" data-name="%s"><span class="eyebrow">WEATHER AT THE STATION</span><h2>%s weather now</h2><div data-card-weather><p>Scroll to this card to load the forecast.</p></div><div class="conditions-controls"><a href="/tools/weather/">Full fishing weather forecast ↗</a></div></section>' % (s['lat'], s['lon'], E(name, quote=True), E(short))
         body = ('<div class="tide-page" data-tide-page data-tz="' + str(s.get('tz') or 0) + '" data-dst="' + ('0' if s['state'] == 'HI' else '1') + '">'
