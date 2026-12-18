@@ -1209,8 +1209,34 @@ NEG_RE = re.compile(
 )
 
 ELIGIBLE_PATH_RE = re.compile(
-    r'^/(species|environments|trip-types|styles|waters|techniques|gear|guides|trips|destinations|north-america|tools)/.+'
+    r'^/(species|environments|trip-types|styles|waters|techniques|gear|guides|trips|destinations|north-america|tools|tides|fishing-licenses)/.+'
 )
+
+TIDES_CURATED_KIT = {
+    'eyebrow': 'COASTAL & TIDE FISHING GEAR',
+    'title': 'Essential tackle for fishing moving tides',
+    'intro': 'Pair these NOAA tide windows with polarized optics, corrosion-resistant tackle, and waterproof deck storage.',
+    'items': [
+        {'name': 'Polarized Copper/Green Mirror Saltwater Sunglasses', 'query': 'polarized copper green mirror saltwater fishing sunglasses', 'why': 'Cuts surface glare across shallow tidal flats, grass edges, and jetty rips.'},
+        {'name': 'Inshore Saltwater Spinning Rod & Reel Combo (3000–4000)', 'query': 'inshore saltwater spinning rod and reel combo 3000', 'why': 'Sealed-drag setup built for casting jigs, topwaters, and live bait in moving current.'},
+        {'name': 'Saltwater Aluminum Fishing Pliers with Braid Cutters', 'query': 'saltwater corrosion resistant aluminum fishing pliers braid cutter', 'why': 'Unhooks toothy coastal species cleanly and trims fluorocarbon leaders in wet hands.'},
+        {'name': 'Non-Slip Saltwater Wading Boots', 'query': 'saltwater wading boots non slip flats fishing', 'why': 'Protects feet from oyster bars, barnacles, and slick rock on falling tides.'},
+        {'name': 'Waterproof Roll-Top Boat & Shore Dry Bag (20L)', 'query': 'waterproof roll top dry bag 20l fishing boating', 'why': 'Keeps phones, fishing licenses, and spare layers dry against salt spray.'},
+    ],
+}
+
+LICENSE_CURATED_KIT = {
+    'eyebrow': 'TRIP-READY PERMIT & TACKLE ESSENTIALS',
+    'title': 'Field gear to pack alongside your fishing license',
+    'intro': 'Keep your permit dry, verify slot limits cleanly, and carry core tackle that matches local regulations.',
+    'items': [
+        {'name': 'Waterproof Fishing License Holder & Lanyard Pouch', 'query': 'waterproof fishing license holder lanyard pouch', 'why': 'Keeps paper permits and stamps dry, readable, and ready for warden checks.'},
+        {'name': 'Rigid Aluminum Fish Bump Board Ruler (36 in)', 'query': 'aluminum fishing bump board ruler 36 inch', 'why': 'Verifies exact minimum and slot-limit lengths fast before releasing or keeping fish.'},
+        {'name': 'Rapala Digital Fish Scale (50 lb)', 'query': 'Rapala digital fishing scale 50 lb', 'why': 'Weighs catches accurately at the bank, pier, or boat deck.'},
+        {'name': 'Polarized UV400 Fishing Sunglasses', 'query': 'polarized amber fishing sunglasses uv400', 'why': 'Spots shallow structure, cruising fish, and submerged hazards in bright glare.'},
+        {'name': 'Waterproof Fishing Tackle Backpack with Trays', 'query': 'waterproof fishing tackle backpack with trays', 'why': 'Organizes hooks, weights, pliers, and spare leaders in one grab-and-go pack.'},
+    ],
+}
 
 
 class Prose(HTMLParser):
@@ -1252,6 +1278,10 @@ def selected(path, body):
                 for x in kit['items']
             ],
         }
+    if path == '/tides/' or path.startswith('/tides/'):
+        return TIDES_CURATED_KIT
+    if path.startswith('/fishing-licenses/') and path != '/fishing-licenses/':
+        return LICENSE_CURATED_KIT
     if 'amazon.com/' in body:
         return None
     if not ELIGIBLE_PATH_RE.match(path):
@@ -1323,8 +1353,13 @@ def _render_block(spec, tag, path='/'):
 
 
 def _insert_block(body, block):
-    # Place cleanly in the main article/guide/tool column without breaking layout or chat launcher.
+    # Place cleanly in the main article/guide/tool/tide/license column above FAQs & bottom sources
+    # without breaking layout or chat launcher.
     for marker, wrapped in (
+        ('<section class="conditions-card tide-weather"', False),
+        ('<section><h2>Before you fish in ', False),
+        ('<section class="lic-step lic-more"', False),
+        ('<section class="gr-section" id="faq">', False),
         ('<section class="guide-sources"', False),
         ('</div><aside class="article-aside">', False),
         ('<section class="gr-next"', False),

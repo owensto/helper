@@ -405,4 +405,14 @@ def install(pages, root, add, trips):
         pages[path]['atlasAssets'] = assets
         pages[path]['modified'] = today
         pages[path]['noindex'] = len(group) < 2  # a one-station state repeats its station page
+        if lic in pages and not pages[lic].get('noindex') and not pages[lic].get('redirectTo'):
+            tide_target = path if len(group) >= 2 else group[0]['path']
+            tide_label = E(g) + ' NOAA tide charts (' + str(len(group)) + ' ' + many + ')' if len(group) >= 2 else E(group[0]['name']) + ', ' + E(g) + ' NOAA tide chart'
+            if tide_target not in pages[lic]['body']:
+                tide_card = '<section class="lic-step tide-link"><h2>Coastal tide charts for ' + E(g) + '</h2><p>Planning a saltwater trip? Check 45-day local high and low tide windows on the <a href="' + tide_target + '">' + tide_label + '</a> before heading out.</p></section>'
+                marker = '<section class="lic-step lic-more"'
+                if marker in pages[lic]['body']:
+                    pages[lic]['body'] = pages[lic]['body'].replace(marker, tide_card + marker, 1)
+                else:
+                    pages[lic]['body'] += '<div class="wrap">' + tide_card + '</div>'
     return len(stations)
