@@ -19,6 +19,40 @@ def slug(text):
     return re.sub(r'[^a-z0-9]+', '-', text.lower()).strip('-')
 
 
+def word_count(text):
+    return len(re.findall(r"[A-Za-z0-9]+(?:[.'’-][A-Za-z0-9]+)*", text))
+
+
+def station_answer(short, state, sid, pattern, mn, n_days, top_ft):
+    """40–60 word NOAA answer. The same plain text is the Article description."""
+    if mn is None:
+        range_bit = 'NOAA does not list a mean tide range for this station.'
+    else:
+        range_bit = 'NOAA lists a mean tide range of %.2f feet.' % mn
+    high_bit = 'The highest tide in this %d-day table is %.1f feet.' % (n_days, top_ft)
+    variants = [
+        '%s tide times come from NOAA CO-OPS station %s in %s. The station shows %s on most days, with heights in feet above MLLW. %s %s' % (short, sid, state, pattern, range_bit, high_bit),
+        '%s tide times come from NOAA CO-OPS station %s in %s. Heights are in feet above MLLW. The station shows %s. %s %s' % (short, sid, state, pattern, range_bit, high_bit),
+        '%s tide times come from NOAA CO-OPS station %s in %s. Heights are in feet above MLLW. %s %s' % (short, sid, state, range_bit, high_bit),
+    ]
+    for text in variants:
+        if word_count(text) <= 60:
+            if word_count(text) < 40:
+                text += ' Times on this page are local time at the station.'
+            if word_count(text) < 40:
+                text += ' These predictions are for planning, not for navigation.'
+            return text
+    return variants[-1]
+
+
+def station_answer_html(plain, noaa, sid):
+    html = E(plain)
+    needle = 'NOAA CO-OPS station ' + sid
+    html = html.replace(needle, '<a href="' + noaa + '">' + needle + '</a>', 1)
+    html = html.replace('MLLW', '<a href="' + DATUM_URL + '">MLLW</a>', 1)
+    return html
+
+
 def tidy(name):
     """NOAA writes some station names in capitals. Keep abbreviations such as USCG."""
     keep = ('USCG', 'NOAA', 'USS', 'ICWW')
@@ -176,12 +210,17 @@ def install(pages, root, add, trips):
             return ''.join(out)
         moon_names = {'new': ('🌑', 'New moon'), 'first-quarter': ('🌓', 'First quarter'), 'full': ('🌕', 'Full moon'), 'last-quarter': ('🌗', 'Last quarter')}
         moon_html = ''.join('<li><span>' + moon_names[p['phase']][0] + '</span><strong>' + moon_names[p['phase']][1] + '</strong><small>' + day_label(p['utc'][:10]) + (' · larger tides' if p['phase'] in ('new', 'full') else ' · smaller tides') + '</small></li>' for p in moon if today <= p['utc'][:10] <= last)
+        answer = station_answer(short, state, s['id'], pattern, mn, len(days), top[1])
+        answer_words = word_count(answer)
+        assert 40 <= answer_words <= 60, (s['path'], answer_words, answer)
+        answer_html = station_answer_html(answer, noaa, s['id'])
         next_spring = next((day_label(p['utc'][:10]) for p in moon if p['phase'] in ('new', 'full') and today <= p['utc'][:10] <= last), '—')
         stats = ('<div><small>Mean tide range</small><strong data-v="%.2f">%.2f ft</strong></div>' % (mn, mn) if mn else '<div><small>Tides on most days</small><strong>' + ('2 high, 2 low' if per_day >= 4 else ('1 high, 1 low' if per_day <= 2 else 'Mixed')) + '</strong></div>') + '<div><small>Highest in ' + str(len(days)) + ' days</small><strong data-v="%.1f">%.1f ft</strong><span>%s</span></div>' % (top[1], top[1], day_label(top[0][:10])) + '<div><small>Lowest in ' + str(len(days)) + ' days</small><strong data-v="%.1f">%.1f ft</strong><span>%s</span></div>' % (low[1], low[1], day_label(low[0][:10])) + '<div><small>Next new or full moon</small><strong>' + next_spring + '</strong><span>larger tides</span></div>'
         osm = 'https://www.openstreetmap.org/?mlat=%.4f&amp;mlon=%.4f#map=12/%.4f/%.4f' % (s['lat'], s['lon'], s['lat'], s['lon'])
         weather = '<section class="conditions-card tide-weather" data-conditions-card data-lat="%s" data-lon="%s" data-salt="false" data-name="%s"><span class="eyebrow">WEATHER AT THE STATION</span><h2>%s weather now</h2><div data-card-weather><p>Scroll to this card to load the forecast.</p></div><div class="conditions-controls"><a href="/tools/weather/">Full fishing weather forecast ↗</a></div></section>' % (s['lat'], s['lon'], E(name, quote=True), E(short))
         body = ('<div class="tide-page" data-tide-page data-tz="' + str(s.get('tz') or 0) + '" data-dst="' + ('0' if s['state'] == 'HI' else '1') + '">'
                 '<section class="tide-hero"><div class="wrap"><span class="eyebrow"><a href="/tides/">TIDE CHARTS</a> / <a href="/tides/' + slug(state) + '/">' + E(state.upper()) + '</a></span><h1>Tide chart for ' + E(name) + ', ' + E(state) + '</h1>'
+                '<aside class="geo-answer-box" aria-label="Quick answer"><p><strong>Quick answer:</strong> ' + answer_html + '</p></aside>'
                 '<p class="tide-lead">High and low tides from NOAA station ' + s['id'] + ', in local time and feet above MLLW. Updated ' + day_label(today) + ', ' + today[:4] + '.</p>'
                 '<h2 id="today" data-today-title>Tide times on ' + day_label(first_day) + '</h2><div class="tide-today" data-today-chips>' + today_cells + '</div>'
                 + X.week_table(days, today, day_label) +
@@ -203,7 +242,7 @@ def install(pages, root, add, trips):
                 '<section id="questions"><h2>' + E(short) + ' tide questions</h2>' + ''.join('<details><summary>' + E(q) + '</summary><p>' + E(a) + '</p></details>' for q, a in faq) + '</section>'
                 '<p class="small tide-source">Source: <a href="' + noaa + '">NOAA tide predictions for station ' + s['id'] + '</a>, ' + E(data['sourceName']) + '. Predictions are not observations and are not for navigation.</p></div>'
                 '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@graph': [
-                    {'@type': 'Article', 'headline': 'Tide chart for ' + name + ', ' + state, 'mainEntityOfPage': 'https://castward.app' + s['path'], 'dateModified': today, 'author': {'@type': 'Organization', 'name': 'Castward', 'url': 'https://castward.app/about/'}, 'citation': [noaa, DATUM_URL, SPRING_URL], 'contentLocation': {'@id': 'https://castward.app' + s['path'] + '#place'}},
+                    {'@type': 'Article', 'headline': 'Tide chart for ' + name + ', ' + state, 'description': answer, 'mainEntityOfPage': 'https://castward.app' + s['path'], 'dateModified': today, 'author': {'@type': 'Organization', 'name': 'Castward', 'url': 'https://castward.app/about/'}, 'citation': [noaa, DATUM_URL, SPRING_URL], 'contentLocation': {'@id': 'https://castward.app' + s['path'] + '#place'}},
                     {'@type': 'Place', '@id': 'https://castward.app' + s['path'] + '#place', 'name': name + ', ' + state, 'identifier': {'@type': 'PropertyValue', 'propertyID': 'NOAA station', 'value': s['id']}, 'geo': {'@type': 'GeoCoordinates', 'latitude': round(s['lat'], 4), 'longitude': round(s['lon'], 4)}},
                     {'@type': 'Dataset', 'name': name + ', ' + state + ' tide predictions', 'description': 'Predicted high and low tide times and heights in feet above MLLW for NOAA station ' + s['id'] + ', ' + first_day + ' to ' + list(days)[-1] + '.', 'url': 'https://castward.app' + s['path'], 'temporalCoverage': first_day + '/' + list(days)[-1], 'variableMeasured': 'Predicted tide height, feet above MLLW', 'isBasedOn': noaa, 'isAccessibleForFree': True, 'creator': {'@type': 'Organization', 'name': 'Castward', 'url': 'https://castward.app/about/'}, 'spatialCoverage': {'@id': 'https://castward.app' + s['path'] + '#place'}},
                     {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}]}).replace('</', '<\\/') + '</script></div>')
@@ -215,6 +254,7 @@ def install(pages, root, add, trips):
             short + ', ' + s['state'] + ' tides: 7-day high/low times, printable calendar and fishing times. NOAA ' + s['id'] + '.',
         ) if len(x) <= 158), short + ', ' + s['state'] + ' tide times and 45-day calendar. NOAA station ' + s['id'] + '.')
         add(s['path'], title, desc, body, 'tool')
+        pages[s['path']]['geoAnswer'] = answer
         pages[s['path']]['atlasAssets'] = assets
         pages[s['path']]['placeName'] = short
         pages[s['path']]['modified'] = today

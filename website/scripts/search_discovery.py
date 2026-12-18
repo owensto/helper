@@ -943,7 +943,14 @@ def feeds(dist, pages, root, origin):
         topics.setdefault(topic, [])
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).
-    topics['Tide charts'] = ['/tides/'] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)
+    # Four discovered station answers lead the compact index. State hubs stay in llms-full.txt.
+    topics['Tide charts'] = [
+        '/tides/florida/key-west/',
+        '/tides/texas/manchester-houston-ship-channel/',
+        '/tides/alaska/homer-coal-point-kachemak-bay/',
+        '/tides/washington/seattle-madison-st-elliott-bay/',
+        '/tides/',
+    ] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)
     lines=['# Castward','','> Global fishing atlas with 804 verified trip guides, 759 species profiles, 272 NOAA CO-OPS tide stations, 191 licence jurisdictions, and 21 free browser field tools.','','Castward publishes destination and preparation information. Each fee, date and limit names the fisheries agency page it came from and the date we checked it. Confirm current rules with the cited fisheries authority.','','Full text corpus, all trip/species summaries, and FAQs: '+origin+'/llms-full.txt','How we check facts and correct errors: '+origin+'/about/','','## Interactive Trip Finder, Tides, Solunar & 3D Rigging Tools','']
     flagship_tools = [
         ('/trips/', 'Instant Trip Finder (804 Verified Waters): Filter global fishing trips by species, water type, and month with packing lists and Amazon gear kits.'),
@@ -1045,6 +1052,11 @@ def feeds(dist, pages, root, origin):
         for q,a in pairs[:8]:
             full += ['Q: '+unescape(re.sub(r'<[^>]+>','',q)), 'A: '+unescape(re.sub(r'<[^>]+>','',a))]
         full.append('')
+    station_bits = [(path, page) for path, page in sorted(pages.items()) if page.get('geoAnswer') and path.startswith('/tides/') and path.count('/') == 4 and not page.get('noindex') and not page.get('redirectTo')]
+    if station_bits:
+        full += ['## NOAA station tide answers', '']
+        for path, page in station_bits:
+            full += ['### ' + page['title'].removesuffix(' | Castward'), origin + path, page['geoAnswer'], '']
     (dist/'llms-full.txt').write_text('\n'.join(full)+'\n')
 
 
