@@ -1,0 +1,42 @@
+"""Verify 1-click embeddable HTML widgets on unprotected Castward tool pages."""
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+from affiliate_expansion import install, PROTECTED_EMBED_SKIP
+
+
+class EmbedWidgetTests(unittest.TestCase):
+    def test_unprotected_tool_gets_one_click_copy_and_dofollow_embed(self):
+        pages = {
+            '/tools/': {'title': 'Fishing tools | Castward', 'body': '<main><h1>Tools</h1></main>'},
+            '/tools/fishing-drag-calculator/': {
+                'title': 'Fishing Reel Drag Calculator | Castward',
+                'body': '<main><h1>Drag</h1></main>',
+            },
+            '/tools/fishing-calendar/': {
+                'title': 'Fishing Calendar | Castward',
+                'body': '<main><h1>Calendar</h1></main>',
+            },
+            '/tools/held-tool/': {
+                'title': 'Held Tool | Castward',
+                'noindex': True,
+                'body': '<main><h1>Held</h1></main>',
+            },
+        }
+        install(pages, 'mediaatlas08-20')
+        drag = pages['/tools/fishing-drag-calculator/']['body']
+        self.assertIn('cw-embed-box', drag)
+        self.assertIn('cw-embed-copy', drag)
+        self.assertIn('Copy embed HTML', drag)
+        self.assertIn('https://castward.app/tools/fishing-drag-calculator/', drag)
+        self.assertNotIn('rel="nofollow"', drag.split('cw-embed-box', 1)[1])
+        self.assertNotIn('cw-embed-box', pages['/tools/']['body'])
+        for skipped in PROTECTED_EMBED_SKIP:
+            self.assertNotIn('cw-embed-box', pages[skipped]['body'])
+        self.assertNotIn('cw-embed-box', pages['/tools/held-tool/']['body'])
+
+
+if __name__ == '__main__':
+    unittest.main()

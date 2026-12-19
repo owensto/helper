@@ -769,6 +769,17 @@ MAX_1214_C4 = {
     ],
 }
 ANSWER_PAGES += [path for paths in MAX_1214_C4.values() for path in paths]
+MAX_1219_C1 = {
+    'Fish and local names': ['/species/goldfish/'],
+    'Fishing licences': [
+        '/fishing-licenses/au-new-south-wales/',
+        '/fishing-licenses/be-belgium/',
+        '/fishing-licenses/bz-national/',
+        '/fishing-licenses/cl-national/',
+        '/fishing-licenses/cz-czechia/',
+    ],
+}
+ANSWER_PAGES += [path for paths in MAX_1219_C1.values() for path in paths]
 ANSWER_PAGES.append('/fishing-licenses/ph/')
 
 FIXED_GEO_QA = [
@@ -940,6 +951,9 @@ def feeds(dist, pages, root, origin):
         topics.setdefault(topic, [])
         topics[topic] += paths
     for topic, paths in MAX_1214_C4.items():
+        topics.setdefault(topic, [])
+        topics[topic] += paths
+    for topic, paths in MAX_1219_C1.items():
         topics.setdefault(topic, [])
         topics[topic] += paths
     # Tide hub, then the state tide pages (the station pages are one click below).

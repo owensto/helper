@@ -1371,6 +1371,9 @@ def _insert_block(body, block):
     return body + '<div class="wrap">' + block + '</div>'
 
 
+PROTECTED_EMBED_SKIP = {'/tools/fishing-calendar/'}
+
+
 def _render_embed_box(path, title):
     url = 'https://castward.app' + path
     clean_title = (title or 'Castward Fishing Tool').split('|')[0].strip()
@@ -1381,12 +1384,24 @@ def _render_embed_box(path, title):
         f'<p style="font-size:12px;margin-top:6px;">Powered by '
         f'<a href="{url}">{E(clean_title)} — Castward</a></p>'
     )
+    copy_js = (
+        "var b=this,d=b.closest('details'),c=d&&d.querySelector('code'),s=d&&d.querySelector('.cw-embed-status');"
+        "if(!c)return;var t=c.textContent||'';"
+        "function done(){b.textContent='Copied HTML';if(s)s.textContent='Embed code copied to clipboard.';setTimeout(function(){b.textContent='Copy embed HTML';if(s)s.textContent='';},2400);}"
+        "if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');document.body.removeChild(a);done();});}"
+        "else{var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');document.body.removeChild(a);done();}"
+    )
     return (
         '<details class="prose-block cw-embed-box" style="margin:1.25rem 0;padding:1rem 1.2rem;'
         'background:#f7f7ef;border:1px solid #d7dccb;border-radius:12px;">'
         '<summary style="cursor:pointer;font-weight:700;color:#173a2f;">'
         '&lt;/&gt; Embed this free fishing tool on your site or club page</summary>'
         '<p class="small" style="margin:.6rem 0;">Copy and paste this HTML snippet to add the live calculator to your blog, marina site, or fishing forum:</p>'
+        '<div style="display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin:.5rem 0 .65rem;">'
+        '<button type="button" class="btn outline cw-embed-copy" style="padding:.42rem .85rem;font-size:.86rem;" '
+        f'onclick="{E(copy_js, quote=True)}">Copy embed HTML</button>'
+        '<span class="small cw-embed-status" role="status" aria-live="polite" style="color:#173a2f;"></span>'
+        '</div>'
         '<pre style="overflow-x:auto;background:#fff;border:1px solid #cad3bc;border-radius:8px;padding:.75rem;font-size:.82rem;">'
         '<code>' + E(snippet) + '</code></pre>'
         '</details>'
@@ -1404,6 +1419,11 @@ def install(pages, tag):
             page['body'] = _insert_block(page['body'], block)
             page['affiliateItems'] = spec['items']
             count += 1
-        if path.startswith('/tools/') and path != '/tools/' and 'cw-embed-box' not in page['body']:
+        if (
+            path.startswith('/tools/')
+            and path != '/tools/'
+            and path not in PROTECTED_EMBED_SKIP
+            and 'cw-embed-box' not in page['body']
+        ):
             page['body'] = _insert_block(page['body'], _render_embed_box(path, page.get('title', '')))
     return count

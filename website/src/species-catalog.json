@@ -113244,7 +113244,134 @@
           "note": "Check the rules for the exact water, date, licence and fish identification. This link does not establish an open season."
         }
       ],
-      "referenceRole": "game fish"
+      "referenceRole": "game fish",
+      "searchAnswer": {
+        "title": "Wild goldfish (Carassius auratus): ID, size & carp guide",
+        "description": "Identify wild goldfish (Carassius auratus) vs common carp: no barbels, serrated dorsal and anal spines, 48 cm max length, and USGS ecological impact.",
+        "updated": "2026-12-19",
+        "answer": "Wild goldfish (Carassius auratus) are native to East Asia and now established across North America, Europe, and Australia. Unlike common carp, goldfish lack mouth barbels and carry a stiff, serrated spine at the front of both dorsal and anal fins. USGS documents wild fish up to 48 cm TL and 1.6 kg.",
+        "question": "What is a wild goldfish and how do you identify it?",
+        "facts": [
+          [
+            "Scientific name",
+            "Carassius auratus (Linnaeus, 1758)"
+          ],
+          [
+            "Key ID marks",
+            "Elongated, stocky body with 15 to 21 dorsal rays, 25 to 31 lateral-line scales, and a stiff serrated spine at the origin of both dorsal and anal fins"
+          ],
+          [
+            "Mouth barbels",
+            "None — separates wild goldfish from common carp (Cyprinus carpio), which carry two pairs of barbels"
+          ],
+          [
+            "Wild coloration",
+            "Varies from bright gold to olive-green, bronze, or creamy white in established feral waters"
+          ],
+          [
+            "Maximum size",
+            "48.0 cm total length (about 18.9 in) and 1.6 kg published maximum weight; common length is 10.0 cm TL"
+          ],
+          [
+            "Lifespan",
+            "Usual lifespan 6 to 7 years, with 30 years noted by USGS and 41 years maximum reported age in FishBase"
+          ],
+          [
+            "Ecological impact",
+            "Bottom feeding stirs sediment, raises turbidity, uproots aquatic plants, and fuels algae blooms in invaded lakes"
+          ]
+        ],
+        "factSources": [
+          "https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=508",
+          "https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=508",
+          "https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=508",
+          "https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=508",
+          "https://www.fishbase.se/summary/Carassius-auratus.html",
+          "https://www.fishbase.se/summary/Carassius-auratus.html",
+          "https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=508"
+        ],
+        "tables": [
+          {
+            "question": "How do wild goldfish compare with common carp?",
+            "intro": "Feral goldfish often revert to olive-bronze coloration and are frequently mistaken for juvenile common carp. Check mouth barbels, fin spines, and lateral-line scale counts first.",
+            "columns": [
+              "Trait",
+              "Wild goldfish (Carassius auratus)",
+              "Common carp (Cyprinus carpio)"
+            ],
+            "rows": [
+              [
+                "Mouth barbels",
+                "Absent (0 barbels)",
+                "Present (2 pairs near mouth corners)"
+              ],
+              [
+                "Dorsal and anal spines",
+                "Stiff, serrated spine at origin of both fins",
+                "Serrated spine at dorsal and anal fin origins"
+              ],
+              [
+                "Lateral-line scales",
+                "25 to 31 scales in a complete lateral series",
+                "Typically 32 to 38 scales"
+              ],
+              [
+                "Color in wild waters",
+                "Olive-green, bronze, gold, or creamy white",
+                "Golden-olive to brassy brown"
+              ],
+              [
+                "Published maximum length",
+                "48.0 cm TL (1.6 kg max weight)",
+                "Commonly exceeds 80 cm TL in large waters"
+              ]
+            ],
+            "sources": [
+              [
+                "USGS Nonindigenous Aquatic Species: Carassius auratus",
+                "https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=508"
+              ],
+              [
+                "FishBase: Carassius auratus summary",
+                "https://www.fishbase.se/summary/Carassius-auratus.html"
+              ]
+            ],
+            "note": "Never release live aquarium or bait goldfish into public waters; check your state or provincial invasive-species rules before handling or retaining feral fish."
+          }
+        ],
+        "faq": [
+          [
+            "How big do wild goldfish grow in lakes and ponds?",
+            "FishBase lists a published maximum total length of 48.0 cm (about 18.9 inches) and a maximum published weight of 1.6 kg (about 3.5 lb), while typical individuals average around 10 cm TL."
+          ],
+          [
+            "How can you tell a wild goldfish from a common carp?",
+            "Look at the corners of the mouth first: wild goldfish have no barbels, whereas common carp have two pairs of fleshy barbels. Goldfish also have fewer lateral-line scales (25 to 31) and carry stiff serrated spines at the dorsal and anal fin origins."
+          ],
+          [
+            "Are wild goldfish always orange or gold?",
+            "No. USGS notes that wild populations vary widely from gold to olive-green or creamy white, so feral fish often blend in with native minnows and juvenile carp."
+          ],
+          [
+            "Why do wildlife agencies warn against releasing goldfish?",
+            "USGS reports that introduced goldfish form dense populations, stir bottom sediment, increase turbidity, uproot aquatic vegetation, and outcompete native fish species."
+          ],
+          [
+            "How long do goldfish live?",
+            "USGS cites a usual lifespan of 6 to 7 years with up to 30 years recorded in literature, and FishBase records a maximum reported age of 41 years."
+          ]
+        ],
+        "sources": [
+          [
+            "USGS Nonindigenous Aquatic Species: Goldfish (Carassius auratus)",
+            "https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=508"
+          ],
+          [
+            "FishBase: Carassius auratus species summary",
+            "https://www.fishbase.se/summary/Carassius-auratus.html"
+          ]
+        ]
+      }
     },
     {
       "id": "goldflag-jobfish",
