@@ -1371,16 +1371,39 @@ def _insert_block(body, block):
     return body + '<div class="wrap">' + block + '</div>'
 
 
+def _render_embed_box(path, title):
+    url = 'https://castward.app' + path
+    clean_title = (title or 'Castward Fishing Tool').split('|')[0].strip()
+    snippet = (
+        f'<iframe src="{url}" width="100%" height="720" '
+        f'style="border:1px solid #d7dccb;border-radius:12px;" loading="lazy" '
+        f'title="{E(clean_title, quote=True)}"></iframe>'
+        f'<p style="font-size:12px;margin-top:6px;">Powered by '
+        f'<a href="{url}">{E(clean_title)} — Castward</a></p>'
+    )
+    return (
+        '<details class="prose-block cw-embed-box" style="margin:1.25rem 0;padding:1rem 1.2rem;'
+        'background:#f7f7ef;border:1px solid #d7dccb;border-radius:12px;">'
+        '<summary style="cursor:pointer;font-weight:700;color:#173a2f;">'
+        '&lt;/&gt; Embed this free fishing tool on your site or club page</summary>'
+        '<p class="small" style="margin:.6rem 0;">Copy and paste this HTML snippet to add the live calculator to your blog, marina site, or fishing forum:</p>'
+        '<pre style="overflow-x:auto;background:#fff;border:1px solid #cad3bc;border-radius:8px;padding:.75rem;font-size:.82rem;">'
+        '<code>' + E(snippet) + '</code></pre>'
+        '</details>'
+    )
+
+
 def install(pages, tag):
     count = 0
     for path, page in pages.items():
         if page.get('redirectTo') or page.get('noindex'):
             continue
         spec = selected(path, page['body'])
-        if not spec:
-            continue
-        block = _render_block(spec, tag, path)
-        page['body'] = _insert_block(page['body'], block)
-        page['affiliateItems'] = spec['items']
-        count += 1
+        if spec:
+            block = _render_block(spec, tag, path)
+            page['body'] = _insert_block(page['body'], block)
+            page['affiliateItems'] = spec['items']
+            count += 1
+        if path.startswith('/tools/') and path != '/tools/' and 'cw-embed-box' not in page['body']:
+            page['body'] = _insert_block(page['body'], _render_embed_box(path, page.get('title', '')))
     return count
