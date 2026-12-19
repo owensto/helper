@@ -7,6 +7,7 @@ from datetime import date, datetime, timedelta
 from html import escape as E
 
 import tide_extras as X
+from tide_images import tide_state_figure
 
 STATES = {'AK': 'Alaska', 'AL': 'Alabama', 'CA': 'California', 'CT': 'Connecticut', 'DE': 'Delaware', 'FL': 'Florida', 'GA': 'Georgia', 'HI': 'Hawaii', 'LA': 'Louisiana', 'MA': 'Massachusetts', 'MD': 'Maryland', 'ME': 'Maine', 'MS': 'Mississippi', 'NC': 'North Carolina', 'NH': 'New Hampshire', 'NJ': 'New Jersey', 'NY': 'New York', 'OR': 'Oregon', 'PA': 'Pennsylvania', 'RI': 'Rhode Island', 'SC': 'South Carolina', 'TX': 'Texas', 'VA': 'Virginia', 'WA': 'Washington'}
 DATUM_URL = 'https://tidesandcurrents.noaa.gov/datum_options.html'
@@ -392,7 +393,7 @@ def install(pages, root, add, trips):
                 + geo_box +
                 '<p class="tide-lead">Tide times for ' + str(len(group)) + ' NOAA tide ' + many + ' in ' + E(g) + '. Each card gives the tides on ' + day_label(first_day) + ' and the mean tide range. Open a station for its 45-day tide chart.</p>'
                 + X.state_text(g, group, pr).replace('<p>', '<p class="tide-lead">', 1) + '<div class="tide-stats">' + tiles + '</div></div></section>'
-                '<div class="wrap tide-body"><section class="state-top"><div><h2>' + E(g) + ' tide times by station</h2>'
+                '<div class="wrap tide-body">' + tide_state_figure(slug(g)) + '<section class="state-top"><div><h2>' + E(g) + ' tide times by station</h2>'
                 + ('<div class="state-tools"><input type="search" placeholder="Filter stations" aria-label="Filter stations" data-state-filter><div class="seg" role="group" aria-label="Sort stations"><button type="button" data-sort="north" aria-pressed="true">North to south</button><button type="button" data-sort="name">A to Z</button><button type="button" data-sort="range">Largest range</button></div></div>' if len(group) > 3 else '')
                 + '<p class="small" data-state-note>Times are local time at each station. Heights are in feet above MLLW.</p><div class="state-soon" data-state-soon hidden><h3>Next tides in ' + E(g) + '</h3><ol></ol></div></div>' + (state_map() if len(group) > 1 else '') + '</section>'
                 '<ul class="state-cards" data-state-cards>' + ''.join(state_card(s) for s in sorted(group, key=lambda s: order[s['id']])) + '</ul>'
