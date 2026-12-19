@@ -1396,7 +1396,7 @@ def _render_embed_box(path, title):
         'background:#f7f7ef;border:1px solid #d7dccb;border-radius:12px;">'
         '<summary style="cursor:pointer;font-weight:700;color:#173a2f;">'
         '&lt;/&gt; Embed this free fishing tool on your site or club page</summary>'
-        '<p class="small" style="margin:.6rem 0;">Copy and paste this HTML snippet to add the live calculator to your blog, marina site, or fishing forum:</p>'
+        '<p class="small" style="margin:.6rem 0;">Copy and paste this HTML snippet to add this live tool to your blog, marina site, or fishing forum:</p>'
         '<div style="display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin:.5rem 0 .65rem;">'
         '<button type="button" class="btn outline cw-embed-copy" style="padding:.42rem .85rem;font-size:.86rem;" '
         f'onclick="{E(copy_js, quote=True)}">Copy embed HTML</button>'
