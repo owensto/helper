@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from affiliate_expansion import install, PROTECTED_EMBED_SKIP
+from affiliate_expansion import install, PROTECTED_EMBED_SKIP, EXTRA_EMBED_PATHS
 
 
 class EmbedWidgetTests(unittest.TestCase):
@@ -14,6 +14,10 @@ class EmbedWidgetTests(unittest.TestCase):
             '/tools/fishing-drag-calculator/': {
                 'title': 'Fishing Reel Drag Calculator | Castward',
                 'body': '<main><h1>Drag</h1></main>',
+            },
+            '/fishing-licenses/non-resident-prices/': {
+                'title': 'Non-Resident Fishing License Prices | Castward',
+                'body': '<main><h1>Non-Resident Prices</h1></main>',
             },
             '/tools/fishing-calendar/': {
                 'title': 'Fishing Calendar | Castward',
@@ -33,6 +37,11 @@ class EmbedWidgetTests(unittest.TestCase):
         self.assertIn('https://castward.app/tools/fishing-drag-calculator/', drag)
         self.assertNotIn('rel="nofollow"', drag.split('cw-embed-box', 1)[1])
         self.assertNotIn('cw-embed-box', pages['/tools/']['body'])
+        for extra in EXTRA_EMBED_PATHS:
+            body = pages[extra]['body']
+            self.assertIn('cw-embed-box', body)
+            self.assertIn('https://castward.app' + extra, body)
+            self.assertNotIn('rel="nofollow"', body.split('cw-embed-box', 1)[1])
         for skipped in PROTECTED_EMBED_SKIP:
             self.assertNotIn('cw-embed-box', pages[skipped]['body'])
         self.assertNotIn('cw-embed-box', pages['/tools/held-tool/']['body'])

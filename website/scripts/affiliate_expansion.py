@@ -1092,6 +1092,138 @@ CURATED_KITS = {
             ('12–16 lb Fluorocarbon Saltwater Leader & Tippet', '16 lb fluorocarbon saltwater fly tippet', 'Low-visibility abrasion resistance over coral rubble and shallow turtle grass.'),
         ],
     },
+    '/species/red-grouper/': {
+        'eyebrow': 'Pro tackle setup: red grouper',
+        'title': 'Bottom-Fishing Tackle for Reef & Ledge Red Grouper',
+        'intro': 'Heavy-drag conventional reels, abrasion-proof fluorocarbon leaders, and reef-safe descending gear built for Gulf and Atlantic limestone ledges.',
+        'items': [
+            ('Conventional Bottom-Fishing Reel (50–65 lb Braid Class)', 'conventional saltwater bottom fishing reel 50 lb', 'High-torque gears and smooth carbon drag turn hard-pulling reef grouper away from rock ledges.'),
+            ('Seaguar Fluorocarbon Saltwater Leader (60–80 lb)', 'Seaguar fluorocarbon saltwater leader 60 lb', 'Stands up to sharp coral edges, limestone crevices, and abrasive grouper jaws.'),
+            ('Non-Offset Inline Circle Hooks (7/0–9/0)', 'inline non offset circle hooks 8/0 saltwater', 'Meets federal and state reef-fish natural-bait circle hook rules for clean corner-of-mouth hooksets.'),
+            ('Fish Descending Device with Heavy Release Weight', 'fish descending device barotrauma saltwater release', 'Required on many reef boats to return undersized or closed-season grouper safely to bottom depth.'),
+        ],
+    },
+    '/species/golden-redfish/': {
+        'eyebrow': 'Pro tackle setup: golden redfish',
+        'title': 'Deep-Water Jigging & Bait Tackle for Golden Redfish',
+        'intro': 'Low-stretch braided mainline, heavy vertical jigs, and saltwater-sealed reels designed for deep North Atlantic rocky slopes.',
+        'items': [
+            ('PowerPro Spectra Braided Fishing Line (40–50 lb)', 'PowerPro Spectra braided fishing line 50 lb', 'Minimal line stretch keeps bottom contact crisp in deep offshore currents.'),
+            ('Heavy Vertical Metal Jigging Lures (150–300 g)', 'deep water saltwater vertical metal jig 200g', 'Reaches deep coldwater ledges quickly with strong flutter on the drop.'),
+            ('Heavy-Duty Fluorocarbon Leader (40–60 lb)', 'Seaguar fluorocarbon leader 50 lb saltwater', 'Resists rocky bottom structure and sharp dorsal spines on deep-drop multi-hook rigs.'),
+            ('Corrosion-Resistant Saltwater Pliers & Dehooker', 'stainless saltwater fishing pliers hook remover', 'Handles spiny deepwater catches cleanly without nicking fingers or leaders.'),
+        ],
+    },
+    '/species/blue-marlin/': {
+        'eyebrow': 'Pro tackle setup: blue marlin',
+        'title': 'Offshore Big-Game Essentials for Blue Marlin',
+        'intro': 'Personal offshore optics, rigging hardware, and heavy leader tools that complement a charter boat’s 50W–80W trolling spread.',
+        'items': [
+            ('Costa Polarized Blue-Mirror Offshore Sunglasses', 'Costa Del Mar polarized blue mirror offshore sunglasses', 'Cuts open-ocean glare so you spot billfish lit up behind teasers and outrigger baits.'),
+            ('Heavy Offshore Wire-Gripper & Crimping Pliers', 'heavy duty fishing crimping tool pliers saltwater', 'Builds clean mono and fluorocarbon wind-on connections for heavy trolling leaders.'),
+            ('Non-Offset Inline Billfish Circle Hooks (9/0–11/0)', 'inline saltwater circle hooks 10/0 billfish', 'Matches tournament and federal billfish natural-bait circle-hook regulations for healthy releases.'),
+            ('UPF 50+ Breathable Offshore Sun Hoodie & Gloves', 'upf 50 offshore fishing sun hoodie rigging gloves', 'Protects against full-day open-deck UV reflection and leader friction.'),
+        ],
+    },
+    '/species/atlantic-sailfish/': {
+        'eyebrow': 'Pro tackle setup: Atlantic sailfish',
+        'title': 'Live-Bait & Kite Tackle Essentials for Atlantic Sailfish',
+        'intro': 'Light-tackle conventional gear, non-offset circle hooks, and glare-cutting blue-mirror optics built for winter reef-edge sailfish runs.',
+        'items': [
+            ('Non-Offset Inline Sailfish Circle Hooks (6/0–7/0)', 'inline non offset saltwater circle hooks 7/0', 'Promotes clean jaw hooksets on live-bait kite and flatline drops for fast boatside release.'),
+            ('Seaguar Fluorocarbon Leader (50–60 lb)', 'Seaguar fluorocarbon leader 50 lb saltwater', 'Stays low-visibility in clear Gulf Stream water while resisting rough sailfish bills.'),
+            ('Costa Polarized Blue-Mirror Offshore Sunglasses', 'Costa Del Mar polarized blue mirror sunglasses', 'Tracks subtle bait showers, color changes, and free-jumping sailfish along reef edges.'),
+            ('Saltwater Dehooking Tool & Rigging Gloves', 'saltwater billfish dehooking tool fishing gloves', 'Keeps hands safe while unhooking lit-up sailfish water-side without lifting them aboard.'),
+        ],
+    },
+    '/species/albacore/': {
+        'eyebrow': 'Pro tackle setup: albacore tuna',
+        'title': 'Offshore Trolling & Live-Bait Tackle for Albacore',
+        'intro': 'Smooth-drag two-speed reels, fluorocarbon live-bait leaders, and feathered trolling clones built for fast Pacific and Atlantic tuna schools.',
+        'items': [
+            ('Penn Fathom / Saltwater Lever-Drag Reel (25–40 lb Class)', 'Penn saltwater lever drag fishing reel', 'Delivers steady drag pressure during sustained open-ocean albacore runs.'),
+            ('Seaguar Blue Label Fluorocarbon Leader (30–40 lb)', 'Seaguar Blue Label fluorocarbon leader 30 lb', 'Stealthy connection for live anchovy or sardine fly-lining once a school holds near the boat.'),
+            ('Offshore Tuna Feathered Trolling Lures & Cedar Plugs', 'albacore tuna trolling feather lures cedar plug', 'Classic surface trolling spread to locate fast-moving temperate tuna schools.'),
+            ('Polarized Blue-Mirror Offshore Fishing Sunglasses', 'polarized blue mirror offshore fishing sunglasses', 'Spots diving terns, temperature breaks, and offshore surface jumpers.'),
+        ],
+    },
+    '/species/bigeye-tuna/': {
+        'eyebrow': 'Pro tackle setup: bigeye tuna',
+        'title': 'Canyon Trolling & Chunking Gear for Bigeye Tuna',
+        'intro': 'Heavy canyon leaders, high-capacity braided backing, and dawn-to-dusk offshore optics for deep shelf-edge tuna.',
+        'items': [
+            ('Heavy Fluorocarbon Offshore Leader (80–130 lb)', 'Seaguar fluorocarbon leader 100 lb saltwater', 'Essential abrasion margin for long canyon battles and rough tuna mouths.'),
+            ('PowerPro Hollow-Core / Heavy Braided Backing (80–100 lb)', 'PowerPro braided fishing line 80 lb offshore', 'Maximizes spool capacity on 50-class offshore trolling and chunking reels.'),
+            ('Heavy-Duty Inline Tuna Circle Hooks (7/0–9/0)', 'heavy duty inline circle hooks 8/0 tuna', 'Holds deep canyon chunk baits cleanly with strong hookset geometry.'),
+            ('Offshore Fighting Harness / Gimbal Belt', 'offshore fishing fighting belt gimbal harness', 'Stabilizes the rod butt during prolonged deep-water bigeye slugfests.'),
+        ],
+    },
+    '/species/arctic-grayling/': {
+        'eyebrow': 'Pro tackle setup: Arctic grayling',
+        'title': 'Ultralight Fly & Spin Tackle for Arctic Grayling',
+        'intro': 'Crisp 3- to 4-weight fly rods, barbless dry flies, and fine tippet tailored to clear northern rivers and tundra creeks.',
+        'items': [
+            ('4-Weight 4-Piece Travel Fly Rod & Reel Combo', '4 weight 4 piece travel fly rod reel combo', 'Packs cleanly for bush flights and casts dry flies delicately across clear northern runs.'),
+            ('Barbless Dry Fly & Small Nymph Assortment (Sizes 14–18)', 'barbless dry fly nymph assortment trout grayling', 'Matches midges, caddis, and small mayflies while respecting barbless catch-and-release rules.'),
+            ('5X–6X Fluorocarbon Fly Tippet Spools', '5x 6x fluorocarbon fly fishing tippet', 'Fine diameter drifts naturally across glassy clear pools without spooking finicky fish.'),
+            ('Rubber-Mesh Trout & Grayling Landing Net', 'rubber mesh trout landing net lightweight', 'Protects delicate dorsal sails and scales during quick wet-hand releases.'),
+        ],
+    },
+    '/species/black-seabass/': {
+        'eyebrow': 'Pro tackle setup: black sea bass',
+        'title': 'Wreck & Reef Bottom Tackle for Black Sea Bass',
+        'intro': 'Sensitive braided line, hi-lo bottom rigs, and sturdy bump boards built for Atlantic artificial reefs and rocky structure.',
+        'items': [
+            ('PowerPro Spectra Braided Line (20–30 lb)', 'PowerPro Spectra braided fishing line 20 lb', 'Zero-stretch sensitivity detects crisp taps right above wrecks and rock piles.'),
+            ('Saltwater Bucktail Jigs & Vertical Metal Jigs (1–3 oz)', 'saltwater bucktail jigs 2 oz sea bass', 'Triggers aggressive strikes from larger knothead sea bass over hard bottom.'),
+            ('Hi-Lo Bottom Rig & Bank Sinker Assortment (2–6 oz)', 'saltwater bottom fishing hi lo rigs bank sinkers', 'Holds clams or squid steady on the bottom across changing coastal tidal drift.'),
+            ('Aluminum Rigid Fish Bump Board Ruler (24 in)', 'aluminum fishing bump board ruler 24 inch', 'Verifies exact state total-length minimums excluding the tail filament.'),
+        ],
+    },
+    '/species/florida-pompano/': {
+        'eyebrow': 'Pro tackle setup: Florida pompano',
+        'title': 'Surf-Casting & Goofy-Jig Tackle for Florida Pompano',
+        'intro': 'Long surf rods, double-drop pompano rigs, and chartreuse-pink jigs matched to clean Gulf and Atlantic beach troughs.',
+        'items': [
+            ('9–10 ft Medium Surf Spinning Rod & Sealed Reel', '10 ft medium surf spinning rod reel combo', 'Launches sputnik sinkers and double-drop rigs cleanly into the outer sandbar trough.'),
+            ('Double-Drop Pompano Surf Rigs with Floats & Circle Hooks', 'florida pompano surf fishing rigs floats circle hooks', 'Keeps sand fleas or cut shrimp suspended just above crabs in the surf wash.'),
+            ('Sputnik & Pyramid Surf Sinkers (2–4 oz)', 'sputnik pyramid surf fishing sinkers 3 oz', 'Anchors bait rigs firmly in brisk longshore surf current.'),
+            ('3/8–1/2 oz Pompano Jigs with Teaser', 'florida pompano jigs chartreuse pink 3/8 oz', 'Effective sight-casting lure for clear passes, piers, and calm beach troughs.'),
+        ],
+    },
+    '/species/crevalle-jack/': {
+        'eyebrow': 'Pro tackle setup: jack crevalle',
+        'title': 'Heavy Inshore Tackle for Hard-Pulling Jack Crevalle',
+        'intro': 'High-drag saltwater spinning combos, 30 lb braid, and tough topwater plugs built for explosive coastal surface blitzes.',
+        'items': [
+            ('Penn Battle III 4000–5000 Saltwater Spinning Combo', 'Penn Battle III saltwater spinning combo 4000 5000', 'Rigid metal frame and carbon drag handle relentless head-shakes and long canal runs.'),
+            ('PowerPro Spectra Braided Line (30 lb)', 'PowerPro Spectra braided fishing line 30 lb', 'Casts heavy topwaters and spoons far into erupting offshore or inlet blitzes.'),
+            ('Topwater Popper & Walk-the-Dog Saltwater Plugs', 'saltwater topwater popper lure inshore jack', 'Through-wired plugs draw violent surface strikes around seawalls, bridges, and passes.'),
+            ('Seaguar Blue Label Fluorocarbon Leader (30–40 lb)', 'Seaguar Blue Label fluorocarbon leader 40 lb', 'Protects against bridge barnacles and seawall pilings during bulldoggish runs.'),
+        ],
+    },
+    '/species/great-barracuda/': {
+        'eyebrow': 'Pro tackle setup: great barracuda',
+        'title': 'Toothy-Predator Flats & Reef Tackle for Great Barracuda',
+        'intro': 'Single-strand wire leaders, fast-retrieve tube lures, and long-nose pliers built for razor-sharp teeth on tropical flats and wrecks.',
+        'items': [
+            ('Single-Strand Stainless Wire Leader (40–60 lb)', 'stainless steel single strand wire fishing leader', 'Prevents instant bite-offs from barracuda fangs on both flats and offshore reefs.'),
+            ('Saltwater Tube Lures for Barracuda (Green/Orange)', 'barracuda tube lures saltwater flats', 'High-speed skipping profile triggers fierce reaction strikes across shallow sand flats.'),
+            ('Penn Battle III 4000 Saltwater Spinning Combo', 'Penn Battle III saltwater spinning combo 4000', 'Fast line retrieve keeps tube lures planing while smooth drag cushions blazing runs.'),
+            ('Long-Nose Stainless Hook-Remover Pliers (9–11 in)', '11 inch long nose saltwater fishing pliers', 'Keeps fingers well clear of razor teeth during fast boatside hook removal.'),
+        ],
+    },
+    '/species/burbot/': {
+        'eyebrow': 'Pro tackle setup: burbot',
+        'title': 'Night Ice-Fishing & Coldwater Tackle for Burbot',
+        'intro': 'Glow-in-the-dark jigging spoons, sturdy medium-heavy ice combos, and headlamps built for after-dark winter burbot sessions.',
+        'items': [
+            ('Medium-Heavy Ice Fishing Rod & Reel Combo (32–36 in)', 'medium heavy ice fishing rod reel combo 36 inch', 'Strong backbone lifts heavy bottom-hugging burbot cleanly through deep winter ice holes.'),
+            ('Glow-in-the-Dark Rattling Jigging Spoons (3/8–3/4 oz)', 'glow ice fishing jigging spoons rattling 1/2 oz', 'Pounds the mud or gravel bottom to call in nocturnal burbot with flash and vibration.'),
+            ('UV Glow Lure Charge Flashlight & Waterproof Headlamp', 'waterproof fishing headlamp uv glow lure charger', 'Keeps glow lures bright and hands free during sub-freezing night bites.'),
+            ('Heavy-Duty Ice Safety Picks & Insulated Grip Gloves', 'ice fishing safety picks waterproof winter gloves', 'Baseline personal safety and warm grip for late-night walks across frozen lakes.'),
+        ],
+    },
     '/tools/': {
         'eyebrow': 'FIELD MEASUREMENT & SAFETY ESSENTIALS',
         'title': 'Core measuring, rigging, and safety tools for every tackle bag',
@@ -1372,6 +1504,7 @@ def _insert_block(body, block):
 
 
 PROTECTED_EMBED_SKIP = {'/tools/fishing-calendar/'}
+EXTRA_EMBED_PATHS = {'/fishing-licenses/non-resident-prices/'}
 
 
 def _render_embed_box(path, title):
@@ -1420,8 +1553,10 @@ def install(pages, tag):
             page['affiliateItems'] = spec['items']
             count += 1
         if (
-            path.startswith('/tools/')
-            and path != '/tools/'
+            (
+                (path.startswith('/tools/') and path != '/tools/')
+                or path in EXTRA_EMBED_PATHS
+            )
             and path not in PROTECTED_EMBED_SKIP
             and 'cw-embed-box' not in page['body']
         ):
