@@ -12,7 +12,7 @@ import tide_images as TI
 class TideImagesTest(unittest.TestCase):
     def test_tide_state_figures_render_with_real_assets(self):
         data = json.loads((ROOT / 'src/tide-images.json').read_text())['images']
-        self.assertGreaterEqual(len(data), 12)
+        self.assertGreaterEqual(len(data), 15)
         for slug, pic in data.items():
             html = TI.tide_state_figure(slug)
             self.assertIn('class="tide-state-figure"', html)
