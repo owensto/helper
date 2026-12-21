@@ -19,6 +19,10 @@ class EmbedWidgetTests(unittest.TestCase):
                 'title': 'Non-Resident Fishing License Prices | Castward',
                 'body': '<main><h1>Non-Resident Prices</h1></main>',
             },
+            '/fishing-licenses/free-fishing-days/': {
+                'title': 'Free Fishing Days 2027 by State | Castward',
+                'body': '<main><h1>Free Fishing Days</h1></main>',
+            },
             '/tools/fishing-calendar/': {
                 'title': 'Fishing Calendar | Castward',
                 'body': '<main><h1>Calendar</h1></main>',

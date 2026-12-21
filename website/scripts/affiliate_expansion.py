@@ -1510,6 +1510,160 @@ CURATED_KITS = {
             ('Long-Nose Dehooking Pliers & Waterproof Dawn/Dusk Headlamp', 'long nose fishing pliers waterproof headlamp', 'Safely unhooks toothy zander during prime twilight and after-dark feeding windows.'),
         ],
     },
+    '/species/alligator-gar/': {
+        'eyebrow': 'Pro tackle setup: alligator gar',
+        'title': 'Heavy Wire-Leader & Free-Spool Tackle for Alligator Gar',
+        'intro': 'Heavy-action baitcasting combos, 65–80 lb braid, and kink-resistant steel wire leaders handle long soaking runs and bony jaws without cut-offs.',
+        'items': [
+            ('7 ft–8 ft Heavy Conventional or Catfish Rod & Baitfeeder Reel', 'heavy action catfish rod baitfeeder reel combo', 'Lets gar run cleanly with cut bait before you engage the spool and drive a solid hookset.'),
+            ('65–80 lb Braided Mainline & 100 lb Coated Steel Wire Leader', '80 lb braided fishing line 100 lb steel wire leader', 'Resists jagged gar teeth and submerged cypress roots along slow river bends and bayous.'),
+            ('Heavy-Wire 4/0–6/0 Treble or Inline Circle Hooks & Large Floats', 'heavy duty 4/0 treble hooks large slip float gar', 'Suspends natural cut shad or carp cleanly off muddy river bottoms.'),
+            ('Long-Reach Heavy Dehooking Pliers & Cut-Resistant Landing Gloves', 'long reach stainless fishing hook remover pliers gloves', 'Protects your hands during safe boatside catch-and-release of trophy gar.'),
+        ],
+    },
+    '/species/arapaima/': {
+        'eyebrow': 'Pro tackle setup: arapaima',
+        'title': 'Heavy-Duty Amazon Swimbaits & Fly Tackle for Arapaima',
+        'intro': 'Reinforced 80–100 lb braided outfits, single-hook jungle swimbaits, and 11–12 wt fly gear built to survive violent gill-plate shakes and submerged timber.',
+        'items': [
+            ('Heavy-Action Travel Rod & High-Drag 6000–8000 Reel', 'heavy travel fishing rod 8000 saltwater spinning reel', 'Packs cleanly for remote Amazon basin lodges while delivering steady stopping power.'),
+            ('80–100 lb Braided Mainline & 100 lb Fluorocarbon Shock Leader', '80 lb braided fishing line 100 lb fluorocarbon leader', 'Protects against rough gill plates and sunken rainforest branches during blistering runs.'),
+            ('7–9 in Reinforced Single-Hook Swimbaits & Jungle Poppers', 'heavy duty swimbait single hook amazon peacock arapaima', 'Upgraded split rings and strong inline single hooks hold up under crushing jaw pressure.'),
+            ('11–12 wt Saltwater Fly Rod, Tropical Floating Line & Baitfish Flies', '12wt fly rod tropical floating fly line tarpon arapaima', 'Delivers large 6-inch articulated streamers accurately to rolling fish in calm oxbow lagoons.'),
+        ],
+    },
+    '/species/atlantic-goliath-grouper/': {
+        'eyebrow': 'Pro tackle setup: atlantic goliath grouper',
+        'title': 'Heavy Reef Catch-and-Release Tackle for Goliath Grouper',
+        'intro': 'Stand-up 80–130 lb conventional rigs, non-offset circle hooks, and rapid reef-release gear built to turn massive reef fish quickly and release them safely.',
+        'items': [
+            ('Stand-Up 80–130 lb Conventional Boat Rod & Lever-Drag Reel', 'stand up 80 lb offshore conventional rod lever drag reel', 'Delivers immediate locked-down lift to keep grouper out of wrecks and bridge pilings.'),
+            ('130–200 lb Hollow-Core Braid & 200–300 lb Monofilament Leader', '130 lb braided fishing line 200 lb mono leader', 'Withstands jagged barnacles, wreck steel, and abrasive coral structure.'),
+            ('12/0–16/0 Non-Offset Inline Circle Hooks & Heavy Fighting Belt', '16/0 inline circle hooks offshore fighting belt', 'Promotes clean jaw-corner hooksets and supports your hips on heavy vertical pulls.'),
+            ('Heavy-Duty Descending Device & Long-Handle Dehooker', 'heavy duty fish descending device offshore dehooker', 'Helps return protected deep-reef grouper safely to bottom pressure after quick boatside release.'),
+        ],
+    },
+    '/species/atlantic-halibut/': {
+        'eyebrow': 'Pro tackle setup: atlantic halibut',
+        'title': 'Deep-Drop Jigging & Circle-Hook Tackle for Atlantic Halibut',
+        'intro': 'Stout slow-pitch or boat jigging rods, 65–80 lb braid, and heavy spreader-bar rigs built to hold bottom in deep North Atlantic current.',
+        'items': [
+            ('Heavy Boat Jigging Rod & High-Capacity Two-Speed Lever-Drag Reel', 'heavy boat jigging rod two speed lever drag reel', 'Handles 16–32 oz lead weights and shifts into low gear for steady lifts off deep shelves.'),
+            ('65–80 lb Braided Mainline & 150–200 lb Heavy Mono Leader', '80 lb braided fishing line 150 lb mono leader', 'Cuts strong deepwater tide sweep while resisting bottom abrasion and sharp teeth.'),
+            ('12/0–16/0 Inline Circle Hooks, Heavy Jigs & Spreader Bars', 'halibut spreader bar 14/0 circle hooks heavy jig', 'Presents whole herring or mackerel cleanly near gravelly banks and deep drop-offs.'),
+            ('Heavy-Duty Aluminum Pliers & Waterproof Thermal Deck Gloves', 'saltwater aluminum fishing pliers waterproof thermal gloves', 'Keeps hands functional in cold North Atlantic spray when rigging heavy terminal tackle.'),
+        ],
+    },
+    '/species/black-marlin/': {
+        'eyebrow': 'Pro tackle setup: black marlin',
+        'title': 'Heavy Trolling & Live-Bait Tackle for Black Marlin',
+        'intro': '50W–130W two-speed lever-drag outfits, wind-on leaders, and skirted trolling plugs built for blistering bluewater runs and reef-edge live-bait drops.',
+        'items': [
+            ('50W–80W Two-Speed Offshore Trolling Reel & Bent-Butt Rod', '50w two speed offshore trolling reel bent butt rod', 'Provides smooth high-drag heat dissipation and deep line capacity for long greyhounding runs.'),
+            ('80–130 lb Braided Backing, Mono TopsShot & 200–400 lb Wind-On Leader', 'wind on leader 200 lb 300 lb offshore marlin', 'Lets the wireman handle big billfish cleanly at the transom for quick safe release.'),
+            ('10–14 in Skirted Marlin Trolling Lures & 10/0–12/0 Circle Hooks', 'skirted marlin trolling lures 11/0 inline circle hooks', 'Creates bold surface smoke trails offshore or rigs live scad and tuna along reef drop-offs.'),
+            ('Stand-Up Harness, Fighting Belt & Heavy-Duty Leader Gloves', 'offshore stand up fishing harness leader gloves', 'Transfers heavy drag pressure to your legs and protects hands when bill-handling fish.'),
+        ],
+    },
+    '/species/bowfin/': {
+        'eyebrow': 'Pro tackle setup: bowfin',
+        'title': 'Weedless Heavy-Cover Tackle for Bowfin',
+        'intro': 'Medium-heavy fast rods, 30–50 lb braided line, and durable chatterbaits or spinnerbaits hold up to violent strikes and teeth in thick cypress sloughs.',
+        'items': [
+            ('7 ft Medium-Heavy Casting or Spinning Rod & 3000–4000 Reel', '7ft medium heavy baitcasting rod reel combo', 'Provides the backbone to horse hard-fighting bowfin out of lily pads and submerged timber.'),
+            ('30–50 lb Braided Mainline & 20–30 lb Fluorocarbon or Light Wire Leader', '40 lb braided fishing line 25 lb fluorocarbon leader', 'Slices through thick aquatic vegetation and resists sharp conical bowfin teeth.'),
+            ('3/8–1/2 oz Vibrating Jigs, Inline Spinners & Cut-Bait Circle Hooks', 'chatterbait vibrating jig inline spinner lures bass pike', 'Triggers aggressive reaction strikes in tannic, low-visibility backwaters and oxbows.'),
+            ('Heavy-Duty Long-Nose Pliers & Rubber-Mesh Landing Net', 'long nose fishing pliers rubber mesh landing net', 'Safely controls thrashing fish and removes hooks cleanly away from sharp jaws.'),
+        ],
+    },
+    '/species/bull-trout/': {
+        'eyebrow': 'Pro tackle setup: bull trout',
+        'title': 'Single-Barbless Streamer & River Tackle for Bull Trout',
+        'intro': '6–8 wt fly rods, medium-fast spinning outfits, and single barbless hooks match strict coldwater catch-and-release rules across Pacific Northwest and Rocky Mountain rivers.',
+        'items': [
+            ('9 ft 7 wt or 8 wt Fly Rod & Sink-Tip Fly Line', '9ft 7wt fly rod sink tip fly line streamer', 'Casts large sculpin and whitefish streamers deep into glacial pools and boulder pockets.'),
+            ('7 ft Medium-Fast Spinning Rod & 2500–3000 Reel', '7ft medium fast spinning rod 2500 reel trout', 'Delivers casting spoons and minnow plugs accurately across broad coldwater rivers.'),
+            ('Single Barbless Replacement Hooks & Articulated Streamer Flies', 'single barbless inline replacement hooks streamer flies', 'Meets selective-gear catch-and-release regulations and protects threatened native char.'),
+            ('Rubber-Mesh Wading Net & Studded Breathable Chest Waders', 'rubber mesh trout wading net studded wading boots', 'Keeps fish submerged during unhooking and grips slick glacial cobble safely.'),
+        ],
+    },
+    '/species/dolly-varden/': {
+        'eyebrow': 'Pro tackle setup: dolly varden',
+        'title': 'River Drift, Egg-Pattern & Light-Tackle Setup for Dolly Varden',
+        'intro': '5–6 wt fly rods, light-to-medium spinning tackle, and bead or flesh-fly drift rigs excel behind spawning Pacific salmon in coastal streams.',
+        'items': [
+            ('9 ft 5 wt or 6 wt Fly Rod & Weight-Forward Floating Line', '9ft 6wt fly rod floating fly line combo', 'Mends cleanly across swift gravel runs while fighting sea-run char on light tippet.'),
+            ('6 ft 6 in–7 ft Light-to-Medium Spinning Rod & 2000–2500 Reel', '7ft light medium spinning rod 2500 reel trout', 'Casts 1/8–1/4 oz spoons and inline spinners cleanly in clear coastal rivers and estuaries.'),
+            ('6–8 mm Drift Beads, Barbless Octopus Hooks (#6–#8) & Flesh Flies', 'fishing drift beads 8mm barbless hooks salmon trout', 'Matches drifting salmon eggs cleanly when dollies stack behind redds.'),
+            ('Breathable Stockingfoot Waders & Waterproof Pack', 'breathable stockingfoot chest waders waterproof sling pack', 'Keeps you dry and organized through rainy coastal Alaska and British Columbia streams.'),
+        ],
+    },
+    '/species/golden-dorado/': {
+        'eyebrow': 'Pro tackle setup: golden dorado',
+        'title': 'Wire-Leader Casting & Fly Tackle for Golden Dorado',
+        'intro': 'Medium-heavy fast casting rods, 8–9 wt fly gear, and supple 30–40 lb bite wire stand up to bone-crushing strikes and acrobatic leaps in South American rivers.',
+        'items': [
+            ('6 ft 6 in–7 ft Medium-Heavy Casting Rod & High-Speed Baitcaster', 'medium heavy baitcasting rod high speed reel combo', 'Makes pinpoint bank casts into logjams and picks up slack fast during explosive jumps.'),
+            ('40–50 lb Braided Mainline & 30–40 lb Knotable Titanium Bite Wire', 'knotable titanium wire leader 40 lb 50 lb braid', 'Prevents instant bite-offs from razor-sharp interlocking dorado teeth without killing lure action.'),
+            ('4–5 in Heavy-Duty Diving Minnows, Topwater Pencils & 8–9 wt Fly Rod', 'heavy duty diving minnow crankbait 8wt fly rod', 'Swims tightly in swift Parana and Bolivian freestone currents with upgraded strong hooks.'),
+            ('Split-Ring Pliers, Hook File & Polarized Copper Sunglasses', 'saltwater split ring pliers polarized copper fishing sunglasses', 'Keeps hook points razor-sharp for hard bony mouths and spots cruisers along sandbars.'),
+        ],
+    },
+    '/species/golden-trout/': {
+        'eyebrow': 'Pro tackle setup: golden trout',
+        'title': 'Ultralight Backcountry Pack-Rod Setup for Golden Trout',
+        'intro': 'Packable 4-piece 2–4 wt fly rods, ultralight travel spinning rods, and fine 6X–7X tippets match gin-clear high-alpine Sierra and Wind River lakes.',
+        'items': [
+            ('7 ft 6 in–8 ft 6 in 3 wt or 4 wt 4-Piece Pack Fly Rod', '4 piece 3wt 4wt travel fly rod tube combo', 'Straps neatly to a backpacking pack and presents tiny dry flies softly on glassy alpine water.'),
+            ('Ultralight 4-Piece Travel Spinning Rod & 500–1000 Reel', 'ultralight 4 piece travel spinning rod 1000 reel', 'Throws tiny 1/16 oz gold spoons and bubble-and-fly rigs across windy timberline tarns.'),
+            ('Size 16–20 Barbless Dry Flies, Midges, Ants & 6X Fluorocarbon Tippet', 'size 18 dry flies ant beetle 6x fluorocarbon tippet', 'Deceives spooky wild alpine fish feeding along rocky drop-offs and inlet trickles.'),
+            ('Compact Rubber-Mesh Net & Lightweight Polarized Sunglasses', 'compact rubber mesh trout net polarized sunglasses', 'Spots cruising golden trout in clear granite basins and releases delicate wild fish wet.'),
+        ],
+    },
+    '/species/grayling/': {
+        'eyebrow': 'Pro tackle setup: grayling',
+        'title': 'Dry-Fly & Finesse Nymphing Tackle for Arctic & European Grayling',
+        'intro': 'Supple 3–4 wt fly rods, barbless dry flies, and light Euro-nymph rigs protect soft grayling mouths while delivering drag-free drifts in clear gravel rivers.',
+        'items': [
+            ('8 ft 6 in–10 ft 3 wt or 4 wt Fly Rod & Floating Fly Line', '9ft 4wt fly rod weight forward floating line', 'Soft tip cushions delicate mouths during quick takes on surface flies or light nymphs.'),
+            ('5X–6X Fluorocarbon Tippet & Biodegradable Strike Indicators', '5x 6x fluorocarbon tippet small strike indicators', 'Keeps small nymphs drifting naturally along deep clear tailouts and gravel shelves.'),
+            ('Size 14–18 Barbless Caddis, Parachute Adams & Tungsten Bead Nymphs', 'barbless dry fly assortment tungsten bead head nymphs', 'Matches the hatch across cold northern rivers and chalkstream riffles.'),
+            ('Ultralight 1/16 oz Inline Spinners (Barbless) & Rubber-Mesh Net', 'ultralight inline spinner trout lures rubber landing net', 'Offers a reliable spin-fishing backup while protecting fragile dorsal fins during release.'),
+        ],
+    },
+    '/species/shortfin-mako/': {
+        'eyebrow': 'Pro tackle setup: shortfin mako',
+        'title': 'Offshore Wire-Leader Catch-and-Release Tackle for Shortfin Mako',
+        'intro': 'Heavy 50W–80W lever-drag reels, single-strand wire leaders, and non-offset circle hooks handle extreme offshore speeds while supporting mandatory catch-and-release rules.',
+        'items': [
+            ('50W–80W Two-Speed Offshore Reel & Stand-Up Roller Rod', '50w offshore two speed reel roller boat rod', 'Handles blistering high-speed runs and aerial jumps along offshore temperature breaks.'),
+            ('80–130 lb Braided Backing, 80 lb Mono & 300–400 lb Cable/Wire Leader', '400 lb stainless shark wire leader offshore crimps', 'Resists serrated mako teeth and rough skin during boatside leader handling.'),
+            ('10/0–14/0 Non-Offset Inline Circle Hooks & Chum Dispenser Bag', '12/0 inline circle hooks offshore chum bag', 'Encourages clean jaw-corner hookups required in regulated Atlantic and Pacific shark fisheries.'),
+            ('Long-Handle Cable Bolt Cutters & Heavy-Duty Leader Gloves', 'stainless offshore cable cutters heavy leader gloves', 'Lets crews cut the leader cleanly at the boat to release protected mako sharks immediately.'),
+        ],
+    },
+    '/species/tautog/': {
+        'eyebrow': 'Pro tackle setup: tautog',
+        'title': 'Wreck & Reef Bottom-Fishing Tackle for Tautog (Blackfish)',
+        'intro': 'Fast-tip medium-heavy jigging or boat rods, high-visibility 30–40 lb braid, and dedicated tog jigs detect subtle crab taps right on sticky rock piles.',
+        'items': [
+            ('7 ft Medium-Heavy Fast-Action Inshore Boat Rod & 4000 Reel', '7ft medium heavy fast inshore spinning rod 4000 reel', 'Sensitive tip telegraphs light crab-nibbling taps while the butt section locks fish out of rocks.'),
+            ('30–40 lb Braided Mainline & 40–50 lb Fluorocarbon Abrasion Leader', '30 lb braided fishing line 40 lb fluorocarbon leader', 'Zero-stretch sensitivity detects subtle bites and resists barnacle-encrusted pilings and boulders.'),
+            ('1/2–2 oz Tautog Jigs & Size 3/0–5/0 Octopus Crab Hooks', 'tautog blackfish jigs 1 oz 4/0 octopus hooks', 'Presents halved green crabs cleanly in tidal current with fewer snags than multi-hook rigs.'),
+            ('Heavy-Duty Crab Shears, Bank Sinkers (2–6 oz) & Rigid Bump Board', 'fishing bait shears bank sinkers aluminum bump board', 'Trims crab baits cleanly and verifies strict state minimum-size limits before harvest.'),
+        ],
+    },
+    '/species/white-sturgeon/': {
+        'eyebrow': 'Pro tackle setup: white sturgeon',
+        'title': 'Heavy Barbless River-Current Tackle for White Sturgeon',
+        'intro': '8 ft heavy sturgeon rods, 80–100 lb braid, and sliding pyramid-sinker rigs with single barbless hooks hold bottom in big Pacific Northwest rivers.',
+        'items': [
+            ('8 ft Heavy-Action Sturgeon Rod & High-Drag Conventional Reel', 'heavy action sturgeon rod conventional reel combo', 'Provides steady parabolic bend for long, heavy runs in the Fraser, Columbia, and Sacramento rivers.'),
+            ('80–100 lb Braided Mainline & 100–130 lb Heavy Dacron/Mono Leader', '80 lb braided fishing line 100 lb mono leader', 'Cuts strong river current so lighter lead holds bottom along deep channel troughs.'),
+            ('7/0–10/0 Single Barbless Octopus Hooks, Sinker Slides & 6–12 oz Weights', 'barbless 8/0 sturgeon hooks heavy sinker slides', 'Allows fish to pick up bait cleanly without feeling sinker weight while meeting barbless rules.'),
+            ('Waterproof Measuring Tape & Heavy-Duty Rod Holder', 'waterproof fishing measuring tape heavy duty rod holder', 'Secures heavy outfits in strong current and checks exact fork length in water before release.'),
+        ],
+    },
     '/tools/': {
         'eyebrow': 'FIELD MEASUREMENT & SAFETY ESSENTIALS',
         'title': 'Core measuring, rigging, and safety tools for every tackle bag',
@@ -1790,7 +1944,7 @@ def _insert_block(body, block):
 
 
 PROTECTED_EMBED_SKIP = {'/tools/fishing-calendar/'}
-EXTRA_EMBED_PATHS = {'/fishing-licenses/non-resident-prices/'}
+EXTRA_EMBED_PATHS = {'/fishing-licenses/non-resident-prices/', '/fishing-licenses/free-fishing-days/'}
 
 
 def _render_embed_box(path, title):

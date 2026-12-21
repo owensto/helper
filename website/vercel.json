@@ -24,7 +24,7 @@
       ]
     },
     {
-      "source": "/((?!tools/.+|fishing-licenses/non-resident-prices/).*)",
+      "source": "/((?!tools/.+|fishing-licenses/(?:non-resident-prices|free-fishing-days)/).*)",
       "headers": [
         {
           "key": "X-Frame-Options",
