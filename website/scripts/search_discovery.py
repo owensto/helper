@@ -21,8 +21,10 @@ def metadata(path, page, origin):
     if path != '/':
         crumbs.append({'@type':'ListItem','position':len(crumbs)+1,'name':page['title'].removesuffix(' | Castward'),'item':origin+path})
     editorial_desk = {'@type':'Person','@id':origin+'/about/#editorial-desk','name':'Castward Angling & Fishery Reference Desk','jobTitle':'Fishing Regulations, Knot Physics & Species Reference Desk','url':origin+'/about/','worksFor':{'@id':origin+'/#organization'},'knowsAbout':['US 50-state and international fishing license fees','Knot breaking strength and reel drag mechanics','Freshwater and saltwater fish species habitats','NOAA tide station predictions']}
-    dataset = {'@type':'Dataset','@id':origin+'/tools/#dataset','name':'Castward 2026 50-State & Global Fishing License, Species & Knot Reference Database','description':'Primary-sourced state DNR fishing license fees, species size-and-habitat references, NOAA tide tables, and browser fishing drag and knot calculators.','url':origin+'/tools/','creator':{'@id':origin+'/#organization'},'isAccessibleForFree':True}
-    graph=[organization,editorial_desk,dataset,website,{'@type':'BreadcrumbList','itemListElement':crumbs}]
+    graph=[organization,editorial_desk,website,{'@type':'BreadcrumbList','itemListElement':crumbs}]
+    if path == '/tools/':
+        dataset = {'@type':'Dataset','@id':origin+'/tools/#dataset','name':'Castward 2026 50-State & Global Fishing License, Species & Knot Reference Database','description':'Primary-sourced state DNR fishing license fees, species size-and-habitat references, NOAA tide tables, and browser fishing drag and knot calculators.','url':origin+'/tools/','creator':{'@id':origin+'/#organization'},'isAccessibleForFree':True}
+        graph.insert(2, dataset)
     return '<script type="application/ld+json">'+json.dumps({'@context':'https://schema.org','@graph':graph}).replace('</','<\\/')+'</script>'
 
 
