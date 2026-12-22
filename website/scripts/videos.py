@@ -120,7 +120,8 @@ def install_shorts(pages, root):
         if len(rows) == 1 and not rows[0].get('collapsed'):
             s = rows[0]
             vid = E(s['id'], quote=True)
-            pages[path]['body'] += f'''<section class="wrap section page-shorts" data-seo-skip aria-label="Watch"><div class="section-head"><div><span class="eyebrow">CASTWARD SHORT</span><h2>{E(s['title'])}</h2></div><a class="link" href="/videos/">All Shorts ↗</a></div><details class="page-short-item"><summary>Watch this fishing story</summary><div class="page-short-body"><iframe width="315" height="560" style="max-width:100%;border:0" loading="lazy" src="https://www.youtube-nocookie.com/embed/{vid}" title="{E(s['title'],quote=True)}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><p><a class="link" href="https://www.youtube.com/shorts/{vid}" rel="noopener">Watch on YouTube ↗</a></p></div></details></section>{schema_script}'''
+            open_attr = ' open' if s.get('featured') else ''
+            pages[path]['body'] += f'''<section class="wrap section page-shorts" data-seo-skip aria-label="Watch"><div class="section-head"><div><span class="eyebrow">CASTWARD SHORT · @CASTWARDAPP</span><h2>{E(s['title'])}</h2></div><a class="link" href="/videos/">All Shorts ↗</a></div><details class="page-short-item"{open_attr}><summary>Watch this fishing technique Short</summary><div class="page-short-body"><iframe width="315" height="560" style="max-width:100%;border:0;border-radius:12px" loading="lazy" src="https://www.youtube-nocookie.com/embed/{vid}" title="{E(s['title'],quote=True)}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><p><a class="link" href="https://www.youtube.com/shorts/{vid}" rel="noopener">Watch on YouTube (@castwardapp) ↗</a></p></div></details></section>{schema_script}'''
         else:
             items = []
             for s in rows:

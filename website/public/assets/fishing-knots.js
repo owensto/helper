@@ -94,14 +94,33 @@
     }
   };
 
+  var GEAR_MATCH = {
+    braid: { label: 'Braided Mainline + Braid Nippers', q1: 'PowerPro Spectra braided fishing line 20 lb 300 yard', b1: 'Shop Braided Line ↗', q2: 'stainless braid fishing line nippers cutter', b2: 'Shop Braid Cutters ↗' },
+    fluoro: { label: '100% Fluorocarbon Leader + Pliers', q1: 'Seaguar Blue Label fluorocarbon fishing leader', b1: 'Shop Fluoro Leader ↗', q2: 'aluminum fishing pliers line cutter', b2: 'Shop Fishing Pliers ↗' },
+    mono: { label: 'Monofilament Line + Line Clippers', q1: 'Trilene monofilament fishing line spool', b1: 'Shop Mono Line ↗', q2: 'fishing line clippers knot tying tool', b2: 'Shop Knot Tool ↗' }
+  };
+
   function update() {
     var key = lineSel.value + ':' + jobSel.value;
     var p = PICKS[key] || PICKS['mono:hook'];
+    var g = GEAR_MATCH[lineSel.value] || GEAR_MATCH.mono;
+    var ctaHtml =
+      '<div class="cw-calc-cta-inline">' +
+      '<div class="cw-calc-cta-inline-copy">' +
+      '<small>MATCHED TACKLE FOR THIS KNOT</small>' +
+      '<strong>' + g.label + '</strong>' +
+      '<span>Pair clean wraps with fresh line and sharp flush cutters so tag ends seat cleanly without fraying.</span>' +
+      '</div>' +
+      '<div class="cw-calc-cta-actions">' +
+      '<a class="cw-calc-cta-btn" href="https://www.amazon.com/s?k=' + encodeURIComponent(g.q1) + '&tag=mediaatlas08-20&ascsubtag=castward_knots_' + lineSel.value + '" target="_blank" rel="sponsored nofollow noopener noreferrer" data-outbound="shopping">' + g.b1 + '</a>' +
+      '<a class="cw-calc-cta-btn secondary" href="https://www.amazon.com/s?k=' + encodeURIComponent(g.q2) + '&tag=mediaatlas08-20&ascsubtag=castward_knots_tool" target="_blank" rel="sponsored nofollow noopener noreferrer" data-outbound="shopping">' + g.b2 + '</a>' +
+      '</div></div>';
     outBox.innerHTML =
       '<div class="fk-res-main"><strong>Recommended knot: ' + p.primary + '</strong> · <a href="' + p.anchor + '">Jump to steps ↓</a></div>' +
       '<p class="small"><strong>Turns / structure:</strong> ' + p.wraps + '</p>' +
       '<p class="small">' + p.why + '</p>' +
-      '<p class="small"><strong>Cinching tip:</strong> ' + p.tip + '</p>';
+      '<p class="small"><strong>Cinching tip:</strong> ' + p.tip + '</p>' +
+      ctaHtml;
   }
 
   lineSel.addEventListener('change', update);

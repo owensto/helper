@@ -1,35 +1,43 @@
 :where(button.cw-planner-action) { appearance: none; border: 0; background: transparent; color: inherit; font: inherit; padding: 0; text-align: inherit; cursor: pointer; }
-/* Castward Field Atlas Editorial — Unified Design System (2026-11-30)
-   Self-hosted Fraunces (display) + Source Sans 3 (body).
+/* Castward Coastal Field Atlas — Flagship Typography & Visual Identity (2026-12-22)
+   Display: Fraunces (optical editorial serif)
+   Body/UI: Plus Jakarta Sans
+   Data/Metrics: JetBrains Mono (tabular-nums on tide heights, lb-test, drag, license fees)
+   Palette: Deep Marine Slate #0B253A · Kelp Teal #0F766E · Warm Compass Paper #F8F6F0 · Signal Buoy Coral #D95D39
    Does not alter Cast & Catch game (.game-shell) or Plan with Castward pop-up (.chat-launch / #castward-chat). */
 
 :root {
-  /* Color palette */
-  --paper: #f6f4ec;
-  --surface: #fffef9;
-  --white: #fffef9;
-  --surface-alt: #eceee4;
-  --sage: #eceee4;
-  --surface-warm: #f3eadb;
-  --ink: #162a23;
-  --ink-soft: #2e423a;
-  --muted: #52625a;
-  --line: #d6dad0;
-  --line-strong: #aeb8aa;
-  --forest: #173a2f;
-  --forest2: #225042;
-  --forest-hover: #225042;
-  --teal: #1d645c;
-  --amber: #a85227;
-  --gold: #a85227;
-  --sand: #e0be78;
-  --lime: #dde6d2;
+  /* Coastal Field Atlas Color Palette */
+  --marine: #0B253A;
+  --paper: #F8F6F0;
+  --surface: #FFFFFF;
+  --white: #FFFFFF;
+  --surface-alt: #EFECE3;
+  --sage: #EFECE3;
+  --surface-warm: #F5EFE3;
+  --ink: #0B253A;
+  --ink-soft: #264054;
+  --muted: #4D6273;
+  --line: #D8D4C8;
+  --line-strong: #B8B2A2;
+  --forest: #0B253A;
+  --forest2: #0F766E;
+  --forest-hover: #0F766E;
+  --teal: #0F766E;
+  --teal-soft: #E6F4F1;
+  --coral: #D95D39;
+  --coral-hover: #BE4B29;
+  --amber: #D95D39;
+  --gold: #D95D39;
+  --sand: #E8C57B;
+  --lime: #DCEEEB;
 
   /* Typography */
-  --font: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-body: var(--font);
   --display: 'Fraunces', Georgia, 'Times New Roman', serif;
   --font-display: var(--display);
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
   /* Fluid type scale */
   --text-hero: clamp(2.35rem, 5.2vw, 4.15rem);
@@ -37,7 +45,7 @@
   --text-h2: clamp(1.45rem, 2.35vw, 2.05rem);
   --text-h3: clamp(1.12rem, 1.4vw, 1.35rem);
   --text-lead: clamp(1.05rem, 1.2vw, 1.18rem);
-  --text-body: 1.03rem;
+  --text-body: 1.02rem;
   --text-sm: 0.875rem;
   --text-xs: 0.78rem;
 
@@ -47,8 +55,8 @@
   --radius-lg: 14px;
   --radius: 14px;
   --radius-pill: 999px;
-  --shadow-sm: 0 2px 8px rgba(22, 42, 35, .05);
-  --shadow-md: 0 10px 26px rgba(22, 42, 35, .09);
+  --shadow-sm: 0 2px 10px rgba(11, 37, 58, .06);
+  --shadow-md: 0 12px 28px rgba(11, 37, 58, .10);
 }
 
 /* ---------- Base & Typography ---------- */
@@ -1678,19 +1686,19 @@ body[data-page=home] .short-tile b {
   main .lic-hub .lic-table td:nth-of-type(1) { font-weight: 700; }
 }
 
-/* Pro Angler Field Manual — Barlow Condensed + Fraunces editorial hierarchy & tabular spec tables */
+/* Coastal Field Atlas — Fraunces + Plus Jakarta Sans + JetBrains Mono hierarchy & tabular spec tables */
 :root {
-  --font-condensed: 'Barlow Condensed', 'Fraunces', Georgia, serif;
+  --font-condensed: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 .eyebrow,
 .hero-eyebrow,
 .footer-col h3,
 .cw-gear-recs .eyebrow {
-  font-family: var(--font-condensed);
-  font-size: 0.86rem;
-  font-weight: 700;
-  letter-spacing: 0.11em;
+  font-family: var(--font-body);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
 }
 
@@ -1698,6 +1706,73 @@ body[data-page=home] .short-tile b {
 .page-intro h1,
 .type-heading h1 {
   letter-spacing: -0.025em;
+}
+
+/* Header Search Trigger Pill (⌘K) */
+.search-toggle {
+  width: auto;
+  min-width: 44px;
+  height: 40px;
+  padding: 0 12px;
+  gap: 8px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 0.84rem;
+  font-weight: 600;
+  box-shadow: var(--shadow-sm);
+  transition: border-color .16s ease, background .16s ease, color .16s ease, box-shadow .16s ease;
+}
+.search-toggle:hover {
+  border-color: var(--teal);
+  background: var(--teal-soft);
+  color: var(--ink);
+  box-shadow: 0 4px 12px rgba(15, 118, 110, .14);
+}
+.search-toggle .cw-kbd {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  color: var(--muted);
+  line-height: 1.2;
+}
+@media (max-width: 700px) {
+  .search-toggle {
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    justify-content: center;
+  }
+  .search-toggle-label,
+  .search-toggle .cw-kbd {
+    display: none;
+  }
+}
+
+/* JetBrains Mono Tabular Data Figures */
+code,
+kbd,
+pre,
+.cw-mono,
+.cw-stat-num,
+.hero-proof-inline b,
+.lic-card strong,
+.lic-ticket strong,
+.lic-facts b,
+.day-facts b,
+.cw-metric-tile strong,
+.fw-res-main strong,
+.fk-res-main strong,
+.nr-result strong,
+input[type="number"] {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
 }
 
 table,
@@ -1717,21 +1792,252 @@ input[type="number"],
 .guide-table thead th,
 .gr-table-wrap thead th,
 .lic-table thead th {
-  background: #14332a;
-  color: #f7f4ec;
-  font-family: var(--font-condensed);
-  font-size: 0.88rem;
+  background: var(--marine);
+  color: #F8F6F0;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  border-bottom: 2px solid var(--amber);
+  border-bottom: 2px solid var(--coral);
+}
+
+/* Signal Buoy Coral Flagship CTA Buttons */
+.btn.cw-cta-coral,
+.cw-cta-coral {
+  background: var(--coral);
+  border-color: var(--coral);
+  color: #FFFFFF;
+  font-weight: 700;
+}
+.btn.cw-cta-coral:hover,
+.cw-cta-coral:hover {
+  background: var(--coral-hover);
+  border-color: var(--coral-hover);
+  color: #FFFFFF;
+}
+
+/* Tools Hub Jump Bar & 2026 Benchmarks Dataset Block */
+.cw-tools-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+.cw-dataset-hub h3 {
+  margin: 26px 0 10px;
+  color: var(--marine);
+}
+.cw-dataset-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.cw-dataset-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin: 20px 0 26px;
+}
+.cw-metric-tile {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--teal);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.cw-metric-tile span {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.cw-metric-tile strong {
+  font-size: 1.55rem;
+  line-height: 1.15;
+  color: var(--marine);
+  font-weight: 700;
+}
+.cw-metric-tile small {
+  font-size: 0.78rem;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+/* 1-Click Hub Embeddable Calculator Builder */
+.cw-hub-embed {
+  background: var(--surface);
+  border: 1.5px solid var(--line-strong);
+  border-top: 3px solid var(--marine);
+  border-radius: var(--radius-lg);
+  padding: 24px 26px;
+  box-shadow: var(--shadow-sm);
+}
+.cw-hub-embed h2 {
+  margin: 6px 0 10px;
+}
+.cw-hub-embed-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-end;
+  margin: 16px 0;
+}
+.cw-hub-embed-bar label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1 1 280px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--marine);
+}
+.cw-hub-embed-bar select {
+  padding: 10px 12px;
+  min-height: 44px;
+  border: 1.5px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--paper);
+  color: var(--marine);
+  font-family: var(--font-body);
+  font-size: 0.94rem;
+}
+.cw-hub-embed-code {
+  overflow-x: auto;
+  background: #0B253A;
+  color: #F8F6F0;
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  font-size: 0.8rem;
+  line-height: 1.55;
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+/* Result-Triggered Contextual Gear CTA Cards (Inside & Beside Calculators) */
+.cw-calc-cta-inline {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line-strong);
+  border-left: 4px solid var(--coral);
+  background: var(--paper);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 18px;
+}
+.cw-calc-cta-inline-copy {
+  flex: 1 1 240px;
+  min-width: 0;
+}
+.cw-calc-cta-inline-copy small {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 3px;
+}
+.cw-calc-cta-inline-copy strong {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.96rem;
+  color: var(--marine);
+  line-height: 1.3;
+}
+.cw-calc-cta-inline-copy span {
+  display: block;
+  font-size: 0.84rem;
+  color: var(--ink-soft);
+  margin-top: 2px;
+  line-height: 1.45;
+}
+.cw-calc-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.cw-calc-cta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+}
+.cw-calc-cta-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--teal);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+}
+.cw-calc-cta-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--teal);
+}
+.cw-calc-cta-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  margin: 6px 0;
+  color: var(--marine);
+}
+.cw-calc-cta-card p {
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  line-height: 1.5;
+  margin: 0;
+}
+.cw-calc-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 9px 15px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--coral);
+  background: var(--coral);
+  color: #FFFFFF !important;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none !important;
+  white-space: nowrap;
+  transition: background .15s ease, transform .15s ease;
+}
+.cw-calc-cta-btn:hover {
+  background: var(--coral-hover);
+  border-color: var(--coral-hover);
+  transform: translateY(-1px);
+}
+.cw-calc-cta-btn.secondary {
+  background: var(--marine);
+  border-color: var(--marine);
+}
+.cw-calc-cta-btn.secondary:hover {
+  background: var(--teal);
+  border-color: var(--teal);
 }
 
 .cw-gear-recs {
   margin-top: 28px;
   padding: 24px 22px;
   border: 1.5px solid var(--line-strong);
-  border-top: 3px solid var(--forest);
+  border-top: 3px solid var(--marine);
   border-radius: var(--radius-lg);
   background: var(--surface);
   box-shadow: var(--shadow-sm);
@@ -1755,20 +2061,20 @@ input[type="number"],
   flex-direction: column;
   justify-content: space-between;
   gap: 12px;
-  padding: 15px 16px;
+  padding: 16px;
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
   background: var(--paper);
 }
 
 .cw-gear-recs .shop-item h3 {
-  font-family: var(--font-condensed);
-  font-size: 1.18rem;
-  font-weight: 700;
-  letter-spacing: 0.01em;
-  line-height: 1.2;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
   margin: 0 0 6px;
-  color: var(--ink);
+  color: var(--marine);
 }
 
 .cw-gear-recs .shop-item p {
@@ -1782,27 +2088,43 @@ input[type="number"],
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 40px;
-  padding: 8px 13px;
+  min-height: 42px;
+  padding: 9px 14px;
   border-radius: var(--radius-sm);
-  border: 1px solid var(--forest);
-  background: var(--forest);
-  color: #fffef9;
+  border: 1px solid var(--coral);
+  background: var(--coral);
+  color: #FFFFFF;
   font-size: 0.85rem;
   font-weight: 700;
   text-decoration: none;
 }
 
 .cw-gear-recs .shop-item .category-link:hover {
-  background: var(--forest-hover);
-  color: #fffef9;
+  background: var(--coral-hover);
+  border-color: var(--coral-hover);
+  color: #FFFFFF;
 }
 
-.cw-gear-disclosure {
-  margin: 14px 0 0;
-  padding-top: 10px;
-  border-top: 1px solid var(--line);
-  font-size: 0.78rem;
-  line-height: 1.5;
-  color: var(--muted);
+@media (max-width: 900px) {
+  .cw-dataset-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .cw-dataset-metrics {
+    grid-template-columns: 1fr;
+  }
+  .cw-hub-embed {
+    padding: 18px 16px;
+  }
+  .cw-calc-cta-inline {
+    padding: 13px 14px;
+  }
+  .cw-calc-cta-btn {
+    width: 100%;
+  }
+  .cw-calc-cta-actions {
+    width: 100%;
+  }
 }

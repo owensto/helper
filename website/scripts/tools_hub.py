@@ -1,9 +1,11 @@
 """Authoritative /tools/ hub indexing all 21 Castward fishing calculators, charts, and field tools."""
 import json
 from html import escape as E
+from urllib.parse import urlencode
+from benchmarks_dataset import CSV_PATH, JSON_PATH, build_dataset
 
 PATH = '/tools/'
-MODIFIED = '2026-12-11'
+MODIFIED = '2026-12-22'
 TITLE = 'Fishing Calculators, Charts & Field Tools | Castward'
 DESC = 'Browse 21 free fishing calculators, safety charts, tide tools, and licence finders built from NOAA, USCG, FDA, FAO, and state DNR data.'
 
@@ -166,6 +168,83 @@ def install(pages, root, add):
         ],
     }
 
+    benchmarks = build_dataset(root)
+    bsum = benchmarks['summary']
+    drag_by_lb = {r['weakest_line_lb']: r for r in benchmarks['reel_drag_benchmarks']}
+    diam_by_lb = {r['lb_test']: r for r in benchmarks['line_diameter_benchmarks']}
+    bench_lbs = [6, 10, 12, 15, 20, 30, 50, 80]
+    line_drag_rows = []
+    for lb in bench_lbs:
+        dm = diam_by_lb.get(lb, {})
+        dr = drag_by_lb.get(lb, {})
+        mono_s = f"{dm['mono_mm']:.2f} mm" if dm.get('mono_mm') else '—'
+        braid_s = f"{dm['braid_mm']:.2f} mm" if dm.get('braid_mm') else '—'
+        eq_s = dm.get('braid_mono_diameter_equivalent') or '—'
+        d25 = f"{dr['drag_25pct_lb']:.2f} lb" if dr else '—'
+        d33 = f"{dr['drag_33pct_lb']:.2f} lb" if dr else '—'
+        d50 = f"{dr['half_spool_effective_drag_at_25pct_base_lb']:.2f} lb" if dr else '—'
+        line_drag_rows.append(
+            f'<tr><th scope="row" class="cw-mono">{lb} lb</th>'
+            f'<td class="cw-mono">{E(mono_s)}</td>'
+            f'<td class="cw-mono">{E(braid_s)}</td>'
+            f'<td>{E(eq_s)}</td>'
+            f'<td class="cw-mono">{E(d25)}</td>'
+            f'<td class="cw-mono">{E(d33)}</td>'
+            f'<td class="cw-mono">{E(d50)}</td></tr>'
+        )
+    knot_rows = ''.join(
+        f'<tr><th scope="row"><a href="/tools/fishing-knots/">{E(k["knot"])}</a></th>'
+        f'<td>{E(k["line_types"])}</td>'
+        f'<td>{E(k["best_use"])}</td>'
+        f'<td><a href="{E(k["source_url"], quote=True)}" target="_blank" rel="noopener noreferrer">{E(k["primary_agency"])}</a></td></tr>'
+        for k in benchmarks['agency_knot_benchmarks']
+    )
+
+    embed_options = [
+        ('/tools/fishing-drag-calculator/', 'Fishing Reel Drag Calculator'),
+        ('/tools/fishing-knots/', 'Essential Fishing Knots Selector & 3D Guide'),
+        ('/tools/fish-weight-calculator/', 'Fish Weight Calculator (Length & Girth)'),
+        ('/tools/fishing-line-spool-calculator/', 'Fishing Line Spool & Backing Calculator'),
+        ('/tools/fishing-rigs-chart/', 'Fishing Rigs Chart & Selector'),
+        ('/fishing-licenses/non-resident-prices/', '50-State Non-Resident License Cost Calculator'),
+        ('/fishing-licenses/free-fishing-days/', 'US Free Fishing Days 2027 Finder'),
+    ]
+    embed_select_html = ''.join(
+        f'<option value="{E(u, quote=True)}">{E(lbl)}</option>'
+        for u, lbl in embed_options
+    )
+    default_embed_url = 'https://castward.app' + embed_options[0][0]
+    default_embed_title = embed_options[0][1]
+    default_embed_code = (
+        f'<iframe src="{default_embed_url}" width="100%" height="720" '
+        f'style="border:1px solid #d8d4c8;border-radius:12px;" loading="lazy" '
+        f'title="{default_embed_title}"></iframe>'
+        f'<p style="font-size:12px;margin-top:6px;">Powered by '
+        f'<a href="{default_embed_url}">{default_embed_title} — Castward</a></p>'
+    )
+
+    hub_gear = [
+        ('Rapala Touch Screen Digital Fish & Drag Scale (50 lb)', 'Rapala digital fishing scale 50 lb drag', 'Verifies reel strike drag through your rod guides and locks exact catch weights on the boat or bank.', 'digital-drag-scale'),
+        ('PowerPro Spectra Braided Mainline (15–30 lb)', 'PowerPro Spectra braided fishing line 300 yard', 'Consistent thin-diameter braid for higher spool capacity and crisp Palomar or Double Uni knots.', 'braided-mainline'),
+        ('Seaguar Blue Label Fluorocarbon Leader', 'Seaguar Blue Label fluorocarbon fishing leader', 'Abrasion-resistant 100% fluorocarbon leader matched to rocks, docks, and clear coastal water.', 'fluoro-leader'),
+        ('Stainless Braid-Cutting Line Nippers & Pliers', 'stainless fishing pliers braid line cutter lanyard', 'Flush-cuts braided tag ends cleanly and unhooks barbless or circle hooks without bending wire.', 'braid-pliers'),
+    ]
+    hub_gear_cards = []
+    for gname, gquery, gwhy, gslug in hub_gear:
+        ghref = 'https://www.amazon.com/s?' + urlencode({
+            'k': gquery,
+            'tag': 'mediaatlas08-20',
+            'ascsubtag': f'castward_tools_{gslug}',
+        })
+        hub_gear_cards.append(
+            '<article class="cw-calc-cta-card">'
+            f'<div><span class="eyebrow">FIELD BENCHMARK KIT</span><h3>{E(gname)}</h3><p>{E(gwhy)}</p></div>'
+            f'<a class="cw-calc-cta-btn" href="{E(ghref, quote=True)}" target="_blank" '
+            f'rel="sponsored nofollow noopener noreferrer" data-outbound="shopping" '
+            f'data-amz-product="{E(gslug, quote=True)}" data-track-src="amz:{E(gslug, quote=True)}">Check Price on Amazon ↗</a>'
+            '</article>'
+        )
+
     inline_js = (
         '<script>(function(){'
         'const btns=[...document.querySelectorAll("[data-tools-filter]")];'
@@ -185,15 +264,28 @@ def install(pages, root, add):
         'btns.forEach(x=>{const on=x===b;x.classList.toggle("active",on);x.setAttribute("aria-pressed",String(on));});update();}));'
         'search.addEventListener("input",update);'
         'document.getElementById("tools-hub-reset").addEventListener("click",()=>{search.value="";btns[0].click();search.focus();});'
+        'const eSel=document.getElementById("cw-hub-embed-select"),eCode=document.getElementById("cw-hub-embed-code"),eCopy=document.getElementById("cw-hub-embed-copy"),eStat=document.getElementById("cw-hub-embed-status");'
+        'if(eSel&&eCode){'
+        'function syncEmbed(){const opt=eSel.options[eSel.selectedIndex];const url="https://castward.app"+eSel.value;const t=opt?opt.text:"Castward Fishing Tool";'
+        'eCode.textContent=\'<iframe src="\'+url+\'" width="100%" height="720" style="border:1px solid #d8d4c8;border-radius:12px;" loading="lazy" title="\'+t+\'"></iframe><p style="font-size:12px;margin-top:6px;">Powered by <a href="\'+url+\'">\'+t+\' — Castward</a></p>\';}'
+        'eSel.addEventListener("change",syncEmbed);'
+        'if(eCopy)eCopy.addEventListener("click",()=>{const txt=eCode.textContent||"";'
+        'function done(){eCopy.textContent="Copied embed HTML";if(eStat)eStat.textContent="Dofollow iframe snippet copied to clipboard.";setTimeout(()=>{eCopy.textContent="Copy embed HTML";if(eStat)eStat.textContent="";},2400);}'
+        'if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done).catch(()=>{const a=document.createElement("textarea");a.value=txt;document.body.appendChild(a);a.select();document.execCommand("copy");document.body.removeChild(a);done();});}'
+        'else{const a=document.createElement("textarea");a.value=txt;document.body.appendChild(a);a.select();document.execCommand("copy");document.body.removeChild(a);done();}});}'
         '})();</script>'
     )
 
     body = (
         '<div class="wrap breadcrumbs"><a href="/">Home</a> / Fishing Tools &amp; Calculators</div>'
         '<div class="wrap page-intro">'
-        '<span class="eyebrow">FIELD CALCULATORS &amp; REFERENCE CHARTS · UPDATED 2026-12-11</span>'
+        f'<span class="eyebrow">FIELD CALCULATORS &amp; 2026 BENCHMARKS · UPDATED {MODIFIED}</span>'
         '<h1>Free Fishing Calculators, Charts &amp; Field Tools</h1>'
-        '<p>Find a fishing tool by task, unit, or source. These 21 free calculators and charts cover tackle, fish measurements, tides, weather, and safety references. Compare the inputs and sources below, then open the tool you need. NOAA station predictions cover supported U.S. locations; live weather and tide requests need an internet connection.</p>'
+        '<p>Find a fishing tool by task, unit, or source. These 21 free calculators and charts cover tackle, fish measurements, tides, weather, and safety references — backed by Castward’s downloadable 2026 primary-sourced fishing benchmarks dataset below. NOAA station predictions cover supported U.S. locations; live weather and tide requests need an internet connection.</p>'
+        '<div class="cw-tools-jump">'
+        '<a class="btn small" href="#benchmarks-dataset">2026 Benchmarks CSV / JSON ↓</a>'
+        '<a class="btn outline small" href="#embed-calculator">Embed a Calculator &lt;/&gt;</a>'
+        '</div>'
         '</div>'
         '<section class="section" style="padding-top:8px"><div class="wrap">'
         '<h2>Find the tool for your task</h2>'
@@ -205,6 +297,59 @@ def install(pages, root, add):
         '</div><p id="tools-hub-count" class="small" role="status" aria-live="polite">Showing 21 of 21 fishing tools</p></div>'
         '<p id="tools-hub-empty" hidden>No matching tool. Try a shorter search or reset the filters.</p>'
         '<div id="tools-hub-results" class="grid-3 cw-tools-grid">' + ''.join(cards) + '</div>'
+        '</div></section>'
+        '<section class="section soft" id="benchmarks-dataset"><div class="wrap cw-dataset-hub">'
+        '<div class="section-head"><div>'
+        f'<span class="eyebrow">CITABLE SOURCE OF TRUTH · VERIFIED {E(bsum["latest_verified_date"])}</span>'
+        '<h2>Castward 2026 Fishing Benchmarks Dataset (CSV &amp; JSON)</h2>'
+        '<p>Primary-sourced reference figures compiled directly from all 50 US state fish &amp; wildlife agencies, IGFA line-class rules, NIST SP 811 unit standards, and state/federal knot guides. Free to cite and download under CC BY 4.0.</p>'
+        '</div>'
+        '<div class="cw-dataset-downloads">'
+        f'<a class="btn cw-cta-coral" href="{CSV_PATH}" download>Download CSV Dataset ↓</a>'
+        f'<a class="btn outline" href="{JSON_PATH}" download>Download JSON Dataset ↓</a>'
+        '</div></div>'
+        '<div class="cw-dataset-metrics">'
+        f'<div class="cw-metric-tile"><span>US States Covered</span><strong class="cw-mono">{bsum["us_states_count"]}</strong><small>Official state DNR schedules</small></div>'
+        f'<div class="cw-metric-tile"><span>3-Day Non-Resident Median</span><strong class="cw-mono">${bsum["nonresident_3day_median_usd"]:.2f}</strong><small>Range ${bsum["nonresident_3day_min_usd"]:.2f} ({E(bsum["nonresident_3day_min_state"])}) – ${bsum["nonresident_3day_max_usd"]:.2f} ({E(bsum["nonresident_3day_max_state"])})</small></div>'
+        f'<div class="cw-metric-tile"><span>7-Day Non-Resident Median</span><strong class="cw-mono">${bsum["nonresident_7day_median_usd"]:.2f}</strong><small>Range ${bsum["nonresident_7day_min_usd"]:.2f} – ${bsum["nonresident_7day_max_usd"]:.2f}</small></div>'
+        f'<div class="cw-metric-tile"><span>Annual Non-Resident Median</span><strong class="cw-mono">${bsum["nonresident_annual_median_usd"]:.2f}</strong><small>{bsum["free_fishing_day_states_count"]} states hold free fishing days</small></div>'
+        '</div>'
+        '<h3>US 50-State Non-Resident License Fee Summary (2026)</h3>'
+        '<p class="small">Full 50-state row-by-row agency schedule and interactive comparator: <a class="link" href="/fishing-licenses/non-resident-prices/">50-State Non-Resident License Prices ↗</a> · <a class="link" href="/fishing-licenses/free-fishing-days/">Free Fishing Days 2027 ↗</a></p>'
+        '<div class="field-table-scroll" role="region" tabindex="0" aria-label="US 50-state non-resident fishing license benchmark summary">'
+        '<table><thead><tr><th scope="col">Trip Term</th><th scope="col">Lowest State</th><th scope="col">50-State Median</th><th scope="col">Highest State</th><th scope="col">Primary Source</th></tr></thead><tbody>'
+        f'<tr><th scope="row">3-Day Weekend</th><td class="cw-mono">${bsum["nonresident_3day_min_usd"]:.2f} ({E(bsum["nonresident_3day_min_state"])})</td><td class="cw-mono">${bsum["nonresident_3day_median_usd"]:.2f}</td><td class="cw-mono">${bsum["nonresident_3day_max_usd"]:.2f} ({E(bsum["nonresident_3day_max_state"])})</td><td>State fish &amp; wildlife agencies</td></tr>'
+        f'<tr><th scope="row">7-Day Week</th><td class="cw-mono">${bsum["nonresident_7day_min_usd"]:.2f} ({E(bsum["nonresident_7day_min_state"])})</td><td class="cw-mono">${bsum["nonresident_7day_median_usd"]:.2f}</td><td class="cw-mono">${bsum["nonresident_7day_max_usd"]:.2f} ({E(bsum["nonresident_7day_max_state"])})</td><td>State fish &amp; wildlife agencies</td></tr>'
+        f'<tr><th scope="row">Full Year (Annual)</th><td class="cw-mono">${bsum["nonresident_annual_min_usd"]:.2f} ({E(bsum["nonresident_annual_min_state"])})</td><td class="cw-mono">${bsum["nonresident_annual_median_usd"]:.2f}</td><td class="cw-mono">${bsum["nonresident_annual_max_usd"]:.2f} ({E(bsum["nonresident_annual_max_state"])})</td><td>State fish &amp; wildlife agencies</td></tr>'
+        '</tbody></table></div>'
+        '<h3>Line Diameter, Braid-to-Mono &amp; Strike Drag Benchmarks (IGFA / NIST SP 811)</h3>'
+        '<div class="field-table-scroll" role="region" tabindex="0" aria-label="Line diameter and strike drag benchmarks">'
+        '<table><thead><tr><th scope="col">Line Rating</th><th scope="col">Mono (mm)</th><th scope="col">Braid (mm)</th><th scope="col">Braid = Mono Equiv.</th><th scope="col">25% Drag</th><th scope="col">33% Drag</th><th scope="col">Half-Spool (25% Base)</th></tr></thead><tbody>'
+        + ''.join(line_drag_rows) +
+        '</tbody></table></div>'
+        '<h3>Agency-Verified Core Fishing Knots (Utah DWR, USFWS, NJDEP, Iowa DNR, NYSDEC)</h3>'
+        '<div class="field-table-scroll" role="region" tabindex="0" aria-label="Agency verified fishing knots">'
+        '<table><thead><tr><th scope="col">Knot</th><th scope="col">Line Compatibility</th><th scope="col">Primary Application</th><th scope="col">Primary Agency Guides</th></tr></thead><tbody>'
+        + knot_rows +
+        '</tbody></table></div>'
+        '</div></section>'
+        '<section class="section" id="embed-calculator"><div class="wrap">'
+        '<div class="cw-hub-embed">'
+        '<span class="eyebrow">FREE EMBEDDABLE WIDGET · DOFOLLOW ATTRIBUTION</span>'
+        '<h2>Embed a Castward fishing calculator on your site or club page</h2>'
+        '<p>Select any free Castward calculator below and copy the responsive iframe snippet for your fishing blog, charter page, marina site, or angler forum.</p>'
+        '<div class="cw-hub-embed-bar">'
+        '<label for="cw-hub-embed-select">Choose calculator<select id="cw-hub-embed-select">' + embed_select_html + '</select></label>'
+        '<button id="cw-hub-embed-copy" type="button" class="btn cw-cta-coral">Copy embed HTML</button>'
+        '<span id="cw-hub-embed-status" class="small" role="status" aria-live="polite"></span>'
+        '</div>'
+        '<pre class="cw-hub-embed-code"><code id="cw-hub-embed-code">' + E(default_embed_code) + '</code></pre>'
+        '</div>'
+        '<div class="cw-calc-cta" data-affiliate-items="" style="margin-top:32px">'
+        '<div class="section-head"><div><span class="eyebrow">MATCHED TACKLE &amp; RIGGING ESSENTIALS</span><h2>Field gear paired with our calculators</h2></div>'
+        '<a class="link" href="/guides/fishing-gear-quality-tiers/">Compare gear tiers ↗</a></div>'
+        '<div class="cw-calc-cta-grid">' + ''.join(hub_gear_cards) + '</div>'
+        '</div>'
         '<h2>What the source data can tell you</h2>'
         '<div class="field-table-scroll" role="region" tabindex="0" aria-label="Source coverage and limits">'
         '<table><thead><tr><th scope="col">Source</th><th scope="col">Useful data</th><th scope="col">Limit</th></tr></thead><tbody>'

@@ -1,9 +1,18 @@
 # Castward
 
-> Fishing trip guides, water guides, gear comparisons, and planning tools.
+> Fishing trip guides, water guides, gear comparisons, primary-sourced 2026 fishing benchmarks dataset, and planning tools.
 
 Full text answers and FAQs for the main pages: https://castward.app/llms-full.txt
+Downloadable 2026 Benchmarks Dataset (CSV): https://castward.app/data/castward-2026-fishing-benchmarks.csv
+Downloadable 2026 Benchmarks Dataset (JSON): https://castward.app/data/castward-2026-fishing-benchmarks.json
 How we check facts and correct errors: https://castward.app/about/
+
+## 2026 Primary-Sourced Fishing Benchmarks Dataset (CSV & JSON)
+
+- Hub & HTML summary tables: https://castward.app/tools/#benchmarks-dataset
+- Machine-readable CSV: https://castward.app/data/castward-2026-fishing-benchmarks.csv
+- Machine-readable JSON: https://castward.app/data/castward-2026-fishing-benchmarks.json
+- Coverage: All 50 US state non-resident (3-day, 7-day, annual) & resident license fees from state fish & wildlife agencies, 11 IGFA metric line classes (1 kg-60 kg), 12 NIST SP 811 line diameter & braid-to-mono equivalents, 13 reel drag benchmarks (20%/25%/33% + 50% spool-radius tension), and 6 agency-verified fishing knots (Utah DWR, USFWS, NJDEP, Iowa DNR, NYSDEC).
 
 ## Quick answers to common fishing trip questions
 
@@ -34,7 +43,7 @@ How we check facts and correct errors: https://castward.app/about/
 - [New York Fishing License Cost: 2026 Fees & Marine](https://castward.app/fishing-licenses/us-new-york/): New York fishing license fees: residents $25/yr ($5 age 70+), visitors $10/day, $28 7-day, $50/yr. Free marine registry, border waters, and free days.
 - [North Carolina Fishing License Cost: Inland & Coastal Fees](https://castward.app/fishing-licenses/us-north-carolina/): 2026 North Carolina fishing fees (NCWRC & DMF): inland $32 res / $56 visitor ($12/$29 10-day), coastal CRFL $20/$40 ($9/$15 10-day), trout $11.
 - [BC Fishing Licence (2026): Fees, Under-16 & 65+ Tidal Rules](https://castward.app/fishing-licenses/ca-british-columbia/): BC fishing licence fees and age rules: provincial freshwater licences, federal tidal licences, senior rates and the under-16 companion rule.
-- [Ontario Fishing License Cost: 2026 Fees & Card](https://castward.app/fishing-licenses/ca-ontario/): 2026 Ontario fishing licence fees: residents $15.07+ conservation / $25.88 sport, visitors $24.86/day, $54.38 8-day, $83.19/yr. Outdoors Card & ages.
+- [Ontario Fishing Licence Cost: 2026-2027 Fees & Card](https://castward.app/fishing-licenses/ca-ontario/): 2026 Ontario fishing licence fees: residents $15.07+ conservation / $25.88 sport, visitors $24.86/day, $54.38 8-day, $83.19/yr. Outdoors Card & ages.
 - [Manitoba Fishing License Online: 2026 Cost & Who Needs One](https://castward.app/fishing-licenses/ca-manitoba/): Manitoba fishing licence 2026: residents $29.40, other Canadians $45.15, non-Canadians $72.45 a year; 1-day from $13.65. Manitoba residents 65+ free.
 - [New Hampshire Fishing License Cost: Resident & Visitor](https://castward.app/fishing-licenses/us-new-hampshire/): New Hampshire fishing license fees: resident $45, non-resident $15 (1 day), $28 (3 days), $35 (7 days), $63 (year). Saltwater $11. Under 16 fish free.
 - [South Carolina Fishing License Cost: Out-of-State Fees](https://castward.app/fishing-licenses/us-south-carolina/): South Carolina out-of-state fishing license: freshwater $11 (14 days) or $35 a year; saltwater $10 (1 day), $35 (7 days) or $75 a year. Resident fees too.
@@ -3781,7 +3790,7 @@ A: No. Castward lists only official agency season dates, NASA moon phases, and N
 
 ### Florida tide charts: tide times by station
 https://castward.app/tides/florida/
-Updated 2026-12-21
+Updated 2026-12-22
 Tide charts for Florida: tide times today and the mean tide range for 34 NOAA stations, each with a 45-day tide table.
 Q: How many tide charts does Castward have for Florida?
 A: Castward has a 45-day tide chart for 34 NOAA tide stations in Florida: Apalachicola; Cedar Key; Clearwater Beach; Cudjoe Key, Cudjoe Bay; Dame Point; East Pass (Destin); Fernandina Beach, Amelia River; Fort Lauderdale (South Port Everglades); Fort Myers; Islamorada, Upper Matecumbe Key, Florida Bay; Jacksonville (I-295 bridge, west end); Jacksonville, Main Street Bridge; Key West; Lake Worth Pier (ocean); Marathon (Vaca Key, Florida Bay); Mayport (Bar Pilot Dock); Melbourne Causeway; Miami (Virginia Key, Biscayne Bay); Naples, Naples Bay, north end; Old Port Tampa; Panama City; Panama City Beach; Pensacola; Port Boca Grande, Charlotte Harbor; Port Canaveral (Trident Pier); Port Manatee; Punta Gorda, Charlotte Harbor; Ragged Keys, Biscayne Bay; Sebastian Inlet bridge; Shark River entrance; St. Augustine, city dock; St. Petersburg; Tampa (East Bay); Turtle Mound, Mosquito Lagoon.
@@ -3792,7 +3801,7 @@ A: Each table uses NOAA CO-OPS tide predictions for the named station. Heights a
 
 ### California tide charts: tide times by station
 https://castward.app/tides/california/
-Updated 2026-12-21
+Updated 2026-12-22
 Tide charts for California: tide times today and the mean tide range for 21 NOAA stations, each with a 45-day tide table.
 Q: How many tide charts does Castward have for California?
 A: Castward has a 45-day tide chart for 21 NOAA tide stations in California: Alameda; Arena Cove; Chevron Oil Company Pier, Richmond; Crescent City; Humboldt Bay (North Spit); Hunters Point; La Jolla (Scripps Institution Wharf); Long Beach Fire Boat Pier; Los Angeles (Outer Harbor); Martinez-Amorco Pier; Monterey, Monterey Bay; Moss Landing, Ocean Pier; Point Reyes; Port Chicago, Suisun Bay; Port San Luis; Port of West Sacramento; Redwood City, Wharf 5; San Diego (Broadway); San Francisco (Golden Gate); Santa Barbara; Santa Monica, Municipal Pier.
@@ -3803,7 +3812,7 @@ A: Each table uses NOAA CO-OPS tide predictions for the named station. Heights a
 
 ### Texas tide charts: tide times by station
 https://castward.app/tides/texas/
-Updated 2026-12-21
+Updated 2026-12-22
 Tide charts for Texas: tide times today and the mean tide range for 36 NOAA stations, each with a 45-day tide table.
 Q: How many tide charts does Castward have for Texas?
 A: Castward has a 45-day tide chart for 36 NOAA tide stations in Texas: Aransas Wildlife Refuge; Aransas, Aransas Pass; Copano Bay; Corpus Christi (Texas State Aquarium); Corpus Christi, Bob Hall Pier; Eagle Point; East Matagorda; Enbridge, Ingleside; Freeport Harbor; Galveston Bay Entrance, North Jetty; Galveston Railroad Bridge; Galveston, Galveston Channel; High Island, ICWW; Houston (Manchester, Ship Channel); La Quinta Channel North; Matagorda Bay Entrance Channel; Morgans Point, Barbours Cut; Packery Channel; Port Aransas; Port Arthur; Port Isabel; Port Lavaca; Port O'Connor, Matagorda Bay; Queen Isabella Causeway (east end); Rainbow Bridge; Realitos Peninsula, Laguna Madre; Rockport; Rollover Pass; Sabine Offshore Light (USCG S-1 Platform); San Luis Pass; Sargent, ICWW; Seadrift; South Padre Island C.g. Station; South Padre Island, Brazos Santiago Pass; Texas Point, Sabine Pass; Viola Turning Basin.
@@ -3814,7 +3823,7 @@ A: Each table uses NOAA CO-OPS tide predictions for the named station. Heights a
 
 ### Alaska tide charts: tide times by station
 https://castward.app/tides/alaska/
-Updated 2026-12-21
+Updated 2026-12-22
 Tide charts for Alaska: tide times today and the mean tide range for 31 NOAA stations, each with a 45-day tide table.
 Q: How many tide charts does Castward have for Alaska?
 A: Castward has a 45-day tide chart for 31 NOAA tide stations in Alaska: Alitak, Lazy Bay; Anchorage, Knik Arm; Atka, Nazan Bay; Cordova; Elfin Cove, Port Althorp; Homer, Coal Point, Kachemak Bay; Johnstone Passage, Yakutat Bay; Juneau; Ketchikan; King Cove; Kodiak, Port of Kodiak; Kodiak, Womens Bay; Naked Island, McPherson Passage; Nikiski; Nikolski; Nome; Port Alexander, Baranof Island; Port Moller; Prudhoe Bay; Red Dog Dock; Sand Point, Popof Island; Seldovia, Kachemak Bay; Seward, Resurrection Bay; Sitka; Skagway, Taiya Inlet; Sweeper Cove, Kuluk Bay, Adak Island; Unalakleet; Unalaska; Valdez, Port Valdez; Village Cove, St. Paul Island; Yakutat, Yakutat Bay.
@@ -3825,7 +3834,7 @@ A: Each table uses NOAA CO-OPS tide predictions for the named station. Heights a
 
 ### Massachusetts tide charts: tide times by station
 https://castward.app/tides/massachusetts/
-Updated 2026-12-21
+Updated 2026-12-22
 Tide charts for Massachusetts: tide times today and the mean tide range for 10 NOAA stations, each with a 45-day tide table.
 Q: How many tide charts does Castward have for Massachusetts?
 A: Castward has a 45-day tide chart for 10 NOAA tide stations in Massachusetts: Boston; Chatham Harbor, Aunt Lydias Cove; Fall River, Massachusetts; Gloucester Harbor; Nantucket; New Bedford Harbor, Marine Terminal; Piney Point; Pleasant Bay; Vineyard Haven, Vineyard Hvn Hbr; Woods Hole (Oceanographic Institution).
@@ -3836,7 +3845,7 @@ A: Each table uses NOAA CO-OPS tide predictions for the named station. Heights a
 
 ### North Carolina tide charts: tide times by station
 https://castward.app/tides/north-carolina/
-Updated 2026-12-21
+Updated 2026-12-22
 Tide charts for North Carolina: tide times today and the mean tide range for 9 NOAA stations, each with a 45-day tide table.
 Q: How many tide charts does Castward have for North Carolina?
 A: Castward has a 45-day tide chart for 9 NOAA tide stations in North Carolina: Beaufort, Duke Marine Lab; Cape Hatteras Fishing Pier; Duck Pier; Hatteras (ocean); Manns Harbor, Croatan Sound; Oregon Inlet Marina; Rodanthe, Pamlico Sound; Wilmington; Wrightsville Beach.
@@ -3847,7 +3856,7 @@ A: Each table uses NOAA CO-OPS tide predictions for the named station. Heights a
 
 ### Washington tide charts: tide times by station
 https://castward.app/tides/washington/
-Updated 2026-12-21
+Updated 2026-12-22
 Tide charts for Washington: tide times today and the mean tide range for 17 NOAA stations, each with a 45-day tide table.
 Q: How many tide charts does Castward have for Washington?
 A: Castward has a 45-day tide chart for 17 NOAA tide stations in Washington: Bremerton, Sinclair Inlet, Port Orchard; Cape Disappointment; Cherry Point; Friday Harbor, San Juan Island; La Push, Quillayute River; Longview; Neah Bay; Port Angeles; Port Jefferson; Port Townsend; Seattle (Madison St.), Elliott Bay; Skamokawa; Tacoma, Commencement Bay, Sitcum Waterway; Temco Kalama Terminal; Toke Point; Vancouver; Westport, Point Chehalis.
@@ -3858,7 +3867,7 @@ A: Each table uses NOAA CO-OPS tide predictions for the named station. Heights a
 
 ### New York tide charts: tide times by station
 https://castward.app/tides/new-york/
-Updated 2026-12-21
+Updated 2026-12-22
 Tide charts for New York: tide times today and the mean tide range for 8 NOAA stations, each with a 45-day tide table.
 Q: How many tide charts does Castward have for New York?
 A: Castward has a 45-day tide chart for 8 NOAA tide stations in New York: Albany; Coxsackie, Hudson River; Kings Point; Montauk, Fort Pond Bay; Mount Sinai Harbor; New York (The Battery); Princes Bay; Turkey Point, Hudson River.
@@ -7855,7 +7864,7 @@ A: Anglers aged 16 and older need a license in Virginia unless another statutory
 Q: Can I carry my Virginia fishing license on my phone?
 A: Yes. Virginia DWR allows anglers to carry an electronic copy, printed paper copy, or annual hard card and present it immediately upon request by a conservation police officer or landowner.
 
-### Ontario Fishing License Cost: 2026 Fees & Card
+### Ontario Fishing Licence Cost: 2026-2027 Fees & Card
 https://castward.app/fishing-licenses/ca-ontario/
 Updated 2026-12-21
 2026 Ontario fishing licence fees: residents $15.07+ conservation / $25.88 sport, visitors $24.86/day, $54.38 8-day, $83.19/yr. Outdoors Card & ages.
@@ -13258,7 +13267,7 @@ A: Anglers age 15 and older need a valid Vermont fishing licence to fish Lake Me
 
 ### Fishing Calculators, Charts & Field Tools
 https://castward.app/tools/
-Updated 2026-12-11
+Updated 2026-12-22
 Browse 21 free fishing calculators, safety charts, tide tools, and licence finders built from NOAA, USCG, FDA, FAO, and state DNR data.
 Q: Are all 21 Castward fishing calculators and charts free to use?
 A: Yes. Every calculator, unit converter, safety chart, and reference selector on Castward is free, runs directly in your browser without an account, and includes printable tables.
@@ -14477,7 +14486,7 @@ Mayport (Bar Pilot Dock) tide times come from NOAA CO-OPS station 8720218 in Flo
 
 ### Melbourne Causeway, FL tide chart today and tide calendar
 https://castward.app/tides/florida/melbourne-causeway/
-Melbourne Causeway tide times come from NOAA CO-OPS station 8721843 in Florida. The station shows two high tides and two low tides on most days, with heights in feet above MLLW. NOAA lists a mean tide range of 0.23 feet. The highest tide in this table is 0.3 feet.
+Melbourne Causeway tide times come from NOAA CO-OPS station 8721843 in Florida. The station shows two high tides and two low tides on most days, with heights in feet above MLLW. NOAA lists a mean tide range of 0.23 feet. The highest tide in this table is 0.2 feet.
 
 ### Naples, FL tide chart: tide times today and calendar
 https://castward.app/tides/florida/naples-naples-bay-north-end/
@@ -14537,7 +14546,7 @@ St. Augustine tide times come from NOAA CO-OPS station 8720576 in Florida. The s
 
 ### St. Petersburg, FL tide chart: tide times today and calendar
 https://castward.app/tides/florida/st-petersburg/
-St. Petersburg tide times come from NOAA CO-OPS station 8726520 in Florida. The station shows a mix of one and two high tides, with heights in feet above MLLW. NOAA lists a mean tide range of 1.59 feet. The highest tide in this table is 2.7 feet.
+St. Petersburg tide times come from NOAA CO-OPS station 8726520 in Florida. The station shows two high tides and two low tides on most days, with heights in feet above MLLW. NOAA lists a mean tide range of 1.59 feet. The highest tide in this table is 2.7 feet.
 
 ### Turtle Mound, FL tide chart: tide times today and calendar
 https://castward.app/tides/florida/turtle-mound-mosquito-lagoon/

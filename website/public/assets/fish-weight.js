@@ -114,10 +114,23 @@
       mathLine = '(' + lIn.toFixed(2) + '³) ÷ 1,200 = ' + lbs.toFixed(2) + ' lb';
     }
 
+    var ctaHtml =
+      '<div class="cw-calc-cta-inline">' +
+      '<div class="cw-calc-cta-inline-copy">' +
+      '<small>CATCH-AND-RELEASE MEASURING KIT</small>' +
+      '<strong>Verify exact weight &amp; legal slot length on the water</strong>' +
+      '<span>Pair a 36" aluminum bump board and waterproof girth tape with a 50 lb digital fish scale.</span>' +
+      '</div>' +
+      '<div class="cw-calc-cta-actions">' +
+      '<a class="cw-calc-cta-btn" href="https://www.amazon.com/s?k=Rapala+Touch+Screen+digital+fishing+scale+50+lb&tag=mediaatlas08-20&ascsubtag=castward_weight_scale" target="_blank" rel="sponsored nofollow noopener noreferrer" data-outbound="shopping">Shop Digital Scale ↗</a>' +
+      '<a class="cw-calc-cta-btn secondary" href="https://www.amazon.com/s?k=aluminum+fishing+bump+board+ruler+36+inch&tag=mediaatlas08-20&ascsubtag=castward_weight_board" target="_blank" rel="sponsored nofollow noopener noreferrer" data-outbound="shopping">Shop Bump Board ↗</a>' +
+      '</div></div>';
+
     outBox.innerHTML =
       '<div class="fw-res-main"><strong>Estimated weight: ' + lbs.toFixed(2) + ' lb</strong> <span>(' + fmtLbOz(lbs) + ' · ' + kg.toFixed(2) + ' kg)</span></div>' +
       '<p class="small"><strong>Formula:</strong> ' + f.expr + ' — ' + mathLine + '</p>' +
-      '<p class="small">' + f.note + ' Source: <a href="' + f.url + '" target="_blank" rel="noopener noreferrer">' + f.source + ' ↗</a></p>';
+      '<p class="small">' + f.note + ' Source: <a href="' + f.url + '" target="_blank" rel="noopener noreferrer">' + f.source + ' ↗</a></p>' +
+      ctaHtml;
   }
 
   sel.addEventListener('change', update);

@@ -23,7 +23,39 @@ def metadata(path, page, origin):
     editorial_desk = {'@type':'Person','@id':origin+'/about/#editorial-desk','name':'Castward Angling & Fishery Reference Desk','jobTitle':'Fishing Regulations, Knot Physics & Species Reference Desk','url':origin+'/about/','worksFor':{'@id':origin+'/#organization'},'knowsAbout':['US 50-state and international fishing license fees','Knot breaking strength and reel drag mechanics','Freshwater and saltwater fish species habitats','NOAA tide station predictions']}
     graph=[organization,editorial_desk,website,{'@type':'BreadcrumbList','itemListElement':crumbs}]
     if path == '/tools/':
-        dataset = {'@type':'Dataset','@id':origin+'/tools/#dataset','name':'Castward 2026 50-State & Global Fishing License, Species & Knot Reference Database','description':'Primary-sourced state DNR fishing license fees, species size-and-habitat references, NOAA tide tables, and browser fishing drag and knot calculators.','url':origin+'/tools/','creator':{'@id':origin+'/#organization'},'isAccessibleForFree':True}
+        dataset = {
+            '@type': 'Dataset',
+            '@id': origin + '/tools/#dataset',
+            'name': 'Castward 2026 Fishing Benchmarks Dataset: 50-State License Fees, IGFA Line Strength, Reel Drag & Agency Knots',
+            'description': 'Primary-sourced 2026 fishing benchmark dataset covering all 50 US state non-resident and resident fishing license fees, free fishing day rules, IGFA 1 kg-60 kg line classes, NIST braid-to-mono diameters, 20%-33% strike drag math, and 6 agency-sourced fishing knots.',
+            'url': origin + '/tools/#benchmarks-dataset',
+            'creator': {'@id': origin + '/#organization'},
+            'publisher': {'@id': origin + '/#organization'},
+            'license': 'https://creativecommons.org/licenses/by/4.0/',
+            'dateModified': '2026-12-22',
+            'isAccessibleForFree': True,
+            'variableMeasured': [
+                'US 50-state non-resident 3-day, 7-day, and annual fishing license fees (USD)',
+                'IGFA metric line class breaking strength limits (1 kg to 60 kg)',
+                'NIST-converted monofilament, fluorocarbon, and braided line diameters (mm and in)',
+                'Fishing reel strike drag tension at 20%, 25%, 33%, and 50% spool radius (lb and kg)',
+                'Agency-verified fishing knot wrap counts and line compatibility',
+            ],
+            'distribution': [
+                {
+                    '@type': 'DataDownload',
+                    'name': 'Castward 2026 Fishing Benchmarks CSV',
+                    'encodingFormat': 'text/csv',
+                    'contentUrl': origin + '/data/castward-2026-fishing-benchmarks.csv',
+                },
+                {
+                    '@type': 'DataDownload',
+                    'name': 'Castward 2026 Fishing Benchmarks JSON',
+                    'encodingFormat': 'application/json',
+                    'contentUrl': origin + '/data/castward-2026-fishing-benchmarks.json',
+                },
+            ],
+        }
         graph.insert(2, dataset)
     return '<script type="application/ld+json">'+json.dumps({'@context':'https://schema.org','@graph':graph}).replace('</','<\\/')+'</script>'
 
@@ -1024,10 +1056,43 @@ def feeds(dist, pages, root, origin):
                 break
         if added:
             compact_lines += ['', '## ' + topic, ''] + added
-    compact_lines += ['', '## Full Corpus & Sitemaps', '', f'- Full text answers, all guides, and FAQs: {origin}/llms-full.txt', f'- XML Sitemap index: {origin}/sitemap.xml', f'- Robots & AI crawler policy: {origin}/robots.txt']
+    compact_lines += [
+        '',
+        '## 2026 Primary-Sourced Fishing Benchmarks Dataset (CSV & JSON)',
+        '',
+        f'- Benchmarks hub & HTML tables: {origin}/tools/#benchmarks-dataset',
+        f'- Download CSV (50 US state license fees, IGFA line classes, NIST diameters, 20-33% drag math & 6 agency knots): {origin}/data/castward-2026-fishing-benchmarks.csv',
+        f'- Download JSON (structured machine-readable dataset with agency source URLs & check dates): {origin}/data/castward-2026-fishing-benchmarks.json',
+        f'- 1-click dofollow embeddable calculator widget builder: {origin}/tools/#embed-calculator',
+        '',
+        '## Full Corpus & Sitemaps',
+        '',
+        f'- Full text answers, all guides, and FAQs: {origin}/llms-full.txt',
+        f'- XML Sitemap index: {origin}/sitemap.xml',
+        f'- Robots & AI crawler policy: {origin}/robots.txt',
+    ]
     (dist/'llms.txt').write_text('\n'.join(compact_lines)+'\n')
     # Preserve complete unabridged /llms-full.txt corpus untouched.
-    full_lines = ['# Castward','','> Fishing trip guides, water guides, gear comparisons, and planning tools.','','Full text answers and FAQs for the main pages: '+origin+'/llms-full.txt','How we check facts and correct errors: '+origin+'/about/','','## Quick answers to common fishing trip questions','']
+    full_lines = [
+        '# Castward',
+        '',
+        '> Fishing trip guides, water guides, gear comparisons, primary-sourced 2026 fishing benchmarks dataset, and planning tools.',
+        '',
+        'Full text answers and FAQs for the main pages: ' + origin + '/llms-full.txt',
+        'Downloadable 2026 Benchmarks Dataset (CSV): ' + origin + '/data/castward-2026-fishing-benchmarks.csv',
+        'Downloadable 2026 Benchmarks Dataset (JSON): ' + origin + '/data/castward-2026-fishing-benchmarks.json',
+        'How we check facts and correct errors: ' + origin + '/about/',
+        '',
+        '## 2026 Primary-Sourced Fishing Benchmarks Dataset (CSV & JSON)',
+        '',
+        f'- Hub & HTML summary tables: {origin}/tools/#benchmarks-dataset',
+        f'- Machine-readable CSV: {origin}/data/castward-2026-fishing-benchmarks.csv',
+        f'- Machine-readable JSON: {origin}/data/castward-2026-fishing-benchmarks.json',
+        '- Coverage: All 50 US state non-resident (3-day, 7-day, annual) & resident license fees from state fish & wildlife agencies, 11 IGFA metric line classes (1 kg-60 kg), 12 NIST SP 811 line diameter & braid-to-mono equivalents, 13 reel drag benchmarks (20%/25%/33% + 50% spool-radius tension), and 6 agency-verified fishing knots (Utah DWR, USFWS, NJDEP, Iowa DNR, NYSDEC).',
+        '',
+        '## Quick answers to common fishing trip questions',
+        '',
+    ]
     for q_text, q_path, q_ans in FIXED_GEO_QA:
         full_lines.append(f'- **{q_text}** {q_ans} ({origin + q_path})')
     seen=set()
