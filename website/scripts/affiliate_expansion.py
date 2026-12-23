@@ -1742,7 +1742,7 @@ CURATED_KITS = {
         'intro': 'Pack breathable waders, single-barbless Atlantic salmon flies, and bug-and-rain protection for rugged coastal rivers and remote Labrador waters.',
         'items': [
             ('7–8 wt Single-Hand or Switch Fly Line for Atlantic Salmon', '8 wt weight forward floating salmon fly line', 'Turns over classic bombers, wet flies, and riffling hitch tubes in steady river wind.'),
-            ('Barbless Atlantic Salmon & Brook Trout Fly Assortment', 'barbless Atlantic salmon flies bomber wet fly box', 'Matches provincial barbless-hook rules on scheduled salmon rivers.'),
+            ('Barbless Atlantic Salmon & Brook Trout Fly Assortment', 'barbless Atlantic salmon flies bomber wet fly box', 'Matches the barbless-hook rule on scheduled salmon rivers.'),
             ('Breathable Waders, Studded Boots & Waterproof Wading Jacket', 'breathable fishing waders wading jacket raincoat', 'Handles cool maritime squalls and slick cobble riverbeds comfortably.'),
             ('Head Net & Insect Repellent for Northern River Banks', 'fishing mosquito head net insect repellent', 'Essential for blackfly and mosquito season along interior Labrador streams.'),
         ],

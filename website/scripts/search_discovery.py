@@ -32,7 +32,6 @@ def metadata(path, page, origin):
             'name': 'Castward 2026 Fishing Benchmarks Dataset: 50-State License Fees, IGFA Line Strength, Reel Drag & Agency Knots',
             'description': 'Primary-sourced 2026 fishing benchmark dataset covering all 50 US state non-resident and resident fishing license fees, free fishing day rules, IGFA 1 kg-60 kg line classes, NIST braid-to-mono diameters, 20%-33% strike drag math, and 6 agency-sourced fishing knots.',
             'url': origin + '/tools/#benchmarks-dataset',
-            'sameAs': 'https://github.com/owensto/fishing-line-knot-and-drag-reference-data',
             'creator': {'@id': origin + '/#organization'},
             'publisher': {'@id': origin + '/#organization'},
             'license': 'https://creativecommons.org/licenses/by/4.0/',
