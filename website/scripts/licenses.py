@@ -603,6 +603,18 @@ def free_page(recs):
     body = STYLE + COMPARE_STYLE + (f'<div class="wrap lic-page lic2 lic-cmp"><nav class="breadcrumbs"><a href="/">Home</a> / <a href="{HUB}">Fishing licenses</a> / Free fishing days</nav>'
             f'<header><span class="eyebrow">FISHING TRIPS · UNITED STATES</span><h1>Free fishing days 2027 by state</h1><p class="lic-answer">{E(answer)}</p>'
             f'<p class="small">Updated {nice_date(newest)} · By <a href="/about/">Castward</a></p></header>')
+    pic = LICENSE_IMAGES.get('free-fishing-days')
+    if pic:
+        srcset = ', '.join(f'{url} {w}w' for url, w in pic['srcset'])
+        body += (
+            '<style>.lic-hero{margin:0 0 24px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--white)}'
+            '.lic-hero img{display:block;width:100%;height:auto;max-height:340px;object-fit:cover}'
+            '@media(max-width:820px){.lic-hero img{max-height:210px}}</style>'
+            f'<figure class="lic-hero"><img src="{E(pic["src"], quote=True)}" '
+            f'srcset="{E(srcset, quote=True)}" sizes="(max-width:820px) calc(100vw - 32px), 960px" '
+            f'width="{pic["width"]}" height="{pic["height"]}" alt="{E(pic["alt"], quote=True)}" '
+            f'fetchpriority="high" decoding="async"></figure>'
+        )
     body += ('<ul class="lic-facts">'
              f'<li><span>States with free fishing days</span><b>{len(rows)}</b><span>Plus 2 states without statewide free days</span></li>'
              f'<li><span>2027 dates published</span><b>{len(with27)}</b><span>The others publish later</span></li>'
