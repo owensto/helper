@@ -1682,6 +1682,7 @@ CURATED_KITS = {
         ],
     },
     '/countries/bahamas/': {
+        'modified': '2026-12-23',
         'eyebrow': 'BAHAMAS FLATS & REEF TACKLE',
         'title': 'Saltwater flats and reef fishing gear for The Bahamas',
         'intro': 'Pack tropical floating fly lines, fluorocarbon leaders, and high-contrast polarized optics for Bahamian bonefish flats and outer reef ledges.',
@@ -1693,6 +1694,7 @@ CURATED_KITS = {
         ],
     },
     '/countries/iceland/': {
+        'modified': '2026-12-23',
         'eyebrow': 'ICELAND SALMON & CHAR GEAR',
         'title': 'Cold-water fly and wading gear for Iceland rivers and lakes',
         'intro': 'Prepare for clear glacial and spring-fed Icelandic waters with breathable waders, single- and double-handed fly setups, and windproof thermal layers.',
@@ -1704,6 +1706,7 @@ CURATED_KITS = {
         ],
     },
     '/countries/slovenia/': {
+        'modified': '2026-12-23',
         'eyebrow': 'SLOVENIA ALPINE FLY TACKLE',
         'title': 'Clear-river fly fishing gear for Slovenia marble trout and grayling',
         'intro': 'Crystal-clear Soča and Sava valley rivers reward long fine fluorocarbon leaders, barbless nymphs, and light-to-medium fly outfits.',
@@ -1715,6 +1718,7 @@ CURATED_KITS = {
         ],
     },
     '/countries/sweden/': {
+        'modified': '2026-12-23',
         'eyebrow': 'SWEDEN PIKE, ZANDER & TROUT TACKLE',
         'title': 'Nordic freshwater and archipelago gear for Sweden',
         'intro': 'Cover Baltic pike bays, clear Lapland trout streams, and deep zander lakes with wire/fluoro bite leaders, braided lines, and weatherproof outer layers.',
@@ -1726,6 +1730,7 @@ CURATED_KITS = {
         ],
     },
     '/local-classics/': {
+        'modified': '2026-12-23',
         'eyebrow': 'REGIONAL TRIP TACKLE ESSENTIALS',
         'title': 'Versatile travel tackle for iconic regional fisheries',
         'intro': 'Whether chasing coastal salmon runs, prairie walleye, or mountain trout, a travel-ready core kit covers line, hooks, optics, and weather protection.',
@@ -1737,6 +1742,7 @@ CURATED_KITS = {
         ],
     },
     '/north-america/canada/newfoundland-and-labrador/': {
+        'modified': '2026-12-23',
         'eyebrow': 'NEWFOUNDLAND & LABRADOR TACKLE',
         'title': 'Atlantic salmon and brook trout gear for Newfoundland and Labrador',
         'intro': 'Pack breathable waders, single-barbless Atlantic salmon flies, and bug-and-rain protection for rugged coastal rivers and remote Labrador waters.',
@@ -1748,6 +1754,7 @@ CURATED_KITS = {
         ],
     },
     '/north-america/canada/quebec/': {
+        'modified': '2026-12-23',
         'eyebrow': 'QUEBEC SALMON, BROOK TROUT & PIKE GEAR',
         'title': 'Field gear for Quebec rivers, lakes, and Gaspé salmon waters',
         'intro': 'Outfit for Gaspé Atlantic salmon rivers, Laurentian brook trout lakes, and northern walleye or pike waters with reliable line, waders, and terminal tackle.',
@@ -1759,6 +1766,7 @@ CURATED_KITS = {
         ],
     },
     '/north-america/canada/regions/atlantic-canada/': {
+        'modified': '2026-12-23',
         'eyebrow': 'ATLANTIC CANADA ANGLER KIT',
         'title': 'Salmon, striped bass, and coastal tackle for Atlantic Canada',
         'intro': 'Match Maritime river salmon pools, Bay of Fundy tides, and Gulf of St. Lawrence striped bass flats with saltwater-safe terminal tackle and breathable layers.',
@@ -1770,6 +1778,7 @@ CURATED_KITS = {
         ],
     },
     '/north-america/canada/regions/central-canada/': {
+        'modified': '2026-12-23',
         'eyebrow': 'ONTARIO & QUEBEC SHIELD TACKLE',
         'title': 'Great Lakes, Canadian Shield, and fly-in tackle essentials',
         'intro': 'Cover walleye, smallmouth bass, lake trout, and northern pike across Ontario and Quebec with braided lines, fluorocarbon bite leaders, and cold-weather layers.',
@@ -1781,6 +1790,7 @@ CURATED_KITS = {
         ],
     },
     '/north-america/united-states/arkansas/': {
+        'modified': '2026-12-23',
         'eyebrow': 'ARKANSAS TAILWATER & RESERVOIR GEAR',
         'title': 'White River trout and Ozark bass tackle for Arkansas',
         'intro': 'Outfit for cold White and Norfork tailwater brown trout plus clear Ozark Highland smallmouth and striped bass reservoirs with fluorocarbon leaders and wading gear.',
@@ -1792,6 +1802,7 @@ CURATED_KITS = {
         ],
     },
     '/north-america/united-states/nevada/': {
+        'modified': '2026-12-23',
         'eyebrow': 'NEVADA DESERT LAKE & STREAM GEAR',
         'title': 'Pyramid Lake cutthroat, Tahoe trout, and desert reservoir gear',
         'intro': 'Prepare for high-desert wind at Pyramid Lake, deep Lake Tahoe mackinaw, and clear Ruby Mountain creeks with sinking lines, warm wind layers, and sun protection.',
@@ -1800,6 +1811,150 @@ CURATED_KITS = {
             ('8–12 lb Fluorocarbon Leader & Barbless Single-Hook Spoons/Flies', 'Seaguar 10 lb fluorocarbon leader barbless trout spoons', 'Matches tribal and state barbless-hook rules while standing up to trophy cutthroat.'),
             ('Insulated Breathable Waders, Windproof Shell & Merino Layers', 'breathable chest waders merino base layer windproof jacket', 'Essential for winter and spring desert mornings standing in cold alkaline water.'),
             ('Polarized Sunglasses, UPF Sun Hoody & Stripping Basket', 'fly fishing stripping basket polarized sunglasses UPF hoody', 'Keeps running line tangle-free in gusty shore chop and shields high-elevation UV.'),
+        ],
+    },
+    '/species/common-dace/': {
+        'modified': '2026-12-23',
+        'eyebrow': 'COARSE RIVER FLOAT TACKLE',
+        'title': 'Light trotting and float tackle for common dace',
+        'intro': 'Fast, clear river glides reward sensitive stick floats, fine monofilament hooklengths, and small barbless hooks for quick bites.',
+        'items': [
+            ('River Stick Float & Balsa Trotting Float Assortment', 'stick fishing float assortment river trotting', 'Tracks cleanly down brisk gravel glides so subtle dace takes register immediately.'),
+            ('Size 16–20 Barbless Coarse Fishing Hooks', 'size 18 barbless coarse fishing hooks match', 'Light-wire hooks present single maggots, casters, or bread flake naturally.'),
+            ('2–4 lb Supple Monofilament Mainline & Hooklength Spool', '3 lb monofilament fishing line coarse float', 'Keeps trotting rigs supple in clear water without spooking schooling silver fish.'),
+            ('Non-Toxic Split Shot Dispenser & Disgorger Tool', 'non toxic split shot fishing weights disgorger', 'Balances fine floats accurately and unhooks small-mouthed river fish safely.'),
+        ],
+    },
+    '/species/argentine-hake/': {
+        'modified': '2026-12-23',
+        'eyebrow': 'DEEP-DROP BOTTOM TACKLE',
+        'title': 'Deep-water bottom and jigging gear for Argentine hake',
+        'intro': 'Offshore shelf drops require low-stretch braided mainline, abrasion-resistant dropper leaders, and heavy pyramid or bank sinkers to hold bottom.',
+        'items': [
+            ('30–50 lb Braided Mainline Spool for Deep Drops', '40 lb braided saltwater fishing line 300 yards', 'Cuts current drag and transmits light bottom taps from deep continental shelf waters.'),
+            ('30–40 lb Fluorocarbon Leader & High-Low Bottom Rigs', '30 lb fluorocarbon leader saltwater bottom rig', 'Resists sharp hake teeth and rocky bottom abrasion on two-hook dropper rigs.'),
+            ('6–12 oz Bank & Torpedo Saltwater Sinkers', '8 oz saltwater bank fishing sinkers deep drop', 'Gets bait down fast through offshore drift without tangling neighboring lines.'),
+            ('Inline Circle Hooks (4/0–6/0) & Stainless Pliers', '5/0 inline circle hooks stainless fishing pliers', 'Promotes clean corner-of-mouth hooksets and speeds dehooking on rolling decks.'),
+        ],
+    },
+    '/species/bluefish/': {
+        'modified': '2026-12-23',
+        'eyebrow': 'TOOTHY SURF & INSHORE TACKLE',
+        'title': 'Wire leaders, metal jigs, and release tools for bluefish',
+        'intro': 'Razor-sharp bluefish teeth shred bare line in seconds, so pair stout surf or boat gear with wire leaders, single-hook metals, and long pliers.',
+        'items': [
+            ('Stainless Steel Wire Fishing Leaders (30–60 lb)', 'stainless steel wire fishing leaders 45 lb saltwater', 'Prevents instant bite-offs from feeding blitzes of chopper and tailor bluefish.'),
+            ('1–3 oz Saltwater Metal Casting Jigs & Topwater Pencil Poppers', 'saltwater metal casting jigs pencil popper bluefish', 'Casts into stiff onshore wind and stands up to heavy hits without shredding.'),
+            ('Single Inline Replacement Hooks & Heavy Split Rings', 'inline single replacement hooks saltwater 3/0 4/0', 'Swapping trebles for single hooks makes releasing thrashing bluefish far safer.'),
+            ('Long-Nose Saltwater Pliers & Fish Grips', 'long nose saltwater fishing pliers aluminum', 'Keeps fingers well clear of snapping jaws during fast beach or boat releases.'),
+        ],
+    },
+    '/species/atlantic-bonito/': {
+        'modified': '2026-12-23',
+        'eyebrow': 'FAST PELAGIC CASTING TACKLE',
+        'title': 'Long-casting epoxy jigs and fluorocarbon leaders for Atlantic bonito',
+        'intro': 'Spooky, fast-moving bonito schools demand slender baitfish-profile metals, thin braided line for long casts, and clear 15–20 lb fluorocarbon.',
+        'items': [
+            ('15–20 lb 8-Strand Braided Line for Distance Casting', '20 lb 8 strand braided fishing line saltwater', 'Adds casting range to reach breaking pods before the fish sound.'),
+            ('15–20 lb 100% Fluorocarbon Leader Spool', 'Seaguar 15 lb fluorocarbon leader saltwater', 'Reduces visibility in clear coastal water while holding up to sharp gill plates.'),
+            ('3/4–1.5 oz Slender Epoxy Jigs & Metal Casting Spoons', 'epoxy jig fishing lure saltwater bonito albacore', 'Matches small bay anchovies and sand eels at high-speed retrieves.'),
+            ('Corrosion-Resistant 4000-Size High-Speed Spinning Reel', '4000 saltwater high speed spinning reel sealed', 'Delivers fast line pickup and smooth drag during blistering initial runs.'),
+        ],
+    },
+    '/species/indo-pacific-blue-marlin/': {
+        'modified': '2026-12-23',
+        'eyebrow': 'HEAVY OFFSHORE TROLLING GEAR',
+        'title': 'Big-game trolling lures, heavy leaders, and safety gear for blue marlin',
+        'intro': 'Offshore bluewater trolling calls for heavy-duty leader crimping gear, skirted pusher lures, fighting harnesses, and long-handle release tools.',
+        'items': [
+            ('Skirted Offshore Marlin Trolling Lures (10–14 in)', 'offshore marlin trolling lures rigged saltwater', 'Pushes a clean smoke trail across bluewater swells at 7–9 knots.'),
+            ('Heavy Monofilament Shock Leader (200–400 lb) & Crimping Kit', 'heavy duty fishing crimping tool sleeves leader', 'Builds dependable wind-on and hookset connections for billfish abrasion.'),
+            ('Heavy-Duty Offshore Fighting Belt & Stand-Up Harness', 'offshore stand up fishing fighting belt harness', 'Transfers sustained drag load safely to the hips during long deep fights.'),
+            ('Leader Wiring Gloves & Stainless Dehooking / Release Tool', 'offshore fishing wiring gloves leather saltwater', 'Protects hands when leadering green billfish boatside for clean releases.'),
+        ],
+    },
+    '/species/black-drum/': {
+        'modified': '2026-12-23',
+        'eyebrow': 'INSHORE BAY & PIER TACKLE',
+        'title': 'Bottom rigs, circle hooks, and braided setups for black drum',
+        'intro': 'From shallow grass flats to deep bridge pilings, black drum favor crab and shrimp baits presented on sliding sinker rigs with abrasion-resistant leaders.',
+        'items': [
+            ('20–40 lb Braided Mainline & 30–50 lb Fluorocarbon Leader', 'PowerPro 30 lb braided line Seaguar 40 lb fluorocarbon', 'Pulls heavy fish away from barnacle-encrusted bridge pilings and oyster reefs.'),
+            ('Inline Non-Offset Circle Hooks (2/0–7/0 Assortment)', 'inline non offset circle hooks saltwater 3/0 6/0', 'Sizes down for slot puppy drum and scales up for spawning bull black drum.'),
+            ('Egg Sinkers (1–4 oz), Beads & Barrel Swivels (Fish-Finder Kit)', 'egg sinkers saltwater fish finder rig kit', 'Lets bottom-feeding drum pick up crab or shrimp baits without feeling weight.'),
+            ('Rigid 36-Inch Aluminum Bump Board & Dehooking Pliers', 'aluminum fishing bump board 36 inch pliers', 'Checks exact state slot limits quickly before returning oversized bull drum.'),
+        ],
+    },
+    '/north-america/united-states/california/': {
+        'modified': '2026-12-23',
+        'eyebrow': 'CALIFORNIA COAST & SIERRA GEAR',
+        'title': 'Saltwater surf, kelp, and Sierra trout tackle for California',
+        'intro': 'California waters span alpine Sierra creeks, Delta striped bass sloughs, and Pacific kelp beds—pack adaptable line weights, barbless hooks, and sun layers.',
+        'items': [
+            ('15–30 lb Braided Mainline & 10–25 lb Fluorocarbon Leader Spools', 'PowerPro 20 lb braided line Seaguar fluorocarbon leader', 'Covers Delta bass, rocky coastal kelp beds, and clear surf perch beaches.'),
+            ('4–6 lb Trout Line & Barbless Single-Hook Spoons/Flies', 'barbless trout spoons fluorocarbon 4 lb line', 'Meets California special-regulation barbless river and Sierra stream rules.'),
+            ('Fish Descending Device & Long-Nose Saltwater Pliers', 'fish descending device barotrauma rockfish', 'Supports safe deep-water rockfish releases where descending devices are required.'),
+            ('Polarized Sunglasses, UPF 50+ Hoody & Waterproof Dry Pouch', 'polarized fishing sunglasses upf 50 hoody dry pouch', 'Handles bright Pacific glare and protects your digital or paper CDFW licence.'),
+        ],
+    },
+    '/north-america/united-states/colorado/': {
+        'modified': '2026-12-23',
+        'eyebrow': 'COLORADO GOLD MEDAL TROUT GEAR',
+        'title': 'Tailwater fly, wading, and high-country tackle for Colorado',
+        'intro': 'Technical tailwaters and alpine creeks across Colorado call for fine fluorocarbon tippet, breathable waders, and compact rubber-mesh nets.',
+        'items': [
+            ('4–5 wt Weight-Forward Floating Fly Line & 9 ft 5X–6X Leaders', '5 wt floating fly line 5X 6X fluorocarbon tippet', 'Delivers drag-free midge and Baetis drifts on clear Front Range and Western Slope rivers.'),
+            ('Breathable Chest Waders & Non-Felt Cleated Wading Boots', 'breathable chest waders rubber sole wading boots', 'Rubber soles dry quickly and help stop aquatic nuisance species between drainages.'),
+            ('Barbless Trout Dry Fly & Tungsten Nymph Assortment', 'barbless trout flies tungsten nymph assortment box', 'Ready for catch-and-release artificial-fly-and-lure Gold Medal stretches.'),
+            ('Rubber-Mesh Trout Net & Polarized Amber/Copper Sunglasses', 'rubber mesh trout landing net polarized sunglasses', 'Protects cold-water trout slime coats and highlights feeding seams in bright sun.'),
+        ],
+    },
+    '/north-america/united-states/michigan/': {
+        'modified': '2026-12-23',
+        'eyebrow': 'MICHIGAN GREAT LAKES & RIVER GEAR',
+        'title': 'Great Lakes salmon, steelhead, walleye, and bass gear for Michigan',
+        'intro': 'Match Michigan tributary steelhead runs, Saginaw Bay walleye, and clear northern trout streams with versatile spinning/fly lines and weatherproof layers.',
+        'items': [
+            ('15–30 lb Braided Line & 8–15 lb Fluorocarbon Leader Spools', '20 lb braided fishing line 10 lb fluorocarbon leader', 'Switches cleanly from Lake Erie/Saginaw walleye jigs to clear river steelhead drifts.'),
+            ('1/8–3/8 oz Walleye Jigheads & Great Lakes Casting Spoons', 'walleye jig heads assortment Great Lakes casting spoons', 'Covers river mouths, breakwalls, and offshore structure across all four bordering lakes.'),
+            ('Insulated Breathable Chest Waders & Merino Wool Layers', 'breathable chest waders merino wool base layer', 'Extends comfort through chilly spring and autumn tributary salmon and steelhead runs.'),
+            ('Rubber-Coated Boat Landing Net & Long-Nose Pliers', 'rubber coated fishing landing net long pliers', 'Handles heavy Great Lakes salmon, lake trout, and toothy northern pike cleanly.'),
+        ],
+    },
+    '/north-america/united-states/minnesota/': {
+        'modified': '2026-12-23',
+        'eyebrow': 'MINNESOTA WALLEYE, PIKE & ICE GEAR',
+        'title': 'Four-season lake, river, and ice fishing tackle for Minnesota',
+        'intro': 'From Boundary Waters smallmouth and Mille Lacs walleye to midwinter sleeper houses, pack lead-free tungsten jigs, bite leaders, and verified ice safety gear.',
+        'items': [
+            ('10–20 lb Braided Line & 8–12 lb Fluorocarbon Walleye Leaders', '15 lb braided fishing line 10 lb fluorocarbon leader', 'Maintains bottom sensitivity on wind-blown rock reefs and glacial lake drop-offs.'),
+            ('Lead-Free Tungsten Walleye Jigs & Slip-Bobber Rig Kit', 'tungsten walleye jigs slip bobber fishing kit', 'Cuts water cleanly and keeps live bait or plastics right over holding fish.'),
+            ('Retractable Ice Safety Picks & Traction Boot Cleats', 'ice fishing safety picks traction cleats winter boots', 'Essential personal safety gear for early- and late-season Minnesota lake ice.'),
+            ('Rubber-Mesh Boat Net, Bump Board & Long-Nose Pike Pliers', 'rubber mesh fishing net 36 inch bump board pliers', 'Verifies protected walleye slot limits quickly and handles northern pike safely.'),
+        ],
+    },
+    '/north-america/united-states/montana/': {
+        'modified': '2026-12-23',
+        'eyebrow': 'MONTANA FREESTONE & SPRING CREEK GEAR',
+        'title': 'Trout fly, wading, and drift-boat essentials for Montana rivers',
+        'intro': 'Big freestone rivers like the Madison, Yellowstone, and Bitterroot demand sturdy wading traction, 5–6 wt lines, and clean catch-and-release nets.',
+        'items': [
+            ('5–6 wt Weight-Forward Floating Fly Line & Tapered Leaders', '5 wt floating fly line trout tapered leaders 4X 5X', 'Turns over heavy stonefly nymph rigs, hoppers, and streamers in canyon wind.'),
+            ('Breathable Chest Waders & Rubber-Sole Cleated Wading Boots', 'breathable chest waders cleated rubber wading boots', 'Grips mossy river cobble while staying easy to clean between Montana drainages.'),
+            ('Long-Handle Rubber-Mesh Landing Net & Barbless Hemostats', 'rubber mesh trout net fishing hemostat forceps', 'Allows fast, low-stress wet-hand releases for wild rainbow, brown, and cutthroat trout.'),
+            ('Waterproof Boat Dry Bag, UPF Hoody & Polarized Amber Glasses', 'waterproof dry bag fishing upf hoody polarized sunglasses', 'Keeps spare rain shells dry in drift boats while reading shallow riffle seams.'),
+        ],
+    },
+    '/north-america/united-states/new-york/': {
+        'modified': '2026-12-23',
+        'eyebrow': 'NEW YORK STREAMS, LAKES & SURF GEAR',
+        'title': 'Catskill trout, Lake Ontario tributary, and Long Island surf gear',
+        'intro': 'New York spans delicate Catskill dry-fly rivers, Salmon River steelhead runs, and Montauk striped bass surf—build a clean saltwater- and freshwater-ready kit.',
+        'items': [
+            ('20–40 lb Braided Line & 30–50 lb Fluorocarbon Surf Leaders', 'PowerPro 30 lb braided line Seaguar 40 lb fluorocarbon', 'Built for Long Island striped bass, bluefish, and rocky coastal jetty structure.'),
+            ('Inline Circle Hooks (4/0–8/0) & Bucktail Jigs', 'inline circle hooks saltwater bucktail jigs striped bass', 'Follows Atlantic striped bass live-bait circle-hook rules and covers surf sweeps.'),
+            ('4–5 wt Floating Fly Line & 5X–6X Tippet for Catskill & Finger Lakes', '5 wt floating fly line fluorocarbon tippet 5X 6X', 'Delivers accurate dry-fly and nymph drifts on classic Delaware and Beaverkill pools.'),
+            ('Breathable Waders, Studded Boots & Waterproof Rain Shell', 'breathable chest waders waterproof fishing rain jacket', 'Handles chilly Great Lakes tributary banks and wind-driven coastal spray.'),
         ],
     },
 }
@@ -1982,6 +2137,7 @@ def selected(path, body):
             'eyebrow': kit['eyebrow'],
             'title': kit['title'],
             'intro': kit['intro'],
+            'modified': kit.get('modified'),
             'items': [
                 x if isinstance(x, dict) else {'name': x[0], 'query': x[1], 'why': x[2]}
                 for x in kit['items']
@@ -2128,6 +2284,8 @@ def install(pages, tag):
             block = _render_block(spec, tag, path)
             page['body'] = _insert_block(page['body'], block)
             page['affiliateItems'] = spec['items']
+            if spec.get('modified'):
+                page['modified'] = max(page.get('modified', ''), spec['modified'])
             count += 1
         if (
             (
