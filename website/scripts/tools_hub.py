@@ -5,7 +5,7 @@ from urllib.parse import urlencode
 from benchmarks_dataset import CSV_PATH, JSON_PATH, build_dataset
 
 PATH = '/tools/'
-MODIFIED = '2026-12-22'
+MODIFIED = '2026-12-23'
 TITLE = 'Fishing Calculators, Charts & Field Tools | Castward'
 DESC = 'Browse 21 free fishing calculators, safety charts, tide tools, and licence finders built from NOAA, USCG, FDA, FAO, and state DNR data.'
 
@@ -96,6 +96,76 @@ FAQS = [
     ('Where can I check local tide tables and state fishing licences?',
      'Use the 45-day NOAA Tide Charts directory (/tides/) for 272 coastal US stations and the 50-state & international Fishing Licences hub (/fishing-licenses/) for official resident and non-resident fees.'),
 ]
+
+
+TACKLE_CHECKLISTS = {
+    'freshwater': [
+        ('Fishing licence & local lake regulation summary', 'waterproof fishing license holder lanyard', 'license-holder'),
+        ('8-15 lb braided mainline + 8-12 lb fluorocarbon leader', 'PowerPro braided fishing line 15 lb', 'fw-braid'),
+        ('Assorted #2 to 3/0 offset worm, drop-shot & jig hooks', 'Gamakatsu offset EWG bass hook assortment', 'fw-hooks'),
+        ('Split-shot & tungsten bullet sinkers (1/16-3/8 oz)', 'tungsten bullet worm weights fishing kit', 'fw-weights'),
+        ('Needle-nose pliers, line nippers & hemostat', 'stainless fishing pliers line cutter lanyard', 'fw-pliers'),
+        ('Digital fish scale & 24-inch bump board', 'Rapala digital fishing scale bump board', 'fw-scale'),
+        ('Polarized amber/copper sunglasses & sunscreen', 'polarized fishing sunglasses copper lens', 'fw-glasses'),
+    ],
+    'inshore': [
+        ('State saltwater licence / marine registry confirmation', 'waterproof fishing license pouch', 'inshore-license'),
+        ('15-20 lb braid + 20-30 lb fluorocarbon leader spool', 'Seaguar Blue Label fluorocarbon leader 20 lb', 'inshore-leader'),
+        ('Non-offset inline circle hooks (1/0-4/0) & jigheads', 'Owner Mutu Light inline circle hooks saltwater', 'inshore-circle'),
+        ('Egg & pyramid sinkers (1/2-3 oz) + barrel swivels', 'saltwater pyramid egg sinker fishing rig kit', 'inshore-sinkers'),
+        ('Corrosion-resistant aluminum pliers & braid cutters', 'saltwater aluminum fishing pliers braid cutter', 'inshore-pliers'),
+        ('Rubber-coated landing net & dehooker tool', 'rubber mesh saltwater landing net', 'inshore-net'),
+        ('Polarized blue/green mirror sunglasses & UPF sun hoody', 'polarized saltwater fishing sunglasses blue mirror', 'inshore-glasses'),
+    ],
+    'ice': [
+        ('Ice safety picks, throw rope & spud bar (check MN DNR depth)', 'ice fishing safety picks retractable', 'ice-picks'),
+        ('Ice cleat boot traction & insulated waterproof boots', 'ice fishing cleats traction crampons boots', 'ice-cleats'),
+        ('4-6 lb fluorocarbon/ice line + light jigging combo', 'ice fishing rod reel combo fluorocarbon line', 'ice-combo'),
+        ('Tungsten jigs (3-5 mm) & rattle spoons', 'tungsten ice fishing jig assortment kit', 'ice-jigs'),
+        ('Ice scoop / skimmer & insulated bait bucket', 'stainless ice fishing skimmer scoop', 'ice-scoop'),
+        ('200-250 g/m² merino base layers & windproof bib', 'merino wool 250 thermal base layer winter', 'ice-merino'),
+        ('Headlamp with cold-weather spare batteries', 'waterproof LED headlamp fishing', 'ice-headlamp'),
+    ],
+    'offshore': [
+        ('HMS / coastal reef permit & barotrauma descending device', 'SeaQualizer fish descending device barotrauma', 'offshore-descend'),
+        ('50-80 lb hollow/solid braid + 60-100 lb fluoro wind-on', 'PowerPro 65 lb braided fishing line 500 yard', 'offshore-braid'),
+        ('Heavy non-offset circle hooks (6/0-10/0) & crimps', 'Mustad Demon Perfect inline circle hooks 8/0', 'offshore-hooks'),
+        ('Spring or digital drag scale (verify 25-33% strike drag)', '50 lb digital fishing drag scale', 'offshore-scale'),
+        ('Heavy-duty crimping pliers, rigging knife & gloves', 'offshore fishing crimping pliers kit', 'offshore-crimps'),
+        ('USCG Type I/II PFDs, VHF radio & visual distress signals', 'USCG approved offshore life jacket Type I', 'offshore-pfd'),
+        ('Insulated fish kill bag & saltwater ice blocks', 'insulated offshore fish kill bag', 'offshore-bag'),
+    ],
+}
+
+
+def _tackle_checklist_panels():
+    panels = []
+    for idx, (pid, items) in enumerate(TACKLE_CHECKLISTS.items()):
+        lis = []
+        for i, (label, query, slug) in enumerate(items):
+            href = 'https://www.amazon.com/s?' + urlencode({
+                'k': query,
+                'tag': 'mediaatlas08-20',
+                'ascsubtag': f'castward_tools_tc_{slug}',
+            })
+            cid = f'cw-tc-{pid}-{i}'
+            lis.append(
+                '<li style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;border:1px solid var(--line,#d8d4c8);border-radius:10px;background:#fff">'
+                f'<label for="{cid}" style="display:flex;align-items:center;gap:10px;cursor:pointer;flex:1 1 220px">'
+                f'<input id="{cid}" type="checkbox" style="width:18px;height:18px;accent-color:#173a2f;flex:0 0 auto">'
+                f'<span class="cw-tc-name">{E(label)}</span></label>'
+                f'<a class="link small" href="{E(href, quote=True)}" target="_blank" '
+                f'rel="sponsored nofollow noopener noreferrer" data-outbound="shopping" '
+                f'data-amz-product="tc-{E(slug, quote=True)}" data-track-src="amz:tc-{E(slug, quote=True)}">Gear options ↗</a>'
+                '</li>'
+            )
+        hidden = '' if idx == 0 else ' hidden'
+        panels.append(
+            f'<ul data-tackle-panel="{E(pid)}"{hidden} style="list-style:none;margin:0;padding:0;display:grid;gap:8px">'
+            + ''.join(lis) +
+            '</ul>'
+        )
+    return ''.join(panels)
 
 
 def install(pages, root, add):
@@ -273,6 +343,30 @@ def install(pages, root, add):
         'function done(){eCopy.textContent="Copied embed HTML";if(eStat)eStat.textContent="Dofollow iframe snippet copied to clipboard.";setTimeout(()=>{eCopy.textContent="Copy embed HTML";if(eStat)eStat.textContent="";},2400);}'
         'if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done).catch(()=>{const a=document.createElement("textarea");a.value=txt;document.body.appendChild(a);a.select();document.execCommand("copy");document.body.removeChild(a);done();});}'
         'else{const a=document.createElement("textarea");a.value=txt;document.body.appendChild(a);a.select();document.execCommand("copy");document.body.removeChild(a);done();}});}'
+        'const tBtns=[...document.querySelectorAll("[data-tackle-tab]")];'
+        'const tLists=[...document.querySelectorAll("[data-tackle-panel]")];'
+        'const tStat=document.getElementById("cw-tackle-status");'
+        'const tCopy=document.getElementById("cw-tackle-copy");'
+        'const tPrint=document.getElementById("cw-tackle-print");'
+        'const tReset=document.getElementById("cw-tackle-reset");'
+        'let activeProfile="freshwater";'
+        'function syncTackle(){const p=document.querySelector(\'[data-tackle-panel="\'+activeProfile+\'"]\');if(!p)return;'
+        'const cbs=[...p.querySelectorAll("input[type=checkbox]")];const done=cbs.filter(c=>c.checked).length;'
+        'if(tStat)tStat.textContent=done+" of "+cbs.length+" essentials packed ("+activeProfile.replace("-"," ")+")";}'
+        'tBtns.forEach(b=>b.addEventListener("click",()=>{activeProfile=b.dataset.tackleTab;'
+        'tBtns.forEach(x=>{const on=x===b;x.classList.toggle("active",on);x.setAttribute("aria-pressed",String(on));});'
+        'tLists.forEach(l=>{l.hidden=l.dataset.tacklePanel!==activeProfile;});syncTackle();}));'
+        'tLists.forEach(l=>l.addEventListener("change",syncTackle));'
+        'if(tReset)tReset.addEventListener("click",()=>{const p=document.querySelector(\'[data-tackle-panel="\'+activeProfile+\'"]\');'
+        'if(p)p.querySelectorAll("input[type=checkbox]").forEach(c=>{c.checked=false;});syncTackle();});'
+        'if(tCopy)tCopy.addEventListener("click",()=>{const p=document.querySelector(\'[data-tackle-panel="\'+activeProfile+\'"]\');if(!p)return;'
+        'const lines=[...p.querySelectorAll("li")].map(li=>{const cb=li.querySelector("input");const lbl=li.querySelector(".cw-tc-name");return (cb&&cb.checked?"[x] ":"[ ] ")+(lbl?lbl.textContent.trim():"");});'
+        'const txt="Castward Tackle Box Checklist ("+activeProfile+")\\n"+lines.join("\\n")+"\\nhttps://castward.app/tools/#tackle-checklist";'
+        'function ok(){tCopy.textContent="Copied checklist";setTimeout(()=>{tCopy.textContent="Copy checklist";},2200);}'
+        'if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(ok).catch(()=>{const a=document.createElement("textarea");a.value=txt;document.body.appendChild(a);a.select();document.execCommand("copy");document.body.removeChild(a);ok();});}'
+        'else{const a=document.createElement("textarea");a.value=txt;document.body.appendChild(a);a.select();document.execCommand("copy");document.body.removeChild(a);ok();}});'
+        'if(tPrint)tPrint.addEventListener("click",()=>window.print());'
+        'syncTackle();'
         '})();</script>'
     )
 
@@ -283,9 +377,12 @@ def install(pages, root, add):
         '<div style="padding:28px 28px 28px 30px">'
         f'<span class="eyebrow">FIELD CALCULATORS &amp; 2026 BENCHMARKS · UPDATED {MODIFIED}</span>'
         '<h1 style="margin:10px 0 12px">Free Fishing Calculators, Charts &amp; Field Tools</h1>'
-        '<p style="margin:0 0 18px;color:var(--muted,#475569)">21 free browser calculators for drag settings, braid-to-mono backing, fish weight, knots, NOAA tides, and 50-state fishing licenses — backed by verified agency tables.</p>'
+        '<div class="geo-answer-box" style="margin:0 0 16px;padding:12px 14px;background:#f7f7ef;border-left:4px solid #173a2f;border-radius:8px;font-size:.96rem;line-height:1.5">'
+        '<strong>Direct answer:</strong> Castward provides 21 free browser fishing calculators and reference charts built directly from NOAA CO-OPS tide data, National Weather Service marine alerts, IGFA line classes, NIST SP 811 unit conversions, USCG 33 CFR 175 rules, FDA/EPA mercury tables, and all 50 US state wildlife agencies — with downloadable 2026 CSV/JSON benchmarks and zero account walls.'
+        '</div>'
         '<div class="cw-tools-jump" style="display:flex;flex-wrap:wrap;gap:10px">'
         '<a class="btn cw-cta-coral small" href="#tools-hub-results">Browse 21 Tools ↓</a>'
+        '<a class="btn outline small" href="#tackle-checklist">Tackle Checklist</a>'
         '<a class="btn outline small" href="#benchmarks-dataset">2026 CSV / JSON</a>'
         '<a class="btn outline small" href="#embed-calculator">Embed &lt;/&gt;</a>'
         '</div></div>'
@@ -313,6 +410,7 @@ def install(pages, root, add):
         '<div class="cw-dataset-downloads">'
         f'<a class="btn cw-cta-coral" href="{CSV_PATH}" download>Download CSV Dataset ↓</a>'
         f'<a class="btn outline" href="{JSON_PATH}" download>Download JSON Dataset ↓</a>'
+        '<a class="btn outline" href="https://github.com/owensto/fishing-line-knot-and-drag-reference-data" target="_blank" rel="noopener">GitHub Open Data (CC0) ↗</a>'
         '</div></div>'
         '<figure style="margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line,#d8d4c8);background:#0b253a">'
         '<img src="/media/tools-bass-underwater.webp" alt="Crystal-clear underwater view of a largemouth bass cruising submerged timber in sunlit spring water" width="1280" height="720" loading="lazy" style="width:100%;height:220px;object-fit:cover;display:block">'
@@ -350,7 +448,7 @@ def install(pages, root, add):
         '<h2>Embed a Castward fishing calculator on your site or club page</h2>'
         '<p>Select any free Castward calculator below and copy the responsive iframe snippet for your fishing blog, charter page, marina site, or angler forum.</p>'
         '<div class="cw-hub-embed-bar">'
-        '<label for="cw-hub-embed-select">Choose calculator<select id="cw-hub-embed-select">' + embed_select_html + '</select></label>'
+        '<label for="cw-hub-embed-select" style="max-width:100%;min-width:0;flex:1 1 240px">Choose calculator<select id="cw-hub-embed-select" style="max-width:100%;width:100%">' + embed_select_html + '</select></label>'
         '<button id="cw-hub-embed-copy" type="button" class="btn cw-cta-coral">Copy embed HTML</button>'
         '<span id="cw-hub-embed-status" class="small" role="status" aria-live="polite"></span>'
         '</div>'
@@ -360,6 +458,24 @@ def install(pages, root, add):
         '<div class="section-head"><div><span class="eyebrow">MATCHED TACKLE &amp; RIGGING ESSENTIALS</span><h2>Field gear paired with our calculators</h2></div>'
         '<a class="link" href="/guides/fishing-gear-quality-tiers/">Compare gear tiers ↗</a></div>'
         '<div class="cw-calc-cta-grid">' + ''.join(hub_gear_cards) + '</div>'
+        '</div>'
+        '<div class="panel" id="tackle-checklist" style="margin-top:32px;padding:24px;border-radius:16px">'
+        '<span class="eyebrow">1-TAP TAKE-HOME UTILITY · COPY OR PRINT</span>'
+        '<h2 style="margin:8px 0 8px">Interactive Tackle Box Checklist by Trip Type</h2>'
+        '<p class="small" style="margin:0 0 14px">Pick your water below, tick off gear as you pack, then copy or print your list before launching.</p>'
+        '<div class="chips" role="group" aria-label="Choose trip profile for tackle checklist" style="margin-bottom:12px">'
+        '<button type="button" class="chip active" data-tackle-tab="freshwater" aria-pressed="true">Freshwater Bass &amp; Trout</button>'
+        '<button type="button" class="chip" data-tackle-tab="inshore" aria-pressed="false">Inshore Saltwater &amp; Surf</button>'
+        '<button type="button" class="chip" data-tackle-tab="ice" aria-pressed="false">Ice &amp; Cold-Water</button>'
+        '<button type="button" class="chip" data-tackle-tab="offshore" aria-pressed="false">Offshore &amp; Big Game</button>'
+        '</div>'
+        '<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px">'
+        '<span id="cw-tackle-status" class="small" role="status" aria-live="polite" style="font-weight:700;color:#173a2f">0 of 7 essentials packed (freshwater)</span>'
+        '<button id="cw-tackle-copy" type="button" class="btn cw-cta-coral small">Copy checklist</button>'
+        '<button id="cw-tackle-print" type="button" class="btn outline small">Print checklist</button>'
+        '<button id="cw-tackle-reset" type="button" class="chip">Reset</button>'
+        '</div>'
+        + _tackle_checklist_panels() +
         '</div>'
         '<h2>What the source data can tell you</h2>'
         '<div class="field-table-scroll" role="region" tabindex="0" aria-label="Source coverage and limits">'

@@ -7,8 +7,11 @@ from pathlib import Path
 def metadata(path, page, origin):
     if not origin:
         return ''
+    same_as = ['https://www.youtube.com/@castwardapp','https://www.instagram.com/castwardapp/','https://www.pinterest.com/castward/']
+    if path == '/tools/':
+        same_as.append('https://github.com/owensto/fishing-line-knot-and-drag-reference-data')
     organization = {'@type':'Organization','@id':origin+'/#organization','name':'Castward','url':origin+'/',
-        'sameAs':['https://www.youtube.com/@castwardapp','https://www.instagram.com/castwardapp/','https://www.pinterest.com/castward/'],
+        'sameAs':same_as,
         'publishingPrinciples':origin+'/about/#how-we-check','correctionsPolicy':origin+'/about/#corrections',
         'contactPoint':{'@type':'ContactPoint','contactType':'corrections and reader questions','email':'contact@castward.app','url':origin+'/contact/'}}
     website = {'@type':'WebSite','@id':origin+'/#website','name':'Castward','url':origin+'/',
@@ -29,10 +32,11 @@ def metadata(path, page, origin):
             'name': 'Castward 2026 Fishing Benchmarks Dataset: 50-State License Fees, IGFA Line Strength, Reel Drag & Agency Knots',
             'description': 'Primary-sourced 2026 fishing benchmark dataset covering all 50 US state non-resident and resident fishing license fees, free fishing day rules, IGFA 1 kg-60 kg line classes, NIST braid-to-mono diameters, 20%-33% strike drag math, and 6 agency-sourced fishing knots.',
             'url': origin + '/tools/#benchmarks-dataset',
+            'sameAs': 'https://github.com/owensto/fishing-line-knot-and-drag-reference-data',
             'creator': {'@id': origin + '/#organization'},
             'publisher': {'@id': origin + '/#organization'},
             'license': 'https://creativecommons.org/licenses/by/4.0/',
-            'dateModified': '2026-12-22',
+            'dateModified': '2026-12-23',
             'isAccessibleForFree': True,
             'variableMeasured': [
                 'US 50-state non-resident 3-day, 7-day, and annual fishing license fees (USD)',
@@ -1063,6 +1067,8 @@ def feeds(dist, pages, root, origin):
         f'- Benchmarks hub & HTML tables: {origin}/tools/#benchmarks-dataset',
         f'- Download CSV (50 US state license fees, IGFA line classes, NIST diameters, 20-33% drag math & 6 agency knots): {origin}/data/castward-2026-fishing-benchmarks.csv',
         f'- Download JSON (structured machine-readable dataset with agency source URLs & check dates): {origin}/data/castward-2026-fishing-benchmarks.json',
+        '- Open-source CC0 reference repository (GitHub): https://github.com/owensto/fishing-line-knot-and-drag-reference-data',
+        f'- 1-tap interactive tackle box checklist & printable packing list: {origin}/tools/#tackle-checklist',
         f'- 1-click dofollow embeddable calculator widget builder: {origin}/tools/#embed-calculator',
         '',
         '## Full Corpus & Sitemaps',
@@ -1088,6 +1094,8 @@ def feeds(dist, pages, root, origin):
         f'- Hub & HTML summary tables: {origin}/tools/#benchmarks-dataset',
         f'- Machine-readable CSV: {origin}/data/castward-2026-fishing-benchmarks.csv',
         f'- Machine-readable JSON: {origin}/data/castward-2026-fishing-benchmarks.json',
+        '- Open-source CC0 reference repository (GitHub): https://github.com/owensto/fishing-line-knot-and-drag-reference-data',
+        f'- 1-tap interactive tackle box checklist & printable packing list: {origin}/tools/#tackle-checklist',
         '- Coverage: All 50 US state non-resident (3-day, 7-day, annual) & resident license fees from state fish & wildlife agencies, 11 IGFA metric line classes (1 kg-60 kg), 12 NIST SP 811 line diameter & braid-to-mono equivalents, 13 reel drag benchmarks (20%/25%/33% + 50% spool-radius tension), and 6 agency-verified fishing knots (Utah DWR, USFWS, NJDEP, Iowa DNR, NYSDEC).',
         '',
         '## Quick answers to common fishing trip questions',

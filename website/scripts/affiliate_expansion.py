@@ -1681,6 +1681,127 @@ CURATED_KITS = {
             ('Floating Waterproof Dry Box & Barometer/Thermometer Kit', 'waterproof floating dry box fishing boat safety', 'Protects your phone, fishing licence, and tide notes on boats, kayaks, and winter ice.'),
         ],
     },
+    '/countries/bahamas/': {
+        'eyebrow': 'BAHAMAS FLATS & REEF TACKLE',
+        'title': 'Saltwater flats and reef fishing gear for The Bahamas',
+        'intro': 'Pack tropical floating fly lines, fluorocarbon leaders, and high-contrast polarized optics for Bahamian bonefish flats and outer reef ledges.',
+        'items': [
+            ('8–9 wt Saltwater Flats Fly Line & Sealed-Drag Reel Setup', '8 wt saltwater bonefish fly line tropical floating', 'Holds stiffness in warm shallow flats and handles long bonefish runs cleanly.'),
+            ('10–16 lb Fluorocarbon Flats Leader & Tippet Spools', 'Seaguar fluorocarbon tippet 12 lb saltwater flats', 'Stays nearly invisible over white coral sand and resists coral-head abrasion.'),
+            ('Polarized Copper/Amber Saltwater Flats Sunglasses', 'polarized copper lens saltwater flats fishing sunglasses', 'Reveals cruising bonefish and permit shadows across bright turquoise sand flats.'),
+            ('UPF 50+ Hooded Sun Shirt, Stripping Guards & Flats Boots', 'saltwater flats wading boots sun hoody fishing', 'Protects ankles from coral rubble and fingers from fast fly-line strips.'),
+        ],
+    },
+    '/countries/iceland/': {
+        'eyebrow': 'ICELAND SALMON & CHAR GEAR',
+        'title': 'Cold-water fly and wading gear for Iceland rivers and lakes',
+        'intro': 'Prepare for clear glacial and spring-fed Icelandic waters with breathable waders, single- and double-handed fly setups, and windproof thermal layers.',
+        'items': [
+            ('Breathable Chest Waders & Non-Felt Cleated Wading Boots', 'breathable chest waders rubber sole wading boots', 'Rubber-soled boots clean and disinfect rapidly to meet strict Iceland biosecurity rules.'),
+            ('200–250 g/m² Merino Wool Base Layer Top & Bottom', 'merino wool 250 thermal base layer cold water wading', 'Retains warmth during long days standing in cold North Atlantic salmon rivers.'),
+            ('Floating & Sink-Tip Spey / Single-Hand Salmon Fly Lines', 'Atlantic salmon floating fly line sink tip', 'Presents hitch tubes and small double hooks cleanly across clear volcanic runs.'),
+            ('Waterproof Windproof Wading Shell & Polarized Amber Glasses', 'waterproof fly fishing wading jacket shell', 'Blocks sudden sub-arctic squalls while keeping fly boxes dry and accessible.'),
+        ],
+    },
+    '/countries/slovenia/': {
+        'eyebrow': 'SLOVENIA ALPINE FLY TACKLE',
+        'title': 'Clear-river fly fishing gear for Slovenia marble trout and grayling',
+        'intro': 'Crystal-clear Soča and Sava valley rivers reward long fine fluorocarbon leaders, barbless nymphs, and light-to-medium fly outfits.',
+        'items': [
+            ('4–5 wt Medium-Fast Trout Fly Rod & Weight-Forward Floating Line', '5 wt fly rod floating weight forward fly line', 'Delivers delicate dry-fly and Euro-nymph drifts for wary grayling and brown trout.'),
+            ('6X–4X Fluorocarbon Tippet & Tapered 9–12 ft Leaders', 'fluorocarbon fly fishing tippet 5X 6X leader', 'Sinks quickly and minimizes line shadow in ultra-clear alpine limestone currents.'),
+            ('Barbless Jig Nymphs, Dry Flies & Sighter Indicator Material', 'barbless euro nymphing flies assortment tungsten', 'Matches catch-and-release barbless fly-only rules on Slovenia river beats.'),
+            ('Compact Rubber-Mesh Trout Net & Polarized Copper Lenses', 'rubber mesh fly fishing trout landing net', 'Protects marble trout and grayling slime coats during quick in-water releases.'),
+        ],
+    },
+    '/countries/sweden/': {
+        'eyebrow': 'SWEDEN PIKE, ZANDER & TROUT TACKLE',
+        'title': 'Nordic freshwater and archipelago gear for Sweden',
+        'intro': 'Cover Baltic pike bays, clear Lapland trout streams, and deep zander lakes with wire/fluoro bite leaders, braided lines, and weatherproof outer layers.',
+        'items': [
+            ('30–50 lb Braided Mainline & Heavy Fluorocarbon Pike Leaders', '40 lb braided fishing line fluorocarbon pike leader', 'Resists razor-sharp northern pike teeth when casting swimbaits and jerkbaits.'),
+            ('Long-Nose Dehooking Pliers, Jaw Spreaders & Unhooking Mat', 'long nose pike fishing pliers unhooking mat', 'Enables safe, fast releases of large trophy pike and zander from boats or shore.'),
+            ('4–6 wt Fly Line & Barbless Streamers for Arctic Char & Grayling', '5 wt floating fly line trout streamer box', 'Covers northern Swedish rivers and tundra lakes during summer hatches.'),
+            ('Waterproof Floating Dry Bag & Merino Thermal Layer', 'waterproof fishing dry bag backpack merino base layer', 'Keeps spare layers and electronics dry across changeable Nordic lake weather.'),
+        ],
+    },
+    '/local-classics/': {
+        'eyebrow': 'REGIONAL TRIP TACKLE ESSENTIALS',
+        'title': 'Versatile travel tackle for iconic regional fisheries',
+        'intro': 'Whether chasing coastal salmon runs, prairie walleye, or mountain trout, a travel-ready core kit covers line, hooks, optics, and weather protection.',
+        'items': [
+            ('Multi-Piece Travel Spinning or Fly Rod Tube Case', '4 piece travel fishing rod hard tube case', 'Fits airline overhead or truck storage cleanly for multi-water road trips.'),
+            ('15–30 lb Braided Line & 10–20 lb Fluorocarbon Leader Kit', 'PowerPro braided line Seaguar fluorocarbon leader', 'Adapts quickly between clear freshwater trout rivers and structure-heavy bays.'),
+            ('Stainless Split-Ring Pliers, Line Nippers & Digital Fish Scale', 'stainless fishing pliers digital scale lanyard', 'Handles quick hook swaps, drag checks, and accurate catch verification.'),
+            ('Polarized Fishing Sunglasses & Waterproof Tackle Dry Box', 'polarized fishing sunglasses waterproof tackle tray', 'Improves underwater visibility and protects terminal tackle from spray and rain.'),
+        ],
+    },
+    '/north-america/canada/newfoundland-and-labrador/': {
+        'eyebrow': 'NEWFOUNDLAND & LABRADOR TACKLE',
+        'title': 'Atlantic salmon and brook trout gear for Newfoundland and Labrador',
+        'intro': 'Pack breathable waders, single-barbless Atlantic salmon flies, and bug-and-rain protection for rugged coastal rivers and remote Labrador waters.',
+        'items': [
+            ('7–8 wt Single-Hand or Switch Fly Line for Atlantic Salmon', '8 wt weight forward floating salmon fly line', 'Turns over classic bombers, wet flies, and riffling hitch tubes in steady river wind.'),
+            ('Barbless Atlantic Salmon & Brook Trout Fly Assortment', 'barbless Atlantic salmon flies bomber wet fly box', 'Matches provincial barbless-hook rules on scheduled salmon rivers.'),
+            ('Breathable Waders, Studded Boots & Waterproof Wading Jacket', 'breathable fishing waders wading jacket raincoat', 'Handles cool maritime squalls and slick cobble riverbeds comfortably.'),
+            ('Head Net & Insect Repellent for Northern River Banks', 'fishing mosquito head net insect repellent', 'Essential for blackfly and mosquito season along interior Labrador streams.'),
+        ],
+    },
+    '/north-america/canada/quebec/': {
+        'eyebrow': 'QUEBEC SALMON, BROOK TROUT & PIKE GEAR',
+        'title': 'Field gear for Quebec rivers, lakes, and Gaspé salmon waters',
+        'intro': 'Outfit for Gaspé Atlantic salmon rivers, Laurentian brook trout lakes, and northern walleye or pike waters with reliable line, waders, and terminal tackle.',
+        'items': [
+            ('7–8 wt Floating Fly Line & 10–15 lb Salmon Leader Spools', '8 wt floating fly line fluorocarbon salmon leader', 'Delivers clean drifts across clear Gaspé salmon pools and tailouts.'),
+            ('Medium Spinning Combo Line (15 lb Braid + 10 lb Fluoro) & Jigheads', '15 lb braided line fluorocarbon leader walleye jigheads', 'Covers Quebec walleye, lake trout, and speckled trout across shield lakes.'),
+            ('Waterproof Breathable Wading Shell & Rubber-Mesh Landing Net', 'waterproof fishing rain jacket rubber mesh net', 'Built for fast-changing northern weather and gentle catch-and-release handling.'),
+            ('Stainless Fishing Pliers, Line Cutters & Waterproof Map/Licence Pouch', 'stainless fishing pliers waterproof license holder', 'Keeps ZEC permits and provincial licences dry while trimming tags cleanly.'),
+        ],
+    },
+    '/north-america/canada/regions/atlantic-canada/': {
+        'eyebrow': 'ATLANTIC CANADA ANGLER KIT',
+        'title': 'Salmon, striped bass, and coastal tackle for Atlantic Canada',
+        'intro': 'Match Maritime river salmon pools, Bay of Fundy tides, and Gulf of St. Lawrence striped bass flats with saltwater-safe terminal tackle and breathable layers.',
+        'items': [
+            ('Corrosion-Resistant 8–9 wt Fly or Medium-Heavy Spinning Tackle', 'saltwater spinning reel braided line striped bass', 'Stands up to tidal river currents and hard-running coastal striped bass.'),
+            ('Single Barbless Salmon Hooks & Inline Circle Hooks (3/0–6/0)', 'inline circle hooks 4/0 barbless salmon hooks', 'Follows regional barbless salmon rules and reduces deep-hooking on bait rigs.'),
+            ('Breathable Chest Waders & Windproof Coastal Rain Jacket', 'breathable chest waders waterproof fishing shell', 'Keeps anglers dry through cool maritime fog and coastal showers.'),
+            ('Polarized Copper/Amber Sunglasses & Aluminum Dehooking Pliers', 'polarized fishing sunglasses aluminum saltwater pliers', 'Cuts tidal glare and speeds safe releases on rocky shoreline ledges.'),
+        ],
+    },
+    '/north-america/canada/regions/central-canada/': {
+        'eyebrow': 'ONTARIO & QUEBEC SHIELD TACKLE',
+        'title': 'Great Lakes, Canadian Shield, and fly-in tackle essentials',
+        'intro': 'Cover walleye, smallmouth bass, lake trout, and northern pike across Ontario and Quebec with braided lines, fluorocarbon bite leaders, and cold-weather layers.',
+        'items': [
+            ('15–30 lb Braided Mainline & 10–40 lb Fluorocarbon Leader Spools', 'PowerPro 20 lb braided fishing line fluorocarbon leader', 'Pairs sensitive walleye jigging with abrasion-resistant pike and bass leaders.'),
+            ('1/8–3/8 oz Lead-Free Tungsten Jigs & Casting Spoons', 'tungsten walleye jig heads fishing casting spoons', 'Reaches deep shield rock humps and drop-offs cleanly in wind and current.'),
+            ('Rubber-Coated Boat Landing Net & Long-Nose Release Pliers', 'rubber coated fishing landing net long pliers', 'Prevents tangled treble hooks and protects trophy pike, muskie, and walleye.'),
+            ('Waterproof Tackle Trays & Dry Bag for Boat or Floatplane', 'waterproof fishing tackle box tray 3700 dry bag', 'Keeps hooks rust-free and gear compact for portages and remote fly-in camps.'),
+        ],
+    },
+    '/north-america/united-states/arkansas/': {
+        'eyebrow': 'ARKANSAS TAILWATER & RESERVOIR GEAR',
+        'title': 'White River trout and Ozark bass tackle for Arkansas',
+        'intro': 'Outfit for cold White and Norfork tailwater brown trout plus clear Ozark Highland smallmouth and striped bass reservoirs with fluorocarbon leaders and wading gear.',
+        'items': [
+            ('5–6 wt Fly Line or Ultralight Spinning Line (4–6 lb Fluoro)', 'Seaguar 6 lb fluorocarbon fishing line trout', 'Presents small midges, scuds, and marabou jigs naturally in clear tailwaters.'),
+            ('Breathable Chest Waders & Cleated Wading Boots for Cold Releases', 'breathable chest waders cleated wading boots', 'Insulates legs in chilly dam-release flows while gripping slick Ozark shoals.'),
+            ('1/16–1/4 oz Tungsten Jigheads, Crankbaits & Barbless Trout Hooks', 'tungsten marabou trout jigs barbless hooks', 'Adapts quickly between low-water wading and high-water drift-boat flows.'),
+            ('Polarized Amber Sunglasses & Waterproof Thermometer/Dry Pouch', 'polarized amber fishing sunglasses waterproof phone pouch', 'Spots tailwater trout lanes and protects Arkansas licences on the river.'),
+        ],
+    },
+    '/north-america/united-states/nevada/': {
+        'eyebrow': 'NEVADA DESERT LAKE & STREAM GEAR',
+        'title': 'Pyramid Lake cutthroat, Tahoe trout, and desert reservoir gear',
+        'intro': 'Prepare for high-desert wind at Pyramid Lake, deep Lake Tahoe mackinaw, and clear Ruby Mountain creeks with sinking lines, warm wind layers, and sun protection.',
+        'items': [
+            ('7–8 wt Shooting-Head / Indicator Fly Line or Medium Spinning Setup', '7 wt sinking tip fly line shooting head trout', 'Cuts afternoon high-desert wind and reaches steep Pyramid Lake drop-offs.'),
+            ('8–12 lb Fluorocarbon Leader & Barbless Single-Hook Spoons/Flies', 'Seaguar 10 lb fluorocarbon leader barbless trout spoons', 'Matches tribal and state barbless-hook rules while standing up to trophy cutthroat.'),
+            ('Insulated Breathable Waders, Windproof Shell & Merino Layers', 'breathable chest waders merino base layer windproof jacket', 'Essential for winter and spring desert mornings standing in cold alkaline water.'),
+            ('Polarized Sunglasses, UPF Sun Hoody & Stripping Basket', 'fly fishing stripping basket polarized sunglasses UPF hoody', 'Keeps running line tangle-free in gusty shore chop and shields high-elevation UV.'),
+        ],
+    },
 }
 
 # Unambiguous fishing gear / tackle / safety / fly-tying terms matched against page prose & tables.
