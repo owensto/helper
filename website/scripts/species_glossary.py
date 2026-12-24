@@ -362,6 +362,8 @@ def install(pages, root, add, trips, data):
             pic = pictures[s['id']]
             srcset = ', '.join(url + ' ' + str(w) + 'w' for url, w in pic['srcset'])
             pages[species_url(s['id'])]['photoPreload'] = '<link rel="preload" as="image" imagesrcset="' + E(srcset, quote=True) + '" imagesizes="(max-width:760px) calc(100vw - 32px), 720px" fetchpriority="high">'
+            if pic.get('updated'):
+                pages[species_url(s['id'])]['modified'] = max(pages[species_url(s['id'])].get('modified', ''), pic['updated'])
         if answer:
             pages[species_url(s['id'])].update(title=answer['title'], desc=answer['description'], modified=answer['updated'])
         if s['id'] == 'cachama':

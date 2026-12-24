@@ -709,6 +709,8 @@ def install(pages, root, add, trips):
         title = r.get('title', title)
         add(page_path(r), title, r.get('description', r['summary']), jurisdiction_page(r, per_rec.get(r['id'], []), nearby(r['id'], by_id)), 'article')
         pages[page_path(r)]['modified'] = r.get('contentModified', max(r['checked'], '2026-11-15'))
+        if LICENSE_IMAGES.get(r['id'], {}).get('updated'):
+            pages[page_path(r)]['modified'] = max(pages[page_path(r)]['modified'], LICENSE_IMAGES[r['id']]['updated'])
         if 'description' not in r and len(r['summary']) > 150:
             pages[page_path(r)]['modified'] = max(pages[page_path(r)]['modified'], '2026-11-29')
         pages[page_path(r)]['citations'] = [s['url'] for s in r.get('sources', [])]
