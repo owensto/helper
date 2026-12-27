@@ -148,6 +148,46 @@ Applies to `.trip-card`, `.species-card`, `.guide-card`, `.country-card`, `.regi
 - Content wrap 1280px max. Prose 65–72ch. Article pages may add a 320px aside.
 - Tool and atlas pages may use the full wrap.
 
+## Pass 2 component patterns (2026-12-27)
+
+All Pass-2 rules sit in the last block of `theme.css`. They change presentation only.
+
+### Field-spec box (`.field-spec`)
+
+- Built by `field_spec_box()` in `scripts/species_glossary.py`. It sits directly under the H1 block on every `/species/*` page.
+- It shows only values the catalogue records: water type, prime season, country records, linked waters, checked date.
+- Never invent water temp, depth, line test or lure weight. Add a row only when the catalogue holds a cited value.
+- Look: chart-white `<dl>`, hairline border, 3px Kelp top rule, small uppercase labels, JetBrains Mono tabular numbers (`.spec-val`).
+- Phone: 2 columns, spec box above the photo. Desktop: box left, photo floats right.
+
+### Species and tide matrices
+
+- Wrappers `.field-table-scroll` and `.guide-table` scroll on X. The first column is sticky with a hairline edge and an opaque fill.
+- Head is navy. Caption is a fog strip with the source and checked date.
+- `app.js` adds a "Copy table" (tab-separated) and "Print table" toolbar above any wrapper with 4 or more rows. Buttons are 44px high.
+- Print mode isolates the chosen table with `body.cw-print-one` and `.cw-print-target`.
+
+### Atlas controls
+
+- `.atlas-filters` is a chart-white panel with a 3px navy top rule.
+- Filter pills (`.atlas-water button`, action row) are 44px (48px at 390px). Active pill is navy with `#FFFEF9` text.
+- Submit button uses Buoy. Result count uses JetBrains Mono.
+
+### Direct-answer verdict callout
+
+- `.mx-answer`, `.geo-answer-box`, `.lic-answer`: Kelp-tint fill, 5px Kelp left rule, navy text, 70ch measure.
+
+### Gear cards (`.shop-item`)
+
+- Chart-white card, Fraunces product name, Slate reason line, one Buoy "Check price" button (44px, full width at 390px).
+- Keep tag `mediaatlas08-20` and `rel="sponsored nofollow noopener noreferrer"`. No disclosure on these pages.
+
+### Header, search and footer
+
+- Header is sticky with a hairline rule. Search pill, menu button and nav links are 44px or larger. Drawer rows are 52px.
+- Search hits are 64px rows. Arrow keys move focus. The active hit has a 3px Kelp ring.
+- Footer is navy. Footer links are 44px high. Column heads use JetBrains Mono caps in light teal.
+
 ## Verification checklist (run before each release)
 
 1. `VERCEL_ENV=preview python3 scripts/build_vercel.py`

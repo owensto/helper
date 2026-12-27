@@ -95,6 +95,27 @@ MERGED_SPECIES = {
 }
 
 
+def field_spec_box(s, linked, reviewed):
+    """Field-spec summary below the H1. Shows only values the catalogue records; never invents tackle numbers."""
+    seasons = s.get('seasons') or []
+    if seasons and s.get('seasonStatus') == 'source-linked':
+        first = seasons[0]
+        sentence = first['text'].split('. ')[0].rstrip('.')
+        full = first['region'] + ': ' + sentence
+        season = E(full if len(full) <= 64 else first['region'])
+    else:
+        season = 'Not verified. Ask the local agency.'
+    rows = [
+        ('Water', ' · '.join(s.get('waterTypes') or []) or 'Not recorded'),
+        ('Prime season', season),
+        ('Country records', str(len(s.get('regions') or []))),
+        ('Linked waters', str(linked)),
+        ('Checked', s.get('updated') or reviewed),
+    ]
+    cells = ''.join('<div><dt>' + k + '</dt><dd' + (' class="spec-val"' if k in ('Country records', 'Linked waters', 'Checked') else '') + '>' + (v if k == 'Prime season' else E(v)) + '</dd></div>' for k, v in rows)
+    return '<section class="wrap field-spec" aria-label="Field spec summary"><dl>' + cells + '</dl></section>'
+
+
 def species_url(sid):
     return '/species/' + MERGED_SPECIES.get(sid, sid) + '/'
 
@@ -357,7 +378,7 @@ def install(pages, root, add, trips, data):
         compare += '</section>'
         assert '<section><h2>Source records</h2>' in body
         body = body.replace('<section><h2>Source records</h2>', compare + '<section><h2>Source records</h2>', 1)
-        add(species_url(s['id']), s['name'] + ' fishing, local names and destinations | Castward', ('Compare the fish called ' + s['name'].lower() + '. Check scientific names, local names and linked waters before choosing your target.' if s['taxonType'] != 'species' else 'Find ' + s['name'].lower() + ' names, source-linked destinations, seasonal evidence and official fisheries links.'), body.replace('</header>', '</header>' + figure(s), 1), 'species-detail')
+        add(species_url(s['id']), s['name'] + ' fishing, local names and destinations | Castward', ('Compare the fish called ' + s['name'].lower() + '. Check scientific names, local names and linked waters before choosing your target.' if s['taxonType'] != 'species' else 'Find ' + s['name'].lower() + ' names, source-linked destinations, seasonal evidence and official fisheries links.'), body.replace('</header>', '</header>' + figure(s) + field_spec_box(s, len(matched[s['id']]), names_reviewed), 1), 'species-detail')
         if pictures.get(s['id']):
             pic = pictures[s['id']]
             srcset = ', '.join(url + ' ' + str(w) + 'w' for url, w in pic['srcset'])

@@ -1,3 +1,30 @@
+/* Pass 2: one-click Copy / Print for data tables (progressive enhancement; no network). */
+(function(){
+  'use strict';
+  function init(){
+    if(document.querySelector('.game-shell'))return;
+    document.querySelectorAll('main .field-table-scroll, main .guide-table').forEach(function(box){
+      var table=box.querySelector('table');
+      if(!table||table.rows.length<4||box.dataset.tools)return;
+      box.dataset.tools='1';
+      var bar=document.createElement('div');bar.className='cw-table-tools';
+      var copy=document.createElement('button');copy.type='button';copy.textContent='Copy table';
+      var print=document.createElement('button');print.type='button';print.textContent='Print table';
+      copy.addEventListener('click',function(){
+        var text=Array.prototype.map.call(table.rows,function(r){return Array.prototype.map.call(r.cells,function(c){return c.textContent.replace(/\s+/g,' ').trim();}).join('\t');}).join('\n');
+        var done=function(){copy.textContent='Copied';copy.setAttribute('data-done','');setTimeout(function(){copy.textContent='Copy table';copy.removeAttribute('data-done');},1800);};
+        if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,function(){});}
+      });
+      print.addEventListener('click',function(){
+        box.classList.add('cw-print-target');document.body.classList.add('cw-print-one');
+        var clear=function(){box.classList.remove('cw-print-target');document.body.classList.remove('cw-print-one');window.removeEventListener('afterprint',clear);};
+        window.addEventListener('afterprint',clear);window.print();
+      });
+      bar.appendChild(copy);bar.appendChild(print);box.parentNode.insertBefore(bar,box);
+    });
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
 /* Fishing Atlas v0.1 — progressive enhancement, local plans, share snapshots and distribution hooks. */
 (function(){
   'use strict';

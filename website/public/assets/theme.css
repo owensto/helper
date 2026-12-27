@@ -1671,10 +1671,10 @@ body[data-page=home] .short-tile b {
 .tool-station-link{margin:18px 0}.tool-station-link .btn{text-decoration:none}
 
 /* review pass 5: species page — picture beside the key facts on wide screens */
-.type-heading:has(+ .species-figure) h1 { font-size: clamp(36px, 4.6vw, 60px); line-height: 1.05; }
+.type-heading:has(~ .species-figure) h1 { font-size: clamp(36px, 4.6vw, 60px); line-height: 1.05; }
 @media (min-width: 1000px) {
-  .type-heading + .species-figure { float: right; width: min(40vw, 480px); margin: 8px max(28px, calc((100vw - 1240px) / 2)) 24px 36px; }
-  .type-heading + .species-figure img { max-width: none; width: 100%; }
+  .type-heading ~ .species-figure { float: right; width: min(40vw, 480px); margin: 8px max(28px, calc((100vw - 1240px) / 2)) 24px 36px; }
+  .type-heading ~ .species-figure img { max-width: none; width: 100%; }
   .species-figure + .field-reference > section:first-of-type h2 { overflow: hidden; }
   .species-figure ~ .field-reference.field-detail, .species-figure ~ p.wrap { clear: both; }
 }
@@ -2230,4 +2230,174 @@ a[rel~="sponsored"].btn:hover {
   main :where(h1, h2, h3, p, li, td, th, a) { overflow-wrap: break-word; hyphens: auto; }
   .guide-table > table, .field-table-scroll > table, .gr-table-wrap > table { min-width: 520px; }
   .btn { min-height: 48px; }
+}
+
+/* ==========================================================================
+   Pass 2 (2026-12-27): flagship field-publication polish. See STYLE_GUIDE.md "Pass 2".
+   Presentation only. No markup, heading, URL, schema or link changes.
+   ========================================================================== */
+
+/* --- Header and mobile drawer: sticky, hairline, 44px targets ----------- */
+.site-header { position: sticky; top: 0; z-index: 60; background: var(--parchment); border-bottom: 1px solid var(--hairline); box-shadow: 0 1px 0 rgba(11,37,58,.04); }
+.site-header .nav a { min-height: 44px; display: inline-flex; align-items: center; }
+.site-header .nav a:hover { color: var(--kelp); }
+.search-toggle { min-height: 44px; border: 1px solid var(--line-strong); background: var(--chart-white); border-radius: 999px; }
+.search-toggle:hover { border-color: var(--kelp); }
+.search-toggle .cw-kbd { font-family: var(--font-mono); font-size: .72rem; color: var(--slate); border: 1px solid var(--hairline); border-radius: 5px; padding: 1px 6px; background: var(--fog); }
+.mobile-menu { min-width: 44px; min-height: 44px; border: 1px solid var(--line-strong); border-radius: 10px; background: var(--chart-white); color: var(--navy); }
+@media (max-width: 900px) {
+  .site-header .nav.open { background: var(--parchment); border-top: 1px solid var(--hairline); padding: 8px 16px 24px; box-shadow: var(--shadow-md); }
+  .site-header .nav.open a { min-height: 52px; font-family: var(--display); font-size: 1.5rem; border-bottom: 1px solid var(--hairline); width: 100%; }
+}
+
+/* --- Home hero hierarchy and funnel pills ------------------------------- */
+.home-hero .hero-eyebrow, .home-hero .eyebrow { font-family: var(--font-mono); letter-spacing: .12em; }
+.hero-funnel-pill { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+.hero-funnel-pill.primary { background: var(--buoy); border-color: var(--buoy); color: #fff; }
+.hero-funnel-pill.primary:hover { background: var(--buoy-hover); border-color: var(--buoy-hover); }
+.hero-proof-inline b { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.home-tool-tab, .home-region-pills a, .species-chip { min-height: 44px; display: inline-flex; align-items: center; }
+.home-tool-tab.active, .home-tool-tab[aria-selected="true"] { border-color: var(--kelp); color: var(--kelp); }
+.home-tool-card, .home-featured-grid > *, .world-grid > * { border: 1px solid var(--hairline); background: var(--chart-white); border-radius: 12px; transition: border-color .16s ease, box-shadow .16s ease; }
+.home-tool-card:hover, .home-featured-grid > *:hover, .world-grid > *:hover { border-color: var(--kelp); box-shadow: var(--shadow-md); }
+
+/* --- Field-spec box: nautical summary under the H1 ---------------------- */
+.field-spec { margin-top: 4px; margin-bottom: 20px; }
+.field-spec dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; margin: 0; background: var(--chart-white); border: 1px solid var(--hairline); border-top: 3px solid var(--kelp); border-radius: 10px; overflow: hidden; }
+.field-spec dl > div { padding: 12px 16px; border-right: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); margin: 0; min-width: 0; }
+.field-spec dt { font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--slate); margin: 0 0 4px; }
+.field-spec dd { margin: 0; font-size: .95rem; font-weight: 600; color: var(--navy); max-width: none; overflow-wrap: anywhere; }
+.field-spec dd.spec-val { font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-feature-settings: var(--mono-features); font-size: 1.05rem; }
+@media (min-width: 900px) { .field-spec dl { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); } }
+.field-spec dl > div:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
+/* --- Species / tide / licence matrices: sticky first column ------------- */
+.field-table-scroll, .guide-table, .gr-table-wrap, .legal-table-wrap, .month-scroll { overflow-x: auto; background: var(--chart-white); border: 1px solid var(--hairline); border-radius: 10px; -webkit-overflow-scrolling: touch; }
+.field-table-scroll thead th, .guide-table thead th { background: var(--navy); color: #FFFEF9; }
+.field-table-scroll tbody tr > :first-child, .guide-table tbody tr > :first-child, .lic-table tbody tr > :first-child {
+  position: sticky; left: 0; z-index: 1; background: var(--chart-white); box-shadow: 1px 0 0 var(--hairline);
+}
+.field-table-scroll tbody tr:nth-child(even) > :first-child, .guide-table tbody tr:nth-child(even) > :first-child { background: #F9F8F2; }
+.field-table-scroll thead tr > :first-child, .guide-table thead tr > :first-child { position: sticky; left: 0; z-index: 2; background: var(--navy); }
+.field-table-scroll caption, .guide-table caption { caption-side: top; text-align: left; padding: 10px 14px; font-size: var(--text-xs); color: var(--slate); background: var(--fog); border-bottom: 1px solid var(--hairline); }
+.field-table-scroll td, .guide-table td, .lic-table td { font-variant-numeric: tabular-nums; }
+.field-table-scroll:focus-visible, .guide-table:focus-visible { box-shadow: 0 0 0 3px rgba(15,118,110,.25); }
+
+/* Copy / print toolbar (injected by app.js above data tables). */
+.cw-table-tools { display: flex; gap: 8px; justify-content: flex-end; margin: 14px 0 6px; }
+.cw-table-tools button { min-height: 44px; padding: 8px 16px; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--chart-white); color: var(--navy); font: 600 .85rem var(--font); cursor: pointer; }
+.cw-table-tools button:hover { border-color: var(--kelp); color: var(--kelp); }
+.cw-table-tools button[data-done] { background: var(--teal-soft); border-color: var(--kelp); color: var(--kelp); }
+@media print {
+  body.cw-print-one * { visibility: hidden !important; }
+  body.cw-print-one .cw-print-target, body.cw-print-one .cw-print-target * { visibility: visible !important; }
+  body.cw-print-one .cw-print-target { position: absolute; left: 0; top: 0; width: 100%; overflow: visible !important; border: 0; }
+  body.cw-print-one .cw-print-target tbody tr > :first-child { position: static; }
+}
+
+/* --- Photo and card frames: parchment captions -------------------------- */
+:where(.species-figure, .guide-hero, .collection-photo, figure) img { border-radius: 10px; border: 1px solid var(--hairline); }
+:where(figure) figcaption, .photo-note { background: var(--fog); color: var(--slate); font-size: var(--text-xs); padding: 8px 12px; border-radius: 0 0 10px 10px; border: 1px solid var(--hairline); border-top: 0; margin-top: -4px; }
+.field-fish-card { background: var(--chart-white); border: 1px solid var(--hairline); border-radius: 12px; transition: border-color .16s ease, box-shadow .16s ease; }
+.field-fish-card:hover { border-color: var(--kelp); box-shadow: var(--shadow-md); }
+.field-fish-card .field-scientific { color: var(--slate); }
+
+/* --- Atlas control panel: marine-chart chrome --------------------------- */
+.atlas-filters { background: var(--chart-white); border: 1px solid var(--hairline); border-top: 3px solid var(--navy); border-radius: 12px; padding: 16px; }
+.atlas-water button, .atlas-action-row button, .atlas-action-row a, .atlas-refine { min-height: 44px; padding: 8px 16px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--chart-white); color: var(--navy); font: 600 .88rem var(--font); cursor: pointer; display: inline-flex; align-items: center; }
+.atlas-water button:hover, .atlas-action-row button:hover, .atlas-action-row a:hover { border-color: var(--kelp); color: var(--kelp); }
+.atlas-water button[aria-pressed="true"], .atlas-view-toggle[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #FFFEF9; }
+.atlas-search button[type="submit"] { min-height: 44px; background: var(--buoy); border: 1px solid var(--buoy); color: #fff; font-weight: 700; border-radius: 8px; padding: 0 18px; }
+.atlas-search button[type="submit"]:hover { background: var(--buoy-hover); border-color: var(--buoy-hover); }
+.atlas-result-count { font-family: var(--font-mono); font-variant-numeric: tabular-nums; color: var(--slate); }
+.atlas-selects select, .atlas-search input, .tide-find input, .lic-search input { min-height: 44px; border: 1.5px solid var(--line-strong); border-radius: 8px; background: var(--chart-white); }
+.atlas-legend { font-size: var(--text-xs); color: var(--slate); }
+@media (max-width: 700px) {
+  .atlas-water button, .atlas-action-row button, .atlas-action-row a, .atlas-refine { min-height: 48px; }
+  .atlas-filters { padding: 12px; }
+}
+
+/* --- Tool and tide chrome ------------------------------------------------ */
+.tide-hero { background: var(--navy); color: #FFFEF9; }
+.tide-hero h1 { color: #FFFEF9; }
+.tide-lead { color: #E7EEF2; max-width: var(--measure); }
+.tide-hero .eyebrow { color: #9FD9D1; font-family: var(--font-mono); }
+.tide-find input, .tide-find .btn { min-height: 48px; }
+.lic-jump a, .cw-tools-jump a, .filter-row .chip { min-height: 44px; display: inline-flex; align-items: center; }
+.chip.active, .filter-row .chip[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #FFFEF9; }
+.cw-tool-card { border: 1px solid var(--hairline); background: var(--chart-white); border-radius: 12px; }
+.cw-tool-card:hover { border-color: var(--kelp); box-shadow: var(--shadow-md); }
+.cw-metric-tile .cw-mono, .cw-mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+
+/* --- Direct-answer verdict callout (kelp teal) -------------------------- */
+.mx-answer, .geo-answer-box, .lic-answer {
+  background: var(--teal-soft) !important;
+  border: 1px solid #B7DDD6 !important;
+  border-left: 5px solid var(--kelp) !important;
+  border-radius: 10px !important;
+  color: var(--navy);
+  padding: 16px 20px !important;
+}
+.mx-answer h2 { font-size: var(--text-h3); margin: 0 0 8px; }
+.mx-answer p, .geo-answer-box, .lic-answer { max-width: var(--measure); }
+.geo-answer-box strong:first-child { color: var(--kelp); font-family: var(--font-mono); font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; }
+
+/* --- Editorial guide prose ---------------------------------------------- */
+.article-main .prose-block, .trust-content, .prose { font-size: var(--text-body); line-height: 1.72; }
+.article-main .prose-block > h2, .guide-section-heading h2 { margin-top: 0; }
+.article-main .prose-block + .prose-block { margin-top: 40px; }
+.guide-section-heading > span { font-family: var(--font-mono); color: var(--kelp); }
+.guide-toc { background: var(--chart-white); border: 1px solid var(--hairline); border-radius: 10px; }
+.guide-toc a { min-height: 44px; display: inline-flex; align-items: center; }
+.guide-citations, .source-checked { font-family: var(--font-mono); font-size: .78rem; color: var(--slate); }
+
+/* --- Gear recommendation cards (Amazon Associates) ---------------------- */
+.shop-items { gap: 12px; }
+.shop-item { background: var(--chart-white); border: 1px solid var(--hairline); border-radius: 12px; padding: 16px 18px; transition: border-color .16s ease, box-shadow .16s ease; }
+.shop-item:hover { border-color: var(--kelp); box-shadow: var(--shadow-md); }
+.shop-item h3 { font-family: var(--display); font-size: 1.1rem; color: var(--navy); }
+.shop-item p { color: var(--slate); opacity: 1; font-size: .93rem; }
+.shop-item .category-link { min-height: 44px; display: inline-flex; align-items: center; background: var(--buoy); color: #fff; border: 1px solid var(--buoy); border-radius: 8px; padding: 0 16px; font-weight: 700; text-decoration: none; }
+.shop-item .category-link:hover { background: var(--buoy-hover); border-color: var(--buoy-hover); color: #fff; }
+.cw-gear-recs { border-top: 1px solid var(--hairline); }
+.cw-gear-recs .eyebrow { color: var(--kelp); }
+@media (max-width: 600px) { .shop-item .category-link { width: 100%; justify-content: center; } }
+
+/* --- FAQ accordions ------------------------------------------------------ */
+.guide-faq, .type-faq, .home-faq-item { background: var(--chart-white); border: 1px solid var(--hairline); border-radius: 10px; padding: 0 18px; margin: 0 0 10px; }
+.guide-faq summary, .type-faq summary, .home-faq-item summary { min-height: 52px; display: flex; align-items: center; font-weight: 700; color: var(--navy); cursor: pointer; }
+.guide-faq[open], .type-faq[open], .home-faq-item[open] { border-color: var(--kelp); }
+.guide-faq[open] summary { color: var(--kelp); }
+
+/* --- Glossary, videos, about -------------------------------------------- */
+.glossary-list dt, .glossary-list dt a { font-family: var(--display); color: var(--navy); }
+.field-alphabet a { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+.reel-card, .short-tile, .page-short-item { background: var(--chart-white); border: 1px solid var(--hairline); border-radius: 12px; overflow: hidden; }
+.short-dur, .short-fact { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.trust-content { max-width: var(--measure); }
+
+/* --- Footer: navy surface, 44px links ------------------------------------ */
+.site-footer { background: var(--navy); color: #E7EEF2; }
+.site-footer a { color: #FFFEF9; text-decoration-color: rgba(255,254,249,.35); }
+.site-footer a:hover { color: #9FD9D1; }
+.site-footer .footer-col li a, .footer-legal-links a { min-height: 44px; display: inline-flex; align-items: center; }
+.site-footer h3 { font-family: var(--font-mono); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: #9FD9D1; }
+
+@media (prefers-reduced-motion: reduce) {
+  .shop-item, .field-fish-card, .home-tool-card { transition: none; }
+}
+
+/* Pass 2: no mid-word hyphenation in prose (long tokens still wrap). */
+@media (max-width: 700px) { main :where(h1, h2, h3, p, li, td, th, a) { hyphens: manual; } }
+
+/* Species pages: spec box sits directly under the H1 on phones; the photo floats beside it on desktop. */
+@media (max-width: 899px) {
+  body[data-page="species-detail"] main { display: flex; flex-direction: column; }
+  body[data-page="species-detail"] main > .breadcrumb { order: -3; }
+  body[data-page="species-detail"] main > .type-heading { order: -2; }
+  body[data-page="species-detail"] main > .field-spec { order: -1; }
+  body[data-page="species-detail"] main > .wrap { width: calc(100% - 32px); margin-inline: auto; }
+}
+@media (min-width: 900px) {
+  .species-figure ~ .field-spec { max-width: calc(100% - min(40vw, 480px) - 40px); margin-left: max(28px, calc((100vw - 1240px) / 2)); margin-right: 0; }
 }
