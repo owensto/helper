@@ -188,6 +188,36 @@ All Pass-2 rules sit in the last block of `theme.css`. They change presentation 
 - Search hits are 64px rows. Arrow keys move focus. The active hit has a 3px Kelp ring.
 - Footer is navy. Footer links are 44px high. Column heads use JetBrains Mono caps in light teal.
 
+## Pass 3 component patterns (2026-12-27)
+
+All Pass-3 rules sit in the last blocks of `theme.css`. They change presentation only. Titles, H1s, slugs, canonicals and JSON-LD stay unchanged.
+
+### Tools workbench (`.fw-box`, `.fk-box`, `.bs-box`, `.cal-tool`)
+
+- Panel: chart-white, hairline border, 3px navy top rule, 12px radius, Fraunces H2.
+- Field labels: JetBrains Mono, 0.72rem uppercase. Grid aligns inputs to the bottom edge so wrapped labels do not stagger the row.
+- Inputs and selects: 48px high, 1.5px strong border, mono tabular numerals for numbers, 3px Kelp focus ring.
+- Result (`.fw-out`): parchment well, 5px Kelp left rule, mono result value.
+- Actions (`.fw-actions`): 48px buttons, outline navy. Full width at 390px. Print buttons print the result only.
+
+### Trip, video and glossary cards
+
+- `.reel-card`, `.short-tile`, `.short-fact`, `.trip-card`, `.guide-card`: chart-white, hairline border, 12px radius, Kelp border on hover, Fraunces titles, body text in Plus Jakarta Sans (never mono for sentences).
+- Glossary: hairline rule above each term, Fraunces term, A–Z jump buttons are 44px.
+
+### 44px target rules
+
+- Standalone links in lists, link rows (`a.link`), FAQ and source `summary`, tide station list links, table-toolbar buttons, gear "Check price" links, footer privacy link and map zoom buttons are 44px or taller.
+- Links inside running prose are exempt (WCAG 2.5.8).
+
+### Print field sheet (`@media print`)
+
+- Hides header, footer, nav, search, dialogs, cookie banner, atlas map chrome, gear cards, video, filters and buttons.
+- Keeps H1, the field-spec box, answer callouts and every table. Tables lose sticky columns and scroll wrappers, get 0.5pt borders, repeat the head row on each page and never split a row.
+- Ink is black on white. Images print grayscale at 60% width. External links print their URL.
+- A one-line footer reminds readers to verify regulations with the agency.
+- "Print table" (`body.cw-print-one`) still prints only the chosen table.
+
 ## Verification checklist (run before each release)
 
 1. `VERCEL_ENV=preview python3 scripts/build_vercel.py`

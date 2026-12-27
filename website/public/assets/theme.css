@@ -2401,3 +2401,116 @@ a[rel~="sponsored"].btn:hover {
 @media (min-width: 900px) {
   .species-figure ~ .field-spec { max-width: calc(100% - min(40vw, 480px) - 40px); margin-left: max(28px, calc((100vw - 1240px) / 2)); margin-right: 0; }
 }
+
+/* ==========================================================================
+   Pass 3 (2026-12-27): tools workbench, trip/video/glossary cards,
+   44px tap targets, print field sheet. Presentation only.
+   ========================================================================== */
+
+/* --- 44px targets for link rows, table toolbars, FAQ and breadcrumbs ----- */
+main a.link, main .category-link, .cw-calc-cta-btn { min-height: 44px; display: inline-flex; align-items: center; }
+body .table-tools button, body .cw-table-tools button { min-height: 44px; padding: 8px 18px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--chart-white); color: var(--navy); font: 600 .88rem var(--font); }
+body .table-tools button:hover, body .cw-table-tools button:hover { border-color: var(--kelp); color: var(--kelp); }
+main summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; }
+.breadcrumbs a, .breadcrumb a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
+.field-local-nav a, .cw-tools-jump a { min-height: 44px; display: inline-flex; align-items: center; }
+.tide-list li > a { display: flex; align-items: center; min-height: 44px; font-family: var(--display); font-weight: 600; color: var(--navy); }
+table th[scope="row"] > a, table td > a:only-child { display: inline-flex; align-items: center; min-height: 44px; }
+.lic-table td a.link, .guide-table td a { min-height: 44px; display: inline-flex; align-items: center; padding-right: 6px; }
+.classics-row a, .classics-row ~ a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* --- Tools workbench ------------------------------------------------------ */
+.fw-box, .fk-box, .bs-box, .cal-tool {
+  background: var(--chart-white); border: 1px solid var(--hairline); border-top: 3px solid var(--navy);
+  border-radius: 12px; padding: 20px; margin: 24px 0; box-shadow: var(--shadow-sm, none);
+}
+.fw-box > h2, .fk-box > h2, .bs-box > h2 { font-family: var(--display); font-size: var(--text-h3); color: var(--navy); margin: 0 0 8px; }
+.fw-box > .small, .fk-box > .small, .bs-box > .small { color: var(--slate); max-width: var(--measure); margin: 0 0 16px; }
+.fw-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px 16px; align-items: end; }
+.fw-field label { display: block; font: 700 .72rem var(--font-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--slate); margin-bottom: 6px; line-height: 1.3; min-height: 2.6em; display: flex; align-items: flex-end; }
+.fw-field input, .fw-field select, .fk-box select, .bs-box select, .fk-box input { min-height: 48px; border: 1.5px solid var(--line-strong); border-radius: 8px; background: var(--chart-white); color: var(--navy); font: 500 1rem var(--font-mono); font-variant-numeric: tabular-nums; width: 100%; box-sizing: border-box; padding: 0 12px; }
+.fw-field select, .fk-box select, .bs-box select { font-family: var(--font); }
+.fw-field input:focus-visible, .fw-field select:focus-visible, .fk-box select:focus-visible { outline: 3px solid var(--kelp); outline-offset: 2px; }
+.fw-out { background: var(--parchment); border: 1px solid var(--hairline); border-left: 5px solid var(--kelp); border-radius: 10px; padding: 16px 18px; margin-top: 16px; font-variant-numeric: tabular-nums; }
+.fw-res-main, .fw-res-main strong { font-family: var(--font-mono); font-size: 1.15rem; color: var(--navy); font-variant-numeric: tabular-nums; }
+.fw-res-sub { color: var(--slate); }
+.fw-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.fw-actions .btn, .fw-actions button { min-height: 48px; padding: 0 20px; border-radius: 8px; font: 700 .92rem var(--font); cursor: pointer; }
+.fw-actions .btn-ghost, .fw-actions button:not(.btn-primary) { background: var(--chart-white); color: var(--navy); border: 1.5px solid var(--navy); }
+.fw-actions .btn-ghost:hover { background: var(--navy); color: #FFFEF9; }
+.fw-svg-wrap { background: var(--chart-white); border: 1px solid var(--hairline); border-radius: 12px; }
+@media (max-width: 700px) {
+  .fw-box, .fk-box, .bs-box, .cal-tool { padding: 14px; }
+  .fw-grid { grid-template-columns: 1fr; }
+  .fw-field label { min-height: 0; }
+  .fw-actions .btn, .fw-actions button { width: 100%; justify-content: center; }
+}
+
+/* --- Trip, video and glossary cards -------------------------------------- */
+.reel-card, .short-tile, .page-short-item, .short-fact { border: 1px solid var(--hairline); border-radius: 12px; background: var(--chart-white); transition: border-color .16s ease, box-shadow .16s ease; }
+.reel-card:hover, .short-tile:hover, .short-fact:hover { border-color: var(--kelp); box-shadow: var(--shadow-md); }
+.reel-card h3, .short-fact h3, .short-tile h3 { font-family: var(--display); color: var(--navy); }
+.reel-card p, .short-fact p, .short-tile p { font-family: var(--font); color: var(--slate); max-width: var(--measure); }
+.short-dur, .short-fact .short-dur { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.reel-card video { border-radius: 10px 10px 0 0; background: var(--navy); }
+.glossary-list dt { border-top: 1px solid var(--hairline); padding-top: 14px; font-size: var(--text-h3); }
+.glossary-list dd { color: var(--slate); max-width: var(--measure); }
+.glossary-list dt a { display: inline-flex; align-items: center; min-height: 44px; text-decoration-color: var(--hairline); }
+.field-alphabet { gap: 6px; }
+.field-alphabet a { border: 1px solid var(--hairline); border-radius: 8px; background: var(--chart-white); font-family: var(--font-mono); font-weight: 700; color: var(--navy); }
+.field-alphabet a:hover { border-color: var(--kelp); color: var(--kelp); }
+.trip-card, .guide-card, .near-card, .water-card { background: var(--chart-white); border: 1px solid var(--hairline); border-radius: 12px; overflow: hidden; }
+.trip-card h3, .guide-card h3, .near-card h3, .water-card h3 { font-family: var(--display); color: var(--navy); }
+.trip-card:hover, .guide-card:hover, .near-card:hover, .water-card:hover { border-color: var(--kelp); box-shadow: var(--shadow-md); }
+.trip-card a, .guide-card a { min-height: 44px; display: inline-flex; align-items: center; }
+
+/* --- Print field sheet ---------------------------------------------------- */
+@page { margin: 14mm; }
+@media print {
+  :root { --parchment: #fff; }
+  html, body { background: #fff !important; color: #000 !important; font-size: 11pt; }
+  body:not(.cw-print-one) .site-header, body:not(.cw-print-one) .site-footer, body:not(.cw-print-one) .field-local-nav, body:not(.cw-print-one) dialog,
+  .chat-launch, #castward-chat, .cookie-banner, #cookie-banner, .cookie-banner *, .atlas-filters, .atlas-map, .atlas-map-controls, .atlas-tools, .atlas-toolbar, #atlas-map, .atlas-gl,
+  .table-tools, .cw-table-tools, .fw-actions, .cw-gear-recs, .cw-calc-cta-inline, .cw-calc-cta-grid, .shop-items, .skip-link, .guide-toc, .guide-dock,
+  .tide-find, .lic-search, .lic-jump, .cw-tools-jump, .field-alphabet, video, iframe, .reel-card video, .btn, .breadcrumbs, .breadcrumb, nav {
+    display: none !important;
+  }
+  main, .wrap, .article-main { width: 100% !important; max-width: none !important; margin: 0 !important; padding: 0 !important; }
+  section, .section { padding: 8pt 0 !important; background: none !important; }
+  h1, h2, h3 { color: #000 !important; break-after: avoid; font-family: Georgia, 'Fraunces', serif; }
+  h1 { font-size: 20pt; border-bottom: 2pt solid #000; padding-bottom: 4pt; }
+  h2 { font-size: 14pt; margin-top: 12pt; }
+  p, li, dd { max-width: none; orphans: 3; widows: 3; }
+  a { color: #000 !important; text-decoration: none; }
+  main a[href^="http"]:not(.btn)::after { content: " (" attr(href) ")"; font-size: 8pt; word-break: break-all; }
+  main a[href^="/"]::after, main a[href^="#"]::after { content: none; }
+  .field-spec, .mx-answer, .geo-answer-box, .lic-answer, .fw-out { background: #fff !important; border: 1pt solid #000 !important; border-left: 4pt solid #000 !important; color: #000 !important; box-shadow: none !important; break-inside: avoid; }
+  .field-spec .spec-val, td, th { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .guide-table, .field-table-scroll, .gr-table-wrap, .legal-table-wrap, .month-scroll, .lic-table { overflow: visible !important; border: 0 !important; box-shadow: none !important; }
+  table { width: 100% !important; min-width: 0 !important; font-size: 9pt; border-collapse: collapse; }
+  thead { display: table-header-group; }
+  tr { break-inside: avoid; }
+  th, td { border: .5pt solid #444 !important; padding: 3pt 5pt !important; position: static !important; background: #fff !important; color: #000 !important; }
+  thead th { background: #e5e5e5 !important; font-weight: 700; }
+  img { max-width: 60% !important; height: auto !important; break-inside: avoid; filter: grayscale(1); }
+  .species-figure, figure { break-inside: avoid; }
+  .tide-spark { display: none; }
+  main *:not(a):not(img) { color: #000 !important; opacity: 1 !important; }
+  main::after { content: "Castward field sheet - castward.app - verify regulations with the official agency before you fish."; display: block; margin-top: 14pt; padding-top: 6pt; border-top: .5pt solid #000; font-size: 8pt; }
+}
+@media print { body.cw-print-one::after { content: none; } body.cw-print-one main::after { content: none; } }
+
+/* Pass 3: remaining 44px targets (standalone list/CTA links, summaries, map zoom). */
+main li > a:only-child, main dd > a:only-child, main :is(p, div, span, small) > a:only-child:not(.btn):not(.category-link),
+main .classics-row a, main .tide-list li > a { display: inline-flex; align-items: center; min-height: 44px; }
+main details > summary, main details summary { min-height: 44px; box-sizing: border-box; display: flex; align-items: center; }
+body main .shop-item a.category-link, body .cw-gear-recs a.category-link, body a.cw-gear-cta, body .cw-calc-cta-btn { min-height: 44px; box-sizing: border-box; padding-top: 0; padding-bottom: 0; display: inline-flex; align-items: center; justify-content: center; }
+.privacy-choice, .footer-legal-links a, .site-footer .privacy-choice { min-height: 44px; display: inline-flex; align-items: center; }
+.maplibregl-ctrl-group button, .atlas-map-controls button, .atlas-list button { min-width: 44px; min-height: 44px; }
+.lic-grid a, .country-jump a, a.lic-card { min-height: 44px; }
+
+/* Pass 3: specificity overrides for stubborn 44px targets. */
+main details > summary { min-height: 44px !important; }
+main dd div > a, main .atlas-swipe-card a, main .atlas-swipe-card button, main .atlas-list a, main .atlas-list button { display: inline-flex; align-items: center; min-height: 44px; }
+body .shop-item a.category-link, body .cw-gear-recs a.category-link { min-height: 44px !important; padding-top: 10px; padding-bottom: 10px; }
+main a[href="/videos/"], main a[href="/trips/"], main a[href="/tools/"] { min-height: 44px; display: inline-flex; align-items: center; }
