@@ -187,7 +187,7 @@ def doc(path,p,preview=False):
     boot_scripts = f'<script src="/assets/{datafile}" defer></script><script src="/assets/engine.js" defer></script>' if needs_boot else ''
     preview_assets = (f'<link rel="stylesheet" href="/assets/preview-cards.css?v={ASSET_VERSIONS["preview-cards.css"]}"><script src="/assets/preview-cards.js?v={ASSET_VERSIONS["preview-cards.js"]}" defer></script>' if 'data-preview-media' in body_html else '')
     font_preloads = '' if 'fraunces-latin.woff2' in p.get('photoPreload', '') else '<link rel="preload" as="font" href="/assets/fonts/fraunces-latin.woff2" type="font/woff2" crossorigin>'
-    font_preloads += '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">'
+    font_preloads += ''.join(f'<link rel="preload" as="font" href="/assets/fonts/{f}.woff2" type="font/woff2" crossorigin>' for f in ('plus-jakarta-sans-normal-400','plus-jakarta-sans-normal-600'))  # Fonts are self-hosted in /assets/fonts/fonts.css (no render-blocking third-party CSS)
     guide_css = '<link rel="stylesheet" href="/assets/guides.css"><script src="/assets/guide-references.js" defer></script>' if p.get('guideStyle') else ''
     if p.get('richGuide') or 'class="ice-packing"' in body_html:
         guide_css += '<link rel="stylesheet" href="/assets/guide-rich.css?v='+ASSET_VERSIONS['guide-rich.css']+'">'

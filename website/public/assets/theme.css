@@ -3,32 +3,33 @@
    Display: Fraunces (optical editorial serif)
    Body/UI: Plus Jakarta Sans
    Data/Metrics: JetBrains Mono (tabular-nums on tide heights, lb-test, drag, license fees)
-   Palette: Deep Marine Slate #0B253A · Kelp Teal #0F766E · Warm Compass Paper #F8F6F0 · Signal Buoy Coral #D95D39
+   Palette: Deep Marine Slate #0B253A · Kelp Teal #0F766E · Warm Sand Parchment #F7F5EF · Signal Buoy Coral #C2410C
    Does not alter Cast & Catch game (.game-shell) or Plan with Castward pop-up (.chat-launch / #castward-chat). */
 
 :root {
   /* Coastal Field Atlas Color Palette */
   --marine: #0B253A;
-  --paper: #F8F6F0;
+  --paper: #F7F5EF; /* Warm Sand Parchment canvas */
   --surface: #FFFFFF;
   --white: #FFFFFF;
-  --surface-alt: #EFECE3;
-  --sage: #EFECE3;
+  --surface-alt: #ECE9E0; /* Coastal Fog */
+  --sage: #ECE9E0;
   --surface-warm: #F5EFE3;
   --ink: #0B253A;
   --ink-soft: #264054;
-  --muted: #4D6273;
-  --line: #D8D4C8;
+  --muted: #475569; /* Slate Harbor, 6.95:1 on parchment */
+  --line: #DDD8CA; /* Chart Hairline */
   --line-strong: #B8B2A2;
   --forest: #0B253A;
   --forest2: #0F766E;
   --forest-hover: #0F766E;
   --teal: #0F766E;
   --teal-soft: #E6F4F1;
-  --coral: #D95D39;
-  --coral-hover: #BE4B29;
-  --amber: #D95D39;
-  --gold: #D95D39;
+  --coral: #C2410C; /* Signal Buoy Coral, 5.18:1 with white text (AA) */
+  --coral-bright: #D95D39; /* decorative only (rules, dots, chart marks); never text or button fill with white text */
+  --coral-hover: #9A3412;
+  --amber: #C2410C;
+  --gold: #C2410C;
   --sand: #E8C57B;
   --lime: #DCEEEB;
 
@@ -2127,4 +2128,106 @@ input[type="number"],
   .cw-calc-cta-actions {
     width: 100%;
   }
+}
+
+/* ==========================================================================
+   Style Guide v2 (2026-12-27) — see STYLE_GUIDE.md
+   Chart data layer, field-guide measure, table scroll cues, gear links.
+   Appended last so it refines the unified system above without touching
+   markup, URLs, titles, headings, schema or links.
+   ========================================================================== */
+:root {
+  --parchment: var(--paper);
+  --chart-white: #FFFFFF;
+  --fog: var(--surface-alt);
+  --hairline: var(--line);
+  --navy: #0B253A;
+  --slate: #475569;
+  --kelp: #0F766E;
+  --buoy: #C2410C;
+  --buoy-hover: #9A3412;
+  --measure: 70ch;
+  --mono-features: "tnum" 1, "zero" 0;
+}
+
+/* Data typography: every measured value reads in JetBrains Mono, tabular. */
+.tide-table td, .tide-table th[scope="row"], .month-table td, .tide-week td,
+.lic-table td:not(:first-child), .cal-table td, .day-facts, .day-facts b,
+.tool-guide td, .stat, .stat-value, .fact-value, .spec-value, [data-unit],
+.tide-facts td, .tide-days td, .tide-windows td, time[datetime], .gps, .coord {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: var(--mono-features);
+  font-size: 0.88em;
+  letter-spacing: -0.01em;
+}
+.lic-table td:not(:first-child) small, .tide-table td small { font-family: var(--font-body); }
+
+/* Table scroll cues: tables scroll sideways inside their frame, never the page. */
+.guide-table, .field-table-scroll, .gr-table-wrap, .legal-table-wrap, .type-table-wrap, .month-scroll {
+  position: relative;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
+}
+.guide-table:focus-visible, .field-table-scroll:focus-visible, .month-scroll:focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 2px;
+}
+.guide-table > table, .field-table-scroll > table, .gr-table-wrap > table, .month-scroll > table { min-width: 560px; }
+.guide-table tbody th[scope="row"], .field-table-scroll tbody th[scope="row"] {
+  color: var(--ink);
+  font-weight: 700;
+  background: var(--surface);
+}
+.guide-table-hint { font-size: var(--text-xs); color: var(--muted); margin: 10px 0 -12px; }
+@media (min-width: 900px) { .guide-table-hint { display: none; } }
+
+/* Field-guide measure: 65–72ch for running prose. */
+main :where(p, li, dd, blockquote) { max-width: min(var(--measure), 100%); }
+.profile-trip-types :where(p, li) { max-width: min(var(--measure), 100%); }
+
+/* Field cards: tactile, hairline-bordered, lift on hover. */
+:where(.trip-card, .species-card, .guide-card, .country-card, .region-card, .habitat-card) {
+  background: var(--chart-white);
+  border: 1px solid var(--hairline);
+  transition: border-color .16s ease, box-shadow .16s ease, transform .16s ease;
+}
+:where(.trip-card, .species-card, .guide-card, .country-card, .region-card, .habitat-card):hover {
+  border-color: var(--kelp);
+  box-shadow: var(--shadow-md);
+}
+
+/* Gear recommendation cards and "Check price" links (Amazon Associates; disclosure lives on /affiliate-disclosure/). */
+a[rel~="sponsored"][data-outbound="shopping"], a.category-link[rel~="sponsored"] {
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+a[rel~="sponsored"].btn {
+  background: var(--buoy);
+  border-color: var(--buoy);
+  color: #fff;
+}
+a[rel~="sponsored"].btn:hover {
+  background: var(--buoy-hover);
+  border-color: var(--buoy-hover);
+  color: #fff;
+}
+
+/* Primary CTA contrast: white on Signal Buoy Coral is 5.18:1 (WCAG AA). */
+.btn.coral, .btn.primary, .btn-cta { color: #fff; }
+
+/* Focus: one visible ring everywhere. */
+:where(a, button, summary, input, select, textarea, [tabindex="0"]):focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* 390px guardrails: no sideways page scroll from media, code or long tokens. */
+@media (max-width: 700px) {
+  main :where(img, video, iframe, svg, canvas):not(.icon) { max-width: 100%; }
+  main :where(h1, h2, h3, p, li, td, th, a) { overflow-wrap: break-word; hyphens: auto; }
+  .guide-table > table, .field-table-scroll > table, .gr-table-wrap > table { min-width: 520px; }
+  .btn { min-height: 48px; }
 }

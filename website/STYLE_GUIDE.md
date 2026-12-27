@@ -1,0 +1,162 @@
+# Castward Style Guide — Coastal Field Atlas
+
+Castward looks like a coastal field atlas and a marine chart: sharp, rugged, editorial and easy to read. This guide is the contract for every template on `castward.app`.
+
+## Where the style lives
+
+| Layer | File | Role |
+|---|---|---|
+| Fonts | `public/assets/fonts/fonts.css` + `*.woff2` | Self-hosted Latin subsets. No third-party font requests. |
+| Base | `public/assets/style.css`, `design.css` | Legacy structure. Do not add new rules here. |
+| Theme | `public/assets/theme.css` | The design system. It loads last. It wins. |
+| Page add-ons | `guide-rich.css`, `tide-stations.css`, `atlas*.css`, `search.css`, `conditions.css` … | Tool-specific chrome. Use tokens from `theme.css`. |
+| Shell | `scripts/build.py` (`render_page`) | Emits `<head>`, header, footer. Font preloads live here. |
+
+Build: `VERCEL_ENV=preview python3 scripts/build_vercel.py`. Edit sources only. Never edit `dist/` by hand.
+
+## Design tokens
+
+Defined in `:root` of `theme.css`. Use the token, never a raw hex.
+
+| Token | Value | Use |
+|---|---|---|
+| `--parchment` / `--paper` | `#F7F5EF` | Page canvas |
+| `--chart-white` / `--surface` | `#FFFFFF` | Cards, tables, panels |
+| `--fog` / `--surface-alt` | `#ECE9E0` | Callouts, striped rows, drawers |
+| `--hairline` / `--line` | `#DDD8CA` | 1px rules and card borders (decoration only) |
+| `--navy` / `--ink` | `#0B253A` | Primary ink, header, hero, table head |
+| `--slate` / `--muted` | `#475569` | Secondary ink |
+| `--kelp` / `--teal` | `#0F766E` | Species and water badges, active tabs, focus ring |
+| `--buoy` / `--coral` | `#C2410C` | Primary CTA fill. Use sparingly. |
+| `--buoy-hover` | `#9A3412` | CTA hover |
+| `--coral-bright` | `#D95D39` | Decoration only (rules, dots, chart marks). Never text. Never a button fill with white text. |
+
+### Surface hierarchy
+
+1. Parchment canvas (page).
+2. Chart-white cards and tables (raised by a hairline, not by heavy shadow).
+3. Fog wells (callouts, notes, nested panels).
+4. Navy surfaces (header, hero, table head, footer). Text on navy is `#FFFEF9`.
+
+### WCAG AA contrast checks
+
+Measured with the WCAG 2.x relative-luminance formula.
+
+| Pair | Ratio | Result |
+|---|---|---|
+| Navy `#0B253A` on parchment `#F7F5EF` | 14.38:1 | AAA |
+| White on navy | 15.67:1 | AAA |
+| Slate `#475569` on parchment | 6.95:1 | AA |
+| Slate on white | 7.58:1 | AA |
+| Slate on fog `#ECE9E0` | 6.24:1 | AA |
+| Kelp `#0F766E` on white | 5.47:1 | AA |
+| Kelp on parchment | 5.02:1 | AA |
+| White on buoy `#C2410C` | 5.18:1 | AA (CTA text) |
+| White on buoy hover `#9A3412` | 7.3:1 | AAA |
+| Buoy `#C2410C` on parchment | 4.75:1 | AA (text links) |
+| White on `#D95D39` | 3.77:1 | **Fail** — banned for text and CTA fills |
+| Hairline `#DDD8CA` on parchment | 1.31:1 | Decoration only |
+
+Rule: any new text or button colour pair must reach 4.5:1 (3:1 for text of 24px or larger).
+
+## Typography
+
+| Role | Family | Use |
+|---|---|---|
+| Display | `Fraunces` (500–700, italic 500/600) | H1, H2, hero, card titles |
+| Body and UI | `Plus Jakarta Sans` (400–800) | Prose, navigation, buttons, forms |
+| Data | `JetBrains Mono` (400–700) | Water temp °F, depth ft, line lb-test, lure oz, tide height, GPS, fees, dates in tables |
+
+- Tokens: `--display`, `--font` / `--font-body`, `--font-mono`.
+- All data uses `font-variant-numeric: tabular-nums` so columns align.
+- Fluid scale: `--text-hero`, `--text-h1`, `--text-h2`, `--text-h3`, `--text-lead`, `--text-body` (1.02rem), `--text-sm`, `--text-xs`.
+- Sentence case. No all-caps headings. Table heads use small caps-style uppercase at `0.74rem` with `0.08em` tracking.
+- Fonts are self-hosted with `font-display: swap`. The build preloads Fraunces 500–700 and Plus Jakarta Sans 400 and 600.
+- To add a font weight: put the `.woff2` in `public/assets/fonts/`, add an `@font-face` in `fonts.css`, and keep the file Latin-subset.
+
+## Prose and layout
+
+- Running prose measure: `65–72ch` (`--measure: 70ch`, applied to `p, li, dd, blockquote` in `main`).
+- Content wrap: `.wrap` is `min(1280px, 100% − 96px)` at 1440px and `100% − 32px` at 390px.
+- Vertical rhythm: sections use 96px padding at desktop and 38px at 390px.
+- Do not change `<title>`, `<h1>`, canonicals, JSON-LD or internal links when you restyle. This is an SEO rule.
+
+## Field cards
+
+Applies to `.trip-card`, `.species-card`, `.guide-card`, `.country-card`, `.region-card`, `.habitat-card`.
+
+- Chart-white fill, 1px hairline border, 10–14px radius.
+- Photo on top with fixed aspect ratio. Title in Fraunces. Meta line in Slate.
+- Badges: Kelp fill for species and water. Fog fill for neutral tags.
+- Hover: border turns Kelp and `--shadow-md` appears. No movement larger than 2px.
+- Card links keep their anchors. Do not remove links from cards.
+
+## Data tables (tide, depth, lure, licence, comparison)
+
+- Wrapper (`.guide-table`, `.field-table-scroll`, `.gr-table-wrap`, `.legal-table-wrap`, `.month-scroll`) scrolls on the X axis. The page never scrolls sideways.
+- Wrapper: chart-white, hairline border, 10px radius, `tabindex="0"`, `role="region"` and an `aria-label`.
+- Table inside a wrapper has `min-width: 560px` (520px at 390px) so columns stay readable and scroll.
+- Head: navy fill, white text, `0.74rem` uppercase. Row heads (`th[scope=row]`) are bold ink.
+- Body: 13px/16px padding, hairline row rules, striped rows `#F9F8F2`.
+- Numeric cells use JetBrains Mono with tabular numerals.
+- Show the hint "Scroll the table to compare all columns." below 900px.
+- Every table needs a source and a checked date nearby when it shows fees, tides or regulations.
+
+## Interactive atlas and tool chrome
+
+- Map, atlas, calculators, tide charts, calendar and search keep their own scripts and markup. Do not restyle them in a way that hides controls.
+- Tool panels: chart-white card, hairline border, navy header strip, Kelp active tab, controls at 44px minimum height (48px at 390px).
+- Result values: JetBrains Mono, large, tabular.
+- Focus ring: 3px Kelp outline with 3px offset on every interactive element.
+- Do not touch the Cast & Catch game (`.game-shell`) or the Plan with Castward chat (`.chat-launch`, `#castward-chat`).
+
+## Buttons and CTAs
+
+- Primary CTA: Buoy `#C2410C` fill, white text, 48px minimum height, hover `#9A3412`.
+- Secondary: chart-white fill, navy text, Slate-strong border.
+- Use one primary CTA per view. Use navy buttons for neutral actions.
+- Sponsored links keep `rel="sponsored nofollow noopener noreferrer"`.
+
+## Gear recommendation cards
+
+- Amazon Associates tag `mediaatlas08-20`. The build adds the tag. Do not hand-write it.
+- One "Check price" link per named product. No invented prices or specs.
+- Card: chart-white, hairline border, product name in Fraunces, one-line reason in body text, spec values in JetBrains Mono.
+- Do not place an affiliate disclosure on gear pages. The disclosure lives only on `/affiliate-disclosure/`.
+
+## Header, search and navigation
+
+- Header: parchment, 76px (68px below 900px), brand left, Tools menu, search, one Plan link.
+- Below 900px the nav is a full-height drawer. Links use Fraunces at 1.5rem with 52px rows.
+- Search (⌘K and `/search/`) uses the same card and focus rules. Its submit button uses Buoy.
+- Footer: navy surface. All internal links stay.
+
+## Responsive rules
+
+### 390px (phone)
+
+- `document.documentElement.scrollWidth` must equal the viewport width. Zero sideways scroll.
+- `.wrap` is `100% − 32px`. Sections use 38px padding.
+- H1 is `clamp(1.7rem, 7.2vw, 2.2rem)` on page intros.
+- Media (`img`, `video`, `iframe`, `svg`, `canvas`) is `max-width: 100%`.
+- Long tokens wrap (`overflow-wrap: break-word`).
+- Tables scroll inside their wrapper.
+- Touch targets are 44px or larger.
+
+### 1440px (desktop)
+
+- Content wrap 1280px max. Prose 65–72ch. Article pages may add a 320px aside.
+- Tool and atlas pages may use the full wrap.
+
+## Verification checklist (run before each release)
+
+1. `VERCEL_ENV=preview python3 scripts/build_vercel.py`
+2. `python3 tests/static_test.py` (H1s, descriptions, internal links, no inline disclosures)
+3. `node --test tests/engine.test.cjs tests/world-engine.test.cjs`
+4. `python3 -m http.server 3116 --directory dist`, then check at 390px and 1440px: home, atlas, a species page, a guide, a trip, a tide station, a licence page, a tool, search. Confirm no sideways scroll, correct fonts (`document.fonts`), no external font hosts.
+5. Stop the server.
+
+## Known baseline test notes (2026-12-27)
+
+- `tests/vercel_test.py::test_redirects_unique_and_not_loops` expects 519 redirects. The file has 538. This predates the style work.
+- `tests/release_test.py` fails a retained-profile count assertion. This predates the style work.
