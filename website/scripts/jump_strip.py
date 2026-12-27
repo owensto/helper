@@ -66,6 +66,16 @@ def trip_tiles(t):
             + ''.join('<div><dt>' + E(k) + '</dt><dd>' + E(v) + '</dd></div>' for k, v in rows) + '</dl></div>')
 
 
+def action_bar(kind):
+    """Pass 5: Copy field summary + Print field card. Handlers live in app.js. No claims, no links."""
+    label = 'Trip field card actions' if kind == 'trips' else 'Guide field card actions'
+    return ('<div class="wrap cw-actionbar" role="group" aria-label="' + label + '">'
+            '<span class="cw-actionbar-label">Field card</span>'
+            '<button type="button" class="cw-act cw-act-copy" data-cw-action="copy">Copy field summary</button>'
+            '<button type="button" class="cw-act cw-act-print" data-cw-action="print">Print field card</button>'
+            '<span class="cw-act-status" role="status" aria-live="polite"></span></div>')
+
+
 def install(pages, trips=()):
     added = 0
     by_path = {t.get('canonicalPath', '/trips/' + t['id'] + '/'): t for t in trips}
@@ -80,8 +90,8 @@ def install(pages, trips=()):
         nav = strip_html(body, label)
         if m.group(1) == 'trips' and path in by_path and 'trip-summary' not in body:
             nav = trip_tiles(by_path[path]) + nav
-        if not nav:
-            continue
+        if 'cw-actionbar' not in body:
+            nav += action_bar(m.group(1))
         pos = -1
         if m.group(1) == 'guides' and 'guide-hero' in body:
             hero = body.find('guide-hero')

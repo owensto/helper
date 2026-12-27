@@ -1,3 +1,37 @@
+/* Pass 5: Field card action bar (Copy field summary / Print field card). Reads the page DOM only. */
+(function(){
+  'use strict';
+  function txt(el){return el?el.textContent.replace(/\s+/g,' ').trim():'';}
+  function summary(){
+    var h1=document.querySelector('main h1');
+    var lines=[txt(h1),location.origin+location.pathname,''];
+    var spec=document.querySelector('main .trip-summary dl, main .field-spec dl');
+    if(spec){
+      spec.querySelectorAll('div').forEach(function(d){var t=txt(d.querySelector('dt')),v=txt(d.querySelector('dd'));if(t&&v)lines.push(t+': '+v);});
+      lines.push('');
+    }
+    var ans=document.querySelector('main .mx-answer, main .geo-answer-box, main .answer, main #answer');
+    if(ans){lines.push(txt(ans),'');}
+    var heads=[];document.querySelectorAll('main h2[id], main section[id] > h2').forEach(function(h){var t=txt(h);if(t&&heads.indexOf(t)<0)heads.push(t);});
+    if(heads.length){lines.push('Sections: '+heads.slice(0,10).join(' | '),'');}
+    lines.push('Verify regulations with the official agency before you fish. castward.app');
+    return lines.join('\n');
+  }
+  function init(){
+    document.querySelectorAll('.cw-actionbar').forEach(function(bar){
+      var status=bar.querySelector('.cw-act-status');
+      bar.addEventListener('click',function(e){
+        var b=e.target.closest('[data-cw-action]');if(!b)return;
+        if(b.dataset.cwAction==='print'){window.print();return;}
+        var text=summary();
+        var done=function(m){if(status){status.textContent=m;setTimeout(function(){status.textContent='';},2200);}b.setAttribute('data-done','');setTimeout(function(){b.removeAttribute('data-done');},2200);};
+        if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){done('Copied');},function(){done('Copy blocked');});}
+        else{done('Copy not supported');}
+      });
+    });
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
 /* Pass 2: one-click Copy / Print for data tables (progressive enhancement; no network). */
 (function(){
   'use strict';

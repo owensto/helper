@@ -255,6 +255,35 @@ All Pass-4 rules sit in the last block of `theme.css`. They change presentation 
 
 - Options are 56px minimum with a strong hairline and a Kelp hover. The primary button is Buoy. Result cards have a Kelp top rule.
 
+## Pass 5 component patterns (2026-12-27)
+
+All Pass-5 rules sit in the last blocks of `theme.css`. Titles, H1s, slugs, canonicals, JSON-LD, sitemap, robots and affiliate attributes stay unchanged.
+
+### Field Card Action Bar (`.cw-actionbar`)
+
+- Built by `action_bar()` in `scripts/jump_strip.py`. `install()` adds it to every guide and trip page, after the Quick-Jump strip.
+- Two buttons: "Copy field summary" (secondary pill) and "Print field card" (navy pill). Both are 44px tall. At 390px they share one row, 50% each.
+- Handlers live in `public/assets/app.js`. Copy reads the page DOM only: H1, URL, trip tiles or field-spec values, direct answer, section names, and a verify-regulations line. It invents no text. A `role="status"` span reports "Copied".
+- Focus ring: 3px Kelp, 3px offset. Hover: Kelp border. The bar is hidden in print.
+
+### Print Field Reference Card (`@media print`)
+
+- Applies to species, guide and trip pages. Black on white, A4 with 14mm margins.
+- Hidden: header, footer, nav, Quick-Jump, action bar, video and Shorts, gear cards, search.
+- Shown: H1, field-spec and trip tiles as a 3-column bordered grid with JetBrains Mono tabular values, season and rules sections (kept together), and all tables with 0.5pt borders and a repeated head row.
+- Footer line: "castward.app - Castward field card - verify regulations with the official agency before you fish."
+
+### Table Scroll Affordance
+
+- `.field-table-scroll`, `.guide-table`, `.gr-table-wrap`, `.legal-table-wrap` and `.month-scroll` use a layered background: white "cover" gradients with `local` attachment over navy edge shadows with `scroll` attachment. A shadow shows only on the side where content is clipped. No JavaScript.
+- Cells use `font-variant-numeric: tabular-nums`. Wrappers take `max-width: 100%`, so nothing clips at 390px.
+
+### Audit rules
+
+- Shared focus ring on `main` links, buttons, summaries and inputs: 3px Kelp, 3px offset.
+- Extra 44px rules: list-row links, `h3 > a`, `.evidence-link`, `.conditions-controls` and `.style-classics` links, `.panel > a`, citation superscripts (44px hit area, negative margin keeps the line height) and the footer cookie button.
+- Audit pages: `/`, `/species/`, a species page, `/guides/`, a guide, `/trips/`, a trip, `/videos/`, `/near-me/`. Result: 0px overflow and 0 controls under 44px at 390px and 1440px. Links inside running prose are exempt.
+
 ## Verification checklist (run before each release)
 
 1. `VERCEL_ENV=preview python3 scripts/build_vercel.py`
