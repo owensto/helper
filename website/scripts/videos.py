@@ -68,6 +68,11 @@ def install_shorts(pages, root):
     hub_ids = {v['id'] for v in json.loads((root/'src/shorts-hub.json').read_text())}
     moved_home_shorts = []
     seen_moved = set()
+    transcript_file = root/'src/shorts-transcripts.json'
+    transcripts = json.loads(transcript_file.read_text())['transcripts'] if transcript_file.exists() else {}
+    def transcript_html(short):
+        text = transcripts.get(short['id'])
+        return '<details class="short-transcript"><summary>Transcript</summary><p>'+E(text)+'</p><p class="small">Source: YouTube automatic captions. They can contain small errors.</p></details>' if text else ''
     by_page = {}
     for short in json.loads((root/'src/shorts.json').read_text()):
         path=urlsplit(short['page_url']).path
@@ -111,6 +116,8 @@ def install_shorts(pages, root):
                     'isFamilyFriendly': True,
                     'publisher': {'@type': 'Organization', 'name': 'Castward', 'url': 'https://castward.app/'},
                 }
+                if transcripts.get(vid_id):
+                    item['transcript'] = transcripts[vid_id]
                 if s.get('seconds'):
                     item['duration'] = f"PT{int(round(float(s['seconds'])))}S"
                 vschema.append(item)
@@ -121,12 +128,12 @@ def install_shorts(pages, root):
             s = rows[0]
             vid = E(s['id'], quote=True)
             open_attr = ' open' if s.get('featured') else ''
-            pages[path]['body'] += f'''<section class="wrap section page-shorts" data-seo-skip aria-label="Watch"><div class="section-head"><div><span class="eyebrow">CASTWARD SHORT · @CASTWARDAPP</span><h2>{E(s['title'])}</h2></div><a class="link" href="/videos/">All Shorts ↗</a></div><details class="page-short-item"{open_attr}><summary>Watch this fishing technique Short</summary><div class="page-short-body"><iframe width="315" height="560" style="max-width:100%;border:0;border-radius:12px" loading="lazy" src="https://www.youtube-nocookie.com/embed/{vid}" title="{E(s['title'],quote=True)}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><p><a class="link" href="https://www.youtube.com/shorts/{vid}" rel="noopener">Watch on YouTube (@castwardapp) ↗</a></p></div></details></section>{schema_script}'''
+            pages[path]['body'] += f'''<section class="wrap section page-shorts" data-seo-skip aria-label="Watch"><div class="section-head"><div><span class="eyebrow">CASTWARD SHORT · @CASTWARDAPP</span><h2>{E(s['title'])}</h2></div><a class="link" href="/videos/">All Shorts ↗</a></div><details class="page-short-item"{open_attr}><summary>Watch this fishing technique Short</summary><div class="page-short-body"><iframe width="315" height="560" style="max-width:100%;border:0;border-radius:12px" loading="lazy" src="https://www.youtube-nocookie.com/embed/{vid}" title="{E(s['title'],quote=True)}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><p><a class="link" href="https://www.youtube.com/shorts/{vid}" rel="noopener">Watch on YouTube (@castwardapp) ↗</a></p>{transcript_html(s)}</div></details></section>{schema_script}'''
         else:
             items = []
             for s in rows:
                 vid = E(s['id'], quote=True)
-                items.append(f'''<details class="page-short-item"><summary>{E(s['title'])}</summary><div class="page-short-body"><iframe width="315" height="560" style="max-width:100%;border:0" loading="lazy" src="https://www.youtube-nocookie.com/embed/{vid}" title="{E(s['title'],quote=True)}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><p><a class="link" href="https://www.youtube.com/shorts/{vid}" rel="noopener">Watch on YouTube ↗</a></p></div></details>''')
+                items.append(f'''<details class="page-short-item"><summary>{E(s['title'])}</summary><div class="page-short-body"><iframe width="315" height="560" style="max-width:100%;border:0" loading="lazy" src="https://www.youtube-nocookie.com/embed/{vid}" title="{E(s['title'],quote=True)}" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><p><a class="link" href="https://www.youtube.com/shorts/{vid}" rel="noopener">Watch on YouTube ↗</a></p>{transcript_html(s)}</div></details>''')
             pages[path]['body'] += f'''<section class="wrap section page-shorts" data-seo-skip aria-label="Watch"><div class="section-head"><div><span class="eyebrow">CASTWARD SHORTS ({len(rows)})</span><h2>Watch related fishing stories</h2></div><a class="link" href="/videos/">All Shorts ↗</a></div><div class="page-shorts-grid">{''.join(items)}</div></section>{schema_script}'''
     if moved_home_shorts and '/videos/' in pages:
         items = []

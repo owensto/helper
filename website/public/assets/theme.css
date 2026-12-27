@@ -2803,3 +2803,9 @@ main .guide-citations a { display: inline-flex; align-items: center; justify-con
 main .cw-actionbar button { min-height: 44px; }
 body .site-footer .footer-legal-links button, body button.cookie-settings, body .site-footer .cookie-settings { min-height: 44px !important; display: inline-flex; align-items: center; }
 body main .panel > a, body main li > a:not(.btn) { display: inline-flex; align-items: center; min-height: 44px !important; }
+
+/* --- Tool framed by another site: show the tool only --------------------- */
+.cw-embedded .site-header, .cw-embedded .site-footer, .cw-embedded .skip-link, .cw-embedded .breadcrumbs, .cw-embedded .breadcrumb,
+.cw-embedded #cookie-banner, .cw-embedded .chat-launch, .cw-embedded .cw-gear-recs, .cw-embedded .cw-calc-cta-inline, .cw-embedded .cw-calc-cta-grid,
+.cw-embedded .cw-embed-box, .cw-embedded .page-shorts, .cw-embedded .cw-context-tools, .cw-embedded .recovery-notes, .cw-embedded .tide-link,
+.cw-embedded #us-fishing-licences, .cw-embedded a[data-outbound="shopping"] { display: none !important; }

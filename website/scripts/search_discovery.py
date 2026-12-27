@@ -35,7 +35,7 @@ def metadata(path, page, origin):
             'creator': {'@id': origin + '/#organization'},
             'publisher': {'@id': origin + '/#organization'},
             'license': 'https://creativecommons.org/licenses/by/4.0/',
-            'dateModified': '2026-12-23',
+            'dateModified': '2026-12-27',
             'isAccessibleForFree': True,
             'variableMeasured': [
                 'US 50-state non-resident 3-day, 7-day, and annual fishing license fees (USD)',
@@ -1045,6 +1045,8 @@ def feeds(dist, pages, root, origin):
     # Compact high-signal index for /llms.txt (< 55 KB); full index + answers preserved in /llms-full.txt.
     compact_lines = list(lines)
     compact_seen = {p for p, _ in flagship_tools}
+    # High-demand guides come first in the compact index.
+    topics = {'High-demand guides': ['/species/gray-rockfish/', '/species/copper-shark/', '/species/gummy-shark/', '/species/giant-trevally/', '/species/little-tunny/', '/fishing-licenses/us-california/', '/trip-types/buoy-10-salmon/'], **topics}
     for topic, paths in topics.items():
         added = []
         for path in paths:
@@ -1066,6 +1068,8 @@ def feeds(dist, pages, root, origin):
         f'- Benchmarks hub & HTML tables: {origin}/tools/#benchmarks-dataset',
         f'- Download CSV (50 US state license fees, IGFA line classes, NIST diameters, 20-33% drag math & 6 agency knots): {origin}/data/castward-2026-fishing-benchmarks.csv',
         f'- Download JSON (structured machine-readable dataset with agency source URLs & check dates): {origin}/data/castward-2026-fishing-benchmarks.json',
+        f'- US state license fees, one row for each state (CSV): {origin}/data/castward-2026-us-state-fishing-license-fees.csv',
+        f'- Fish species reference: common name, scientific name, water types and FishBase record (CSV): {origin}/data/castward-fish-species-reference.csv',
         '- Open-source CC0 reference repository (GitHub): https://github.com/owensto/fishing-line-knot-and-drag-reference-data',
         f'- 1-tap interactive tackle box checklist & printable packing list: {origin}/tools/#tackle-checklist',
         f'- 1-click dofollow embeddable calculator widget builder: {origin}/tools/#embed-calculator',
@@ -1093,6 +1097,8 @@ def feeds(dist, pages, root, origin):
         f'- Hub & HTML summary tables: {origin}/tools/#benchmarks-dataset',
         f'- Machine-readable CSV: {origin}/data/castward-2026-fishing-benchmarks.csv',
         f'- Machine-readable JSON: {origin}/data/castward-2026-fishing-benchmarks.json',
+        f'- US state license fees, one row for each state (CSV): {origin}/data/castward-2026-us-state-fishing-license-fees.csv',
+        f'- Fish species reference: common name, scientific name, water types and FishBase record (CSV): {origin}/data/castward-fish-species-reference.csv',
         '- Open-source CC0 reference repository (GitHub): https://github.com/owensto/fishing-line-knot-and-drag-reference-data',
         f'- 1-tap interactive tackle box checklist & printable packing list: {origin}/tools/#tackle-checklist',
         '- Coverage: All 50 US state non-resident (3-day, 7-day, annual) & resident license fees from state fish & wildlife agencies, 11 IGFA metric line classes (1 kg-60 kg), 12 NIST SP 811 line diameter & braid-to-mono equivalents, 13 reel drag benchmarks (20%/25%/33% + 50% spool-radius tension), and 6 agency-verified fishing knots (Utah DWR, USFWS, NJDEP, Iowa DNR, NYSDEC).',

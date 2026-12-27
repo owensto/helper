@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from affiliate_expansion import install, PROTECTED_EMBED_SKIP, EXTRA_EMBED_PATHS
+from affiliate_expansion import install, EXTRA_EMBED_PATHS
 
 
 class EmbedWidgetTests(unittest.TestCase):
@@ -46,8 +46,9 @@ class EmbedWidgetTests(unittest.TestCase):
             self.assertIn('cw-embed-box', body)
             self.assertIn('https://castward.app' + extra, body)
             self.assertNotIn('rel="nofollow"', body.split('cw-embed-box', 1)[1])
-        for skipped in PROTECTED_EMBED_SKIP:
-            self.assertNotIn('cw-embed-box', pages[skipped]['body'])
+        calendar = pages['/tools/fishing-calendar/']['body']
+        self.assertIn('cw-embed-box', calendar)
+        self.assertIn('https://castward.app/tools/fishing-calendar/', calendar)
         self.assertNotIn('cw-embed-box', pages['/tools/held-tool/']['body'])
 
 

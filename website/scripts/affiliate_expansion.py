@@ -3003,7 +3003,7 @@ def _render_block(spec, tag, path='/'):
             '<li class="shop-item">'
             '<div><h3>' + E(x['name']) + '</h3><p>' + E(x['why']) + '</p></div>'
             '<a class="category-link" href="' + E(href, quote=True) + '" target="_blank" '
-            'rel="sponsored nofollow noopener noreferrer" data-outbound="shopping" '
+            'rel="sponsored nofollow noopener" data-outbound="shopping" '
             'data-amz-product="' + E(prod_slug, quote=True) + '" '
             'data-track-src="amz:' + E(prod_slug, quote=True) + '" '
             'aria-label="Shop on Amazon: ' + E(x['name'], quote=True) + '">Check Price on Amazon ↗</a>'
@@ -3040,7 +3040,6 @@ def _insert_block(body, block):
     return body + '<div class="wrap">' + block + '</div>'
 
 
-PROTECTED_EMBED_SKIP = {'/tools/fishing-calendar/'}
 EXTRA_EMBED_PATHS = {'/fishing-licenses/non-resident-prices/', '/fishing-licenses/free-fishing-days/'}
 
 
@@ -3064,11 +3063,11 @@ def _render_embed_box(path, title):
     return (
         '<details class="prose-block cw-embed-box" style="margin:1.25rem 0;padding:1rem 1.2rem;'
         'background:#f7f7ef;border:1px solid #d7dccb;border-radius:12px;">'
-        '<summary style="cursor:pointer;font-weight:700;color:#173a2f;">'
+        '<summary style="cursor:pointer;font-weight:700;color:#173a2f;min-height:44px;padding:10px 0;">'
         '&lt;/&gt; Embed this free fishing tool on your site or club page</summary>'
         '<p class="small" style="margin:.6rem 0;">Copy and paste this HTML snippet to add this live tool to your blog, marina site, or fishing forum:</p>'
         '<div style="display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin:.5rem 0 .65rem;">'
-        '<button type="button" class="btn outline cw-embed-copy" style="padding:.42rem .85rem;font-size:.86rem;" '
+        '<button type="button" class="btn outline cw-embed-copy" style="min-height:44px;padding:.42rem .85rem;font-size:.86rem;" '
         f'onclick="{E(copy_js, quote=True)}">Copy embed HTML</button>'
         '<span class="small cw-embed-status" role="status" aria-live="polite" style="color:#173a2f;"></span>'
         '</div>'
@@ -3096,7 +3095,6 @@ def install(pages, tag):
                 (path.startswith('/tools/') and path != '/tools/')
                 or path in EXTRA_EMBED_PATHS
             )
-            and path not in PROTECTED_EMBED_SKIP
             and 'cw-embed-box' not in page['body']
         ):
             page['body'] = _insert_block(page['body'], _render_embed_box(path, page.get('title', '')))

@@ -356,6 +356,8 @@ from tools_hub import install_context_ribbons
 print('context tool ribbons', install_context_ribbons(pages, trip_paths))
 from crawl_paths import install as install_crawl_paths
 print('crawl paths', install_crawl_paths(pages, ROOT, TRIPS, _holds, CONFIG['siteUrl']))
+from growth_sprint import install as install_growth_sprint
+print('growth sprint', install_growth_sprint(pages, ROOT, DIST, _benchmarks, _holds, CONFIG['siteUrl'], 'mediaatlas08-20'))
 from crawl_hygiene import install as install_crawl_hygiene, planner_controls
 print('crawl hygiene', install_crawl_hygiene(pages))
 

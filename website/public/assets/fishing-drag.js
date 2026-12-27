@@ -33,8 +33,8 @@
       '<span>Test through your rigged rod guides with a hanging drag scale and fresh ' + Math.round(lb) + ' lb line or leader.</span>' +
       '</div>' +
       '<div class="cw-calc-cta-actions">' +
-      '<a class="cw-calc-cta-btn" href="https://www.amazon.com/s?k=' + scaleQuery + '&tag=mediaatlas08-20&ascsubtag=castward_drag_scale" target="_blank" rel="sponsored nofollow noopener noreferrer" data-outbound="shopping">Shop Drag Scale ↗</a>' +
-      '<a class="cw-calc-cta-btn secondary" href="https://www.amazon.com/s?k=' + lineQuery + '&tag=mediaatlas08-20&ascsubtag=castward_drag_line" target="_blank" rel="sponsored nofollow noopener noreferrer" data-outbound="shopping">Shop ' + Math.round(lb) + ' lb Line ↗</a>' +
+      '<a class="cw-calc-cta-btn" href="https://www.amazon.com/s?k=' + scaleQuery + '&tag=mediaatlas08-20&ascsubtag=castward_drag_scale" target="_blank" rel="sponsored nofollow noopener" data-outbound="shopping">Shop Drag Scale ↗</a>' +
+      '<a class="cw-calc-cta-btn secondary" href="https://www.amazon.com/s?k=' + lineQuery + '&tag=mediaatlas08-20&ascsubtag=castward_drag_line" target="_blank" rel="sponsored nofollow noopener" data-outbound="shopping">Shop ' + Math.round(lb) + ' lb Line ↗</a>' +
       '</div></div>';
 
     out.innerHTML =

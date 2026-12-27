@@ -57,7 +57,7 @@ def install(pages, root, header, footer, brand, featured, trip_card, trips):
         + '<a class="cw-tf-card" href="/north-america/united-states/alaska/situk-river-river-salmon/"><b>Situk River, Alaska: Silver Salmon &amp; Steelhead</b><span>River · Alaska, USA</span><em>Trip + Gear Kit →</em></a>'
         + '</div>'
         + '<div class="home-finder-foot">'
-        + '<a class="cw-gear-cta" id="cw-tf-gear" href="https://www.amazon.com/s?k=fishing+tackle+kit+rod+reel+combo&amp;tag=mediaatlas08-20&amp;ascsubtag=castward_home_tackle-kit" data-amz-product="tackle-kit" data-track-src="amz:tackle-kit" target="_blank" rel="sponsored nofollow noopener noreferrer">Shop matched gear checklist on Amazon ↗</a>'
+        + '<a class="cw-gear-cta" id="cw-tf-gear" href="https://www.amazon.com/s?k=fishing+tackle+kit+rod+reel+combo&amp;tag=mediaatlas08-20&amp;ascsubtag=castward_home_tackle-kit" data-amz-product="tackle-kit" data-track-src="amz:tackle-kit" target="_blank" rel="sponsored nofollow noopener">Shop matched gear checklist on Amazon ↗</a>'
         + '<a class="link" href="/trips/">Browse all 804 trips ↗</a>'
         + '</div>'
         + '</div>'
