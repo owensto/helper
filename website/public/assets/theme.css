@@ -2514,3 +2514,216 @@ main details > summary { min-height: 44px !important; }
 main dd div > a, main .atlas-swipe-card a, main .atlas-swipe-card button, main .atlas-list a, main .atlas-list button { display: inline-flex; align-items: center; min-height: 44px; }
 body .shop-item a.category-link, body .cw-gear-recs a.category-link { min-height: 44px !important; padding-top: 10px; padding-bottom: 10px; }
 main a[href="/videos/"], main a[href="/trips/"], main a[href="/tools/"] { min-height: 44px; display: inline-flex; align-items: center; }
+
+/* ==========================================================================
+   Pass 4: Quick-Jump strip, gear cards, Shorts companion cards, trip tiles.
+   Presentation only. Tokens come from the :root blocks above.
+   ========================================================================== */
+
+/* ---- Quick-Jump pill strip (species, guides, trips) ---- */
+.cw-jump {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 8px;
+  margin: 16px auto 8px;
+  padding: 4px 0 8px;
+  font-size: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent);
+  mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent);
+}
+.cw-jump::-webkit-scrollbar { display: none; }
+.cw-jump .cw-jump-label {
+  flex: 0 0 auto;
+  margin-right: 4px;
+  font: 600 0.72rem/1 var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--slate);
+}
+nav.cw-jump.cw-jump a {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-pill);
+  background: var(--chart-white);
+  color: var(--navy);
+  font: 600 0.9rem/1 var(--font);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background .16s ease, border-color .16s ease, color .16s ease;
+}
+nav.cw-jump.cw-jump a:hover, nav.cw-jump.cw-jump a:focus-visible {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #FFFEF9;
+}
+nav.cw-jump.cw-jump a:focus-visible { outline: 3px solid var(--kelp); outline-offset: 3px; }
+.field-local-nav.cw-jump { margin: 0 0 20px; }
+@media (min-width: 900px) {
+  .cw-jump { flex-wrap: wrap; overflow: visible; -webkit-mask-image: none; mask-image: none; }
+}
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+:target { scroll-margin-top: 96px; }
+@media print { .cw-jump, .trip-summary { display: none !important; } }
+
+/* ---- Gear recommendation cards ---- */
+main .cw-gear-recs .shop-items { margin-inline: 0; padding-inline: 0; list-style: none; }
+main .cw-gear-recs .shop-item, main .shopping-list .shop-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  margin: 0;
+  padding: 18px 18px 18px 21px;
+  background: var(--chart-white);
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+  box-shadow: none;
+  overflow: hidden;
+}
+main .cw-gear-recs .shop-item::before, main .shopping-list .shop-item::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 4px;
+  background: var(--kelp);
+}
+main .shop-item h3 { margin: 0 0 6px; font-family: var(--display); font-size: 1.12rem; line-height: 1.25; color: var(--navy); }
+main .shop-item p { margin: 0; max-width: var(--measure); font-size: 0.93rem; line-height: 1.5; color: var(--slate); }
+main .shop-item a.category-link {
+  align-self: flex-start;
+  min-height: 44px;
+  padding: 0 20px;
+  border-radius: 8px;
+  background: var(--buoy);
+  border: 1px solid var(--buoy);
+  color: #fff;
+  font: 700 0.9rem/1 var(--font);
+  text-decoration: none;
+}
+main .shop-item a.category-link:hover { background: var(--buoy-hover); border-color: var(--buoy-hover); color: #fff; }
+main .shop-item a.category-link:focus-visible { outline: 3px solid var(--kelp); outline-offset: 3px; }
+main .shopping-list:not(.cw-gear-recs) .shop-items { display: grid; gap: 12px; padding-inline: 0; list-style: none; }
+@media (min-width: 700px) {
+  main .shopping-list:not(.cw-gear-recs) .shop-item { flex-direction: row; align-items: center; justify-content: space-between; }
+  main .shopping-list:not(.cw-gear-recs) .shop-item a.category-link { align-self: center; flex: 0 0 auto; }
+}
+@media (max-width: 600px) {
+  main .cw-gear-recs { padding: 20px 16px; }
+  main .shop-item a.category-link { align-self: stretch; width: 100%; }
+}
+
+/* ---- Sticky-column table polish ---- */
+.field-table-scroll, .guide-table, .gr-table-wrap { box-shadow: var(--shadow-sm); }
+.field-table-scroll th:first-child, .guide-table th:first-child, .gr-table-wrap th:first-child { box-shadow: 1px 0 0 var(--hairline); }
+.field-table-scroll thead th:first-child, .guide-table thead th:first-child, .gr-table-wrap thead th:first-child { background: var(--navy); }
+
+/* ---- Shorts companion cards ---- */
+.short-fact {
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: var(--shadow-sm);
+}
+.short-cover {
+  background: var(--navy);
+  border: 1px solid var(--navy);
+  border-radius: 14px;
+  box-shadow: inset 0 0 0 4px var(--navy);
+}
+.short-cover img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 10px; }
+.short-cover > span {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 14px 0 10px;
+  border-radius: var(--radius-pill);
+  background: var(--kelp);
+  color: #FFFEF9;
+  font: 700 0.78rem/1 var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+.short-cover:hover > span { background: #0B5C56; }
+.short-cover:focus-visible { outline: 3px solid var(--kelp); outline-offset: 3px; }
+.short-text h2 { font-family: var(--display); color: var(--navy); }
+.short-text p, .short-fact .short-note { font-family: var(--font); }
+.short-note { font-size: 0.9rem; color: var(--slate); }
+.short-next { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; }
+@media (max-width: 700px) {
+  .short-cover { width: min(100%, 260px); margin-inline: auto; }
+  .short-next .btn { width: 100%; justify-content: center; }
+}
+.page-short-item { border-radius: 12px; border-color: var(--hairline); background: var(--chart-white); }
+.page-short-item[open] { border-color: var(--navy); }
+.page-short-item summary { font-family: var(--font); color: var(--navy); }
+.page-short-item summary::after { color: var(--kelp); }
+.page-short-body { display: grid; justify-items: center; gap: 10px; }
+.page-short-body iframe {
+  display: block;
+  width: 100%;
+  max-width: 340px !important; /* beats the inline max-width:100% on the embed */
+  height: auto;
+  aspect-ratio: 9 / 16;
+  margin: 12px auto 4px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--navy);
+  box-shadow: 0 0 0 4px var(--navy);
+}
+.page-short-body > p { justify-self: start; }
+.reel-card { padding: 14px 14px 18px; }
+.reel-card video { border-radius: 10px; box-shadow: 0 0 0 4px var(--navy); background: var(--navy); }
+.reel-card h3 { font-family: var(--display); color: var(--navy); }
+.reel-card p { font-family: var(--font); }
+.page-shorts .eyebrow { color: var(--kelp); }
+@media (max-width: 700px) { .page-shorts-grid { grid-template-columns: 1fr; } }
+
+/* ---- Trip summary tiles (water and access readouts) ---- */
+.trip-summary { margin-top: 8px; margin-bottom: 8px; }
+.trip-summary dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0;
+  margin: 0;
+  background: var(--chart-white);
+  border: 1px solid var(--hairline);
+  border-top: 3px solid var(--kelp);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.trip-summary dl > div { padding: 14px 16px; border-right: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); margin: -1px -1px 0 0; }
+.trip-summary dt { margin: 0 0 6px; font: 600 0.7rem/1.2 var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--slate); }
+.trip-summary dd { margin: 0; font: 600 0.95rem/1.35 var(--font-mono); font-variant-numeric: tabular-nums; color: var(--navy); overflow-wrap: anywhere; }
+@media (max-width: 600px) { .trip-summary dl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* ---- Trip chips and filter pills ---- */
+.trip-reading-chips a.trip-chip, .trip-reading-chips span.trip-chip { min-height: 44px; }
+.trip-chip { border-color: var(--line-strong); background: var(--chart-white); color: var(--navy); }
+a.trip-chip:hover { background: var(--navy); border-color: var(--navy); color: #FFFEF9; }
+.trip-reading-chips .wrap { scrollbar-width: none; }
+.guide-landscape { margin: 0; border-bottom: 1px solid var(--hairline); }
+.guide-landscape img { display: block; }
+
+/* ---- Near-me wizard ---- */
+.nm-opt { min-height: 56px; border: 1.5px solid var(--line-strong); border-radius: 12px; background: var(--chart-white); color: var(--navy); }
+.nm-opt:hover { border-color: var(--kelp); background: var(--chart-white); box-shadow: var(--shadow-sm); }
+.nm-opt b { font-family: var(--font); }
+.nm-opt em, .nm-big-meta { font-family: var(--font-mono); font-variant-numeric: tabular-nums; color: var(--kelp); }
+.nm-big, .nm-cta { background: var(--buoy); color: #fff; border-radius: 10px; }
+.nm-big:hover, .nm-cta:hover { background: var(--buoy-hover); color: #fff; }
+.nm-card { border: 1px solid var(--hairline); border-top: 3px solid var(--kelp); border-radius: 12px; background: var(--chart-white); }

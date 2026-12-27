@@ -218,6 +218,43 @@ All Pass-3 rules sit in the last blocks of `theme.css`. They change presentation
 - A one-line footer reminds readers to verify regulations with the agency.
 - "Print table" (`body.cw-print-one`) still prints only the chosen table.
 
+## Pass 4 component patterns (2026-12-27)
+
+All Pass-4 rules sit in the last block of `theme.css`. They change presentation and add in-page links only. Titles, H1s, slugs, canonicals and JSON-LD stay unchanged.
+
+### Quick-Jump strip (`nav.cw-jump`)
+
+- Species: built in `scripts/species_glossary.py` (Where to fish, Local names, Seasons, Rules, Compare). It sits under the field-spec box and photo.
+- Guides and trips: built by `scripts/jump_strip.py`, called from `build.py` after the affiliate step. It links only to ids that exist on the page, in page order: Overview, Waters, Species, Seasons, Steps, Gear, Rules, FAQ. It needs 3 or more targets.
+- The same module adds `id="gear"` to the first `.cw-gear-recs` section so the Gear pill has a target.
+- Look: "Jump to" label in JetBrains Mono, then 44px pills (chart-white, strong hairline, navy text). One row, scrolls on X below 900px with a right fade. Wraps at 900px and above. Hover and focus fill navy.
+- Selector is `nav.cw-jump.cw-jump a` on purpose. It must beat `.field-detail a:not(.btn)`.
+- The strip is not sticky. Trip pages already have a sticky FIELD NOTES bar.
+- Never add a pill for a section the page does not have. Species pages have no gear section, so they have no Gear pill.
+
+### Gear cards (`.shop-item`)
+
+- 12px radius, 4px Kelp left edge, Fraunces name, Slate reason, one Buoy "Check price" button (44px, full width at 390px, left aligned on desktop).
+- Trip shopping lists use a row layout from 700px: name and reason left, button right.
+- Tag `mediaatlas08-20`, `rel="sponsored nofollow noopener noreferrer"` and `data-outbound` stay. No disclosure on these pages.
+
+### Shorts companion cards
+
+- `.short-cover` (hub): navy frame, 9:16 cover, Kelp play badge with a JetBrains Mono duration. Centered at max 260px at 390px.
+- `.page-short-body iframe` (guides and species): navy frame, `aspect-ratio: 9 / 16`, max width 340px. The max-width uses `!important` because the embed has an inline `max-width:100%`.
+- `.reel-card video`: 4px navy ring. Captions use Plus Jakarta Sans. Fraunces for titles.
+- Aspect ratios are fixed in CSS, so the embed causes no layout shift.
+
+### Trip summary tiles (`.trip-summary`)
+
+- Built by `trip_tiles()` in `scripts/jump_strip.py` from the trip record: water, access, method, habitat, target fish count, checked date. A tile shows only when the record holds the value.
+- Look: chart-white `<dl>`, 3px Kelp top rule, small uppercase mono labels, JetBrains Mono tabular values. 2 columns at 390px.
+- Preparation briefs show no target-fish tile, because their species are not verified.
+
+### Near-me wizard
+
+- Options are 56px minimum with a strong hairline and a Kelp hover. The primary button is Buoy. Result cards have a Kelp top rule.
+
 ## Verification checklist (run before each release)
 
 1. `VERCEL_ENV=preview python3 scripts/build_vercel.py`

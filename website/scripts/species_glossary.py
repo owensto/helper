@@ -315,7 +315,7 @@ def install(pages, root, add, trips, data):
         for comparisons in [('alligator-gar', 'longnose-gar', 'spotted-gar', 'shortnose-gar'), ('spotted-bass', 'largemouth-bass', 'smallmouth-bass')]:
             if s['id'] in comparisons:
                 body += '<p class="wrap">Compare fish names and features: ' + ', '.join(link(species_url(sid), sb[sid]['name']) for sid in comparisons if sid != s['id']) + '.</p>'
-        body += '<div class="wrap field-reference field-detail"><article><nav class="field-local-nav" aria-label="Species sections">' + ' · '.join(link('#' + anchor, label) for anchor, label in [('where-to-fish', 'Where to fish'), ('local-names', 'Local names'), ('seasons', 'Seasons'), ('regulations', 'Rules')]) + '</nav>'
+        body += '<div class="wrap field-reference field-detail"><article><nav class="field-local-nav cw-jump" aria-label="Species sections"><span class="cw-jump-label">Jump to</span>' + ''.join(link('#' + anchor, label) for anchor, label in [('where-to-fish', 'Where to fish'), ('local-names', 'Local names'), ('seasons', 'Seasons'), ('regulations', 'Rules'), ('compare-fish', 'Compare')]) + '</nav>'
         if s['id'] in ('northern-pike', 'lake-trout', 'cisco', 'rainbow-trout', 'yellow-perch', 'brook-trout-group'):
             body += '<p>Compare Canadian waters in ' + link('/north-america/canada/manitoba/', 'Manitoba') + ', ' + link('/north-america/canada/saskatchewan/', 'Saskatchewan') + ' and ' + link('/north-america/canada/quebec/', 'Quebec') + ' before you choose your base.</p>'
         body += '<section id="where-to-fish"><h2>Where to fish</h2>'
