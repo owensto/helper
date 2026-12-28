@@ -211,9 +211,13 @@ def install(pages, root, add):
                 'citation': [PA_FLY, TPWD_BOOK, NY_CATSKILLS, FFI_URL, NIST_URL]
             },
             {
-                '@type': 'HowTo',
-                'name': 'How to match a fly rod, line, leader & tippet in 4 steps',
-                'step': [{'@type': 'HowToStep', 'position': i + 1, 'name': t, 'text': d} for i, (t, d) in enumerate(steps)]
+                '@type': 'WebPage',
+                'name': 'Fly line weight & tippet size chart: AFFTA grain guide',
+                'url': 'https://castward.app' + PATH,
+                'speakable': {
+                    '@type': 'SpeakableSpecification',
+                    'cssSelector': ['h1', '.geo-answer-box', '.tide-lead', '.cal-steps', 'details summary'],
+                },
             },
             {
                 '@type': 'FAQPage',

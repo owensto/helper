@@ -180,9 +180,13 @@ def install(pages, root, add):
                 'citation': [WI_URL, SC_URL, TX_URL]
             },
             {
-                '@type': 'HowTo',
-                'name': 'How to measure a fish accurately for catch and release',
-                'step': [{'@type': 'HowToStep', 'position': i + 1, 'name': t, 'text': d} for i, (t, d) in enumerate(steps)]
+                '@type': 'WebPage',
+                'name': 'Fish weight calculator from length and girth',
+                'url': 'https://castward.app' + PATH,
+                'speakable': {
+                    '@type': 'SpeakableSpecification',
+                    'cssSelector': ['h1', '.geo-answer-box', '.tide-lead', '.cal-steps', 'details summary'],
+                },
             },
             {
                 '@type': 'FAQPage',

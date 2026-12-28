@@ -55,7 +55,7 @@ for route, guide in routes.items():
     assert page.h1 == 1 and page.videos == 1, route
     assert page.canonical == 'https://castward.app' + route, route
     eligible = not M[route]['noindex']
-    assert page.meta['robots'] == ('index,follow' if eligible else 'noindex,follow'), route
+    assert page.meta['robots'] == ('index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1' if eligible else 'noindex,follow'), route
     assert page.meta['description'] == guide['description'], route
     assert text(re.search(r'<title>(.*?)</title>', raw).group(1)) == guide['title'] + ' | Castward', route
     assert (page.canonical in sitemap) == eligible, route

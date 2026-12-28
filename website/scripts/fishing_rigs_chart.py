@@ -281,9 +281,13 @@ def install(pages, root, add):
                 'citation': [TPWD_GUIDE_PDF, TPWD_LEARN_URL, NYSDEC_LEARN_URL, MNDNR_LEARN_URL, FWC_TIPS_URL]
             },
             {
-                '@type': 'HowTo',
-                'name': 'How to choose and rig your setup in 4 steps',
-                'step': [{'@type': 'HowToStep', 'position': i + 1, 'name': t, 'text': d} for i, (t, d) in enumerate(steps)]
+                '@type': 'WebPage',
+                'name': 'Fishing rigs chart & selector: 8 essential rig diagrams',
+                'url': 'https://castward.app' + PATH,
+                'speakable': {
+                    '@type': 'SpeakableSpecification',
+                    'cssSelector': ['h1', '.geo-answer-box', '.tide-lead', '.cal-steps', 'details summary'],
+                },
             },
             {
                 '@type': 'FAQPage',

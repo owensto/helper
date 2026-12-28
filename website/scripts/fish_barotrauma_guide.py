@@ -183,9 +183,13 @@ def install(pages, root, add):
                 'citation': [ECFR_SA_URL, ECFR_GULF_URL, FWC_URL, ODFW_PDF_URL, ODFW_RECOMP_URL, ADFG_URL]
             },
             {
-                '@type': 'HowTo',
-                'name': 'How to descend a deepwater fish in 4 steps',
-                'step': [{'@type': 'HowToStep', 'position': i + 1, 'name': t, 'text': d} for i, (t, d) in enumerate(steps)]
+                '@type': 'WebPage',
+                'name': 'Fish barotrauma depth calculator & descending device guide',
+                'url': 'https://castward.app' + PATH,
+                'speakable': {
+                    '@type': 'SpeakableSpecification',
+                    'cssSelector': ['h1', '.geo-answer-box', '.tide-lead', '.cal-steps', 'details summary'],
+                },
             },
             {
                 '@type': 'FAQPage',

@@ -33,9 +33,9 @@ test('Rich guides preserve sources, navigation, images, and structured content t
     assert.ok(s.steps.length>=8&&s.steps.length<=14);
     assert.ok(s.steps.every(step=>step.image?.alt&&step.text));
     assert.equal(new Set(s.steps.map(step=>step.image.name)).size,s.steps.length);
-    const howto=structured.find(schema=>schema['@type']==='HowTo');
-    assert.equal(howto.step.length,s.steps.length);
-    for(const step of howto.step)assert.ok(html.includes('id="'+step.url.split('#')[1]+'"'));
+    const speakablePage=structured.find(schema=>schema['@type']==='WebPage'&&schema.speakable?.['@type']==='SpeakableSpecification');
+    assert.ok(speakablePage,g.slug+' missing SpeakableSpecification WebPage schema');
+    for(let idx=1;idx<=s.steps.length;idx++)assert.ok(html.includes('id="'+s.id+'-'+idx+'"'));
    }
   }
   for(const img of images){

@@ -226,9 +226,13 @@ def install(pages, root, add):
                 'citation': [NIST_URL, NH_URL, ME_URL, VT_URL, NY_URL, NPS_URL, TPWD_URL, NJ_URL]
             },
             {
-                '@type': 'HowTo',
-                'name': 'How to choose and rig fishing sinkers in 4 steps',
-                'step': [{'@type': 'HowToStep', 'position': i + 1, 'name': t, 'text': d} for i, (t, d) in enumerate(steps)]
+                '@type': 'WebPage',
+                'name': 'Fishing sinker weight chart: oz to grams & lead-free laws',
+                'url': 'https://castward.app' + PATH,
+                'speakable': {
+                    '@type': 'SpeakableSpecification',
+                    'cssSelector': ['h1', '.geo-answer-box', '.tide-lead', '.cal-steps', 'details summary'],
+                },
             },
             {
                 '@type': 'FAQPage',

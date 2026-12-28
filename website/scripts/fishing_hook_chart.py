@@ -174,9 +174,13 @@ def install(pages, root, add):
                 'citation': [ASMFC_URL, VMRC_URL, FWC_URL, NOAA_URL, NJ_URL]
             },
             {
-                '@type': 'HowTo',
-                'name': 'Hook anatomy & how to fish a circle hook',
-                'step': [{'@type': 'HowToStep', 'position': i + 1, 'name': t, 'text': d} for i, (t, d) in enumerate(steps)]
+                '@type': 'WebPage',
+                'name': 'Fishing hook size chart: species selector & circle hooks',
+                'url': 'https://castward.app' + PATH,
+                'speakable': {
+                    '@type': 'SpeakableSpecification',
+                    'cssSelector': ['h1', '.geo-answer-box', '.tide-lead', '.cal-steps', 'details summary'],
+                },
             },
             {
                 '@type': 'FAQPage',

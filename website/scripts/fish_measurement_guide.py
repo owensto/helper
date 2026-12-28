@@ -173,9 +173,13 @@ def install(pages, root, add):
                 'citation': [FWC_URL, TPWD_URL, ECFR_URL, NIST_URL]
             },
             {
-                '@type': 'HowTo',
-                'name': 'How to measure a fish accurately in 4 steps',
-                'step': [{'@type': 'HowToStep', 'position': i + 1, 'name': t, 'text': d} for i, (t, d) in enumerate(steps)]
+                '@type': 'WebPage',
+                'name': 'How to measure a fish: total vs fork length & slot check',
+                'url': 'https://castward.app' + PATH,
+                'speakable': {
+                    '@type': 'SpeakableSpecification',
+                    'cssSelector': ['h1', '.geo-answer-box', '.tide-lead', '.cal-steps', 'details summary'],
+                },
             },
             {
                 '@type': 'FAQPage',

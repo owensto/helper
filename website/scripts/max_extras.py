@@ -380,6 +380,7 @@ def dedupe_schema(html):
     def nodes(data):
         return data['@graph'] if isinstance(data, dict) and '@graph' in data else [data]
     articles = [(i, n) for i, data in enumerate(parsed) for n in nodes(data) if isinstance(n, dict) and n.get('@type') == 'Article']
+    webpages = [(i, n) for i, data in enumerate(parsed) for n in nodes(data) if isinstance(n, dict) and n.get('@type') == 'WebPage']
     crumbs = [(i, n) for i, data in enumerate(parsed) for n in nodes(data) if isinstance(n, dict) and n.get('@type') == 'BreadcrumbList']
     faqs = [(i, n) for i, data in enumerate(parsed) for n in nodes(data) if isinstance(n, dict) and n.get('@type') == 'FAQPage']
     drop = []
@@ -391,6 +392,13 @@ def dedupe_schema(html):
                     keep[key] = value
             if n.get('dateModified', '') > keep.get('dateModified', ''):
                 keep['dateModified'] = n['dateModified']
+            drop.append((i, n))
+    if len(webpages) > 1:
+        keep_wp = webpages[0][1]
+        for i, n in webpages[1:]:
+            for key, value in n.items():
+                if key not in keep_wp and key != '@context':
+                    keep_wp[key] = value
             drop.append((i, n))
     if len(crumbs) > 1:
         best = max(crumbs, key=lambda c: len(c[1].get('itemListElement', [])))

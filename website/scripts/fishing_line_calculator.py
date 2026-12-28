@@ -173,9 +173,13 @@ def install(pages, root, add):
                 'citation': [IGFA_URL, MRRP_URL, NJ_URL, UT_URL]
             },
             {
-                '@type': 'HowTo',
-                'name': 'How to spool braided line with monofilament backing',
-                'step': [{'@type': 'HowToStep', 'position': i + 1, 'name': t, 'text': d} for i, (t, d) in enumerate(steps)]
+                '@type': 'WebPage',
+                'name': 'Fishing line spool calculator: braid, mono & backing math',
+                'url': 'https://castward.app' + PATH,
+                'speakable': {
+                    '@type': 'SpeakableSpecification',
+                    'cssSelector': ['h1', '.geo-answer-box', '.tide-lead', '.cal-steps', 'details summary'],
+                },
             },
             {
                 '@type': 'FAQPage',

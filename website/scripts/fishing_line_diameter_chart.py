@@ -219,9 +219,13 @@ def install(pages, root, add):
                 'citation': [IGFA_URL, NIST_URL, MRRP_URL, NY_URL, NJ_URL]
             },
             {
-                '@type': 'HowTo',
-                'name': 'How to match fishing line diameter in 4 steps',
-                'step': [{'@type': 'HowToStep', 'position': i + 1, 'name': t, 'text': d} for i, (t, d) in enumerate(steps)]
+                '@type': 'WebPage',
+                'name': 'Fishing line diameter & braid-to-mono chart',
+                'url': 'https://castward.app' + PATH,
+                'speakable': {
+                    '@type': 'SpeakableSpecification',
+                    'cssSelector': ['h1', '.geo-answer-box', '.tide-lead', '.cal-steps', 'details summary'],
+                },
             },
             {
                 '@type': 'FAQPage',

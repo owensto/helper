@@ -172,9 +172,13 @@ def install(pages, root, add):
                 'citation': [IGFA_URL, NIST_URL, NY_URL, NJ_URL, FWC_URL]
             },
             {
-                '@type': 'HowTo',
-                'name': 'How to set and test reel drag in 4 steps',
-                'step': [{'@type': 'HowToStep', 'position': i + 1, 'name': t, 'text': d} for i, (t, d) in enumerate(steps)]
+                '@type': 'WebPage',
+                'name': 'Fishing reel drag calculator & setting chart',
+                'url': 'https://castward.app' + PATH,
+                'speakable': {
+                    '@type': 'SpeakableSpecification',
+                    'cssSelector': ['h1', '.geo-answer-box', '.tide-lead', '.cal-steps', 'details summary'],
+                },
             },
             {
                 '@type': 'FAQPage',

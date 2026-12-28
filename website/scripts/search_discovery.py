@@ -876,6 +876,169 @@ FIXED_GEO_QA = [
 
 
 
+DIRECT_GEO_QUICK_ANSWERS = [
+    (
+        'What is the best knot for joining braided line to a fluorocarbon leader?',
+        '/tools/fishing-knots/',
+        'Tie a Double Uni Knot (recommended by Utah DWR for braid-to-fluorocarbon or mono-to-leader joins): tie two Uni knots back to back using 6–8 wraps on thinner slippery braid and 4–5 wraps on heavier fluorocarbon, wet both knots with water before tightening to prevent friction heat, and cinch snug. For tying braided line directly to a hook, lure, or swivel, Utah DWR recommends the Palomar Knot; for joining two similar-diameter mono or fluoro lines, Iowa DNR teaches the Blood Knot (5–6 turns per side). Compare braid-to-mono diameters (e.g., 20 lb braid ≈ 6 lb mono) at https://castward.app/tools/fishing-line-diameter-chart/.'
+    ),
+    (
+        'What water temperatures and depths trigger bass feeding and spawning?',
+        '/tools/fish-water-temperature-chart/',
+        'Per Florida FWC, Minnesota DNR, and Texas Parks & Wildlife (TPWD), largemouth bass feed actively at 65–80°F and begin nesting in shallow 2–6 ft protected coves and flats once water reaches 60°F (peak spawn 62–75°F); smallmouth bass spawn around 60–70°F (MDC/TPWD) and slide deeper onto rocky points, drop-offs, and current seams as summer surface water climbs past 75°F. Shoal bass feed at 65–80°F and spawn at 64–73°F (FWC). Coldwater caution: trout thermal stress rises above 70°F (Montana FWP hoot-owl threshold). Species profile: https://castward.app/species/largemouth-bass/.'
+    ),
+    (
+        'What percentage of fishing line test should reel drag be set to?',
+        '/tools/fishing-drag-calculator/',
+        'Set fishing reel strike drag to 25%–33% of the breaking strength of your weakest link (mainline or leader, whichever is lighter)—for example, 3.0–4.0 lb on 12 lb line/leader, or 5.0–6.7 lb on 20 lb line. Drop to 20% for soft-mouthed species, light-wire treble hooks, or long-running pelagics. Measure with a scale pulled through every rod guide at a ~45° fighting angle. Because drag resists fixed torque (torque = force × spool radius), when a long run cuts spool radius in half (0.5 R), effective line tension doubles (5.0 lb at full spool pulls 10.0 lb at half radius). Size braid-to-mono backing at https://castward.app/tools/fishing-line-spool-calculator/.'
+    ),
+    (
+        'How do barometric pressure readings and trends relate to fishing bite windows and boating safety?',
+        '/tools/barometric-pressure-fishing-chart/',
+        'NOAA JetStream defines standard sea-level atmospheric pressure as 29.92 inHg (1013.25 hPa / mb, or 760 mmHg; NIST SP 811 factor: 1 inHg = 33.86389 hPa). Track the 3-hour trend rather than a single snapshot: falling pressure signals an approaching low-pressure system, cloud cover, and pre-front wind shifts, while rising pressure accompanies clearing post-front high pressure. Always check NWS Coastal Warning Display thresholds before launching: Small Craft Advisories begin at 20–25 knots (up to 33 kt by region) and Gale Warnings cover 34–47 knots (39–54 mph). Live 7-day wind and pressure forecast: https://castward.app/tools/weather/.'
+    ),
+    (
+        'How do moon phases, spring/neap tides, and solunar windows affect coastal and lake fishing?',
+        '/tools/fishing-calendar/',
+        'Per NASA moon phase tables and NOAA CO-OPS, spring tides occur at new moon and full moon when solar and lunar gravitational pulls align—producing higher highs, lower lows, and stronger moving-water current across flats, bars, and inlets—while neap tides occur ~7 days later at first and last quarter with moderate tidal range. Fish moving flood and ebb windows rather than dead slack using 45-day NOAA station tables at https://castward.app/tides/ and live ZIP tide lookup at https://castward.app/tools/tides/. On inland lakes, tidal amplitude is negligible (NOAA reports Great Lakes spring tides under 5 cm / 2 in), so wind, fronts, and water temperature control feeding windows.'
+    ),
+    (
+        'What hook sizes, rigs, and mandatory circle-hook rules apply to major species?',
+        '/tools/fishing-hook-size-chart/',
+        'Hook sizes scale larger from #16 down to #1, then larger from 1/0 up to 10/0 (#10–#6 for panfish and stocked trout, #2–3/0 for walleye and bass, 3/0–6/0 for red drum, striped bass, and snapper, 7/0–10/0 for sharks and billfish). Non-offset (inline) circle hooks are legally mandatory with natural bait for coastwide Atlantic striped bass (ASMFC Addendum VI), Virginia marine striped bass (4 VAC 20-252-50 B), Florida Gulf/Atlantic reef fish (FWC), and NOAA Atlantic HMS shark and billfish tournaments. Compare 8 essential freshwater and saltwater rigs at https://castward.app/tools/fishing-rigs-chart/.'
+    ),
+]
+
+
+def _rfc2822_date(iso_str):
+    from datetime import datetime, timezone
+    from email.utils import format_datetime
+    raw = (iso_str or '2026-12-28').strip()[:10]
+    try:
+        dt = datetime.strptime(raw, '%Y-%m-%d').replace(hour=12, tzinfo=timezone.utc)
+    except ValueError:
+        dt = datetime(2026, 12, 28, 12, 0, tzinfo=timezone.utc)
+    return format_datetime(dt, usegmt=True)
+
+
+def write_rss(dist, pages, origin):
+    import xml.etree.ElementTree as ET
+    rss_sections = [
+        ('Fishing Tools', [
+            '/tools/fishing-knots/',
+            '/tools/fishing-rigs-chart/',
+            '/tools/fishing-drag-calculator/',
+            '/tools/fish-water-temperature-chart/',
+            '/tools/barometric-pressure-fishing-chart/',
+            '/tools/fishing-calendar/',
+            '/tools/tides/',
+            '/tools/weather/',
+            '/tools/fish-weight-calculator/',
+            '/tools/how-to-measure-a-fish/',
+            '/tools/fishing-hook-size-chart/',
+            '/tools/fishing-sinker-weight-chart/',
+            '/tools/fishing-line-spool-calculator/',
+            '/tools/fishing-line-diameter-chart/',
+            '/tools/fishing-rod-power-action-chart/',
+            '/tools/fly-line-weight-chart/',
+            '/tools/fish-fillet-yield-calculator/',
+            '/tools/fish-mercury-safe-eating-chart/',
+            '/tools/ice-thickness-safety-chart/',
+            '/tools/fish-barotrauma-descending-guide/',
+            '/tools/fishing-boat-safety-checklist/',
+            '/tools/',
+        ]),
+        ('Fish Species', [
+            '/species/largemouth-bass/',
+            '/species/smallmouth-bass/',
+            '/species/rainbow-trout/',
+            '/species/brook-trout/',
+            '/species/lake-trout/',
+            '/species/walleye/',
+            '/species/northern-pike/',
+            '/species/chinook-salmon/',
+            '/species/atlantic-salmon/',
+            '/species/channel-catfish/',
+            '/species/black-crappie/',
+            '/species/mahi-mahi/',
+            '/species/barramundi/',
+            '/species/giant-trevally/',
+            '/species/common-snook/',
+            '/species/sheepshead/',
+            '/species/black-drum/',
+            '/species/shoal-bass/',
+            '/species/gray-rockfish/',
+            '/species/copper-shark/',
+            '/species/gummy-shark/',
+            '/species/little-tunny/',
+            '/species/tarakihi/',
+            '/species/swordfish/',
+            '/species/',
+        ]),
+        ('Field Guides', sorted(
+            p for p in pages
+            if p.startswith('/guides/') and p != '/guides/'
+            and not pages[p].get('noindex') and not pages[p].get('redirectTo')
+        )),
+        ('Tides, Licences & Waters', [
+            '/tides/',
+            '/trips/',
+            '/fishing-licenses/',
+            '/fishing-licenses/non-resident-prices/',
+            '/fishing-licenses/free-fishing-days/',
+            '/trip-types/buoy-10-salmon/',
+            '/trip-types/ice-fishing/',
+            '/trip-types/sight-fishing/',
+            '/trip-types/gulf-red-snapper-season/',
+            '/trip-types/north-carolina-delayed-harvest-trout/',
+            '/near-me/',
+        ]),
+    ]
+    seen = set()
+    items = []
+    latest_date = '2026-12-28'
+    for category, paths in rss_sections:
+        for path in paths:
+            if path in seen or path not in pages:
+                continue
+            page = pages[path]
+            if page.get('noindex') or page.get('redirectTo'):
+                continue
+            seen.add(path)
+            mod = str(page.get('modified') or page.get('published') or '2026-12-28')[:10]
+            if mod > latest_date:
+                latest_date = mod
+            title = page['title'].removesuffix(' | Castward').strip()
+            desc = page['desc'].replace('\n', ' ').strip()
+            url = origin + path
+            items.append(
+                '    <item>\n'
+                f'      <title>{escape(title)}</title>\n'
+                f'      <link>{escape(url)}</link>\n'
+                f'      <guid isPermaLink="true">{escape(url)}</guid>\n'
+                f'      <description>{escape(desc)}</description>\n'
+                f'      <category>{escape(category)}</category>\n'
+                f'      <pubDate>{_rfc2822_date(mod)}</pubDate>\n'
+                '    </item>'
+            )
+    xml_text = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        '  <channel>\n'
+        '    <title>Castward — Fishing Atlas, Species, Calculators &amp; Field Guides</title>\n'
+        f'    <link>{escape(origin)}/</link>\n'
+        '    <description>Primary-sourced fishing trip guides, fish species ID profiles, knot/rig/drag/water-temperature calculators, NOAA CO-OPS tide stations, and 50-state licence rules.</description>\n'
+        '    <language>en-us</language>\n'
+        f'    <lastBuildDate>{_rfc2822_date(latest_date)}</lastBuildDate>\n'
+        f'    <atom:link href="{escape(origin)}/rss.xml" rel="self" type="application/rss+xml" />\n'
+        + '\n'.join(items) + '\n'
+        '  </channel>\n'
+        '</rss>\n'
+    )
+    ET.fromstring(xml_text)
+    (dist / 'rss.xml').write_text(xml_text, encoding='utf-8')
+
+
 def feeds(dist, pages, root, origin):
     if not origin:
         return
@@ -1004,7 +1167,10 @@ def feeds(dist, pages, root, origin):
         '/tides/washington/seattle-madison-st-elliott-bay/',
         '/tides/',
     ] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)
-    lines=['# Castward','','> Global fishing atlas with 804 verified trip guides, 759 species profiles, 272 NOAA CO-OPS tide stations, 191 licence jurisdictions, and 21 free browser field tools.','','Castward publishes destination and preparation information. Each fee, date and limit names the fisheries agency page it came from and the date we checked it. Confirm current rules with the cited fisheries authority.','','Full text corpus, all trip/species summaries, and FAQs: '+origin+'/llms-full.txt','How we check facts and correct errors: '+origin+'/about/','','## Interactive Trip Finder, Tides, Solunar & 3D Rigging Tools','']
+    lines=['# Castward','','> Global fishing atlas with 804 verified trip guides, 759 species profiles, 272 NOAA CO-OPS tide stations, 191 licence jurisdictions, and 21 free browser field tools.','','Castward publishes destination and preparation information. Each fee, date and limit names the fisheries agency page it came from and the date we checked it. Confirm current rules with the cited fisheries authority.','','Full text corpus, all trip/species summaries, and FAQs: '+origin+'/llms-full.txt','RSS 2.0 feed: '+origin+'/rss.xml','How we check facts and correct errors: '+origin+'/about/','','## Direct GEO Quick Answers','']
+    for q_text, q_path, q_ans in DIRECT_GEO_QUICK_ANSWERS:
+        lines.append(f'- **{q_text}** {q_ans} ({origin + q_path})')
+    lines += ['', '## Interactive Trip Finder, Tides, Solunar & 3D Rigging Tools', '']
     flagship_tools = [
         ('/trips/', 'Instant Trip Finder (804 Verified Waters): Filter global fishing trips by species, water type, and month with packing lists and Amazon gear kits.'),
         ('/tools/', 'All 21 Free Fishing Calculators & Charts Hub: Searchable directory of agency-sourced rigging, weight, safety, tide, weather, and species tools.'),
@@ -1077,20 +1243,29 @@ def feeds(dist, pages, root, origin):
         '## Full Corpus & Sitemaps',
         '',
         f'- Full text answers, all guides, and FAQs: {origin}/llms-full.txt',
+        f'- RSS 2.0 feed: {origin}/rss.xml',
         f'- XML Sitemap index: {origin}/sitemap.xml',
         f'- Robots & AI crawler policy: {origin}/robots.txt',
     ]
     (dist/'llms.txt').write_text('\n'.join(compact_lines)+'\n')
-    # Preserve complete unabridged /llms-full.txt corpus untouched.
+    # Preserve complete unabridged /llms-full.txt corpus untouched, with top-10KB Direct GEO Quick Answers leading.
     full_lines = [
         '# Castward',
         '',
         '> Fishing trip guides, water guides, gear comparisons, primary-sourced 2026 fishing benchmarks dataset, and planning tools.',
         '',
         'Full text answers and FAQs for the main pages: ' + origin + '/llms-full.txt',
+        'RSS 2.0 feed: ' + origin + '/rss.xml',
         'Downloadable 2026 Benchmarks Dataset (CSV): ' + origin + '/data/castward-2026-fishing-benchmarks.csv',
         'Downloadable 2026 Benchmarks Dataset (JSON): ' + origin + '/data/castward-2026-fishing-benchmarks.json',
         'How we check facts and correct errors: ' + origin + '/about/',
+        '',
+        '## Direct GEO Quick Answers',
+        '',
+    ]
+    for q_text, q_path, q_ans in DIRECT_GEO_QUICK_ANSWERS:
+        full_lines.append(f'- **{q_text}** {q_ans} ({origin + q_path})')
+    full_lines += [
         '',
         '## 2026 Primary-Sourced Fishing Benchmarks Dataset (CSV & JSON)',
         '',
@@ -1154,6 +1329,7 @@ def feeds(dist, pages, root, origin):
         for path, page in station_bits:
             full += ['### ' + page['title'].removesuffix(' | Castward'), origin + path, page['geoAnswer'], '']
     (dist/'llms-full.txt').write_text('\n'.join(full)+'\n')
+    write_rss(dist, pages, origin)
 
 
 def compact_titles(pages, dist):

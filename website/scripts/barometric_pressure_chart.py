@@ -183,9 +183,13 @@ def install(pages, root, add):
                 'citation': [NOAA_PRESSURE_URL, NOAA_AIRMASS_URL, NWS_CWD_URL, NIST_URL]
             },
             {
-                '@type': 'HowTo',
-                'name': 'How to use barometric pressure and NWS forecasts in 4 steps',
-                'step': [{'@type': 'HowToStep', 'position': i + 1, 'name': t, 'text': d} for i, (t, d) in enumerate(steps)]
+                '@type': 'WebPage',
+                'name': 'Barometric pressure fishing chart & inHg / hPa converter',
+                'url': 'https://castward.app' + PATH,
+                'speakable': {
+                    '@type': 'SpeakableSpecification',
+                    'cssSelector': ['h1', '.geo-answer-box', '.tide-lead', '.cal-steps', 'details summary'],
+                },
             },
             {
                 '@type': 'FAQPage',

@@ -76,7 +76,7 @@ class PolicyTests(unittest.TestCase):
             self.assertEqual(origin+path in urls,t['indexEligible'],t['id'])
             raw=(ROOT/'dist'/path.strip('/')/'index.html').read_text();meta=Meta(raw)
             self.assertEqual(meta.canonical,[origin+path],t['id'])
-            self.assertEqual(meta.robots,['noindex,follow' if m['noindex'] else 'index,follow'],t['id'])
+            self.assertEqual(meta.robots,['noindex,follow' if m['noindex'] else 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1'],t['id'])
             if t.get('localDescription'):
                 self.assertIn('id="local-water-description"',raw)
                 self.assertTrue(set(t['localDescription']['sourceUrls']) <= set(meta.links))

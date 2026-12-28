@@ -248,7 +248,6 @@ def render_rich(guide, content, root, origin, path):
         if section.get('steps'):
             illustrated = all(s.get('image') for s in section['steps'])
             body += '<ol class="gr-steps' + (' gr-illustrated' if illustrated else ' gr-short-steps') + '">'
-            schema_steps = []
             for i, step in enumerate(section['steps'], 1):
                 step_id = section['id'] + '-' + str(i)
                 body += '<li id="' + E(step_id) + '">'
@@ -259,15 +258,19 @@ def render_rich(guide, content, root, origin, path):
                     if step.get(key):
                         body += '<p class="gr-step-tip"><b>' + label + '</b> ' + E(step[key]) + '</p>'
                 body += '</div></li>'
-                item = {'@type': 'HowToStep', 'position': i, 'name': step['title'], 'text': step['text'], 'url': origin + path + '#' + step_id}
-                if step.get('image'):
-                    item['image'] = origin + '/media/guides/' + step['image']['name'] + '-1200.webp'
-                schema_steps.append(item)
             body += '</ol>'
             if section.get('howTo'):
-                howto.append({'@context': 'https://schema.org', '@type': 'HowTo', 'name': guide['title'], 'description': guide['description'], 'image': origin + '/media/guides/' + guide['hero']['name'] + '-1200.webp', 'step': schema_steps,
-                              'supply': [{'@type': 'HowToSupply', 'name': s} for s in guide.get('supplies', [])],
-                              'tool': [{'@type': 'HowToTool', 'name': s} for s in guide.get('tools', [])]})
+                howto.append({
+                    '@context': 'https://schema.org',
+                    '@type': 'WebPage',
+                    'name': guide['title'],
+                    'description': guide['description'],
+                    'url': origin + path,
+                    'speakable': {
+                        '@type': 'SpeakableSpecification',
+                        'cssSelector': ['h1', '.gr-answer', '.gr-steps', '.guide-faq summary'],
+                    },
+                })
         if section.get('tickChecklist'):
             body += '<div class="trip-tick-list"><fieldset><legend>Pack or confirm each item</legend>'
             for item in section['tickChecklist']:

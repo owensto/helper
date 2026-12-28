@@ -198,9 +198,13 @@ def install(pages, root, add):
                 'citation': [FAO_MAIN_URL, FAO_P3_URL, FAO_P4_URL, FAO_P5_URL, FDA_SEAFOOD_URL, NIST_URL]
             },
             {
-                '@type': 'HowTo',
-                'name': 'How to estimate yield and keep fish fresh in 4 steps',
-                'step': [{'@type': 'HowToStep', 'position': i + 1, 'name': t, 'text': d} for i, (t, d) in enumerate(steps)]
+                '@type': 'WebPage',
+                'name': 'Fish fillet yield calculator & cooler care guide',
+                'url': 'https://castward.app' + PATH,
+                'speakable': {
+                    '@type': 'SpeakableSpecification',
+                    'cssSelector': ['h1', '.geo-answer-box', '.tide-lead', '.cal-steps', 'details summary'],
+                },
             },
             {
                 '@type': 'FAQPage',

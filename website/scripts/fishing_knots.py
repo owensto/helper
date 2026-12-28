@@ -277,9 +277,13 @@ def install(pages, root, add):
                 'citation': [UT_URL, NJ_URL, IA_URL, FWS_URL, NY_URL]
             },
             {
-                '@type': 'HowTo',
-                'name': 'Step-by-step tying instructions',
-                'step': [{'@type': 'HowToStep', 'position': i + 1, 'name': t, 'text': d} for i, (t, d) in enumerate(howto_steps)]
+                '@type': 'WebPage',
+                'name': 'Fishing knots guide: Palomar, Improved Clinch, Uni & Double Uni',
+                'url': 'https://castward.app' + PATH,
+                'speakable': {
+                    '@type': 'SpeakableSpecification',
+                    'cssSelector': ['h1', '.geo-answer-box', '.tide-lead', '.cal-steps', 'details summary'],
+                },
             },
             {
                 '@type': 'FAQPage',

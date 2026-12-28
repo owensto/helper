@@ -324,9 +324,13 @@ def install(pages, root, add):
                 'citation': [FWC_TEMP, MT_HOOT, MN_PIKE, MN_LMB, MN_PERCH, MN_CAT, MDC_WALLEYE, MDC_RBT, TPWD_WALLEYE]
             },
             {
-                '@type': 'HowTo',
-                'name': 'How to use water temperature on your next fishing trip',
-                'step': [{'@type': 'HowToStep', 'position': i + 1, 'name': t, 'text': d} for i, (t, d) in enumerate(steps)]
+                '@type': 'WebPage',
+                'name': 'Fish water temperature chart: spawning & active temps',
+                'url': 'https://castward.app' + PATH,
+                'speakable': {
+                    '@type': 'SpeakableSpecification',
+                    'cssSelector': ['h1', '.geo-answer-box', '.tide-lead', '.cal-steps', 'details summary'],
+                },
             },
             {
                 '@type': 'FAQPage',

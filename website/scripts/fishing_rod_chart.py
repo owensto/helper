@@ -203,9 +203,13 @@ def install(pages, root, add):
                 'citation': [MN_TROUT, MN_WALLEYE, MN_PIKE, NY_BASICS, VA_REGS, NJ_BOOK]
             },
             {
-                '@type': 'HowTo',
-                'name': 'How to pick the right fishing rod in 4 steps',
-                'step': [{'@type': 'HowToStep', 'position': i + 1, 'name': t, 'text': d} for i, (t, d) in enumerate(steps)]
+                '@type': 'WebPage',
+                'name': 'Fishing rod power & action chart: rod & line matcher',
+                'url': 'https://castward.app' + PATH,
+                'speakable': {
+                    '@type': 'SpeakableSpecification',
+                    'cssSelector': ['h1', '.geo-answer-box', '.tide-lead', '.cal-steps', 'details summary'],
+                },
             },
             {
                 '@type': 'FAQPage',

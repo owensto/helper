@@ -175,9 +175,13 @@ def install(pages, root, add):
         },
         {
             '@context': 'https://schema.org',
-            '@type': 'HowTo',
-            'name': 'How to verify U.S. Coast Guard safety equipment before launching a fishing boat',
-            'step': [{'@type': 'HowToStep', 'position': i, 'name': t, 'text': b} for i, (t, b) in enumerate(HOWTO_STEPS, 1)],
+            '@type': 'WebPage',
+            'name': title,
+            'url': origin + PATH,
+            'speakable': {
+                '@type': 'SpeakableSpecification',
+                'cssSelector': ['h1', '.lede', 'ol', 'details summary'],
+            },
         },
         {
             '@context': 'https://schema.org',
