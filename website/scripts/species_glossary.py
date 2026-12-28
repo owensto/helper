@@ -104,7 +104,7 @@ def field_spec_box(s, linked, reviewed):
         full = first['region'] + ': ' + sentence
         season = E(full if len(full) <= 64 else first['region'])
     else:
-        season = 'Not verified. Ask the local agency.'
+        season = ''
     rows = [
         ('Water', ' · '.join(s.get('waterTypes') or []) or 'Not recorded'),
         ('Prime season', season),
@@ -112,6 +112,7 @@ def field_spec_box(s, linked, reviewed):
         ('Linked waters', str(linked)),
         ('Checked', s.get('updated') or reviewed),
     ]
+    rows = [(k, v) for k, v in rows if v]
     cells = ''.join('<div><dt>' + k + '</dt><dd' + (' class="spec-val"' if k in ('Country records', 'Linked waters', 'Checked') else '') + '>' + (v if k == 'Prime season' else E(v)) + '</dd></div>' for k, v in rows)
     return '<section class="wrap field-spec" aria-label="Field spec summary"><dl>' + cells + '</dl></section>'
 
