@@ -324,6 +324,7 @@ for path, p in pages.items():
     for old, new in _merged.items(): p['body'] = p['body'].replace('href="'+old+'"', 'href="'+new+'"')
 _rules = dict(line.split()[:2] for line in (DIST/'_redirects').read_text().splitlines() if line.strip())
 _rules.update(_merged)
+_rules['/methodology/'] = '/about/#how-we-check'  # alias only: the method is a section of About, not a new page
 (DIST/'_redirects').write_text(''.join(f'{old} {new} 301\n' for old, new in sorted(_rules.items())))
 
 # Search holds (scripts/search_holds.json): thin pages with no Google impressions stay live but leave the index and sitemaps.

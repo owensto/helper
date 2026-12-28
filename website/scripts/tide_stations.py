@@ -327,7 +327,7 @@ def install(pages, root, add, trips):
                     seen.add(tr['id'])
                     trips_near.append(tr)
         many = 'station' if len(group) == 1 else 'stations'
-        faq = [('How many tide charts does Castward have for ' + g + '?', 'Castward has a 45-day tide chart for ' + str(len(group)) + ' NOAA tide ' + many + ' in ' + g + ': ' + '; '.join(s['name'] for s in group) + '.')]
+        faq = [('How many tide charts does Castward have for ' + g + '?', 'Castward has a 45-day tide chart for ' + str(len(group)) + ' NOAA tide ' + many + ' in ' + g + ': ' + '; '.join(s['name'] for s in group).rstrip('.') + '.')]
         if len(ranged) > 1:
             big, small = max(ranged, key=lambda s: s['datums']['MN']), min(ranged, key=lambda s: s['datums']['MN'])
             faq.append(('Where is the tide range largest in ' + g + '?', 'Among these stations, NOAA gives the largest mean range of tide at ' + big['name'] + ' (%.2f feet)' % big['datums']['MN'] + ' and the smallest at ' + small['name'] + ' (%.2f feet).' % small['datums']['MN']))
