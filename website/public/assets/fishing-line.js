@@ -68,8 +68,8 @@
       '<span>Keep steady tension while winding braid mainline and monofilament backing onto your reel arbor.</span>' +
       '</div>' +
       '<div class="cw-calc-cta-actions">' +
-      '<a class="cw-calc-cta-btn" href="https://www.amazon.com/s?k=portable+fishing+line+spooler+winder+tension&tag=mediaatlas08-20&ascsubtag=castward_spool_winder" target="_blank" rel="sponsored nofollow noopener" data-outbound="shopping">Shop Line Spooler ↗</a>' +
-      '<a class="cw-calc-cta-btn secondary" href="https://www.amazon.com/s?k=braided+fishing+line+300+yard+spool&tag=mediaatlas08-20&ascsubtag=castward_spool_braid" target="_blank" rel="sponsored nofollow noopener" data-outbound="shopping">Shop 300 yd Braid ↗</a>' +
+      '<a class="cw-calc-cta-btn" href="https://www.amazon.com/s?k=portable+fishing+line+spooler+winder+tension&tag=mediaatlas08-20&ascsubtag=castward_spool_winder" target="_blank" rel="sponsored nofollow noopener noreferrer" data-outbound="shopping">Shop Line Spooler ↗</a>' +
+      '<a class="cw-calc-cta-btn secondary" href="https://www.amazon.com/s?k=braided+fishing+line+300+yard+spool&tag=mediaatlas08-20&ascsubtag=castward_spool_braid" target="_blank" rel="sponsored nofollow noopener noreferrer" data-outbound="shopping">Shop 300 yd Braid ↗</a>' +
       '</div></div>';
     outEl.innerHTML = html;
   }

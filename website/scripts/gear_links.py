@@ -17,7 +17,7 @@ def _buy(item, cls='btn', label='Shop on Amazon ↗', page_slug='gear'):
     ascsubtag = f'castward_{_slug(page_slug, 28)}_{prod_slug}'[:96]
     href = 'https://www.amazon.com/s?' + urlencode({'k': item['search_query'], 'tag': TAG, 'ascsubtag': ascsubtag})
     return ('<a class="' + cls + '" href="' + E(href, quote=True) + '" target="_blank" '
-            'rel="sponsored nofollow noopener" data-outbound="shopping" '
+            'rel="sponsored nofollow noopener noreferrer" data-outbound="shopping" '
             'data-amz-product="' + E(prod_slug, quote=True) + '" '
             'data-track-src="amz:' + E(prod_slug, quote=True) + '" '
             'aria-label="Shop on Amazon: ' + E(item['name'], quote=True) + '">' + label + '</a>')

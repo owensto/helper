@@ -91,11 +91,11 @@ def _harden_anchor(match, tag):
     before, url, after = match.group(1), match.group(2), match.group(3)
     combined = before + after
     if re.search(r'\brel="[^"]*"', before, re.I):
-        before = re.sub(r'\brel="[^"]*"', 'rel="sponsored nofollow noopener"', before, flags=re.I)
+        before = re.sub(r'\brel="[^"]*"', 'rel="sponsored nofollow noopener noreferrer"', before, flags=re.I)
     elif re.search(r'\brel="[^"]*"', after, re.I):
-        after = re.sub(r'\brel="[^"]*"', 'rel="sponsored nofollow noopener"', after, flags=re.I)
+        after = re.sub(r'\brel="[^"]*"', 'rel="sponsored nofollow noopener noreferrer"', after, flags=re.I)
     else:
-        after += ' rel="sponsored nofollow noopener"'
+        after += ' rel="sponsored nofollow noopener noreferrer"'
     if not re.search(r'\btarget="[^"]*"', combined, re.I):
         after += ' target="_blank"'
     tagged = tag_url(url, tag) if tag else url.replace('&amp;', '&')
@@ -137,7 +137,7 @@ def shopping_list(entry, tag, numbers=None):
             citation = citations(item.get('sources', []), numbers or {})
             specs = '<ul>' + ''.join('<li>' + E(s) + (citation if i == len(item['specs']) - 1 else '') + '</li>' for i, s in enumerate(item['specs'])) + '</ul>'
             pick = '<span class="gr-pick">My pick</span>' if item.get('pick') else ''
-            cards.append('<article class="gr-product' + (' gr-product-pick' if item.get('pick') else '') + '"><div class="gr-badges">' + pick + '<span class="gr-tier">' + E(item['tier']) + '</span></div><h3>' + E(item['name']) + '</h3><p class="gr-best"><b>Best for</b> ' + E(item['bestFor']) + '</p>' + specs + '<p class="gr-product-note">' + E(item.get('note', '')) + '</p><a class="gr-buy" href="' + E(tag_url(url, tag), quote=True) + '" target="_blank" rel="sponsored nofollow noopener" data-outbound="shopping" aria-label="Check price on Amazon: ' + E(item['name'], quote=True) + '">Check price <span aria-hidden="true">↗</span></a></article>')
+            cards.append('<article class="gr-product' + (' gr-product-pick' if item.get('pick') else '') + '"><div class="gr-badges">' + pick + '<span class="gr-tier">' + E(item['tier']) + '</span></div><h3>' + E(item['name']) + '</h3><p class="gr-best"><b>Best for</b> ' + E(item['bestFor']) + '</p>' + specs + '<p class="gr-product-note">' + E(item.get('note', '')) + '</p><a class="gr-buy" href="' + E(tag_url(url, tag), quote=True) + '" target="_blank" rel="sponsored nofollow noopener noreferrer" data-outbound="shopping" aria-label="Check price on Amazon: ' + E(item['name'], quote=True) + '">Check price <span aria-hidden="true">↗</span></a></article>')
         return '<section class="gr-section" id="shopping-list"><span class="eyebrow">Buy with a purpose</span><h2>' + E(entry['title']) + '</h2><p class="gr-lede">' + E(entry.get('intro', 'Choose the fit and features you need. These links open brand and product searches; check the model, seller, size, and current price.')) + '</p><div class="gr-products gr-products-' + str(len(cards)) + '">' + ''.join(cards) + '</div></section>'
     rows = []
     for item in entry['items']:
@@ -145,7 +145,7 @@ def shopping_list(entry, tag, numbers=None):
         note = f'<p>{E(item["note"])}</p>' if item.get('note') else ''
         tier = f'<span class="shop-tier shop-tier-{E(item["tier"].split("-")[0].lower())}">{E(item["tier"])}</span>' if item.get('tier') else ''
         rows.append(f'<li class="shop-item"><div>{tier}<h3>{E(item["name"])}</h3>{note}</div>'
-                    f'<a class="category-link" href="{E(tag_url(url, tag), quote=True)}" target="_blank" rel="sponsored nofollow noopener" data-outbound="shopping">Check price ↗</a></li>')
+                    f'<a class="category-link" href="{E(tag_url(url, tag), quote=True)}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-outbound="shopping">Check price ↗</a></li>')
     title = E(entry.get('title', 'Shopping list'))
     return (f'<section class="prose-block shopping-list" id="shopping-list"><span class="eyebrow">SHOPPING LIST</span><h2>{title}</h2>'
             f'<ul class="shop-items">{"".join(rows)}</ul></section>')

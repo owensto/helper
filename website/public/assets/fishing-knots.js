@@ -112,8 +112,8 @@
       '<span>Pair clean wraps with fresh line and sharp flush cutters so tag ends seat cleanly without fraying.</span>' +
       '</div>' +
       '<div class="cw-calc-cta-actions">' +
-      '<a class="cw-calc-cta-btn" href="https://www.amazon.com/s?k=' + encodeURIComponent(g.q1) + '&tag=mediaatlas08-20&ascsubtag=castward_knots_' + lineSel.value + '" target="_blank" rel="sponsored nofollow noopener" data-outbound="shopping">' + g.b1 + '</a>' +
-      '<a class="cw-calc-cta-btn secondary" href="https://www.amazon.com/s?k=' + encodeURIComponent(g.q2) + '&tag=mediaatlas08-20&ascsubtag=castward_knots_tool" target="_blank" rel="sponsored nofollow noopener" data-outbound="shopping">' + g.b2 + '</a>' +
+      '<a class="cw-calc-cta-btn" href="https://www.amazon.com/s?k=' + encodeURIComponent(g.q1) + '&tag=mediaatlas08-20&ascsubtag=castward_knots_' + lineSel.value + '" target="_blank" rel="sponsored nofollow noopener noreferrer" data-outbound="shopping">' + g.b1 + '</a>' +
+      '<a class="cw-calc-cta-btn secondary" href="https://www.amazon.com/s?k=' + encodeURIComponent(g.q2) + '&tag=mediaatlas08-20&ascsubtag=castward_knots_tool" target="_blank" rel="sponsored nofollow noopener noreferrer" data-outbound="shopping">' + g.b2 + '</a>' +
       '</div></div>';
     outBox.innerHTML =
       '<div class="fk-res-main"><strong>Recommended knot: ' + p.primary + '</strong> · <a href="' + p.anchor + '">Jump to steps ↓</a></div>' +

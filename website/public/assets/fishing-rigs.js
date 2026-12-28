@@ -53,7 +53,7 @@
       '<span>Build this exact ' + esc(r.name) + ' setup with matched hooks, sinkers, and swivels.</span>' +
       '</div>' +
       '<div class="cw-calc-cta-actions">' +
-      '<a class="cw-calc-cta-btn" href="https://www.amazon.com/s?k=' + encodeURIComponent(g.q) + '&tag=mediaatlas08-20&ascsubtag=castward_rigs_' + encodeURIComponent(r.id) + '" target="_blank" rel="sponsored nofollow noopener" data-outbound="shopping">Check Kit on Amazon ↗</a>' +
+      '<a class="cw-calc-cta-btn" href="https://www.amazon.com/s?k=' + encodeURIComponent(g.q) + '&tag=mediaatlas08-20&ascsubtag=castward_rigs_' + encodeURIComponent(r.id) + '" target="_blank" rel="sponsored nofollow noopener noreferrer" data-outbound="shopping">Check Kit on Amazon ↗</a>' +
       '</div></div>';
     outEl.innerHTML =
       '<p class="fw-res-main"><strong>' + esc(r.name) + ' (' + esc(r.water) + ' — ' + esc(r.depth) + '):</strong> ' + esc(r.components) + '</p>' +

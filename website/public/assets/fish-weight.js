@@ -122,8 +122,8 @@
       '<span>Pair a 36" aluminum bump board and waterproof girth tape with a 50 lb digital fish scale.</span>' +
       '</div>' +
       '<div class="cw-calc-cta-actions">' +
-      '<a class="cw-calc-cta-btn" href="https://www.amazon.com/s?k=Rapala+Touch+Screen+digital+fishing+scale+50+lb&tag=mediaatlas08-20&ascsubtag=castward_weight_scale" target="_blank" rel="sponsored nofollow noopener" data-outbound="shopping">Shop Digital Scale ↗</a>' +
-      '<a class="cw-calc-cta-btn secondary" href="https://www.amazon.com/s?k=aluminum+fishing+bump+board+ruler+36+inch&tag=mediaatlas08-20&ascsubtag=castward_weight_board" target="_blank" rel="sponsored nofollow noopener" data-outbound="shopping">Shop Bump Board ↗</a>' +
+      '<a class="cw-calc-cta-btn" href="https://www.amazon.com/s?k=Rapala+Touch+Screen+digital+fishing+scale+50+lb&tag=mediaatlas08-20&ascsubtag=castward_weight_scale" target="_blank" rel="sponsored nofollow noopener noreferrer" data-outbound="shopping">Shop Digital Scale ↗</a>' +
+      '<a class="cw-calc-cta-btn secondary" href="https://www.amazon.com/s?k=aluminum+fishing+bump+board+ruler+36+inch&tag=mediaatlas08-20&ascsubtag=castward_weight_board" target="_blank" rel="sponsored nofollow noopener noreferrer" data-outbound="shopping">Shop Bump Board ↗</a>' +
       '</div></div>';
 
     outBox.innerHTML =

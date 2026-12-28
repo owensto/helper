@@ -155,7 +155,7 @@ def _tackle_checklist_panels():
                 f'<input id="{cid}" type="checkbox" style="width:18px;height:18px;accent-color:#173a2f;flex:0 0 auto">'
                 f'<span class="cw-tc-name">{E(label)}</span></label>'
                 f'<a class="link small" href="{E(href, quote=True)}" target="_blank" '
-                f'rel="sponsored nofollow noopener" data-outbound="shopping" '
+                f'rel="sponsored nofollow noopener noreferrer" data-outbound="shopping" '
                 f'data-amz-product="tc-{E(slug, quote=True)}" data-track-src="amz:tc-{E(slug, quote=True)}">Gear options ↗</a>'
                 '</li>'
             )
@@ -315,7 +315,7 @@ def install(pages, root, add):
             '<article class="cw-calc-cta-card">'
             f'<div><span class="eyebrow">FIELD BENCHMARK KIT</span><h3>{E(gname)}</h3><p>{E(gwhy)}</p></div>'
             f'<a class="cw-calc-cta-btn" href="{E(ghref, quote=True)}" target="_blank" '
-            f'rel="sponsored nofollow noopener" data-outbound="shopping" '
+            f'rel="sponsored nofollow noopener noreferrer" data-outbound="shopping" '
             f'data-amz-product="{E(gslug, quote=True)}" data-track-src="amz:{E(gslug, quote=True)}">Check Price on Amazon ↗</a>'
             '</article>'
         )

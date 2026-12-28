@@ -68,6 +68,14 @@ def join(items):
     return items[0] if len(items) == 1 else ', '.join(items[:-1]) + ' and ' + items[-1]
 
 
+# Country names that take "the" in a sentence.
+TAKES_THE = {'United States', 'United Kingdom', 'Bahamas', 'Philippines', 'Netherlands', 'Maldives', 'Seychelles', 'Gambia'}
+
+
+def in_sentence(names):
+    return ['the ' + n if n in TAKES_THE else n for n in names]
+
+
 def clean_regions(s):
     return [r for r in s['regions'] if not re.search(r'[.\[/(]', r)]
 
@@ -92,9 +100,9 @@ def species_answer(s, relatives):
     where = ''
     if regions:
         if total == 1:
-            where = f'FishBase records it in {regions[0]}.'
+            where = f'FishBase records it in {in_sentence(regions)[0]}.'
         else:
-            shown = regions[:4]
+            shown = in_sentence(regions[:4])
             where = f'FishBase records it in {total} countries or territories, including {join(shown)}.' if total > len(shown) else f'FishBase records it in {join(shown)}.'
         answer += ' ' + where
     if aliases:
@@ -252,7 +260,7 @@ def gear_card(eyebrow, title, text, items, tag, sub):
     links = ''
     for i, (label, query, slug) in enumerate(items):
         href = 'https://www.amazon.com/s?' + urlencode({'k': query, 'tag': tag, 'ascsubtag': f'castward_{sub}_{slug}'})
-        links += (f'<a class="cw-calc-cta-btn{" secondary" if i else ""}" href="{E(href, quote=True)}" target="_blank" rel="sponsored nofollow noopener" '
+        links += (f'<a class="cw-calc-cta-btn{" secondary" if i else ""}" href="{E(href, quote=True)}" target="_blank" rel="sponsored nofollow noopener noreferrer" '
                   f'data-outbound="shopping" data-amz-product="{slug}" data-track-src="amz:{slug}">{E(label)} ↗</a>')
     return (f'<div class="cw-calc-cta-inline"><div class="cw-calc-cta-inline-copy"><small>{E(eyebrow)}</small><strong>{E(title)}</strong><span>{E(text)}</span></div>'
             f'<div class="cw-calc-cta-actions">{links}</div></div>')
