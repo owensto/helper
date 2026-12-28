@@ -104,7 +104,7 @@ def install(pages, root, add, intro, bread, origin=''):
         digest=hashlib.sha256((root/'public/assets'/name).read_bytes()).hexdigest()[:12]
         return '/assets/'+name+'?v='+digest
     pages[PATH]['atlasAssets']='<link rel="stylesheet" href="'+asset('lingo.css')+'"><script defer src="'+asset('lingo.js')+'"></script>'
-    pages[PATH]['modified']='2026-12-06'
+    pages[PATH]['modified']='2026-12-28'
     link='<div class="wrap"><p class="lingo-link"><a class="link" href="/fishing-lingo/">Fishing lingo by region: slams, nicknames and local terms ↗</a></p></div>'
     for path in ['/glossary/','/local-classics/']+['/trip-types/'+s+'/' for s in ('keys-grand-slam','texas-slam','lowcountry-inshore-grand-slam','ascension-bay-grand-slam')]:
         if path in pages: pages[path]['body'] += link
