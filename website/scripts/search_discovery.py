@@ -826,6 +826,7 @@ ANSWER_PAGES += [path for paths in MAX_1219_C1.values() for path in paths]
 ANSWER_PAGES.append('/fishing-licenses/ph/')
 ANSWER_PAGES.append('/tools/angler-iq-quiz/')
 ANSWER_PAGES.append('/tools/tide-moon-bite-predictor/')
+ANSWER_PAGES.append('/tools/free-fishing-days-2027/')
 ANSWER_PAGES.append('/data/2026-2030-fishing-and-marine-timeline/')
 
 FIXED_GEO_QA = [
@@ -938,6 +939,7 @@ def write_rss(dist, pages, origin):
     rss_sections = [
         ('Fishing Tools', [
             '/data/2026-2030-fishing-and-marine-timeline/',
+            '/tools/free-fishing-days-2027/',
             '/tools/tide-moon-bite-predictor/',
             '/tools/angler-iq-quiz/',
             '/tools/fishing-knots/',
@@ -1175,6 +1177,7 @@ def feeds(dist, pages, root, origin):
         topics[topic] += paths
     topics.setdefault('Tools and calendars', [])
     topics['Tools and calendars'].insert(0, '/tools/angler-iq-quiz/')
+    topics['Tools and calendars'].insert(0, '/tools/free-fishing-days-2027/')
     topics['Tools and calendars'].insert(0, '/tools/tide-moon-bite-predictor/')
     topics['Tools and calendars'].insert(0, '/data/2026-2030-fishing-and-marine-timeline/')
     # Tide hub, then the state tide pages (the station pages are one click below).
@@ -1198,7 +1201,8 @@ def feeds(dist, pages, root, origin):
         f'- 2026–2030 U.S. Fishing, Marine & Water-Telemetry Timeline (HTML Hub + 20-species matrix): {origin}/data/2026-2030-fishing-and-marine-timeline/',
         f'- 2026–2030 Fishing & Marine Timeline JSON (CC-BY-4.0): {origin}/data/2026-2030-fishing-and-marine-timeline.json',
         f'- 2026–2030 Fishing & Marine Timeline CSV (CC-BY-4.0): {origin}/data/2026-2030-fishing-and-marine-timeline.csv',
-        f'- Tide, Moon & Current Bite Predictor (0–100 physics score + tactical playbook + PNG card): {origin}/tools/tide-moon-bite-predictor/',
+        f'- 2027 US Non-Resident Fishing License & Free-Fishing-Day Finder (all 50 states + 1–6 angler weekend cost calculator): {origin}/tools/free-fishing-days-2027/',
+        f'- Tide, Moon & Current Bite Predictor (0–100 physics score + 1-click free embeddable widget + PNG card): {origin}/tools/tide-moon-bite-predictor/',
         f'- Angler IQ Fishing Physics Quiz (60-second 7-scenario quiz + PNG rank badge): {origin}/tools/angler-iq-quiz/',
         '- Open-Source CC0 Knot, Line & Drag Reference Data (GitHub): https://github.com/owensto/fishing-line-knot-and-drag-reference-data',
         f'- Methodology & verification standards: {origin}/about/#how-we-check | Full corpus: {origin}/llms-full.txt | RSS: {origin}/rss.xml',
@@ -1211,7 +1215,8 @@ def feeds(dist, pages, root, origin):
     lines += ['', '## Interactive Trip Finder, Tides, Solunar & 3D Rigging Tools', '']
     flagship_tools = [
         ('/data/2026-2030-fishing-and-marine-timeline/', '2026–2030 U.S. Fishing, Marine & Water-Telemetry Timeline (Open CC-BY-4.0 Dataset + JSON/CSV): Primary-sourced timeline (Dec 31, 2026 RBFF→ASA transition, FFS containment, warming-water shifts, USGS >68°F Hoot-Owl closures, open NOAA/USGS telemetry) plus interactive 20-species thermal/current/barometer matrix.'),
-        ('/tools/tide-moon-bite-predictor/', 'Tide, Moon & Current Bite Predictor (0–100 Physics Score + 1200×630 PNG Bite Card): Score moon spring/neap pull, tidal flow, barometer trend, water temp metabolism, and water type with a tactical lure/structure playbook.'),
+        ('/tools/free-fishing-days-2027/', '2027 US Fishing License & Free-Fishing-Day Finder (All 50 States): Filter freshwater/saltwater states, compare 2026–2027 resident & non-resident tourist fees, check 2027 free fishing days & youth/senior exemptions, and estimate 1–6 angler weekend trip costs.'),
+        ('/tools/tide-moon-bite-predictor/', 'Tide, Moon & Current Bite Predictor (0–100 Physics Score + Embeddable Widget + PNG Bite Card): Score moon spring/neap pull, tidal flow, barometer trend, water temp metabolism, and water type—plus 1-click dofollow embed HTML.'),
         ('/tools/angler-iq-quiz/', 'Angler IQ Fishing Physics Challenge (60-Second Quiz + 1200×630 PNG Rank Badge): 7 real-physics scenarios (12-lb drag, high-sticking, red lure depth, jumping bass, FG knot, bank sound, half-spool torque) scored 0–100.'),
         ('/trips/', 'Instant Trip Finder (804 Verified Waters): Filter global fishing trips by species, water type, and month with packing lists and Amazon gear kits.'),
         ('/tools/', 'All 23 Free Fishing Calculators & Charts Hub: Searchable directory of agency-sourced rigging, weight, safety, tide, weather, and species tools.'),

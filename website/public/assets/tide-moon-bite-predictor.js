@@ -25,6 +25,7 @@
   var meterEl = root.querySelector('[data-tmbp-meter]');
   var physicsEl = root.querySelector('[data-tmbp-physics]');
   var playbookEl = root.querySelector('[data-tmbp-playbook]');
+  var embedTipEl = root.querySelector('[data-tmbp-embed-tip]');
   var statusEl = root.querySelector('[data-tmbp-status]');
   var canvas = document.getElementById('tmbp-card-canvas');
   var dlBtn = root.querySelector('[data-tmbp-download]');
@@ -594,6 +595,13 @@
         '<div class="tmbp-play-row"><span>Top 2 Lure Profiles</span><strong>1. ' + esc(res.playbook.lures[0]) + '<br>2. ' + esc(res.playbook.lures[1]) + '</strong><p>Rig with 25%–30% strike drag and fresh leader knots before the peak window opens.</p></div>';
     }
 
+    if (embedTipEl) {
+      embedTipEl.innerHTML =
+        '<strong>Top Play:</strong> ' + esc(res.playbook.retrieve) +
+        ' · <strong>Lure:</strong> ' + esc(res.playbook.lures[0]) +
+        ' · <strong>Target:</strong> ' + esc(res.playbook.structure);
+    }
+
     syncPresetHighlight(res.state);
     drawBiteCard(res);
   }
@@ -673,4 +681,58 @@
   }
 
   render();
+
+  // 1-click dofollow embed widget mode switcher & copy button
+  var embedCodeEl = document.getElementById('tmbp-embed-snippet');
+  var embedCopyBtn = document.querySelector('[data-tmbp-embed-copy]');
+  var embedStatusEl = document.querySelector('[data-tmbp-embed-status]');
+  var embedModeBtns = document.querySelectorAll('[data-tmbp-embed-mode]');
+  var EMBED_SNIPPETS = {
+    compact:
+      '<iframe src="https://castward.app/tools/tide-moon-bite-predictor/embed/" width="100%" height="540" ' +
+      'style="border:1px solid #d7dccb;border-radius:14px;max-width:760px;" loading="lazy" ' +
+      'title="Castward Tide, Moon & Current Bite Predictor Widget"></iframe>' +
+      '<p style="font-size:12px;margin-top:6px;">Powered by ' +
+      '<a href="https://castward.app/tools/tide-moon-bite-predictor/">Free Tide &amp; Moon Bite Predictor — Castward</a></p>',
+    full:
+      '<iframe src="https://castward.app/tools/tide-moon-bite-predictor/" width="100%" height="760" ' +
+      'style="border:1px solid #d7dccb;border-radius:14px;" loading="lazy" ' +
+      'title="Tide, Moon & Current Bite Predictor — Castward"></iframe>' +
+      '<p style="font-size:12px;margin-top:6px;">Powered by ' +
+      '<a href="https://castward.app/tools/tide-moon-bite-predictor/">Free Tide &amp; Moon Bite Predictor — Castward</a></p>',
+  };
+
+  for (var em = 0; em < embedModeBtns.length; em++) {
+    embedModeBtns[em].addEventListener('click', function (ev) {
+      var mode = ev.currentTarget.getAttribute('data-tmbp-embed-mode') || 'compact';
+      for (var k = 0; k < embedModeBtns.length; k++) {
+        var active = embedModeBtns[k].getAttribute('data-tmbp-embed-mode') === mode;
+        embedModeBtns[k].classList.toggle('is-active', active);
+        embedModeBtns[k].setAttribute('aria-pressed', String(active));
+      }
+      if (embedCodeEl && EMBED_SNIPPETS[mode]) {
+        embedCodeEl.textContent = EMBED_SNIPPETS[mode];
+      }
+      if (embedStatusEl) {
+        embedStatusEl.textContent = mode === 'compact'
+          ? 'Switched to Compact Bite Widget (540px iframe).'
+          : 'Switched to Full Predictor + Bite Card (760px iframe).';
+      }
+    });
+  }
+
+  if (embedCopyBtn && embedCodeEl) {
+    embedCopyBtn.addEventListener('click', function () {
+      var snippet = embedCodeEl.textContent || '';
+      copyText(snippet, function () {
+        embedCopyBtn.textContent = 'Copied Embed HTML ✓';
+        if (embedStatusEl) {
+          embedStatusEl.textContent = 'Embed HTML copied! Paste into WordPress Custom HTML, Webflow, Ghost, or any club webpage.';
+        }
+        window.setTimeout(function () {
+          embedCopyBtn.textContent = 'Copy Embed HTML';
+        }, 2500);
+      });
+    });
+  }
 })();

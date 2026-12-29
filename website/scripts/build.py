@@ -277,6 +277,8 @@ from angler_iq_quiz import install as install_angler_iq_quiz
 install_angler_iq_quiz(pages, ROOT, add)
 from tide_moon_bite_predictor import install as install_tide_moon_bite_predictor
 install_tide_moon_bite_predictor(pages, ROOT, add)
+from free_fishing_days_2027 import install as install_free_fishing_days_2027
+print('2027 license & free-day finder', install_free_fishing_days_2027(pages, ROOT, add), 'states')
 from marine_timeline_hub import install as install_marine_timeline_hub, write_dataset as write_marine_timeline_dataset
 _marine_timeline = install_marine_timeline_hub(pages, ROOT, add)
 write_marine_timeline_dataset(DIST)

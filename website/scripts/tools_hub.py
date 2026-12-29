@@ -12,8 +12,11 @@ DESC = 'Browse 23 free fishing calculators, interactive bite predictor, physics 
 TOOLS = [
     # (path, category, name, summary, units, source_label, source_url)
     ('/tools/tide-moon-bite-predictor/', 'conditions', 'Tide, Moon & Current Bite Predictor (0–100)',
-     'Score your 0–100 bite window (A+ to F) from moon phase, tidal flow, barometer trend, water temp, and water type—with a tactical lure playbook and 1200×630 PNG Bite Card.',
+     'Score your 0–100 bite window (A+ to F) from moon phase, tidal flow, barometer trend, water temp, and water type—with a tactical lure playbook, embeddable widget, and 1200×630 PNG Bite Card.',
      '0–100 score, A+–F, °F/°C, PNG card', 'NOAA / NASA / FWC', 'https://oceanservice.noaa.gov/facts/springtide.html'),
+    ('/tools/free-fishing-days-2027/', 'conditions', '2027 US License & Free-Fishing-Day Finder (All 50 States)',
+     'Filter all 50 US states by freshwater or saltwater access, compare 2026–2027 resident and non-resident fees, check 2027 Free Fishing Days & youth/senior exemptions, and calculate 1–6 angler weekend trip costs.',
+     '50 states, USD, 1–6 anglers', '50 State DNR / F&W Agencies', 'https://myfwc.com/license/recreational/freshwater-fishing/'),
     ('/tools/angler-iq-quiz/', 'tackle', 'Angler IQ Fishing Physics Quiz (0–100)',
      'Test 7 real fishing physics scenarios—12-lb drag, high-sticking, red lure depth, jumping bass, FG knots, bank sound, and half-spool torque—for a 1200×630 PNG Rank Badge.',
      '0–100 IQ, 5 ranks, PNG badge', 'IGFA / NOAA / NIST', 'https://igfa.org/international-angling-rules/'),
@@ -83,8 +86,8 @@ TOOLS = [
 ]
 
 CAT_LABELS = [
-    ('all', 'All 23 tools'),
-    ('conditions', 'Tides, weather & moon (5)'),
+    ('all', 'All 24 tools'),
+    ('conditions', 'Tides, weather, licences & moon (6)'),
     ('tackle', 'Line, knots, physics & tackle (10)'),
     ('fish', 'Fish size, yield & food safety (6)'),
     ('safety', 'Ice & boat safety (2)'),
@@ -277,7 +280,8 @@ def install(pages, root, add):
     )
 
     embed_options = [
-        ('/tools/tide-moon-bite-predictor/', 'Tide, Moon & Current Bite Predictor (0–100 + PNG Card)'),
+        ('/tools/tide-moon-bite-predictor/embed/', 'Tide, Moon & Current Bite Predictor Widget (Compact 0–100)'),
+        ('/tools/free-fishing-days-2027/', '2027 US Fishing License & Free-Fishing-Day Finder (50 States)'),
         ('/tools/angler-iq-quiz/', 'Angler IQ Fishing Physics Quiz (0–100 + PNG Badge)'),
         ('/tools/fishing-drag-calculator/', 'Fishing Reel Drag Calculator'),
         ('/tools/fishing-knots/', 'Essential Fishing Knots Selector & 3D Guide'),
@@ -297,13 +301,14 @@ def install(pages, root, add):
         for u, lbl in embed_options
     )
     default_embed_url = 'https://castward.app' + embed_options[0][0]
+    default_attr_url = default_embed_url.replace('/embed/', '/')
     default_embed_title = embed_options[0][1]
     default_embed_code = (
-        f'<iframe src="{default_embed_url}" width="100%" height="720" '
+        f'<iframe src="{default_embed_url}" width="100%" height="540" '
         f'style="border:1px solid #d8d4c8;border-radius:12px;" loading="lazy" '
         f'title="{default_embed_title}"></iframe>'
         f'<p style="font-size:12px;margin-top:6px;">Powered by '
-        f'<a href="{default_embed_url}">{default_embed_title} — Castward</a></p>'
+        f'<a href="{default_attr_url}">{default_embed_title} — Castward</a></p>'
     )
 
     hub_gear = [
@@ -349,8 +354,8 @@ def install(pages, root, add):
         'document.getElementById("tools-hub-reset").addEventListener("click",()=>{search.value="";btns[0].click();search.focus();});'
         'const eSel=document.getElementById("cw-hub-embed-select"),eCode=document.getElementById("cw-hub-embed-code"),eCopy=document.getElementById("cw-hub-embed-copy"),eStat=document.getElementById("cw-hub-embed-status");'
         'if(eSel&&eCode){'
-        'function syncEmbed(){const opt=eSel.options[eSel.selectedIndex];const url="https://castward.app"+eSel.value;const t=opt?opt.text:"Castward Fishing Tool";'
-        'eCode.textContent=\'<iframe src="\'+url+\'" width="100%" height="720" style="border:1px solid #d8d4c8;border-radius:12px;" loading="lazy" title="\'+t+\'"></iframe><p style="font-size:12px;margin-top:6px;">Powered by <a href="\'+url+\'">\'+t+\' — Castward</a></p>\';}'
+        'function syncEmbed(){const opt=eSel.options[eSel.selectedIndex];const url="https://castward.app"+eSel.value;const attrUrl=url.replace("/embed/","/");const h=url.indexOf("/embed/")>-1?540:720;const t=opt?opt.text:"Castward Fishing Tool";'
+        'eCode.textContent=\'<iframe src="\'+url+\'" width="100%" height="\'+h+\'" style="border:1px solid #d8d4c8;border-radius:12px;" loading="lazy" title="\'+t+\'"></iframe><p style="font-size:12px;margin-top:6px;">Powered by <a href="\'+attrUrl+\'">\'+t+\' — Castward</a></p>\';}'
         'eSel.addEventListener("change",syncEmbed);'
         'if(eCopy)eCopy.addEventListener("click",()=>{const txt=eCode.textContent||"";'
         'function done(){eCopy.textContent="Copied embed HTML";if(eStat)eStat.textContent="Dofollow iframe snippet copied to clipboard.";setTimeout(()=>{eCopy.textContent="Copy embed HTML";if(eStat)eStat.textContent="";},2400);}'

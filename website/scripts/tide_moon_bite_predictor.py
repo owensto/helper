@@ -4,8 +4,10 @@ import json
 from html import escape as E
 
 PATH = '/tools/tide-moon-bite-predictor/'
+EMBED_PATH = '/tools/tide-moon-bite-predictor/embed/'
 REVIEWED = '2026-12-29'
 SHARE_URL = 'https://castward.app' + PATH
+EMBED_URL = 'https://castward.app' + EMBED_PATH
 
 NOAA_SPRING_TIDE_URL = 'https://oceanservice.noaa.gov/facts/springtide.html'
 NOAA_CURRENTS_URL = 'https://oceanservice.noaa.gov/education/tutorial_currents/02tidal1.html'
@@ -75,7 +77,41 @@ STYLE = '''<style>
 .tmbp-canvas-box canvas{display:block;width:100%;height:auto;border-radius:10px;border:1px solid rgba(255,255,255,.14)}
 .geo-answer-box{background:#eef3e7;border-left:4px solid #0f766e;border-radius:10px;padding:1rem 1.2rem;margin:1rem 0 1.25rem}
 .geo-answer-box p{margin:0;color:#0b253a;line-height:1.55}
-@media print{.site-header,.site-footer,.field-local-nav,.tmbp-actions,.tmbp-presets{display:none!important}}
+.tmbp-embed-section{background:var(--parchment,#f7f5ef);border:1.5px solid var(--hairline,#ddd8ca);border-radius:18px;padding:1.35rem;margin:1.5rem 0}
+.tmbp-embed-modes{display:flex;flex-wrap:wrap;gap:.55rem;margin:.75rem 0}
+.tmbp-embed-mode{min-height:40px;padding:.42rem .85rem;border-radius:999px;border:1.5px solid var(--hairline,#ddd8ca);background:#fff;color:var(--navy,#0b253a);font-size:.86rem;font-weight:700;cursor:pointer}
+.tmbp-embed-mode.is-active{background:#0b253a;border-color:#0b253a;color:#fffef9}
+.tmbp-embed-code{overflow-x:auto;background:#fff;border:1px solid var(--hairline,#ddd8ca);border-radius:10px;padding:.85rem;font-size:.82rem;line-height:1.48;margin:.65rem 0}
+.tmbp-embed-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin:.75rem 0 .25rem}
+@media print{.site-header,.site-footer,.field-local-nav,.tmbp-actions,.tmbp-presets,.tmbp-embed-section{display:none!important}}
+</style>'''
+
+EMBED_STYLE = '''<style>
+.site-header,.site-footer,.skip,#search-dialog,.chat-launch,.cw-context-tools,#toast{display:none!important}
+html,body{background:#071b2b!important;margin:0;padding:0}
+main#main{padding:0!important;margin:0!important}
+.tmbp-ew-wrap{max-width:760px;margin:0 auto;padding:14px;background:linear-gradient(135deg,#071b2b 0%,#0b253a 58%,#103744 100%);color:#f7f5ef;font-family:var(--font,"Plus Jakarta Sans",system-ui,sans-serif)}
+.tmbp-ew-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,.14)}
+.tmbp-ew-h1{margin:0;font-family:var(--display,Georgia,serif);font-size:1.12rem;line-height:1.2;color:#fffef9}
+.tmbp-ew-badge{font-family:var(--font-mono,ui-monospace,monospace);font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#5eead4}
+.tmbp-ew-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;align-items:start}
+.tmbp-ew-inputs{display:grid;gap:7px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:10px}
+.tmbp-ew-field{display:grid;gap:3px}
+.tmbp-ew-field label{font-size:.76rem;font-weight:700;color:#cbd5e1;display:flex;justify-content:space-between;gap:6px}
+.tmbp-ew-field select{width:100%;min-height:36px;padding:4px 8px;border-radius:8px;border:1px solid rgba(255,255,255,.22);background:#0b253a;color:#fffef9;font-size:.82rem;font-weight:600}
+.tmbp-ew-slider{width:100%;accent-color:#10b981;cursor:pointer}
+.tmbp-ew-score{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:12px}
+.tmbp-ew-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+.tmbp-ew-num{font-family:var(--font-mono,ui-monospace,monospace);font-size:2.6rem;font-weight:800;line-height:1;color:#fffef9}
+.tmbp-ew-denom{font-family:var(--font-mono,ui-monospace,monospace);font-size:1rem;color:#94a3b8;font-weight:700}
+.tmbp-ew-grade{display:inline-flex;align-items:center;justify-content:center;min-width:54px;min-height:42px;padding:4px 10px;border-radius:10px;font-family:var(--font-mono,ui-monospace,monospace);font-size:1.35rem;font-weight:800;background:#34d399;color:#062019}
+.tmbp-ew-verdict{margin:0 0 4px;font-family:var(--display,Georgia,serif);font-size:1.05rem;line-height:1.25;color:#fffef9}
+.tmbp-ew-quip{margin:0 0 8px;font-size:.8rem;line-height:1.42;color:#cbd5e1}
+.tmbp-ew-bar{height:8px;background:rgba(255,255,255,.14);border-radius:999px;overflow:hidden;margin-bottom:8px}
+.tmbp-ew-fill{height:100%;background:linear-gradient(90deg,#f59e0b 0%,#10b981 100%);border-radius:999px;transition:width .2s ease}
+.tmbp-ew-tip{font-size:.79rem;line-height:1.42;color:#e2e8f0;background:rgba(16,185,129,.15);border:1px solid rgba(16,185,129,.35);border-radius:8px;padding:7px 9px}
+.tmbp-ew-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px;margin-top:10px;padding-top:8px;border-top:1px solid rgba(255,255,255,.14);font-size:.76rem;color:#94a3b8}
+.tmbp-ew-foot a{color:#5eead4;font-weight:700;text-decoration:underline}
 </style>'''
 
 
@@ -461,6 +497,7 @@ def install(pages, root, add):
         + '<section class="wrap cal-page">'
         + '<nav class="field-local-nav" aria-label="Bite predictor sections">'
         + '<a href="#bite-predictor-app">Live predictor</a> · '
+        + '<a href="#embed-widget">Embed free widget</a> · '
         + '<a href="#physics-reference">NOAA &amp; metabolism science</a> · '
         + '<a href="#bite-verdict-tiers">0–100 verdict scale</a> · '
         + '<a href="#related-tools">Related tools</a> · '
@@ -531,6 +568,29 @@ def install(pages, root, add):
         + '<canvas id="tmbp-card-canvas" width="1200" height="630" aria-label="Live shareable 1200 by 630 PNG Bite Card preview"></canvas>'
         + '</div>'
         + '</section>'
+        + '<section id="embed-widget" class="tmbp-embed-section cw-embed-box" aria-label="Embed Free Tide and Moon Bite Widget">'
+        + '<span class="eyebrow">FREE EMBEDDABLE WIDGET · ZERO PAYWALLS · DOFOLLOW ATTRIBUTION</span>'
+        + '<h2 style="margin:.25rem 0 .45rem">Embed Free Tide &amp; Moon Bite Widget on Your Fishing Blog or Club Site</h2>'
+        + '<p style="margin:0 0 .65rem">Drop this interactive real-physics Bite Predictor onto your fishing blog, charter website, tackle shop page, or angling club forum. It runs 100% client-side with zero cookies or sign-ins.</p>'
+        + '<div class="tmbp-embed-modes" role="group" aria-label="Choose embed widget layout">'
+        + '<button type="button" class="tmbp-embed-mode is-active" data-tmbp-embed-mode="compact" aria-pressed="true">Compact Bite Widget (540px)</button>'
+        + '<button type="button" class="tmbp-embed-mode" data-tmbp-embed-mode="full" aria-pressed="false">Full Predictor + Bite Card (760px)</button>'
+        + '</div>'
+        + '<pre class="tmbp-embed-code"><code id="tmbp-embed-snippet">'
+        + E(
+            f'<iframe src="{EMBED_URL}" width="100%" height="540" '
+            'style="border:1px solid #d7dccb;border-radius:14px;max-width:760px;" loading="lazy" '
+            'title="Castward Tide, Moon & Current Bite Predictor Widget"></iframe>'
+            f'<p style="font-size:12px;margin-top:6px;">Powered by '
+            f'<a href="{SHARE_URL}">Free Tide &amp; Moon Bite Predictor — Castward</a></p>'
+        )
+        + '</code></pre>'
+        + '<div class="tmbp-embed-actions">'
+        + '<button type="button" class="btn cw-cta-coral cw-embed-copy" data-tmbp-embed-copy>Copy Embed HTML</button>'
+        + f'<a class="btn outline" href="{EMBED_PATH}" target="_blank" rel="noopener">Preview Standalone Widget ↗</a>'
+        + '<span class="small cw-embed-status" data-tmbp-embed-status role="status" aria-live="polite" style="color:#0f766e;font-weight:600"></span>'
+        + '</div>'
+        + '</section>'
         + f'<script type="application/json" id="tmbp-config">{cfg_json}</script>'
         + '<section id="physics-reference"><h2>NOAA Tides, Solunar &amp; Fish Metabolism Primary-Source Reference</h2>'
         + '<p>Every weight in the Tide, Moon &amp; Current Bite Predictor maps directly to documented oceanographic, atmospheric, and fishery biology mechanics rather than secret black-box astrology.</p>'
@@ -551,6 +611,8 @@ def install(pages, root, add):
         + '<section id="related-tools"><h2>Verify Local Tides, Moon Dates &amp; Tackle Math</h2>'
         + '<p>Combine your physics score with Castward’s live agency data tables and free field calculators:</p>'
         + '<ul>'
+        + '<li><a href="/tools/free-fishing-days-2027/">2027 US Fishing License &amp; Free-Fishing-Day Finder (All 50 States)</a> — Compare resident/non-resident fees, 2027 free fishing weekends, and calculate 1–6 angler trip costs before you launch.</li>'
+        + '<li><a href="/data/2026-2030-fishing-and-marine-timeline/">2026–2030 Fishing &amp; Marine Timeline (Open CC-BY-4.0 Dataset)</a> — Explore the 20-species thermal/current matrix, USGS &gt;68°F Hoot-Owl thresholds, and downloadable JSON/CSV data.</li>'
         + '<li><a href="/tools/angler-iq-quiz/">60-Second Angler IQ Fishing Physics Quiz</a> — Test 7 real on-the-water physics scenarios and earn a 0–100 Rank Badge.</li>'
         + '<li><a href="/tools/fishing-calendar/">Fishing Calendar (2026–2027 NASA Moon &amp; Spring/Neap Dates)</a> — Look up exact new moon, full moon, spring tide, and neap tide dates in your local time zone.</li>'
         + '<li><a href="/tools/fishing-drag-calculator/">Fishing Reel Drag Calculator</a> — Set 20%–33% strike drag and see half-spool drag doubling before hooking into current-fed fish.</li>'
@@ -636,3 +698,51 @@ def install(pages, root, add):
         '<script src="' + asset(root, 'tide-moon-bite-predictor.js') + '" defer></script>'
     )
     pages[PATH]['modified'] = REVIEWED
+
+    # Lightweight standalone embeddable widget page (iframe-ready, noindex so canonical stays on /tools/tide-moon-bite-predictor/)
+    embed_body = (
+        EMBED_STYLE
+        + '<section class="tmbp-ew-wrap" data-tide-moon-predictor aria-label="Embeddable Tide, Moon and Current Bite Widget">'
+        + '<div class="tmbp-ew-head">'
+        + '<h1 class="tmbp-ew-h1">Tide, Moon &amp; Current Bite Predictor</h1>'
+        + '<span class="tmbp-ew-badge">0–100 REAL-PHYSICS SCORE</span>'
+        + '</div>'
+        + '<div class="tmbp-ew-grid">'
+        + '<form class="tmbp-ew-inputs" id="tmbp-form" aria-label="Widget fishing condition inputs">'
+        + '<div class="tmbp-ew-field"><label for="tmbp-moon">Moon Phase</label><select id="tmbp-moon" name="moon">' + moon_opts + '</select></div>'
+        + '<div class="tmbp-ew-field"><label for="tmbp-tide">Tide / Current</label><select id="tmbp-tide" name="tide">' + tide_opts + '</select></div>'
+        + '<div class="tmbp-ew-field"><label for="tmbp-pressure">Barometric Trend</label><select id="tmbp-pressure" name="pressure">' + pressure_opts + '</select></div>'
+        + '<div class="tmbp-ew-field"><label for="tmbp-temp"><span>Water Temp</span><span id="tmbp-temp-readout">68°F (20.0°C)</span></label>'
+        + '<input class="tmbp-ew-slider" id="tmbp-temp" name="tempF" type="range" min="45" max="85" step="1" value="68"></div>'
+        + '<div class="tmbp-ew-field"><label for="tmbp-water">Water Type</label><select id="tmbp-water" name="water">' + water_opts + '</select></div>'
+        + '</form>'
+        + '<div class="tmbp-ew-score" aria-live="polite">'
+        + '<div class="tmbp-ew-top">'
+        + '<div><span class="tmbp-ew-num" data-tmbp-score>85</span><span class="tmbp-ew-denom">/100</span></div>'
+        + '<div class="tmbp-ew-grade" data-tmbp-grade aria-label="Bite grade">A-</div>'
+        + '</div>'
+        + '<h2 class="tmbp-ew-verdict" data-tmbp-verdict>Dinner Bell Ringing — Tie On Moving Bait</h2>'
+        + '<p class="tmbp-ew-quip" data-tmbp-quip>High-percentage strike window along current edges and points.</p>'
+        + '<div class="tmbp-ew-bar" aria-hidden="true"><div class="tmbp-ew-fill" data-tmbp-meter style="width:85%"></div></div>'
+        + '<div class="tmbp-ew-tip" data-tmbp-embed-tip><strong>Top Play:</strong> Steady moderate sweep · 3.5" Paddle-Tail Swimbait</div>'
+        + '</div>'
+        + '</div>'
+        + '<div class="tmbp-ew-foot">'
+        + '<span>NOAA tides, barometer &amp; metabolism physics</span>'
+        + f'<a href="{SHARE_URL}" target="_blank" rel="noopener">Powered by Castward Tide &amp; Moon Bite Predictor ↗</a>'
+        + '</div>'
+        + f'<script type="application/json" id="tmbp-config">{cfg_json}</script>'
+        + '</section>'
+    )
+    add(
+        EMBED_PATH,
+        'Embeddable Tide, Moon & Current Bite Widget | Castward',
+        'Lightweight embeddable 0–100 Tide, Moon & Current Bite Predictor widget for fishing blogs, tackle shops, marinas, and club websites.',
+        embed_body,
+        'tool',
+        noindex=True,
+    )
+    pages[EMBED_PATH]['atlasAssets'] = (
+        '<script src="' + asset(root, 'tide-moon-bite-predictor.js') + '" defer></script>'
+    )
+    pages[EMBED_PATH]['modified'] = REVIEWED
