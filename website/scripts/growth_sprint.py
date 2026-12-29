@@ -30,6 +30,9 @@ CALENDAR = '/tools/fishing-calendar/'
 NO_SPECIES_BLOCK = {'/fishing-licenses/' + x + '/' for x in ('mz', 'ph', 'lk', 'us-california')}
 
 POPULAR = [
+    ('/data/2026-2030-fishing-and-marine-timeline/', '2026–2030 U.S. fishing, FFS & marine timeline (open dataset)'),
+    ('/tools/tide-moon-bite-predictor/', 'Tide, moon & current bite predictor (0–100 score)'),
+    ('/tools/angler-iq-quiz/', 'Angler IQ 60-second fishing physics quiz'),
     ('/fishing-licenses/us-california/', 'California fishing license costs'),
     ('/trip-types/buoy-10-salmon/', 'Buoy 10 salmon season, tides and limits'),
     ('/species/gray-rockfish/', 'Kuromenuke (gray rockfish) size and range'),
@@ -40,6 +43,36 @@ POPULAR = [
     (CALENDAR, 'Fishing calendar 2026 and 2027'),
 ]
 POPULAR_HUBS = ('/species/', '/trips/', '/guides/', '/fishing-licenses/', '/tools/')
+
+# Top-impression species & licence winners that receive concise in-body angler-voiced bridges
+# to Castward's 2026–2030 open marine timeline, bite predictor, and physics quiz.
+FLAGSHIP_BRIDGE_SPECIES = (
+    '/species/largemouth-bass/',
+    '/species/smallmouth-bass/',
+    '/species/rainbow-trout/',
+    '/species/walleye/',
+    '/species/red-drum/',
+    '/species/striped-bass/',
+    '/species/gray-rockfish/',
+    '/species/copper-shark/',
+    '/species/gummy-shark/',
+    '/species/giant-trevally/',
+    '/species/little-tunny/',
+    '/species/common-snook/',
+    '/species/tarpon/',
+    '/species/chinook-salmon/',
+    '/species/mahi-mahi/',
+)
+FLAGSHIP_BRIDGE_LICENCES = (
+    '/fishing-licenses/us-california/',
+    '/fishing-licenses/us-florida/',
+    '/fishing-licenses/us-texas/',
+    '/fishing-licenses/us-alaska/',
+    '/fishing-licenses/us-michigan/',
+    '/fishing-licenses/us-minnesota/',
+    '/fishing-licenses/non-resident-prices/',
+    '/fishing-licenses/free-fishing-days/',
+)
 
 # Each fact is on the target page with its source.
 GENUS_TARGETS = {
@@ -253,6 +286,38 @@ def install_links(pages, species, kept, licences):
             pages[hub]['body'] += ('<section class="wrap prose-block" data-popular-guides><h2>Popular Castward guides</h2><ul class="cw-hub-grid">'
                                    + ''.join('<li>' + a(p, label) + '</li>' for p, label in items) + '</ul></section>')
             added['hub_to_target'] += len(items)
+    species_bridge = (
+        '<div class="wrap"><p class="cw-field-bridge"><strong>Check conditions before you cast:</strong> '
+        'Compare species thermal and current windows in the <a href="/data/2026-2030-fishing-and-marine-timeline/">2026–2030 Fishing &amp; Marine Timeline</a>, '
+        'score today’s tide, moon, and barometer in the <a href="/tools/tide-moon-bite-predictor/">Tide, Moon &amp; Current Bite Predictor</a>, '
+        'or test your drag and knot instincts with the 60-second <a href="/tools/angler-iq-quiz/">Angler IQ Physics Quiz</a>.</p></div>'
+    )
+    licence_bridge = (
+        '<div class="wrap"><p class="cw-field-bridge"><strong>Plan the bite once your licence is sorted:</strong> '
+        'Score tidal flow, moon pull, and water temperature in the <a href="/tools/tide-moon-bite-predictor/">Tide, Moon &amp; Current Bite Predictor</a>, '
+        'review 2026–2030 RBFF-to-ASA, FFS, and Hoot-Owl milestones in the <a href="/data/2026-2030-fishing-and-marine-timeline/">2026–2030 Fishing &amp; Marine Timeline</a>, '
+        'or run the 60-second <a href="/tools/angler-iq-quiz/">Angler IQ Physics Quiz</a> before rigging up.</p></div>'
+    )
+    for path in FLAGSHIP_BRIDGE_SPECIES:
+        if not kept(path) or 'cw-field-bridge' in pages[path]['body']:
+            continue
+        body = pages[path]['body']
+        marker = '<section class="wrap section cw-context-tools"'
+        if marker in body:
+            pages[path]['body'] = body.replace(marker, species_bridge + marker, 1)
+        else:
+            pages[path]['body'] = body + species_bridge
+        added['flagship_species_bridges'] += 1
+    for path in FLAGSHIP_BRIDGE_LICENCES:
+        if not kept(path) or 'cw-field-bridge' in pages[path]['body']:
+            continue
+        body = pages[path]['body']
+        marker = '<section class="wrap section cw-context-tools"'
+        if marker in body:
+            pages[path]['body'] = body.replace(marker, licence_bridge + marker, 1)
+        else:
+            pages[path]['body'] = body + licence_bridge
+        added['flagship_licence_bridges'] += 1
     return dict(added)
 
 

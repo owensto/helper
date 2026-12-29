@@ -65,6 +65,9 @@ def install(pages, root, header, footer, brand, featured, trip_card, trips):
         + '<span class="eyebrow">BEFORE YOU LAUNCH</span>'
         + '<h2>Check conditions &amp; rules first.</h2>'
         + '<ul class="home-field-list">'
+        + '<li><a href="/tools/tide-moon-bite-predictor/"><b>Tide, Moon &amp; Current Bite Predictor</b><span>0–100 physics score, lure playbook &amp; PNG card</span></a></li>'
+        + '<li><a href="/data/2026-2030-fishing-and-marine-timeline/"><b>2026–2030 Fishing &amp; Marine Timeline</b><span>Open CC-BY-4.0 dataset, FFS rules &amp; 20-species matrix</span></a></li>'
+        + '<li><a href="/tools/angler-iq-quiz/"><b>Angler IQ Fishing Physics Quiz</b><span>60-second 7-scenario test &amp; shareable rank badge</span></a></li>'
         + '<li><a href="/tides/"><b>45-Day NOAA Tide Charts</b><span>272 coastal stations &amp; live ZIP lookup</span></a></li>'
         + '<li><a href="/tools/weather/"><b>7-Day Fishing Weather</b><span>Hourly wind, gusts, pressure &amp; sunrise</span></a></li>'
         + '<li><a href="/near-me/"><b>Fish Near Me</b><span>Local waters, species &amp; quick trip plan</span></a></li>'
@@ -231,6 +234,9 @@ def install(pages, root, header, footer, brand, featured, trip_card, trips):
         'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},
         'description': 'Free global fishing atlas and field command center with Instant Trip Finder across 804 verified waters, 272 NOAA CO-OPS 45-day tide stations, 3D knot tier and fish weight calculators, official licence lookup across 191 jurisdictions, and the Cast & Catch 90s Weekly Derby.',
         'featureList': [
+            '2026–2030 U.S. Fishing, Marine & Water-Telemetry Timeline open CC-BY-4.0 dataset (/data/2026-2030-fishing-and-marine-timeline/)',
+            'Tide, Moon & Current Bite Predictor 0–100 physics score (/tools/tide-moon-bite-predictor/)',
+            'Angler IQ 60-second fishing physics quiz (/tools/angler-iq-quiz/)',
             'Instant Trip Finder across 804 verified global waters (/trips/)',
             '45-day NOAA CO-OPS tide charts across 272 coastal stations (/tides/)',
             '7-day fishing weather, wind, and barometric pressure forecast (/tools/weather/)',
