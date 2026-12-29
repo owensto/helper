@@ -821,6 +821,7 @@ MAX_1219_C1 = {
 ANSWER_PAGES += [path for paths in MAX_1219_C1.values() for path in paths]
 ANSWER_PAGES.append('/fishing-licenses/ph/')
 ANSWER_PAGES.append('/tools/angler-iq-quiz/')
+ANSWER_PAGES.append('/tools/tide-moon-bite-predictor/')
 
 FIXED_GEO_QA = [
     (
@@ -926,6 +927,7 @@ def write_rss(dist, pages, origin):
     import xml.etree.ElementTree as ET
     rss_sections = [
         ('Fishing Tools', [
+            '/tools/tide-moon-bite-predictor/',
             '/tools/angler-iq-quiz/',
             '/tools/fishing-knots/',
             '/tools/fishing-rigs-chart/',
@@ -1162,6 +1164,7 @@ def feeds(dist, pages, root, origin):
         topics[topic] += paths
     topics.setdefault('Tools and calendars', [])
     topics['Tools and calendars'].insert(0, '/tools/angler-iq-quiz/')
+    topics['Tools and calendars'].insert(0, '/tools/tide-moon-bite-predictor/')
     # Tide hub, then the state tide pages (the station pages are one click below).
     # Four discovered station answers lead the compact index. State hubs stay in llms-full.txt.
     topics['Tide charts'] = [
@@ -1171,14 +1174,15 @@ def feeds(dist, pages, root, origin):
         '/tides/washington/seattle-madison-st-elliott-bay/',
         '/tides/',
     ] + sorted(p for p in pages if p.startswith('/tides/') and p.count('/') == 3)
-    lines=['# Castward','','> Global fishing atlas with 804 verified trip guides, 759 species profiles, 272 NOAA CO-OPS tide stations, 191 licence jurisdictions, and 22 free browser field tools.','','Castward publishes destination and preparation information. Each fee, date and limit names the fisheries agency page it came from and the date we checked it. Confirm current rules with the cited fisheries authority.','','Full text corpus, all trip/species summaries, and FAQs: '+origin+'/llms-full.txt','RSS 2.0 feed: '+origin+'/rss.xml','How we check facts and correct errors: '+origin+'/about/','','## Direct GEO Quick Answers','']
+    lines=['# Castward','','> Global fishing atlas with 804 verified trip guides, 759 species profiles, 272 NOAA CO-OPS tide stations, 191 licence jurisdictions, and 23 free browser field tools.','','Castward publishes destination and preparation information. Each fee, date and limit names the fisheries agency page it came from and the date we checked it. Confirm current rules with the cited fisheries authority.','','Full text corpus, all trip/species summaries, and FAQs: '+origin+'/llms-full.txt','RSS 2.0 feed: '+origin+'/rss.xml','How we check facts and correct errors: '+origin+'/about/','','## Direct GEO Quick Answers','']
     for q_text, q_path, q_ans in DIRECT_GEO_QUICK_ANSWERS:
         lines.append(f'- **{q_text}** {q_ans} ({origin + q_path})')
     lines += ['', '## Interactive Trip Finder, Tides, Solunar & 3D Rigging Tools', '']
     flagship_tools = [
+        ('/tools/tide-moon-bite-predictor/', 'Tide, Moon & Current Bite Predictor (0–100 Physics Score + 1200×630 PNG Bite Card): Score moon spring/neap pull, tidal flow, barometer trend, water temp metabolism, and water type with a tactical lure/structure playbook.'),
         ('/tools/angler-iq-quiz/', 'Angler IQ Fishing Physics Challenge (60-Second Quiz + 1200×630 PNG Rank Badge): 7 real-physics scenarios (12-lb drag, high-sticking, red lure depth, jumping bass, FG knot, bank sound, half-spool torque) scored 0–100.'),
         ('/trips/', 'Instant Trip Finder (804 Verified Waters): Filter global fishing trips by species, water type, and month with packing lists and Amazon gear kits.'),
-        ('/tools/', 'All 22 Free Fishing Calculators & Charts Hub: Searchable directory of agency-sourced rigging, weight, safety, tide, weather, and species tools.'),
+        ('/tools/', 'All 23 Free Fishing Calculators & Charts Hub: Searchable directory of agency-sourced rigging, weight, safety, tide, weather, and species tools.'),
         ('/near-me/', 'Fish Near Me Local Planner: Enter a town or ZIP for nearby verified waters, 7-day weather, and local tide stations.'),
         ('/tides/', '45-Day NOAA CO-OPS Tide Charts: Official high and low tide tables across 272 coastal stations.'),
         ('/tools/tides/', 'Live ZIP Tide Lookup: Instant nearest-station NOAA tidal predictions and tidal swing windows.'),

@@ -275,6 +275,8 @@ from boat_safety_checklist import install as install_boat_safety_checklist
 install_boat_safety_checklist(pages, ROOT, add)
 from angler_iq_quiz import install as install_angler_iq_quiz
 install_angler_iq_quiz(pages, ROOT, add)
+from tide_moon_bite_predictor import install as install_tide_moon_bite_predictor
+install_tide_moon_bite_predictor(pages, ROOT, add)
 from tools_hub import install as install_tools_hub
 print('tools hub', install_tools_hub(pages, ROOT, add))
 from benchmarks_dataset import write_dataset as write_benchmarks_dataset
