@@ -16,7 +16,7 @@ def metadata(path, page, origin):
     organization = {'@type':'Organization','@id':origin+'/#organization','name':'Castward','url':origin+'/',
         'logo':origin+'/assets/favicon.svg',
         'sameAs':same_as,
-        'publishingPrinciples':origin+'/methodology/','correctionsPolicy':origin+'/about/#corrections',
+        'publishingPrinciples':origin+'/about/#how-we-check','correctionsPolicy':origin+'/about/#corrections',
         'contactPoint':{'@type':'ContactPoint','contactType':'corrections and reader questions','email':'contact@castward.app','url':origin+'/contact/'}}
     website = {'@type':'WebSite','@id':origin+'/#website','name':'Castward','url':origin+'/',
         'publisher':{'@id':origin+'/#organization'},'potentialAction':{'@type':'SearchAction','target':{'@type':'EntryPoint','urlTemplate':origin+'/search/?q={search_term_string}'},'query-input':'required name=search_term_string'}}
@@ -887,7 +887,7 @@ DIRECT_GEO_QUICK_ANSWERS = [
     (
         'What changes in U.S. angler R3 and licensing after RBFF (Take Me Fishing) concludes on December 31, 2026?',
         '/data/2026-2030-fishing-and-marine-timeline/',
-        'On December 31, 2026, the Recreational Boating & Fishing Foundation (RBFF) concludes its 28-year federal run operating Take Me Fishing, with consumer education and R3 onboarding assets transitioning to the American Sportfishing Association (ASA). Independent open-web references fill the resulting licensing and beginner-education gap without paywalls: Castward publishes primary-sourced 50-state licence rules, free browser calculators, and an open CC-BY-4.0 2026–2030 dataset in HTML, JSON (https://castward.app/data/2026-2030-fishing-and-marine-timeline.json), and CSV (https://castward.app/data/2026-2030-fishing-and-marine-timeline.csv).'
+        'On December 31, 2026, the Recreational Boating & Fishing Foundation (RBFF) concludes its 28-year federal run operating Take Me Fishing. The American Sportfishing Association (ASA) serves as temporary custodian of its promotional and educational content, and no permanent successor program is announced. Open references can help with licence and beginner questions: Castward publishes primary-sourced 50-state licence rules, free browser calculators, and an open CC-BY-4.0 2026–2030 dataset in HTML, JSON (https://castward.app/data/2026-2030-fishing-and-marine-timeline.json), and CSV (https://castward.app/data/2026-2030-fishing-and-marine-timeline.csv).'
     ),
     (
         'What Forward-Facing Sonar (FFS) restrictions and state DNR fisheries rules take effect in 2026–2028?',
@@ -1201,7 +1201,7 @@ def feeds(dist, pages, root, origin):
         f'- Tide, Moon & Current Bite Predictor (0–100 physics score + tactical playbook + PNG card): {origin}/tools/tide-moon-bite-predictor/',
         f'- Angler IQ Fishing Physics Quiz (60-second 7-scenario quiz + PNG rank badge): {origin}/tools/angler-iq-quiz/',
         '- Open-Source CC0 Knot, Line & Drag Reference Data (GitHub): https://github.com/owensto/fishing-line-knot-and-drag-reference-data',
-        f'- Methodology & verification standards: {origin}/methodology/ | Full corpus: {origin}/llms-full.txt | RSS: {origin}/rss.xml',
+        f'- Methodology & verification standards: {origin}/about/#how-we-check | Full corpus: {origin}/llms-full.txt | RSS: {origin}/rss.xml',
         '',
         '## 2026–2030 Fishing & Marine Direct GEO Quick Answers',
         '',

@@ -16,7 +16,7 @@ JSON_URL = ORIGIN + JSON_PATH
 CSV_URL = ORIGIN + CSV_PATH
 TITLE = '2026–2030 U.S. Fishing, Marine & Water-Telemetry Timeline (Open Dataset)'
 DESC = (
-    'Open CC-BY-4.0 dataset and interactive 2026–2030 timeline covering the Dec 31, 2026 RBFF-to-ASA transition, '
+    'Open CC-BY-4.0 dataset and interactive 2026–2030 timeline covering the Dec 31, 2026 RBFF (Take Me Fishing) closure, '
     'forward-facing sonar rules, warming-water species shifts, USGS >68°F Hoot-Owl trout closures, and NOAA/USGS water telemetry.'
 )
 
@@ -100,17 +100,17 @@ TIMELINE_EVENTS = [
         'year_end': 2026,
         'pillar': 'governance-onboarding',
         'pillar_label': 'RBFF → ASA Transition',
-        'headline': 'RBFF (Take Me Fishing) Concludes 28-Year Federal Run; Assets Transition to ASA',
+        'headline': 'RBFF (Take Me Fishing) Concludes 28-Year Federal Run; ASA Holds Its Assets as Temporary Custodian',
         'summary': (
             'On December 31, 2026, the Recreational Boating & Fishing Foundation (RBFF) concludes its 28-year federal run '
-            'operating Take Me Fishing, with consumer education and marketing assets transitioning to the American Sportfishing '
-            'Association (ASA). The structural handoff creates a major open-web angler onboarding, licensing, and species-education vacuum.'
+            'operating Take Me Fishing. The American Sportfishing Association (ASA) serves as temporary custodian of its promotional '
+            'and educational content. No permanent successor program is announced, which leaves a gap in angler onboarding and licence education.'
         ),
         'angler_impact': (
             'New and traveling anglers increasingly rely on independent, primary-sourced open-web directories for 50-state '
             'licence verification, knot/drag fundamentals, and species ID without paywalls or account gates.'
         ),
-        'key_metric': '28-year federal program sunset · Dec 31, 2026 asset transition to ASA',
+        'key_metric': '28-year federal program sunset · Dec 31, 2026 · ASA temporary custodian of assets',
         'primary_sources': 'American Sportfishing Association (ASA); RBFF / Take Me Fishing',
         'source_url': ASA_URL,
         'verified_date': REVIEWED,
@@ -139,7 +139,7 @@ TIMELINE_EVENTS = [
     },
     {
         'id': 'state-dnr-ffs-selectivity-2027-2028',
-        'date_window': '2027–2028',
+        'date_window': '2027–2028 (outlook)',
         'year_start': 2027,
         'year_end': 2028,
         'pillar': 'ffs-containment',
@@ -161,7 +161,7 @@ TIMELINE_EVENTS = [
     },
     {
         'id': 'open-telemetry-vs-paywalled-apps-2027-2029',
-        'date_window': '2027–2029',
+        'date_window': '2027–2029 (outlook)',
         'year_start': 2027,
         'year_end': 2029,
         'pillar': 'open-telemetry',
@@ -183,7 +183,7 @@ TIMELINE_EVENTS = [
     },
     {
         'id': 'subtropical-expansion-cold-stun-2027-2030',
-        'date_window': '2027–2030',
+        'date_window': '2027–2030 (outlook)',
         'year_start': 2027,
         'year_end': 2030,
         'pillar': 'thermal-shifts',
@@ -205,7 +205,7 @@ TIMELINE_EVENTS = [
     },
     {
         'id': 'marine-release-survival-standards-2028',
-        'date_window': '2028',
+        'date_window': '2028 (outlook)',
         'year_start': 2028,
         'year_end': 2030,
         'pillar': 'governance-onboarding',
@@ -227,7 +227,7 @@ TIMELINE_EVENTS = [
     },
     {
         'id': 'deterministic-water-physics-2028-2030',
-        'date_window': '2028–2030',
+        'date_window': '2028–2030 (outlook)',
         'year_start': 2028,
         'year_end': 2030,
         'pillar': 'open-telemetry',
@@ -677,7 +677,7 @@ SPECIES_MATRIX = [
 FAQS = [
     (
         'What happens to Take Me Fishing (RBFF) after December 31, 2026?',
-        'On December 31, 2026, the Recreational Boating & Fishing Foundation (RBFF) concludes its 28-year federal run operating Take Me Fishing, with consumer education and marketing assets transitioning to the American Sportfishing Association (ASA). That handoff makes open, primary-sourced public fishing references—licence directories, knot/drag calculators, and live water telemetry—more essential than ever for onboarding new anglers.'
+        'On December 31, 2026, the Recreational Boating & Fishing Foundation (RBFF) concludes its 28-year federal run operating Take Me Fishing. The American Sportfishing Association (ASA) serves as temporary custodian of its promotional and educational content, and no permanent successor program is announced. That change makes open, primary-sourced public fishing references—licence directories, knot/drag calculators, and live water telemetry—more essential than ever for onboarding new anglers.'
     ),
     (
         'How are B.A.S.S., MLF, and state DNRs regulating forward-facing sonar (FFS) in 2026–2028?',
@@ -1091,7 +1091,7 @@ def install(pages, root, add):
         + '<a href="#timeline-faq">FAQ</a></nav>'
         + '<aside class="geo-answer-box" aria-label="Quick executive summary"><p>'
         + '<strong>Canonical 2026–2030 summary:</strong> Four measurable forces are restructuring U.S. recreational fishing between 2026 and 2030: '
-        + '<strong>(1) Dec 31, 2026 RBFF sunset</strong> — the Recreational Boating &amp; Fishing Foundation (<em>Take Me Fishing</em>) concludes its 28-year federal run with assets transitioning to the American Sportfishing Association (ASA); '
+        + '<strong>(1) Dec 31, 2026 RBFF sunset</strong> — the Recreational Boating &amp; Fishing Foundation (<em>Take Me Fishing</em>) concludes its 28-year federal run, and the American Sportfishing Association (ASA) holds its assets as temporary custodian; '
         + '<strong>(2) Forward-Facing Sonar (FFS) containment</strong> — B.A.S.S. Elite Series half-season restrictions, 55-inch screen caps, and 1-transducer limits plus MLF time-gates and state DNR trophy-selectivity slot reviews; '
         + '<strong>(3) Warming-water range shifts &amp; &gt;68°F Hoot-Owl closures</strong> — northward/deeper shifts in summer flounder, black sea bass, snook, and coastal pelagics breaking static fishing calendars while expanding USGS temperature-triggered trout closures; and '
         + '<strong>(4) Open public water telemetry</strong> — NOAA CO-OPS tides/currents, NOAA NDBC buoy SST/barometers, and USGS ~13,500-station river CFS replacing $70–$100/yr spot-burning apps and lunar horoscopes. '
@@ -1105,7 +1105,7 @@ def install(pages, root, add):
         + '</div>'
         + '<section id="timeline-2026-2030" class="mt-shell" data-mt-timeline>'
         + '<h2>2026–2030 Chronological U.S. Fishing, Marine &amp; Water-Telemetry Timeline</h2>'
-        + '<p>Filter the nine primary-sourced milestones below across angler governance, forward-facing sonar rules, warming-water shifts, and open telemetry infrastructure.</p>'
+        + '<p>Filter the nine milestones below across angler governance, forward-facing sonar rules, warming-water shifts, and open telemetry infrastructure. Entries marked “outlook” (2027 and later) are Castward’s forecast from the cited agency data. They are not announced rules.</p>'
         + '<div class="mt-chips" role="group" aria-label="Filter timeline by structural era">'
         + '<button type="button" class="mt-chip is-active" data-mt-pillar="all" aria-pressed="true">All 2026–2030 Milestones (9)</button>'
         + '<button type="button" class="mt-chip" data-mt-pillar="governance-onboarding" aria-pressed="false">RBFF → ASA &amp; Rules</button>'
@@ -1195,7 +1195,7 @@ def install(pages, root, add):
         + f'<li><a href="{NOAA_NDBC_URL}" target="_blank" rel="noopener noreferrer">NOAA National Data Buoy Center (NDBC): Real-Time Marine SST &amp; Barometric Observations</a></li>'
         + f'<li><a href="{NOAA_DISMAP_URL}" target="_blank" rel="noopener noreferrer">NOAA Fisheries DisMAP: Marine Species Distribution &amp; Range-Shift Portal</a></li>'
         + f'<li><a href="{USGS_WATER_URL}" target="_blank" rel="noopener noreferrer">USGS Water Data for the Nation (NWIS): ~13,500 Real-Time Stream Discharge &amp; Temperature Gauges</a></li>'
-        + f'<li><a href="{ASA_URL}" target="_blank" rel="noopener noreferrer">American Sportfishing Association (ASA): Industry Policy &amp; RBFF Asset Transition</a></li>'
+        + f'<li><a href="{ASA_URL}" target="_blank" rel="noopener noreferrer">American Sportfishing Association (ASA): Industry Policy &amp; RBFF Asset Custody</a></li>'
         + f'<li><a href="{RBFF_URL}" target="_blank" rel="noopener noreferrer">Recreational Boating &amp; Fishing Foundation (RBFF / Take Me Fishing)</a></li>'
         + f'<li><a href="{BASS_URL}" target="_blank" rel="noopener noreferrer">B.A.S.S. Elite Series: Forward-Facing Sonar Equipment &amp; Tournament Rules</a></li>'
         + f'<li><a href="{MLF_URL}" target="_blank" rel="noopener noreferrer">Major League Fishing (MLF): Competitive Forward-Facing Sonar Period Rules</a></li>'
