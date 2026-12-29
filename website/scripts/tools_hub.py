@@ -1,16 +1,19 @@
-"""Authoritative /tools/ hub indexing all 21 Castward fishing calculators, charts, and field tools."""
+"""Authoritative /tools/ hub indexing all 22 Castward fishing calculators, charts, quizzes, and field tools."""
 import json
 from html import escape as E
 from urllib.parse import urlencode
 from benchmarks_dataset import CSV_PATH, JSON_PATH, build_dataset
 
 PATH = '/tools/'
-MODIFIED = '2026-12-25'
+MODIFIED = '2026-12-29'
 TITLE = 'Fishing Calculators, Charts & Field Tools | Castward'
-DESC = 'Browse 21 free fishing calculators, safety charts, tide tools, and licence finders built from NOAA, USCG, FDA, FAO, and state DNR data.'
+DESC = 'Browse 22 free fishing calculators, interactive physics quiz, safety charts, tide tools, and licence finders built from NOAA, USCG, FDA, FAO, and state DNR data.'
 
 TOOLS = [
     # (path, category, name, summary, units, source_label, source_url)
+    ('/tools/angler-iq-quiz/', 'tackle', 'Angler IQ Fishing Physics Quiz (0–100)',
+     'Test 7 real fishing physics scenarios—12-lb drag, high-sticking, red lure depth, jumping bass, FG knots, bank sound, and half-spool torque—for a 1200×630 PNG Rank Badge.',
+     '0–100 IQ, 5 ranks, PNG badge', 'IGFA / NOAA / NIST', 'https://igfa.org/international-angling-rules/'),
     ('/tools/tides/', 'conditions', 'Live Tide Lookup',
      'Check 3-day NOAA station predictions where available, or a labelled modelled sea-level estimate elsewhere. Check the source shown in each result.',
      'Feet / metres (MLLW), local clock', 'NOAA CO-OPS', 'https://tidesandcurrents.noaa.gov/'),
@@ -77,15 +80,15 @@ TOOLS = [
 ]
 
 CAT_LABELS = [
-    ('all', 'All 21 tools'),
+    ('all', 'All 22 tools'),
     ('conditions', 'Tides, weather & moon (4)'),
-    ('tackle', 'Line, knots & tackle (9)'),
+    ('tackle', 'Line, knots, physics & tackle (10)'),
     ('fish', 'Fish size, yield & food safety (6)'),
     ('safety', 'Ice & boat safety (2)'),
 ]
 
 FAQS = [
-    ('Are all 21 Castward fishing calculators and charts free to use?',
+    ('Are all 22 Castward fishing calculators and charts free to use?',
      'Yes. Every calculator, unit converter, safety chart, and reference selector on Castward is free, runs directly in your browser without an account, and includes printable tables.'),
     ('Where do the numbers and rules in Castward tools come from?',
      'Every formula, threshold, and regulation links directly to its primary agency or technical standard, including NOAA CO-OPS, the National Weather Service, NASA lunar data, the U.S. Coast Guard (33 CFR Part 175 and Part 83), US FDA/EPA seafood advice, FAO Fisheries Technical Paper 309, NIST unit definitions, and state fish and wildlife agencies.'),
@@ -271,6 +274,7 @@ def install(pages, root, add):
     )
 
     embed_options = [
+        ('/tools/angler-iq-quiz/', 'Angler IQ Fishing Physics Quiz (0–100 + PNG Badge)'),
         ('/tools/fishing-drag-calculator/', 'Fishing Reel Drag Calculator'),
         ('/tools/fishing-knots/', 'Essential Fishing Knots Selector & 3D Guide'),
         ('/tools/fish-weight-calculator/', 'Fish Weight Calculator (Length & Girth)'),
@@ -383,10 +387,10 @@ def install(pages, root, add):
         f'<span class="eyebrow">FIELD CALCULATORS &amp; 2026 BENCHMARKS · UPDATED {MODIFIED}</span>'
         '<h1 style="margin:10px 0 12px">Free Fishing Calculators, Charts &amp; Field Tools</h1>'
         '<div class="geo-answer-box" style="margin:0 0 16px;padding:12px 14px;background:#f7f7ef;border-left:4px solid #173a2f;border-radius:8px;font-size:.96rem;line-height:1.5">'
-        '<strong>Direct answer:</strong> Castward provides 21 free browser fishing calculators and reference charts built directly from NOAA CO-OPS tide data, National Weather Service marine alerts, IGFA line classes, NIST SP 811 unit conversions, USCG 33 CFR 175 rules, FDA/EPA mercury tables, and all 50 US state wildlife agencies — with downloadable 2026 CSV/JSON benchmarks and zero account walls.'
+        '<strong>Direct answer:</strong> Castward provides 22 free browser fishing calculators, an interactive Angler IQ physics quiz, and reference charts built directly from NOAA CO-OPS tide data, National Weather Service marine alerts, IGFA line classes, NIST SP 811 unit conversions, USCG 33 CFR 175 rules, FDA/EPA mercury tables, and all 50 US state wildlife agencies — with downloadable 2026 CSV/JSON benchmarks and zero account walls.'
         '</div>'
         '<div class="cw-tools-jump" style="display:flex;flex-wrap:wrap;gap:10px">'
-        '<a class="btn cw-cta-coral small" href="#tools-hub-results">Browse 21 Tools ↓</a>'
+        '<a class="btn cw-cta-coral small" href="#tools-hub-results">Browse 22 Tools ↓</a>'
         '<a class="btn outline small" href="#tackle-checklist">Tackle Checklist</a>'
         '<a class="btn outline small" href="#benchmarks-dataset">2026 CSV / JSON</a>'
         '<a class="btn outline small" href="#embed-calculator">Embed &lt;/&gt;</a>'
@@ -402,7 +406,7 @@ def install(pages, root, add):
         '<button id="tools-hub-reset" type="button" class="chip">Reset filters</button>'
         '<div class="chips" role="group" aria-label="Filter fishing tools by category">'
         + filter_btns +
-        '</div><p id="tools-hub-count" class="small" role="status" aria-live="polite">Showing 21 of 21 fishing tools</p></div>'
+        '</div><p id="tools-hub-count" class="small" role="status" aria-live="polite">Showing 22 of 22 fishing tools</p></div>'
         '<p id="tools-hub-empty" hidden>No matching tool. Try a shorter search or reset the filters.</p>'
         '<div id="tools-hub-results" class="grid-3 cw-tools-grid">' + ''.join(cards) + '</div>'
         '</div></section>'
@@ -528,7 +532,7 @@ def install(pages, root, add):
         '</div></div>'
         '</div></section>'
         '<section class="section"><div class="wrap">'
-        '<h2>All 21 Castward Fishing Tools, Units &amp; Primary Data Sources</h2>'
+        '<h2>All 22 Castward Fishing Tools, Units &amp; Primary Data Sources</h2>'
         '<div class="field-table-scroll" role="region" tabindex="0" aria-label="Castward fishing tools comparison table">'
         '<table><thead><tr><th>Tool</th><th>Category</th><th>Units &amp; outputs</th><th>Primary data source</th></tr></thead>'
         '<tbody>' + ''.join(rows) + '</tbody></table></div>'
@@ -561,7 +565,7 @@ def install_context_ribbons(pages, trip_paths):
         ('/tools/fishing-knots/', 'Fishing knots guide', '6 SVG knots'),
         ('/tools/fishing-rigs-chart/', 'Fishing rigs selector', '8 core rigs'),
         ('/fishing-licenses/', 'Official licence fees', '50 states & world'),
-        ('/tools/', 'All 21 free tools', 'No account needed'),
+        ('/tools/', 'All 22 free tools', 'No account needed'),
     ]
     licence_links = [
         ('/near-me/', 'Fish near me planner', 'Local waters + forecast'),
@@ -569,7 +573,7 @@ def install_context_ribbons(pages, trip_paths):
         ('/tides/', '45-day NOAA tide charts', '272 coastal stations'),
         ('/tools/how-to-measure-a-fish/', 'Measure & slot checker', 'Legal length guide'),
         ('/tools/fishing-knots/', 'Fishing knots guide', '6 SVG knots'),
-        ('/tools/', 'All 21 free tools', 'Calculators & charts'),
+        ('/tools/', 'All 22 free tools', 'Calculators & charts'),
     ]
 
     def _render(eyebrow, heading, links):
@@ -580,7 +584,7 @@ def install_context_ribbons(pages, trip_paths):
         return (
             '<section class="wrap section cw-context-tools" aria-label="Free fishing tools">'
             f'<div class="section-head"><div><span class="eyebrow">{E(eyebrow)}</span><h2>{E(heading)}</h2></div>'
-            '<a class="link" href="/tools/">All 21 free tools ↗</a></div>'
+            '<a class="link" href="/tools/">All 22 free tools ↗</a></div>'
             f'<div class="cw-ctx-tools-grid">{items}</div>'
             '</section>'
         )
