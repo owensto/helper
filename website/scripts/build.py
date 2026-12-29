@@ -277,6 +277,10 @@ from angler_iq_quiz import install as install_angler_iq_quiz
 install_angler_iq_quiz(pages, ROOT, add)
 from tide_moon_bite_predictor import install as install_tide_moon_bite_predictor
 install_tide_moon_bite_predictor(pages, ROOT, add)
+from marine_timeline_hub import install as install_marine_timeline_hub, write_dataset as write_marine_timeline_dataset
+_marine_timeline = install_marine_timeline_hub(pages, ROOT, add)
+write_marine_timeline_dataset(DIST)
+print('marine timeline hub', _marine_timeline['summary']['timeline_milestones_count'], 'milestones,', _marine_timeline['summary']['species_matrix_count'], 'species')
 from tools_hub import install as install_tools_hub
 print('tools hub', install_tools_hub(pages, ROOT, add))
 from benchmarks_dataset import write_dataset as write_benchmarks_dataset

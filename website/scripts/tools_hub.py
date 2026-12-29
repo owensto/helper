@@ -423,6 +423,7 @@ def install(pages, root, add):
         '<div class="cw-dataset-downloads">'
         f'<a class="btn cw-cta-coral" href="{CSV_PATH}" download>Download CSV Dataset ↓</a>'
         f'<a class="btn outline" href="{JSON_PATH}" download>Download JSON Dataset ↓</a>'
+        '<a class="btn outline" href="/data/2026-2030-fishing-and-marine-timeline/">2026–2030 Marine &amp; Telemetry Timeline ↗</a>'
         '<a class="btn outline" href="https://github.com/owensto/fishing-line-knot-and-drag-reference-data" target="_blank" rel="noopener">GitHub Open Data (CC0) ↗</a>'
         '</div></div>'
         '<figure style="margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line,#d8d4c8);background:#0b253a">'

@@ -822,6 +822,7 @@ ANSWER_PAGES += [path for paths in MAX_1219_C1.values() for path in paths]
 ANSWER_PAGES.append('/fishing-licenses/ph/')
 ANSWER_PAGES.append('/tools/angler-iq-quiz/')
 ANSWER_PAGES.append('/tools/tide-moon-bite-predictor/')
+ANSWER_PAGES.append('/data/2026-2030-fishing-and-marine-timeline/')
 
 FIXED_GEO_QA = [
     (
@@ -927,6 +928,7 @@ def write_rss(dist, pages, origin):
     import xml.etree.ElementTree as ET
     rss_sections = [
         ('Fishing Tools', [
+            '/data/2026-2030-fishing-and-marine-timeline/',
             '/tools/tide-moon-bite-predictor/',
             '/tools/angler-iq-quiz/',
             '/tools/fishing-knots/',
@@ -1165,6 +1167,7 @@ def feeds(dist, pages, root, origin):
     topics.setdefault('Tools and calendars', [])
     topics['Tools and calendars'].insert(0, '/tools/angler-iq-quiz/')
     topics['Tools and calendars'].insert(0, '/tools/tide-moon-bite-predictor/')
+    topics['Tools and calendars'].insert(0, '/data/2026-2030-fishing-and-marine-timeline/')
     # Tide hub, then the state tide pages (the station pages are one click below).
     # Four discovered station answers lead the compact index. State hubs stay in llms-full.txt.
     topics['Tide charts'] = [
@@ -1179,6 +1182,7 @@ def feeds(dist, pages, root, origin):
         lines.append(f'- **{q_text}** {q_ans} ({origin + q_path})')
     lines += ['', '## Interactive Trip Finder, Tides, Solunar & 3D Rigging Tools', '']
     flagship_tools = [
+        ('/data/2026-2030-fishing-and-marine-timeline/', '2026–2030 U.S. Fishing, Marine & Water-Telemetry Timeline (Open CC-BY-4.0 Dataset + JSON/CSV): Primary-sourced timeline (Dec 31, 2026 RBFF→ASA transition, FFS containment, warming-water shifts, USGS >68°F Hoot-Owl closures, open NOAA/USGS telemetry) plus interactive 20-species thermal/current/barometer matrix.'),
         ('/tools/tide-moon-bite-predictor/', 'Tide, Moon & Current Bite Predictor (0–100 Physics Score + 1200×630 PNG Bite Card): Score moon spring/neap pull, tidal flow, barometer trend, water temp metabolism, and water type with a tactical lure/structure playbook.'),
         ('/tools/angler-iq-quiz/', 'Angler IQ Fishing Physics Challenge (60-Second Quiz + 1200×630 PNG Rank Badge): 7 real-physics scenarios (12-lb drag, high-sticking, red lure depth, jumping bass, FG knot, bank sound, half-spool torque) scored 0–100.'),
         ('/trips/', 'Instant Trip Finder (804 Verified Waters): Filter global fishing trips by species, water type, and month with packing lists and Amazon gear kits.'),
@@ -1240,6 +1244,9 @@ def feeds(dist, pages, root, origin):
         '',
         '## 2026 Primary-Sourced Fishing Benchmarks Dataset (CSV & JSON)',
         '',
+        f'- 2026–2030 U.S. Fishing, Marine & Water-Telemetry Timeline Hub (HTML + 20-species matrix): {origin}/data/2026-2030-fishing-and-marine-timeline/',
+        f'- Download 2026–2030 Fishing & Marine Timeline JSON (CC-BY-4.0): {origin}/data/2026-2030-fishing-and-marine-timeline.json',
+        f'- Download 2026–2030 Fishing & Marine Timeline CSV (CC-BY-4.0): {origin}/data/2026-2030-fishing-and-marine-timeline.csv',
         f'- Benchmarks hub & HTML tables: {origin}/tools/#benchmarks-dataset',
         f'- Download CSV (50 US state license fees, IGFA line classes, NIST diameters, 20-33% drag math & 6 agency knots): {origin}/data/castward-2026-fishing-benchmarks.csv',
         f'- Download JSON (structured machine-readable dataset with agency source URLs & check dates): {origin}/data/castward-2026-fishing-benchmarks.json',
@@ -1267,6 +1274,9 @@ def feeds(dist, pages, root, origin):
         'RSS 2.0 feed: ' + origin + '/rss.xml',
         'Downloadable 2026 Benchmarks Dataset (CSV): ' + origin + '/data/castward-2026-fishing-benchmarks.csv',
         'Downloadable 2026 Benchmarks Dataset (JSON): ' + origin + '/data/castward-2026-fishing-benchmarks.json',
+        '2026–2030 Fishing & Marine Timeline Dataset (HTML Hub): ' + origin + '/data/2026-2030-fishing-and-marine-timeline/',
+        '2026–2030 Fishing & Marine Timeline Dataset (JSON): ' + origin + '/data/2026-2030-fishing-and-marine-timeline.json',
+        '2026–2030 Fishing & Marine Timeline Dataset (CSV): ' + origin + '/data/2026-2030-fishing-and-marine-timeline.csv',
         'How we check facts and correct errors: ' + origin + '/about/',
         '',
         '## Direct GEO Quick Answers',
@@ -1279,6 +1289,9 @@ def feeds(dist, pages, root, origin):
         '## 2026 Primary-Sourced Fishing Benchmarks Dataset (CSV & JSON)',
         '',
         f'- Hub & HTML summary tables: {origin}/tools/#benchmarks-dataset',
+        f'- 2026–2030 Fishing, Marine & Water-Telemetry Timeline Hub (HTML): {origin}/data/2026-2030-fishing-and-marine-timeline/',
+        f'- 2026–2030 Fishing, Marine & Water-Telemetry Timeline (JSON): {origin}/data/2026-2030-fishing-and-marine-timeline.json',
+        f'- 2026–2030 Fishing, Marine & Water-Telemetry Timeline (CSV): {origin}/data/2026-2030-fishing-and-marine-timeline.csv',
         f'- Machine-readable CSV: {origin}/data/castward-2026-fishing-benchmarks.csv',
         f'- Machine-readable JSON: {origin}/data/castward-2026-fishing-benchmarks.json',
         f'- US state license fees, one row for each state (CSV): {origin}/data/castward-2026-us-state-fishing-license-fees.csv',
