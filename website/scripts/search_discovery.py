@@ -1246,7 +1246,7 @@ def feeds(dist, pages, root, origin):
         ('/fishing-licenses/', 'Official Fishing Licences (191 Jurisdictions): Direct links to official state, provincial, and national licence agencies.'),
         ('/fishing-licenses/non-resident-prices/', 'US Non-Resident Fishing License Cost Calculator: Interactive 50-state 3-day, 7-day, and annual price comparator with budget and expiry filters.'),
         ('/fishing-licenses/free-fishing-days/', 'US Free Fishing Days 2027 Finder: Interactive 48-state free-day filter by month and visitor eligibility plus Alaska and Hawaii rules.'),
-        ('/play/', 'Cast & Catch Free Fishing Game & 90s Weekly Derby: 34 real species across 6 waters with shareable derby scorecards.'),
+        ('/play/', 'Cast & Catch 5.0 Free Browser Fishing Simulator (No Download): Live sonar scope, dynamic tide & barometer fronts, active retrieve cadences, knot/drag presets, 3-stage Angler Cup tournament, Named Boss Leviathans & 90s Daily Derby across 34 real species.'),
     ]
     for path, note in flagship_tools:
         if path in pages:

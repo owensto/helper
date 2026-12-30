@@ -611,6 +611,7 @@ def install(pages, root, add):
         + '<section id="related-tools"><h2>Verify Local Tides, Moon Dates &amp; Tackle Math</h2>'
         + '<p>Combine your physics score with Castward’s live agency data tables and free field calculators:</p>'
         + '<ul>'
+        + '<li><a href="/play/">Cast &amp; Catch 5.0 Free Browser Fishing Simulator</a> — Practice spring/neap tide stages, falling pre-front barometer bites, active retrieve cadences, and live sonar reads across 6 waters with no download.</li>'
         + '<li><a href="/tools/free-fishing-days-2027/">2027 US Fishing License &amp; Free-Fishing-Day Finder (All 50 States)</a> — Compare resident/non-resident fees, 2027 free fishing weekends, and calculate 1–6 angler trip costs before you launch.</li>'
         + '<li><a href="/data/2026-2030-fishing-and-marine-timeline/">2026–2030 Fishing &amp; Marine Timeline (Open CC-BY-4.0 Dataset)</a> — Explore the 20-species thermal/current matrix, USGS &gt;68°F Hoot-Owl thresholds, and downloadable JSON/CSV data.</li>'
         + '<li><a href="/tools/angler-iq-quiz/">60-Second Angler IQ Fishing Physics Quiz</a> — Test 7 real on-the-water physics scenarios and earn a 0–100 Rank Badge.</li>'

@@ -138,6 +138,97 @@
   {id:'mid',name:'Balanced line',text:'No change.',level:1},
   {id:'heavy',name:'Heavy line',text:'The line wears 35% slower. Fish come slower and fewer rare fish bite.',level:8}
  ];
+ const knots=[
+  {id:'palomar',name:'Palomar 95%',strength:1.12,hookup:.08,action:1,stealth:1,detail:'95% knot retention and reliable hooksets under heavy drag.'},
+  {id:'fg',name:'FG Slim Leader',strength:1.06,hookup:.05,action:1.12,stealth:1.15,detail:'Ultra-slim braid-to-fluoro join; boosts cast stealth and glide.'},
+  {id:'loop',name:'Non-Slip Loop',strength:.95,hookup:.12,action:1.24,stealth:1.05,detail:'Free-swinging lure action (+24% attraction) and fast hook-up.'}
+ ];
+ const dragPresets=[
+  {id:'safe22',name:'Safe 22% Drag',wear:1.28,reel:.96,tension:.88,detail:'Protects light line against red-zone wear at steady reel speed.'},
+  {id:'strike30',name:'Strike 30% Drag',wear:.82,reel:1.22,tension:1.15,detail:'Turns big fish 22% faster with steeper red-zone line strain.'}
+ ];
+ function rigEffects(more){
+  const k=knots.find(x=>x.id===more?.knot)||knots[0],d=dragPresets.find(x=>x.id===more?.drag)||dragPresets[0];
+  return {knot:k,drag:d,strength:k.strength,hookup:k.hookup,action:k.action,stealth:k.stealth,wear:Math.round(d.wear*k.strength*100)/100,reel:d.reel,tension:d.tension};
+ }
+ function recordBoss(s,more,bossId){
+  const boss=Array.isArray(G.bosses)?G.bosses.find(b=>b.id===bossId):null;
+  if(!boss)return {first:false,coins:0,boss:null};
+  if(!Array.isArray(more.bosses))more.bosses=[];
+  const first=!more.bosses.includes(boss.id);
+  if(first)more.bosses.push(boss.id);
+  const coins=first?boss.coinBonus:Math.round(boss.coinBonus*.4);
+  s.coins+=coins;return {first,coins,boss};
+ }
+ const cupRounds=[
+  {id:'qualifier',stage:1,name:'River Qualifier',water:'river',casts:5,advanceTop:3,medal:'bronze',medalName:'Bronze Qualifier Medal',purse:[160,100,60]},
+  {id:'semifinal',stage:2,name:'Flats Semi-Final',water:'flats',casts:5,advanceTop:2,medal:'silver',medalName:'Silver Semi-Final Medal',purse:[280,170,90]},
+  {id:'championship',stage:3,name:'Offshore Championship',water:'offshore',casts:5,advanceTop:1,medal:'gold',medalName:'Gold Angler Cup Trophy',purse:[550,320,180]}
+ ];
+ const cupRivals=[
+  {id:'elena',name:'Capt. Elena Vance',skill:.88},
+  {id:'ray',name:'Mako Ray Sato',skill:.78},
+  {id:'cole',name:'Tidewalker Cole',skill:.68},
+  {id:'tess',name:'Braidmaster Tess',skill:.58}
+ ];
+ function cupCreate(date='2026-12-30',seedExtra=0){
+  const rng=G.random(G.seed('angler-cup-'+date+'-'+seedExtra));
+  const rivals=cupRivals.map(r=>{
+   const rounds=cupRounds.map(rd=>{
+    const pool=G.species.filter(s=>s.water===rd.water);
+    const casts=[];
+    for(let i=0;i<rd.casts;i++){
+     if(rng()>.78+r.skill*.14){casts.push({weight:0,species:'Missed'});continue;}
+     const sp=G.choose(rd.water,r.skill*.6,'spinner',rng)||pool[0];
+     const spec=G.specimen(sp,rng,r.skill*.35);
+     casts.push({weight:Math.round(spec.weight*100)/100,species:sp.name});
+    }
+    return casts;
+   });
+   return {id:r.id,name:r.name,skill:r.skill,rounds};
+  });
+  return {active:true,date,round:0,cast:0,playerCasts:[],playerBag:0,totalBag:0,rivals,history:[],finished:false,champion:false,lastRound:null};
+ }
+ function cupStandings(cup,roundIdx=cup.round,castsCount=cup.cast){
+  const rd=cupRounds[roundIdx]||cupRounds[0];
+  const rows=[{id:'player',name:'You',isPlayer:true,bag:Math.round(cup.playerBag*100)/100,catches:cup.playerCasts.filter(c=>c.weight>0).length}];
+  for(const r of cup.rivals){
+   const slice=(r.rounds[roundIdx]||[]).slice(0,castsCount);
+   const bag=Math.round(slice.reduce((a,c)=>a+c.weight,0)*100)/100;
+   rows.push({id:r.id,name:r.name,isPlayer:false,bag,catches:slice.filter(c=>c.weight>0).length,last:slice[slice.length-1]||null});
+  }
+  rows.sort((a,b)=>b.bag-a.bag||(a.isPlayer?-1:b.isPlayer?1:0));
+  const playerRank=rows.findIndex(x=>x.isPlayer)+1;
+  return {round:rd,castsDone:castsCount,list:rows,playerRank};
+ }
+ function cupRecordCast(cup,weightKg=0,speciesName=''){
+  const rd=cupRounds[cup.round];
+  if(!cup||cup.finished||!rd||cup.cast>=rd.casts)return {...cupStandings(cup),roundComplete:true};
+  const w=typeof weightKg==='number'&&Number.isFinite(weightKg)&&weightKg>0?Math.round(weightKg*100)/100:0;
+  cup.cast++;cup.playerBag=Math.round((cup.playerBag+w)*100)/100;cup.totalBag=Math.round((cup.totalBag+w)*100)/100;
+  cup.playerCasts.push({cast:cup.cast,weight:w,species:w>0?(speciesName||'Catch'):'Missed'});
+  return {...cupStandings(cup),roundComplete:cup.cast>=rd.casts};
+ }
+ function cupResolveRound(s,more,cup){
+  const rd=cupRounds[cup.round],st=cupStandings(cup,cup.round,rd.casts),rank=st.playerRank;
+  const purse=rd.purse[rank-1]||25;
+  const passed=rank<=rd.advanceTop,hasNext=cup.round<cupRounds.length-1,advanced=passed&&hasNext,champion=passed&&!hasNext;
+  let medalEarned=null;
+  if(passed||rank<=3){
+   if(!more.cups)more.cups={wins:0,medals:[],bestBag:0};
+   if(passed&&!more.cups.medals.includes(rd.medal))more.cups.medals.push(rd.medal);
+   medalEarned=passed?rd.medalName:null;
+  }
+  if(!more.cups)more.cups={wins:0,medals:[],bestBag:0};
+  if(champion)more.cups.wins++;
+  if(cup.totalBag>more.cups.bestBag)more.cups.bestBag=Math.round(cup.totalBag*100)/100;
+  s.coins+=purse;
+  const summary={stage:rd.stage,roundId:rd.id,roundName:rd.name,water:rd.water,rank,playerBag:cup.playerBag,totalBag:cup.totalBag,purse,passed,advanced,champion,medalEarned,nextRound:advanced?cupRounds[cup.round+1]:null,standings:st.list};
+  cup.history.push(summary);cup.lastRound=summary;
+  if(advanced){cup.round++;cup.cast=0;cup.playerBag=0;cup.playerCasts=[];}
+  else{cup.finished=true;cup.active=false;cup.champion=champion;}
+  return summary;
+ }
  const unlocks={depth:3,session:4,workshop:5,setup:8};
  const waterIds=()=>Object.keys(G.waters);
  function moreRestore(raw){
@@ -145,9 +236,13 @@
   for(const u of upgrades)up[u.id]=natural(d.up?.[u.id],u.costs.length);
   for(const w of waterIds())stars[w]=natural(d.stars?.[w],3);
   const dd=d.daily&&typeof d.daily==='object'?d.daily:{};
+  const cp=d.cups&&typeof d.cups==='object'?d.cups:{};
   return {v:1,depth:[0,1,2].includes(d.depth)?d.depth:1,setup:setups.some(x=>x.id===d.setup)?d.setup:'mid',up,scent:natural(d.scent,15),leader:natural(d.leader,3),stars,starsSeeded:d.starsSeeded===true,
    best:typeof d.best==='number'&&Number.isFinite(d.best)&&d.best>0?Math.min(d.best,100000):0,sessions:natural(d.sessions),swap:typeof d.swap==='string'?d.swap.slice(0,40):'',rank:typeof d.rank==='string'?d.rank.slice(0,40):'',
-   daily:{date:validDay(dd.date)?dd.date:'',n:[0,1].map(i=>natural(dd.n?.[i],9)),ids:[0,1].map(i=>Array.isArray(dd.ids?.[i])?dd.ids[i].filter(x=>typeof x==='string').slice(0,9):[]),paid:[0,1].map(i=>dd.paid?.[i]===true),bonus:dd.bonus===true}};
+   daily:{date:validDay(dd.date)?dd.date:'',n:[0,1].map(i=>natural(dd.n?.[i],9)),ids:[0,1].map(i=>Array.isArray(dd.ids?.[i])?dd.ids[i].filter(x=>typeof x==='string').slice(0,9):[]),paid:[0,1].map(i=>dd.paid?.[i]===true),bonus:dd.bonus===true},
+   knot:knots.some(x=>x.id===d.knot)?d.knot:'palomar',drag:dragPresets.some(x=>x.id===d.drag)?d.drag:'safe22',
+   bosses:Array.isArray(d.bosses)?[...new Set(d.bosses.filter(id=>Array.isArray(G.bosses)&&G.bosses.some(b=>b.id===id)))]:[],
+   cups:{wins:natural(cp.wins,10000),medals:Array.isArray(cp.medals)?[...new Set(cp.medals.filter(m=>['bronze','silver','gold'].includes(m)))]:[],bestBag:typeof cp.bestBag==='number'&&Number.isFinite(cp.bestBag)&&cp.bestBag>0?Math.min(cp.bestBag,100000):0}};
  }
  function upgrade(s,more,id){const u=upgrades.find(x=>x.id===id);if(!u)return false;const lv=more.up[id],cost=u.costs[lv];if(cost===undefined||s.coins<cost)return false;s.coins-=cost;more.up[id]=lv+1;return true;}
  function supply(s,more,id){const x=supplies.find(x=>x.id===id);if(!x||s.coins<x.cost||more[id]+x.add>x.max)return false;s.coins-=x.cost;more[id]+=x.add;return true;}
@@ -198,6 +293,7 @@
  function sessionEnd(s,more,weight,n){const best=n>0&&weight>more.best,coins=n*15+(best?150:0);if(best)more.best=Math.round(weight*100)/100;more.sessions++;s.coins+=coins;return {coins,best};}
  quests.push({id:'depths3',text:'Land a fish at each hook depth',need:3,coins:100,depths:true,req:'depth'},{id:'net1',text:'Net a trophy fish at the first try',need:1,coins:120,on:e=>e.net});
  const api={gear,level,firstCast,nextGoal,restore,targets,effects,buy,travel,visit,land,weekly,quests,questOf,questPick,questRestore,questEvent,bonus,streakPct,
-  depths,depthOf,depthWeight,lureDepth,upgrades,supplies,setups,unlocks,moreRestore,upgrade,supply,tune,trophyAt,starPay,waterStars,starsClaim,ranks,rank,rankPoints,xpScale,dailyPool,dailySet,dailyEvent,dailyCoins,dailyBonus,sessionEnd,questSwap};
+  depths,depthOf,depthWeight,lureDepth,upgrades,supplies,setups,unlocks,moreRestore,upgrade,supply,tune,trophyAt,starPay,waterStars,starsClaim,ranks,rank,rankPoints,xpScale,dailyPool,dailySet,dailyEvent,dailyCoins,dailyBonus,sessionEnd,questSwap,
+  knots,dragPresets,rigEffects,recordBoss,cupRounds,cupRivals,cupCreate,cupStandings,cupRecordCast,cupResolveRound};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else scope.CastwardCareer=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

@@ -79,14 +79,15 @@ CURATED_KITS = {
         ],
     },
     '/tools/fishing-calendar/': {
-        'eyebrow': 'TRIP PLANNING GEAR',
-        'title': 'Gear for dialing in seasonal fishing windows',
-        'intro': 'Pack adaptable tackle storage and eye protection for dawn, dusk, and changing seasonal light.',
+        'eyebrow': 'PLAN & PACK · TIDE & SEASON GEAR',
+        'title': 'Water-matched gear for dialing in spring, neap, and seasonal windows',
+        'intro': 'Match your selected calendar date with low-glare optics, moving-current line and leaders, and dry tackle storage.',
+        'modified': '2026-12-30',
         'items': [
-            ('Polarized Fishing Sunglasses', 'polarized amber fishing sunglasses uv protection', 'Cuts glare at low sun angles so you can track shallow structure and cruising fish.'),
-            ('Waterproof Fishing Tackle Backpack', 'waterproof fishing tackle backpack tray storage', 'Keeps seasonal lure trays organized and dry for bank, pier, or boat outings.'),
-            ('Protective Rod & Reel Travel Tube', 'hard case fishing rod reel travel tube', 'Protects multi-piece rods when traveling for peak seasonal runs.'),
-            ('Waterproof Fishing Logbook', 'waterproof fishing logbook journal weather tide', 'Tracks moon phases, water temps, barometric trends, and productive lures year over year.'),
+            ('Polarized Copper/Amber Fishing Sunglasses', 'polarized copper amber fishing sunglasses uv protection', 'Cuts glare at low sun angles so you can track tidal seams, shallow structure, and cruising fish.'),
+            ('PowerPro Braided Line + Fluorocarbon Leader', 'PowerPro braided fishing line fluorocarbon leader', 'Zero-stretch mainline and abrasion-resistant leader built for both heavy spring-tide rips and clear neap-tide finesse.'),
+            ('Waterproof Roll-Top Tackle Dry Bag (20L)', 'waterproof roll top dry bag 20l fishing tackle', 'Keeps seasonal lure trays, licenses, and spare layers dry across piers, banks, and skiffs.'),
+            ('Waterproof Fishing Logbook & Tide Journal', 'waterproof fishing logbook journal weather tide', 'Tracks moon phases, spring/neap tide windows, barometric fronts, and productive lures year over year.'),
         ],
     },
     '/tools/tides/': {

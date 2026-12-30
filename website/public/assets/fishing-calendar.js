@@ -68,17 +68,66 @@
       results.replaceChildren(...list.map(p => { const b = document.createElement('button'); b.type = 'button'; b.textContent = p.name; b.addEventListener('click', () => setPlace(p)); return b; }));
     } catch { pstatus.textContent = 'The search could not load. Try again.'; }
   });
+  const PACK_KITS = {
+    spring: {
+      label: 'Spring-tide moving water kit',
+      items: [
+        ['1/2–2 oz Swimbait & Jighead Assortment (cuts heavier tidal current)', 'saltwater jig head paddle tail swimbait kit', 'spring-jigs'],
+        ['20–30 lb Fluorocarbon Leader Spool (abrasion around bars & rips)', 'Seaguar Blue Label fluorocarbon leader 25 lb', 'spring-leader'],
+        ['Polarized Copper/Green-Mirror Sunglasses (tracks tidal seams)', 'polarized copper green mirror saltwater fishing sunglasses', 'spring-optics']
+      ]
+    },
+    neap: {
+      label: 'Neap-tide moderate-flow finesse kit',
+      items: [
+        ['1/8–1/4 oz Finesse Ned & Hair Jigs (subtle moderate-current action)', 'finesse ned rig tungsten jig head assortment', 'neap-finesse'],
+        ['8–15 lb Low-Vis Fluorocarbon Leader (clear slack-water stealth)', 'Seaguar fluorocarbon fishing leader 12 lb', 'neap-leader'],
+        ['Waterproof Fishing Tackle Backpack / Dry Bag', 'waterproof fishing tackle dry bag 20l', 'neap-drybag']
+      ]
+    },
+    transition: {
+      label: 'All-water transition & dawn/dusk kit',
+      items: [
+        ['Polarized Amber/Copper Sunglasses (low-angle sunrise & sunset glare)', 'polarized amber fishing sunglasses uv protection', 'day-optics'],
+        ['15–20 lb Braided Mainline + Fluorocarbon Leader', 'PowerPro braided fishing line 15 lb 300 yard', 'day-braid'],
+        ['Stainless Pliers, Braid Cutters & Digital Scale', 'stainless fishing pliers braid cutter digital scale', 'day-pliers']
+      ]
+    }
+  };
+  function packCardHTML(date, exact, f) {
+    const mode = exact ? (exact.phase === 'new' || exact.phase === 'full' ? 'spring' : 'neap')
+      : (f !== null && (f < 0.08 || f > 0.92 || Math.abs(f - 0.5) < 0.08)) ? 'spring'
+      : (f !== null && (Math.abs(f - 0.25) < 0.08 || Math.abs(f - 0.75) < 0.08)) ? 'neap' : 'transition';
+    const kit = PACK_KITS[mode];
+    const stageText = mode === 'spring' ? 'Spring-tide moving water' : mode === 'neap' ? 'Neap-tide moderate flow' : 'Mid-cycle tide & weather window';
+    const listHtml = kit.items.map(([label, query, slug], idx) => {
+      const href = 'https://www.amazon.com/s?k=' + encodeURIComponent(query) + '&tag=mediaatlas08-20&ascsubtag=' + encodeURIComponent('castward_fishing-calendar_' + slug);
+      return '<li><label><input type="checkbox" id="cal-pack-' + mode + '-' + idx + '"> <span>' + esc(label) + '</span></label>'
+        + ' <a href="' + href + '" target="_blank" rel="sponsored nofollow noopener noreferrer" data-outbound="shopping" data-amz-product="' + slug + '" data-track-src="cal-selected-day">Gear ↗</a></li>';
+    }).join('');
+    return '<div class="cal-pack-card">'
+      + '<h4>Plan &amp; Pack This Day</h4>'
+      + '<p class="small"><strong>' + esc(stageText) + ':</strong> ' + esc(kit.label) + '</p>'
+      + '<div class="cal-pack-actions">'
+      + '<a class="btn" href="/tools/tide-moon-bite-predictor/">Score bite window (0–100)</a>'
+      + '<a class="btn btn-ghost" href="/tools/free-fishing-days-2027/">2027 Free Fishing Days</a>'
+      + '<a class="btn btn-ghost" href="/play/">Practice this tide stage in Cast &amp; Catch</a>'
+      + '</div>'
+      + '<ul class="cal-pack-list" aria-label="Water-matched 3-item gear checklist">' + listHtml + '</ul>'
+      + '<div class="cal-pack-util"><a class="link" href="/tides/">NOAA Tide charts ↗</a> · <a class="link" href="/tools/weather/">7-day weather ↗</a></div>'
+      + '</div>';
+  }
   function show(date) {
     shown = date;
     picked = key(date);
     grid.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.key === picked)));
     const noon = new Date(date.getFullYear(), date.getMonth(), date.getDate(), 12), f = cycle(noon), exact = byDay.get(picked);
-    const next = phases.find(p => p.at > noon), days = next ? Math.round((next.at - noon) / 86400000) : null;
+    const next = phases.find(p => p.at > noon);
     panel.innerHTML = moon(f, 96) + '<h3>' + date.toLocaleDateString([], {weekday: 'long', month: 'long', day: 'numeric'}) + '</h3>'
       + (f === null ? '<p>No moon data for this date.</p>' : '<p><strong>' + (exact ? LABEL[exact.phase] + ' at ' + time(exact.at) : name(f)) + '</strong> · about ' + Math.round((1 - Math.cos(2 * Math.PI * f)) / 2 * 100) + '% lit at noon (estimate)</p>')
       + (exact ? '<p>' + (exact.phase === 'new' || exact.phase === 'full' ? 'Spring tides: the tidal range is slightly larger near this date.' : 'Neap tides: the tidal range is moderate near this date.') + '</p>' : next ? '<p>Next: ' + LABEL[next.phase] + ' on ' + next.at.toLocaleDateString([], {weekday: 'long', month: 'long', day: 'numeric'}) + '.</p>' : '')
       + sunHTML(date)
-      + '<a class="btn" href="/tides/">Tide charts</a><a class="btn" href="/tools/weather/">Weather</a>';
+      + packCardHTML(date, exact, f);
   }
   function draw() {
     title.textContent = view.toLocaleDateString([], {month: 'long', year: 'numeric'});

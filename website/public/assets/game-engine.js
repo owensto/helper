@@ -101,6 +101,77 @@
   function specimen(s,rng=Math.random,quality=0){const u=clamp(Math.pow(rng(),1.65)*.85+quality*.15),length=Math.round(s.min+(s.max-s.min)*u);return {length,weight:Math.max(.01,Math.round(weightAt(s,length)*(.94+rng()*.12)*100)/100),size:u};}
   function fightProfile(s,size=.5){const jumper=['trout','salmon','billfish','sail','mahi'].includes(s.shape);return {duration:(s.rarity==='legendary'?1.6:s.rarity==='rare'?1.25:1)*(1+size*.6),run:s.id==='atlantic-tarpon'?4.8:s.shape==='salmon'?4.2:s.shape==='tuna'?5:2.8,jump:jumper,force:s.shape==='tuna'||s.shape==='sturgeon'?1.35:1+size*.2};}
   const slams=[{id:'flats-slam',name:'Flats grand slam',ids:['bonefish','permit','atlantic-tarpon'],path:'/fishing-lingo/#florida-keys'}];
-  const api={weightAt,specimen,fightProfile,slams,waters,species,lures,clamp,seed,random,daily,choose,points,restore,validCatch};
+  // ---- Cast & Catch 5.0: Dynamic Tide/Thermocline + Barometric Conditions, Active Cadence, Boss Leviathans ----
+  const COASTAL=['flats','reef','offshore'];
+  const TIDE_STAGES=[
+    {id:'spring-flood',name:'Spring Incoming Flood',strikeBonus:.2,depthShift:-1,biteWindow:'Peak Flood Bite',icon:'🌊'},
+    {id:'high-slack',name:'Peak High Slack',strikeBonus:.04,depthShift:0,biteWindow:'Slack Window',icon:'⚓'},
+    {id:'falling-rip',name:'Falling Rip Current',strikeBonus:.16,depthShift:0,biteWindow:'Rip Seam Bite',icon:'🌊'},
+    {id:'neap-low',name:'Neap Low',strikeBonus:-.05,depthShift:1,biteWindow:'Channel Hold',icon:'〰️'}
+  ];
+  const FRESH_REGIMES=[
+    {id:'warm-turn',name:'Warm Surface Turn',strikeBonus:.16,depthShift:-1,biteWindow:'Surface Window',icon:'🌡️'},
+    {id:'mid-thermo',name:'Mid-Depth Thermocline',strikeBonus:.08,depthShift:0,biteWindow:'Thermocline Hold',icon:'🌡️'},
+    {id:'deep-struct',name:'Deep Structure Hold',strikeBonus:.02,depthShift:1,biteWindow:'Drop-Off Bite',icon:'⬇️'},
+    {id:'cold-lock',name:'Post-Front Cold Lock',strikeBonus:-.08,depthShift:1,biteWindow:'Finesse Bite',icon:'❄️'}
+  ];
+  const BARO_TRENDS=[
+    {id:'falling',name:'Falling Pre-Front 29.74 inHg',short:'29.74 inHg ↓',inHg:29.74,strikeMult:1.25,depthShift:-1,rarityBonus:.04},
+    {id:'steady',name:'Steady 29.96 inHg',short:'29.96 inHg →',inHg:29.96,strikeMult:1,depthShift:0,rarityBonus:0},
+    {id:'high',name:'High Bluebird 30.26 inHg',short:'30.26 inHg ↑',inHg:30.26,strikeMult:.85,depthShift:1,rarityBonus:-.02}
+  ];
+  const MOONS=['New Moon','Waxing Crescent','First Quarter','Waxing Gibbous','Full Moon','Waning Gibbous','Last Quarter','Waning Crescent'];
+  function moonOf(date){
+    const ms=Date.parse(typeof date==='string'&&/^\d{4}-\d{2}-\d{2}/.test(date)?date.slice(0,10)+'T12:00:00Z':'2026-12-30T12:00:00Z');
+    const days=(ms-Date.UTC(2026,11,9,0,52))/86400000,frac=(((days%29.530588)+29.530588)%29.530588)/29.530588;
+    const idx=Math.floor(frac*8)%8;
+    return {name:MOONS[idx],phase:frac,spring:idx===0||idx===4};
+  }
+  function conditionsOf(date,light=0,water='river',shift=0){
+    const w=waters[water]?water:'river',d=typeof date==='string'&&date?date.slice(0,10):'2026-12-30';
+    const coastal=COASTAL.includes(w),lv=Number.isFinite(+light)?Math.floor(+light):0,sh=Number.isFinite(+shift)?Math.floor(+shift):0;
+    const h=seed('cond-'+d+'-'+w),list=coastal?TIDE_STAGES:FRESH_REGIMES;
+    const mod=(n,m)=>((n%m)+m)%m;
+    const regime=list[mod(h+lv+sh,list.length)],baro=BARO_TRENDS[mod((h>>>4)+sh,BARO_TRENDS.length)],moon=moonOf(d);
+    const optimalDepth=clamp(1+regime.depthShift+baro.depthShift,0,2);
+    const optimalDepthName=['Shallow','Mid','Deep'][optimalDepth],recommendedLure=['fly','spinner','jig'][optimalDepth];
+    const strikeRate=Math.round(baro.strikeMult*(1+regime.strikeBonus+(moon.spring&&coastal?.06:0))*100)/100;
+    const biteWindow=baro.id==='falling'?'Prime Pre-Front':baro.id==='high'?'Deep Picky':regime.biteWindow;
+    const thermoclineY=optimalDepth===0?.34:optimalDepth===1?.56:.74;
+    return {water:w,coastal,date:d,light:lv,shift:sh,regime,regimeName:regime.name,tideStage:coastal?regime.name:null,thermoclineRegime:coastal?null:regime.name,barometer:baro,baroName:baro.name,inHg:baro.inHg,moon,optimalDepth,optimalDepthName,recommendedLure,strikeRate,lureBonus:.08,rarityBonus:baro.rarityBonus,biteWindow,thermoclineY,pill:regime.name+' • '+baro.short+' • '+biteWindow};
+  }
+  const cadences={
+    twitch:{id:'twitch',name:'Twitch-Pause Dead-Stop',interval:.72,window:.24,target:3,lure:'spinner',detail:'Tap rhythmically every 0.7s with a dead-stop pause.'},
+    jig:{id:'jig',name:'Jig Lift-Drop',interval:1.02,window:.28,target:2,lure:'jig',detail:'Lift and let the metal jig flutter every 1.0s.'},
+    strip:{id:'strip',name:'Surface Strip',interval:.48,window:.18,target:4,lure:'fly',detail:'Brisk surface strips every 0.5s.'}
+  };
+  function cadenceForLure(lureId){return lureId==='fly'?cadences.strip:lureId==='jig'?cadences.jig:cadences.twitch;}
+  function evalCadence(lureId,cadenceId,syncHits=0){
+    const ideal=cadenceForLure(lureId),matched=ideal.id===(cadenceId||ideal.id),hits=clamp(Math.floor(syncHits||0),0,5);
+    return {ideal:ideal.id,matched,hits,reactionMult:Math.round((1+hits*(matched?.14:.06))*100)/100,trophyBonus:Math.round(hits*(matched?.035:.01)*1000)/1000,rarityBonus:Math.round(hits*(matched?.025:.008)*1000)/1000};
+  }
+  const bosses=[
+    {id:'copperback-king',name:'"Copperback King" Steelhead',speciesId:'rainbow-trout',water:'river',phases:3,staminaMult:1.45,coinBonus:220,lore:'Sea-run chrome titan of Cedar Reach.'},
+    {id:'ironjaw-muskie',name:'"Ironjaw" Muskellunge',speciesId:'muskellunge',water:'lake',phases:3,staminaMult:1.5,coinBonus:250,lore:'Apex predator patrolling Pine Hollow drop-offs.'},
+    {id:'old-ironsides',name:'"Old Ironsides" Lake Sturgeon',speciesId:'lake-sturgeon',water:'ice',phases:3,staminaMult:1.55,coinBonus:260,lore:'Armored ancient holding beneath the north ice.'},
+    {id:'icebreaker-walleye',name:'"Icebreaker" Walleye',speciesId:'walleye',water:'ice',phases:3,staminaMult:1.4,coinBonus:200,lore:'Low-light trophy prowling winter weedlines.'},
+    {id:'mangrove-ghost',name:'"Mangrove Ghost" Snook',speciesId:'common-snook',water:'flats',phases:3,staminaMult:1.45,coinBonus:240,lore:'Silver ambush phantom on Turtle Key flats.'},
+    {id:'coral-crusher',name:'"Coral Crusher" Goliath Grouper',speciesId:'grouper',water:'reef',phases:3,staminaMult:1.55,coinBonus:260,lore:'Reef-ledge juggernaut that dives straight for coral.'},
+    {id:'midnight-express',name:'"Midnight Express" Black Marlin',speciesId:'black-marlin',water:'offshore',phases:3,staminaMult:1.65,coinBonus:320,lore:'Bluewater locomotive tearing across The Blue Mile.'}
+  ];
+  function bossFor(water,rng=Math.random){const list=bosses.filter(b=>b.water===water);const pool=list.length?list:bosses;return pool[Math.floor(clamp(rng(),0,.9999)*pool.length)];}
+  function bossSpecimen(boss,rng=Math.random){
+    const b=typeof boss==='string'?bosses.find(x=>x.id===boss)||bossFor(boss,rng):boss||bosses[0];
+    const sp=species.find(s=>s.id===b.speciesId);const u=.98+clamp(rng(),0,1)*.02;
+    const length=Math.min(sp.max,Math.max(sp.min,Math.round(sp.min+(sp.max-sp.min)*u)));
+    const weight=Math.max(.01,Math.round(weightAt(sp,length)*(1.02+clamp(rng(),0,1)*.06)*100)/100);
+    return {boss:b,sp,length,weight,size:u};
+  }
+  function bossFightProfile(boss,size=.99){
+    const b=typeof boss==='string'?bosses.find(x=>x.id===boss)||bosses[0]:boss||bosses[0];
+    const sp=species.find(s=>s.id===b.speciesId),base=fightProfile(sp,clamp(size,.95,1));
+    return {...base,duration:Math.round(base.duration*b.staminaMult*100)/100,force:Math.round(base.force*1.12*100)/100,boss:true,bossId:b.id,phases:b.phases||3,phaseThresholds:[.66,.33,0],phaseNames:['Opening Surge','Deep Run Phase','Final Stand']};
+  }
+  const api={weightAt,specimen,fightProfile,slams,waters,species,lures,clamp,seed,random,daily,choose,points,restore,validCatch,conditionsOf,moonOf,cadences,cadenceForLure,evalCadence,bosses,bossFor,bossSpecimen,bossFightProfile};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;else scope.CastwardGame=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

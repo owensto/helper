@@ -15,3 +15,14 @@
 @media(max-width:800px){.cal-layout{grid-template-columns:1fr}.cal-day{position:static}.cal-grid>button{min-height:56px;padding:3px}.cal-grid>button small{display:none}.cal-grid>button svg{width:24px;height:24px}}
 
 .cal-place{margin:12px 0 18px}.cal-place label{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#5e7063;margin-bottom:6px}.cal-place>div:first-of-type{display:flex;gap:8px;flex-wrap:wrap;max-width:520px}.cal-place input{flex:1;min-width:170px;font:inherit;font-size:16px;padding:11px 12px;border:1px solid #87998b;border-radius:6px;background:#fffef9;color:#193e32}.cal-place-results{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.cal-place-results button{font:inherit;font-size:13px;border:1px solid #b9c5b2;background:#eff3e7;color:#244536;border-radius:6px;padding:8px 12px;cursor:pointer}.cal-sun{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}.cal-sun div{border:1px solid #d7dece;border-radius:8px;padding:8px 10px;background:#fff}.cal-sun small{display:block;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#5e7063}.cal-sun strong{font-size:17px}
+.cal-pack-card{margin-top:14px;padding-top:12px;border-top:1px solid #d7dece}
+.cal-pack-card h4{margin:0 0 6px;font-size:15px;letter-spacing:.02em;color:#173a2f;text-transform:uppercase}
+.cal-pack-actions{display:grid;gap:6px;margin:8px 0 12px}
+.cal-pack-actions .btn{display:block;width:100%;margin:0;text-align:center;font-size:12.5px;padding:9px 10px;box-sizing:border-box}
+.cal-pack-actions .btn-ghost{background:#fff;color:#193e32;border:1px solid #87998b}
+.cal-pack-list{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.cal-pack-list li{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;padding:7px 8px;border:1px solid #d7dece;border-radius:8px;background:#fff;font-size:12px;line-height:1.35}
+.cal-pack-list label{display:flex;align-items:flex-start;gap:7px;cursor:pointer;flex:1}
+.cal-pack-list input{margin-top:2px;accent-color:#173a2f}
+.cal-pack-list a{font-weight:700;color:#173a2f;white-space:nowrap;text-decoration:underline;text-underline-offset:2px}
+.cal-pack-util{margin-top:10px;font-size:12.5px;color:#5e7063}

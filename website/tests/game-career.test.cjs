@@ -77,5 +77,89 @@ test('ranks, daily set, quest change and session pay',()=>{
  assert.notEqual(C.questRestore({id:'depths3',n:1,done:6},{}).id,'depths3','no depth quest before the depth opens');
  const e=C.sessionEnd(s,m,6.2,4);assert.deepEqual([e.coins,e.best,m.best],[210,true,6.2]);assert.equal(C.sessionEnd(s,m,5,3).coins,45);assert.equal(C.sessionEnd(s,m,0,0).coins,0);
 });
+test('Cast & Catch 5.0 knot & drag rigging presets alter fight physics and validate cleanly on restore',()=>{
+ const safe=C.moreRestore({knot:'palomar',drag:'safe22'}),strike=C.moreRestore({knot:'loop',drag:'strike30'}),fg=C.moreRestore({knot:'fg',drag:'safe22'});
+ const rs=C.rigEffects(safe),rt=C.rigEffects(strike),rf=C.rigEffects(fg);
+ assert.ok(rs.wear>rt.wear,'Safe 22% Drag protects line wear');
+ assert.ok(rt.reel>rs.reel&&rt.tension>rs.tension,'Strike 30% Drag reels faster with steeper tension');
+ assert.ok(rt.action>rs.action&&rt.hookup>rs.hookup,'Non-Slip Loop boosts lure action and hook-up');
+ assert.ok(rs.strength>rt.strength,'Palomar 95% has strongest knot rating');
+ assert.ok(rf.stealth>rs.stealth,'FG Slim Leader improves cast stealth');
+ const bad=C.moreRestore({knot:'bad',drag:'max',bosses:['old-ironsides','fake','old-ironsides'],cups:{wins:-2,medals:['gold','plastic'],bestBag:Infinity}});
+ assert.equal(bad.knot,'palomar');assert.equal(bad.drag,'safe22');
+ assert.deepEqual(bad.bosses,['old-ironsides']);
+ assert.deepEqual(bad.cups,{wins:0,medals:['gold'],bestBag:0});
+});
+test('Cast & Catch 5.0 3-Stage Angler Cup scores cast-by-cast against 4 pro rivals and awards medals/purses',()=>{
+ const s=C.restore(null,places),m=C.moreRestore(null),c0=s.coins;
+ const cup=C.cupCreate('2026-12-30',7);
+ assert.equal(cup.rivals.length,4);assert.equal(C.cupRounds.map(r=>r.water).join(','),'river,flats,offshore');
+ // Sweep all 3 rounds with monster weights to win Gold Angler Cup
+ for(let stage=0;stage<3;stage++){
+  assert.equal(cup.round,stage);
+  for(let c=0;c<5;c++){
+   const st=C.cupRecordCast(cup,stage===0?8:stage===1?45:260,'Trophy');
+   assert.equal(st.castsDone,c+1);assert.equal(st.list.length,5);
+   assert.equal(st.roundComplete,c===4);
+  }
+  const res=C.cupResolveRound(s,m,cup);
+  assert.equal(res.rank,1);
+  assert.ok(res.purse>=160);
+  if(stage<2){assert.equal(res.advanced,true);assert.equal(cup.finished,false);}
+  else{assert.equal(res.champion,true);assert.equal(cup.finished,true);}
+ }
+ assert.equal(m.cups.wins,1);assert.deepEqual(m.cups.medals,['bronze','silver','gold']);
+ assert.ok(s.coins>c0+900);
+ // Missing the cut eliminates cleanly
+ const cup2=C.cupCreate('2026-12-30',11);
+ for(let c=0;c<5;c++)C.cupRecordCast(cup2,0,'Missed');
+ const elim=C.cupResolveRound(s,m,cup2);
+ assert.equal(elim.advanced,false);assert.equal(cup2.finished,true);
+});
+test('Cast & Catch 5.0 Boss Leviathan defeats persist once and pay full first-time bounty',()=>{
+ const s=C.restore(null,places),m=C.moreRestore(null),c0=s.coins;
+ const first=C.recordBoss(s,m,'old-ironsides');
+ assert.equal(first.first,true);assert.equal(first.coins,260);assert.deepEqual(m.bosses,['old-ironsides']);
+ const again=C.recordBoss(s,m,'old-ironsides');
+ assert.equal(again.first,false);assert.ok(again.coins>0&&again.coins<first.coins);
+ assert.deepEqual(m.bosses,['old-ironsides']);
+ assert.equal(s.coins-c0,first.coins+again.coins);
+ assert.equal(C.recordBoss(s,m,'not-a-boss').coins,0);
+});
 test('the built game page carries the 25 real places with their trip paths and target species',()=>{const fs=require('node:fs'),path=require('node:path'),html=fs.readFileSync(path.join(__dirname,'../dist/play/index.html'),'utf8');const data=JSON.parse(html.match(/<script id="career-data" type="application\/json">([^<]+)<\/script>/)[1]);const world=JSON.parse(fs.readFileSync(path.join(__dirname,'../src/world.json'),'utf8'));assert.equal(data.places.length,25);assert.equal(new Set(data.places.map(p=>p.water)).size,6);for(const p of data.places){const source=world.trips.find(t=>t.id===p.id);assert.equal(p.canonicalPath,source.canonicalPath);assert.deepEqual(p.speciesIds,source.speciesIds);assert.ok(C.targets(p).length>0,p.id);assert.ok(G.waters[p.water],p.id);}});
 test('the game page is light: three own scripts, no outside code, and art for every water and species',()=>{const fs=require('node:fs'),path=require('node:path'),root=path.join(__dirname,'..'),html=fs.readFileSync(path.join(root,'dist/play/index.html'),'utf8');assert.ok(html.length<60000,'page HTML stays small');assert.doesNotMatch(html,/cdn\.jsdelivr|three\.module/);for(const name of ['game-engine.js','game-career.js','game-play.js'])assert.match(html,new RegExp('/assets/'+name.replace('.','\\.')+'\\?v='));const plates=JSON.parse(html.match(/data-plates='([^']+)'/)[1].replace(/&quot;/g,'"'));for(const w of Object.keys(G.waters)){assert.ok(plates[w].hz>.3&&plates[w].hz<.5,w);for(const file of [plates[w].thumb,...Object.values(plates[w].sizes)])assert.ok(fs.existsSync(path.join(root,'public',file)),file);}for(const s of G.species)for(const size of [320,640])assert.ok(fs.existsSync(path.join(root,'public/media/game/fish',s.id+'-'+size+'.webp')),s.id);assert.ok(fs.statSync(path.join(root,'public/assets/game-play.js')).size<104000);});
+test('Cast & Catch 5.0 /play/ JSON-LD, /tools/fishing-calendar/ Plan & Pack card, and beacon.js fetch fallback',()=>{
+ const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),root=path.join(__dirname,'..');
+ const playHtml=fs.readFileSync(path.join(root,'dist/play/index.html'),'utf8');
+ assert.match(playHtml,/data-v5="5\.0"/);
+ assert.match(playHtml,/\/assets\/game-v5\.js\?v=/);
+ const blocks=[...playHtml.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m=>JSON.parse(m[1].replace(/<\\\//g,'</')));
+ const types=new Set(blocks.flatMap(d=>Array.isArray(d['@graph'])?d['@graph'].map(n=>n['@type']):[d['@type']]));
+ assert.ok(types.has('VideoGame'),'VideoGame JSON-LD present');
+ assert.ok(types.has('WebApplication'),'WebApplication JSON-LD present');
+ assert.ok(types.has('FAQPage'),'FAQPage JSON-LD present');
+ const calHtml=fs.readFileSync(path.join(root,'dist/tools/fishing-calendar/index.html'),'utf8');
+ assert.match(calHtml,/Plan &amp; Pack This Day/);
+ assert.match(calHtml,/data-track-src="cal-selected-day"/);
+ assert.match(calHtml,/tag=mediaatlas08-20/);
+ for(const href of ['/tools/tide-moon-bite-predictor/','/tools/free-fishing-days-2027/','/play/'])assert.ok(calHtml.includes('href="'+href+'"'),href);
+ for(const route of ['dist/tools/index.html','dist/tools/angler-iq-quiz/index.html','dist/tools/tide-moon-bite-predictor/index.html']){
+  assert.ok(fs.readFileSync(path.join(root,route),'utf8').includes('href="/play/"'),route);
+ }
+ // Verify beacon.js falls back cleanly to fetch(..., {method:'POST', keepalive:true}) when sendBeacon returns false
+ const beaconSrc=fs.readFileSync(path.join(root,'public/assets/beacon.js'),'utf8');
+ const fetchCalls=[];
+ const sandbox={
+  window:{innerWidth:1280},
+  document:{prerendering:false,visibilityState:'visible',referrer:'',cookie:'',addEventListener(){}},
+  location:{hostname:'castward.app',pathname:'/play/',protocol:'https:',search:'',origin:'https://castward.app'},
+  navigator:{webdriver:false,sendBeacon(){return false;}},
+  URLSearchParams,URL,Blob,
+  sessionStorage:{getItem(){return '';},setItem(){}},
+  fetch(url,opts){fetchCalls.push({url,opts});return Promise.resolve();}
+ };
+ vm.runInNewContext(beaconSrc,sandbox);
+ assert.equal(fetchCalls.length,1);
+ assert.equal(fetchCalls[0].opts.method,'POST');
+ assert.equal(fetchCalls[0].opts.keepalive,true);
+});

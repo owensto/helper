@@ -368,6 +368,7 @@ def install(pages, root, add):
         + '<section id="related-calculators"><h2>Master the Math Behind Every Question</h2>'
         + '<p>Turn quiz answers into exact boat-side settings with Castward’s free, offline-capable field calculators:</p>'
         + '<ul>'
+        + '<li><a href="/play/">Cast &amp; Catch 5.0 Free Browser Fishing Simulator</a> — Put your drag preset (22% vs 30%), FG/Palomar knot choice, jump-bow timing, and live sonar reads to the test in our free online fishing game.</li>'
         + '<li><a href="/tools/fishing-drag-calculator/">Fishing Reel Drag Calculator</a> — Compute exact 20%–33% strike drag in lb, oz, and kg plus half-spool drag doubling (Q1 &amp; Q7).</li>'
         + '<li><a href="/tools/fishing-knots/">3D Step-by-Step Fishing Knots Guide</a> — Tie stronger braid-to-fluorocarbon and terminal hook knots (Q5).</li>'
         + '<li><a href="/tools/fishing-line-spool-calculator/">Fishing Line Spool &amp; Backing Calculator</a> — Size reel spool capacity and braid-to-mono backing so your spool stays full (Q7).</li>'

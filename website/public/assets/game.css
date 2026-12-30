@@ -199,6 +199,44 @@ html.cc-lock{overflow:hidden}
 .cc-log-grid{grid-template-columns:repeat(2,1fr)}
 }
 @media(prefers-reduced-motion:reduce){.cc-hint[data-phase=strike],.cc-card.in>*,.cc-fight[data-run="1"] .cc-tension,.cc-quest.new,.cc-card-tags li.pay,.cc-card-art::before{animation:none!important}}
+/* Cast & Catch 5.0 HUD: Conditions Pill, Live Sonar Scope, Active Cadence, Knot/Drag Rigging, Angler Cup & Boss Hall */
+.cc-cond-pill{position:absolute;left:50%;top:12px;transform:translateX(-50%);z-index:2;max-width:calc(100% - 260px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:600 11.5px/1 var(--font);color:var(--cc-cream);background:var(--cc-glass);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.22);border-radius:999px;min-height:34px;padding:0 13px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.cc-cond-pill em{font-style:normal;color:#f3cf7a;font-weight:700}
+.cc-cond-pill[data-baro=falling]{border-color:rgba(127,208,142,.75)}
+.cc-cond-pill[data-baro=high]{border-color:rgba(159,214,224,.55)}
+.cc-cond-pill:hover{background:rgba(12,26,23,.86)}
+.cc-sonar{position:absolute;right:12px;top:60px;z-index:2;border-radius:12px;overflow:hidden;border:1.5px solid rgba(126,240,184,.5);background:#051418;box-shadow:0 10px 28px rgba(0,0,0,.45);pointer-events:none}
+.cc-sonar[hidden]{display:none}
+.cc-sonar canvas{display:block;width:224px;height:122px}
+.cc-cup-hud{position:absolute;right:12px;top:60px;z-index:2;display:grid;gap:2px;text-align:right;font:600 10.5px/1.15 var(--font);color:#1d1607;background:linear-gradient(135deg,#f6d77d,#dfa030);border:1px solid rgba(255,245,205,.7);border-radius:12px;padding:7px 11px;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.cc-cup-hud[hidden]{display:none}
+.cc-cup-hud b{font:800 13px/1 var(--display);letter-spacing:.03em;text-transform:uppercase}
+.cc-sonar:not([hidden])~.cc-cup-hud{top:190px}
+.cc[data-phase=fight] .cc-cond-pill,.cc[data-phase=landed] .cc-cond-pill,.cc[data-phase=fight] .cc-cup-hud,.cc[data-phase=landed] .cc-cup-hud{visibility:hidden}
+.cc-cadence{position:absolute;left:50%;bottom:130px;transform:translateX(-50%);z-index:3;display:flex;align-items:center;gap:8px;padding:7px 11px;border-radius:999px;background:rgba(10,24,22,.82);border:1px solid rgba(243,207,122,.45);color:var(--cc-cream);font:600 11px/1 var(--font);max-width:calc(100% - 24px)}
+.cc-cadence[hidden]{display:none}
+.cc-cadence[data-hot="1"]{border-color:#ffd678;box-shadow:0 0 0 2px rgba(255,214,120,.3)}
+.cc-cadence i{position:relative;display:block;width:92px;height:10px;border-radius:999px;background:rgba(255,255,255,.18);overflow:hidden;flex:none}
+.cc-cad-zone{position:absolute;left:52%;width:44%;inset-block:0;background:rgba(243,207,122,.55)}
+.cc-cadence u{position:absolute;top:0;bottom:0;width:4px;margin-left:-2px;background:#fff;border-radius:2px}
+.cc-cadence em{font-style:normal;color:#f3cf7a;white-space:nowrap}
+#cc-cad-btn{font:700 11px/1 var(--font);border:0;border-radius:999px;background:#f3cf7a;color:#1d1607;padding:6px 10px;cursor:pointer}
+.cc-rig-v5{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.cc-v5-pill{font:600 11px/1 var(--font);color:var(--cc-cream);background:var(--cc-glass);border:1px solid rgba(255,255,255,.22);border-radius:999px;min-height:30px;padding:0 11px;cursor:pointer}
+.cc-v5-pill b{color:#f3cf7a}
+.cc-tools button.cc-cup-btn{background:linear-gradient(135deg,#215b49,#2e7c63);color:#f7f2e2;border-color:rgba(126,240,184,.45);font-weight:700}
+.cc-tools button#cc-sonar-btn[aria-pressed=true]{background:#0d3b38;border-color:#7ef0b8;color:#7ef0b8}
+.cc-cup-me{background:rgba(243,207,122,.22);border-radius:6px;padding-inline:8px!important}
+.cc-boss-hall{margin:0 0 18px;padding:14px 16px;border-radius:12px;background:linear-gradient(145deg,#182b24,#223d33);color:#f7f2e2;border:1px solid rgba(243,207,122,.45)}
+.cc-boss-hall h3{margin:0 0 10px!important;color:#f3cf7a!important}
+.cc-boss-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
+.cc-boss-grid li{padding:8px 10px;border-radius:8px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);display:grid;gap:2px}
+.cc-boss-grid li.got{background:rgba(243,207,122,.16);border-color:#f3cf7a}
+.cc-boss-grid b{font:700 13px/1.2 var(--font);color:#fff}
+.cc-boss-grid span{font-size:11.5px;color:rgba(247,242,226,.78)}
+.cc-log-grid li.boss-crowned{border-color:#d99a2b;box-shadow:0 0 0 1px rgba(217,154,43,.45)}
+@media(max-width:960px){.cc-cond-pill{top:58px;max-width:calc(100% - 24px)}}
+@media(max-width:760px){.cc-sonar canvas{width:176px;height:96px}.cc-tools{flex-wrap:wrap}}
 /* The stage needs the whole screen: no chat button here, and a small consent bar at the top. */
 body:has(.cc) .chat-launch{display:none!important}
 body:has(.cc) #cookie-banner:not([hidden]){top:8px;bottom:auto;padding:10px 14px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font-size:12.5px;line-height:1.4}

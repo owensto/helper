@@ -11,6 +11,9 @@ DESC = 'Browse 23 free fishing calculators, interactive bite predictor, physics 
 
 TOOLS = [
     # (path, category, name, summary, units, source_label, source_url)
+    ('/play/', 'simulator', 'Cast & Catch 5.0 — Browser Fishing Simulator',
+     'Play free in your browser with no download: live sonar scope, dynamic tide & barometer fronts, active lure cadences, knot & drag presets, 3-stage Angler Cup tournament, 90s Daily Derby, and 34 real species.',
+     '34 species, 6 waters, live sonar', 'Castward / FishBase', 'https://castward.app/play/'),
     ('/tools/tide-moon-bite-predictor/', 'conditions', 'Tide, Moon & Current Bite Predictor (0–100)',
      'Score your 0–100 bite window (A+ to F) from moon phase, tidal flow, barometer trend, water temp, and water type—with a tactical lure playbook, embeddable widget, and 1200×630 PNG Bite Card.',
      '0–100 score, A+–F, °F/°C, PNG card', 'NOAA / NASA / FWC', 'https://oceanservice.noaa.gov/facts/springtide.html'),
@@ -86,7 +89,8 @@ TOOLS = [
 ]
 
 CAT_LABELS = [
-    ('all', 'All 24 tools'),
+    ('all', 'All 25 tools'),
+    ('simulator', 'Interactive Simulator (1)'),
     ('conditions', 'Tides, weather, licences & moon (6)'),
     ('tackle', 'Line, knots, physics & tackle (10)'),
     ('fish', 'Fish size, yield & food safety (6)'),
@@ -399,7 +403,8 @@ def install(pages, root, add):
         '<strong>Direct answer:</strong> Castward provides 23 free browser fishing calculators, a Tide, Moon &amp; Current Bite Predictor, an interactive Angler IQ physics quiz, and reference charts built directly from NOAA CO-OPS tide data, National Weather Service marine alerts, IGFA line classes, NIST SP 811 unit conversions, USCG 33 CFR 175 rules, FDA/EPA mercury tables, and all 50 US state wildlife agencies — with downloadable 2026 CSV/JSON benchmarks and zero account walls.'
         '</div>'
         '<div class="cw-tools-jump" style="display:flex;flex-wrap:wrap;gap:10px">'
-        '<a class="btn cw-cta-coral small" href="#tools-hub-results">Browse 23 Tools ↓</a>'
+        '<a class="btn cw-cta-coral small" href="#tools-hub-results">Browse All Tools ↓</a>'
+        '<a class="btn outline small" href="/play/">Play Cast &amp; Catch 5.0 ↗</a>'
         '<a class="btn outline small" href="#tackle-checklist">Tackle Checklist</a>'
         '<a class="btn outline small" href="#benchmarks-dataset">2026 CSV / JSON</a>'
         '<a class="btn outline small" href="#embed-calculator">Embed &lt;/&gt;</a>'
