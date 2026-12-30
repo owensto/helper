@@ -336,4 +336,28 @@
   }
 
   scope.CastwardV5 = { SHAPES, drawFish, drawShadow, drawSonar, renderCondPill, renderCadence, renderRigPills, renderTackleRigSection, renderCupHud, renderCupSheet, renderBossHall, speciesHasBossCrown, parseGhostParam, renderGhostBanner, launchConfetti, copyRivalLink };
+  if (typeof document !== 'undefined') {
+    const wireFull = () => {
+      const topBtn = document.getElementById('cc-top-full');
+      const fullBtn = document.getElementById('cc-full');
+      const root = document.querySelector('[data-cast-game]');
+      if (!topBtn || !fullBtn || !root) return;
+      const sync = () => {
+        const on = root.classList.contains('cc-fullview');
+        topBtn.setAttribute('aria-pressed', String(on));
+        topBtn.textContent = on ? '✕ Exit' : '⛶ Full';
+      };
+      topBtn.addEventListener('click', () => {
+        try { if (navigator.vibrate) navigator.vibrate(10); } catch {}
+        fullBtn.click();
+        sync();
+      });
+      fullBtn.addEventListener('click', () => setTimeout(sync, 0));
+      window.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && root.classList.contains('cc-fullview')) { fullBtn.click(); sync(); }
+      });
+    };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wireFull);
+    else wireFull();
+  }
 })(typeof globalThis !== 'undefined' ? globalThis : this);

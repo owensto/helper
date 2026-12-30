@@ -1563,7 +1563,9 @@
     let birdBoss = null, birdNextBossGate = 25, birdBossKills = 0, birdShotCd = 0, birdBolts = [];
     let doodleBoss = null, doodleNextBossM = 2000, doodleBossKills = 0;
     let marketTickAcc = 0;
+    let questsOpen = false;
     let birdHold = false;
+    const haptic = (ms = 10) => { try { if (navigator.vibrate) navigator.vibrate(ms); } catch {} };
     let keys = { left: false, right: false };
     let pointerAimX = null;
     let chestScale = 1, chestVel = 0;
@@ -1669,7 +1671,7 @@
 
     function renderPinnedBar() {
       const host = document.getElementById('ca-eg-pinned-host');
-      if (host && EG && endgame) host.innerHTML = EG.renderPinnedQuestStrip(endgame);
+      if (host && EG && endgame) host.innerHTML = EG.renderPinnedQuestStrip(endgame, questsOpen);
     }
 
     function renderDraftHost() {
@@ -1947,6 +1949,14 @@
       if (jm) { setMode(jm.dataset.jumpMode); return; }
       const egOpen = t.closest('[data-eg-open]');
       if (egOpen) { clickerSub = egOpen.dataset.egOpen; setMode('clicker'); return; }
+      if (t.closest('[data-eg-toggle-quests]')) { questsOpen = !questsOpen; haptic(8); renderPinnedBar(); return; }
+      if (t.closest('[data-ca-full]')) {
+        const on = !mount.classList.contains('ca-fullview');
+        mount.classList.toggle('ca-fullview', on);
+        document.documentElement.classList.toggle('cc-lock', on);
+        haptic(10);
+        return;
+      }
       const egPick = t.closest('[data-eg-pick-perk]');
       if (egPick) { pickActiveDraftPerk(egPick.dataset.egPickPerk); return; }
       if (t.closest('[data-eg-reroll-draft]') && EG && state.goldenTokens >= 1) {
@@ -2206,6 +2216,7 @@
 
     function handleBirdAction() {
       if (birdDraft) return;
+      haptic(8);
       if (birdRun.status === 'over') {
         // 0.0s INSTANT RETRY!
         resetBirdRun();
@@ -2285,6 +2296,11 @@
 
     window.addEventListener('keydown', e => {
       if (mode === 'fishing') return;
+      if (e.key === 'Escape' && mount.classList.contains('ca-fullview')) {
+        mount.classList.remove('ca-fullview');
+        document.documentElement.classList.remove('cc-lock');
+        return;
+      }
       if (e.target && ['TEXTAREA', 'INPUT'].includes(e.target.tagName)) return;
       if ((birdDraft || doodleDraft) && ['1', '2', '3'].includes(e.key)) {
         const d = mode === 'bird' ? birdDraft : doodleDraft;

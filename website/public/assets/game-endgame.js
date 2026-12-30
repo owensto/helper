@@ -877,11 +877,12 @@
     g.fillText(`👹 ${boss.name} · ${phTxt} · ${Math.ceil(boss.hp)}/${boss.maxHp} HP`, w * 0.5, barY + 4);
   }
 
-  function renderPinnedQuestStrip(endgame) {
+  function renderPinnedQuestStrip(endgame, expanded = false) {
     const passBon = computePassBonuses(endgame);
     const totalStars = getTotalCampaignStars(endgame);
     const world = getWorldDef(endgame.selectedWorld);
     const unclaimedTiers = MASTERY_PASS_TIERS.filter(t => endgame.passLevel >= t.tier && !endgame.claimedPassTiers.includes(t.tier)).length;
+    const readyQuests = (endgame.quests || []).filter(q => q.progress >= q.target).length;
     const totalCrates = Object.values(endgame.crates || {}).reduce((a, b) => a + b, 0);
     const qHtml = (endgame.quests || []).map(q => {
       const done = q.progress >= q.target;
@@ -892,19 +893,21 @@
         <div class="ca-qfoot"><span>+${q.xp}XP · +${q.tokens}🪙 · ${q.crate} crate</span>${done ? `<button type="button" class="ca-qclaim" data-eg-claim-quest="${escH(q.id)}">Claim ✓</button>` : ''}</div>
       </div>`;
     }).join('');
-    return `<div class="ca-eg-pinned">
+    return `<div class="ca-eg-pinned ${expanded ? 'open' : ''}">
       <div class="ca-eg-meta">
-        <span>🎖️ <b>Lv.${endgame.passLevel}/50</b> (${escH(passBon.title)}) · <b>+${Math.round((passBon.globalMult - 1) * 100)}%</b> All-Mode</span>
-        <span>🗺️ <b>${escH(world.name)}</b>${endgame.selectedAscension > 0 ? ` · 🔥 A${endgame.selectedAscension}` : ''} (★ ${totalStars}/30)</span>
-        <span>🏛️ Relics <b>${Object.keys(endgame.relics || {}).length}/36</b> · 📦 <b>${totalCrates}</b> Crates</span>
+        <button type="button" class="ca-mini-btn ca-qtoggle" data-eg-toggle-quests aria-expanded="${expanded}">🎯 Quests${readyQuests ? ` (${readyQuests}✓)` : ''} · Lv.${endgame.passLevel}/50 ${expanded ? '▴' : '▾'}</button>
         <div class="ca-eg-jumps">
-          <button type="button" class="ca-mini-btn" data-eg-open="worlds">🗺️ Worlds</button>
-          <button type="button" class="ca-mini-btn" data-eg-open="relics">🏛️ Relics (${totalCrates})</button>
+          <button type="button" class="ca-mini-btn" data-eg-open="worlds">🗺️ W${world.id} ★${totalStars}</button>
+          <button type="button" class="ca-mini-btn" data-eg-open="relics">🏛️ ${Object.keys(endgame.relics || {}).length}/36 (${totalCrates})</button>
           <button type="button" class="ca-mini-btn" data-eg-open="market">📈 Market</button>
           <button type="button" class="ca-mini-btn" data-eg-open="pass">🎯 Pass${unclaimedTiers ? ` (${unclaimedTiers}!)` : ''}</button>
+          <button type="button" class="ca-mini-btn" data-ca-full>⛶ Full</button>
         </div>
       </div>
-      <div class="ca-qgrid">${qHtml}</div>
+      <div class="ca-qdrawer" ${expanded ? '' : 'hidden'}>
+        <div class="ca-qsub">🎖️ <b>${escH(passBon.title)}</b> (+${Math.round((passBon.globalMult - 1) * 100)}%) · 🗺️ ${escH(world.name)}${endgame.selectedAscension > 0 ? ` · 🔥 A${endgame.selectedAscension}` : ''}</div>
+        <div class="ca-qgrid">${qHtml}</div>
+      </div>
     </div>`;
   }
 

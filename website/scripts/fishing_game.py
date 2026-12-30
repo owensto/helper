@@ -88,25 +88,25 @@ def install(pages, add):
         ],
     }
     body = '''<section class="cc wrap" data-cast-game data-v5="5.0" data-fish-art="/media/game/fish/" data-plates='__PLATES__'>
-<header class="cc-head"><h1>Cast &amp; Catch Arcade 2.0</h1><p>4-in-1 free browser fishing arcade: Cast &amp; Catch 5.0 live sonar simulator (34 real species), Kingfisher Plunge 60fps bird flyer, Salmon Ladder Leap doodle climber &amp; Harbor Charter Clicker 2.0 with shared Golden Tokens &amp; ?rival= ghosts.</p></header>
+<header class="cc-head"><h1>Cast &amp; Catch 3D</h1><p>3D live-sonar fishing simulator (34 species) + Bird Flyer, Salmon Climber &amp; Harbor Clicker 3.0</p></header>
 <noscript><p class="note">Cast &amp; Catch needs JavaScript. You can still <a href="/environments/">explore real fishing waters</a>.</p></noscript>
 <div class="cc-ghost-banner" id="cc-ghost-banner" hidden role="status" aria-live="polite"></div>
 <nav class="cc-mode-bar" id="cc-mode-bar" aria-label="Arcade mode switcher">
 <div class="cc-mode-tabs">
-<button type="button" class="active" data-arcade-mode="fishing" aria-pressed="true">🎣 Cast &amp; Catch 5.0</button>
+<button type="button" class="active" data-arcade-mode="fishing" aria-pressed="true">🎣 Cast &amp; Catch 3D</button>
 <button type="button" data-arcade-mode="bird" aria-pressed="false">🐦 Kingfisher Plunge</button>
-<button type="button" data-arcade-mode="doodle" aria-pressed="false">🚀 Salmon Ladder Leap</button>
-<button type="button" data-arcade-mode="clicker" aria-pressed="false">🦀 Harbor Clicker &amp; Shop</button>
+<button type="button" data-arcade-mode="doodle" aria-pressed="false">🚀 Salmon Climber</button>
+<button type="button" data-arcade-mode="clicker" aria-pressed="false">🦀 Harbor Clicker</button>
 </div>
 <div class="cc-mode-meta">
-<span class="cc-token-pill" title="Earned every 5 Bird Gates &amp; 500m Doodle Climb">🪙 <b id="ca-wallet-tokens">0</b> Tokens</span>
+<span class="cc-token-pill" title="Earned every 5 Bird Gates &amp; 500m Doodle Climb">🪙 <b id="ca-wallet-tokens">0</b></span>
 <span class="cc-rush-pill" id="ca-rush-pill" hidden></span>
-<button type="button" class="cc-share-pill" data-share-arcade>⚔️ Share Rival Card</button>
+<button type="button" class="cc-share-pill" data-share-arcade>⚔️ Share</button>
 </div>
 </nav>
 <div class="cc-stage" id="cc-stage">
 <canvas id="cc-canvas" tabindex="0" role="application" aria-label="Fishing water. Tap the water to cast. Tap when the float goes under. Hold to reel and let go when the line is too tight. With a keyboard: arrow keys aim, Space does each step.">Your browser cannot show the game.</canvas>
-<div class="cc-top"><button type="button" id="cc-water-btn" class="cc-chip" aria-haspopup="dialog"><span id="cc-water-name">River</span> <span aria-hidden="true">▾</span></button><span class="cc-stats"><b id="cc-level">LV 1</b><i class="cc-xp" aria-hidden="true"><u id="cc-xp"></u></i><span><b id="cc-coins">300</b> coins</span></span></div>
+<div class="cc-top"><button type="button" id="cc-water-btn" class="cc-chip" aria-haspopup="dialog"><span id="cc-water-name">River</span> <span aria-hidden="true">▾</span></button><div class="cc-top-r"><span class="cc-stats"><b id="cc-level">LV 1</b><i class="cc-xp" aria-hidden="true"><u id="cc-xp"></u></i><span><b id="cc-coins">300</b></span></span><button type="button" id="cc-top-full" class="cc-chip cc-top-full" aria-pressed="false" title="Toggle Full View theater mode">⛶ Full</button></div></div>
 <button type="button" class="cc-cond-pill" id="cc-cond-pill" title="Live water conditions. Tap to shift weather front."></button>
 <div class="cc-sonar" id="cc-sonar-panel" hidden><canvas id="cc-sonar-cv" width="224" height="122" aria-label="Live sonar depth and fish echo scope"></canvas></div>
 <button type="button" class="cc-cup-hud" id="cc-cup-hud" hidden aria-haspopup="dialog"></button>
