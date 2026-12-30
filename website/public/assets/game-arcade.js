@@ -1494,11 +1494,15 @@
     if (!root || !modeBar || !fishStage || !mount) return;
 
     const esc = x => String(x).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const EG = scope.CastwardEndgame || null;
 
     // Load saved arcade state & calculate offline earnings
     let rawSaved = null;
     try { rawSaved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null'); } catch {}
     let state = restoreState(rawSaved, Date.now());
+    let rawEg = null;
+    if (EG) { try { rawEg = JSON.parse(localStorage.getItem(EG.ENDGAME_STORAGE_KEY) || 'null'); } catch {} }
+    let endgame = EG ? EG.restoreEndgame(rawEg, Date.now()) : null;
     let offlineNote = rawSaved ? calculateOfflineEarnings(state, Date.now() - state.lastSavedAt) : { cappedSec: 0, coinsEarned: 0, capHours: 12 };
     if (offlineNote.coinsEarned > 0) {
       state.coins += offlineNote.coinsEarned;
@@ -1509,6 +1513,10 @@
     const persist = () => {
       state.lastSavedAt = Date.now();
       try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ ...state, goldenBuoys: [] })); } catch {}
+      if (EG && endgame) {
+        endgame.lastUpdatedAt = Date.now();
+        try { localStorage.setItem(EG.ENDGAME_STORAGE_KEY, JSON.stringify(endgame)); } catch {}
+      }
     };
 
     // Parse ?rival= Arcade Ghost challenge
@@ -1543,11 +1551,18 @@
 
     // Active mode & runtime state
     let mode = 'fishing'; // fishing | bird | doodle | clicker
-    let clickerSub = 'empire'; // empire | tree | shop | save
+    let clickerSub = 'empire'; // empire | tree | shop | worlds | relics | market | pass | save
     let buyQty = 1;
     let blitz = null;
     let birdRun = createBirdRun(state, 760, 430, rival ? rival.gates : 0);
     let doodleRun = createDoodleRun(state, 460, 520, rival ? rival.heightM : 0);
+    let birdPerks = EG ? EG.createRunPerks() : null;
+    let doodlePerks = EG ? EG.createRunPerks() : null;
+    let birdDraft = null, doodleDraft = null;
+    let birdNextDraftGate = 12, doodleNextDraftM = 800;
+    let birdBoss = null, birdNextBossGate = 25, birdBossKills = 0, birdShotCd = 0, birdBolts = [];
+    let doodleBoss = null, doodleNextBossM = 2000, doodleBossKills = 0;
+    let marketTickAcc = 0;
     let birdHold = false;
     let keys = { left: false, right: false };
     let pointerAimX = null;
@@ -1626,38 +1641,111 @@
         <button type="button" class="ca-mini-x" data-dismiss-rival aria-label="Dismiss rival">×</button>`;
     }
 
+    function resetBirdRun() {
+      birdRun = createBirdRun(state, 760, 430, rival ? rival.gates : 0);
+      birdPerks = EG ? EG.createRunPerks() : null;
+      birdDraft = null;
+      birdNextDraftGate = 12;
+      birdBoss = null;
+      birdNextBossGate = 25;
+      birdBossKills = 0;
+      birdShotCd = 0;
+      birdBolts = [];
+      lastAwardBanner = '';
+      renderDraftHost();
+    }
+
+    function resetDoodleRun() {
+      doodleRun = createDoodleRun(state, 460, 520, rival ? rival.heightM : 0);
+      doodlePerks = EG ? EG.createRunPerks() : null;
+      doodleDraft = null;
+      doodleNextDraftM = 800;
+      doodleBoss = null;
+      doodleNextBossM = 2000;
+      doodleBossKills = 0;
+      lastAwardBanner = '';
+      renderDraftHost();
+    }
+
+    function renderPinnedBar() {
+      const host = document.getElementById('ca-eg-pinned-host');
+      if (host && EG && endgame) host.innerHTML = EG.renderPinnedQuestStrip(endgame);
+    }
+
+    function renderDraftHost() {
+      const bHost = document.getElementById('ca-bird-draft');
+      const dHost = document.getElementById('ca-doodle-draft');
+      if (bHost && EG) bHost.innerHTML = birdDraft ? EG.renderDraftOverlay(birdDraft, birdPerks, state.goldenTokens) : '';
+      if (dHost && EG) dHost.innerHTML = doodleDraft ? EG.renderDraftOverlay(doodleDraft, doodlePerks, state.goldenTokens) : '';
+    }
+
+    function pickActiveDraftPerk(perkId) {
+      if (!EG) return;
+      if (mode === 'bird' && birdDraft) {
+        const res = EG.applyPerkChoice(birdPerks, perkId);
+        if (res.ok) {
+          birdPerks = res.perks;
+          birdDraft = null;
+          playFanfare();
+          if (res.evolvedNow.length) {
+            fireConfetti(birdRun.w, birdRun.h);
+            showBannerToast(`👑 GOD-SYNERGY EVOLVED: ${res.evolvedNow.map(s => s.icon + ' ' + s.name).join(', ')}!`);
+          }
+          renderDraftHost();
+        }
+      } else if (mode === 'doodle' && doodleDraft) {
+        const res = EG.applyPerkChoice(doodlePerks, perkId);
+        if (res.ok) {
+          doodlePerks = res.perks;
+          doodleDraft = null;
+          playFanfare();
+          if (res.evolvedNow.length) {
+            fireConfetti(doodleRun.w, doodleRun.h);
+            showBannerToast(`👑 GOD-SYNERGY EVOLVED: ${res.evolvedNow.map(s => s.icon + ' ' + s.name).join(', ')}!`);
+          }
+          renderDraftHost();
+        }
+      }
+    }
+
     function buildMountSkeleton() {
       mount.innerHTML = `
         <div class="ca-toast" id="ca-toast" hidden role="status" aria-live="polite"></div>
+        <div id="ca-eg-pinned-host"></div>
         <div class="ca-rival-strip" id="ca-rival-strip" hidden></div>
         <div class="ca-panel" data-pane="bird" hidden>
           <div class="ca-hud-top">
-            <div><strong class="ca-title">🐦 Kingfisher Plunge</strong> <span class="ca-sub">Space / Click / Tap to flap · Hold to glide · Near-miss within 12px = GRAZE! +3x · Boss Zone every 25 gates</span></div>
+            <div><strong class="ca-title">🐦 Kingfisher Plunge</strong> <span class="ca-sub">Space / Click to flap · Hold glide · 12g Perk Draft · 25g Multi-Phase Boss · GRAZE! +3x</span></div>
             <div class="ca-hud-stats"><span id="ca-bird-hud">Gates: 0 · Best: ${state.bestBirdGates}</span><button type="button" class="ca-mini-btn" data-share-arcade>⚔️ Share</button><button type="button" class="ca-mini-btn" data-toggle-sound>${soundOn ? '🔊 Sound' : '🔇 Muted'}</button></div>
           </div>
-          <div class="ca-canvas-wrap"><canvas id="ca-bird-cv" width="760" height="430" tabindex="0" aria-label="Kingfisher Plunge bird flyer canvas. Press Space or click to flap."></canvas></div>
+          <div class="ca-canvas-wrap ca-rel"><canvas id="ca-bird-cv" width="760" height="430" tabindex="0" aria-label="Kingfisher Plunge bird flyer canvas. Press Space or click to flap."></canvas><div id="ca-bird-draft"></div></div>
         </div>
         <div class="ca-panel" data-pane="doodle" hidden>
           <div class="ca-hud-top">
-            <div><strong class="ca-title">🚀 Salmon Ladder Leap</strong> <span class="ca-sub">A/D, Arrows, Mouse or Drag to steer (edge wrap-around) · Click / Up to shoot hazards · 7 platforms up to 8,000m+</span></div>
+            <div><strong class="ca-title">🚀 Salmon Ladder Leap</strong> <span class="ca-sub">A/D, Arrows, Mouse or Drag (wrap-around) · Click/Up shoots · 800m Perk Draft · 2,000m Active Boss</span></div>
             <div class="ca-hud-stats"><span id="ca-doodle-hud">Height: 0m · Best: ${state.bestDoodleHeight}m</span><button type="button" class="ca-mini-btn" data-share-arcade>⚔️ Share</button><button type="button" class="ca-mini-btn" data-toggle-sound>${soundOn ? '🔊 Sound' : '🔇 Muted'}</button></div>
           </div>
-          <div class="ca-doodle-wrap"><canvas id="ca-doodle-cv" width="460" height="520" tabindex="0" aria-label="Salmon Ladder Leap vertical climber canvas."></canvas></div>
+          <div class="ca-doodle-wrap ca-rel"><canvas id="ca-doodle-cv" width="460" height="520" tabindex="0" aria-label="Salmon Ladder Leap vertical climber canvas."></canvas><div id="ca-doodle-draft"></div></div>
         </div>
         <div class="ca-panel" data-pane="clicker" hidden>
           <div class="ca-hud-top">
-            <div><strong class="ca-title">🦀 Harbor Charter Clicker 2.0 + Meta-Shop</strong> <span class="ca-sub">Tap Golden Chest · Pop Barnacles (1.15x+) · Earn Golden Tokens in Bird &amp; Doodle for 2x–5x Rush!</span></div>
+            <div><strong class="ca-title">🦀 Harbor Charter Clicker 3.0 + Endgame Hub</strong> <span class="ca-sub">4 Eras · 6-Asset Market · 3-Slot Expeditions · 36-Relic Codex · 10 Worlds &amp; 50-Tier Pass</span></div>
             <div class="ca-hud-stats">
               <button type="button" class="ca-sub-btn active" data-csub="empire">🦀 Empire</button>
+              <button type="button" class="ca-sub-btn" data-csub="worlds">🗺️ 10 Worlds</button>
+              <button type="button" class="ca-sub-btn" data-csub="relics">🏛️ 36 Relics</button>
+              <button type="button" class="ca-sub-btn" data-csub="market">📈 Market &amp; Exp</button>
+              <button type="button" class="ca-sub-btn" data-csub="pass">🎯 50-Tier Pass</button>
               <button type="button" class="ca-sub-btn" data-csub="tree">🌳 12-Node Tree</button>
-              <button type="button" class="ca-sub-btn" data-csub="shop">🪙 Meta-Shop &amp; 8 Skins</button>
-              <button type="button" class="ca-sub-btn" data-csub="save">💾 Save / Blitz</button>
+              <button type="button" class="ca-sub-btn" data-csub="shop">🪙 Shop &amp; Skins</button>
+              <button type="button" class="ca-sub-btn" data-csub="save">💾 Save</button>
               <button type="button" class="ca-mini-btn" data-share-arcade>⚔️ Share</button>
             </div>
           </div>
           <div id="ca-offline-bar" class="ca-offline" hidden></div>
           <div id="ca-clicker-body"></div>
         </div>`;
+      renderPinnedBar();
       renderRivalStrip();
     }
 
@@ -1781,6 +1869,14 @@
           <div class="ca-shop-grid">${upgHtml}</div>
           <h3 class="ca-skins-title">🎨 8 Unlockable Hero Skins (Active in Bird, Doodle &amp; Clicker!)</h3>
           <div class="ca-skins-grid">${skinHtml}</div>`;
+      } else if (clickerSub === 'worlds' && EG && endgame) {
+        host.innerHTML = EG.renderWorldMapPanel(endgame);
+      } else if (clickerSub === 'relics' && EG && endgame) {
+        host.innerHTML = EG.renderRelicCodexPanel(endgame);
+      } else if (clickerSub === 'market' && EG && endgame) {
+        host.innerHTML = EG.renderMarketExpeditionsPanel(endgame, state.coins, state.tiers, state.lifetimeCoins, Date.now());
+      } else if (clickerSub === 'pass' && EG && endgame) {
+        host.innerHTML = EG.renderMasteryPassPanel(endgame);
       } else {
         const card = buildShareCard(state, window.location.origin || 'https://castward.app');
         host.innerHTML = `
@@ -1805,12 +1901,13 @@
       mount.hidden = isFishing;
       mount.querySelectorAll('[data-pane]').forEach(el => { el.hidden = el.dataset.pane !== mode; });
       if (mode === 'bird') {
-        birdRun = createBirdRun(state, 760, 430, rival ? rival.gates : 0);
+        resetBirdRun();
       } else if (mode === 'doodle') {
-        doodleRun = createDoodleRun(state, 460, 520, rival ? rival.heightM : 0);
+        resetDoodleRun();
       } else if (mode === 'clicker') {
         renderClickerBody();
       }
+      renderPinnedBar();
       updateModeBarMeta();
     }
 
@@ -1848,6 +1945,132 @@
       }
       const jm = t.closest('[data-jump-mode]');
       if (jm) { setMode(jm.dataset.jumpMode); return; }
+      const egOpen = t.closest('[data-eg-open]');
+      if (egOpen) { clickerSub = egOpen.dataset.egOpen; setMode('clicker'); return; }
+      const egPick = t.closest('[data-eg-pick-perk]');
+      if (egPick) { pickActiveDraftPerk(egPick.dataset.egPickPerk); return; }
+      if (t.closest('[data-eg-reroll-draft]') && EG && state.goldenTokens >= 1) {
+        state.goldenTokens -= 1;
+        if (mode === 'bird' && birdDraft) birdDraft = { ...birdDraft, choices: EG.rollPerkDraft(birdPerks), rerolled: true };
+        if (mode === 'doodle' && doodleDraft) doodleDraft = { ...doodleDraft, choices: EG.rollPerkDraft(doodlePerks), rerolled: true };
+        playTone(760, 0.08);
+        persist(); updateModeBarMeta(); renderDraftHost();
+        return;
+      }
+      const qClaim = t.closest('[data-eg-claim-quest]');
+      if (qClaim && EG && endgame) {
+        const res = EG.claimQuest(endgame, qClaim.dataset.egClaimQuest);
+        if (res.ok) {
+          endgame = res.endgame;
+          state.goldenTokens += res.reward.tokens;
+          state.totalTokensEarned += res.reward.tokens;
+          playFanfare();
+          showBannerToast(`🎯 Quest Claimed! +${res.reward.xp} XP · +${res.reward.tokens}🪙 · +1 ${res.reward.crate.toUpperCase()} Crate`);
+          persist(); renderPinnedBar(); updateModeBarMeta();
+          if (mode === 'clicker') renderClickerBody();
+        }
+        return;
+      }
+      const wBtn = t.closest('[data-eg-world]');
+      if (wBtn && EG && endgame) {
+        const wid = Number(wBtn.dataset.egWorld);
+        if (EG.isWorldUnlocked(endgame, wid)) {
+          endgame.selectedWorld = wid;
+          playTone(720, 0.09);
+          persist(); renderPinnedBar(); renderClickerBody();
+        }
+        return;
+      }
+      const ascBtn = t.closest('[data-eg-asc]');
+      if (ascBtn && EG && endgame) {
+        const a = Number(ascBtn.dataset.egAsc);
+        if (a <= EG.getMaxUnlockedAscension(endgame)) {
+          endgame.selectedAscension = a;
+          playTone(620, 0.09);
+          persist(); renderPinnedBar(); renderClickerBody();
+        }
+        return;
+      }
+      const crBtn = t.closest('[data-eg-open-crate]');
+      if (crBtn && EG && endgame) {
+        const res = EG.openRelicCrate(endgame, crBtn.dataset.egOpenCrate);
+        if (res.ok) {
+          endgame = EG.recordQuestProgress(res.endgame, 'open_crates', 1);
+          playFanfare();
+          showBannerToast(`🏛️ ${res.isNew ? 'NEW RELIC!' : 'DUPLICATE SHARDS!'} ${res.relic.icon} ${res.relic.name} (${res.relic.rarity.toUpperCase()}) · +${res.shardGain} 💎 Shards`);
+          persist(); renderPinnedBar(); renderClickerBody();
+        }
+        return;
+      }
+      const stBtn = t.closest('[data-eg-star]');
+      if (stBtn && EG && endgame) {
+        const res = EG.upgradeRelicStar(endgame, stBtn.dataset.egStar);
+        if (res.ok) {
+          endgame = res.endgame;
+          playFanfare();
+          showBannerToast(`⭐ Upgraded Relic to ★${res.newStars}!`);
+          persist(); renderClickerBody();
+        }
+        return;
+      }
+      const mBuy = t.closest('[data-eg-buy]');
+      if (mBuy && EG && endgame) {
+        const [aid, qStr] = mBuy.dataset.egBuy.split(':');
+        const res = EG.buyMarketAsset(endgame.market, aid, Number(qStr), state.coins);
+        if (res.ok) {
+          state.coins -= res.spent;
+          endgame.market = res.market;
+          playTone(640, 0.08);
+          persist(); renderClickerBody();
+        }
+        return;
+      }
+      const mSell = t.closest('[data-eg-sell]');
+      if (mSell && EG && endgame) {
+        const rBon = EG.computeRelicBonuses(endgame);
+        const res = EG.sellMarketAsset(endgame.market, mSell.dataset.egSell, 'all', rBon.marketBonus);
+        if (res.ok) {
+          state.coins += res.proceeds; state.runCoins += res.proceeds; state.lifetimeCoins += res.proceeds;
+          state.goldenTokens += res.bonusTokens; state.totalTokensEarned += res.bonusTokens;
+          endgame.market = res.market;
+          if (res.profit > 0) endgame = EG.recordQuestProgress(endgame, 'market_profit', res.profit);
+          playFanfare();
+          showBannerToast(`📈 Sold ${mSell.dataset.egSell}: +${formatCoins(res.proceeds)} coins (${res.profit >= 0 ? '+' : ''}${res.profit} P&L${res.bonusTokens ? ` · +${res.bonusTokens}🪙` : ''})`);
+          persist(); renderPinnedBar(); updateModeBarMeta(); renderClickerBody();
+        }
+        return;
+      }
+      const eStart = t.closest('[data-eg-exp-start]');
+      if (eStart && EG && endgame) {
+        const [sIdx, tid] = eStart.dataset.egExpStart.split(':');
+        const res = EG.startExpedition(endgame, Number(sIdx), tid, Date.now());
+        if (res.ok) { endgame = res.endgame; playTone(700, 0.09); persist(); renderClickerBody(); }
+        return;
+      }
+      const eClaim = t.closest('[data-eg-exp-claim]');
+      if (eClaim && EG && endgame) {
+        const res = EG.claimExpedition(endgame, Number(eClaim.dataset.egExpClaim), Date.now());
+        if (res.ok) {
+          endgame = EG.recordQuestProgress(res.endgame, 'expeditions', 1);
+          state.goldenTokens += res.tokens; state.totalTokensEarned += res.tokens;
+          playFanfare();
+          showBannerToast(`🧭 Expedition Loot: +1 ${res.crateRarity.toUpperCase()} Crate · +${res.tokens}🪙 · +${res.shards}💎`);
+          persist(); renderPinnedBar(); updateModeBarMeta(); renderClickerBody();
+        }
+        return;
+      }
+      const pClaim = t.closest('[data-eg-pass]');
+      if (pClaim && EG && endgame) {
+        const res = EG.claimPassTier(endgame, Number(pClaim.dataset.egPass));
+        if (res.ok) {
+          endgame = res.endgame;
+          state.goldenTokens += res.reward.tokens; state.totalTokensEarned += res.reward.tokens;
+          playFanfare();
+          showBannerToast(`🎖️ Mastery Pass Lv.${res.reward.tier} Claimed! +${res.reward.tokens}🪙 · +1 ${res.reward.crate.toUpperCase()} Crate`);
+          persist(); renderPinnedBar(); updateModeBarMeta(); renderClickerBody();
+        }
+        return;
+      }
       if (t.closest('[data-dismiss-rival]')) { rival = null; renderRivalStrip(); return; }
       if (t.closest('[data-close-offline]')) { offlineNote = null; renderClickerBody(); return; }
 
@@ -1953,9 +2176,22 @@
         clickFloaters.push({ x, y: y - 16, text: `+${formatCoins(r.gained)}`, col: '#ffd678', life: 0.8 });
       } else {
         const r = tapChest(state, Math.random());
-        state = r.state;
+        let boosted = r.state;
+        let gained = r.gained;
+        if (EG && endgame) {
+          const rBon = EG.computeRelicBonuses(endgame);
+          const pBon = EG.computePassBonuses(endgame);
+          const mult = rBon.clickMult * pBon.globalMult;
+          if (mult > 1) {
+            const extra = gained * (mult - 1);
+            gained += extra;
+            boosted = { ...boosted, coins: boosted.coins + extra, runCoins: boosted.runCoins + extra, lifetimeCoins: boosted.lifetimeCoins + extra };
+          }
+          endgame = EG.recordQuestProgress(endgame, 'chest_taps', 1);
+        }
+        state = boosted;
         playTone(r.isCrit ? 880 : 420 + r.fever.mult * 8, r.isCrit ? 0.13 : 0.08, r.isCrit ? 'triangle' : 'sine');
-        clickFloaters.push({ x, y: y - 16, text: (r.isCrit ? 'CRIT! +' : '+') + formatCoins(r.gained), col: r.isCrit ? '#ffd678' : '#7ef0b8', life: 0.85 });
+        clickFloaters.push({ x, y: y - 16, text: (r.isCrit ? 'CRIT! +' : '+') + formatCoins(gained), col: r.isCrit ? '#ffd678' : '#7ef0b8', life: 0.85 });
       }
       clickRings.push({ x: 260, y: 168, r: 44, maxR: 130, life: 0.34, col: getSkin().trail });
       for (let i = 0; i < 10; i++) {
@@ -1969,10 +2205,10 @@
     const doodleCv = document.getElementById('ca-doodle-cv');
 
     function handleBirdAction() {
+      if (birdDraft) return;
       if (birdRun.status === 'over') {
         // 0.0s INSTANT RETRY!
-        birdRun = createBirdRun(state, 760, 430, rival ? rival.gates : 0);
-        lastAwardBanner = '';
+        resetBirdRun();
         flapBird(birdRun);
         playTone(540, 0.07, 'triangle', 0.09, 760);
       } else {
@@ -1986,16 +2222,21 @@
 
     doodleCv.addEventListener('pointerdown', e => {
       e.preventDefault();
+      if (doodleDraft) return;
       if (doodleRun.status === 'over') {
         // 0.0s INSTANT RETRY!
-        doodleRun = createDoodleRun(state, 460, 520, rival ? rival.heightM : 0);
-        lastAwardBanner = '';
+        resetDoodleRun();
         playTone(620, 0.08);
         return;
       }
       const rect = doodleCv.getBoundingClientRect();
       pointerAimX = ((e.clientX - rect.left) / rect.width) * doodleRun.w;
+      const pMod = EG && doodlePerks ? EG.computePerkModifiers(doodlePerks) : { shotCount: 1 };
       fireDoodleShot(doodleRun);
+      if (pMod.shotCount >= 3) {
+        doodleRun.shots.push({ x: doodleRun.player.x - 16, y: doodleRun.player.y + 12, vy: 760, r: 6, alive: true });
+        doodleRun.shots.push({ x: doodleRun.player.x + 16, y: doodleRun.player.y + 12, vy: 760, r: 6, alive: true });
+      }
       playTone(840, 0.06, 'sine', 0.07, 1180);
     });
     doodleCv.addEventListener('pointermove', e => {
@@ -2045,6 +2286,12 @@
     window.addEventListener('keydown', e => {
       if (mode === 'fishing') return;
       if (e.target && ['TEXTAREA', 'INPUT'].includes(e.target.tagName)) return;
+      if ((birdDraft || doodleDraft) && ['1', '2', '3'].includes(e.key)) {
+        const d = mode === 'bird' ? birdDraft : doodleDraft;
+        const pick = d && d.choices[Number(e.key) - 1];
+        if (pick) { e.preventDefault(); pickActiveDraftPerk(pick.id); }
+        return;
+      }
       if (mode === 'bird' && (e.key === ' ' || e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W')) {
         e.preventDefault();
         birdHold = true;
@@ -2054,9 +2301,9 @@
         if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') { e.preventDefault(); keys.right = true; pointerAimX = null; }
         if (e.key === ' ' || e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W') {
           e.preventDefault();
+          if (doodleDraft) return;
           if (doodleRun.status === 'over') {
-            doodleRun = createDoodleRun(state, 460, 520, rival ? rival.heightM : 0);
-            lastAwardBanner = '';
+            resetDoodleRun();
           } else if (!e.repeat) {
             fireDoodleShot(doodleRun);
             playTone(840, 0.06, 'sine', 0.07, 1180);
@@ -2198,7 +2445,11 @@
         g.fillText(pu.icon, pu.x, pu.y + 1);
       }
 
-      // 5. Player Kingfisher
+      // 5. Player Kingfisher + Auto-Target Bolts & Active Multi-Phase Canvas Boss!
+      for (const b of birdBolts) {
+        g.fillStyle = '#80ffdb'; g.beginPath(); g.arc(b.x, b.y, 5, 0, TAU); g.fill();
+      }
+      if (birdBoss && EG) EG.drawCanvasBoss(g, birdBoss, w, h, 0);
       if (birdRun.player.invuln <= 0 || Math.floor(birdRun.t * 16) % 2 === 0) {
         drawBirdHero(g, birdRun.player.x, birdRun.player.y, birdRun.player.r, skin, birdRun.player.squashX, birdRun.player.squashY, birdRun.player.wingPhase, birdRun.shields > 0, birdRun.dashGates > 0, birdRun.shrinkSec > 0);
       }
@@ -2328,7 +2579,8 @@
         g.fillStyle = '#80ffdb'; g.beginPath(); g.arc(sh.x, toScreenY(sh.y), sh.r, 0, TAU); g.fill();
       }
 
-      // 5. Player Salmon Hero (with jetpack/propeller flame trail!)
+      // 5. Player Salmon Hero (with jetpack/propeller flame trail & Active Canvas Boss!)
+      if (doodleBoss && EG) EG.drawCanvasBoss(g, doodleBoss, w, h, doodleRun.cameraY);
       const py = toScreenY(doodleRun.player.y);
       if (doodleRun.player.boostType) {
         g.fillStyle = doodleRun.player.boostType === 'jetpack' ? 'rgba(255,140,40,0.85)' : 'rgba(126,240,184,0.8)';
@@ -2508,6 +2760,22 @@
         }
       } else {
         state = tickClicker(state, dt);
+        if (EG && endgame) {
+          const eraInfo = EG.computeEraAndSynergies(state.tiers, state.lifetimeCoins);
+          const relBon = EG.computeRelicBonuses(endgame);
+          const passBon = EG.computePassBonuses(endgame);
+          const egMult = eraInfo.totalMult * relBon.cpsMult * passBon.globalMult;
+          if (egMult > 1) {
+            const extra = getNetCps(state) * (egMult - 1) * dt;
+            if (extra > 0) { state.coins += extra; state.runCoins += extra; state.lifetimeCoins += extra; }
+          }
+          marketTickAcc += dt;
+          if (marketTickAcc >= 2.5) {
+            marketTickAcc = 0;
+            endgame.market = EG.tickMarket(endgame.market);
+            if (mode === 'clicker' && clickerSub === 'market') renderClickerBody();
+          }
+        }
       }
 
       // Step confetti
@@ -2516,52 +2784,221 @@
       }
 
       if (mode === 'bird') {
-        const prevStatus = birdRun.status;
-        stepBirdRun(birdRun, dt, birdHold);
-        for (const ev of birdRun.events) {
-          if (ev.type === 'graze') playTone(560 + Math.min(8, ev.combo) * 85, 0.11, 'triangle', 0.12, 920);
-          else if (ev.type === 'gate') playTone(520, 0.06, 'sine', 0.07);
-          else if (ev.type === 'powerup') playTone(740, 0.12, 'triangle', 0.1, 1100);
-          else if (ev.type === 'shield_pop') playTone(260, 0.16, 'sawtooth', 0.1, 110);
-          else if (ev.type === 'boss_clear' || ev.type === 'rival_beaten') {
+        if (!birdDraft) {
+          const pMod = EG && birdPerks ? EG.computePerkModifiers(birdPerks) : { slowMo: 1, rapidFireInterval: 0.72, bossDmgMult: 1, chainGrazeDmg: 0, bulletTimeSec: 0, shieldRegenPeriod: 0, relicBonusChance: 0, guaranteedEpicCrate: false, scoreMult: 1 };
+          const stepDt = birdPerks && birdPerks.slowMoSec > 0 ? dt * 0.55 : dt;
+          if (birdPerks && birdPerks.slowMoSec > 0) birdPerks.slowMoSec = Math.max(0, birdPerks.slowMoSec - dt);
+          if (birdPerks && pMod.shieldRegenPeriod > 0 && birdRun.status === 'playing') {
+            birdPerks.shieldRegenTimer += dt;
+            if (birdPerks.shieldRegenTimer >= pMod.shieldRegenPeriod) { birdPerks.shieldRegenTimer = 0; birdRun.shields = Math.min(3, birdRun.shields + 1); }
+          }
+          const prevStatus = birdRun.status;
+          stepBirdRun(birdRun, stepDt, birdHold);
+
+          // Phoenix Second-Wind Revive perk!
+          if (prevStatus === 'playing' && birdRun.status === 'over' && birdPerks && birdPerks.phoenixCharges > 0) {
+            birdPerks.phoenixCharges--;
+            birdRun.status = 'playing';
+            birdRun.player.y = birdRun.h * 0.45;
+            birdRun.player.vy = -260;
+            birdRun.player.invuln = 2.0;
+            birdRun.popups.push({ x: birdRun.player.x, y: birdRun.player.y - 24, text: '🔥 PHOENIX REVIVE!', color: '#ffb84a', life: 1.2 });
             playFanfare();
-            if (ev.type === 'rival_beaten') {
-              fireConfetti(birdRun.w, birdRun.h);
-              if (rival) { rival.birdBeaten = true; state.rivalsBeaten++; renderRivalStrip(); }
+          }
+
+          // Trigger Roguelike 1-of-3 Perk Draft every 12 Gates!
+          if (EG && birdRun.status === 'playing' && birdRun.gatesPassed >= birdNextDraftGate) {
+            birdNextDraftGate += 12;
+            birdDraft = { choices: EG.rollPerkDraft(birdPerks), rerolled: false };
+            renderDraftHost();
+          }
+
+          // Spawn & step Active Multi-Phase HP-Bar Boss every 25 Gates!
+          if (EG && endgame && birdRun.status === 'playing' && birdRun.gatesPassed >= birdNextBossGate && (!birdBoss || birdBoss.defeated)) {
+            birdBoss = EG.spawnCanvasBoss('bird', Math.floor(birdNextBossGate / 25), endgame.selectedWorld, endgame.selectedAscension, birdRun.w, birdRun.h, 0);
+            birdNextBossGate += 25;
+            birdRun.popups.push({ x: birdRun.w * 0.5, y: 90, text: `👹 BOSS: ${birdBoss.name}!`, color: '#ef4444', life: 1.5 });
+          }
+          if (EG && endgame && birdBoss && !birdBoss.defeated && birdRun.status === 'playing') {
+            EG.stepCanvasBoss(birdBoss, stepDt, birdRun.player.x, birdRun.player.y, birdRun.w, birdRun.h, 0);
+            // Auto-fire wing bolts at Boss!
+            birdShotCd -= stepDt;
+            if (birdShotCd <= 0) {
+              birdShotCd = pMod.rapidFireInterval;
+              const ang = Math.atan2(birdBoss.y - birdRun.player.y, birdBoss.x - birdRun.player.x);
+              const nShots = pMod.shotCount >= 3 ? 3 : 1;
+              for (let i = 0; i < nShots; i++) {
+                const sp = (i - (nShots - 1) * 0.5) * 0.16;
+                birdBolts.push({ x: birdRun.player.x + 16, y: birdRun.player.y, vx: Math.cos(ang + sp) * 440, vy: Math.sin(ang + sp) * 440, alive: true });
+              }
+            }
+            const relBon = EG.computeRelicBonuses(endgame);
+            for (const b of birdBolts) {
+              b.x += b.vx * stepDt; b.y += b.vy * stepDt;
+              if (Math.hypot(b.x - birdBoss.x, b.y - birdBoss.y) < birdBoss.r + 8) {
+                b.alive = false;
+                const hit = EG.damageCanvasBoss(birdBoss, 18 * pMod.bossDmgMult * relBon.bossDmg, pMod.relicBonusChance, pMod.guaranteedEpicCrate);
+                if (hit.defeatedNow) {
+                  birdBossKills++;
+                  birdRun.bonusTokens += 4;
+                  birdRun.score += 50;
+                  endgame.crates[hit.crateRarity] = (endgame.crates[hit.crateRarity] || 0) + 1;
+                  endgame = EG.recordQuestProgress(endgame, 'boss_kill', 1);
+                  fireConfetti(birdRun.w, birdRun.h);
+                  playFanfare();
+                  birdRun.popups.push({ x: birdBoss.x - 40, y: birdBoss.y, text: `📦 ${hit.crateRarity.toUpperCase()} RELIC CRATE!`, color: '#ffd678', life: 1.6 });
+                  persist(); renderPinnedBar();
+                }
+              }
+            }
+            birdBolts = birdBolts.filter(b => b.alive && b.x < birdRun.w + 30);
+            // Boss projectiles vs player
+            for (const pr of birdBoss.projectiles) {
+              if (Math.hypot(pr.x - birdRun.player.x, pr.y - birdRun.player.y) < pr.r + birdRun.player.r - 2) {
+                pr.alive = false;
+                if (birdRun.shields > 0) { birdRun.shields--; birdRun.player.invuln = 1.0; playTone(240, 0.14, 'sawtooth'); }
+                else if (birdRun.player.invuln <= 0 && birdRun.dashGates <= 0) { birdRun.status = 'over'; }
+              }
             }
           }
-        }
-        if (prevStatus === 'playing' && birdRun.status === 'over') {
-          playTone(170, 0.22, 'sawtooth', 0.11, 70);
-          const aw = awardArcadeRun(state, 'bird', birdRun.gatesPassed, birdRun.bonusTokens, birdRun.score, { maxGraze: birdRun.maxGraze });
-          state = aw.state;
-          lastAwardBanner = `+${aw.tokensAwarded} 🪙 Tokens · ${aw.rushMult}x Clicker Rush (${aw.rushSec}s) · +${formatCoins(aw.coinReward)} Coins`;
-          persist(); updateModeBarMeta();
+
+          for (const ev of birdRun.events) {
+            if (ev.type === 'graze') {
+              playTone(560 + Math.min(8, ev.combo) * 85, 0.11, 'triangle', 0.12, 920);
+              if (birdPerks && pMod.bulletTimeSec > 0) birdPerks.slowMoSec = pMod.bulletTimeSec;
+              if (EG && birdBoss && !birdBoss.defeated && pMod.chainGrazeDmg > 0) EG.damageCanvasBoss(birdBoss, pMod.chainGrazeDmg);
+              if (EG && endgame) endgame = EG.recordQuestProgress(endgame, 'graze_hits', 1);
+            }
+            else if (ev.type === 'gate') {
+              playTone(520, 0.06, 'sine', 0.07);
+              if (EG && endgame) endgame = EG.recordQuestProgress(endgame, 'bird_gates', 1);
+            }
+            else if (ev.type === 'powerup') playTone(740, 0.12, 'triangle', 0.1, 1100);
+            else if (ev.type === 'shield_pop') playTone(260, 0.16, 'sawtooth', 0.1, 110);
+            else if (ev.type === 'boss_clear' || ev.type === 'rival_beaten') {
+              playFanfare();
+              if (ev.type === 'rival_beaten') {
+                fireConfetti(birdRun.w, birdRun.h);
+                if (rival) { rival.birdBeaten = true; state.rivalsBeaten++; renderRivalStrip(); }
+              }
+            }
+          }
+          if (prevStatus === 'playing' && birdRun.status === 'over') {
+            playTone(170, 0.22, 'sawtooth', 0.11, 70);
+            const aw = awardArcadeRun(state, 'bird', birdRun.gatesPassed, birdRun.bonusTokens, birdRun.score, { maxGraze: birdRun.maxGraze });
+            state = aw.state;
+            let starTxt = '';
+            if (EG && endgame) {
+              const cr = EG.recordCampaignResult(endgame, endgame.selectedWorld, endgame.selectedAscension, 'bird', birdRun.gatesPassed, birdBossKills);
+              endgame = cr.endgame;
+              starTxt = cr.earnedStars > 0 ? ` · ${'★'.repeat(cr.earnedStars)} W${endgame.selectedWorld}` : '';
+            }
+            lastAwardBanner = `+${aw.tokensAwarded} 🪙 · ${aw.rushMult}x Rush${starTxt}`;
+            persist(); renderPinnedBar(); updateModeBarMeta();
+          }
         }
         renderBird();
       } else if (mode === 'doodle') {
-        const prevStatus = doodleRun.status;
-        let ix = (keys.right ? 1 : 0) - (keys.left ? 1 : 0);
-        if (pointerAimX !== null) ix = clamp((pointerAimX - doodleRun.player.x) / 60, -1, 1);
-        stepDoodleRun(doodleRun, dt, ix);
-        for (const ev of doodleRun.events) {
-          if (ev.type === 'bounce' || ev.type === 'cloud_bounce') playTone(380, 0.07, 'sine', 0.07, 540);
-          else if (ev.type === 'spring') playTone(440, 0.16, 'triangle', 0.11, 980);
-          else if (ev.type === 'propeller' || ev.type === 'jetpack') playTone(320, 0.25, 'sawtooth', 0.09, 880);
-          else if (ev.type === 'crack') playTone(160, 0.09, 'square', 0.07, 90);
-          else if (ev.type === 'hazard_shot' || ev.type === 'hazard_stomp') playTone(680, 0.09, 'triangle', 0.09, 980);
-          else if (ev.type === 'rival_beaten') {
-            playFanfare();
-            fireConfetti(doodleRun.w, doodleRun.h);
-            if (rival) { rival.doodleBeaten = true; state.rivalsBeaten++; renderRivalStrip(); }
+        if (!doodleDraft) {
+          const pMod = EG && doodlePerks ? EG.computePerkModifiers(doodlePerks) : { bossDmgMult: 1, relicBonusChance: 0, guaranteedEpicCrate: false };
+          const prevStatus = doodleRun.status;
+          const prevM = doodleRun.heightM;
+          let ix = (keys.right ? 1 : 0) - (keys.left ? 1 : 0);
+          if (pointerAimX !== null) ix = clamp((pointerAimX - doodleRun.player.x) / 60, -1, 1);
+          stepDoodleRun(doodleRun, dt, ix);
+
+          if (EG && endgame && doodleRun.heightM > prevM) {
+            endgame = EG.recordQuestProgress(endgame, 'doodle_m', doodleRun.heightM - prevM);
           }
-        }
-        if (prevStatus === 'playing' && doodleRun.status === 'over') {
-          playTone(160, 0.24, 'sawtooth', 0.1, 65);
-          const aw = awardArcadeRun(state, 'doodle', doodleRun.heightM, doodleRun.bonusTokens, doodleRun.score);
-          state = aw.state;
-          lastAwardBanner = `+${aw.tokensAwarded} 🪙 Tokens · ${aw.rushMult}x Clicker Rush (${aw.rushSec}s) · +${formatCoins(aw.coinReward)} Coins`;
-          persist(); updateModeBarMeta();
+
+          // Safety Floor Trampoline / Phoenix Revive save from falling!
+          if (prevStatus === 'playing' && doodleRun.status === 'over' && doodlePerks) {
+            if (doodlePerks.trampolineReady) {
+              doodlePerks.trampolineReady = false;
+              doodleRun.status = 'playing';
+              doodleRun.player.y = doodleRun.cameraY + 60;
+              doodleRun.player.vy = 1150;
+              doodleRun.popups.push({ x: doodleRun.player.x, y: doodleRun.player.y + 20, text: '🛟 SAFETY TRAMPOLINE!', color: '#7ef0b8', life: 1.2 });
+              playFanfare();
+            } else if (doodlePerks.phoenixCharges > 0) {
+              doodlePerks.phoenixCharges--;
+              doodleRun.status = 'playing';
+              doodleRun.player.y = doodleRun.cameraY + 90;
+              doodleRun.player.vy = 1280;
+              doodleRun.player.invuln = 2.0;
+              doodleRun.popups.push({ x: doodleRun.player.x, y: doodleRun.player.y + 20, text: '🔥 PHOENIX REVIVE!', color: '#ffb84a', life: 1.2 });
+              playFanfare();
+            }
+          }
+
+          // Trigger Roguelike 1-of-3 Perk Draft every 800m!
+          if (EG && doodleRun.status === 'playing' && doodleRun.heightM >= doodleNextDraftM) {
+            doodleNextDraftM += 800;
+            doodleDraft = { choices: EG.rollPerkDraft(doodlePerks), rerolled: false };
+            renderDraftHost();
+          }
+
+          // Spawn & step Active Multi-Phase HP-Bar Boss every 2,000m!
+          if (EG && endgame && doodleRun.status === 'playing' && doodleRun.heightM >= doodleNextBossM && (!doodleBoss || doodleBoss.defeated)) {
+            doodleBoss = EG.spawnCanvasBoss('doodle', Math.floor(doodleNextBossM / 2000), endgame.selectedWorld, endgame.selectedAscension, doodleRun.w, doodleRun.h, doodleRun.cameraY);
+            doodleNextBossM += 2000;
+            doodleRun.popups.push({ x: doodleRun.w * 0.5, y: doodleRun.player.y + 120, text: `👹 BOSS: ${doodleBoss.name}!`, color: '#ef4444', life: 1.5 });
+          }
+          if (EG && endgame && doodleBoss && !doodleBoss.defeated && doodleRun.status === 'playing') {
+            EG.stepCanvasBoss(doodleBoss, dt, doodleRun.player.x, doodleRun.player.y, doodleRun.w, doodleRun.h, doodleRun.cameraY);
+            const relBon = EG.computeRelicBonuses(endgame);
+            const handleBossKill = hit => {
+              if (!hit.defeatedNow) return;
+              doodleBossKills++;
+              doodleRun.bonusTokens += 4;
+              doodleRun.score += 350;
+              endgame.crates[hit.crateRarity] = (endgame.crates[hit.crateRarity] || 0) + 1;
+              endgame = EG.recordQuestProgress(endgame, 'boss_kill', 1);
+              fireConfetti(doodleRun.w, doodleRun.h);
+              playFanfare();
+              doodleRun.popups.push({ x: doodleBoss.x, y: doodleBoss.y, text: `📦 ${hit.crateRarity.toUpperCase()} RELIC CRATE!`, color: '#ffd678', life: 1.6 });
+              persist(); renderPinnedBar();
+            };
+            // Upward shots hit boss
+            for (const sh of doodleRun.shots) {
+              if (sh.alive && Math.hypot(sh.x - doodleBoss.x, sh.y - doodleBoss.y) < doodleBoss.r + sh.r) {
+                sh.alive = false;
+                handleBossKill(EG.damageCanvasBoss(doodleBoss, 26 * pMod.bossDmgMult * relBon.bossDmg, pMod.relicBonusChance, pMod.guaranteedEpicCrate));
+              }
+            }
+            // Stomp boss from above for 3x crit slam!
+            if (doodleRun.player.vy < 0 && Math.hypot(doodleRun.player.x - doodleBoss.x, doodleRun.player.y - doodleBoss.y) < doodleBoss.r + doodleRun.player.r && doodleRun.player.y > doodleBoss.y) {
+              doodleRun.player.vy = 860;
+              playTone(740, 0.12, 'triangle', 0.12, 1080);
+              handleBossKill(EG.damageCanvasBoss(doodleBoss, 75 * pMod.bossDmgMult * relBon.bossDmg, pMod.relicBonusChance, pMod.guaranteedEpicCrate));
+            }
+          }
+
+          for (const ev of doodleRun.events) {
+            if (ev.type === 'bounce' || ev.type === 'cloud_bounce') playTone(380, 0.07, 'sine', 0.07, 540);
+            else if (ev.type === 'spring') playTone(440, 0.16, 'triangle', 0.11, 980);
+            else if (ev.type === 'propeller' || ev.type === 'jetpack') playTone(320, 0.25, 'sawtooth', 0.09, 880);
+            else if (ev.type === 'crack') playTone(160, 0.09, 'square', 0.07, 90);
+            else if (ev.type === 'hazard_shot' || ev.type === 'hazard_stomp') playTone(680, 0.09, 'triangle', 0.09, 980);
+            else if (ev.type === 'rival_beaten') {
+              playFanfare();
+              fireConfetti(doodleRun.w, doodleRun.h);
+              if (rival) { rival.doodleBeaten = true; state.rivalsBeaten++; renderRivalStrip(); }
+            }
+          }
+          if (prevStatus === 'playing' && doodleRun.status === 'over') {
+            playTone(160, 0.24, 'sawtooth', 0.1, 65);
+            const aw = awardArcadeRun(state, 'doodle', doodleRun.heightM, doodleRun.bonusTokens, doodleRun.score);
+            state = aw.state;
+            let starTxt = '';
+            if (EG && endgame) {
+              const cr = EG.recordCampaignResult(endgame, endgame.selectedWorld, endgame.selectedAscension, 'doodle', doodleRun.heightM, doodleBossKills);
+              endgame = cr.endgame;
+              starTxt = cr.earnedStars > 0 ? ` · ${'★'.repeat(cr.earnedStars)} W${endgame.selectedWorld}` : '';
+            }
+            lastAwardBanner = `+${aw.tokensAwarded} 🪙 · ${aw.rushMult}x Rush${starTxt}`;
+            persist(); renderPinnedBar(); updateModeBarMeta();
+          }
         }
         renderDoodle();
       } else if (mode === 'clicker' && clickerSub === 'empire') {

@@ -142,5 +142,5 @@ def install(pages, add):
         'Play 4 free browser fishing arcade games online with no download: Cast & Catch 5.0 live sonar simulator, Kingfisher Plunge 60fps bird flyer, Salmon Ladder Leap doodle jump climber & Harbor Charter Clicker 2.0.',
         body, 'game')
     pages['/play/']['atlasAssets'] = '<link rel="stylesheet" href="'+asset('game.css')+'">'+''.join(
-        '<script src="'+asset(name)+'" defer></script>' for name in ['game-engine.js', 'game-career.js', 'game-v5.js', 'game-play.js', 'game-arcade.js'])
+        '<script src="'+asset(name)+'" defer></script>' for name in ['game-engine.js', 'game-career.js', 'game-v5.js', 'game-play.js', 'game-endgame.js', 'game-arcade.js'])
     pages['/play/']['modified'] = '2026-12-30'
