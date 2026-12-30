@@ -163,22 +163,97 @@
       } else {
         html += '<div class="cc-row" style="margin-top:12px"><p>Total tournament bag: <b>' + lb(r.totalBag) + '</b>.</p><button type="button" data-cup-act="start">Start New Angler Cup</button></div>';
       }
+      html += '<button type="button" class="cc-rival-copy-btn" data-copy-rival="cup">⚔️ Challenge a Friend (Copy Rival Link)</button>';
     } else if (cup && cup.active) {
       const st = C.cupStandings(cup);
       html += '<h3>Live Standings · ' + esc(st.round.name) + ' (Cast ' + cup.cast + ' of ' + st.round.casts + ')</h3>'
         + '<ul class="cc-checks">' + st.list.map((row, idx) => '<li class="' + (row.isPlayer ? 'cc-cup-me' : '') + '"><span>#' + (idx + 1) + ' <b>' + esc(row.name) + '</b> (' + row.catches + ' fish)</span><em>' + lb(row.bag) + '</em></li>').join('') + '</ul>'
-        + '<div class="cc-row" style="margin-top:12px"><p>Top ' + st.round.advanceTop + ' advance after 5 casts.</p><button type="button" data-cup-act="resume">Back to water</button></div>';
+        + '<div class="cc-row" style="margin-top:12px"><p>Top ' + st.round.advanceTop + ' advance after 5 casts.</p><button type="button" data-cup-act="resume">Back to water</button></div>'
+        + '<button type="button" class="cc-rival-copy-btn" data-copy-rival="cup">⚔️ Challenge a Friend (Copy Rival Link)</button>';
     } else {
-      html += '<div class="cc-row" style="margin-top:12px"><p>Face 4 simulated pro rivals across 3 rounds (5 casts each). Earn Cup medals and coin purses up to +550 coins.</p><button type="button" data-cup-act="start">Start Angler Cup</button></div>';
+      html += '<div class="cc-row" style="margin-top:12px"><p>Face 4 simulated pro rivals across 3 rounds (5 casts each). Earn Cup medals and coin purses up to +550 coins.</p><button type="button" data-cup-act="start">Start Angler Cup</button></div>'
+        + (rec.bestBag ? '<button type="button" class="cc-rival-copy-btn" data-copy-rival="cup">⚔️ Challenge a Friend (Copy Rival Link)</button>' : '');
     }
     host.innerHTML = html;
   }
 
-  function renderBossHall(meta) {
+  function renderBossHall(meta, logBest) {
     const got = new Set(meta && Array.isArray(meta.bosses) ? meta.bosses : []);
-    return '<div class="cc-boss-hall"><h3>👑 Named Boss Leviathans · ' + got.size + ' of ' + G.bosses.length + ' crowned</h3><ul class="cc-boss-grid">'
+    return '<div class="cc-boss-hall"><div class="cc-boss-head"><h3>👑 Named Boss Leviathans · ' + got.size + ' of ' + G.bosses.length + ' crowned</h3>'
+      + '<button type="button" class="cc-rival-copy-btn cc-rival-copy-sm" data-copy-rival="boss">⚔️ Challenge a Friend (Copy Rival Link)</button></div><ul class="cc-boss-grid">'
       + G.bosses.map(b => '<li class="' + (got.has(b.id) ? 'got' : '') + '"><b>' + (got.has(b.id) ? '👑 ' : '🔒 ') + esc(b.name) + '</b><span>' + esc(G.waters[b.water].name) + ' · ' + (got.has(b.id) ? 'Boss Crown Earned' : esc(b.lore)) + '</span></li>').join('')
       + '</ul></div>';
+  }
+
+  function parseGhostParam() {
+    try {
+      const raw = new URLSearchParams(window.location.search).get('rival');
+      const d = G.decodeRival(raw);
+      return d ? { ...d, beaten: false } : null;
+    } catch { return null; }
+  }
+
+  function renderGhostBanner(el, ghost) {
+    if (!el) return;
+    if (!ghost) { el.hidden = true; el.innerHTML = ''; return; }
+    el.hidden = false;
+    el.classList.toggle('won', !!ghost.beaten);
+    const modeLabel = ghost.m === 'cup' ? 'Angler Cup' : ghost.m === 'boss' ? 'Boss Catch' : '90s Daily Derby';
+    const actLabel = ghost.m === 'cup' ? 'Start Angler Cup' : ghost.m === 'boss' ? 'Hunt Boss' : 'Start 90s Derby';
+    if (ghost.beaten) {
+      el.innerHTML = '<span class="cc-ghost-badge">🎉 RIVAL BEATEN!</span><span class="cc-ghost-msg">You crushed the <b>' + esc(ghost.s) + ' lb</b> ' + esc(modeLabel) + ' rival (' + esc(ghost.r) + ' · ' + esc(ghost.f) + ')!</span><button type="button" class="cc-ghost-cta" data-copy-rival="' + esc(ghost.m) + '">⚔️ Copy Revenge Link</button><button type="button" class="cc-ghost-x" data-ghost-close aria-label="Dismiss rival banner">×</button>';
+    } else {
+      el.innerHTML = '<span class="cc-ghost-badge">⚔️ RIVAL CHALLENGE</span><span class="cc-ghost-msg">Beat <b>' + esc(ghost.s) + ' lb</b> in ' + esc(modeLabel) + ' · Rival: <b>' + esc(ghost.r) + '</b> (' + esc(ghost.f) + ')</span><button type="button" class="cc-ghost-cta" data-ghost-go="' + esc(ghost.m) + '">' + actLabel + '</button><button type="button" class="cc-ghost-x" data-ghost-close aria-label="Dismiss rival banner">×</button>';
+    }
+  }
+
+  function launchConfetti(stage) {
+    if (!stage || (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+    const cv = document.createElement('canvas');
+    cv.className = 'cc-confetti';
+    cv.setAttribute('aria-hidden', 'true');
+    const w = stage.clientWidth || 640, h = stage.clientHeight || 420, r = Math.min(window.devicePixelRatio || 1, 2);
+    cv.width = w * r; cv.height = h * r;
+    stage.appendChild(cv);
+    const g = cv.getContext('2d');
+    const cols = ['#f3cf7a', '#7fd08e', '#ff7b54', '#6cd8ff', '#fff3c4', '#ffd678'];
+    const parts = Array.from({ length: 92 }, (_, i) => ({
+      x: w * (.2 + Math.random() * .6), y: h * .28 + (Math.random() - .5) * 40,
+      vx: (Math.random() - .5) * 340, vy: -140 - Math.random() * 260,
+      sz: 5 + Math.random() * 6, rot: Math.random() * 6.28, vr: (Math.random() - .5) * 12,
+      col: cols[i % cols.length], life: 1.6 + Math.random() * .9
+    }));
+    let prev = performance.now(), elapsed = 0;
+    function tick(now) {
+      const dt = Math.min(.05, (now - prev) / 1000); prev = now; elapsed += dt;
+      g.setTransform(r, 0, 0, r, 0, 0); g.clearRect(0, 0, w, h);
+      let alive = 0;
+      for (const p of parts) {
+        p.life -= dt; if (p.life <= 0) continue; alive++;
+        p.vy += 420 * dt; p.x += p.vx * dt; p.y += p.vy * dt; p.rot += p.vr * dt;
+        g.save(); g.globalAlpha = Math.min(1, p.life * 1.4); g.translate(p.x, p.y); g.rotate(p.rot);
+        g.fillStyle = p.col; g.fillRect(-p.sz / 2, -p.sz * .32, p.sz, p.sz * .64); g.restore();
+      }
+      if (alive && elapsed < 2.6) requestAnimationFrame(tick); else cv.remove();
+    }
+    requestAnimationFrame(tick);
+  }
+
+  async function copyRivalLink(payload, btn, onToast) {
+    const url = G.rivalUrl(payload, 'https://castward.app');
+    const orig = btn ? btn.textContent : '';
+    const done = () => {
+      if (btn) { btn.textContent = '✓ Rival Link Copied!'; setTimeout(() => { btn.textContent = orig; }, 2400); }
+      if (onToast) onToast('⚔️ Rival link copied — send it to a friend to beat!');
+    };
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) { await navigator.clipboard.writeText(url); done(); return url; }
+    } catch {}
+    try {
+      const ta = document.createElement('textarea'); ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); done();
+    } catch {}
+    return url;
   }
 
   function speciesHasBossCrown(spId, meta) {
@@ -260,5 +335,5 @@
     c.restore();
   }
 
-  scope.CastwardV5 = { SHAPES, drawFish, drawShadow, drawSonar, renderCondPill, renderCadence, renderRigPills, renderTackleRigSection, renderCupHud, renderCupSheet, renderBossHall, speciesHasBossCrown };
+  scope.CastwardV5 = { SHAPES, drawFish, drawShadow, drawSonar, renderCondPill, renderCadence, renderRigPills, renderTackleRigSection, renderCupHud, renderCupSheet, renderBossHall, speciesHasBossCrown, parseGhostParam, renderGhostBanner, launchConfetti, copyRivalLink };
 })(typeof globalThis !== 'undefined' ? globalThis : this);

@@ -172,6 +172,40 @@
     const sp=species.find(s=>s.id===b.speciesId),base=fightProfile(sp,clamp(size,.95,1));
     return {...base,duration:Math.round(base.duration*b.staminaMult*100)/100,force:Math.round(base.force*1.12*100)/100,boss:true,bossId:b.id,phases:b.phases||3,phaseThresholds:[.66,.33,0],phaseNames:['Opening Surge','Deep Run Phase','Final Stand']};
   }
-  const api={weightAt,specimen,fightProfile,slams,waters,species,lures,clamp,seed,random,daily,choose,points,restore,validCatch,conditionsOf,moonOf,cadences,cadenceForLure,evalCadence,bosses,bossFor,bossSpecimen,bossFightProfile};
+  function b64uEnc(str){
+    if(typeof Buffer!=='undefined')return Buffer.from(str,'utf8').toString('base64').replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+    const bytes=new TextEncoder().encode(str);let bin='';for(let i=0;i<bytes.length;i++)bin+=String.fromCharCode(bytes[i]);
+    return btoa(bin).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+  }
+  function b64uDec(tok){
+    const pad=(4-(tok.length%4))%4,b64=tok.replace(/-/g,'+').replace(/_/g,'/')+'='.repeat(pad);
+    if(typeof Buffer!=='undefined')return Buffer.from(b64,'base64').toString('utf8');
+    const bin=atob(b64),bytes=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+    return new TextDecoder().decode(bytes);
+  }
+  const cleanTxt=(v,max)=>String(v||'').replace(/[<>\r\n\t]+/g,' ').trim().slice(0,max);
+  function encodeRival(o){
+    const d=o&&typeof o==='object'?o:{};
+    const s=finite(Number(d.s))&&Number(d.s)>=0?Math.min(100000,Math.round(Number(d.s)*100)/100):0;
+    const m=['derby','cup','boss'].includes(d.m)?d.m:'derby';
+    const r=cleanTxt(d.r||'Angler',40)||'Angler';
+    const f=cleanTxt(d.f||'Trophy Catch',60)||'Trophy Catch';
+    const dt=typeof d.d==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(d.d)?d.d:'2026-12-30';
+    return b64uEnc(JSON.stringify({s,m,r,f,d:dt}));
+  }
+  function decodeRival(tok){
+    if(typeof tok!=='string'||!tok||tok.length>400||!/^[A-Za-z0-9_-]+$/.test(tok))return null;
+    try{
+      const o=JSON.parse(b64uDec(tok));
+      if(!o||typeof o!=='object'||Array.isArray(o))return null;
+      const s=typeof o.s==='number'&&Number.isFinite(o.s)&&o.s>=0&&o.s<=100000?Math.round(o.s*100)/100:null;
+      if(s===null||!['derby','cup','boss'].includes(o.m))return null;
+      const r=cleanTxt(o.r,40),f=cleanTxt(o.f,60),d=typeof o.d==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(o.d)?o.d:'';
+      if(!r||!f||!d)return null;
+      return {s,m:o.m,r,f,d};
+    }catch{return null;}
+  }
+  function rivalUrl(o,origin='https://castward.app'){return String(origin||'https://castward.app').replace(/\/+$/,'')+'/play/?rival='+encodeRival(o);}
+  const api={weightAt,specimen,fightProfile,slams,waters,species,lures,clamp,seed,random,daily,choose,points,restore,validCatch,conditionsOf,moonOf,cadences,cadenceForLure,evalCadence,bosses,bossFor,bossSpecimen,bossFightProfile,encodeRival,decodeRival,rivalUrl};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;else scope.CastwardGame=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

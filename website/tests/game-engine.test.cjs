@@ -69,3 +69,29 @@ test('Cast & Catch 5.0 named Boss Leviathans cover all 6 waters with 98th-100th 
   assert.ok(names.includes(must),must);
  }
 });
+test('Rival Ghost Challenge (?rival=<base64url>) round-trips cleanly and rejects malformed payloads',()=>{
+ for(const sample of [
+  {s:18.4,m:'derby',r:'Master Angler',f:'Black Marlin',d:'2026-12-30'},
+  {s:142.75,m:'cup',r:'Gold Angler Cup',f:'Offshore Championship',d:'2026-12-30'},
+  {s:64.2,m:'boss',r:'Boss Crown',f:'"Old Ironsides" Lake Sturgeon',d:'2026-12-30'}
+ ]){
+  const tok=G.encodeRival(sample);
+  assert.match(tok,/^[A-Za-z0-9_-]+$/,'base64url safe characters only');
+  assert.deepEqual(G.decodeRival(tok),sample);
+  const url=G.rivalUrl(sample);
+  assert.equal(url,'https://castward.app/play/?rival='+tok);
+ }
+ for(const bad of ['',null,undefined,123,'not valid base64!','a'.repeat(450),
+  Buffer.from('not-json').toString('base64url'),
+  Buffer.from(JSON.stringify([1,2,3])).toString('base64url'),
+  Buffer.from(JSON.stringify({s:-5,m:'derby',r:'A',f:'B',d:'2026-12-30'})).toString('base64url'),
+  Buffer.from(JSON.stringify({s:999999,m:'derby',r:'A',f:'B',d:'2026-12-30'})).toString('base64url'),
+  Buffer.from(JSON.stringify({s:10,m:'hacked',r:'A',f:'B',d:'2026-12-30'})).toString('base64url'),
+  Buffer.from(JSON.stringify({s:10,m:'derby',r:'A',f:'B',d:'bad-date'})).toString('base64url')
+ ]){
+  assert.equal(G.decodeRival(bad),null,'malformed payload rejected');
+ }
+ const xssTok=G.encodeRival({s:12.5,m:'derby',r:'<script>alert(1)</script>',f:'<b>Bass</b>',d:'2026-12-30'});
+ const dec=G.decodeRival(xssTok);
+ assert.ok(!dec.r.includes('<')&&!dec.f.includes('<'),'HTML angle brackets stripped');
+});

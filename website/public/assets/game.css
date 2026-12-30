@@ -235,6 +235,20 @@ html.cc-lock{overflow:hidden}
 .cc-boss-grid b{font:700 13px/1.2 var(--font);color:#fff}
 .cc-boss-grid span{font-size:11.5px;color:rgba(247,242,226,.78)}
 .cc-log-grid li.boss-crowned{border-color:#d99a2b;box-shadow:0 0 0 1px rgba(217,154,43,.45)}
+.cc-boss-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.cc-boss-head h3{margin:0!important}
+.cc-ghost-banner{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 10px;padding:10px 14px;border-radius:12px;background:linear-gradient(135deg,#251b09,#46300c);border:1.5px solid #f3cf7a;color:#fdf7e2;font:600 13px/1.3 var(--font);box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.cc-ghost-banner[hidden]{display:none}
+.cc-ghost-banner.won{background:linear-gradient(135deg,#123a29,#1f6444);border-color:#7fd08e}
+.cc-ghost-badge{font:800 11px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;border-radius:999px;background:#f3cf7a;color:#1b1406;white-space:nowrap}
+.cc-ghost-banner.won .cc-ghost-badge{background:#7fd08e;color:#0e271b}
+.cc-ghost-msg{flex:1 1 220px}
+.cc-ghost-cta{font:700 12px/1 var(--font);padding:8px 13px;border-radius:999px;border:0;background:#f3cf7a;color:#1b1406;cursor:pointer;white-space:nowrap}
+.cc-ghost-x{width:28px;height:28px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;font-size:16px;line-height:1;cursor:pointer}
+.cc-rival-copy-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;margin-top:8px;min-height:40px;padding:0 15px;border-radius:999px;border:1.5px solid #c98f28;background:linear-gradient(135deg,#f6d77d,#e5ab3c);color:#1d1505;font:700 12.5px/1 var(--font);cursor:pointer;width:100%}
+.cc-rival-copy-btn:hover{filter:brightness(1.05)}
+.cc-rival-copy-sm{width:auto;margin-top:0;min-height:34px;padding:0 12px;font-size:11.5px}
+.cc-confetti{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
 @media(max-width:960px){.cc-cond-pill{top:58px;max-width:calc(100% - 24px)}}
 @media(max-width:760px){.cc-sonar canvas{width:176px;height:96px}.cc-tools{flex-wrap:wrap}}
 /* The stage needs the whole screen: no chat button here, and a small consent bar at the top. */

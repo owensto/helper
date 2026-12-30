@@ -26,7 +26,7 @@
   // Quests: one short goal at a time, with a coin reward. Own key; the older keys keep their formats.
   // Depth, supplies, workshop, stars, daily set and session best. Own key.
   const META_KEY = 'castward-more-v1';
-  let meta = C.moreRestore(read(META_KEY)), tune = C.tune(meta), rig = C.rigEffects(meta), session = null, sessionResult = '', lastDerby = null, rival = null;
+  let meta = C.moreRestore(read(META_KEY)), tune = C.tune(meta), rig = C.rigEffects(meta), session = null, sessionResult = '', lastDerby = null, rival = null, ghost = null;
   let condShift = 0, cond = G.conditionsOf(today(), 0, 'river', 0), sonarOn = false, cup = null;
   const saveMeta = () => { write(META_KEY, meta); tune = C.tune(meta); rig = C.rigEffects(meta); };
   const depthOpen = () => log.total >= C.unlocks.depth;
@@ -313,6 +313,7 @@
     if (session) { session.w += sz.weight; session.n++; if (sz.weight > (session.bestW || 0)) { session.bestW = sz.weight; session.bestName = sp.name; } }
     let cupDone = false;
     if (cup && cup.active) { const cr = C.cupRecordCast(cup, sz.weight, sp.name); if (cr.roundComplete) { C.cupResolveRound(career, meta, cup); cupDone = true; } }
+    checkGhost(sz.weight, session ? session.w : 0, cup ? cup.totalBag : 0);
     let beatRival = false, rivalDiff = 0;
     if (rival && rival.kind === 'catch' && !rival.beaten && sz.weight > rival.weightKg) {
       rival.beaten = true; beatRival = true; rivalDiff = sz.weight - rival.weightKg;
@@ -588,7 +589,7 @@
     $('cc-level').textContent = 'LV ' + C.level(career); $('cc-coins').textContent = career.coins.toLocaleString();
     $('cc-log-count').textContent = Object.keys(log.collected).length + '/' + G.species.length;
     $('cc-goal').textContent = goalText(); renderRig(); sessionHud();
-    if (V5) { V5.renderCondPill($('cc-cond-pill'), cond, meta); V5.renderCupHud($('cc-cup-hud'), cup); }
+    if (V5) { V5.renderCondPill($('cc-cond-pill'), cond, meta); V5.renderCupHud($('cc-cup-hud'), cup); V5.renderGhostBanner($('cc-ghost-banner'), ghost); }
     const sb = $('cc-sonar-btn'); if (sb) sb.setAttribute('aria-pressed', String(sonarOn));
     const sp = $('cc-sonar-panel'); if (sp) sp.hidden = !sonarOn;
     const lvl = C.level(career), def = C.questOf(quest), put = (id, fn) => { const el = $(id); if (el) fn(el); };
@@ -810,6 +811,33 @@
     lure.innerHTML = g ? '<b>' + esc(g.name) + '</b><span>' + (C.lureDepth[cur] === meta.depth ? 'more rare fish here' : 'best: ' + C.depths[C.lureDepth[cur]].toLowerCase()) + '</span>' : '<b>No lure</b><span>tap to change</span>';
     if (V5) V5.renderRigPills($('cc-rig-v5'), meta);
   }
+  function checkGhost(catchKg, sessKg, cupKg) {
+    if (!ghost || ghost.beaten) return;
+    const scoreLb = Math.max(catchKg, sessKg, cupKg) * 2.20462;
+    if (scoreLb > ghost.s) {
+      ghost.beaten = true;
+      if (V5) { V5.renderGhostBanner($('cc-ghost-banner'), ghost); V5.launchConfetti($('cc-stage')); }
+      floaters.push({ text: 'RIVAL BEATEN!', u: 0, d: .28, age: 0, col: '#ffd678' });
+      toast('🎉 RIVAL BEATEN! You passed ' + ghost.s + ' lb!');
+    }
+  }
+  function rivalPayloadFor(mode) {
+    const rk = C.rank(C.rankPoints(log.collected, book)).name;
+    if (mode === 'cup') {
+      const kg = (cup && cup.totalBag) || (meta.cups && meta.cups.bestBag) || (log.best ? log.best.weight : 4.5);
+      const medal = meta.cups && meta.cups.medals.includes('gold') ? 'Gold Angler Cup' : meta.cups && meta.cups.medals.includes('silver') ? 'Silver Semi-Finalist' : rk;
+      return { s: +(kg * 2.20462).toFixed(1), m: 'cup', r: medal, f: log.best ? log.best.species : 'Angler Cup Bag', d: today() };
+    }
+    if (mode === 'boss') {
+      const bId = meta.bosses && meta.bosses.length ? meta.bosses[meta.bosses.length - 1] : null;
+      const bObj = bId ? G.bosses.find(x => x.id === bId) : null;
+      const kg = log.best ? log.best.weight : 3.2;
+      return { s: +(kg * 2.20462).toFixed(1), m: 'boss', r: bObj ? 'Boss Crown' : rk, f: bObj ? bObj.name : (log.best ? log.best.species : 'Trophy Catch'), d: today() };
+    }
+    const dKg = (lastDerby && lastDerby.w) || meta.best || (log.best ? log.best.weight : 3.5);
+    const dr = derbyRank(dKg, (lastDerby && lastDerby.n) || 3).name;
+    return { s: +(dKg * 2.20462).toFixed(1), m: 'derby', r: dr, f: (lastDerby && lastDerby.bestName) || (log.best ? log.best.species : 'Daily Derby Bag'), d: today() };
+  }
   function renderCup() { if (V5) V5.renderCupSheet($('cc-cup-body'), cup, meta); }
   function startCup() {
     if (session) return;
@@ -853,7 +881,9 @@
         + (beat ? '<p><b>👑 CROWN CLAIMED! You beat the rival derby bag!</b></p>' : '')
         + '<p><b>' + lb(s.w) + '</b> total · ' + s.n + ' fish on ' + esc(G.waters[lastDerby.water].name) + (s.bestName ? ' · Biggest: ' + lb(s.bestW) + ' ' + esc(s.bestName) : '') + '</p>'
         + '<p>' + (r.best ? '🏆 New personal best! ' : meta.best ? 'Best bag: ' + lb(meta.best) + '. ' : '') + '+' + r.coins + ' coins</p>'
-        + '<button type="button" class="cc-derby-share" data-act="share-derby">⚔️ Share Derby Scorecard &amp; Challenge Friends</button></div>';
+        + '<button type="button" class="cc-derby-share" data-act="share-derby">⚔️ Share Derby Scorecard &amp; Challenge Friends</button>'
+        + '<button type="button" class="cc-rival-copy-btn" data-copy-rival="derby">⚔️ Challenge a Friend (Copy Rival Link)</button></div>';
+      checkGhost(0, s.w, 0);
     } else {
       sessionResult = '<p class="cc-result"><b>Session over: ' + s.n + ' fish, ' + lb(s.w) + '</b><br>' + (r.best ? 'A new best. ' : meta.best ? 'Your best: ' + lb(meta.best) + '. ' : '') + '+' + r.coins + ' coins</p>';
     }
@@ -865,7 +895,7 @@
     host.innerHTML = '<h3>Rank</h3><p><b>' + esc(rk.name) + '</b> · ' + rk.points + ' rank points · level ' + lv + (rk.next ? '. Next rank: ' + esc(rk.next.name) + ' at ' + rk.next.points + ' points.' : '.') + ' Each species in the Fish Log gives 1 point. Each star gives 3.</p>'
       + '<h3>Quest · +' + def.coins + ' coins</h3><div class="cc-row"><p>' + esc(def.text) + ' · ' + quest.n + ' of ' + def.need + '</p><button type="button" data-act="swap"' + (!free && career.coins < 30 ? ' disabled' : '') + '>' + (free ? 'Change quest' : 'Change · 30 coins') + '</button></div>'
       + '<h3>Today</h3><ul class="cc-checks">' + rows.map(r => '<li class="' + (r.n >= r.need ? 'done' : '') + '"><span>' + esc(r.text) + '</span><em>' + r.n + ' of ' + r.need + ' · +' + r.coins + '</em></li>').join('') + '</ul><p class="cc-small">' + (bonus ? 'All three done today. The bonus is in your coins.' : 'All three done: ' + C.dailyBonus + ' coins more.') + '</p>'
-      + '<h3>3-minute session</h3>' + sessionResult + (lv >= C.unlocks.session ? '<div class="cc-row"><p>Land the most weight in 3 minutes. 15 coins for each fish, 150 coins for a new best.' + (meta.best ? ' Your best: ' + lb(meta.best) + '.' : '') + '</p><button type="button" data-act="session"' + (session ? ' disabled' : '') + '>' + (session ? 'Running' : 'Start') + '</button></div>' : '<p class="cc-small">Opens at level ' + C.unlocks.session + '.</p>')
+      + '<h3>3-minute session &amp; Daily Derby</h3>' + sessionResult + '<button type="button" class="cc-rival-copy-btn" data-copy-rival="derby">⚔️ Challenge a Friend (Copy Rival Link)</button>' + (lv >= C.unlocks.session ? '<div class="cc-row"><p>Land the most weight in 3 minutes. 15 coins for each fish, 150 coins for a new best.' + (meta.best ? ' Your best: ' + lb(meta.best) + '.' : '') + '</p><button type="button" data-act="session"' + (session ? ' disabled' : '') + '>' + (session ? 'Running' : 'Start') + '</button></div>' : '<p class="cc-small">Opens at level ' + C.unlocks.session + '.</p>')
       + '<h3>Stars</h3><ul class="cc-checks">' + WATER_ORDER.map(w => { const st = C.waterStars(w, log.collected, book); return '<li><span>' + esc(G.waters[w].name) + ' <i>' + starText(st.stars) + '</i></span><em>' + st.got + ' of ' + st.all + ' species · ' + st.big + ' trophy size</em></li>'; }).join('') + '</ul><p class="cc-small">1 star: half of the species of a water (100 coins). 2 stars: all species (300 coins). 3 stars: a trophy-size catch of each species (800 coins).</p>';
   }
   // Supplies, workshop and line setup: more to buy after the nine tackle items.
@@ -977,12 +1007,21 @@
   const logSection = document.querySelector('.cc-log-section [data-fish-log]');
   if (logSection) new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { renderLog(); o.disconnect(); } }, { rootMargin: '300px' }).observe(logSection);
 
+  root.addEventListener('click', e => {
+    const rb = e.target.closest('[data-copy-rival]');
+    if (rb && V5) { V5.copyRivalLink(rivalPayloadFor(rb.dataset.copyRival), rb, toast); return; }
+    const gb = e.target.closest('[data-ghost-go]');
+    if (gb) { if (gb.dataset.ghostGo === 'cup') startCup(); else if (gb.dataset.ghostGo === 'boss') { addGold(true); } else startDerby(); return; }
+    if (e.target.closest('[data-ghost-close]')) { ghost = null; if (V5) V5.renderGhostBanner($('cc-ghost-banner'), null); }
+  });
   /* ---------- Start ---------- */
   rival = parseChallengeParams();
+  ghost = V5 ? V5.parseGhostParam() : null;
   const startPlace = rival ? null : places.find(p => p.id === career.place);
   let startWater = rival ? rival.water : startPlace ? startPlace.water : (() => { try { return localStorage.getItem('castward-water'); } catch { return null; } })();
   if (!G.waters[startWater]) startWater = 'river';
   resize(); setWater(startWater, startPlace || null); renderLog(); renderDaily(); renderRival();
+  if (V5 && ghost) V5.renderGhostBanner($('cc-ghost-banner'), ghost);
   if (!meta.starsSeeded) { let got = 0; for (const w of WATER_ORDER) got += C.starsClaim(career, meta, w, log.collected, book).coins; meta.starsSeeded = true; saveMeta(); if (got) { save(); hud(); setTimeout(() => toast('Stars for your Fish Log: +' + got + ' coins'), 3200); } }
   if (rival) setTimeout(() => toast(rival.kind === 'catch' ? '⚔️ Beat ' + lb(rival.weightKg) + ' to steal the crown!' : '🏆 Beat ' + lb(rival.weightKg) + ' in 90s Daily Derby!'), 700);
   else if (dailyBonus && log.total) setTimeout(() => toast('Welcome back. Day ' + career.streak + ': coins added.'), 900);

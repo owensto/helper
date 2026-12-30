@@ -86,6 +86,7 @@ def install(pages, add):
     body = '''<section class="cc wrap" data-cast-game data-v5="5.0" data-fish-art="/media/game/fish/" data-plates='__PLATES__'>
 <header class="cc-head"><h1>Cast &amp; Catch</h1><p>Cast &amp; Catch 5.0: Free browser fishing simulator with live sonar, dynamic tide &amp; barometer fronts, active lure cadences, knot &amp; drag rigging, 3-stage Angler Cup tournaments, Named Boss Leviathans, and 90-second Daily Derby. No download.</p></header>
 <noscript><p class="note">Cast &amp; Catch needs JavaScript. You can still <a href="/environments/">explore real fishing waters</a>.</p></noscript>
+<div class="cc-ghost-banner" id="cc-ghost-banner" hidden role="status" aria-live="polite"></div>
 <div class="cc-stage" id="cc-stage">
 <canvas id="cc-canvas" tabindex="0" role="application" aria-label="Fishing water. Tap the water to cast. Tap when the float goes under. Hold to reel and let go when the line is too tight. With a keyboard: arrow keys aim, Space does each step.">Your browser cannot show the game.</canvas>
 <div class="cc-top"><button type="button" id="cc-water-btn" class="cc-chip" aria-haspopup="dialog"><span id="cc-water-name">River</span> <span aria-hidden="true">▾</span></button><span class="cc-stats"><b id="cc-level">LV 1</b><i class="cc-xp" aria-hidden="true"><u id="cc-xp"></u></i><span><b id="cc-coins">300</b> coins</span></span></div>
