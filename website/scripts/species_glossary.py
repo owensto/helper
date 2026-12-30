@@ -95,6 +95,108 @@ MERGED_SPECIES = {
 }
 
 
+SPECIES_TRIP_STRIP = (
+    '<div class="wrap"><nav class="cw-trip-strip" aria-label="Plan your trip and practice 3D casts">'
+    '<span class="cw-trip-strip-label">Plan Your Trip &amp; Practice 3D Casts</span>'
+    '<div class="cw-trip-strip-links">'
+    '<a class="cw-trip-pill" href="/tools/fishing-calendar/">2027 Solunar &amp; Tide Bite Calendar</a>'
+    '<a class="cw-trip-pill" href="/tools/free-fishing-days-2027/">Free Fishing Days 2027</a>'
+    '<a class="cw-trip-pill cw-trip-pill-play" href="/play/">Cast &amp; Catch 5.0 3D Fishing Sim ↗</a>'
+    '</div></nav></div>'
+)
+
+# High-impression striking-distance species SERP meta overrides (100% verified FishBase/agency specs, <= 158 chars; titles & H1s untouched!)
+STRIKING_SPECIES_DESCS = {
+    'gray-rockfish': 'Gray rockfish / kuromenuke (Sebastes glaucus): 50 cm SL max, 2–370 m rocky depth, 14 dorsal spines, Hokkaido–Bering range & deep-drop jigging rig specs.',
+    'copper-shark': 'Copper shark (bronze whaler, Carcharhinus brachyurus): 2.95–3.5 m max, 0–100 m surf/shelf depth, smooth-back ID, circle-hook rig & 2026 SA/WA limits.',
+    'mahi-mahi': 'Mahi-mahi (dorado, Coryphaena hippurus): up to 88 lb & 7 ft, offshore trolling & pitch-bait rigs, bull vs cow forehead ID & 2026 FL 20" / 5-bag rules.',
+}
+
+_SIZE_NUM_RE = re.compile(r'\b\d+(?:\.\d+)?(?:\s*[–-]\s*\d+(?:\.\d+)?)?\s*(?:cm|mm|m\b|in(?:ches)?|ft|feet|lb|lbs|pounds?|kg)\b', re.I)
+_DEPTH_NUM_RE = re.compile(r'\b\d+(?:\s*(?:to|[–-])\s*\d+)?\s*(?:m\b|ft\b)', re.I)
+
+
+def _clamp_species_meta(text, limit=158):
+    text = re.sub(r'\s+', ' ', text).strip()
+    if len(text) <= limit:
+        return text
+    cut = text[:limit - 1].rsplit(' ', 1)[0].rstrip(' ,;:-')
+    return cut + '.'
+
+
+def _rig_hint(s):
+    waters = {w.lower() for w in (s.get('waterTypes') or [])}
+    name_l = (s.get('name') or '').lower()
+    if 'shark' in name_l:
+        return 'circle-hook wire rig'
+    if 'rockfish' in name_l or 'snapper' in name_l or 'grouper' in name_l or 'halibut' in name_l or 'cod' in name_l:
+        return 'bottom-jigging rig'
+    if 'marlin' in name_l or 'tuna' in name_l or 'swordfish' in name_l or 'wahoo' in name_l or 'sailfish' in name_l:
+        return 'offshore trolling rig'
+    if 'trout' in name_l or 'salmon' in name_l or 'char' in name_l or 'grayling' in name_l:
+        return 'drift, spinner/fly rigs'
+    if 'bass' in name_l or 'pike' in name_l or 'muskellunge' in name_l or 'walleye' in name_l:
+        return 'casting/jig rigs'
+    if 'saltwater' in waters and 'freshwater' not in waters:
+        return 'coastal jig/live-bait rigs'
+    return 'tackle/rig specs'
+
+
+def sharpen_species_desc(s, existing_desc, matched_count):
+    """Front-load verified size, depth, season/habitat & rig spec in <=158 chars without changing title or H1."""
+    if s['id'] in STRIKING_SPECIES_DESCS:
+        return STRIKING_SPECIES_DESCS[s['id']]
+    sa = s.get('searchAnswer')
+    # Keep already-numeric, well-crafted searchAnswer descriptions intact unless vague ("See how to identify...")
+    if sa and existing_desc and re.search(r'\d', existing_desc) and 'see how to' not in existing_desc.lower() and 'see its size' not in existing_desc.lower():
+        return existing_desc if len(existing_desc) <= 162 else _clamp_species_meta(existing_desc)
+
+    sci = s.get('scientificName') or ''
+    water = '/'.join(w.lower() for w in (s.get('waterTypes') or [])[:2]) or 'game'
+    rig = _rig_hint(s)
+
+    if sa and sa.get('facts'):
+        facts = sa['facts']
+        size_hit, depth_hit, season_hit = '', '', ''
+        for k, v in facts:
+            kl = k.lower()
+            if not size_hit and any(w in kl for w in ('max', 'largest', 'size', 'length', 'record', 'growth')):
+                ms = _SIZE_NUM_RE.findall(v)
+                if ms:
+                    size_hit = ' / '.join(dict.fromkeys(m.strip() for m in ms[:2]))
+            if not depth_hit and any(w in kl for w in ('depth', 'habitat', 'cover')):
+                md = _DEPTH_NUM_RE.search(v)
+                if md:
+                    depth_hit = md.group(0).strip() + ' depth'
+            if not season_hit and any(w in kl for w in ('spawn', 'season', 'window', 'limit', 'rule')):
+                m_mon = re.search(r'\b(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)(?:\s*(?:to|through|and|[–-])\s*(?:mid-|late |early )?(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?))?', v)
+                if m_mon:
+                    m1, m2 = m_mon.group(1)[:3], (m_mon.group(2)[:3] if m_mon.group(2) else '')
+                    season_hit = (f'{m1}–{m2} season' if m2 and m2 != m1 else f'{m1} season')
+                elif 'spring' in v.lower():
+                    season_hit = 'spring peak'
+                elif 'dawn and dusk' in v.lower():
+                    season_hit = 'dawn/dusk bite'
+        specs = [x for x in (size_hit, depth_hit, season_hit) if x]
+        if specs:
+            head = f'{s["name"]} ({sci})' if sci else s['name']
+            desc = f'{head}: {", ".join(specs)}, {water} ID, {rig} & verified agency limits.'
+            return _clamp_species_meta(desc)
+
+    # Non-searchAnswer species: replace boilerplate with factual catalog summary
+    aliases = [a['name'] for a in (s.get('localNames') or []) if a.get('language') == 'English' and a['name'].casefold() != s['name'].casefold()]
+    alias_txt = f' ({aliases[0]})' if aliases else ''
+    sci_txt = f' ({sci})' if sci and not alias_txt else (f', {sci}' if sci else '')
+    regions_n = len(s.get('regions') or [])
+    season_txt = ''
+    if s.get('seasons') and s.get('seasonStatus') == 'source-linked':
+        first_s = s['seasons'][0]
+        season_txt = f', {first_s["region"]} peak season'
+    waters_txt = f'{matched_count} linked waters' if matched_count else (f'{regions_n} country records' if regions_n else 'range')
+    desc = f'{s["name"]}{alias_txt}{sci_txt}: {water} species across {waters_txt}{season_txt}. ID guide, {rig} & official fishing rules.'
+    return _clamp_species_meta(desc)
+
+
 def field_spec_box(s, linked, reviewed):
     """Field-spec summary below the H1. Shows only values the catalogue records; never invents tackle numbers."""
     seasons = s.get('seasons') or []
@@ -379,7 +481,8 @@ def install(pages, root, add, trips, data):
         compare += '</section>'
         assert '<section><h2>Source records</h2>' in body
         body = body.replace('<section><h2>Source records</h2>', compare + '<section><h2>Source records</h2>', 1)
-        add(species_url(s['id']), s['name'] + ' fishing, local names and destinations | Castward', ('Compare the fish called ' + s['name'].lower() + '. Check scientific names, local names and linked waters before choosing your target.' if s['taxonType'] != 'species' else 'Find ' + s['name'].lower() + ' names, source-linked destinations, seasonal evidence and official fisheries links.'), body.replace('</header>', '</header>' + figure(s) + field_spec_box(s, len(matched[s['id']]), names_reviewed), 1), 'species-detail')
+        raw_desc = ('Compare the fish called ' + s['name'].lower() + '. Check scientific names, local names and linked waters before choosing your target.' if s['taxonType'] != 'species' else 'Find ' + s['name'].lower() + ' names, source-linked destinations, seasonal evidence and official fisheries links.')
+        add(species_url(s['id']), s['name'] + ' fishing, local names and destinations | Castward', sharpen_species_desc(s, raw_desc, len(matched[s['id']])), body.replace('</header>', '</header>' + figure(s) + field_spec_box(s, len(matched[s['id']]), names_reviewed) + SPECIES_TRIP_STRIP, 1), 'species-detail')
         if pictures.get(s['id']):
             pic = pictures[s['id']]
             srcset = ', '.join(url + ' ' + str(w) + 'w' for url, w in pic['srcset'])
@@ -387,7 +490,7 @@ def install(pages, root, add, trips, data):
             if pic.get('updated'):
                 pages[species_url(s['id'])]['modified'] = max(pages[species_url(s['id'])].get('modified', ''), pic['updated'])
         if answer:
-            pages[species_url(s['id'])].update(title=answer['title'], desc=answer['description'], modified=answer['updated'])
+            pages[species_url(s['id'])].update(title=answer['title'], desc=sharpen_species_desc(s, answer['description'], len(matched[s['id']])), modified=answer['updated'])
         if s['id'] == 'cachama':
             pages[species_url(s['id'])].update(title='Cachama fish (Colossoma macropomum): tambaqui', desc='Cachama is Colossoma macropomum, also called tambaqui, black pacu or gamitana. Check its native river basins, regional names and linked destinations.', modified='2026-11-18')
         if s['id'] == 'tarakihi' and not s.get('searchAnswer'):

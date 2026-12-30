@@ -194,8 +194,146 @@ STYLE = """<style>
 .lic-hub-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
 .lic-hub-list b{display:block;font-weight:600}
 .lic-hub-list span{font-size:12px;color:var(--muted)}
-@media(max-width:820px){.lic2 h1{font-size:clamp(28px,7.4vw,36px);line-height:1.08;margin:6px 0 10px}.lic-top,.lic-buy{grid-template-columns:1fr;gap:16px}.lic-top{margin:4px 0 24px}.lic-top .lic-answer{font-size:1rem;line-height:1.5}.lic-ticket{padding:18px;gap:10px}.lic-ticket strong{font-size:34px}.lic-two{grid-template-columns:1fr}.lic-cards{grid-template-columns:1fr 1fr}.lic-step{padding:24px 0}.lic-hub-list{grid-template-columns:1fr 1fr}}
+.cw-trip-strip{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 14px;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:0 0 24px}
+.cw-trip-strip-label{font:700 12px/1.3 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--forest,#142d3a)}
+.cw-trip-strip-links{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.cw-trip-pill{display:inline-flex;align-items:center;min-height:40px;padding:6px 13px;border-radius:999px;border:1px solid var(--line);background:#f7f5ee;color:var(--ink,#142e26);font:600 13.5px/1.2 var(--font);text-decoration:none;white-space:nowrap;transition:border-color .15s,background-color .15s}
+.cw-trip-pill:hover{border-color:var(--gold,#a0792b);background:#fff}
+.cw-trip-pill-play{background:var(--forest,#142d3a);border-color:var(--forest,#142d3a);color:#fffefa}
+.cw-trip-pill-play:hover{background:#1d4236;border-color:#1d4236;color:#fff}
+@media(max-width:820px){.lic2 h1{font-size:clamp(28px,7.4vw,36px);line-height:1.08;margin:6px 0 10px}.lic-top,.lic-buy{grid-template-columns:1fr;gap:16px}.lic-top{margin:4px 0 24px}.lic-top .lic-answer{font-size:1rem;line-height:1.5}.lic-ticket{padding:18px;gap:10px}.lic-ticket strong{font-size:34px}.lic-two{grid-template-columns:1fr}.lic-cards{grid-template-columns:1fr 1fr}.lic-step{padding:24px 0}.lic-hub-list{grid-template-columns:1fr 1fr}.cw-trip-strip{padding:11px 12px}.cw-trip-strip-links{width:100%}.cw-trip-pill{flex:1 1 auto;justify-content:center;font-size:13px}}
 </style>"""
+
+TRIP_PREP_ACTION_STRIP = (
+    '<nav class="cw-trip-strip" aria-label="Plan your trip and practice 3D casts">'
+    '<span class="cw-trip-strip-label">Plan Your Trip &amp; Practice 3D Casts</span>'
+    '<div class="cw-trip-strip-links">'
+    '<a class="cw-trip-pill" href="/tools/fishing-calendar/">2027 Solunar &amp; Tide Bite Calendar</a>'
+    '<a class="cw-trip-pill" href="/tools/free-fishing-days-2027/">Free Fishing Days 2027</a>'
+    '<a class="cw-trip-pill cw-trip-pill-play" href="/play/">Cast &amp; Catch 5.0 3D Fishing Sim ↗</a>'
+    '</div></nav>'
+)
+
+_CUR_PRICE_RE = re.compile(r'(\$|USD|CAD|AUD|EUR|GBP|NZD|R\$|₱|¥|£|€|\b[A-Z]{3}\s*\d|\d+\s*[A-Z]{3})')
+
+
+def _short_money(o):
+    p = o.get('price')
+    if p is None:
+        return ''
+    num = str(int(p)) if float(p).is_integer() else f'{float(p):.2f}'
+    cur = o.get('currency') or ''
+    if cur == 'USD':
+        return f'${num}'
+    if cur in ('CAD', 'AUD', 'NZD'):
+        return f'${num} {cur}'
+    return f'{cur} {num}'.strip()
+
+
+def _short_agency(r):
+    auth = (r.get('authority') or {}).get('name') or ''
+    if not auth:
+        return 'official agency'
+    abbr = {
+        'California Department of Fish and Wildlife': 'CDFW',
+        'Province of British Columbia; Fisheries and Oceans Canada for tidal waters': 'BC & DFO',
+        'NOAA Fisheries and National Park Service': 'NOAA & NPS',
+        'Florida Fish and Wildlife Conservation Commission': 'FWC',
+        'Texas Parks and Wildlife Department': 'TPWD',
+        'Alaska Department of Fish and Game': 'ADF&G',
+        'Michigan Department of Natural Resources': 'MI DNR',
+        'Minnesota Department of Natural Resources': 'MN DNR',
+        'Government of Ontario': 'Ontario',
+        'Ministry of Fisheries and Aquaculture': 'Brazil MPA',
+    }
+    if auth in abbr:
+        return abbr[auth]
+    # Keep concise agency label under 28 chars
+    first = auth.split(';')[0].split('/')[0].strip()
+    return first if len(first) <= 28 else 'official agency'
+
+
+def _clamp_meta(text, limit=158):
+    text = re.sub(r'\s+', ' ', text).strip()
+    if len(text) <= limit:
+        return text
+    cut = text[:limit - 1].rsplit(' ', 1)[0].rstrip(' ,;:-')
+    return cut + '.'
+
+
+def sharpen_license_desc(r):
+    """Build a crisp <=158 char SERP meta description front-loading exact verified 2026-2027 fees,
+    free-fishing-day status, and official agency link without altering titles or H1s."""
+    existing = re.sub(r'\s+', ' ', (r.get('description') or '').strip())
+    opts = [o for o in r.get('options', []) if o.get('price') is not None and not o.get('supplementOnly')]
+    fd = r.get('freeDays') or {}
+    agency = _short_agency(r)
+
+    # Free-day clause from verified agency data
+    free_clause = ''
+    if fd.get('has') == 'yes':
+        d27 = fd.get('dates2027') or ''
+        short_d = re.sub(r'\b(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),\s*', '', d27)
+        for full_m, abbr_m in (('January', 'Jan'), ('February', 'Feb'), ('March', 'Mar'), ('April', 'Apr'), ('June', 'Jun'), ('July', 'Jul'), ('August', 'Aug'), ('September', 'Sep'), ('October', 'Oct'), ('November', 'Nov'), ('December', 'Dec')):
+            short_d = short_d.replace(full_m, abbr_m)
+        short_d = short_d.replace(' and ', ' & ')
+        short_d = re.sub(r',\s*2027\s*&', ' &', short_d)
+        if short_d and len(short_d) <= 24:
+            free_clause = f'Free days {short_d}'
+        else:
+            free_clause = '2027 free fishing days'
+    elif fd.get('has') == 'no':
+        free_clause = 'No statewide free day'
+
+    has_cur = bool(existing and _CUR_PRICE_RE.search(existing))
+    if existing and has_cur:
+        # Preserve proven exact-fee descriptions untouched unless short and missing agency/free-day cue
+        out = existing
+        low = out.lower()
+        if free_clause and 'free' not in low and len(out) + len(free_clause) + 3 <= 160:
+            out = out.rstrip('.') + '. ' + free_clause + '.'
+        if 'official' not in out.lower() and agency.lower() not in out.lower():
+            tail = f' Official {agency} buy link.' if r.get('buyUrl') else f' Official {agency} rules.'
+            if len(out) + len(tail) <= 160:
+                out = out.rstrip('.') + '.' + tail
+        return out if len(out) <= 162 else _clamp_meta(out, 160)
+
+    # Build exact fee-first description for jurisdictions lacking currency figures in meta description
+    if opts:
+        res_opts = [o for o in opts if o.get('who') == 'resident' and o.get('price') and not NON_ADULT_OPTION_RE.search(o.get('name') or '')]
+        vis_opts = [o for o in opts if o.get('who') != 'resident' and o.get('price') and not NON_ADULT_OPTION_RE.search(o.get('name') or '')]
+        parts = []
+        if res_opts:
+            res_ann = next((o for o in res_opts if '365' in (o.get('duration') or '') or 'year' in (o.get('duration') or '').lower() or 'april' in (o.get('duration') or '').lower() or 'annual' in (o.get('name') or '').lower()), res_opts[0])
+            parts.append(f'resident {_short_money(res_ann)}/yr')
+        if vis_opts:
+            vis_low = min(vis_opts, key=lambda o: o.get('badgePrice', o['price']))
+            vis_ann = next((o for o in sorted(vis_opts, key=lambda o: o['price']) if o.get('compare') == 'annual' or '365' in (o.get('duration') or '') or 'annual' in (o.get('name') or '').lower() or 'season' in (o.get('name') or '').lower() or 'year' in (o.get('duration') or '').lower()), None)
+            dur = (vis_low.get('duration') or '').lower()
+            if '1 ' in dur or ('day' in dur and '2' not in dur and '3' not in dur and '7' not in dur and '8' not in dur and '10' not in dur):
+                parts.append(f'1-day {_short_money(vis_low)}')
+            else:
+                parts.append(f'visitor from {_short_money(vis_low)}')
+            if vis_ann and vis_ann is not vis_low:
+                parts.append(f'visitor {_short_money(vis_ann)}/yr')
+        if not parts:
+            lo = min(opts, key=lambda o: o['price'])
+            parts.append(f'from {_short_money(lo)}')
+
+        fee_str = ', '.join(parts)
+        buy_tail = f'official {agency} buy link' if r.get('buyUrl') else f'official {agency} rules'
+        if free_clause:
+            tail = f'{free_clause} & {buy_tail}.'
+        else:
+            tail = buy_tail[0].upper() + buy_tail[1:] + '.'
+        desc = f'2026–2027 {r["name"]} fishing license fees: {fee_str}. {tail}'
+        return _clamp_meta(desc, 160)
+
+    # Non-priced or no-general-licence jurisdictions: concise front-loaded summary + official agency
+    base = existing or re.sub(r'\s+', ' ', (r.get('summary') or '').strip())
+    first_sent = base.split('. ')[0].rstrip('.')
+    suffix = f' Official {agency} rules.' if agency.lower() not in first_sent.lower() and 'official' not in first_sent.lower() else ''
+    return _clamp_meta(first_sent + '.' + suffix)
 
 
 def nice_date(d):
@@ -269,7 +407,7 @@ def jurisdiction_page(r, trips, near=()):
         ticket = '<div><small>Fishing licence</small><strong>Ask locally</strong><span>No official online sale. See “Where can you get the licence?” below.</span></div>'
     else:
         ticket = f'<div><small>Official source</small><span>{E(r.get("authority", {}).get("name") or name)}</span></div>'
-    body += f'<aside class="lic-ticket">{ticket}{buy_button(r)}<em>Checked against official sources on {checked}.</em></aside></header>'
+    body += f'<aside class="lic-ticket">{ticket}{buy_button(r)}<em>Checked against official sources on {checked}.</em></aside></header>' + TRIP_PREP_ACTION_STRIP
     pic = LICENSE_IMAGES.get(r['id'])
     if pic:
         srcset = ', '.join(f'{url} {w}w' for url, w in pic['srcset'])
@@ -458,7 +596,7 @@ def compare_page(recs):
     body = STYLE + COMPARE_STYLE + (f'<div class="wrap lic-page lic2 lic-cmp"><nav class="breadcrumbs"><a href="/">Home</a> / <a href="{HUB}">Fishing licenses</a> / Non-resident prices</nav>'
             f'<header><span class="eyebrow">FISHING TRIPS · UNITED STATES</span><h1>Non-resident fishing license cost by state</h1>'
             f'<div class="geo-answer-box" style="margin:12px 0 0;padding:14px 16px;background:#f7f4ec;border-left:4px solid #173a2f;border-radius:8px;max-width:68ch">'
-            f'<p class="lic-answer" style="margin:0">{E(answer)}</p></div></header>')
+            f'<p class="lic-answer" style="margin:0">{E(answer)}</p></div></header>') + TRIP_PREP_ACTION_STRIP
     pic = LICENSE_IMAGES.get('non-resident-prices')
     if pic:
         srcset = ', '.join(f'{url} {w}w' for url, w in pic['srcset'])
@@ -602,7 +740,7 @@ def free_page(recs):
     controls, empty_state, finder_assets = fdf.render_finder(rows)
     body = STYLE + COMPARE_STYLE + (f'<div class="wrap lic-page lic2 lic-cmp"><nav class="breadcrumbs"><a href="/">Home</a> / <a href="{HUB}">Fishing licenses</a> / Free fishing days</nav>'
             f'<header><span class="eyebrow">FISHING TRIPS · UNITED STATES</span><h1>Free fishing days 2027 by state</h1><p class="lic-answer">{E(answer)}</p>'
-            f'<p class="small">Updated {nice_date(newest)} · By <a href="/about/">Castward</a></p></header>')
+            f'<p class="small">Updated {nice_date(newest)} · By <a href="/about/">Castward</a></p></header>') + TRIP_PREP_ACTION_STRIP
     pic = LICENSE_IMAGES.get('free-fishing-days')
     if pic:
         srcset = ', '.join(f'{url} {w}w' for url, w in pic['srcset'])
@@ -707,7 +845,7 @@ def install(pages, root, add, trips):
         if len(title) > 60:
             title = f'{r["name"]} Fishing License'
         title = r.get('title', title)
-        add(page_path(r), title, r.get('description', r['summary']), jurisdiction_page(r, per_rec.get(r['id'], []), nearby(r['id'], by_id)), 'article')
+        add(page_path(r), title, sharpen_license_desc(r), jurisdiction_page(r, per_rec.get(r['id'], []), nearby(r['id'], by_id)), 'article')
         pages[page_path(r)]['modified'] = r.get('contentModified', max(r['checked'], '2026-11-15'))
         if LICENSE_IMAGES.get(r['id'], {}).get('updated'):
             pages[page_path(r)]['modified'] = max(pages[page_path(r)]['modified'], LICENSE_IMAGES[r['id']]['updated'])
@@ -718,7 +856,7 @@ def install(pages, root, add, trips):
     for r in recs:
         groups.setdefault(r['country'], []).append(r)
     hub = json.loads((root / 'src/license-hub.json').read_text())
-    body = STYLE + f'<div class="wrap lic-page lic2 lic-hub"><header><span class="eyebrow">FISHING LICENSES</span><h1>Fishing license and licence prices by state and country</h1><p class="lic-answer">Most places require a fishing licence once you are past the local youth age. Buy it online from the official state, provincial or national agency. In the US states below, a resident annual licence costs from USD 17 (Florida, Louisiana) to USD 64.54 (California, fresh and salt water). Buy a fishing licence for the place and water you plan to fish. Your age, residency and trip length determine which option fits. Use the official links below to check exemptions, compare resident prices and find visitor permits. Check extra stamps and access permits before you leave for your trip.</p><p class="small">Updated {nice_date(hub["updated"])} · By <a href="/about/">Castward</a></p></header>'
+    body = STYLE + f'<div class="wrap lic-page lic2 lic-hub"><header><span class="eyebrow">FISHING LICENSES</span><h1>Fishing license and licence prices by state and country</h1><p class="lic-answer">Most places require a fishing licence once you are past the local youth age. Buy it online from the official state, provincial or national agency. In the US states below, a resident annual licence costs from USD 17 (Florida, Louisiana) to USD 64.54 (California, fresh and salt water). Buy a fishing licence for the place and water you plan to fish. Your age, residency and trip length determine which option fits. Use the official links below to check exemptions, compare resident prices and find visitor permits. Check extra stamps and access permits before you leave for your trip.</p><p class="small">Updated {nice_date(hub["updated"])} · By <a href="/about/">Castward</a></p></header>' + TRIP_PREP_ACTION_STRIP
     body += '<p class="lic-jump"><a class="btn" href="#lic-find">Find your state or country ↓</a></p>'
     body += f'<section><h2>How much is a fishing licence in these {len(hub["rows"])} places?</h2>'
     body += '<div class="guide-table lic-table" role="region" tabindex="0" aria-label="Resident fishing licence prices"><table><thead><tr><th scope="col">Place</th><th scope="col">Resident adult price</th><th scope="col">What it covers</th><th scope="col">Official source and purchase</th></tr></thead><tbody>'

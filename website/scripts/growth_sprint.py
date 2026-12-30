@@ -325,7 +325,7 @@ def gear_card(eyebrow, title, text, items, tag, sub):
     links = ''
     for i, (label, query, slug) in enumerate(items):
         href = 'https://www.amazon.com/s?' + urlencode({'k': query, 'tag': tag, 'ascsubtag': f'castward_{sub}_{slug}'})
-        links += (f'<a class="cw-calc-cta-btn{" secondary" if i else ""}" href="{E(href, quote=True)}" target="_blank" rel="sponsored nofollow noopener noreferrer" '
+        links += (f'<a class="cw-calc-cta-btn{" secondary" if i else ""}" href="{E(href, quote=True)}" target="_blank" rel="sponsored nofollow noopener" '
                   f'data-outbound="shopping" data-amz-product="{slug}" data-track-src="amz:{slug}">{E(label)} ↗</a>')
     return (f'<div class="cw-calc-cta-inline"><div class="cw-calc-cta-inline-copy"><small>{E(eyebrow)}</small><strong>{E(title)}</strong><span>{E(text)}</span></div>'
             f'<div class="cw-calc-cta-actions">{links}</div></div>')
