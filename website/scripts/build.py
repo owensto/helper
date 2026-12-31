@@ -439,6 +439,12 @@ def _build_full_directory_page(pages_map):
     )
 
 _build_full_directory_page(pages)
+# Preserve existing link labels on the atlas and directory when a document title changes.
+for page in pages.values():
+    if 'documentTitle' in page:
+        page['title'] = page.pop('documentTitle')
+from field_plates import install as install_field_plates
+install_field_plates(pages, ROOT, DIST, CONFIG["siteUrl"])
 (ROOT/'test-results').mkdir(exist_ok=True)
 (ROOT/'test-results/affiliate-items.json').write_text(json.dumps({path: p['affiliateItems'] for path,p in pages.items() if p.get('affiliateItems')},ensure_ascii=False,indent=2))
 

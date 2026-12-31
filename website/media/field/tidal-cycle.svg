@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" font-family="system-ui,sans-serif">
+<defs>
+ <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#217782"/><stop offset="1" stop-color="#082c43"/></linearGradient>
+ <linearGradient id="silver" x2="0" y2="1"><stop stop-color="#255368"/><stop offset=".42" stop-color="#6ba4ac"/><stop offset=".72" stop-color="#d5e6db"/><stop offset="1" stop-color="#fff5d7"/></linearGradient>
+ <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#6da49e" opacity=".32"/></pattern>
+</defs>
+<rect width="960" height="360" fill="#f2f1e4"/>
+<rect width="960" height="360" fill="url(#grid)"/>
+<path fill="url(#sea)" d="M0 246C160 246 160 90 320 90S480 246 640 246S800 90 960 90V360H0Z"/>
+<path fill="none" stroke="#ffb34e" stroke-width="6" d="M0 246C160 246 160 90 320 90S480 246 640 246S800 90 960 90"/>
+<path stroke="white" stroke-width="2" stroke-dasharray="6 7" d="M320 90V360M640 246V360"/>
+<g fill="#ffc66a" stroke="#14394a" stroke-width="3"><circle cx="320" cy="90" r="9"/><circle cx="640" cy="246" r="9"/></g><text x="248" y="58" fill="#123b4e" font-size="29" font-weight="650">High tide</text>
+<text x="574" y="211" fill="#123b4e" font-size="29" font-weight="650">Low tide</text>
+<text x="64" y="307" fill="#fff" font-size="29" font-weight="650">Rising</text>
+<text x="414" y="307" fill="#fff" font-size="29" font-weight="650">Falling</text>
+<text x="746" y="307" fill="#fff" font-size="29" font-weight="650">Rising</text>
+
+</svg>

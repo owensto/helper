@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" font-family="system-ui,sans-serif">
+<defs>
+ <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#217782"/><stop offset="1" stop-color="#082c43"/></linearGradient>
+ <linearGradient id="silver" x2="0" y2="1"><stop stop-color="#255368"/><stop offset=".42" stop-color="#6ba4ac"/><stop offset=".72" stop-color="#d5e6db"/><stop offset="1" stop-color="#fff5d7"/></linearGradient>
+ <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#6da49e" opacity=".32"/></pattern>
+</defs>
+<rect width="960" height="360" fill="#f2f1e4"/>
+<rect width="960" height="360" fill="url(#grid)"/>
+<g stroke="#153e53" stroke-width="3" stroke-linejoin="round" fill="#386779">
+<path d="M286 121L301 57Q388 100 540 113L566 92Q587 126 632 137M521 226L584 257L612 217M275 238L353 266L323 226"/>
+<path d="M742 177Q811 165 882 66Q864 126 825 183Q860 243 882 299Q803 204 742 193Z"/>
+<path fill="url(#silver)" d="M65 201Q171 100 363 103Q516 99 693 160L791 178V192L694 202Q513 251 349 254Q158 251 65 201Z"/>
+<path fill="none" d="M68 202L178 202M204 141Q244 191 207 229M240 185Q408 171 739 184"/>
+<path d="M241 181Q290 180 364 211Q284 204 241 181Z"/>
+<circle cx="154" cy="175" r="14" fill="#ffcf73"/><circle cx="155" cy="175" r="7" fill="#092c43"/>
+</g>
+<path stroke="#173f59" stroke-width="6" fill="none" stroke-linecap="round" d="M234 143Q357 87 562 140M255 150Q414 101 612 155M286 156Q443 119 648 166M341 162Q458 140 561 163"/>
+<path fill="#225366" d="M607 137l12 -11 8 16M631 144l12 -10 8 15M655 150l11 -9 8 14M679 156l10 -8 8 13M702 162l10 -8 8 11M725 166l9 -7 8 10M747 170l9 -6 8 9
+M607 225l12 11 8 -16M631 219l12 10 8 -15M655 213l11 9 8 -14M679 207l10 8 8 -13M702 202l10 8 8 -11M725 199l9 7 8 -10M747 196l9 6 8 -9"/>
+<path d="M183 60H206L302 137M684 301H661L651 220" fill="none" stroke="#b85a30" stroke-width="3"/><text x="43" y="68" fill="#123b4e" font-size="29" font-weight="650">Stripes</text>
+<text x="695" y="311" fill="#123b4e" font-size="29" font-weight="650">Finlets</text>
+
+</svg>

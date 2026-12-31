@@ -331,7 +331,9 @@ def install(pages, root, asset_tag):
             body += asset_tag('max-tools.js')
         page['body'] = body
         if x.get('title'):
-            page['title'] = x['title']
+            page['title'] = x.get('navigationTitle', x['title'])
+            if x.get('navigationTitle'):
+                page['documentTitle'] = x['title']
         if x.get('description'):
             page['desc'] = x['description']
         page['modified'] = x.get('modified', MODIFIED)
