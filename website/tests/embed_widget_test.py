@@ -48,8 +48,17 @@ class EmbedWidgetTests(unittest.TestCase):
             self.assertNotIn('rel="nofollow"', body.split('cw-embed-box', 1)[1])
         calendar = pages['/tools/fishing-calendar/']['body']
         self.assertIn('cw-embed-box', calendar)
+        self.assertIn('cw-share-bar', calendar)
+        self.assertIn('Share result / Copy link', calendar)
+        self.assertIn('Share on Reddit', calendar)
+        self.assertIn('Share on X', calendar)
+        self.assertIn('Copy citation', calendar)
+        share_chunk = calendar.split('cw-share-bar', 1)[1].split('cw-embed-box', 1)[0]
+        self.assertNotIn('<a ', share_chunk)
+        self.assertNotIn('href=', share_chunk)
         self.assertIn('https://castward.app/tools/fishing-calendar/', calendar)
         self.assertNotIn('cw-embed-box', pages['/tools/held-tool/']['body'])
+        self.assertNotIn('cw-share-bar', pages['/tools/held-tool/']['body'])
 
 
 if __name__ == '__main__':

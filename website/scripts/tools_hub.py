@@ -2,6 +2,7 @@
 import json
 from html import escape as E
 from urllib.parse import urlencode
+from affiliate_expansion import render_share_bar
 from benchmarks_dataset import CSV_PATH, JSON_PATH, build_dataset
 
 PATH = '/tools/'
@@ -467,6 +468,7 @@ def install(pages, root, add):
         '</tbody></table></div></details>'
         '</div></section>'
         '<section class="section" id="embed-calculator"><div class="wrap">'
+        + render_share_bar(PATH, TITLE) +
         '<div class="cw-hub-embed">'
         '<span class="eyebrow">FREE EMBEDDABLE WIDGET · DOFOLLOW ATTRIBUTION</span>'
         '<h2>Embed a Castward fishing calculator on your site or club page</h2>'

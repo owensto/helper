@@ -3,6 +3,8 @@ import hashlib
 import json
 from html import escape as E
 
+from affiliate_expansion import render_share_bar
+
 PATH = '/tools/tide-moon-bite-predictor/'
 EMBED_PATH = '/tools/tide-moon-bite-predictor/embed/'
 REVIEWED = '2026-12-29'
@@ -568,6 +570,7 @@ def install(pages, root, add):
         + '<canvas id="tmbp-card-canvas" width="1200" height="630" aria-label="Live shareable 1200 by 630 PNG Bite Card preview"></canvas>'
         + '</div>'
         + '</section>'
+        + render_share_bar(PATH, 'Tide, Moon & Current Bite Predictor — When Fish Actually Turn On')
         + '<section id="embed-widget" class="tmbp-embed-section cw-embed-box" aria-label="Embed Free Tide and Moon Bite Widget">'
         + '<span class="eyebrow">FREE EMBEDDABLE WIDGET · ZERO PAYWALLS · DOFOLLOW ATTRIBUTION</span>'
         + '<h2 style="margin:.25rem 0 .45rem">Embed Free Tide &amp; Moon Bite Widget on Your Fishing Blog or Club Site</h2>'

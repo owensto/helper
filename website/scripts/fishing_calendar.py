@@ -11,6 +11,14 @@ NOAA_MOON = 'https://oceanservice.noaa.gov/facts/moon-tide.html'
 NOAA_LAKES = 'https://oceanservice.noaa.gov/facts/gltides.html'
 LABEL = {'new': 'New moon', 'first-quarter': 'First quarter', 'full': 'Full moon', 'last-quarter': 'Last quarter'}
 MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+CC_BY = 'https://creativecommons.org/licenses/by/4.0/'
+CALENDAR_VIDEO = {
+    'id': 'NpmaoGQxxlQ',
+    'title': 'Fishing Lures Explained: Every Lure Type (All 20), When, Where and How',
+    'description': 'Match your 2026–2027 moon-phase and spring or neap tide trip dates to the right lure style. This Castward video walks through all 20 fishing lure types, covering depth, water clarity, current strength, and how each bait runs.',
+    'upload_date': '2026-11-28T10:31:07-08:00',
+    'duration': 'PT10M11S',
+}
 
 
 def asset(root, name):
@@ -75,10 +83,63 @@ def install(pages, root, add):
         ('Does the calendar show sunrise and sunset?', 'Yes. Add your town in the month view. The day panel then shows sunrise, sunset and the day length for that place. The page calculates these times from the date and the position with a standard solar formula. They are correct to a few minutes and do not include hills or buildings on the horizon.'),
         ('What time zone does the calendar use?', 'The tables use Universal Time, as the NASA source does. The month view converts each moon phase to the time zone of your device. A phase close to midnight can fall on a different local date.'),
     ]
+    vid = CALENDAR_VIDEO['id']
+    video_section = (
+        '<section class="section page-shorts" id="calendar-video" data-seo-skip aria-label="Watch">'
+        '<div class="section-head"><div><span class="eyebrow">CASTWARD VIDEO · @CASTWARDAPP</span>'
+        '<h2>' + E(CALENDAR_VIDEO['title']) + '</h2></div>'
+        '<a class="link" href="/videos/">All videos ↗</a></div>'
+        '<p class="small">Once you pick a spring-tide or neap-tide date on the calendar, match your tackle to water depth and current with Castward’s 10-minute guide to all 20 lure types.</p>'
+        '<details class="page-short-item"><summary>Watch Castward video (10:11) — Fishing Lures Explained</summary>'
+        '<div class="page-short-body">'
+        '<div style="position:relative;width:100%;max-width:640px;aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:#0b253a;">'
+        '<iframe width="640" height="360" style="width:100%;height:100%;border:0;display:block;" loading="lazy" '
+        'src="https://www.youtube-nocookie.com/embed/' + E(vid, quote=True) + '" '
+        'title="' + E(CALENDAR_VIDEO['title'], quote=True) + '" '
+        'allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>'
+        '<p><a class="link" href="https://www.youtube.com/watch?v=' + E(vid, quote=True) + '" target="_blank" rel="noopener noreferrer">Watch on YouTube (@castwardapp) ↗</a></p>'
+        '</div></details></section>'
+    )
+    dataset_schema = {
+        '@context': 'https://schema.org',
+        '@type': 'Dataset',
+        '@id': 'https://castward.app' + PATH + '#dataset',
+        'name': 'Castward 2026–2027 NASA Moon Phases and NOAA Spring/Neap Tide Schedule',
+        'description': 'Primary-sourced 2026 and 2027 new moon, first quarter, full moon, and last quarter dates and Universal Times from NASA Goddard Space Flight Center, paired with NOAA National Ocean Service spring-tide and neap-tide cycle definitions.',
+        'url': 'https://castward.app' + PATH,
+        'temporalCoverage': '2026-01-01/2027-12-31',
+        'spatialCoverage': 'Worldwide',
+        'variableMeasured': [
+            'New moon date and time (UT)',
+            'First quarter moon date and time (UT)',
+            'Full moon date and time (UT)',
+            'Last quarter moon date and time (UT)',
+            'NOAA spring and neap tide period timing',
+        ],
+        'isAccessibleForFree': True,
+        'license': CC_BY,
+        'dateModified': REVIEWED,
+        'creator': {'@type': 'Organization', 'name': 'Castward', 'url': 'https://castward.app/'},
+        'isBasedOn': [data['source'], NOAA_SPRING, NOAA_MOON, NOAA_LAKES],
+    }
+    video_schema = {
+        '@context': 'https://schema.org',
+        '@type': 'VideoObject',
+        'name': CALENDAR_VIDEO['title'],
+        'description': CALENDAR_VIDEO['description'],
+        'thumbnailUrl': 'https://i.ytimg.com/vi/' + vid + '/hqdefault.jpg',
+        'contentUrl': 'https://www.youtube.com/watch?v=' + vid,
+        'embedUrl': 'https://www.youtube-nocookie.com/embed/' + vid,
+        'uploadDate': CALENDAR_VIDEO['upload_date'],
+        'duration': CALENDAR_VIDEO['duration'],
+        'inLanguage': 'en',
+        'isFamilyFriendly': True,
+        'publisher': {'@type': 'Organization', 'name': 'Castward', 'url': 'https://castward.app/'},
+    }
     body = '''<div class="tide-page"><section class="tide-hero"><div class="wrap"><span class="eyebrow">CASTWARD / FIELD TOOLS</span><h1>Fishing calendar 2026 and 2027</h1>
 <p class="tide-lead">This fishing calendar gives the date and time of each new moon, first quarter, full moon and last quarter in 2026 and 2027, from the ''' + src + ''' table. It marks the spring tides that come with new and full moons and the neap tides that come with quarter moons. It does not rate days as good or bad. Your season, your licence, the tide table and the weather decide the day.</p>
 <p class="tide-next" data-cal-next role="status">Next moon phase loads in your local time zone below.</p></div></section><section class="wrap cal-page">
-<nav class="field-local-nav" aria-label="Calendar sections"><a href="#month-view">Month view</a> · <a href="#moon-2026">2026 dates</a> · <a href="#moon-2027">2027 dates</a> · <a href="#by-month">By month</a> · <a href="#tide-strength">Moon and tide</a> · <a href="#trip-plan">Plan a trip</a> · <a href="#calendar-questions">Questions</a></nav>
+<nav class="field-local-nav" aria-label="Calendar sections"><a href="#month-view">Month view</a> · <a href="#moon-2026">2026 dates</a> · <a href="#moon-2027">2027 dates</a> · <a href="#by-month">By month</a> · <a href="#tide-strength">Moon and tide</a> · <a href="#trip-plan">Plan a trip</a> · <a href="#calendar-video">Video guide</a> · <a href="#calendar-questions">Questions</a></nav>
 <section id="month-view" class="cal-tool" data-fishing-calendar><h2>Month view in your time zone</h2>
 <p class="small">Select a day for its moon phase and trip tools. Moon times use your device’s time zone.</p>
 <button type="button" class="btn btn-ghost" data-cal-print>Print this month</button>
@@ -106,14 +167,16 @@ def install(pages, root, add):
 <li><strong>Coast trip: read the tide table.</strong> Use <a href="/tools/tides/">Castward tide times</a> for the nearest station. Plan the launch, the wade and the return around low water.</li>
 <li><strong>Lake or river trip: read the weather.</strong> Use the <a href="/tools/weather/">seven-day fishing weather forecast</a> for wind, rain and pressure.</li>
 <li><strong>Pack for the day you chose.</strong> Use the <a href="/guides/one-week-fishing-trip-checklist/">one-week fishing trip checklist</a>, match tackle with the <a href="/tools/fishing-hook-size-chart/">hook size chart</a> and <a href="/tools/fishing-line-spool-calculator/">line spool calculator</a>, or find water close to you with <a href="/near-me/">Fish near me</a>.</li></ol>
-<p>Dated season pages on Castward include the <a href="/trip-types/gulf-red-snapper-season/">Gulf red snapper season</a> and the <a href="/guides/best-time-to-fish-florida-keys/">best time to fish the Florida Keys</a>. Before launch, sharpen your drag, knot, and lure-depth calls with the 60-second <a href="/tools/angler-iq-quiz/">Angler IQ Fishing Physics Quiz</a>.</p></section>
+<p>Dated season pages on Castward include the <a href="/trip-types/gulf-red-snapper-season/">Gulf red snapper season</a> and the <a href="/guides/best-time-to-fish-florida-keys/">best time to fish the Florida Keys</a>. Before launch, sharpen your drag, knot, and lure-depth calls with the 60-second <a href="/tools/angler-iq-quiz/">Angler IQ Fishing Physics Quiz</a>.</p></section>''' + video_section + '''
 <section id="calendar-questions"><h2>Fishing calendar questions</h2>''' + ''.join('<details><summary>' + E(q) + '</summary><p>' + E(a) + '</p></details>' for q, a in faq) + '''</section>
 <details class="cal-sources"><summary>Sources (4)</summary><ul class="field-sources"><li><a href="''' + data['source'] + '''">''' + E(data['sourceName']) + '''</a></li><li><a href="''' + NOAA_SPRING + '''">NOAA National Ocean Service: What are spring and neap tides?</a></li><li><a href="''' + NOAA_MOON + '''">NOAA National Ocean Service: Are tides higher when the moon is directly overhead?</a></li><li><a href="''' + NOAA_LAKES + '''">NOAA National Ocean Service: Do the Great Lakes have tides?</a></li></ul><p class="small">Sources checked ''' + REVIEWED + '''. Moon phase times are astronomical data, not a fishing forecast.</p></details>
 <script type="application/json" data-cal-data>''' + json.dumps([[r['phase'], r['utc']] for r in phases], separators=(',', ':')) + '''</script>
 <script type="application/ld+json">''' + json.dumps({'@context': 'https://schema.org', '@graph': [
         {'@type': 'WebApplication', 'name': 'Castward Fishing Calendar 2026–2027', 'url': 'https://castward.app' + PATH, 'applicationCategory': 'UtilitiesApplication', 'operatingSystem': 'Any', 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}, 'description': 'Interactive 2026–2027 lunar fishing calendar with NASA moon phase dates, NOAA spring and neap tide periods, and local sunrise and sunset times.'},
         {'@type': 'Article', 'headline': 'Fishing calendar 2026 and 2027: moon phases and tide strength', 'mainEntityOfPage': 'https://castward.app' + PATH, 'dateModified': REVIEWED, 'author': {'@type': 'Organization', 'name': 'Castward', 'url': 'https://castward.app/about/'}, 'citation': [data['source'], NOAA_SPRING, NOAA_MOON, NOAA_LAKES]},
-        {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}]}).replace('</', '<\\/') + '''</script></section></div>'''
+        {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}]}).replace('</', '<\\/') + '''</script>
+<script type="application/ld+json">''' + json.dumps(dataset_schema).replace('</', '<\\/') + '''</script>
+<script type="application/ld+json">''' + json.dumps(video_schema).replace('</', '<\\/') + '''</script></section></div>'''
     add(PATH, 'Fishing Calendar 2026–2027: Lunar Moon Phases & Tides', '2026–2027 lunar fishing calendar with NASA new and full moon dates, NOAA spring and neap tide cycles, and sunrise and sunset times for a place you add.', body, 'tool')
     pages[PATH]['atlasAssets'] = '<link rel="stylesheet" href="/assets/field-reference.css"><link rel="stylesheet" href="' + asset(root, 'tide-stations.css') + '"><link rel="stylesheet" href="' + asset(root, 'fishing-calendar.css') + '"><script src="' + asset(root, 'fishing-calendar.js') + '" defer></script>'
     pages[PATH]['modified'] = REVIEWED

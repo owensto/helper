@@ -2807,8 +2807,44 @@ body main .panel > a, body main li > a:not(.btn) { display: inline-flex; align-i
 /* --- Tool framed by another site: show the tool only --------------------- */
 .cw-embedded .site-header, .cw-embedded .site-footer, .cw-embedded .skip-link, .cw-embedded .breadcrumbs, .cw-embedded .breadcrumb,
 .cw-embedded #cookie-banner, .cw-embedded .chat-launch, .cw-embedded .cw-gear-recs, .cw-embedded .cw-calc-cta-inline, .cw-embedded .cw-calc-cta-grid,
-.cw-embedded .cw-embed-box, .cw-embedded .page-shorts, .cw-embedded .cw-context-tools, .cw-embedded .recovery-notes, .cw-embedded .tide-link,
+.cw-embedded .cw-embed-box, .cw-embedded .cw-share-bar, .cw-embedded .page-shorts, .cw-embedded .cw-context-tools, .cw-embedded .recovery-notes, .cw-embedded .tide-link,
 .cw-embedded #us-fishing-licences, .cw-embedded a[data-outbound="shopping"] { display: none !important; }
+
+/* Organic share + citation bar alongside tool embed boxes */
+.cw-share-bar {
+  margin: 1.25rem 0 .85rem;
+  padding: 1rem 1.2rem;
+  background: #f7f7ef;
+  border: 1px solid #d7dccb;
+  border-radius: 12px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.cw-share-bar-head p { margin: .35rem 0 .7rem; color: #334155; }
+.cw-share-bar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem;
+  align-items: center;
+}
+.cw-share-bar .cw-share-btn {
+  min-height: 44px;
+  padding: .45rem .85rem;
+  font-size: .86rem;
+  line-height: 1.25;
+  white-space: normal;
+  text-align: center;
+  max-width: 100%;
+}
+.cw-share-bar .cw-share-btn:focus-visible { outline: 3px solid #255c46; outline-offset: 2px; }
+.cw-share-status {
+  display: block;
+  min-height: 1.3em;
+  margin-top: .5rem;
+  color: #173a2f;
+  font-weight: 600;
+}
+@media print { .cw-share-bar, .cw-embed-box { display: none !important; } }
 
 /* Shared email capture: normal document flow, with no tool-state dependencies. */
 .cw-email-capture { margin-block: 36px; }

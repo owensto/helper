@@ -66,6 +66,94 @@
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
+/* Organic share, citation, and link copy actions for tool distribution bars. */
+(function(){
+  'use strict';
+  function fallbackCopy(text){
+    try{
+      var area=document.createElement('textarea');
+      area.value=text;
+      area.setAttribute('readonly','');
+      area.style.position='fixed';
+      area.style.left='-9999px';
+      document.body.appendChild(area);
+      area.select();
+      var ok=document.execCommand('copy');
+      document.body.removeChild(area);
+      return !!ok;
+    }catch(_e){
+      return false;
+    }
+  }
+  function copyText(text){
+    if(typeof navigator!=='undefined'&&navigator.clipboard&&typeof navigator.clipboard.writeText==='function'){
+      return navigator.clipboard.writeText(text).then(function(){return true;},function(){return fallbackCopy(text);});
+    }
+    return Promise.resolve(fallbackCopy(text));
+  }
+  function flash(btn,status,btnMsg,statusMsg){
+    var orig=btn.dataset.origLabel||btn.textContent;
+    btn.dataset.origLabel=orig;
+    btn.textContent=btnMsg;
+    if(status)status.textContent=statusMsg;
+    setTimeout(function(){
+      btn.textContent=orig;
+      if(status&&status.textContent===statusMsg)status.textContent='';
+    },2400);
+  }
+  function init(){
+    document.querySelectorAll('[data-cw-share-bar]').forEach(function(bar){
+      if(bar.dataset.shareBound)return;
+      bar.dataset.shareBound='1';
+      var status=bar.querySelector('.cw-share-status');
+      bar.addEventListener('click',function(e){
+        var btn=e.target&&e.target.closest?e.target.closest('[data-cw-share]'):null;
+        if(!btn)return;
+        var kind=btn.dataset.cwShare;
+        var title=(bar.dataset.shareTitle||document.title||'Castward Fishing Tool').replace(/\s*\|\s*Castward\s*$/i,'').trim();
+        var liveUrl=(window.location&&window.location.href)||bar.dataset.shareUrl||'https://castward.app/tools/';
+        var citeUrl=bar.dataset.shareUrl||liveUrl;
+        if(kind==='link'){
+          if(typeof navigator!=='undefined'&&typeof navigator.share==='function'){
+            navigator.share({title:title+' | Castward',text:title+' — primary-sourced fishing reference on Castward.',url:liveUrl}).then(function(){
+              flash(btn,status,'Shared','Link shared.');
+            },function(err){
+              if(err&&err.name==='AbortError')return;
+              copyText(liveUrl).then(function(ok){
+                flash(btn,status,ok?'Link copied':'Copy unavailable',ok?'Link copied to clipboard.':'Copy the URL from your address bar.');
+              });
+            });
+            return;
+          }
+          copyText(liveUrl).then(function(ok){
+            flash(btn,status,ok?'Link copied':'Copy unavailable',ok?'Link copied to clipboard.':'Copy the URL from your address bar.');
+          });
+          return;
+        }
+        if(kind==='reddit'){
+          var redditUrl='https://www.reddit.com/submit?url='+encodeURIComponent(liveUrl)+'&title='+encodeURIComponent(title+' — Castward');
+          if(typeof window.open==='function')window.open(redditUrl,'_blank','noopener,noreferrer');
+          if(status)status.textContent='Opened Reddit share window.';
+          return;
+        }
+        if(kind==='x'){
+          var xUrl='https://x.com/intent/tweet?text='+encodeURIComponent(title+' — free fishing tool on Castward')+'&url='+encodeURIComponent(liveUrl);
+          if(typeof window.open==='function')window.open(xUrl,'_blank','noopener,noreferrer');
+          if(status)status.textContent='Opened X share window.';
+          return;
+        }
+        if(kind==='cite'){
+          var year=new Date().getUTCFullYear();
+          var citation='Castward. "'+title+'." Castward Fishing Reference, '+year+', '+citeUrl+'.';
+          copyText(citation).then(function(ok){
+            flash(btn,status,ok?'Citation copied':'Copy unavailable',ok?'Angling reference citation copied to clipboard.':'Copy the URL from your address bar.');
+          });
+        }
+      });
+    });
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
 /* Pass 5: Field card action bar (Copy field summary / Print field card). Reads the page DOM only. */
 (function(){
   'use strict';

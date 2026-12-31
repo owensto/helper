@@ -3500,6 +3500,29 @@ def _insert_block(body, block):
 EXTRA_EMBED_PATHS = {'/fishing-licenses/non-resident-prices/', '/fishing-licenses/free-fishing-days/'}
 
 
+def render_share_bar(path, title):
+    url = 'https://castward.app' + path
+    clean_title = (title or 'Castward Fishing Tool').split('|')[0].strip()
+    return (
+        '<div class="prose-block cw-share-bar" data-cw-share-bar '
+        f'data-share-title="{E(clean_title, quote=True)}" '
+        f'data-share-url="{E(url, quote=True)}" '
+        'role="region" aria-label="Share or cite this fishing tool">'
+        '<div class="cw-share-bar-head">'
+        '<span class="eyebrow">SHARE &amp; CITE THIS TOOL</span>'
+        '<p class="small">Pass this fishing reference to your crew, post it in an angling thread, or copy a clean citation.</p>'
+        '</div>'
+        '<div class="cw-share-bar-actions">'
+        '<button type="button" class="btn outline cw-share-btn" data-cw-share="link">Share result / Copy link</button>'
+        '<button type="button" class="btn outline cw-share-btn" data-cw-share="reddit">Share on Reddit</button>'
+        '<button type="button" class="btn outline cw-share-btn" data-cw-share="x">Share on X</button>'
+        '<button type="button" class="btn outline cw-share-btn" data-cw-share="cite">Copy citation</button>'
+        '</div>'
+        '<span class="small cw-share-status" role="status" aria-live="polite"></span>'
+        '</div>'
+    )
+
+
 def _render_embed_box(path, title):
     url = 'https://castward.app' + path
     clean_title = (title or 'Castward Fishing Tool').split('|')[0].strip()
@@ -3554,5 +3577,6 @@ def install(pages, tag):
             )
             and 'cw-embed-box' not in page['body']
         ):
-            page['body'] = _insert_block(page['body'], _render_embed_box(path, page.get('title', '')))
+            share_html = '' if 'cw-share-bar' in page['body'] else render_share_bar(path, page.get('title', ''))
+            page['body'] = _insert_block(page['body'], share_html + _render_embed_box(path, page.get('title', '')))
     return count

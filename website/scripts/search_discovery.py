@@ -1048,12 +1048,20 @@ def write_rss(dist, pages, origin):
         '    <language>en-us</language>\n'
         f'    <lastBuildDate>{_rfc2822_date(latest_date)}</lastBuildDate>\n'
         f'    <atom:link href="{escape(origin)}/rss.xml" rel="self" type="application/rss+xml" />\n'
+        '    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />\n'
         + '\n'.join(items) + '\n'
         '  </channel>\n'
         '</rss>\n'
     )
     ET.fromstring(xml_text)
     (dist / 'rss.xml').write_text(xml_text, encoding='utf-8')
+    feed_xml_text = xml_text.replace(
+        f'<atom:link href="{escape(origin)}/rss.xml" rel="self" type="application/rss+xml" />',
+        f'<atom:link href="{escape(origin)}/feed.xml" rel="self" type="application/rss+xml" />',
+        1,
+    )
+    ET.fromstring(feed_xml_text)
+    (dist / 'feed.xml').write_text(feed_xml_text, encoding='utf-8')
 
 
 def feeds(dist, pages, root, origin):

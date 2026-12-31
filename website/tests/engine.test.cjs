@@ -102,6 +102,63 @@ test('email capture times out stalled requests and permits retry',async()=>{
   assert.match(h.status.textContent,/accepted/);
 });
 
+test('tool share bar supports navigator.share, clipboard fallback, Reddit/X open, and clean citations',async()=>{
+  const shareCalls=[],copied=[],opened=[];
+  let clickHandler=null;
+  const status={textContent:''};
+  const bar={
+    dataset:{shareTitle:'Fishing Calendar 2026–2027: Lunar Moon Phases & Tides',shareUrl:'https://castward.app/tools/fishing-calendar/'},
+    querySelector:s=>s==='.cw-share-status'?status:null,
+    addEventListener:(name,fn)=>{if(name==='click')clickHandler=fn;}
+  };
+  const document={
+    readyState:'complete',
+    title:'Fishing Calendar 2026–2027: Lunar Moon Phases & Tides | Castward',
+    querySelectorAll:s=>s==='[data-cw-share-bar]'?[bar]:[],
+    querySelector:()=>null,
+    addEventListener:()=>{}
+  };
+  const location={href:'https://castward.app/tools/fishing-calendar/?m=2027-01',pathname:'/tools/fishing-calendar/'};
+  const nav={
+    share:async data=>{shareCalls.push(data);},
+    clipboard:{writeText:async text=>{copied.push(text);}}
+  };
+  require('node:vm').runInNewContext(fs.readFileSync(path.join(__dirname,'../public/assets/app.js'),'utf8'),{
+    document,
+    window:{location,open:(url,target,feats)=>opened.push({url,target,feats})},
+    navigator:nav,
+    setTimeout:()=>{},
+    clearTimeout:()=>{}
+  });
+  const mkBtn=(kind,label)=>({dataset:{cwShare:kind},textContent:label,closest:s=>s==='[data-cw-share]'?btn:null});
+  let btn=mkBtn('link','Share result / Copy link');
+  clickHandler({target:btn});
+  await Promise.resolve();
+  assert.equal(shareCalls.length,1);
+  assert.equal(shareCalls[0].url,'https://castward.app/tools/fishing-calendar/?m=2027-01');
+
+  nav.share=undefined;
+  btn=mkBtn('link','Share result / Copy link');
+  clickHandler({target:btn});
+  await Promise.resolve();
+  assert.equal(copied[0],'https://castward.app/tools/fishing-calendar/?m=2027-01');
+
+  btn=mkBtn('reddit','Share on Reddit');
+  clickHandler({target:btn});
+  assert.match(opened[0].url,/^https:\/\/www\.reddit\.com\/submit\?url=/);
+  assert.equal(opened[0].feats,'noopener,noreferrer');
+
+  btn=mkBtn('x','Share on X');
+  clickHandler({target:btn});
+  assert.match(opened[1].url,/^https:\/\/x\.com\/intent\/tweet\?text=/);
+
+  btn=mkBtn('cite','Copy citation');
+  clickHandler({target:btn});
+  await Promise.resolve();
+  assert.match(copied[1],/Castward\. "Fishing Calendar 2026–2027: Lunar Moon Phases & Tides\." Castward Fishing Reference, \d{4}, https:\/\/castward\.app\/tools\/fishing-calendar\/\./);
+  assert.doesNotMatch(copied[1],/editorial|representative|research pending|not verified|image notes|the customer/i);
+});
+
 test('unknown destination and incompatible style are normalized',()=>{const p=E.normalize({destination:'not-real',style:'flats'},D);assert.equal(p.destination,'yakutat');assert.equal(p.style,'river');});
 test('date is checked for actual calendar validity',()=>{assert.equal(E.normalize({date:'2026-02-30'},D).date,'');assert.equal(E.normalize({date:'2028-02-29'},D).date,'2028-02-29');assert.equal(E.normalize({date:'<script>'},D).date,'');});
 test('trip length and party size are bounded',()=>{const p=E.normalize({days:999,party:-4},D);assert.equal(p.days,30);assert.equal(p.party,1);assert.equal(E.normalize({days:'NaN'},D).days,7);});
