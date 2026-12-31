@@ -2809,3 +2809,42 @@ body main .panel > a, body main li > a:not(.btn) { display: inline-flex; align-i
 .cw-embedded #cookie-banner, .cw-embedded .chat-launch, .cw-embedded .cw-gear-recs, .cw-embedded .cw-calc-cta-inline, .cw-embedded .cw-calc-cta-grid,
 .cw-embedded .cw-embed-box, .cw-embedded .page-shorts, .cw-embedded .cw-context-tools, .cw-embedded .recovery-notes, .cw-embedded .tide-link,
 .cw-embedded #us-fishing-licences, .cw-embedded a[data-outbound="shopping"] { display: none !important; }
+
+/* Shared email capture: normal document flow, with no tool-state dependencies. */
+.cw-email-capture { margin-block: 36px; }
+.cw-email-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 32px;
+  padding: clamp(20px, 4vw, 40px);
+  border: 1px solid #cbd5ce;
+  border-radius: 16px;
+  background: #f1f5ee;
+  color: #0b253a;
+}
+.cw-email-card > *, .cw-email-card fieldset { min-width: 0; }
+.cw-email-card h2 { margin: 8px 0 16px; font-size: clamp(24px, 3vw, 34px); line-height: 1.2; }
+.cw-email-card p { line-height: 1.6; }
+.cw-email-card fieldset { padding: 0; margin: 0; border: 0; }
+.cw-email-card label { display: block; margin-bottom: 8px; font-weight: 600; }
+.cw-email-card input[type="email"] {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid #63746a;
+  border-radius: 6px;
+  padding: 12px;
+  background: #fff;
+  color: #0b253a;
+  font: inherit;
+  font-size: 16px;
+}
+.cw-email-card #cw-email-consent { margin: 12px 0 16px; font-size: 14px; }
+.cw-email-card .btn { width: 100%; min-height: 48px; white-space: normal; line-height: 1.5; text-align: center; }
+.cw-email-card :is(input, button):focus-visible { outline: 3px solid #255c46; outline-offset: 3px; }
+.cw-email-card .btn:disabled { opacity: .65; cursor: wait; }
+.cw-email-status { min-height: 1.6em; margin: 12px 0 0; font-size: 14px; overflow-wrap: anywhere; }
+@media (max-width: 700px) {
+  .cw-email-card { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+}
+@media print { .cw-email-capture { display: none !important; } }

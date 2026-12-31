@@ -182,8 +182,25 @@ form_index='''<div hidden><form name="trip-interest" method="POST" data-netlify=
 
 from search_discovery import metadata as discovery_metadata, feeds as discovery_feeds
 
+EMAIL_CAPTURE='''<section class="cw-email-capture wrap" aria-labelledby="cw-email-heading">
+<div class="cw-email-card">
+<div><span class="eyebrow">FREE FIELD REFERENCE</span><h2 id="cw-email-heading">Solunar Bite Forecast &amp; Knot Cheat-Sheet</h2>
+<p>Keep bite windows, knot charts, and rig tips ready for your next trip.</p></div>
+<form data-email-capture method="post" aria-labelledby="cw-email-heading" aria-describedby="cw-email-consent">
+<fieldset disabled><legend class="sr-only">Email delivery</legend>
+<label for="cw-email-address">Email address</label>
+<input id="cw-email-address" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required aria-describedby="cw-email-consent">
+<div hidden aria-hidden="true"><label for="cw-email-fax">Leave this field empty</label><input id="cw-email-fax" name="company_fax" type="text" tabindex="-1" autocomplete="off"></div>
+<p id="cw-email-consent">Weekly Castward bite windows, knot charts, and rig updates. Unsubscribe anytime.</p>
+<button type="submit" class="btn">Email Me the Solunar Bite &amp; Rig Cheat Sheet</button>
+</fieldset><p class="cw-email-status" role="status" aria-live="polite" aria-atomic="true"></p>
+<noscript><p>Enable JavaScript to request the cheat sheet by email.</p></noscript>
+</form></div></section>'''
+
 def doc(path,p,preview=False):
     body_html = p.get('body', '')
+    email_capture = EMAIL_CAPTURE if not preview and not p.get('redirectTo') and (path == '/' or path.startswith(('/tools/', '/guides/'))) else ''
+    page_footer = email_capture + FOOTER
     needs_boot = preview or p['kind'] in ('planner', 'home', 'destinations', 'trips', 'launch', 'operators') or any(k in body_html for k in ('data-form=', 'id="trip-grid"', 'id="destination-grid"'))
     datafile='data.js' if preview or p['kind']=='planner' else 'boot.js'
     boot_scripts = f'<script src="/assets/{datafile}" defer></script><script src="/assets/engine.js" defer></script>' if needs_boot else ''
@@ -211,7 +228,7 @@ def doc(path,p,preview=False):
         schema['citation'] = p['citations']
     if p['kind']=='article' and p.get('ogImage'):
         schema['image'] = (CONFIG.get('siteUrl') or 'https://castward.app') + p['ogImage']
-    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0B253A"><title>{E(p['title'])}</title><meta name="description" content="{E(p['desc'],quote=True)}"><meta name="robots" content="{robots}">{canonical}{hreflang_links}{rss_link}{font_preloads}{p.get('photoPreload','')}<meta property="og:image" content="https://castward.app{E(p.get('ogImage', '/media/scenes/og-1200.webp'),quote=True)}"><meta property="og:image:alt" content="{E(p.get('ogImageAlt', 'A pale sandbar curves across a coastal estuary at first light.'),quote=True)}"><meta name="twitter:card" content="summary_large_image"><meta property="og:type" content="{'article' if p['kind']=='article' else 'website'}"><meta property="og:title" content="{E(p['title'],quote=True)}"><meta property="og:description" content="{E(p['desc'],quote=True)}"><meta property="og:site_name" content="Castward"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/style.css"><link rel="stylesheet" href="/assets/design.css"><link rel="stylesheet" href="/assets/fonts/fonts.css"><link rel="stylesheet" href="/assets/outdoor.css"><link rel="stylesheet" href="/assets/motion.css?v={ASSET_VERSIONS["motion.css"]}"><link rel="stylesheet" href="/assets/trip-types.css?v={ASSET_VERSIONS["trip-types.css"]}">{guide_css}{p.get("atlasAssets", "")}<script src="/assets/motion.js?v={ASSET_VERSIONS["motion.js"]}" defer></script>{preview_assets}<script src="/assets/design.js" defer></script><script type="application/ld+json">{json.dumps(schema).replace('</','<\\/')}</script>{discovery_metadata(path,p,CONFIG["siteUrl"])}{boot_scripts}<link rel="stylesheet" href="/assets/trust.css?v={ASSET_VERSIONS["trust.css"]}"><link rel="stylesheet" href="/assets/theme.css"><script src="/assets/trust.js?v={ASSET_VERSIONS["trust.js"]}" defer></script><script src="/assets/app.js?v={ASSET_VERSIONS["app.js"]}" defer></script><script src="/assets/beacon.js" defer></script></head><body data-page="{p['kind']}" data-analytics-kind="{p.get('analyticsKind',p['kind'])}">{HEADER}<main id="main">{p['body']}</main>{FOOTER}{form_index}<noscript><div class="wrap note">Destination and field guides work without JavaScript. The interactive checklist requires JavaScript.</div></noscript></body></html>'''
+    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0B253A"><title>{E(p['title'])}</title><meta name="description" content="{E(p['desc'],quote=True)}"><meta name="robots" content="{robots}">{canonical}{hreflang_links}{rss_link}{font_preloads}{p.get('photoPreload','')}<meta property="og:image" content="https://castward.app{E(p.get('ogImage', '/media/scenes/og-1200.webp'),quote=True)}"><meta property="og:image:alt" content="{E(p.get('ogImageAlt', 'A pale sandbar curves across a coastal estuary at first light.'),quote=True)}"><meta name="twitter:card" content="summary_large_image"><meta property="og:type" content="{'article' if p['kind']=='article' else 'website'}"><meta property="og:title" content="{E(p['title'],quote=True)}"><meta property="og:description" content="{E(p['desc'],quote=True)}"><meta property="og:site_name" content="Castward"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/style.css"><link rel="stylesheet" href="/assets/design.css"><link rel="stylesheet" href="/assets/fonts/fonts.css"><link rel="stylesheet" href="/assets/outdoor.css"><link rel="stylesheet" href="/assets/motion.css?v={ASSET_VERSIONS["motion.css"]}"><link rel="stylesheet" href="/assets/trip-types.css?v={ASSET_VERSIONS["trip-types.css"]}">{guide_css}{p.get("atlasAssets", "")}<script src="/assets/motion.js?v={ASSET_VERSIONS["motion.js"]}" defer></script>{preview_assets}<script src="/assets/design.js" defer></script><script type="application/ld+json">{json.dumps(schema).replace('</','<\\/')}</script>{discovery_metadata(path,p,CONFIG["siteUrl"])}{boot_scripts}<link rel="stylesheet" href="/assets/trust.css?v={ASSET_VERSIONS["trust.css"]}"><link rel="stylesheet" href="/assets/theme.css"><script src="/assets/trust.js?v={ASSET_VERSIONS["trust.js"]}" defer></script><script src="/assets/app.js?v={ASSET_VERSIONS["app.js"]}" defer></script><script src="/assets/beacon.js" defer></script></head><body data-page="{p['kind']}" data-analytics-kind="{p.get('analyticsKind',p['kind'])}">{HEADER}<main id="main">{p['body']}</main>{page_footer}{form_index}<noscript><div class="wrap note">Destination and field guides work without JavaScript. The interactive checklist requires JavaScript.</div></noscript></body></html>'''
 
 from outdoor import install as install_outdoor
 from videos import install as install_videos
@@ -453,6 +470,17 @@ from field_plates import install as install_field_plates
 install_field_plates(pages, ROOT, DIST, CONFIG["siteUrl"])
 (ROOT/'test-results').mkdir(exist_ok=True)
 (ROOT/'test-results/affiliate-items.json').write_text(json.dumps({path: p['affiliateItems'] for path,p in pages.items() if p.get('affiliateItems')},ensure_ascii=False,indent=2))
+
+# This requested entry URL has no existing page. Reuse the current tool through
+# a noindex HTML redirect; do not create another indexable forecast or change routing config.
+if '/tools/best-fishing-times/' not in pages:
+    pages['/tools/best-fishing-times/'] = {
+        'title': 'Continue to the Castward bite predictor',
+        'desc': 'Use the existing tide and moon bite predictor.',
+        'body': '<section class="wrap section"><h1>Continue to the bite predictor</h1><p><a href="/tools/tide-moon-bite-predictor/">Open the tide and moon bite predictor and email cheat sheet</a>.</p></section>',
+        'kind': 'redirect', 'noindex': True,
+        'redirectTo': '/tools/tide-moon-bite-predictor/',
+    }
 
 for path,p in pages.items():
     p['body']=p['body'].replace('/assets/ice-packing.js"', '/assets/ice-packing.js?v='+ASSET_VERSIONS['ice-packing.js']+'"')

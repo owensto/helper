@@ -1,3 +1,71 @@
+/* Maido email capture is independent of tool state, attribution and analytics. */
+(function(){
+  'use strict';
+  function init(){
+    document.querySelectorAll('[data-email-capture]').forEach(function(form){
+      const fields=form.querySelector('fieldset');
+      const email=form.elements.email;
+      const button=form.querySelector('button[type="submit"]');
+      const status=form.querySelector('[role="status"]');
+      const label=button.textContent;
+      let pending=false;
+      form.addEventListener('submit',async function(event){
+        event.preventDefault();
+        if(pending||window.ATLAS_PREVIEW===true)return;
+        email.value=email.value.trim();
+        if(!form.reportValidity())return;
+        if(form.elements.company_fax.value){
+          status.textContent='Unable to send this request. Please reload the page and try again.';
+          return;
+        }
+        // Explicit allowlist: never serialize the form, URL, storage or tool state.
+        const payload={
+          site:'castward.app',
+          email:email.value,
+          lead_magnet:'solunar-bite-rig-cheat-sheet',
+          page_path:window.location.pathname,
+          traffic_source:'website',
+          consent_version:'v1',
+          company_fax:''
+        };
+        pending=true;
+        button.disabled=true;
+        email.readOnly=true;
+        button.textContent='Please wait…';
+        form.setAttribute('aria-busy','true');
+        status.textContent='Your request is in progress.';
+        const controller=new AbortController();
+        const timeout=setTimeout(function(){controller.abort();},15000);
+        try{
+          const response=await fetch('https://mediaatl.as/clicks/api/subscribe',{
+            method:'POST',
+            headers:{'Content-Type':'application/json'},
+            credentials:'omit',
+            referrerPolicy:'no-referrer',
+            signal:controller.signal,
+            body:JSON.stringify(payload)
+          });
+          if(!response.ok)throw new Error('Subscription failed');
+          form.reset();
+          status.textContent='Thank you! Your request was accepted. Check your inbox for the cheat sheet.';
+        }catch{
+          status.textContent='We could not confirm your request. Please try again.';
+        }finally{
+          clearTimeout(timeout);
+          pending=false;
+          button.disabled=false;
+          email.readOnly=false;
+          button.textContent=label;
+          form.removeAttribute('aria-busy');
+        }
+      });
+      // Keep native submission disabled until the handler exists, including offline previews.
+      if(window.ATLAS_PREVIEW!==true)fields.disabled=false;
+      else status.textContent='Email requests are unavailable in this offline preview.';
+    });
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
 /* Pass 5: Field card action bar (Copy field summary / Print field card). Reads the page DOM only. */
 (function(){
   'use strict';

@@ -5,6 +5,103 @@ const path = require('node:path');
 const E=require('../public/assets/engine.js');
 const D=JSON.parse(fs.readFileSync(path.join(__dirname,'../src/data.json'),'utf8'));
 
+// Execute the shipped app without the planner engine, as on most tool pages.
+function emailCaptureHarness({valid=true,honeypot='',preview=false,fetchImpl=async()=>({ok:true})}={}){
+  const handlers={},requests=[],timers=new Map(),attrs={};
+  const email={value:' angler@example.test ',readOnly:false};
+  const fields={disabled:true},button={disabled:false,textContent:'Email Me the Solunar Bite & Rig Cheat Sheet'},status={textContent:''};
+  const form={
+    elements:{email,company_fax:{value:honeypot},latitude:{value:'28.12345'},calculator:{value:'private-value'}},
+    querySelector:s=>s==='fieldset'?fields:s==='button[type="submit"]'?button:status,
+    addEventListener:(name,fn)=>{handlers[name]=fn;},
+    reportValidity:()=>valid,
+    setAttribute:(name,value)=>{attrs[name]=value;},
+    removeAttribute:name=>{delete attrs[name];},
+    reset:()=>{email.value='';}
+  };
+  const location={pathname:'/tools/best-fishing-times/',search:'?lat=28.12345&lng=-81.54321&calculator=private-value',hash:'#private-plan'};
+  const document={readyState:'complete',querySelectorAll:s=>s==='[data-email-capture]'?[form]:[],querySelector:()=>null,addEventListener:()=>{}};
+  require('node:vm').runInNewContext(fs.readFileSync(path.join(__dirname,'../public/assets/app.js'),'utf8'),{
+    document,window:{location,ATLAS_PREVIEW:preview},AbortController,
+    fetch:async(url,options)=>{requests.push({url,options});return fetchImpl(url,options);},
+    setTimeout:(fn,ms)=>{timers.set(1,{fn,ms});return 1;},clearTimeout:id=>timers.delete(id)
+  });
+  return {email,fields,button,status,requests,timers,attrs,submit:()=>handlers.submit({preventDefault(){}})};
+}
+
+test('email capture sends only the approved fields and omits credentials and referrer',async()=>{
+  const h=emailCaptureHarness();
+  assert.equal(h.fields.disabled,false);
+  await h.submit();
+  assert.equal(h.requests.length,1);
+  const {url,options}=h.requests[0];
+  assert.equal(url,'https://mediaatl.as/clicks/api/subscribe');
+  assert.equal(options.method,'POST');
+  assert.equal(options.credentials,'omit');
+  assert.equal(options.referrerPolicy,'no-referrer');
+  assert.equal(options.headers['Content-Type'],'application/json');
+  assert.deepEqual(JSON.parse(options.body),{site:'castward.app',email:'angler@example.test',lead_magnet:'solunar-bite-rig-cheat-sheet',page_path:'/tools/best-fishing-times/',traffic_source:'website',consent_version:'v1',company_fax:''});
+  assert.match(h.status.textContent,/accepted/);
+  assert.equal(h.email.value,'');
+  assert.equal(h.timers.size,0);
+});
+
+for(const [name,settings] of [['invalid email',{valid:false}],['honeypot',{honeypot:'spam'}],['offline preview',{preview:true}]]){
+  test(`email capture blocks ${name} without a network request`,async()=>{
+    const h=emailCaptureHarness(settings);
+    await h.submit();
+    assert.equal(h.requests.length,0);
+    assert.equal(h.button.disabled,false);
+    if(settings.preview)assert.equal(h.fields.disabled,true);
+  });
+}
+
+test('email capture blocks duplicate requests and restores the controls',async()=>{
+  let resolve;
+  const h=emailCaptureHarness({fetchImpl:()=>new Promise(r=>{resolve=r;})});
+  const first=h.submit();
+  assert.equal(h.button.disabled,true);
+  assert.equal(h.email.readOnly,true);
+  assert.equal(h.attrs['aria-busy'],'true');
+  await h.submit();
+  assert.equal(h.requests.length,1);
+  resolve({ok:true});
+  await first;
+  assert.equal(h.button.disabled,false);
+  assert.equal(h.email.readOnly,false);
+  assert.equal(h.attrs['aria-busy'],undefined);
+});
+
+for(const [name,failure] of [['HTTP error',async()=>({ok:false})],['network error',async()=>{throw new Error('Network failed');}]]){
+  test(`email capture preserves the email after ${name} and permits retry`,async()=>{
+    let attempts=0;
+    const h=emailCaptureHarness({fetchImpl:()=>++attempts===1?failure():Promise.resolve({ok:true})});
+    await h.submit();
+    assert.match(h.status.textContent,/try again/);
+    assert.equal(h.email.value,'angler@example.test');
+    assert.equal(h.button.disabled,false);
+    assert.equal(h.timers.size,0);
+    await h.submit();
+    assert.equal(h.requests.length,2);
+    assert.match(h.status.textContent,/accepted/);
+  });
+}
+
+test('email capture times out stalled requests and permits retry',async()=>{
+  let attempts=0;
+  const h=emailCaptureHarness({fetchImpl:(_url,{signal})=>++attempts===1?new Promise((_resolve,reject)=>signal.addEventListener('abort',()=>reject(new Error('Timeout')))):Promise.resolve({ok:true})});
+  const first=h.submit();
+  assert.equal(h.timers.get(1).ms,15000);
+  h.timers.get(1).fn();
+  await first;
+  assert.match(h.status.textContent,/try again/);
+  assert.equal(h.button.disabled,false);
+  assert.equal(h.email.readOnly,false);
+  assert.equal(h.timers.size,0);
+  await h.submit();
+  assert.match(h.status.textContent,/accepted/);
+});
+
 test('unknown destination and incompatible style are normalized',()=>{const p=E.normalize({destination:'not-real',style:'flats'},D);assert.equal(p.destination,'yakutat');assert.equal(p.style,'river');});
 test('date is checked for actual calendar validity',()=>{assert.equal(E.normalize({date:'2026-02-30'},D).date,'');assert.equal(E.normalize({date:'2028-02-29'},D).date,'2028-02-29');assert.equal(E.normalize({date:'<script>'},D).date,'');});
 test('trip length and party size are bounded',()=>{const p=E.normalize({days:999,party:-4},D);assert.equal(p.days,30);assert.equal(p.party,1);assert.equal(E.normalize({days:'NaN'},D).days,7);});
