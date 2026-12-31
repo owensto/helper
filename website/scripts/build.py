@@ -17,6 +17,8 @@ if os.environ.get('ATLAS_HOSTING') == 'vercel':
 if CONFIG['siteUrl'] and not re.match(r'^https?://[a-zA-Z0-9.-]+(?::\d+)?$',CONFIG['siteUrl']):raise ValueError('siteUrl must be an HTTP(S) origin without a path')
 if DIST.exists():shutil.rmtree(DIST)
 shutil.copytree(ROOT/'public',DIST)
+# Source assets take precedence over the legacy public snapshot.
+shutil.copytree(ROOT/'src/assets', DIST/'assets', dirs_exist_ok=True)
 E=html.escape
 ASSET_VERSIONS = {name: hashlib.sha256((ROOT/'public/assets'/name).read_bytes()).hexdigest()[:12] for name in ['app.js','motion.js','motion.css','trust.js','trust.css','trip-types.css','trip-types.js','preview-cards.css','preview-cards.js','guide-rich.css','ice-packing.js']}
 pages={}
@@ -193,6 +195,8 @@ def doc(path,p,preview=False):
         guide_css += '<link rel="stylesheet" href="/assets/guide-rich.css?v='+ASSET_VERSIONS['guide-rich.css']+'">'
     if '<table' in body_html and path.startswith(('/fishing-licenses/', '/species/', '/guides/', '/trip-types/', '/tools/fishing-calendar/', '/north-america/', '/trips/', '/tides/', '/continents/', '/destinations/', '/tools/')):
         guide_css += '<script src="/assets/table-tools.js" defer></script>'
+    if path in ('/tools/', '/tools/fishing-calendar/', '/play/') or path.startswith('/fishing-licenses/'):
+        guide_css += '<link rel="stylesheet" href="/assets/trip-pack.css"><script src="/assets/trip-pack.js" defer></script>'
     canonical_path=p.get('redirectTo',path)
     canonical_url=CONFIG['siteUrl']+canonical_path if CONFIG['siteUrl'] else ''
     canonical=f'<link rel="canonical" href="{E(canonical_url)}">' if canonical_url else ''

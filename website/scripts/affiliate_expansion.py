@@ -3460,7 +3460,7 @@ def _render_block(spec, tag, path='/'):
             '<li class="shop-item">'
             '<div><h3>' + E(x['name']) + '</h3><p>' + E(x['why']) + '</p></div>'
             '<a class="category-link" href="' + E(href, quote=True) + '" target="_blank" '
-            'rel="sponsored nofollow noopener" data-outbound="shopping" '
+            'rel="sponsored nofollow noopener noreferrer" data-outbound="shopping" '
             'data-amz-product="' + E(prod_slug, quote=True) + '" '
             'data-track-src="amz:' + E(prod_slug, quote=True) + '" '
             'aria-label="Shop on Amazon: ' + E(x['name'], quote=True) + '">Check Price on Amazon ↗</a>'
