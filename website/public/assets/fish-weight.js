@@ -68,6 +68,23 @@
   var lenUnitLabels = root.querySelectorAll('[data-fw-len-unit]');
   var outBox = root.querySelector('[data-fw-output]');
   var printBtn = root.querySelector('[data-fw-print]');
+  var copyBtn = root.querySelector('[data-fw-copy]');
+  var downloadBtn = root.querySelector('[data-fw-download]');
+  var sheet = root.querySelector('[data-fw-sheet]');
+  var status = root.querySelector('[data-fw-status]');
+  var result = null;
+  var storedInches = null;
+
+  function actionSheet() {
+    return ['Castward fish weight action sheet', result.species,
+      'Length: ' + result.length + ' ' + result.unit,
+      result.girth === null ? 'Girth: not required' : 'Girth: ' + result.girth + ' ' + result.unit,
+      'Estimated weight: ' + result.pounds.toFixed(2) + ' lb / ' + result.kilograms.toFixed(2) + ' kg',
+      'Formula (inches to pounds): ' + result.formula,
+      result.measurementNote, 'Source: ' + result.source,
+      'Estimate only. Check local size limits separately. A record requires an approved weighing process.',
+      'https://castward.app/tools/fish-weight-calculator/'].join('\n');
+  }
 
   function fmtLbOz(lbs) {
     var whole = Math.floor(lbs);
@@ -77,6 +94,11 @@
   }
 
   function update() {
+    result = null;
+    if (copyBtn) copyBtn.disabled = true;
+    if (downloadBtn) downloadBtn.disabled = true;
+    if (sheet) { sheet.hidden = true; sheet.value = ''; }
+    if (status) status.textContent = '';
     var key = sel.value;
     var f = FORMULAS[key] || FORMULAS.general;
     var isMetric = unitSel.value === 'cm';
@@ -91,7 +113,7 @@
 
     var rawL = parseFloat(lenIn.value);
     var rawG = parseFloat(girthIn.value);
-    if (!(rawL > 0) || (needsGirth && !(rawG > 0))) {
+    if (!Number.isFinite(rawL) || !(rawL > 0) || (needsGirth && (!Number.isFinite(rawG) || !(rawG > 0)))) {
       outBox.innerHTML = '<p class="small">Enter positive measurements to calculate an estimated weight.</p>';
       return;
     }
@@ -100,6 +122,15 @@
     var gIn = isMetric ? rawG / 2.54 : rawG;
     var lbs = needsGirth ? f.calc(lIn, gIn) : f.calc(lIn);
     var kg = lbs * 0.45359237;
+    if (!Number.isFinite(lbs) || !Number.isFinite(kg)) {
+      outBox.innerHTML = '<p class="small">These measurements are too large. Check the units and enter the measurements again.</p>';
+      return;
+    }
+    result = {species: f.name, length: rawL, girth: needsGirth ? rawG : null,
+      unit: uLbl, pounds: lbs, kilograms: kg, formula: f.expr,
+      source: f.url, measurementNote: f.note, estimateOnly: true};
+    if (copyBtn) copyBtn.disabled = false;
+    if (downloadBtn) downloadBtn.disabled = false;
 
     var mathLine;
     if (key === 'general' || key === 'trout') {
@@ -136,14 +167,48 @@
   sel.addEventListener('change', update);
   unitSel.addEventListener('change', function () {
     var isMetric = unitSel.value === 'cm';
-    var curL = parseFloat(lenIn.value);
-    var curG = parseFloat(girthIn.value);
-    if (curL > 0) lenIn.value = (isMetric ? curL * 2.54 : curL / 2.54).toFixed(1);
-    if (curG > 0) girthIn.value = (isMetric ? curG * 2.54 : curG / 2.54).toFixed(1);
+    if (!storedInches) {
+      var previousFactor = isMetric ? 1 : 2.54;
+      storedInches = [parseFloat(lenIn.value) / previousFactor, parseFloat(girthIn.value) / previousFactor];
+    }
+    [lenIn, girthIn].forEach(function (input, i) {
+      var value = storedInches[i];
+      if (Number.isFinite(value) && value > 0) input.value = String(Number((value * (isMetric ? 2.54 : 1)).toFixed(8)));
+    });
+    lenIn.max = isMetric ? '508' : '200';
+    girthIn.max = isMetric ? '381' : '150';
     update();
   });
-  lenIn.addEventListener('input', update);
-  girthIn.addEventListener('input', update);
+  function measurementsChanged() { storedInches = null; update(); }
+  lenIn.addEventListener('input', measurementsChanged);
+  girthIn.addEventListener('input', measurementsChanged);
+  if (copyBtn) copyBtn.addEventListener('click', async function () {
+    if (!result) return;
+    var text = actionSheet();
+    try {
+      await navigator.clipboard.writeText(text);
+      status.textContent = 'Action sheet copied.';
+    } catch (_) {
+      sheet.value = text;
+      sheet.hidden = false;
+      sheet.focus();
+      sheet.select();
+      status.textContent = 'Select and copy the action sheet below.';
+    }
+  });
+  if (downloadBtn) downloadBtn.addEventListener('click', function () {
+    if (!result) return;
+    var blob = new Blob([JSON.stringify(result, null, 2) + '\n'], {type: 'application/json'});
+    var url = URL.createObjectURL(blob);
+    var link = document.createElement('a');
+    link.href = url;
+    link.download = 'castward-fish-weight.json';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+    status.textContent = 'Result JSON download started.';
+  });
   if (printBtn) {
     printBtn.addEventListener('click', function () { window.print(); });
   }

@@ -2,6 +2,7 @@
 import hashlib
 import json
 from html import escape as E
+from affiliate_expansion import _render_embed_box
 
 PATH = '/tools/fish-weight-calculator/'
 REVIEWED = '2026-12-15'
@@ -125,7 +126,9 @@ def install(pages, root, add):
 <div class="fw-3d-head"><b>Interactive 3D Fish Model</b><span data-fish-3d-readout>Drag to rotate 360° · Morphs live with length &amp; girth</span></div>
 <div class="fw-3d-stage"><canvas aria-label="Interactive 3D fish model showing length and girth proportions"></canvas></div>
 </div>
-<div class="fw-actions"><button type="button" class="btn btn-ghost" data-fw-print>Print pocket weight chart</button></div>
+<div class="fw-actions"><button type="button" class="btn btn-ghost" data-fw-print>Print pocket weight chart</button><button type="button" class="btn btn-ghost" data-fw-copy disabled>Copy result action sheet</button><button type="button" class="btn btn-ghost" data-fw-download disabled>Download result JSON</button></div>
+<p class="small" data-fw-status role="status"></p>
+<textarea data-fw-sheet aria-label="Fish weight action sheet" rows="10" readonly hidden></textarea>
 <noscript><p class="small">Enable JavaScript for instant calculation, or use the official agency formula table below.</p></noscript>
 </section>
 <figure class="tool-hero-figure"><img src="/media/tools/fish-weight-calculator-1200.webp" srcset="/media/tools/fish-weight-calculator-640.webp 640w, /media/tools/fish-weight-calculator-1200.webp 1200w" sizes="(max-width:760px) calc(100vw - 32px), 920px" width="1200" height="800" alt="Aluminum fish measuring bump board, soft cloth girth tape, and matte fishing pliers on wet boat decking beside clear water" loading="lazy" decoding="async"></figure>
@@ -196,6 +199,7 @@ def install(pages, root, add):
     }).replace('</', '<\\/') + '''</script>
 </section></div>'''
 
+    body += '<div class="wrap">' + _render_embed_box(PATH, 'Fish weight calculator') + '</div>'
     add(
         PATH,
         'Fish Weight Calculator: Length & Girth Formula (DNR Charts)',
