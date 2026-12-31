@@ -32,3 +32,22 @@
   body:has(> #trip-pack-print) { overflow:visible!important; height:auto!important; }
   #trip-pack-print { display:block!important; white-space:pre-wrap; color:black; font:14pt/2 sans-serif; }
 }
+.trip-compare { margin:1rem auto; padding:1rem; border:1px solid #a6c5b9; border-radius:14px; background:#f7faf6; color:#102f37; }
+.trip-compare p, .trip-compare label { color:inherit; font:inherit; }
+.trip-compare .tc-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.trip-compare fieldset { min-width:0; border:1px solid #a6c5b9; border-radius:8px; padding:1rem; }
+.trip-compare legend { font-weight:750; padding:0 .5rem; }
+.trip-compare label { display:flex; flex-direction:column; gap:.3rem; margin:.6rem 0; }
+.trip-compare input:not([type=checkbox]), .trip-compare textarea { box-sizing:border-box; width:100%; padding:.6rem; border:1px solid #739788; border-radius:6px; background:white; color:#173c33; font:inherit; }
+.trip-compare .tc-check { flex-direction:row; align-items:center; gap:.5rem; }
+.trip-compare input[type=checkbox] { width:20px; height:20px; flex:none; }
+.trip-compare button { min-height:44px; padding:.5rem .75rem; margin:.2rem 0; border:1px solid #126050; border-radius:8px; color:#135749; background:white; font:inherit; cursor:pointer; }
+.trip-compare a { color:#075848; text-decoration:underline; }
+.trip-compare [data-missing] { font-size:.9rem; }
+@media (max-width:600px) { .trip-compare .tc-grid { grid-template-columns:1fr; } }
+@media print {
+  #trip-pack-print { font:11pt/1.4 sans-serif; white-space:normal; }
+  #trip-pack-print .tc-print-grid { display:grid!important; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+  #trip-pack-print .tc-print-grid > div { border:1px solid #555; padding:.5rem; overflow-wrap:anywhere; }
+  #trip-pack-print pre { white-space:pre-wrap; font:inherit; }
+}

@@ -1,0 +1,12 @@
+.tackle-prep { color:#173c33; background:#f6faf7; border:1px solid #a6c5b9; border-radius:12px; padding:1rem; margin:1rem 0; }
+.tackle-prep h3 { margin:.5rem 0; font-size:1.1rem; }
+.tackle-prep p, .tackle-prep label { font:inherit; color:inherit; }
+.tackle-prep .tp-signs { display:grid; gap:.6rem; }
+.tackle-prep .tp-signs label { display:flex; align-items:center; gap:.6rem; min-height:44px; }
+.tackle-prep input[type=checkbox] { width:20px; height:20px; flex:none; }
+.tackle-prep .tp-measures { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:.75rem; }
+.tackle-prep .tp-measures label { display:flex; flex-direction:column; align-items:stretch; }
+.tackle-prep input[type=number] { box-sizing:border-box; width:100%; background:white; color:#173c33; border:1px solid #739788; border-radius:6px; padding:.6rem; font:inherit; }
+.tackle-prep .tp-gear { padding-left:1.2rem; }
+.tackle-prep a { color:#075848; text-decoration:underline; }
+.tackle-prep .tp-gear li { margin:.6rem 0; }

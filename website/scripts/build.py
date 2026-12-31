@@ -196,7 +196,7 @@ def doc(path,p,preview=False):
     if '<table' in body_html and path.startswith(('/fishing-licenses/', '/species/', '/guides/', '/trip-types/', '/tools/fishing-calendar/', '/north-america/', '/trips/', '/tides/', '/continents/', '/destinations/', '/tools/')):
         guide_css += '<script src="/assets/table-tools.js" defer></script>'
     if path in ('/tools/', '/tools/fishing-calendar/', '/play/') or path.startswith('/fishing-licenses/'):
-        guide_css += '<link rel="stylesheet" href="/assets/trip-pack.css"><script src="/assets/trip-pack.js" defer></script>'
+        guide_css += '<link rel="stylesheet" href="/assets/trip-pack.css"><link rel="stylesheet" href="/assets/tackle-prep.css"><script src="/assets/tackle-prep.js" defer></script><script src="/assets/trip-compare.js" defer></script><script src="/assets/trip-pack.js" defer></script>'
     canonical_path=p.get('redirectTo',path)
     canonical_url=CONFIG['siteUrl']+canonical_path if CONFIG['siteUrl'] else ''
     canonical=f'<link rel="canonical" href="{E(canonical_url)}">' if canonical_url else ''
@@ -253,6 +253,8 @@ from fishing_hook_chart import install as install_fishing_hook_chart
 install_fishing_hook_chart(pages, ROOT, add)
 from fishing_line_calculator import install as install_fishing_line_calculator
 install_fishing_line_calculator(pages, ROOT, add)
+from tackle_prep import install as install_tackle_prep
+install_tackle_prep(pages)
 from fishing_rod_chart import install as install_fishing_rod_chart
 install_fishing_rod_chart(pages, ROOT, add)
 from fishing_sinker_chart import install as install_fishing_sinker_chart
