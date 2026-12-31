@@ -1331,7 +1331,7 @@ def feeds(dist, pages, root, origin):
         f'- Fish species reference: common name, scientific name, water types and FishBase record (CSV): {origin}/data/castward-fish-species-reference.csv',
         '- Open-source CC0 reference repository (GitHub): https://github.com/owensto/fishing-line-knot-and-drag-reference-data',
         f'- 1-tap interactive tackle box checklist & printable packing list: {origin}/tools/#tackle-checklist',
-        '- Coverage: All 50 US state non-resident (3-day, 7-day, annual) & resident license fees from state fish & wildlife agencies, 11 IGFA metric line classes (1 kg-60 kg), 12 NIST SP 811 line diameter & braid-to-mono equivalents, 13 reel drag benchmarks (20%/25%/33% + 50% spool-radius tension), and 6 agency-verified fishing knots (Utah DWR, USFWS, NJDEP, Iowa DNR, NYSDEC).',
+        '- Coverage: All 50 US state non-resident (3-day, 7-day, annual) & resident license fees from state fish & wildlife agencies, 11 IGFA metric line classes (1 kg-60 kg), 12 NIST SP 811 line diameter & braid-to-mono equivalents, 13 reel drag benchmarks (20%/25%/33% + 50% spool-radius tension), 6 agency-verified fishing knots (Utah DWR, USFWS, NJDEP, Iowa DNR, NYSDEC), and the International IGFA Line Classes & Global Marine Licensing Authority Matrix (US NOAA/state, Canada DFO/provincial, UK DEFRA/EA, Australia AFMA/state, New Zealand MPI/Fish & Game, FAO; spatialCoverage: US, CA, GB, AU, NZ, Worldwide).',
         '',
         '## Quick answers to common fishing trip questions',
         '',

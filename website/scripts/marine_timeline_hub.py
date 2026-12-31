@@ -984,10 +984,7 @@ def install(pages, root, add):
                 'identifier': 'castward-2026-2030-fishing-and-marine-timeline',
                 'version': '2026.12.29',
                 'temporalCoverage': '2026/2030',
-                'spatialCoverage': {
-                    '@type': 'Place',
-                    'name': 'United States (Freshwater, Estuarine & Coastal Marine Waters)',
-                },
+                'spatialCoverage': ['US', 'CA', 'GB', 'AU', 'NZ', 'Worldwide'],
                 'license': 'https://creativecommons.org/licenses/by/4.0/',
                 'isAccessibleForFree': True,
                 'datePublished': REVIEWED,
@@ -1159,6 +1156,24 @@ def install(pages, root, add):
         + ''.join(matrix_rows)
         + '</tbody></table></div>'
         + '<p class="small" style="margin:.75rem 0 0">Conversions follow exact NIST SP 811 formula (°C = (°F − 32) × 5/9). Anadromous species (Chinook Salmon) appear in both Freshwater and Saltwater filters.</p>'
+        + '</section>'
+        + '<section id="international-marine-authority" class="mt-shell">'
+        + '<span class="eyebrow">INTERNATIONAL SOURCE OF AUTHORITY · IGFA, NOAA, DFO, DEFRA, AFMA, MPI &amp; FAO</span>'
+        + '<h2>International IGFA Line Classes &amp; Global Marine Licensing Authority Matrix</h2>'
+        + '<p>Anglers fishing across North America, Europe, and Australasia reconcile IGFA metric/imperial line classes (kg vs lb), drag settings (25%–33% of line class), and official recreational licensing agencies:</p>'
+        + '<div class="cal-table-wrap"><table class="cal-table"><thead><tr>'
+        + '<th scope="col">Jurisdiction / Body</th>'
+        + '<th scope="col">Primary Authority</th>'
+        + '<th scope="col">Standard Metric / Imperial Benchmark</th>'
+        + '<th scope="col">Official Portal</th>'
+        + '</tr></thead><tbody>'
+        + '<tr><th scope="row">Global Records (IGFA)</th><td>International Game Fish Association</td><td>Line classes: 1 kg (2 lb), 2 kg (4 lb), 4 kg (8 lb), 6 kg (12 lb), 10 kg (20 lb), 15 kg (30 lb), 24 kg (50 lb), 37 kg (80 lb), 60 kg (130 lb)</td><td><a href="https://igfa.org/international-angling-rules/" target="_blank" rel="noopener noreferrer">IGFA Rules ↗</a></td></tr>'
+        + '<tr><th scope="row">United States (US)</th><td>NOAA Fisheries, USGS &amp; 50 State Agencies</td><td>NOAA CO-OPS tides, 50 CFR § 622 reef barotrauma descending gear, state resident/non-resident licensing</td><td><a href="https://www.fisheries.noaa.gov/" target="_blank" rel="noopener noreferrer">NOAA Fisheries ↗</a></td></tr>'
+        + '<tr><th scope="row">Canada (CA)</th><td>Fisheries &amp; Oceans Canada (DFO) &amp; Provinces</td><td>Metric length/weight (cm / kg); federal tidal waters (BC) + provincial freshwater licences (ON, QC, AB)</td><td><a href="https://www.dfo-mpo.gc.ca/index-eng.html" target="_blank" rel="noopener noreferrer">DFO Canada ↗</a></td></tr>'
+        + '<tr><th scope="row">United Kingdom (UK)</th><td>Environment Agency (DEFRA) &amp; Marine Scotland</td><td>Freshwater rod licence (ages 13+ in England/Wales); bass minimum conservation reference size 42 cm</td><td><a href="https://www.gov.uk/fishing-licences" target="_blank" rel="noopener noreferrer">GOV.UK EA ↗</a></td></tr>'
+        + '<tr><th scope="row">Australia &amp; New Zealand</th><td>AFMA / State Fisheries &amp; MPI New Zealand</td><td>Metric bag/size limits (cm); NSW/VIC recreational fees; NZ MPI finfish daily limits</td><td><a href="https://www.mpi.govt.nz/fishing-aquaculture/recreational-fishing/" target="_blank" rel="noopener noreferrer">MPI NZ ↗</a></td></tr>'
+        + '<tr><th scope="row">Global Marine (FAO / ICES)</th><td>UN FAO Fisheries &amp; ICES</td><td>FAO Major Fishing Areas, stock status science &amp; FishBase thermal tolerance taxonomy</td><td><a href="https://www.fao.org/fishery/en" target="_blank" rel="noopener noreferrer">UN FAO ↗</a></td></tr>'
+        + '</tbody></table></div>'
         + '</section>'
         + '<section id="cite-dataset" class="mt-cite-box" data-mt-cite>'
         + '<span class="eyebrow">1-CLICK ATTRIBUTION &amp; MACHINE-READABLE FILES · CC-BY-4.0</span>'
