@@ -121,7 +121,7 @@ LEGAL = {
 'Any external purchase or booking is between you and that provider under its terms. Castward does not operate the trip, employ the crew, control the vessel or perform the provider’s obligations merely because the site links to it.',
 'If a future feature changes Castward’s role, it will require clear information and any additional terms before the relevant transaction. An empty “Book a guide” slot is not an offer or a claim of inventory.')),
 ('affiliate','Affiliate links and paid relationships',paragraphs(
-'Castward may earn a commission from future eligible purchases or bookings made through marked affiliate links. A paid placement or material relationship should have a clear disclosure near the relevant recommendation or link.',
+'A paid placement or material relationship should have a clear disclosure near the relevant recommendation or link.',
 'An affiliate relationship does not establish that a product or guide is suitable for you. Provider prices, availability, eligibility and cancellation rules apply. Read the <a href="/affiliate-disclosure/">affiliate disclosure</a> and the specific offer.')),
 ('media','AI illustrations, films and maps',paragraphs(
 'Some scenes are AI-generated illustrations made with GPT Image. The site also uses animated reels derived from generated images. These works represent environments and stories; they are not documentary proof of a named place, actual catch, guide service or trip result.',
@@ -326,7 +326,7 @@ APP_PRIVACY = ('Castward app privacy policy', [
 'Tides: for US coasts the app asks NOAA for the tide table of the nearest station. It sends the station number, not your position.',
 'Town search: the text that you type goes to the Open-Meteo place search.',
 'These services receive your IP address when the app contacts them, as with any internet request. Castward does not receive it.',
-'Links to castward.app, agency sites, YouTube and Amazon open in your browser. Those sites have their own policies. Amazon links carry Castward’s affiliate tag. As an Amazon Associate, Castward earns from qualifying purchases.',
+'Links to castward.app, agency sites, YouTube and Amazon open in your browser. Those sites have their own policies. Amazon links carry Castward’s affiliate tag. See the <a href="/affiliate-disclosure/">affiliate disclosure</a> for details.',
 'A catch or a CSV export leaves the app only when you tap Share and select where it goes.')),
 ('permissions','Permissions',bullets(
 'Location: asked when you tap “Use my location” or add a map point to a catch. Used only while the app is open.',

@@ -176,7 +176,8 @@ def install_states(pages, licences, kept):
                        f'Licence choice and price by trip length for {r["name"]}, with the state source and check date for each row.',
                        [(row['trip'], row['permit']) for row in rows],
                        sorted({row['source'] for row in rows if row.get('source')}), max(row['checked'] for row in rows))
-        body = pages[path]['body'].replace(marker, box + data + marker, 1)
+        body = pages[path]['body'].replace('<section class="lic-step lic-plan">', '<section class="lic-step lic-plan" id="trip-table">', 1)
+        body = body.replace(marker, box + data + marker, 1)
         pages[path]['body'] = body + COPY_SCRIPT
         touch(pages[path])
         done.append(path)

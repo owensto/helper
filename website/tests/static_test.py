@@ -20,7 +20,7 @@ class Parser(HTMLParser):
 manifest=json.loads((DIST/'route-manifest.json').read_text());fail=[]
 alias=manifest.get('/tools/best-fishing-times/',{})
 assert alias.get('noindex') and alias.get('redirectTo')=='/tools/tide-moon-bite-predictor/','Best-times entry must reuse the existing tool without a new indexable page'
-LEGAL_DISCLOSURE_OK={'/affiliate-disclosure/','/about/','/privacy/','/privacy/app/','/terms/'}
+DISCLOSURE_TEXT=('cw-gear-disclosure','As an Amazon Associate','earn a commission from','earn from qualifying purchases')
 for route in manifest:
     target=DIST/(route.strip('/')+'/index.html' if route!='/' else 'index.html')
     html=target.read_text()
@@ -41,7 +41,9 @@ for route in manifest:
             if p.ids.count(ident)!=1:fail.append(f'{route}: duplicate or missing capture ID {ident}')
     if p.h1!=1:fail.append(f'{route}: expected one H1, got {p.h1}')
     if not p.desc:fail.append(f'{route}: missing description')
-    if route not in LEGAL_DISCLOSURE_OK and ('cw-gear-disclosure' in html or 'As an Amazon Associate' in html):
+    if 'id="embed-trip-table"' in html and p.ids.count('trip-table')!=1:
+        fail.append(f'{route}: missing or duplicate licence Dataset target #trip-table')
+    if route!='/affiliate-disclosure/' and any(text in html for text in DISCLOSURE_TEXT):
         fail.append(f'{route}: inline affiliate disclosure leak (disclosure belongs only on /affiliate-disclosure/)')
     for href in p.links:
         if href.startswith('/') and not href.startswith('//'):
