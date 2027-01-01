@@ -395,6 +395,8 @@ from crawl_paths import install as install_crawl_paths
 print('crawl paths', install_crawl_paths(pages, ROOT, TRIPS, _holds, CONFIG['siteUrl']))
 from growth_sprint import install as install_growth_sprint
 print('growth sprint', install_growth_sprint(pages, ROOT, DIST, _benchmarks, _holds, CONFIG['siteUrl'], 'mediaatlas08-20'))
+from weak_page_upgrade import install as install_weak_page_upgrade, llms_lines
+print('weak page upgrade', install_weak_page_upgrade(pages, ROOT, _holds, CONFIG['siteUrl'], 'mediaatlas08-20'))
 from crawl_hygiene import install as install_crawl_hygiene, planner_controls
 print('crawl hygiene', install_crawl_hygiene(pages))
 
@@ -496,6 +498,8 @@ shutil.copyfile(DIST/'404/index.html',DIST/'404.html')
 if CONFIG['siteUrl']:
     write_sitemaps(DIST, pages, CONFIG['siteUrl'], DATA['reviewed'])
     discovery_feeds(DIST, pages, ROOT, CONFIG['siteUrl'])
+    with (DIST/'llms-full.txt').open('a') as f:
+        f.write(llms_lines(CONFIG['siteUrl']))
     # Filter and tool parameter URLs are canonical alternates of their base page (GSC 2026-11-20: 564 crawled alternates,
     # 412 real pages still "Discovered - currently not indexed"). Keep the crawl on real pages.
     explicit_bots = [

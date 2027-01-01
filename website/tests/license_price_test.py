@@ -14,6 +14,9 @@ for key, expected in [('us-georgia', 10), ('us-idaho', 22.75), ('us-nevada', 18)
     assert cheapest(by_id[key])['price'] == expected, key
 assert cheapest({'options': [{'who': 'non-resident', 'price': 7, 'supplementOnly': True}]}) is None
 assert len(by_id['us-idaho']['options']) == 6
+# A youth price never stands in for the adult visitor price.
+for key, expected in [('us-vermont', 21), ('us-minnesota', 14), ('us-oregon', 29), ('us-arizona', 20), ('nz-taupo', 23)]:
+    assert cheapest(by_id[key])['price'] == expected, key
 
 # Verify adult non-resident comparator never leaks resident or youth/junior/senior options
 rows = compare_rows(records)

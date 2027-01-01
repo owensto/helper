@@ -351,6 +351,8 @@ def cheapest(r):
     priced = [o for o in r.get('options', []) if o.get('who') != 'resident' and o.get('price') and not o.get('supplementOnly')]
     if not priced:
         return None
+    # "Visitor licence from" is an adult price. A youth or senior price is used only when no adult price exists.
+    priced = [o for o in priced if not NON_ADULT_OPTION_RE.search(o.get('name') or '')] or priced
     # badgePrice: the true lowest total when the agency requires a stamp with the licence.
     low = min(priced, key=lambda o: o.get('badgePrice', o['price']))
     return {**low, 'price': low['badgePrice']} if low.get('badgePrice') else low
